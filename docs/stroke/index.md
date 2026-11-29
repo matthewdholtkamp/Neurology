@@ -1,6 +1,6 @@
 # Acute ischemic stroke
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span>
 
 **One-liner:** sudden focal neurologic deficit from arterial occlusion — **"time is brain."** Every
 minute of an untreated large-vessel occlusion loses ~1.9 million neurons (Saver's oft-cited
@@ -275,6 +275,118 @@ risk is real.
 
 ---
 
+## Major stroke trials — 2020–2025 cliffs
+
+A consolidated numbers reference for the trials that moved acute ischemic stroke practice
+in 2020–2025. All figures are 90-day outcomes, EVT/lytic **vs medical care**, unless
+noted. **sICH definitions differ across trials — do not compare bleeding percentages
+across rows as if they were uniform** (ATLAS core-lab adjudication gave 1.1% vs 1.0%,
+while site-reported trial rates ran 4–9%). Numbers verified against both OpenEvidence
+(Osler) and clinician ChatGPT this run unless flagged ‡ (OpenEvidence only, single-source).
+
+### Large-core thrombectomy — benefit holds down to ASPECTS 3
+
+| Trial | n | ASPECTS / window | Primary (90-d mRS shift) | mRS 0–2 | Mortality | sICH |
+|---|---|---|---|---|---|---|
+| **SELECT2** (2023) | 352 | ASPECTS 3–5 or core ≥50 mL; ≤24 h | gOR 1.51 (1.20–1.89) | 20.3% vs 7.0% | 38.4% vs 41.5% | 0.6% vs 1.1%* |
+| **ANGEL-ASPECT** (2023) | 456 | ASPECTS 3–5, or 0–2 with core 70–100 mL; ≤24 h | gOR 1.37 (1.11–1.69) | 30.0% vs 11.6% | 21.7% vs 20.0% | 6.1% vs 2.7% |
+| **RESCUE-Japan LIMIT** (2022) | 203 | ASPECTS 3–5; ≤6 h, or 6–24 h if no FLAIR change | mRS 0–3 31.0% vs 12.7% (RR 2.43) | 14.0% vs 7.8%† | 18.0% vs 23.5% | 9.0% vs 4.9% |
+| **TENSION** (2023) | 253 | ASPECTS 3–5; ≤12 h | adj cOR 2.58 (1.60–4.15) | 16.9% vs 2.4% | 39.2% vs 51.2% (aHR 0.67, P=0.038) | 5.6% vs 5.1% |
+| **TESLA** (2024) | 300 | ASPECTS 2–5; ≤24 h | UW-mRS 2.93 vs 2.27 — PP 0.96, **missed** threshold | 14.6% vs 8.9% | 35.3% vs 33.3% | 4.0% vs 1.3% |
+| **LASTE** (2024) ‡ | — | ASPECTS ≤5, no lower limit | gOR 1.63 (1.29–2.06) | 13.3% vs 4.9% | 36.1% vs 55.5% (aRR 0.65) | — |
+
+**ATLAS** individual-patient meta-analysis (Lancet 2026; n=1,886, 6 RCTs incl. LASTE):
+shift benefit, pooled gOR 1.63 (1.42–1.88), median mRS 4 vs 5; mortality 31.1% vs 37.3%
+(aRR 0.82); sICH 1.1% vs 1.0% (36-h core-lab). NNTs **as published** — 4.2 (≥1 mRS
+point), 8.6 (mRS 0–2), 5.7 (mRS 0–3), 14.6 (mortality) — **not yet independently
+re-verified here; confirm before final sign-off.**
+
+\* SELECT2 control-arm sICH 1.1% (OpenEvidence) vs 1.2% (ChatGPT) — 1 vs 2 patients,
+denominator difference. † RESCUE mRS 0–2 from ChatGPT only. ‡ LASTE n not captured in
+this run's research; single-source (OpenEvidence only).
+
+### Extended-window thrombolysis — TNK to 24 h, only when EVT is not on hand
+
+| Trial | n | Window / population | mRS 0–1 | mRS 0–2 | sICH | Mortality |
+|---|---|---|---|---|---|---|
+| **TRACE-III** (NEJM 2024) | 516 | 4.5–24 h; LVO, perfusion mismatch, **no EVT access** | **33.0% vs 24.2%** (RR 1.37, P=0.03) | 43.6% vs 33.3% (RR 1.31) | 3.0% vs 0.8% | 13.3% vs 13.1% |
+| **OPTION** (JAMA 2026) | 570 (566 analyzed) | 4.5–24 h; **non-LVO**, perfusion mismatch, EVT excluded | **43.6% vs 34.2%** (RR 1.28; NNT 11) | 63% vs 55% (NS) | 2.8% vs 0% | 5.0% vs 3.2% |
+| **TIMELESS** (NEJM 2024) | 458 | 4.5–24 h; ICA/M1/M2, perfusion selection, 77% → EVT | not primary (ordinal mRS neutral) | 46.0% vs 42.4% (OR 1.18) | 3.2% vs 2.3% | 19.7% vs 18.2% |
+| **TNK-PLUS** (JAMA 2026) | 391 | 4.5–24 h; LVO, TNK **before EVT** vs EVT alone | not primary | 44.2% vs 43.2% (aRR 1.01, P=0.89) | 5.1% vs 2.6% | 12.7% vs 14.2% |
+| **RAISE** (NEJM 2024) | 1,412 | ≤4.5 h; reteplase 18+18 mg vs alteplase | ~79.5% vs 70.4% (diff 9.4 pts; **superior**) | not given | ~2.4% vs 2.0% (NS for sICH; any ICH 7.7% vs 4.9% — see Discover brief) | — |
+
+Pooled 18-RCT meta-analysis (OpenEvidence only): thrombolysis at 4.5–24 h, NNT 14 for
+mRS 0–1, sICH 3.2% vs 1.4% (NNH 57). 2026 AHA/ASA: Class IIa for 4.5–9 h with salvageable
+penumbra; Class IIb for 4.5–24 h in selected LVO patients who cannot get thrombectomy.
+
+### Early DOAC after AF-related stroke — start within ~4 days
+
+| Trial | n | Early vs late | Recurrent ischemic stroke | sICH | Primary composite |
+|---|---|---|---|---|---|
+| **ELAN** (NEJM 2023) | 2,013 | Early ≤48 h (minor/moderate) or days 6–7 (major) vs late days 3–4 / 6–7 / 12–14 | 30-d 1.4% vs 2.5% (OR 0.57) | 30-d 0.2% vs 0.2% | 30-d 2.9% vs 4.1% (RD −1.18) |
+| **OPTIMAS** (Lancet 2024) | 3,621 | ≤4 d vs 7–14 d | 90-d 0.6% vs 0.7% | reported within composite only | 90-d 3.3% vs 3.3% — **non-inferior** (P=0.0003), not superior |
+| **TIMING** (Circulation 2022) | 888 | ≤4 d vs 5–10 d | 90-d 3.11% vs 4.57% | **0 events either arm** | 90-d 6.89% vs 8.68% — **non-inferior** (P=0.004) |
+| **CATALYST** (Lancet 2025; IPD) | 5,441 (5,429 analyzed) | ≤4 d vs ≥5 d | **30-d 1.7% vs 2.6%** (OR 0.66, P=0.029) | 30-d 0.4% vs 0.4% (OR 1.02) | **30-d 2.1% vs 3.0%** (OR 0.70, P=0.039) |
+
+ELAN is an estimation trial (not superiority/noninferiority). 2026 AHA/ASA: early DOAC
+within ~4 days is reasonable in carefully selected patients (Class 2a, Level A) — no
+single best day. ESC 2024 dropped the 1-3-6-12-day rule. Individualize for parenchymal
+hematoma, very large infarct, or uncontrolled hypertension; get the 24-h CT/MRI first
+after IV thrombolysis.
+
+### Late-window & medium/distal-vessel EVT — expansion works, routine MeVO EVT does not
+
+| Trial | n | Population / window | Primary | Mortality | sICH |
+|---|---|---|---|---|---|
+| **MR CLEAN-LATE** (Lancet 2023) | 502 | Anterior LVO, 6–24 h, **CTA collaterals** (DAWN/DEFUSE-3-eligible excluded) | median mRS 3 vs 4; adj cOR 1.67 (1.20–2.32) | 24% vs 30% (aOR 0.72, NS) | 7% vs 2% (aOR 4.59) |
+| **ESCAPE-MeVO** (NEJM 2025) | 530 | M2-dominant/M3/M4, ACA, PCA; ≤12 h | mRS 0–1 41.6% vs 43.1% (aRR 0.95, P=0.61) | **13.3% vs 8.4%** (aHR 1.82) | 5.4% vs 2.2% |
+| **DISTAL** (NEJM 2025) | 543 | Non-dominant/co-dominant M2, M3/M4, ACA, PCA; ≤24 h | ordinal mRS cOR 0.90 (0.67–1.22, P=0.50) | 15.5% vs 14.0% | 5.9% vs 2.6% |
+
+2026 AHA/ASA cites both MeVO trials as showing no benefit of EVT over best medical
+management. **Boundary:** this is not a ban on all M2 EVT — vessel dominance, proximal
+vs distal anatomy, deficit severity, and the trial populations matter. Since 2025,
+DISCOUNT (n=161) stopped early for futility/safety with more sICH, while ORIENTAL-MeVO
+stands apart as the outlier favoring EVT (both OpenEvidence only).
+
+### Blood pressure after successful EVT — do not chase a low number
+
+| Trial | n | SBP targets | Result |
+|---|---|---|---|
+| **BP-TARGET** (Lancet Neurol 2021) | 324 | 100–129 vs 130–185 mm Hg (≤1 h, ×24 h) | Intraparenchymal hemorrhage at 24–36 h 42% vs 43% (aOR 0.96, P=0.84); hypotension 8% vs 3% |
+| **ENCHANTED2/MT** (Lancet 2022) | 821 | <120 vs 140–180 mm Hg (×72 h) | **Stopped early for harm:** worse ordinal mRS, cOR 1.37 (1.07–1.76); major disability OR 1.53 (1.18–1.97) |
+| **BEST-II** (JAMA 2023) | 120 | <140 vs <160 vs ≤180 mm Hg (×24 h) | Infarct volume 32.4 vs 50.7 vs 46.4 mL; utility-weighted mRS 0.51 vs 0.47 vs 0.58; future-trial success 25% / 14% |
+| **OPTIMAL-BP** (JAMA 2023) | 306 | <140 vs 140–180 mm Hg (×24 h) | mRS 0–2 **39.4% vs 54.4%** (OR 0.56, P=0.03); hypotension 30% vs 17% |
+
+The 2025 ACC/AHA hypertension guideline carries Class 3: Harm against SBP <140 in the
+first 24–72 h after successful reperfusion. Keep SBP ≤180/105 and avoid targets below
+140 — but a spontaneously low SBP is not an indication for vasopressors.
+
+### Basilar-artery occlusion
+
+| Trial | n | Window | mRS 0–3 | Mortality | sICH |
+|---|---|---|---|---|---|
+| **ATTENTION** (NEJM 2022) | 340 | ≤12 h | **46% vs 23%** (aRR 2.06, P<0.001) | 37% vs 55% | 5% vs 0% |
+| **BAOCHE** (NEJM 2022) | 217 | 6–24 h | **46% vs 24%** (aRR 1.81, P<0.001) | 31% vs 42% | 6% vs 1% |
+| **VERITAS** (IPD meta-analysis) ‡ | — | pooled basilar trials | 45% vs 30% (acOR 2.41) | 36% vs 45% | 5% vs <1% |
+
+Absolute reduction in poor outcome (mRS 4–6): 23 points (ATTENTION), 22 points (BAOCHE).
+VERITAS: benefit uncertain when NIHSS <10 (OpenEvidence only).
+
+### Tenecteplase vs alteplase — noninferior, not superior
+
+**AcT** (Lancet 2022; n=1,600): mRS 0–1 36.9% vs 34.8% (RD 2.1%); sICH 3.4% vs 3.2% —
+noninferior, not superior. TRACE-2 (n=1,430), ATTEST-2 (RD 1.99%), and ORIGINAL
+(RD 2.12%) were also noninferior; NOR-TEST 2A found excess sICH with TNK **0.4 mg/kg** —
+that dose is not used. (OpenEvidence only for the latter four.)
+
+**Reading the pattern:** reperfusion keeps expanding — late window by CTA collaterals,
+large core down to ASPECTS 3, basilar to 24 h — but only with imaging selection.
+Routine medium/distal-vessel thrombectomy does not help and ESCAPE-MeVO carried a
+mortality signal. Aggressive post-EVT BP lowering harms. Early DOAC (≤4 days) reduces
+recurrence without more bleeding. Extended-window TNK helps only when EVT is not on hand.
+
+---
+
 ## 📚 Discover — evidence brief
 
 - **The whole field is time + vessel.** Two parallel decisions: **thrombolysis** (drug, ≤4.5 h or
@@ -296,13 +408,19 @@ risk is real.
   excess sICH** — early is now preferred, not just tolerated. The 1-3-6-12 wait is out.
 - **Post-EVT, don't over-lower BP.** The **2025 ACC/AHA hypertension guideline** flags **SBP <140 in
   the first 24–72 h after successful reperfusion as Class 3: Harm.**
+- **The cliffs tables above carry the numbers.** MR CLEAN-LATE widened late-window EVT by CTA
+  collaterals (adj cOR 1.67); routine medium/distal-vessel EVT failed (DISTAL, ESCAPE-MeVO — the
+  latter with a mortality signal, 13.3% vs 8.4%); post-EVT BP trials agree — <120 harms
+  (ENCHANTED2/MT, cOR 1.37), <140 reduces independence (OPTIMAL-BP, 39% vs 54%), 100–129 doesn't
+  reduce hemorrhage (BP-TARGET); ELAN/OPTIMAS/TIMING/CATALYST pin early DOAC at ≤4 days.
 - **Chase LDL <70** with a high-intensity statin (± ezetimibe/PCSK9); treat the **mechanism**, not
   just "a stroke."
 
 **Key sources:** 2026 AHA/ASA acute ischemic stroke guideline & *Target: Stroke* time goals; DAWN;
-DEFUSE-3; SELECT2; ANGEL-ASPECT; TENSION; TESLA; ATLAS (meta-analysis); ATTENTION; BAOCHE; WAKE-UP;
-EXTEND; TRACE-III; OPTION; TNK-PLUS; TIMELESS; RAISE (reteplase); CHANCE; POINT; THALES; ELAN;
-OPTIMAS; TIMING; CATALYST; 2025 ACC/AHA hypertension guideline; SPARCL/TST (lipids).
+DEFUSE-3; SELECT2; ANGEL-ASPECT; TENSION; TESLA; LASTE; ATLAS (meta-analysis); ATTENTION; BAOCHE;
+VERITAS (basilar IPD); WAKE-UP; EXTEND; TRACE-III; OPTION; TNK-PLUS; TIMELESS; RAISE (reteplase);
+MR CLEAN-LATE; DISTAL; ESCAPE-MeVO; BP-TARGET; ENCHANTED2/MT; BEST-II; OPTIMAL-BP; AcT; CHANCE;
+POINT; THALES; ELAN; OPTIMAS; TIMING; CATALYST; 2025 ACC/AHA hypertension guideline; SPARCL/TST (lipids).
 
 ## References
 
@@ -313,7 +431,7 @@ OPTIMAS; TIMING; CATALYST; 2025 ACC/AHA hypertension guideline; SPARCL/TST (lipi
 3. **Large-core thrombectomy:** trials used different imaging and time criteria; TESLA did not meet its primary efficacy threshold. The [ATLAS individual-patient meta-analysis](https://www.sciencedirect.com/science/article/pii/S0140673626008767) (Lancet 2026) supports pooled benefit (NNT 4.2 for improvement by at least one mRS point, 8.6 for independence, 14.6 for mortality). **Basilar:** [ATTENTION](https://doi.org/10.1056/NEJMoa2206317) and [BAOCHE](https://doi.org/10.1056/NEJMoa2207576) were both published in **2022**. Use the current guideline’s selection criteria above.
 4. **Extended-window tenecteplase:** TRACE-III (NEJM 2024, LVO 4.5–24 h without EVT); OPTION (JAMA
    2026, non-LVO mismatch 4.5–24 h); TNK-PLUS (JAMA 2026, pre-EVT bridging); **TIMELESS** (negative
-   when EVT immediately available). **Reteplase:** RAISE (2024) — superior to alteplase for 90-day
+   when EVT immediately available). **Reteplase:** RAISE (NEJM 2024) — superior to alteplase for 90-day
    excellent outcome.
 5. Wang Y, et al. *CHANCE*; Johnston SC, et al. *POINT* — 21-day DAPT in minor stroke/high-risk TIA;
    *THALES* — ticagrelor+aspirin.
@@ -326,5 +444,16 @@ OPTIMAS; TIMING; CATALYST; 2025 ACC/AHA hypertension guideline; SPARCL/TST (lipi
    framing, and post-lytic order set (modernized to the 2026 guideline).
 9. **JTS Clinical Practice Guideline:** [*Management of Stroke and Cerebrovascular Emergencies in the
    Deployed Setting* (03 Jul 2024)](https://jts.health.mil/assets/docs/cpgs/Stroke_Cerebrovascular_Emergencies_Deployed_Setting_03_July_2024.pdf).
+10. **Late-window & medium/distal-vessel EVT:** MR CLEAN-LATE (Lancet 2023); DISTAL and ESCAPE-MeVO
+    (both NEJM 2025).
+11. **Blood pressure after successful EVT:** BP-TARGET (Lancet Neurol 2021); ENCHANTED2/MT (Lancet
+    2022); BEST-II and OPTIMAL-BP (both JAMA 2023).
+12. **Basilar occlusion & tenecteplase noninferiority:** ATTENTION and BAOCHE (both NEJM 2022);
+    VERITAS individual-patient meta-analysis; AcT (Lancet 2022) — tenecteplase 0.25 mg/kg noninferior
+    to alteplase; TRACE-2, ATTEST-2, ORIGINAL (noninferior); NOR-TEST 2A (excess sICH at 0.4 mg/kg).
+13. **Large-core update:** LASTE (2024) — ASPECTS ≤5 with no lower limit; ATLAS individual-patient
+    meta-analysis (Lancet 2026).
 
 *Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+
+*Cliffs audit, 28 November 2026: the trial numbers in the "Major stroke trials — 2020–2025 cliffs" section were verified by running identical questions through OpenEvidence (Osler) and clinician ChatGPT and comparing the two answers — large-core, extended-window lysis, early DOAC timing, and late-window/MeVO/BP/basilar trials agree across both tools on every headline number used. **Single-source (OpenEvidence only, not cross-checked):** LASTE, VERITAS, the pooled 18-RCT extended-window meta-analysis (NNT 14), TRACE-2/ATTEST-2/ORIGINAL/NOR-TEST 2A, and DISCOUNT/ORIENTAL-MeVO — flagged ‡ in the tables. **Not used:** INTERACT4 (ChatGPT-only, with an unresolved subgroup attribution) and a ChatGPT OPTIMAS sICH figure (90-day 2.4% vs 2.3%) that OpenEvidence contradicts — OPTIMAS sICH is reported only within its 90-day composite. ARAMIS mRS 0–1 numbers were not legibly captured in either tool and are omitted. The ATLAS NNTs (4.2 / 8.6 / 5.7 / 14.6) remain flagged as published-but-unverified: ChatGPT could not confirm the mRS 0–2 or endpoint-specific NNTs from the accessible final ATLAS abstract, and the frequently quoted 19.5% vs 7.5% independence rates trace to earlier summaries, not the final ATLAS IPD analysis.*
