@@ -15,7 +15,7 @@ them by **domain** (each has its own page in the sidebar under TBI), and the pat
     - **Second-impact syndrome:** a second head impact **before the first concussion has recovered** can
       be catastrophic (diffuse cerebral edema) — **remove from activity and do not return to play/duty
       while symptomatic.**
-    - **Moderate/severe TBI** → trauma/neurosurgery, ICP management, and the
+    - **Moderate/severe TBI** → trauma/neurosurgery, [ICP management](../neurocritical-care/increased-icp.md), and the
       [ICH](../stroke/intracerebral-hemorrhage.md)/increased-ICP pathways; this page focuses on the
       **post-acute and chronic** course.
 
@@ -64,7 +64,7 @@ The work-up is completely different by **phase**. Sort the patient into one of t
        **avoid hypoxia and hypotension**, and obtain **neurosurgery** for a surgical lesion
        (EDH/SDH/contusion) or raised ICP. Do not import spontaneous-ICH BP-lowering targets into TBI.
        In deployed moderate–severe TBI, follow **JTS/TCCC TXA guidance within 3 h** (below).
-       Moderate/severe → trauma bay + ICP pathway.
+       Moderate/severe → trauma bay + [ICP pathway](../neurocritical-care/increased-icp.md).
     4. **Disposition:** admit/observe for an abnormal CT, GCS <15, persistent vomiting,
        or an unsafe home; **a normal CT with a normal exam and improving symptoms can go home** with a
        reliable observer, **written return precautions**, and **no return to play/duty the same day.**
@@ -128,7 +128,7 @@ The work-up is completely different by **phase**. Sort the patient into one of t
     extended-GOS was not significantly improved. Where invasive monitoring is unavailable
     (**austere/deployed**), the **2025 Brussels (B-ICONIC) consensus** guides **non-invasive ICP.**
 
-    **Tiered ICP control** — head of bed 30°, normocarbia (PaCO₂ 35–40), sedation/analgesia first;
+    **Tiered ICP control** (full tiered protocol on the [Increased ICP page](../neurocritical-care/increased-icp.md)) — head of bed 30°, normocarbia (PaCO₂ 35–40), sedation/analgesia first;
     then for a **surge**:
 
     - **Hyperosmolar bolus (either):** **hypertonic saline 3% 250 mL** (or **23.4% 30 mL via central
@@ -351,4 +351,4 @@ guidance (British Neurotrauma Group); 2021 NINDS Traumatic Encephalopathy Syndro
 
 - [TBICoE progressive return to activity](https://www.health.mil/Reference-Center/Publications/2024/02/23/Progressive-Return-to-Activity-Primary-Care-for-Acute-Concussion-Management).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 5 December 2026: added cross-links to the Increased ICP page (no clinical content changed). [Review scope and source limits](../evidence-review.md).*
