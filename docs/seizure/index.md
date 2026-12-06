@@ -133,6 +133,9 @@ faint; get an ECG/cardiac workup — cardiac syncope can kill), **psychogenic no
       (weigh ASM adverse effects, ~7–31%).
     - An **acute *provoked* (symptomatic) seizure** — fix the provocation; long-term ASM usually isn't
       needed.
+    - **Seizure after TBI?** Distinguish early provoked seizures from **post-traumatic epilepsy** —
+      see [Post-traumatic seizures](../tbi/seizures.md). Prophylaxis is a 7-day intervention that does
+      *not* prevent epilepsy.
 
 ## Picking an ASM (by seizure type & the patient)
 
@@ -285,4 +288,4 @@ surgical-referral consensus; ILAE SUDEP task force (Epilepsia 2026); **ILAE 2025
 
 - [Current FDA Valtoco prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211635Orig1s012corrected_lbl.pdf).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 6 December 2026: added cross-link to the post-traumatic seizures page (no clinical content changed). [Review scope and source limits](../evidence-review.md).*

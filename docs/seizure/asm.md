@@ -122,10 +122,6 @@ and monitoring**: equal total milligrams is useful for some conversions, not a u
     - **Hepatotoxicity / hyperammonemic encephalopathy / pancreatitis:** valproate.
       **Contraindicated with POLG-related mitochondrial disease, urea-cycle disorders, and significant
       hepatic disease.** New confusion on valproate → consider ammonia even with normal LFTs.
-      **Contraindicated with POLG-related mitochondrial disease, urea-cycle disorders, and significant
-      hepatic disease.** New confusion on valproate → consider ammonia even with normal LFTs.
-      **Contraindicated with POLG-related mitochondrial disease, urea-cycle disorders, and significant
-      hepatic disease.** New confusion on valproate → consider ammonia even with normal LFTs.
     - **Aplastic anemia / agranulocytosis:** carbamazepine (and felbamate).
     - **Hyponatremia:** carbamazepine, oxcarbazepine, eslicarbazepine.
     - **Irreversible visual-field loss:** vigabatrin (mandatory eye monitoring).
@@ -218,4 +214,4 @@ Neurology 2024)**; cenobamate comparative-effectiveness (JAMA Neurol 2026); UK C
 5. Source scutbook: *Seizure* (M. Holtkamp) — per-drug MOA/metabolism/adverse/spectrum formulary.
 - [Official TRICARE sources, retrieved forms and access limits](../military/tricare.md).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 6 December 2026: removed a duplicated valproate sentence (no clinical content changed). [Review scope and source limits](../evidence-review.md).*
