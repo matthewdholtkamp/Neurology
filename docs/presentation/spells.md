@@ -24,7 +24,7 @@
 | Recurrent events with features suggestive of functional seizures | Obtain specialist confirmation. Review the full semiology, ideally with video-EEG of each typical event type where feasible. Functional seizures and epilepsy can coexist. |
 
 !!! orderset "Step 2 — Order for the leading risk"
-    - With unexplained or high-risk transient loss of consciousness, prioritize cardiac evaluation and select ambulatory ECG monitoring according to event frequency and suspicion. Routine EEG has little value when the presentation clearly fits uncomplicated syncope.
+    - With unexplained or high-risk transient loss of consciousness, prioritize cardiac evaluation and select ambulatory ECG monitoring according to event frequency and suspicion. Do not offer a tilt test before ambulatory ECG; consider tilt testing only when reflex syncope is suspected but unconfirmed, or to assess for a severe cardioinhibitory response in recurrent vasovagal syncope. Routine EEG has little value when the presentation clearly fits uncomplicated syncope.
     - With suspected epilepsy, arrange timely specialist evaluation. A normal interictal EEG cannot rule out epilepsy. For persistent altered awareness, use the [altered mental status and EEG pathway](../neurocritical-care/ams-workup.md).
     - For other possible FND presentations, look for positive findings specific to the symptom. In functional leg weakness, Hoover’s sign is weak voluntary hip extension that improves during resisted flexion of the opposite hip. Interpret in context, including pain and comprehension. New objective findings still deserve evaluation. A history of trauma, psychiatric symptoms or normal imaging alone cannot establish FND.
 
@@ -52,4 +52,4 @@ NICE emphasizes the witness history and ECG in blackouts. The AAN functional sei
 - [Hoover sign in suspected stroke, prospective cohort](https://pubmed.ncbi.nlm.nih.gov/22118379/).
 - [American Epilepsy Society convulsive status epilepticus guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/).
 
-*Evidence/policy audit: 22 November 2026. Blackout triage, functional seizure diagnosis and treatment boundaries checked against the linked guidelines.*
+*Evidence/policy audit: 22 November 2026. Blackout triage, functional seizure diagnosis and treatment boundaries checked against the linked guidelines. 8 December 2026: tilt-test wording in Step 2 verified against NICE CG109 (1.3.2.5–1.3.2.9) — tilt only after ambulatory ECG, or to assess a cardioinhibitory response in recurrent vasovagal syncope; cross-linked from the seizure hub mimics section.*

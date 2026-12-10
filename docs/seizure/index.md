@@ -106,7 +106,9 @@ picking an antiseizure medication (ASM).
 
 Before you commit to lifelong ASMs, exclude the imitators — **syncope** (convulsive syncope after a
 faint; get an ECG/cardiac workup — cardiac syncope can kill), **psychogenic non-epileptic seizures
-(PNES)**, TIA, transient global amnesia, migraine, and sleep disorders.
+(PNES)**, TIA, transient global amnesia, migraine, and sleep disorders. For the full
+seizure-vs-syncope-vs-functional differentiation table and workup, see
+[Spells, syncope, and functional neurologic disorder](../presentation/spells.md).
 
 - **PNES tells (not diagnostic alone; confirm with video-EEG):** **side-to-side head shaking**, eye
   **closure** (epileptic seizures usually have eyes open), pelvic thrusting, **asynchronous** flailing,
@@ -288,4 +290,4 @@ surgical-referral consensus; ILAE SUDEP task force (Epilepsia 2026); **ILAE 2025
 
 - [Current FDA Valtoco prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211635Orig1s012corrected_lbl.pdf).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 6 December 2026: added cross-link to the post-traumatic seizures page (no clinical content changed). [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 6 December 2026: added cross-link to the post-traumatic seizures page (no clinical content changed). 7 December 2026: added cross-link to the spells page from the mimics section. [Review scope and source limits](../evidence-review.md).*
