@@ -14,25 +14,134 @@ brief** and a standardized **military-medicine layer**.
 [:material-clipboard-text-outline: TRICARE prior authorization](military/tricare.md){ .md-button }
 [:material-shield-star-outline: Deployment by disease and medication](military/deployment-medications.md){ .md-button }
 
-## On-call quick links
+## Quick Reference — tap a symptom
 
-- [Sudden focal deficit → acute stroke](stroke/index.md) · [Ongoing seizure → status epilepticus](seizure/index.md#status-epilepticus-the-timed-escalation-ladder-the-code)
-- [Won’t wake up → coma workup](neurocritical-care/coma-workup.md) · [New confusion → altered mental status](neurocritical-care/ams-workup.md)
-- [Thunderclap headache → headache triage](headache/index.md) · [Suspected CNS infection → neuroinfections](neuroinfections/index.md)
-- [Rapidly progressive weakness → GBS and mimics](presentation/acute-weakness.md) · [Back pain with new deficits → acute myelopathy](acute-myelopathy.md)
-- [After cardiac arrest → post-ROSC care](neurocritical-care/post-cardiac-arrest.md) · [Cancer with a new deficit → neuro-oncology emergencies](neuro-oncology.md)
-- [Limited local resources → deployed neurology and evacuation](military/deployed-neurology.md)
+Start from what the patient is showing, not the diagnosis. Each card goes straight to the
+page that works it up.
 
-## What are you seeing?
+<div class="grid cards" markdown>
 
-- [New deficit → focused exam and localization](presentation/neuro-exam.md)
-- [Dizziness or vertigo → sort by timing and triggers](presentation/dizziness.md)
-- [Vision loss, double vision, or a weak face → urgent eye and cranial nerve triage](presentation/neuro-ophthalmology.md)
-- [Acute weakness → localize and assess respiratory risk](presentation/acute-weakness.md)
-- [Burning feet, numb hands, or foot drop → neuropathy and entrapment](presentation/peripheral-neuropathy.md)
-- [Blackout, shaking, or a recurrent spell → syncope, epilepsy, and functional symptoms](presentation/spells.md)
-- [Headache, seizure, or weakness in pregnancy or postpartum](presentation/pregnancy-postpartum.md)
-- [Child with seizure, headache, or new ataxia](presentation/pediatric-neurology.md)
+-   :material-heart-pulse:{ .lg .middle } **[Sudden focal deficit](stroke/index.md)**
+
+    ---
+
+    Acute stroke — thrombolysis / thrombectomy window first.
+
+-   :material-flash:{ .lg .middle } **[Ongoing seizure](seizure/index.md#status-epilepticus-the-timed-escalation-ladder-the-code)**
+
+    ---
+
+    Status epilepticus — the timed escalation ladder.
+
+-   :material-bed-outline:{ .lg .middle } **[Won’t wake up](neurocritical-care/coma-workup.md)**
+
+    ---
+
+    Coma workup — localize, then find the cause.
+
+-   :material-brain:{ .lg .middle } **[New confusion](neurocritical-care/ams-workup.md)**
+
+    ---
+
+    Altered mental status — first-hour approach and delirium.
+
+-   :material-head-flash:{ .lg .middle } **[Thunderclap or worst-ever headache](headache/index.md)**
+
+    ---
+
+    Headache triage — red flags and SNNOOP10 first.
+
+-   :material-virus-outline:{ .lg .middle } **[Fever, neck stiffness, suspected CNS infection](neuroinfections/index.md)**
+
+    ---
+
+    Neuroinfections — treat first, prove later.
+
+-   :material-arm-flex-outline:{ .lg .middle } **[Rapidly progressive weakness](presentation/acute-weakness.md)**
+
+    ---
+
+    Acute weakness — GBS and mimics; assess respiratory risk.
+
+-   :material-vector-polyline:{ .lg .middle } **[Back pain with new deficits](acute-myelopathy.md)**
+
+    ---
+
+    Acute myelopathy — cord compression until proven otherwise.
+
+-   :material-heart-pulse:{ .lg .middle } **[After cardiac arrest](neurocritical-care/post-cardiac-arrest.md)**
+
+    ---
+
+    Post-ROSC care and neuroprognostication.
+
+-   :material-brain:{ .lg .middle } **[Cancer with a new deficit](neuro-oncology.md)**
+
+    ---
+
+    Neuro-oncology emergencies.
+
+-   :material-head-cog-outline:{ .lg .middle } **[Head injury / concussion](tbi/index.md)**
+
+    ---
+
+    TBI work-up, return to activity, and return to duty.
+
+-   :material-blur:{ .lg .middle } **[Dizziness or vertigo](presentation/dizziness.md)**
+
+    ---
+
+    Sort by timing and triggers, not by the word “dizzy.”
+
+-   :material-blur:{ .lg .middle } **[Vision loss, double vision, or weak face](presentation/neuro-ophthalmology.md)**
+
+    ---
+
+    Urgent eye and cranial nerve triage.
+
+-   :material-lightning-bolt-outline:{ .lg .middle } **[Blackout, shaking, or a recurrent spell](presentation/spells.md)**
+
+    ---
+
+    Syncope vs seizure vs functional events.
+
+-   :material-human-cane:{ .lg .middle } **[Burning feet, numb hands, or foot drop](presentation/peripheral-neuropathy.md)**
+
+    ---
+
+    Neuropathy and entrapment — localize the pattern.
+
+-   :material-brain:{ .lg .middle } **[Memory or thinking change](dementia/index.md)**
+
+    ---
+
+    Approach to cognitive impairment.
+
+-   :material-stethoscope:{ .lg .middle } **[New deficit — where is the lesion?](presentation/neuro-exam.md)**
+
+    ---
+
+    Focused neuro exam and localization.
+
+-   :material-stethoscope:{ .lg .middle } **[Pregnancy or postpartum](presentation/pregnancy-postpartum.md)**
+
+    ---
+
+    Headache, seizure, or weakness in pregnancy / postpartum.
+
+-   :material-stethoscope:{ .lg .middle } **[Child with seizure, headache, or ataxia](presentation/pediatric-neurology.md)**
+
+    ---
+
+    Pediatric neurology essentials.
+
+-   :material-shield-star-outline:{ .lg .middle } **[Limited local resources](military/deployed-neurology.md)**
+
+    ---
+
+    Deployed neurology and evacuation.
+
+</div>
 
 !!! tip inline end "Fastest way in"
     Press <kbd>/</kbd> anywhere and type a symptom, drug, or trial name.
