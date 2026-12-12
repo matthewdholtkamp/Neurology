@@ -308,7 +308,7 @@ recognition that damage accrued early is not recoverable.
 !!! note "BTK inhibitors — trial and regulatory context, separate from prescribing"
     The agents and phenotypes differ. Confirm the current indication and jurisdiction before considering treatment.
 
-    - **Fenebrutinib    - **Fenebrutinib** — the following are sponsor-reported phase 3 findings.
+    - **Fenebrutinib** — the following are sponsor-reported phase 3 findings.
         - **FENtrepid (PPMS)** — met its primary endpoint of **non-inferiority to ocrelizumab** for
           12-week composite confirmed disability progression, with a **12% risk reduction**
           (HR 0.88; 95% CI 0.75–1.03). Presented ACTRIMS, February 2026. Genentech/Roche describe
@@ -388,8 +388,7 @@ under-report.
 | **Trigeminal neuralgia** | Common in MS and often bilateral — see [trigeminal neuralgia](../headache/trigeminal-neuralgia.md). Carbamazepine/oxcarbazepine first |
 | **Depression** | Prevalent and under-treated; **suicide risk is elevated in MS.** SSRI/SNRI plus psychotherapy. Screen at every visit |
 | **Cognitive impairment** | Processing speed most affected. Formal neuropsych testing when duty or employment is in question |
-| **Gait / walking speed** | **Dalfampridine 10 mg BID** (extended release) — improves walking in a responder subset. **Contraindicated with seizure history or CrCl ≤50 mL/min; even CrCl 51–80 requires
-  a careful seizure-risk/benefit assessment. Check renal function before treatment and periodically** |
+| **Gait / walking speed** | **Dalfampridine 10 mg BID** (extended release) — improves walking in a responder subset. **Contraindicated with seizure history or CrCl ≤50 mL/min; even CrCl 51–80 requires a careful seizure-risk/benefit assessment. Check renal function before treatment and periodically** |
 | **Heat intolerance (Uhthoff)** | Cooling strategies, activity timing, hydration. **Operationally decisive** — see the military box |
 
 ---

@@ -164,7 +164,7 @@ SMA — survivors of the treatment era — are now a growing adult-neurology pop
 | **Risdiplam (Evrysdi)** — SMN2 splicing modifier | Pediatric and adult patients | Daily PO: **<2 months 0.15 mg/kg**; **2 months–<2 years 0.2 mg/kg**; ≥2 years and <20 kg **0.25 mg/kg**; ≥2 years and ≥20 kg **5 mg** | **With or without food**, same time daily; formulation/feeding-tube instructions per current label |
 | **Onasemnogene abeparvovec (Zolgensma)** — one-time AAV9 gene therapy | **<2 years**, biallelic SMN1 mutations | **1.1×10¹⁴ vg/kg IV once** | **Boxed warning: acute serious liver injury and liver failure.** Screen AAV9 antibodies first; **prednisolone 1 mg/kg/day** starting the day before, ≥30 days then taper; monitor LFTs, platelets, troponin-I (hepatotoxicity, TMA, cardiac signals) |
 
-**Nusinersen also has a 2026 high-dose option:** **50 mg intrathecal, repeated 14 days later,
+**Nusinersen also has a 2026 high-dose option:** **50 mg intrathecal, repeated 14 days later**,
 then **28 mg beginning 4 months after the SECOND loading dose, repeated every 4 months**, with label-specific transition rules for patients on the 12-mg
 regimen. These regimens are not interchangeable by vial substitution.
 [Current FDA label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209531s016lbl.pdf).
