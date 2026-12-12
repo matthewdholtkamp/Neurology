@@ -1,0 +1,384 @@
+{
+  "calls": [
+    {
+      "label": "Sudden focal deficit",
+      "href": "stroke/#acute-stroke-checklist-what-i-want-done-in-order",
+      "aliases": [
+        "stroke",
+        "acute stroke",
+        "code stroke",
+        "aphasia",
+        "facial droop",
+        "stroke alert",
+        "focal deficit",
+        "ais"
+      ],
+      "note": "Stroke checklist",
+      "icon": "pulse",
+      "hint": "Stroke"
+    },
+    {
+      "label": "Ongoing seizure",
+      "href": "seizure/#status-epilepticus-the-timed-escalation-ladder-the-code",
+      "aliases": [
+        "seizure",
+        "seizing",
+        "status",
+        "status epilepticus",
+        "convulsing",
+        "convulsions",
+        "se",
+        "sz"
+      ],
+      "note": "Status epilepticus · first 20 minutes",
+      "icon": "flash",
+      "hint": "Status"
+    },
+    {
+      "label": "Won’t wake up",
+      "href": "neurocritical-care/coma-workup/#rapid-approach",
+      "aliases": [
+        "coma",
+        "unresponsive",
+        "wont wake up",
+        "not waking up",
+        "unconscious"
+      ],
+      "note": "Coma · rapid approach",
+      "icon": "bed",
+      "hint": "Coma"
+    },
+    {
+      "label": "New confusion",
+      "href": "neurocritical-care/ams-workup/#rapid-approach",
+      "aliases": [
+        "confused",
+        "confusion",
+        "delirium",
+        "altered mental status",
+        "ams"
+      ],
+      "note": "Altered mental status · rapid approach",
+      "icon": "mind",
+      "hint": "AMS"
+    },
+    {
+      "label": "Thunderclap headache",
+      "href": "headache/#thunderclap",
+      "aliases": [
+        "thunderclap",
+        "worst headache",
+        "worst headache of life",
+        "sudden headache"
+      ],
+      "note": "Emergency headache pathway",
+      "icon": "star",
+      "hint": ""
+    },
+    {
+      "label": "Fever or stiff neck",
+      "href": "neuroinfections/#rapid-approach",
+      "aliases": [
+        "meningitis",
+        "neck stiffness",
+        "stiff neck",
+        "fever",
+        "cns infection"
+      ],
+      "note": "Neuroinfections · rapid approach",
+      "icon": "temp",
+      "hint": ""
+    },
+    {
+      "label": "Rapidly worsening weakness",
+      "href": "presentation/acute-weakness/#what-to-do-in-order",
+      "aliases": [
+        "gbs",
+        "guillain barre",
+        "acute weakness",
+        "weakness"
+      ],
+      "note": "Acute weakness · first steps",
+      "icon": "arm",
+      "hint": ""
+    },
+    {
+      "label": "Back pain with new deficits",
+      "href": "acute-myelopathy/#rapid-approach",
+      "aliases": [
+        "cord compression",
+        "myelopathy",
+        "cauda equina",
+        "back pain"
+      ],
+      "note": "Acute myelopathy · rapid approach",
+      "icon": "spine",
+      "hint": ""
+    }
+  ],
+  "symptoms": [
+    {
+      "label": "After cardiac arrest",
+      "href": "neurocritical-care/post-cardiac-arrest/"
+    },
+    {
+      "label": "Cancer with a new deficit",
+      "href": "neuro-oncology/"
+    },
+    {
+      "label": "Head injury / concussion",
+      "href": "tbi/"
+    },
+    {
+      "label": "Dizziness or vertigo",
+      "href": "presentation/dizziness/#the-bedside-flow"
+    },
+    {
+      "label": "Vision loss, double vision, or weak face",
+      "href": "presentation/neuro-ophthalmology/"
+    },
+    {
+      "label": "Blackout, shaking, or a recurrent spell",
+      "href": "presentation/spells/"
+    },
+    {
+      "label": "Burning feet, numb hands, or foot drop",
+      "href": "presentation/peripheral-neuropathy/"
+    },
+    {
+      "label": "Memory or thinking change",
+      "href": "dementia/"
+    },
+    {
+      "label": "New deficit — where is the lesion?",
+      "href": "presentation/neuro-exam/"
+    },
+    {
+      "label": "Pregnancy or postpartum",
+      "href": "presentation/pregnancy-postpartum/"
+    },
+    {
+      "label": "Child with seizure, headache, or ataxia",
+      "href": "presentation/pediatric-neurology/"
+    },
+    {
+      "label": "Limited local resources",
+      "href": "military/deployed-neurology/"
+    }
+  ],
+  "tools": [
+    {
+      "label": "NIHSS",
+      "href": "stroke/#compact-nihss-rapid-field-version",
+      "aliases": [
+        "stroke scale",
+        "nih stroke scale",
+        "nihss",
+        "nih"
+      ],
+      "note": "Stroke · compact scale",
+      "key": "nihss"
+    },
+    {
+      "label": "Tenecteplase & alteplase",
+      "href": "stroke/#reperfusion-step-1-iv-thrombolysis",
+      "aliases": [
+        "tnk",
+        "tnkase",
+        "tpa",
+        "alteplase",
+        "tenecteplase",
+        "ivt",
+        "thrombolysis"
+      ],
+      "note": "Stroke · IV thrombolysis",
+      "key": "thrombolysis"
+    },
+    {
+      "label": "GCS & FOUR",
+      "href": "neurocritical-care/coma-workup/#score-it-gcs-and-four",
+      "aliases": [
+        "gcs",
+        "glasgow",
+        "four",
+        "glasgow coma scale"
+      ],
+      "note": "Coma · scoring",
+      "key": "gcs"
+    },
+    {
+      "label": "Status epilepticus",
+      "href": "seizure/#status-first-line",
+      "aliases": [
+        "lorazepam",
+        "ativan",
+        "midazolam",
+        "versed",
+        "benzodiazepine"
+      ],
+      "note": "First-line treatment",
+      "key": "status"
+    },
+    {
+      "label": "Levetiracetam · status",
+      "href": "seizure/#status-second-line",
+      "aliases": [
+        "keppra",
+        "levetiracetam",
+        "second line",
+        "keppra load"
+      ],
+      "note": "Status epilepticus · step 2",
+      "key": "keppra-load"
+    },
+    {
+      "label": "Levetiracetam · maintenance",
+      "href": "seizure/asm/#the-working-formulary",
+      "aliases": [
+        "keppra",
+        "levetiracetam",
+        "asm",
+        "keppra maintenance"
+      ],
+      "note": "Antiseizure medication table",
+      "key": "keppra-maintenance"
+    },
+    {
+      "label": "Blood pressure in stroke",
+      "href": "stroke/#blood-pressure-the-rules-change-by-pathway",
+      "aliases": [
+        "bp",
+        "stroke bp",
+        "blood pressure",
+        "hypertension"
+      ],
+      "note": "Stroke · by pathway",
+      "key": "stroke-bp"
+    },
+    {
+      "label": "Migraine prevention",
+      "href": "headache/migraine/#preventive-treatment-the-ladder",
+      "aliases": [
+        "migraine prevention",
+        "preventive",
+        "prophylaxis"
+      ],
+      "note": "Migraine · preventive treatment",
+      "key": "migraine-prevention"
+    },
+    {
+      "label": "Migraine · acute treatment",
+      "href": "headache/migraine/#acute-abortive-treatment-the-ladder",
+      "aliases": [
+        "triptan",
+        "migraine acute"
+      ],
+      "note": "Migraine · acute treatment",
+      "key": "migraine-acute"
+    },
+    {
+      "label": "Dizziness or vertigo",
+      "href": "presentation/dizziness/#the-bedside-flow",
+      "aliases": [
+        "dizzy",
+        "dizziness",
+        "vertigo",
+        "hints",
+        "bppv"
+      ],
+      "note": "Dizziness · bedside flow",
+      "key": "dizziness"
+    },
+    {
+      "label": "TRICARE · headache forms",
+      "href": "military/tricare/#headache-current-forms-actually-retrieved",
+      "aliases": [
+        "tricare migraine",
+        "migraine pa",
+        "migraine prior authorization",
+        "headache forms"
+      ],
+      "note": "Coverage · headache",
+      "key": "headache-forms"
+    },
+    {
+      "label": "TRICARE coverage",
+      "href": "military/tricare/#start-here",
+      "aliases": [
+        "tricare",
+        "insurance"
+      ],
+      "note": "Coverage · start here",
+      "key": "tricare"
+    },
+    {
+      "label": "TRICARE · authorization packet",
+      "href": "military/tricare/#build-a-usable-authorization-packet",
+      "aliases": [
+        "prior authorization",
+        "prior auth",
+        "pa"
+      ],
+      "note": "Coverage · documentation",
+      "key": "authorization"
+    },
+    {
+      "label": "First seizure",
+      "href": "seizure/#first-seizure-work-up-whether-to-treat",
+      "aliases": [
+        "first seizure",
+        "first time seizure"
+      ],
+      "note": "Workup and treatment decision",
+      "key": "first-seizure"
+    },
+    {
+      "label": "EEG in coma",
+      "href": "neurocritical-care/coma-workup/#eeg-for-nonconvulsive-status-epilepticus",
+      "aliases": [
+        "eeg",
+        "ceeg",
+        "ncse"
+      ],
+      "note": "Coma · EEG",
+      "key": "eeg"
+    },
+    {
+      "label": "Status migrainosus",
+      "href": "headache/migraine/#order-set-status-migrainosus-er",
+      "aliases": [
+        "status migrainosus",
+        "migraine er"
+      ],
+      "note": "Migraine · ER order set",
+      "key": "migraine-er"
+    }
+  ],
+  "military": [
+    {
+      "label": "TRICARE & prior authorization",
+      "href": "military/tricare/#start-here",
+      "icon": "shield"
+    },
+    {
+      "label": "Deployment medications",
+      "href": "military/deployment-medications/",
+      "icon": "pill"
+    },
+    {
+      "label": "Profiles & retention",
+      "href": "military/deployability/",
+      "icon": "book"
+    },
+    {
+      "label": "Special duty & Reserve",
+      "href": "military/special-duty-reserve/",
+      "icon": "list"
+    },
+    {
+      "label": "Deployed neurology",
+      "href": "military/deployed-neurology/",
+      "icon": "shield"
+    }
+  ]
+}

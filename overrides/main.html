@@ -1,0 +1,112 @@
+{%- macro icon(name) -%}
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ icons[name] }}"/></svg>
+{%- endmacro -%}
+{%- macro row(item, subtitle=false) -%}
+<a class="row" href="{{ item.href | url | e }}">
+  {% if item.icon %}<span class="spoke">{{ icon(item.icon) }}</span>{% endif %}
+  <span>{{ item.label | e }}{% if subtitle and item.note %}<small>{{ item.note | e }}</small>{% endif %}</span>
+  {% if item.hint %}<span class="tag">{{ item.hint }}</span>{% endif %}
+  {{ icon("arr") }}
+</a>
+{%- endmacro -%}
+{%- macro finder() -%}
+<div class="sbox" role="search">
+  {{ icon("search") }}
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search">{{ icon("close") }}</button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="{{ base_url }}/#all-topics">Browse topics {{ icon('arr') }}</a></div>
+<div class="list" id="hits"></div></div>
+{%- endmacro -%}
+{%- macro toc(s) -%}<a href="#{{ s.id | e }}" class="toc">{{ s.label | e }}</a>{%- endmacro -%}
+{%- macro dialog_head(label) -%}<div class="head"><h2>{{ label }}</h2><button class="icon close" aria-label="Close">{{ icon("close") }}</button></div>{%- endmacro -%}
+{% set home=page.is_homepage %}
+<!doctype html>
+<html lang="en" data-root="{{ base_url | e }}/">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ (page.meta.description or config.site_description) | e }}">
+  <title>{% if not home %}{{ page.title | e }} · {% endif %}{{ config.site_name | e }}</title>
+  <link rel="canonical" href="{{ page.canonical_url | e }}">
+  <link rel="icon" href="{{ 'assets/images/favicon.png' | url }}">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="{{ 'stylesheets/scutbook.css' | url }}">
+  <script defer src="{{ 'javascripts/scutbook.js' | url }}"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="{{ base_url }}/" class="brand" aria-label="Neuro Scutbook home">{% include 'brand.html' %}Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="{{ base_url }}/" {% if home %}class="selected"{% endif %}>On call</a>
+      <a href="{{ base_url }}/#all-topics">All topics</a>
+      <a href="{{ base_url }}/#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon">{{ icon('moon') }}</span><span class="sun">{{ icon('sun') }}</span></button>
+  </header>
+</div>
+{% if not home %}
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="{{ base_url }}/" class="icon" aria-label="On call home">{{ icon('back') }}</a>
+      <div class="bar-title"><b>{{ guide.title | e }}</b>{% if guide.reviewed %}<small>{{ guide.reviewed | e }}</small>{% endif %}</div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog">{{ icon("search") }}</button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      {% if guide.start %}
+      <a href="#{{ guide.start }}">{{ 'Formulary' if page.url=='seizure/asm/' else 'First steps' }}</a>
+      {% else %}<a href="#main">Overview</a>{% endif %}
+      {% if guide.alert %}<a class="red" href="#{{ guide.alert }}">Red flags</a>{% endif %}
+      {% if page.url=='military/tricare/' %}<a href="#build-a-usable-authorization-packet">Packet</a>
+      {% else %}<button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>{% endif %}
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide">{{ dialog_head('Search') }}{{ finder() }}</dialog>
+<dialog id="sections" aria-label="Sections">
+  {{ dialog_head('Sections') }}
+  {% for s in guide.sections if s.priority %}{{ toc(s) }}{% endfor %}
+  <a class="toc" href="#main">Overview</a>
+  {% for s in guide.sections if not s.priority %}{{ toc(s) }}{% endfor %}
+  <a class="row" href="{{ base_url }}/#military">Military medicine {{ icon("arr") }}</a>
+  <a class="row" href="{{ base_url }}/#all-topics">All topics {{ icon("arr") }}</a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  {{ dialog_head('Doses & scales') }}
+  {% for item in guide.shortcuts %}{{ row(item,true) }}{% endfor %}
+  {% for s in guide.dose_sections %}{{ toc(s) }}{% endfor %}
+  <a class="row" href="{{ base_url }}/#tools">All doses &amp; scales {{ icon("arr") }}</a>
+</dialog>
+{% endif %}
+<main class="max" id="main">
+{% if home %}
+  {{ finder() }}
+  <div id="view">
+  {% include "landing.html" %}
+  <details id="about">
+    <summary>Full guide, review dates &amp; disclaimer</summary>
+    <article class="md-content__inner md-typeset legacy">{{ guide.content | safe }}</article>
+  </details>
+  </div>
+{% else %}
+  <div class="reader">
+    <article class="md-content__inner md-typeset">{{ guide.content | safe }}</article>
+    <aside aria-label="On this page">
+      <b>On this page</b><a href="#main" class="toc">Overview</a>
+      {% for s in guide.sections %}{{ toc(s) }}{% endfor %}
+    </aside>
+  </div>
+{% endif %}
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="{{ 'evidence-review/' | url }}">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

@@ -21,16 +21,26 @@ mkdocs serve        # live preview at http://127.0.0.1:8000
 
 See [docs/contributing.md](docs/contributing.md) and copy [includes/topic-template.md](includes/topic-template.md).
 
+## Navigation and layout
+
+Keep clinical copy and dose limits in the topic Markdown. A shortcut should link to
+the section that contains its conditions, warnings and complete instructions.
+The desktop and phone layouts share the same documents and URLs.
+
+- `tools/navigation.json` supplies home routes, drug aliases and common lookups.
+- `tools/scutbook.py` builds section menus, adds mobile column labels and rejects
+  stale shortcut destinations. Use the heading ID after `#` in each link.
+- `overrides/` supplies the page templates. CSS and search behavior live in
+  `docs/stylesheets/scutbook.css` and `docs/javascripts/scutbook.js`.
+- Search runs in the browser when opened. The curated index is paired with
+  MkDocs full-text results. Serve over HTTP to load both JSON files.
+
 ## Deploy
 
-Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the site, publishes it to
-the `gh-pages` branch, **and** copies the built HTML into the root of `main` (GitHub Pages serves
-`main` / root). Edit only the Markdown in `docs/` — never the generated HTML at the repo root;
-it is overwritten on every deploy. Run `git pull` before pushing, since the deploy adds a commit. Before the first deploy:
-
-1. Set `site_url` and `repo_url` in `mkdocs.yml` to your real GitHub username/repo.
-2. Create the GitHub repo (start **private**), push this folder to `main`.
-3. In repo **Settings → Pages**, set the source to the **`gh-pages`** branch.
+Run `mkdocs build --strict` before publishing. After explicit authorization, a push
+to `main` triggers `.github/workflows/deploy.yml`. It rebuilds the generated HTML in
+the repository root and updates `gh-pages`. GitHub Pages serves `main` at the root.
+Keep edits in source files and pull the automated publishing commit before the next release.
 
 ## Project layout
 
@@ -41,7 +51,7 @@ docs/                 # published content (Markdown)
   headache/           # pilot topic
   military/           # deployability / MEB-IDES primer
   contributing.md
-  stylesheets/        # custom callout styling
+  stylesheets/        # responsive layout and callouts
 includes/             # abbreviations (auto-appended) + copy-paste topic template
 .github/workflows/    # auto-deploy
 ROADMAP.md            # build plan + 2016→2026 currency triage

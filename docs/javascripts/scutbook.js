@@ -1,0 +1,222 @@
+// The document, links, order sets and matrices are usable without fetching search data.
+(() => {
+  "use strict";
+  const byId = id => document.getElementById(id);
+  const html = document.documentElement;
+  const base = new URL(html.dataset.root, location.href);
+  const field = byId("q");
+  const searchbox = byId("searchbox");
+  const sticky = byId("sticky");
+  const home = byId("view");
+  const clear = byId("reset");
+  const results = byId("results");
+  const hits = byId("hits");
+  const matches = byId("matches");
+  const night = byId("night");
+  const mode = () => html.dataset.mode === "dark";
+
+  night.setAttribute("aria-pressed", mode());
+  night.addEventListener("click", () => {
+    html.dataset.mode = mode() ? "light" : "dark";
+    night.setAttribute("aria-pressed", mode());
+    try { localStorage.setItem("scutbook.mode", html.dataset.mode); } catch {}
+  });
+
+  function showPanel(dialog) {
+    dialog.showModal();
+    dialog.scrollTop = 0;
+  }
+  for (const trigger of document.querySelectorAll("[data-panel]")) {
+    trigger.addEventListener("click", () => showPanel(byId(trigger.dataset.panel)));
+  }
+  for (const dialog of document.querySelectorAll("dialog")) {
+    dialog.addEventListener("click", event => {
+      if (event.target.closest("a, .close")) dialog.close();
+      if (event.target === dialog) {
+        const rect = dialog.getBoundingClientRect();
+        if (event.clientX < rect.left || event.clientX > rect.right ||
+            event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+      }
+    });
+  }
+
+  // Preserve the browser's history and keyboard focus. Always reveal old home anchors.
+  function reveal() {
+    let id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    const target = byId(id);
+    if (home && target) {
+      resetSearch();
+      const about = target.closest("details");
+      if (about) about.open = true;
+      if (target.matches(".browse,#home")) window.scrollTo(0, 0);
+      else if (about) target.scrollIntoView();
+    }
+    for (const link of document.querySelectorAll(".pin a,aside a")) {
+      if (link.hash === location.hash) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    }
+  }
+  if (sticky) {
+    function sizeBar() { html.style.setProperty("--bar-height", sticky.offsetHeight + "px"); }
+    sizeBar();
+    new ResizeObserver(sizeBar).observe(sticky);
+  }
+  window.addEventListener("hashchange", reveal);
+
+  const normalize = s => s.normalize("NFD").toLowerCase()
+    .replace(/[\u0300-\u036f’']/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  const plain = s => s.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#39;/g, "'")
+    .replace(/&quot;/g, '"').replace(/\s+/g, " ").trim();
+  const shortcuts = [], full = [];
+  let started = false, pending = 0, failed = 0, timer;
+
+  // Search locally. Normal use of the homepage needs neither index.
+  async function load(file, collect) {
+    pending++;
+    try {
+      const res = await fetch(new URL("search/" + file, base));
+      if (!res.ok) throw new Error("Index unavailable");
+      collect(await res.json());
+    } catch { failed++; }
+    finally {
+      pending--;
+      if (field.value) runSearch();
+    }
+  }
+  function start() {
+    if (started) return;
+    started = true;
+    load("shortcuts.json", rows => {
+      for (const row of rows) {
+        row.terms = [row.label, ...(row.aliases || [])].map(normalize);
+        shortcuts.push(row);
+      }
+    });
+    load("search_index.json", data => {
+      const labels = new Map();
+      for (const doc of data.docs) {
+        const path = doc.location.split("#")[0];
+        if (!path) continue;
+        const label = plain(doc.title);
+        if (doc.location === path) labels.set(path, label);
+        full.push({label, note: labels.get(path), href: doc.location,
+          body: normalize(label + " " + plain(doc.text))});
+      }
+    });
+  }
+  function addResult(row) {
+    const url = new URL(row.href, base);
+    if (url.origin !== base.origin || !url.pathname.startsWith(base.pathname)) return;
+    const link = document.createElement("a");
+    link.className = "row";
+    link.href = url.href;
+    const label = document.createElement("span");
+    label.textContent = row.label;
+    if (row.note && row.note !== row.label) {
+      const note = document.createElement("small");
+      note.textContent = row.note;
+      label.append(note);
+    }
+    link.append(label);
+    hits.append(link);
+  }
+  function runSearch() {
+    clearTimeout(timer);
+    const term = normalize(field.value);
+    const words = term.split(" ");
+    if (home) home.hidden = !!term;
+    results.hidden = !term;
+    clear.hidden = !term;
+    document.querySelector(".sbox kbd").hidden = !!term;
+    hits.replaceChildren();
+    if (!term) return;
+    start();
+    const scores = [];
+    for (const row of shortcuts) {
+      let score = 0;
+      for (const phrase of row.terms) {
+        const rank = phrase === term ? 100 : phrase.startsWith(term) ? 75 :
+          phrase.includes(term) ? 50 : words.every(w => phrase.includes(w)) ? 25 : 0;
+        score = Math.max(rank, score);
+      }
+      if (score) scores.push({row, score:score + (row.aliases ? 8 : row.topic ? 3 : 0)});
+    }
+    scores.sort((a,b) => b.score - a.score);
+    const seen = new Set();
+    function add(row) {
+      if (seen.has(row.href) || seen.size >= 40) return;
+      seen.add(row.href);
+      addResult(row);
+    }
+    for (const match of scores) add(match.row);
+    if (term.length >= 3 && seen.size < 40) {
+      for (const row of full) {
+        if (words.every(w => row.body.includes(w))) add(row);
+        if (seen.size >= 40) break;
+      }
+    }
+    matches.textContent = seen.size ? "Matches" : pending ? "Searching…" :
+      failed ? "Search unavailable" : "No matches";
+    if (failed || (!seen.size && !pending)) {
+      const message = document.createElement("p");
+      message.className = "none";
+      message.textContent = failed ? "Some results are unavailable. Browse topics or reload to retry." :
+        "Try another name or browse all topics.";
+      hits.append(message);
+    }
+  }
+
+  function resetSearch() { field.value = ""; runSearch(); }
+  function focusSearch() {
+    if (searchbox && !searchbox.open) showPanel(searchbox);
+    else if (home) window.scrollTo(0, 0);
+    field.focus();
+    field.select();
+  }
+  byId("find")?.addEventListener("click", focusSearch);
+  clear.addEventListener("click", () => { resetSearch(); field.focus(); });
+  field.addEventListener("focus", start);
+  field.addEventListener("input", () => {
+    clearTimeout(timer);
+    timer = setTimeout(runSearch, 45);
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "/" && event.target !== field && !event.ctrlKey && !event.metaKey &&
+        !event.altKey && !document.querySelector("dialog[open]")) {
+      event.preventDefault();
+      focusSearch();
+    }
+    if (event.key === "Escape" && home && field.value) {
+      resetSearch();
+      field.focus();
+    }
+    if (event.target === field && ["Enter", "ArrowDown"].includes(event.key)) {
+      event.preventDefault();
+      runSearch();
+      const first = hits.querySelector("a");
+      if (!first || pending === 2) return;
+      // An ambiguous drug lookup needs an explicit choice of clinical context.
+      if (event.key === "Enter" && !pending && !failed &&
+          !["keppra","levetiracetam"].includes(normalize(field.value))) first.click();
+      else first.focus();
+    }
+    if (hits.contains(event.target) && ["ArrowUp", "ArrowDown"].includes(event.key)) {
+      event.preventDefault();
+      const next = event.key === "ArrowUp" ? event.target.previousElementSibling : event.target.nextElementSibling;
+      if (next?.matches("a")) next.focus();
+      else if (event.key === "ArrowUp") field.focus();
+    }
+  });
+  // A repeated link to the current index fragment does not fire hashchange.
+  document.addEventListener("click", event => {
+    const link = event.target.closest("a");
+    if (home && link && link.pathname === location.pathname && link.hash && !event.metaKey) {
+      resetSearch();
+      if (link.hash === location.hash) requestAnimationFrame(reveal);
+    }
+  });
+  window.addEventListener("pageshow", () => { if (field.value) runSearch(); });
+  reveal();
+})();
