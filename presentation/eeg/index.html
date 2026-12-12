@@ -1,0 +1,161 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>EEG interpretation on call · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/presentation/eeg/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>EEG interpretation on call</b><small>AI source check: December 2026</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#what-to-do-in-order">First steps</a>
+      
+      <a class="red" href="#note-call-now-for-ongoing-seizure-status-or-deterioration">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-episodes-and-duty" class="toc">Military medicine — episodes and duty</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-call-now-for-ongoing-seizure-status-or-deterioration" class="toc">Call now for ongoing seizure, status or deterioration</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-call-the-bedside-and-the-reader" class="toc">Step 1 — Call the bedside and the reader</a><a href="#does-it-meet-seizure-criteria" class="toc">Does it meet seizure criteria?</a><a href="#ictal-interictal-continuum" class="toc">Ictal-interictal continuum</a><a href="#act-on-the-report" class="toc">Act on the report</a><a href="#note-step-2-match-the-pattern-to-the-next-call" class="toc">Step 2 — Match the pattern to the next call</a><a href="#note-step-3-arrange-monitoring-and-handoff" class="toc">Step 3 — Arrange monitoring and handoff</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+  <a href="#note-step-1-call-the-bedside-and-the-reader" class="toc">Step 1 — Call the bedside and the reader</a><a href="#note-step-2-match-the-pattern-to-the-next-call" class="toc">Step 2 — Match the pattern to the next call</a><a href="#note-step-3-arrange-monitoring-and-handoff" class="toc">Step 3 — Arrange monitoring and handoff</a>
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="eeg-interpretation-on-call">EEG interpretation on call<a class="headerlink" href="#eeg-interpretation-on-call" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">AI source check: December 2026</span> · Clinician review pending</p>
+<p><strong>One-liner:</strong> For an adult inpatient, ask what the rhythm is doing, what the patient is doing at the same time and how much of the last hour it occupies. The impression alone rarely answers all three.</p>
+<div class="admonition danger" id="note-call-now-for-ongoing-seizure-status-or-deterioration">
+<p aria-level="3" class="admonition-title" role="heading">Call now for ongoing seizure, status or deterioration</p>
+<p>Stabilize, check glucose and treat ongoing convulsive status using the <a href="../../seizure/#status-epilepticus-the-timed-escalation-ladder-the-code">timed status protocol</a>. <strong>Do not wait for EEG.</strong> For reported electrographic status, recurrent seizures without recovery or rapidly worsening consciousness, contact the EEG reader and neurocritical care team immediately. Arrange continuous video EEG (cEEG) and urgent treatment or transfer. The definitions below are reporting criteria, never a waiting period.</p>
+</div>
+<h2 id="what-to-do-in-order">What to do in order<a class="headerlink" href="#what-to-do-in-order" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-call-the-bedside-and-the-reader">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — Call the bedside and the reader</p>
+<ol>
+<li>Examine the patient now. Record commands followed, gaze, speech, asymmetric findings and subtle movements. Ask about recent sedation, paralysis, antiseizure doses, metabolic changes and the last observed seizure.</li>
+<li>Confirm <strong>recording time</strong>, montage, technical quality and whether the event was captured. Mark the event and correlate the video, exam, ECG and raw tracing. Ask the reader to exclude artifact. A preliminary report from yesterday is an exquisitely detailed history.</li>
+<li>Ask for location, frequency in Hz, duration, evolution, plus modifiers, burden over the last hour, background continuity and reactivity. Is the pattern still present? What changed after treatment?</li>
+</ol>
+</div>
+<h2 id="does-it-meet-seizure-criteria">Does it meet seizure criteria?<a class="headerlink" href="#does-it-meet-seizure-criteria" title="Permanent link">¶</a></h2>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">ACNS adult critical care term</th>
+<th scope="col">What the reader must establish</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="ACNS adult critical care term"><strong>Electrographic seizure</strong></td>
+<td data-col="What the reader must establish">Epileptiform discharges averaging <strong>&gt;2.5 Hz for ≥10 seconds</strong>, or any pattern with <strong>definite evolution for ≥10 seconds</strong>. Evolution requires defined sequential changes in frequency, morphology or location. Amplitude alone is insufficient.</td>
+</tr>
+<tr>
+<td data-col="ACNS adult critical care term"><strong>Electrographic status</strong></td>
+<td data-col="What the reader must establish">Electrographic seizure for <strong>≥10 continuous minutes</strong>, or seizures occupying <strong>≥20% of any 60 minutes</strong> (12 minutes total). Escalate immediately.</td>
+</tr>
+<tr>
+<td data-col="ACNS adult critical care term"><strong>Electroclinical seizure</strong></td>
+<td data-col="What the reader must establish">A definite time-locked clinical correlate, even with a shorter pattern, or <strong>both</strong> EEG and clinical improvement after a parenteral antiseizure medication. EEG suppression alone is insufficient.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="ictal-interictal-continuum">Ictal-interictal continuum<a class="headerlink" href="#ictal-interictal-continuum" title="Permanent link">¶</a></h3>
+<p>Apply these ACNS criteria only when the pattern <strong>does not already meet seizure or status criteria</strong>. Ask for an expert read promptly, especially with altered consciousness.</p>
+<ul>
+<li>Periodic discharges or spike-and-wave averaging <strong>&gt;1 to ≤2.5 Hz</strong> over 10 seconds.</li>
+<li>Periodic discharges or spike-and-wave averaging <strong>≥0.5 to ≤1 Hz</strong> over 10 seconds <strong>with fluctuation or a plus modifier</strong>.</li>
+<li>Lateralized rhythmic delta activity (LRDA) <strong>&gt;1 Hz for ≥10 seconds</strong> with fluctuation or a plus modifier. Generalized rhythmic delta alone does not qualify.</li>
+</ul>
+<p>A plus modifier describes additional seizure-like features such as superimposed fast activity. <strong>Example</strong> — static 1 Hz generalized periodic discharges without a plus feature, fluctuation or clinical correlate fall outside these criteria. At 1.5 Hz the same pattern qualifies for the continuum. Neither frequency by itself establishes a seizure.</p>
+<h2 id="act-on-the-report">Act on the report<a class="headerlink" href="#act-on-the-report" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-2-match-the-pattern-to-the-next-call">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — Match the pattern to the next call</p>
+<ul>
+<li><strong>LPDs or LRDA</strong> — lateralized periodic discharges or rhythmic delta raise concern for focal dysfunction and seizures. Review for an acute structural lesion, assess for a clinical correlate and arrange cEEG when indicated.</li>
+<li><strong>GPDs, including triphasic morphology</strong> — review toxic exposures, medication accumulation, organ failure, metabolic changes, infection and hypoxic injury. Triphasic describes the waveform. It cannot exclude seizures or establish a metabolic diagnosis.</li>
+<li><strong>Diffuse slowing</strong> — review sedation and systemic causes. New focal slowing warrants correlation with exam and imaging. A short negative recording can miss intermittent seizures.</li>
+<li><strong>Continuum with unexplained impairment</strong> — discuss a monitored medication trial with the EEG and ICU teams. Define the exam target, EEG target, respiratory monitoring and reassessment time first. Review both responses before escalation. Avoid automatic anesthetic suppression of an ambiguous pattern.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-arrange-monitoring-and-handoff">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — Arrange monitoring and handoff</p>
+<p>Consider urgent cEEG if the patient fails to clearly improve within <strong>10 minutes</strong> or remains impaired <strong>more than 30 minutes</strong> after visible seizure activity ends. Start sooner when concern is high. For suspected nonconvulsive seizures, <strong>at least 24 hours</strong> is common, with longer monitoring for coma, sedation or periodic patterns. After detected seizures, generally continue through at least 24 hours of electrographic control. Individualize with the reader.</p>
+</div>
+<h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
+<p>For ongoing seizures or instability use a monitored setting with immediate treatment and airway support. If cEEG is unavailable, obtain urgent available EEG, arrange repeat review and discuss transfer for ongoing concern. Document the last seizure, burden, response and <strong>who is watching and calling overnight</strong>. A normal routine EEG cannot clear a convincing <a href="../../seizure/#first-seizure-work-up-whether-to-treat">first seizure</a>.</p>
+<div class="admonition military" id="note-military-medicine-episodes-and-duty">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — episodes and duty</p>
+<p>Document the witnessed event, baseline function, recording and medication timing for <abbr title="Existed Prior To Service">EPTS</abbr>/<abbr title="Line of Duty">LOD</abbr>. Use clinical impairment and recurrence risk for the profile. Check <a href="../../military/deployment-medications/">deployment access</a>, <a href="../../military/deployability/">retention and <abbr title="Medical Evaluation Board">MEB</abbr>/<abbr title="Integrated Disability Evaluation System">IDES</abbr></a> and <a href="../../military/special-duty-reserve/">special duty requirements</a> before clearance.</p>
+</div>
+<h2 id="discover">Discover<a class="headerlink" href="#discover" title="Permanent link">¶</a></h2>
+<p>TELSTAR found no improvement in three-month neurologic outcome from protocolized suppression of rhythmic or periodic patterns among comatose cardiac arrest survivors. The trial does not justify ignoring definite seizures. The AHA allows consideration of a nonsedating antiseizure trial in selected unresponsive adults with continuum patterns <a href="../../neurocritical-care/post-cardiac-arrest/">after arrest</a>. Other populations need their own assessment.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://www.acns.org/UserFiles/file/ACNSStandardizedCriticalCareEEGTerminology_rev2021.pdf">ACNS 2021 terminology, especially pp. 23–26</a> and <a href="https://www.acns.org/UserFiles/file/Consensus_Statement_on_Continuous_EEG_in.1.pdf">ACNS indications for cEEG</a>.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/29215453/">GPD morphology and seizure risk</a>.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/35196426/">TELSTAR randomized trial</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/41122894/">AHA post-arrest care guidance</a>.</li>
+</ul>
+<p><em>Evidence/policy audit: 12 December 2026. Checked ACNS definitions and monitoring indications, including the strict frequency boundaries. Treatment of continuum patterns remains context dependent. This guide supports report triage and requires a qualified EEG reader.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b><a href="#main" class="toc">Overview</a>
+      <a href="#note-call-now-for-ongoing-seizure-status-or-deterioration" class="toc">Call now for ongoing seizure, status or deterioration</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-call-the-bedside-and-the-reader" class="toc">Step 1 — Call the bedside and the reader</a><a href="#does-it-meet-seizure-criteria" class="toc">Does it meet seizure criteria?</a><a href="#ictal-interictal-continuum" class="toc">Ictal-interictal continuum</a><a href="#act-on-the-report" class="toc">Act on the report</a><a href="#note-step-2-match-the-pattern-to-the-next-call" class="toc">Step 2 — Match the pattern to the next call</a><a href="#note-step-3-arrange-monitoring-and-handoff" class="toc">Step 3 — Arrange monitoring and handoff</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-episodes-and-duty" class="toc">Military medicine — episodes and duty</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>
