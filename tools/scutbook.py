@@ -132,9 +132,18 @@ def prepare_article(page):
                 shortcuts=[TOOLS[k] for k in DIRECT.get(page.url, [])])
 
 
+def topic_label(title):
+    """Discard hierarchy markers when displaying the flat All topics index."""
+    return re.sub(r"^[\s‐‑‒–—−-]+", "", html.unescape(title))
+
+
 def on_page_context(context, page, config, nav):
-    topics = sorted((dict(label=html.unescape(p.title), href=p.url) for p in nav.pages
-                     if not p.is_homepage), key=lambda x: x["label"].casefold())
+    topics = []
+    if page.is_homepage:
+        topics = [dict(label=topic_label(p.title), href=p.url) for p in nav.pages
+                  if not p.is_homepage]
+        # Sort en/em dashes like hyphens, but keep the spelling of the displayed label.
+        topics.sort(key=lambda item: re.sub(r"[‐‑‒–—−]", "-", item["label"].casefold()))
     context.update(guide=prepare_article(page), links=LINKS, tools=TOOLS, icons=ICONS, topics=topics)
     return context
 
