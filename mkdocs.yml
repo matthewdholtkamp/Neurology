@@ -49,6 +49,13 @@ nav:
     - Spells, syncope, and functional neurologic disorder: presentation/spells.md
     - Neurology in pregnancy and postpartum: presentation/pregnancy-postpartum.md
     - Pediatric neurology essentials: presentation/pediatric-neurology.md
+    - Tremor in adults: presentation/tremor.md
+    - Gait disorders, ataxia and falls: presentation/gait-ataxia.md
+    - Transient global amnesia and sudden memory loss: presentation/transient-amnesia.md
+    - Sleep disorders in adults: presentation/sleep.md
+    - Lumbar puncture and CSF interpretation: presentation/lumbar-puncture.md
+    - EEG interpretation on call: presentation/eeg.md
+    - Incidental brain MRI findings: presentation/incidental-mri.md
   - By disorder:
     - Headache:
       - Overview & triage: headache/index.md
@@ -76,7 +83,7 @@ nav:
     - Traumatic brain injury:
       - TBI — work-up & return to duty: tbi/index.md
       - "— Headache": tbi/headache.md
-      - "— Sleep": tbi/sleep.md
+      - Sleep after TBI: tbi/sleep.md
       - "— Mood & PTSD": tbi/mood-ptsd.md
       - "— Cognitive": tbi/cognitive.md
       - "— Vestibular / dizziness": tbi/vestibular.md

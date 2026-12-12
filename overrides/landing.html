@@ -30,5 +30,9 @@
 <section class="browse" id="{{ name }}">
   {{ cap(title,"#home","On call") }}
   <div class="list">{% for item in items %}{{ row(item,name=='tools') }}{% endfor %}</div>
+  {% if name == 'symptoms' %}
+    <div class="cap"><h2>Tests &amp; results</h2></div>
+    <div class="list">{% for item in links.tests %}{{ row(item) }}{% endfor %}</div>
+  {% endif %}
 </section>
 {% endfor %}

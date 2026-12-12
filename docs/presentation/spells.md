@@ -9,6 +9,8 @@
     - Collapse during exertion, chest pain or palpitations around the spell, abnormal ECG, known structural heart disease or a family history of early sudden death: urgent cardiac assessment.
     - New focal deficit, severe headache, significant injury, major bleeding, pregnancy/postpartum with concerning features, or unstable vitals: route to emergency evaluation for the suspected cause.
 
+If the patient is alert but cannot retain new information, see [sudden amnesia](transient-amnesia.md).
+
 ## What to do in order
 
 !!! orderset "Step 1 — Reconstruct the event"

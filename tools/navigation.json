@@ -146,7 +146,80 @@
       "href": "presentation/peripheral-neuropathy/"
     },
     {
-      "label": "Memory or thinking change",
+      "label": "Tremor or shaky hands",
+      "href": "presentation/tremor/",
+      "aliases": [
+        "tremor",
+        "shaking hands",
+        "hand tremor",
+        "essential tremor",
+        "ET",
+        "rest tremor",
+        "action tremor",
+        "functional tremor",
+        "drug induced tremor",
+        "primidone"
+      ],
+      "note": "Tremor in adults"
+    },
+    {
+      "label": "Unsteady gait, ataxia or falls",
+      "href": "presentation/gait-ataxia/",
+      "aliases": [
+        "gait",
+        "ataxia",
+        "falls",
+        "recurrent falls",
+        "unsteady",
+        "imbalance",
+        "unsteady walking",
+        "difficulty walking",
+        "gait instability",
+        "gait disorder",
+        "cant walk",
+        "cannot walk",
+        "trouble walking"
+      ],
+      "note": "Gait disorders, ataxia and falls"
+    },
+    {
+      "label": "Sudden memory loss or repeated questions",
+      "href": "presentation/transient-amnesia/",
+      "aliases": [
+        "TGA",
+        "amnesia",
+        "transient global amnesia",
+        "transient epileptic amnesia",
+        "acute memory loss",
+        "repetitive questioning",
+        "keeps repeating questions",
+        "repeating questions",
+        "sudden amnesia"
+      ],
+      "note": "Transient global amnesia and sudden memory loss"
+    },
+    {
+      "label": "Sleepiness, poor sleep or restless legs",
+      "href": "presentation/sleep/",
+      "aliases": [
+        "sleep",
+        "sleep disorders",
+        "insomnia",
+        "sleep apnea",
+        "OSA",
+        "sleep study",
+        "hypersomnia",
+        "narcolepsy",
+        "cataplexy",
+        "dream enactment",
+        "restless legs",
+        "daytime sleepiness",
+        "parasomnia"
+      ],
+      "note": "Sleep disorders in adults"
+    },
+    {
+      "label": "Gradual memory or thinking change",
       "href": "dementia/"
     },
     {
@@ -336,9 +409,9 @@
       "label": "EEG in coma",
       "href": "neurocritical-care/coma-workup/#eeg-for-nonconvulsive-status-epilepticus",
       "aliases": [
-        "eeg",
-        "ceeg",
-        "ncse"
+        "eeg in coma",
+        "ncse",
+        "nonconvulsive status"
       ],
       "note": "Coma · EEG",
       "key": "eeg"
@@ -379,6 +452,116 @@
       "label": "Deployed neurology",
       "href": "military/deployed-neurology/",
       "icon": "shield"
+    }
+  ],
+  "tests": [
+    {
+      "label": "Lumbar puncture and CSF interpretation",
+      "href": "presentation/lumbar-puncture/",
+      "aliases": [
+        "lp",
+        "csf",
+        "lumbar puncture",
+        "spinal tap",
+        "lp safety",
+        "opening pressure",
+        "bloody tap",
+        "traumatic tap",
+        "csf interpretation",
+        "CSF results",
+        "csf protein"
+      ],
+      "note": "Lumbar puncture and CSF interpretation"
+    },
+    {
+      "label": "EEG interpretation on call",
+      "href": "presentation/eeg/",
+      "aliases": [
+        "eeg",
+        "ceeg",
+        "eeg report",
+        "EEG interpretation",
+        "critical care eeg",
+        "continuous eeg",
+        "periodic discharges",
+        "LPDs",
+        "GPDs",
+        "triphasic",
+        "triphasic waves",
+        "electrographic seizure"
+      ],
+      "note": "EEG interpretation on call"
+    },
+    {
+      "label": "Incidental brain MRI findings",
+      "href": "presentation/incidental-mri/",
+      "aliases": [
+        "MRI",
+        "abnormal MRI",
+        "incidental MRI",
+        "incidental findings",
+        "incidentaloma",
+        "white matter",
+        "white spots",
+        "white matter lesions",
+        "WMH",
+        "unruptured aneurysm",
+        "incidental aneurysm",
+        "arachnoid cyst",
+        "pineal cyst",
+        "colloid cyst"
+      ],
+      "note": "Incidental brain MRI findings"
+    }
+  ],
+  "lookups": [
+    {
+      "label": "Restless legs syndrome",
+      "href": "presentation/sleep/#restless-legs-syndrome",
+      "aliases": [
+        "rls",
+        "restless leg syndrome",
+        "augmentation"
+      ],
+      "note": "Sleep disorders"
+    },
+    {
+      "label": "Narcolepsy and idiopathic hypersomnia",
+      "href": "presentation/sleep/#narcolepsy-and-idiopathic-hypersomnia",
+      "aliases": [
+        "MSLT",
+        "idiopathic hypersomnia"
+      ],
+      "note": "Sleep disorders"
+    },
+    {
+      "label": "REM sleep behavior disorder",
+      "href": "presentation/sleep/#dream-enactment-and-other-parasomnias",
+      "aliases": [
+        "RBD",
+        "REM behavior disorder"
+      ],
+      "note": "Sleep disorders"
+    },
+    {
+      "label": "Ictal-interictal continuum",
+      "href": "presentation/eeg/#ictal-interictal-continuum",
+      "aliases": [
+        "IIC",
+        "LRDA",
+        "ictal interictal continuum"
+      ],
+      "note": "EEG interpretation"
+    },
+    {
+      "label": "Sleep after TBI",
+      "href": "tbi/sleep/",
+      "aliases": [
+        "TBI sleep",
+        "post traumatic sleep",
+        "sleep after concussion",
+        "post concussion sleep"
+      ]
     }
   ]
 }

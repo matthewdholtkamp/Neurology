@@ -167,6 +167,8 @@ for every GCS 3T or deeply comatose patient):
       identify obvious NCSE, diffuse slowing, and triphasic morphology, but a
       negative routine EEG does not exclude NCSE.
 
+See [EEG interpretation on call](../presentation/eeg.md) for seizure burden, periodic discharges and the ictal-interictal continuum.
+
 ### Lumbar puncture
 
 !!! orderset "LP — indications and safety"
@@ -192,6 +194,8 @@ for every GCS 3T or deeply comatose patient):
       antibodies, cytology / flow cytometry, xanthochromia. **Save extra fluid frozen
       for later testing.** A very early negative HSV PCR does not completely exclude
       HSV encephalitis — if clinical/MRI suspicion remains high, repeat CSF testing.
+
+See [LP and CSF interpretation](../presentation/lumbar-puncture.md) for bleeding risk, pressure measurement and traumatic taps.
 
 ### Laboratory testing — tiered
 

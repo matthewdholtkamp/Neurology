@@ -18,6 +18,8 @@ in clinic, on admit, or in the ED.
     | Acute dystonic reaction, stridor, or dysphagia after starting/changing a dopamine blocker | **Drug-induced movement emergency** | **Diphenhydramine 50 mg IV** or **benztropine 1–2 mg IV**; airway assessment — [emergencies](#inpatient-emergencies-act-now) |
     | Chorea + depression/suicidal ideation on a VMAT2 inhibitor | **Boxed-warning neuropsychiatric risk** | Urgent safety assessment — do not simply up-titrate; see Huntington's/TD sections |
 
+For shaking hands, start with the [tremor exam and treatment trials](../presentation/tremor.md). For falls, use the [gait assessment](../presentation/gait-ataxia.md).
+
 ## Rapid approach
 
 1. **Is this an emergency?** Fever and rigidity, stridor, or a PD patient who has missed

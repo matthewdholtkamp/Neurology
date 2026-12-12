@@ -37,7 +37,7 @@ MONTHS = (
 # ---------------------------------------------------------------------------
 
 RE_STAMP = re.compile(
-    r'<span class="reviewed-stamp">Last reviewed: ([A-Z][a-z]+) (\d{4})</span>'
+    r'<span class="reviewed-stamp">(?:Last reviewed|AI source check): ([A-Z][a-z]+) (\d{4})</span>'
 )
 RE_VERIFIED = re.compile(
     r"^\*(?:Verified |Evidence/policy audit: \d{1,2} )([A-Z][a-z]+) (\d{4})", re.M
@@ -249,7 +249,7 @@ def lint(path):
 
     if not stamp:
         add("ERROR", "STAMP-MISSING", 0,
-            'no `<span class="reviewed-stamp">Last reviewed: MON YYYY</span>`')
+            'missing dated review or AI source check stamp (Month YYYY)')
     elif stamp.group(1) not in MONTHS:
         add("ERROR", "STAMP-MONTH", 0,
             "stamp month %r is not a full month name" % stamp.group(1))

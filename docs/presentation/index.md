@@ -14,6 +14,11 @@ Start with what the patient, nurse, or medic tells you. Open the relevant guide 
 | Blackout, shaking, or recurrent unexplained spells | [Spells, syncope, and functional neurologic disorder](spells.md) |
 | Headache, seizure, or weakness during pregnancy or postpartum | [Neurology in pregnancy and postpartum](pregnancy-postpartum.md) |
 | A child with seizure, headache, or new ataxia | [Pediatric neurology essentials](pediatric-neurology.md) |
+| Tremor or shaky hands | [Tremor in adults](tremor.md) |
+| Unsteady gait, ataxia or falls | [Gait disorders, ataxia and falls](gait-ataxia.md) |
+| Sudden memory loss or repeated questions | [Transient global amnesia and sudden memory loss](transient-amnesia.md) |
+| Sleepiness, poor sleep or restless legs | [Sleep disorders in adults](sleep.md) |
+| Gradual memory or thinking changes | [Cognitive impairment](../dementia/index.md) |
 
 ## Time-critical pathways
 
@@ -27,6 +32,14 @@ Start with what the patient, nurse, or medic tells you. Open the relevant guide 
 | Suspected meningitis or encephalitis | [Neuroinfections](../neuroinfections/index.md) |
 | Unresponsive after return of circulation | [Post–cardiac arrest care](../neurocritical-care/post-cardiac-arrest.md) |
 | New neurologic symptoms in a patient with cancer | [Neuro-oncology emergencies](../neuro-oncology.md) |
+
+## Tests and results
+
+| What is the question? | Start here |
+|---|---|
+| Is LP safe and what does the fluid mean? | [Lumbar puncture and CSF interpretation](lumbar-puncture.md) |
+| Does this pattern require urgent action? | [EEG interpretation on call](eeg.md) |
+| Who needs follow-up for this scan? | [Incidental brain MRI findings](incidental-mri.md) |
 
 ## Military and prescribing references
 

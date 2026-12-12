@@ -18,6 +18,8 @@ infectious and autoimmune workups in parallel.
     | Subacute meningitis + cranial neuropathies / hydrocephalus / low CSF glucose | TB meningitis | **Treatment emergency** — empiric HRZE after specimens; add dexamethasone |
     | Subacute memory loss / psychiatric change + seizures or movement disorder | Autoimmune encephalitis | MRI/EEG/LP + **paired serum/CSF antibody panels**; start immunotherapy at the probable stage — do not wait for antibodies |
 
+For procedural safety and interpreting a bloody tap, see [LP and CSF interpretation](../presentation/lumbar-puncture.md).
+
 ## Rapid approach
 
 1. **Resuscitate and draw blood cultures ×2** — then start empiric antimicrobials immediately.

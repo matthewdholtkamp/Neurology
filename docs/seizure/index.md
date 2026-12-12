@@ -97,11 +97,13 @@
     - **Organophosphates:** **atropine + pralidoxime** (+ benzodiazepine).
     - **Alcohol/benzo withdrawal:** escalating benzodiazepines. **Eclampsia: magnesium** (+ deliver).
 
+For ongoing impaired consciousness or new periodic discharges, use [EEG interpretation on call](../presentation/eeg.md).
+
 ## Is it actually a seizure? (mimics)
 
 Before you commit to lifelong ASMs, exclude the imitators — **syncope** (convulsive syncope after a
 faint; get an ECG/cardiac workup — cardiac syncope can kill), **psychogenic non-epileptic seizures
-(PNES)**, TIA, transient global amnesia, migraine, and sleep disorders. For the full
+(PNES)**, TIA, [transient global amnesia](../presentation/transient-amnesia.md), migraine, and sleep disorders. For the full
 seizure-vs-syncope-vs-functional differentiation table and workup, see
 [Spells, syncope, and functional neurologic disorder](../presentation/spells.md).
 

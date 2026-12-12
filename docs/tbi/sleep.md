@@ -24,6 +24,8 @@ TBI** patients (insomnia the commonest), and a VA cohort of **~200,000 veterans*
     - **PSG ± MSLT** — for suspected **OSA, narcolepsy, or hypersomnia** (MSLT confirms objective
       sleepiness and separates it from fatigue).
 
+For restless legs, narcolepsy testing and dream enactment, see [adult sleep disorders](../presentation/sleep.md).
+
 ## Name the disorder — it's not all insomnia
 
 !!! note "The post-TBI sleep differential (with rough prevalence)"

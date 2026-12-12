@@ -50,6 +50,8 @@ it is a named referral condition under AR 40-501 3-31e.
     not ELISA. Draw **before** or well after steroids/PLEX where possible, since treatment lowers
     titers and produces false negatives.
 
+For unexpected white matter spots on an unrelated scan, start with [incidental MRI findings](../presentation/incidental-mri.md).
+
 ## Rapid approach
 
 1. **Confirm it is a true demyelinating attack** — objective, CNS-localizing, >24 h, no fever/infection.

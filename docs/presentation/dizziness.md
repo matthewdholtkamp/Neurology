@@ -7,6 +7,8 @@
 !!! danger "Think posterior circulation early"
     New focal deficits, severe gait or truncal instability, sudden head/neck pain with neurologic symptoms, or new unilateral hearing loss with continuous acute vertigo warrant urgent assessment for a central cause. Activate the [stroke pathway](../stroke/index.md) when indicated. A negative head CT cannot clear a suspected posterior circulation infarct.
 
+If walking is the main problem, see [adult gait, ataxia and falls](gait-ataxia.md).
+
 ## The bedside flow
 
 !!! orderset "Step 1 — Classify the syndrome"
