@@ -5,19 +5,11 @@ hide:
 
 # Neuro Scutbook
 
-A bedside neurology reference for **MDs, NPs, PAs, and medics** — how to work up and manage a
-patient with neurological symptoms in the clinic, ER, or on the wards, the way a neurology consult
-would. Every topic pairs a prescriptive **consult workflow** with a plain-language **evidence
-brief** and a standardized **military-medicine layer**.
+**What needs doing now, what can wait, and when do I call neurology?** Adult doses unless specified.
 
-[:material-stethoscope: By presentation](presentation/index.md){ .md-button .md-button--primary }
-[:material-clipboard-text-outline: TRICARE prior authorization](military/tricare.md){ .md-button }
-[:material-shield-star-outline: Deployment by disease and medication](military/deployment-medications.md){ .md-button }
+[By presentation](presentation/index.md) · [TRICARE](military/tricare.md) · [Deployment](military/deployment-medications.md)
 
 ## Quick Reference — tap a symptom
-
-Start from what the patient is showing, not the diagnosis. Each card goes straight to the
-page that works it up.
 
 <div class="grid cards" markdown>
 
@@ -25,19 +17,19 @@ page that works it up.
 
     ---
 
-    Acute stroke — thrombolysis / thrombectomy window first.
+    Activate the stroke pathway. Get last known well, glucose and emergency imaging.
 
 -   :material-flash:{ .lg .middle } **[Ongoing seizure](seizure/index.md#status-epilepticus-the-timed-escalation-ladder-the-code)**
 
     ---
 
-    Status epilepticus — the timed escalation ladder.
+    Convulsing at 5 minutes or recurring without recovery? Start the status pathway now.
 
 -   :material-bed-outline:{ .lg .middle } **[Won’t wake up](neurocritical-care/coma-workup.md)**
 
     ---
 
-    Coma workup — localize, then find the cause.
+    Stabilize airway and breathing, check glucose and look for reversible causes.
 
 -   :material-brain:{ .lg .middle } **[New confusion](neurocritical-care/ams-workup.md)**
 
@@ -45,17 +37,17 @@ page that works it up.
 
     Altered mental status — first-hour approach and delirium.
 
--   :material-head-flash:{ .lg .middle } **[Thunderclap or worst-ever headache](headache/index.md)**
+-   :material-head-flash:{ .lg .middle } **[Thunderclap or worst-ever headache](headache/index.md#thunderclap)**
 
     ---
 
-    Headache triage — red flags and SNNOOP10 first.
+    Emergency assessment and noncontrast head CT. Check when a negative scan still needs an LP.
 
 -   :material-virus-outline:{ .lg .middle } **[Fever, neck stiffness, suspected CNS infection](neuroinfections/index.md)**
 
     ---
 
-    Neuroinfections — treat first, prove later.
+    Suspected bacterial meningitis needs antibiotics without waiting for delayed imaging or LP.
 
 -   :material-arm-flex-outline:{ .lg .middle } **[Rapidly progressive weakness](presentation/acute-weakness.md)**
 
@@ -142,6 +134,8 @@ page that works it up.
     Deployed neurology and evacuation.
 
 </div>
+
+For physicians, NPs, PAs and medics working within scope. Follow the bedside steps first. Use **Discover** for the evidence and the military section for duty and coverage questions.
 
 !!! tip inline end "Fastest way in"
     Press <kbd>/</kbd> anywhere and type a symptom, drug, or trial name.
@@ -319,10 +313,7 @@ page that works it up.
 
     ---
 
-    The question providers actually get stuck on: **do I board this Soldier, when, and am I
-    the one who starts it?** Answered from **AR 40-501, AR 40-502, DA Pam 40-502,
-    DoDI 6130.03, and DoDM 1332.18** — including the MAR2-versus-DES fork, who signs, the
-    real day thresholds, and the full IDES timeline.
+    Does this condition trigger a retention review? Document the functional limits, work through the MAR2 and disability evaluation pathways, and identify who needs to act next.
 
     [:octicons-arrow-right-24: Open the military reference](military/deployability.md)
 
@@ -350,6 +341,6 @@ the condition — deployability, profile, EPTS/LOD, retention standards, and MEB
 - **Search** — press `/` anywhere and type a symptom, drug, or trial name.
 
 !!! note "How current is this?"
-    **Site-wide evidence/policy review: 21–22 November 2026.** All 59 pages in the initial review were read, with material corrections checked against accessible primary guidelines, FDA labels, trials and official military/TRICARE sources. New guides list their own sources and review dates.
+    **December 2026 update.** The latest pass checked selected decisions across the guides, including emergency orders and drug safety. Review dates refer to individual pages. Check current local protocols, drug labeling and policy before acting.
 
     This is an **AI-assisted evidence review**, not clinician certification of every claim. See [review scope and source limits](evidence-review.md), [TRICARE PA/MN requirements](military/tricare.md), and [deployment — disease AND medications](military/deployment-medications.md). Some specialty PA criteria and controlled policy procedures still need current-source confirmation.

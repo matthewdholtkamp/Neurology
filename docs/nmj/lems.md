@@ -91,7 +91,7 @@ is easy to ask about.
 2. **Confirm** — VGCC antibody + EDx showing post-exercise facilitation.
 3. **Hunt for cancer — this is the priority.** CT chest, PET/CT when indicated → risk-adapted repeat imaging, often every 4–6
    months for 2 years in high-risk patients. Score DELTA-P to set the interval, not to decide whether to look.
-4. **Treat symptoms** — amifampridine, divided 3–5× daily, titrated toward 50–80 mg/day.
+4. **Treat symptoms** — amifampridine, in divided doses. Titrate to function and tolerability within the local product limits.
 5. **Treat the cause** — the tumor (paraneoplastic) or immunotherapy (autoimmune/non-tumor).
 6. **Military disposition** — and note that a paraneoplastic LEMS is a cancer diagnosis first.
 
@@ -112,11 +112,7 @@ is easy to ask about.
     - **Divided dosing is mandatory, not stylistic — 3–5 times daily.** The half-life is **1.8–2.5
       hours** (Tmax 20 min–1 h), so twice-daily dosing produces symptomatic troughs. Patients feel
       each dose within the hour.
-    - **The ceiling you should actually work to is 80 mg/day.** The US label maximum is 100 mg/day,
-      but **80 mg/day is both the EMA ceiling and the widely adopted expert cap** on seizure-risk
-      grounds — these are two different numbers, not a range. **Real-world dosing sits well below
-      either:** mean **50.5 mg/day** in the pivotal run-in and **66 mg/day** long-term. Target
-      **50–80 mg/day divided 3–4×.**
+    - **Choose the correct label before titrating.** For adults the [US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f015fe60-3128-4a43-8c31-19fc6b5def3f) caps a single dose at **20 mg** and the daily total at **100 mg**. A ceiling is not a target. In the EU the [EMA product information, sections 4.2 and 4.4](https://www.ema.europa.eu/en/documents/product-information/firdapse-epar-product-information_en.pdf) specifies **60 mg/day maximum** in 3–4 divided doses, up to 20 mg per dose, with ECG monitoring at initiation and annually.
     - **Lower the starting dose** in **renal impairment (CLcr 15–90)**, **any hepatic impairment**,
       **age ≥65**, and — most importantly — **NAT2 poor metabolizers.** *No dosing recommendation
       exists for ESRD or dialysis; it has not been studied.*
@@ -124,12 +120,7 @@ is easy to ask about.
       acetylators have **3.5–4.5× the Cmax and 5.6–9× the AUC** of rapid acetylators. Prevalence is
       **40–60% in White and African American populations**, 10–30% in Japanese, Chinese and Korean
       populations. Start low.
-    - **Seizures occur in ~2%** of patients without prior history and are dose-dependent; a **prior
-      seizure is an absolute contraindication**, as is aminopyridine hypersensitivity. The reported
-      seizures clustered at 100 mg/day, in a patient with brain metastases, and in one on high-dose
-      theophylline — **concomitant threshold-lowering drugs matter more than the absolute dose.**
-      A dedicated QTc study found no clinically relevant prolongation, so **routine ECG monitoring
-      is not required.**
+    - **Check seizure history before prescribing.** Under the US label, previous seizure or hypersensitivity to amifampridine or another aminopyridine is a contraindication. Review drugs that lower seizure threshold. Seizures have occurred at recommended doses even without a prior seizure history.
     - **Expect paresthesia — it is the commonest adverse effect at 62%.** Perioral and digital,
       starting within minutes of a ≥10 mg dose and lasting 5–10 minutes. Warn the patient in
       advance; most come to treat it as a marker that the dose has landed rather than a reason to

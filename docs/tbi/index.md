@@ -86,9 +86,8 @@ The work-up is completely different by **phase**. Sort the patient into one of t
     **Reversal (2024 ACS Best Practices / Neurocritical Care Society):**
 
     - **Warfarin** → **4-factor PCC (Kcentra), INR-based, dosed on actual body weight capped at
-      100 kg:** **INR 2–3.9 → 25 units/kg** (max 2500), **INR 4–6 → 35 units/kg** (max 3500),
-      **INR >6 → 50 units/kg** (max 5000). *(Many trauma centers use a **fixed 1500–2000 units** to
-      save time — give it, then check INR.)* **Plus vitamin K 10 mg IV** by slow infusion over
+      100 kg:** **INR 2 to <4 → 25 units/kg** (max 2500), **INR 4–6 → 35 units/kg** (max 3500),
+      **INR >6 → 50 units/kg** (max 5000). Use the [label table](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eee1afb8-324c-42e4-8bf0-f0c9da5e6d42) or your center’s specific reversal protocol. Do not combine a fixed regimen with the weight-based regimen. **Plus vitamin K 10 mg IV** by slow infusion over
       10–30 min (sustains reversal; PCC alone wears off). Recheck **INR at 15–60 min**, target **<1.5**.
     - **Dabigatran** → **idarucizumab 5 g IV** (two 2.5 g / 50 mL vials, consecutive boluses). If
       unavailable: **activated PCC (FEIBA) 50 units/kg** and consider **hemodialysis.**
@@ -209,7 +208,7 @@ headache) lifts the others. **Each domain has its own page** (nested under TBI i
 - **[Vision / oculomotor](vision.md)** — convergence insufficiency; vision therapy.
 - **[Neuroendocrine](neuroendocrine.md)** — hypopituitarism screening — the quiet, treatable miss.
 - **[Autonomic](autonomic.md)** — dysautonomia; exercise reconditioning.
-- **[Post-traumatic seizures](seizures.md)** — 7-day prophylaxis ≠ epilepsy prevention.
+- **[Post-traumatic seizures](seizures.md)** — separate prevention of early seizures from treatment of an actual seizure.
 - **[Pain & substance](pain-substance.md)** — opioid-sparing; screen substances.
 
 ## Return to activity / duty
@@ -294,8 +293,7 @@ detail is on the [post-traumatic headache page](../headache/post-traumatic.md).
   symptom/finding combination, or imaging evidence) — the 2025 AAPM&R-preferred standard, beyond the GCS/LOC/PTA severity grade.
 - **CTE is a post-mortem diagnosis; TES (2021 NINDS) is a *research* clinical syndrome** — counsel with
   honesty about uncertainty, don't disclose provisional CTE-certainty levels (nocebo), treat the modifiable.
-- **Post-traumatic seizure prophylaxis is 7 days** for early seizures in moderate–severe TBI — it does
-  **not** prevent epilepsy.
+- **Seizure-free adults with moderate-to-severe blunt TBI** — discuss prophylaxis with the trauma team. If used, generally limit to ≤7 days after injury. [Penetrating TBI and documented seizures follow different pathways](seizures.md).
 
 **Key sources:** VA/DoD mTBI CPG (2021); DoDI 6490.11 + TBICoE Progressive Return to Activity; 2024 ACS
 *Best Practices in the Management of TBI*; 2025 AAPM&R Action Collaborative TBI guideline + 2023 ACRM

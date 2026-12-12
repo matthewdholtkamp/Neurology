@@ -118,6 +118,10 @@ non-TBI military), **depression ~30% in the first year** (~80% of episodes begin
 MEB/DES decisions — document screening, diagnosis, treatment trials, and response. See the
 [TBI hub](index.md) for the retention/aeromedical framing.
 
+## 📚 Discover — evidence brief
+
+[VA/DoD PTSD guidance](https://www.ptsd.va.gov/professional/articles/article-pdf/id1631252.pdf#page=3) supports individual trauma-focused treatment with CPT, PE or EMDR. Make the referral specific. Check whether attention and memory symptoms make written prompts or shorter instructions helpful.
+
 ## References
 
 1. Halabi C, Izzy S, DiGiorgio AM, et al. *TBI and risk of incident comorbidities* (JAMA Netw Open 2024)

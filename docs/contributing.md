@@ -19,6 +19,10 @@ Write in your own words. Dry humor is welcome when it makes the point memorable;
 
 Do not publish patient details, Army restricted material or personnel information. Common abbreviations belong in `includes/abbreviations.md`.
 
+## Keep short answers safe on their own
+
+Read the shortcut, the full order and the evidence summary separately. If someone sees only the shortcut, can they still identify the population, route, dose ceiling, repeat rule, stop condition and next action? Link back to one definitive protocol. Label trial exposures as study regimens and keep investigational agents outside order sets. An agreement between two AI answers cannot stand in for the source.
+
 ## Preview and publication
 
 Add the page to `mkdocs.yml`, preview it, and build with `mkdocs build --strict` into a separate preview directory. Check internal links and mobile readability. Have a clinician review material clinical changes and resolve or visibly bound source gaps.

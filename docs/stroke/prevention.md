@@ -96,20 +96,19 @@ column. Use the tabs below.
     | Mechanism | Antithrombotic |
     |---|---|
     | **Non-cardioembolic (most)** | **Single antiplatelet** — aspirin, clopidogrel, or ASA-dipyridamole |
-    | **Minor stroke (NIHSS ≤3) / high-risk TIA (ABCD² ≥4)** | **21-day DAPT** (ASA + clopidogrel), then single agent (CHANCE/POINT); **ticagrelor+ASA** (THALES) if CYP2C19 LOF — *watch the extra severe-bleeding/ICH risk* |
-    | **Symptomatic intracranial atherosclerosis** | **90-day DAPT** + aggressive risk-factor control (**SAMMPRIS**); avoid stenting first-line |
-    | **Cardioembolic (AF)** | **DOAC** (apixaban/rivaroxaban/dabigatran/edoxaban) over warfarin |
+    | **Noncardioembolic minor stroke (NIHSS ≤3) / high-risk TIA (ABCD² ≥4)** | If no IV thrombolysis and bleeding risk acceptable, start [aspirin + clopidogrel](tia.md) within 24 h for **21 days**, then single agent. See the linked guide for selected delayed presentations. |
+    | **Recent event attributed to severe (70–99%) intracranial atherosclerotic stenosis** | If hemorrhagic transformation risk is low, [AAN](https://pubmed.ncbi.nlm.nih.gov/35314513/) recommends aspirin **325 mg PO daily** long term plus clopidogrel **75 mg PO daily for up to 90 days**. Treat vascular risks aggressively. |
+    | **Cardioembolic (AF)** | Prefer a DOAC when eligible. **Mechanical valve or moderate-to-severe mitral stenosis → warfarin.** [AF guideline](https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/11/27/19/46/2023-acc-guideline-for-af-gl-af) |
     | **Symptomatic carotid 70–99% (or 50–69% selected patients)** | **CEA or CAS within 2 weeks** + medical therapy — greater benefit in men; less in women and retinal-only events |
     | **ESUS / cryptogenic** | Antiplatelet (**not** anticoagulation — see box) + **prolonged rhythm monitoring** (≥30-day external or implantable monitor; 24–48 h telemetry misses most paroxysmal AF); anticoagulate only if AF is found |
-    | **PFO, age 18–60, imaging-confirmed otherwise-cryptogenic ischemic stroke** | **PFO closure** (RESPECT/CLOSE/REDUCE) + antiplatelet — use the **PASCAL classification** to select ("probable" benefits; "unlikely" does not) |
+    | **PFO, age 18–60, nonlacunar ischemic stroke of undetermined cause after thorough workup** | Review jointly with neurology and cardiology. Closure plus long-term antiplatelet therapy is reasonable for selected high-risk anatomy. Benefit without high-risk anatomy is less certain. [AHA/ASA](https://www.ahajournals.org/doi/10.1161/STR.0000000000000375) |
 
     !!! note "CYP2C19 genotyping is moving into practice"
         Clopidogrel is a prodrug: **~25% of White and ~60% of East Asian patients carry a CYP2C19
         loss-of-function variant** and under-activate it. Genotyping is increasingly used to guide
-        antiplatelet choice — **if a LOF variant is found, ticagrelor + ASA is preferred over
-        clopidogrel + ASA** for the minor-stroke/high-risk-TIA window (CHANCE-2).
+        antiplatelet choice — **if a LOF variant is found, consider ticagrelor + ASA with stroke neurology** for the minor-stroke/high-risk-TIA window (CHANCE-2).
 
-    !!! tip "AF timing — start the DOAC early"
+    !!! tip "AF timing — consider early DOAC treatment in selected patients"
         Don't sit on the old rigid "1-3-6-12" wait. The **CATALYST** meta-analysis (2025) shows
         **early DOAC (≤4 days) reduces recurrence with no excess sICH.** Individualize the exact day
         on infarct size / hemorrhagic transformation (sooner for small strokes, a touch later for
@@ -143,6 +142,11 @@ column. Use the tabs below.
 
         The label advises avoiding combined P-gp/strong CYP3A4 inducers, use is not recommended in Child-Pugh B/C disease, and procedures or thrombolysis require the specific interruption plan. It is not an AF anticoagulation substitute. Current TRICARE access and theater clearance require separate assessment. [Prescribing information](https://labeling.bayerhealthcare.com/html/products/pi/Sunharbo_PI.pdf).
 
+!!! orderset "Before discharge — finish the prescription"
+    1. Name the likely mechanism and check the post-lysis scan if applicable. Document drug, dose, contraindications and start date.
+    2. If prescribing dual therapy, specify the indication, last day and which single agent continues. Give the patient and pharmacy the same dates.
+    3. Assign follow-up for pending rhythm monitoring, vascular imaging, BP and lipid review.
+
 ## The full acute-stroke workup and reperfusion algorithm
 
 For the **code-stroke** side — last-known-well, imaging, thrombolysis, and thrombectomy — see the
@@ -175,9 +179,9 @@ prevention is *started* during that admission and *owned* in clinic afterward.
   not for stroke); and **empiric anticoagulation for ESUS failed** in four RCTs (NAVIGATE ESUS,
   RE-SPECT ESUS, ARCADIA, ATTICUS) — treat ESUS with an antiplatelet and hunt for AF.
 - **Secondary prevention is mechanism-driven.** Antiplatelet for non-cardioembolic (short DAPT only
-  in the CHANCE/POINT window; 90-day DAPT for ICAD per SAMMPRIS), **DOAC for AF started early**
+  when eligible, up to 90 days for selected severe symptomatic intracranial stenosis), **consider early DOAC for eligible AF**
   (CATALYST), carotid revascularization for symptomatic high-grade stenosis within 2 weeks, and PFO
-  closure under 60 (select with the **PASCAL** classification).
+  closure assessment for eligible adults 18–60 after full evaluation.
 - **Lipids: lower is better after atherosclerotic stroke** — high-intensity statin to the **2026 risk-based LDL goal (<55 for very-high-risk ASCVD; otherwise <70 mg/dL)**
   (TST), escalating with ezetimibe/PCSK9.
 - **Blood pressure is the common denominator** — the highest-yield lever in both columns.

@@ -2,24 +2,13 @@
 
 <span class="reviewed-stamp">Last reviewed: November 2026</span>
 
-**One-liner:** sudden focal neurologic deficit from arterial occlusion — **"time is brain."** Every
-minute of an untreated large-vessel occlusion loses ~1.9 million neurons (Saver's oft-cited
-MCA-territory estimate). Your job on the code is to move
-fast, in order: **last-known-well → glucose → CT → blood pressure → reperfusion decision.**
-
-> *The ER consult usually sounds like:* "Older patient, weak on one side, started a couple hours
-> ago — they're in the scanner now, no NIHSS yet, no labs." Your value is imposing the checklist on
-> the chaos. Be fast and a little abrupt; it saves brain.
+**One-liner:** Sudden focal deficit → activate the stroke team. Get last known well and glucose now, move to CT and evaluate IV thrombolysis and thrombectomy in parallel. A low NIHSS can still mean a disabling stroke.
 
 !!! danger "🚩 The clock is the whole game — establish these first"
-    - **Last known well (LKW), not "time found."** The entire reperfusion algorithm keys off this
-      number. Nail it from the patient, family, EMS, or phone records.
-    - **Check a glucose immediately** — hypo/hyperglycemia is the great stroke mimic. It is the
-      **only mandatory lab** before thrombolysis.
-    - **Get the patient to non-contrast CT now** (+ CTA head/neck if no contraindication) — you are
-      excluding hemorrhage and finding a large-vessel occlusion.
-    - **Don't over-treat blood pressure.** In a possible reperfusion candidate the target is
-      **<185/110**; otherwise leave it alone (permissive hypertension) unless **>220/120**.
+    - **Record last known well (LKW) and discovery time separately.** Ask the patient, family or EMS. Wake-up and unknown-onset cases may qualify for imaging-based pathways.
+    - **Glucose now.** Correct hypoglycemia immediately and reassess. If history suggests anticoagulation, thrombocytopenia or a bleeding disorder, review the relevant tests before lysis.
+    - **Noncontrast head CT now.** Obtain head and neck CTA for suspected large-vessel occlusion in parallel. Do not delay eligible IV thrombolysis for advanced imaging.
+    - **BP depends on the pathway.** Before IV thrombolysis get below **185/110**. For planned thrombectomy without lysis, **≤185/110** is reasonable. Check for a concurrent hypertensive emergency even when neither treatment is planned.
     - **Mimics:** hypoglycemia, seizure/Todd's, complex migraine, Bell's palsy, functional,
       toxic-metabolic. But **a focal deficit is a stroke until proven otherwise** — don't stall the
       code chasing a mimic.
@@ -34,28 +23,24 @@ fast, in order: **last-known-well → glucose → CT → blood pressure → repe
     4. **Labs** (do not delay reperfusion for routine results **unless history or examination raises
        concern for anticoagulant exposure, thrombocytopenia, or coagulopathy**): CBC/platelets, PT/INR/aPTT, BMP, troponin, type
        & screen, hCG if applicable; **ECG + telemetry**.
-    5. **Two large-bore IVs.** Manage **BP to <185/110** *only if* pursuing lytic (labetalol 10–20 mg
+    5. **Two large-bore IVs.** Use the **pathway-specific BP targets** below (labetalol 10–20 mg
        IV or nicardipine gtt 5–15 mg/h).
-    6. **Reperfusion decision** — thrombolysis? thrombectomy? both? (below). **Consent in parallel,
+    6. **Weigh the patient** in parallel. Confirm the dose against the stroke protocol before the bolus.
+    7. **Reperfusion decision** — thrombolysis? thrombectomy? both? (below). **Consent in parallel,
        don't let it delay the bolus.**
-    7. **Weigh the patient** (dosing is weight-based; don't guess high).
     8. **If LVO:** activate neuro-interventional / arrange transfer **immediately** — in parallel with
        giving lytic ("drip and ship").
 
-!!! orderset "Time goalposts (AHA/ASA *Target: Stroke*)"
-    Beat these clocks — every step is a race:
+!!! orderset "Run the stroke clock — do not wait for a target time"
+    Activate the team on suspicion. Get to imaging immediately, check eligibility in parallel and initiate transfer as soon as the need is clear. The [AHA Target: Stroke Phase III intervals](https://www.heart.org/-/media/files/professional/quality-improvement/target-stroke/target-stroke-phase-iii/9-17-update/ds14860-time-interval-one-pager_v2.pdf?la=en#page=1) are suggested quality benchmarks. Use the local pathway.
 
-    | Milestone | Goal |
-    |---|---|
-    | Door → stroke team / physician | ≤10–15 min |
-    | **Door → CT initiated** | **≤25 min** |
-    | Door → CT read | ≤45 min |
-    | **Door → needle (thrombolysis)** | **≤60 min (standard); ≤45 min aspirational** |
-    | Door → arterial puncture (EVT) | ≤90 min (direct arrivals) |
-    | Door-in–door-out (transfer for EVT) | ≤60 min |
+    | Door-to-needle pathway | Start CT/MRI by | Interpret by | Start eligible IVT by |
+    |---|---|---|---|
+    | 30-minute pathway | 15 min | 25 min | 30 min |
+    | 45-minute pathway | 20 min | 35 min | 45 min |
+    | 60-minute pathway | 25 min | 45 min | 60 min |
 
-    *The published guideline standard is **door-to-needle ≤60 min**, with **≤45 min** aspirational;
-    some centers push a ≤30-min institutional goal, but that is not the guideline benchmark.*
+    **Direct arrival for EVT, 90-minute device pathway** → aim for arterial puncture by **75 minutes** and device by **90 minutes**. Track referring-hospital departure separately.
 
 ### Compact NIHSS (rapid field version)
 
@@ -67,15 +52,14 @@ A fast, practical aid — not a substitute for the formal 15-item NIHSS you'll d
 | **2 Gaze** | Eyes midline, partial gaze palsy, or forced deviation |
 | **3 Visual fields** | Full / partial / complete / bilateral hemianopia |
 | **4 Facial palsy** | Symmetric / minor / partial / complete |
-| **5–6 Motor arm/leg** | Arm at 90° (10 s), leg at 30° (5 s): drift → falls → no movement, each limb |
+| **5–6 Motor arm/leg** | Test each arm for 10 s at **90° sitting or 45° supine**. Test each leg supine for 5 s at 30°. Use the [official scoring instructions](https://cpr.heart.org/-/media/Data-Import/downloadables/5/2/3/NIH-Stroke-Scale-UCM_490144.pdf#page=2) |
 | **7 Ataxia** | Finger-nose, heel-shin — out of proportion to weakness |
 | **8 Sensory** | Pinprick: normal / mild / severe loss |
 | **9 Language** | Aphasia: none / mild / severe / mute-global |
 | **10 Dysarthria** | Normal / slurred / unintelligible |
 | **11 Extinction/neglect** | None / one modality / profound |
 
-*NIHSS ≤3 = "minor"; ≥6 with cortical signs (gaze, aphasia, neglect) predicts a **large-vessel
-occlusion** — get the CTA and call for thrombectomy.*
+**Record what the deficit prevents the patient from doing.** The score alone cannot exclude a disabling deficit or a large-vessel occlusion. If LVO is suspected, obtain vascular imaging and involve the thrombectomy team.
 
 ## Imaging & the reperfusion fork
 
@@ -90,11 +74,14 @@ Two independent decisions, made in parallel — **a patient can get both:**
 
 ## Reperfusion — Step 1: IV thrombolysis
 
-!!! orderset "IV thrombolysis — offer within 4.5 h of LKW (Class 1)"
-    **Two agents, co-equal Class 1 within 4.5 h (2026 AHA/ASA); tenecteplase is the practical default:**
+!!! orderset "Eligible adults with a disabling deficit — IV thrombolysis within 4.5 h"
+    **Ask what the patient still cannot do.** A low NIHSS can conceal disabling aphasia or loss of hand function.
+    If a disabling ischemic deficit persists and the patient is otherwise eligible, treat promptly even if improving.
+    For mild **nondisabling** deficits, IV thrombolysis has no demonstrated benefit. Assess the antiplatelet pathway below.
 
-    - **Tenecteplase (TNK) 0.25 mg/kg IV, single bolus (max 25 mg)** — one push, no infusion, no
-      line to babysit; easier for transfers. **Preferred where available.**
+    **Choose one** of the two 2026 AHA/ASA Class 1 agents for eligible adults.
+
+    - **Tenecteplase (TNK) 0.25 mg/kg IV, maximum 25 mg, single bolus over 5 seconds.** Use the stroke dosing chart, never the myocardial infarction chart. [US label, Table 1](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e647640d-c395-4b4b-a0be-1162f9c21d84) uses **<60 kg → 15 mg, 60 to <70 → 17.5 mg, 70 to <80 → 20 mg, 80 to <90 → 22.5 mg, ≥90 → 25 mg**. With a reliable weight below 50 kg, [AHA/ASA allows 1-kg bands](https://eguideline.guidelinecentral.com/i/1542862-aha-asa-early-management-of-acute-ischemic-stroke-2026/26). Follow one approved local dosing method.
     - **Alteplase (tPA) 0.9 mg/kg IV (max 90 mg)** — **10% as a bolus over 1 min, remainder over
       60 min.**
 
@@ -112,35 +99,23 @@ Two independent decisions, made in parallel — **a patient can get both:**
     bleeding-risk checklist, and weight-based dose. **Obtain ECG and troponin in parallel; neither
     should delay eligible reperfusion.**
 
-    !!! danger "Absolute contraindications (do NOT give lytic)"
-        - **Hemorrhage on CT**, or extensive early infarct >⅓ MCA territory.
-        - **BP that won't come below 185/110** despite treatment.
-        - **Glucose <50** and deficit resolves with correction.
-        - **Platelets <100k, INR >1.7, elevated aPTT / therapeutic heparin ≤48 h, or a DOAC ≤48 h**
-          (unless specific reversal/normal assay).
-        - **Ischemic stroke, intracranial/spinal surgery, or serious head trauma within 3 months;**
-          known intracranial neoplasm (intra-axial), AVM, or aneurysm at risk; **active internal
-          bleeding**; infective endocarditis; suspected **aortic dissection**.
+    !!! danger "Stop before the bolus — use the complete stroke checklist"
+        **Do not give IV thrombolysis** with intracranial hemorrhage, suspected SAH, active internal bleeding, persistent BP ≥185 systolic or ≥110 diastolic despite treatment, suspected aortic dissection or infective endocarditis. Extensive established hypodensity responsible for the deficit, intra-axial tumor and recent serious CNS injury need immediate stroke-team review. Check the selected drug’s contraindications.
 
-    !!! note "Historically 'absolute,' now RELATIVE (weigh case-by-case — the 2026 guideline liberalized these)"
-        Rapidly-improving or mild-but-disabling deficits, **seizure at onset** (if deficit is from
-        the stroke, not the postictal state), major surgery <14 d, GI/GU bleed <21 d, recent MI,
-        pregnancy/early postpartum, recent arterial puncture. **Don't reflexively exclude — discuss
-        with stroke/neuro.**
+        **Do not treat** if platelets <100,000/µL, INR >1.7, aPTT >40 seconds or PT >15 seconds. If anticoagulant use is possible, identify the drug, last dose and renal function. [Routine PT/aPTT can be normal with clinically important DOAC exposure](https://pmc.ncbi.nlm.nih.gov/articles/PMC12240022/).
 
-    **The "million-dollar presentation" (say this to consent/activate):** *"\_\_-year-old with
-    \[risk factors] presents with acute \[deficit/syndrome], LKW \[time]. BP \_\_, NIHSS \_\_, glucose
-    \_\_, INR \_\_, platelets \_\_. CT shows \[no bleed], CTA shows \[occlusion/patent]. No lytic
-    contraindication."*
+    !!! warning "Get stroke neurology on the line now — keep the thrombectomy evaluation moving"
+        - **Check anticoagulant exposure.** For a DOAC within 48 hours, safety of lysis is uncertain. Hold the bolus for urgent assessment of timing, clearance, drug-specific testing where available, risks and alternatives. Neither a normal INR nor reversal alone establishes eligibility.
+        - **Prior ischemic stroke within 3 months** — consider timing, prior infarct size and hemorrhage risk individually.
+        - **Intracranial or spinal surgery or moderate-to-severe TBI** — within 14 days, generally exclude from IVT. From 14 days through 3 months, review injury details, imaging, neurosurgical advice, the drug label and local protocol before any exception.
+        - Review recent major surgery or bleeding, vascular lesions, pregnancy/postpartum status and other special circumstances against [AHA/ASA 2026, Table 8](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513). A seizure at onset can coexist with acute stroke. Determine what accounts for the persistent deficit.
 
-    !!! quote "Consent, in plain language (benefit is at 90 days, not at the bedside)"
-        Thrombolysis is the best chance of returning to independence after stroke — roughly a **~10%
-        absolute increase in good outcome at 3 months.** The risk is bleeding: symptomatic
-        intracranial hemorrhage — historically **~6% with alteplase** (NINDS definition) vs ~1%
-        without, though **contemporary series (and the stricter ECASS-III definition) run ~2–3%,
-        including with tenecteplase.** *Part of that "6% → 2–3%" gap is definitional, not purely the
-        drug.* **Overall mortality is not increased.** The benefit is not seen immediately — it shows
-        up over the following weeks.
+    **Call the stroke team with** onset or last known well, discovery time, disabling features, NIHSS, glucose, BP, weight, last anticoagulant dose, relevant labs, CT/CTA findings and unresolved eligibility questions. Say which results are pending.
+
+    !!! quote "Explaining the decision"
+        “This treatment can improve the chance of recovering without disability. It works best early. It can also cause serious bleeding in the brain, sometimes fatal.”
+
+        In [pooled alteplase trials](https://pubmed.ncbi.nlm.nih.gov/25106063/), the average absolute gain in disability-free survival was about 10 percentage points within 3 hours and 5 points at 3–4.5 hours. Explain individual risks and uncertainty.
 
 !!! orderset "Extended-window thrombolysis — call stroke neurology"
     Advanced imaging can identify patients eligible beyond the standard window. The time anchor, vessel, imaging criteria and access to thrombectomy determine the protocol.
@@ -174,22 +149,20 @@ Two independent decisions, made in parallel — **a patient can get both:**
     - **ICU/stroke-unit monitoring ≥24 h.** Neuro checks + **BP q15 min ×2 h → q30 min ×6 h → q1 h**
       to complete 24 h.
     - **Keep BP <180/105 ×24 h** (labetalol pushes ± nicardipine gtt).
-    - **Hold all antithrombotics ×24 h** — no aspirin/clopidogrel/heparin/prophylactic anticoagulation.
+    - **Generally withhold antithrombotics for 24 h** and check follow-up imaging first. Any compelling exception requires stroke-team assessment.
     - **Avoid for 24 h:** central lines, arterial sticks, NG tube, urinary catheter, LP (or any
       non-compressible puncture).
     - **A statin is fine to start** (high-intensity — see secondary prevention).
-    - **Repeat non-contrast CT at 24 h** before starting antithrombotics. **Any acute
-      decline → STAT CT** (think symptomatic hemorrhage).
+    - **Repeat non-contrast CT at 24 h** before starting antithrombotics. **Any acute decline → STAT CT** (think symptomatic hemorrhage).
 
 !!! danger "Symptomatic ICH after thrombolysis — stop and reverse"
     Sudden decline, new headache, vomiting, or BP spike within 24 h:
 
     1. **STOP the lytic infusion.** **STAT non-contrast CT.**
     2. **Labs:** CBC/platelets, PT/INR/aPTT, **fibrinogen**, type & cross; repeat q2–4 h until stable.
-    3. **Cryoprecipitate 10 units IV** (replaces fibrinogen — first-line); recheck fibrinogen, **goal
-       >150 mg/dL**, repeat as needed.
-    4. **Tranexamic acid 1 g IV** (or aminocaproic acid) as antifibrinolytic.
-    5. **Platelets** if thrombocytopenic; correct any coagulopathy.
+    3. **If symptomatic intracranial bleeding is confirmed**, activate the post-lysis hemorrhage protocol. Give **cryoprecipitate 10 units IV over 10–30 min**, recheck fibrinogen and redose to maintain **≥150 mg/dL**.
+    4. **If cryoprecipitate is delayed or blood products cannot be used**, discuss **tranexamic acid 1 g IV over 10 min** immediately. This is an option under the reversal protocol, not an automatic second order. [AHA/ASA 2026, Table 5](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513)
+    5. **Correct additional coagulopathy** with hematology/transfusion medicine.
     6. **Neurosurgery** for possible decompression/EVD; treat elevated ICP; frequent neuro checks.
 
 ## Blood pressure — the rules change by pathway
@@ -198,8 +171,10 @@ Two independent decisions, made in parallel — **a patient can get both:**
 |---|---|---|
 | **Before thrombolysis** | **<185/110** | Labetalol 10–20 mg IV, or nicardipine 5–15 mg/h gtt |
 | **After thrombolysis (24 h)** | **<180/105** | Same; nicardipine/clevidipine gtt if labile |
-| **Post-thrombectomy, successful reperfusion** | Individualized, usually **≤180**; **do NOT drive SBP <140** | Over-lowering a reperfused brain harms — see warning |
-| **No reperfusion (permissive HTN)** | **Treat only if >220/120**, then lower ~15% | Restart home meds ~24–48 h once stable |
+| **Planned EVT without IVT** | **≤185/110** is reasonable before the procedure | Coordinate with the interventional team |
+| **During EVT and for 24 h afterward** | Generally **≤180/105** | Individualize to reperfusion and perfusion needs. Avoid targeting SBP <140 after successful anterior LVO reperfusion. |
+| **No IVT or EVT** | Below **220 systolic and 120 diastolic**, avoid routine early lowering absent another emergency | If either threshold is reached, discuss cautious individualized reduction. Early benefit is uncertain. |
+| **Concurrent emergency** | Use the condition-specific target immediately | Examples include aortic dissection, acute heart failure and severe preeclampsia. Avoid hypotension. |
 
 !!! warning "Don't over-lower after a successful thrombectomy"
     The **2025 ACC/AHA hypertension guideline** carries a **Class 3: Harm** recommendation **against
@@ -209,15 +184,11 @@ Two independent decisions, made in parallel — **a patient can get both:**
 
 ## Not a reperfusion candidate? Start antiplatelet therapy
 
-!!! orderset "Antiplatelet — after 24 h if lysed, or now if not lysed (and CT shows no bleed)"
-    - **Aspirin 160–325 mg** within 24–48 h (rectal/NG if dysphagic) — the one proven early drug for
-      everyone not getting a lytic.
-    - **Minor stroke (NIHSS ≤3) or high-risk TIA (ABCD² ≥4): short-course DAPT.** Start **aspirin +
-      clopidogrel** (clopidogrel 300–600 mg load → 75 mg/day; ASA 81 mg) for **21 days**, then
-      **single-agent** — the benefit is concentrated in the first 21 days (CHANCE/POINT); longer
-      DAPT just adds bleeding.
-        - **Ticagrelor + aspirin** (THALES) is an alternative, useful with **CYP2C19 loss-of-function**
-          (clopidogrel non-responders).
+!!! orderset "Antiplatelets — exclude hemorrhage, check mechanism and settle reperfusion first"
+    - **After IVT**, generally withhold antithrombotics until the 24-hour scan excludes hemorrhage. Coordinate stenting or other urgent exceptions with the stroke team.
+    - **No IVT and antiplatelet eligible** → aspirin **160–325 mg** within 24–48 hours. Use an appropriate nonoral route if swallowing is unsafe. Check for prior doses, bleeding and planned procedures.
+    - **Noncardioembolic minor stroke (NIHSS ≤3) or high-risk TIA (ABCD² ≥4), no IVT, acceptable bleeding risk** → start aspirin and clopidogrel within 24 hours. After aspirin loading, use **aspirin 81 mg PO daily** plus **clopidogrel 300 mg PO once then 75 mg daily**, for **21 days total**, then single therapy. Document the stop date.
+    - See [TIA](tia.md) for selected delayed presentations and [prevention](prevention.md) for severe intracranial stenosis. AF-related stroke needs an anticoagulation decision.
 
 ## Secondary prevention — start it before discharge
 
@@ -225,16 +196,16 @@ Secondary prevention is **owned on this admission** and continued in clinic. The
 mechanism-by-mechanism playbook lives on the [Stroke prevention page](prevention.md)** — the
 essentials to start in-hospital:
 
-!!! orderset "Start before discharge (every patient)"
-    - **High-intensity statin — atorvastatin 80 mg** (or rosuvastatin 20–40); **target LDL <55 mg/dL for very-high-risk ASCVD, otherwise <70 mg/dL**
+!!! orderset "Before discharge — check indication and contraindications"
+    - **For clinical ASCVD**, consider high-intensity statin therapy such as **atorvastatin 80 mg PO daily** or **rosuvastatin 20–40 mg PO daily** if appropriate. Use the [risk-based goals](https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia/top-things-to-know) and **target LDL <55 mg/dL for very-high-risk ASCVD, otherwise <70 mg/dL**
       (add ezetimibe ± PCSK9). Start in hospital.
     - **Antithrombotic matched to mechanism** — single antiplatelet for most; **21-day DAPT** for
-      minor stroke/high-risk TIA (see above); **DOAC for AF, started early (≤4 days, CATALYST)**;
+      minor stroke/high-risk TIA (see above); **assess AF anticoagulation timing and valve status** (below);
       never reflexively combine antiplatelet + anticoagulant.
     - **BP toward <130/80** once stable; **diabetes** (GLP-1/SGLT2i), **smoking cessation**, diet/
       exercise, weight.
     - **Determine the mechanism** (cardioembolic / large-artery / small-vessel / ESUS) — it drives
-      carotid revascularization, PFO closure <60, and prolonged rhythm monitoring. → full detail on
+      carotid revascularization, PFO closure evaluation in selected patients aged 18–60, and prolonged rhythm monitoring. → full detail on
       the [prevention page](prevention.md).
     - Inpatient basics: **dysphagia screen before anything PO**, DVT prophylaxis, early mobilization.
 
@@ -260,6 +231,9 @@ identify who may safely skip urgent evaluation. Don't send a real TIA home witho
     - **Early mobilization + therapy** (PT/OT/SLP); swallow eval; secondary-prevention teaching.
     - **Telemetry ≥24–48 h** hunting for AF.
 
+!!! tip "TRICARE — discharge prescriptions"
+    Confirm outpatient access to the selected preventive drugs in the [TRICARE Formulary Search](../military/tricare.md) before discharge. Resolve prior authorization or identify a safe available alternative with pharmacy. Keep acute reperfusion decisions separate.
+
 ## Disposition
 
 Stroke-unit or ICU (all post-lytic/post-thrombectomy). Transfer any **LVO** to a thrombectomy-capable
@@ -275,115 +249,21 @@ risk is real.
 
 ---
 
-## Major stroke trials — 2020–2025 cliffs
+## Major stroke trials — what changes the decision { #major-stroke-trials-20202025-cliffs }
 
-A consolidated numbers reference for the trials that moved acute ischemic stroke practice
-in 2020–2025. All figures are 90-day outcomes, EVT/lytic **vs medical care**, unless
-noted. **sICH definitions differ across trials — do not compare bleeding percentages
-across rows as if they were uniform** (ATLAS core-lab adjudication gave 1.1% vs 1.0%,
-while site-reported trial rates ran 4–9%). Numbers verified against both OpenEvidence
-(Osler) and clinician ChatGPT this run unless flagged ‡ (OpenEvidence only, single-source).
+**Read the entry criteria first.** The abstract has never met the patient on your stretcher.
+The comparisons below use the reported trial endpoints. Hemorrhage definitions differ across trials.
 
-### Large-core thrombectomy — benefit holds down to ASPECTS 3
-
-| Trial | n | ASPECTS / window | Primary (90-d mRS shift) | mRS 0–2 | Mortality | sICH |
-|---|---|---|---|---|---|---|
-| **SELECT2** (2023) | 352 | ASPECTS 3–5 or core ≥50 mL; ≤24 h | gOR 1.51 (1.20–1.89) | 20.3% vs 7.0% | 38.4% vs 41.5% | 0.6% vs 1.1%* |
-| **ANGEL-ASPECT** (2023) | 456 | ASPECTS 3–5, or 0–2 with core 70–100 mL; ≤24 h | gOR 1.37 (1.11–1.69) | 30.0% vs 11.6% | 21.7% vs 20.0% | 6.1% vs 2.7% |
-| **RESCUE-Japan LIMIT** (2022) | 203 | ASPECTS 3–5; ≤6 h, or 6–24 h if no FLAIR change | mRS 0–3 31.0% vs 12.7% (RR 2.43) | 14.0% vs 7.8%† | 18.0% vs 23.5% | 9.0% vs 4.9% |
-| **TENSION** (2023) | 253 | ASPECTS 3–5; ≤12 h | adj cOR 2.58 (1.60–4.15) | 16.9% vs 2.4% | 39.2% vs 51.2% (aHR 0.67, P=0.038) | 5.6% vs 5.1% |
-| **TESLA** (2024) | 300 | ASPECTS 2–5; ≤24 h | UW-mRS 2.93 vs 2.27 — PP 0.96, **missed** threshold | 14.6% vs 8.9% | 35.3% vs 33.3% | 4.0% vs 1.3% |
-| **LASTE** (2024) ‡ | — | ASPECTS ≤5, no lower limit | gOR 1.63 (1.29–2.06) | 13.3% vs 4.9% | 36.1% vs 55.5% (aRR 0.65) | — |
-
-**ATLAS** individual-patient meta-analysis (Lancet 2026; n=1,886, 6 RCTs incl. LASTE):
-shift benefit, pooled gOR 1.63 (1.42–1.88), median mRS 4 vs 5; mortality 31.1% vs 37.3%
-(aRR 0.82); sICH 1.1% vs 1.0% (36-h core-lab). NNTs **as published** — 4.2 (≥1 mRS
-point), 8.6 (mRS 0–2), 5.7 (mRS 0–3), 14.6 (mortality) — **not yet independently
-re-verified here; confirm before final sign-off.**
-
-\* SELECT2 control-arm sICH 1.1% (OpenEvidence) vs 1.2% (ChatGPT) — 1 vs 2 patients,
-denominator difference. † RESCUE mRS 0–2 from ChatGPT only. ‡ LASTE n not captured in
-this run's research; single-source (OpenEvidence only).
-
-### Extended-window thrombolysis — TNK to 24 h, only when EVT is not on hand
-
-| Trial | n | Window / population | mRS 0–1 | mRS 0–2 | sICH | Mortality |
-|---|---|---|---|---|---|---|
-| **TRACE-III** (NEJM 2024) | 516 | 4.5–24 h; LVO, perfusion mismatch, **no EVT access** | **33.0% vs 24.2%** (RR 1.37, P=0.03) | 43.6% vs 33.3% (RR 1.31) | 3.0% vs 0.8% | 13.3% vs 13.1% |
-| **OPTION** (JAMA 2026) | 570 (566 analyzed) | 4.5–24 h; **non-LVO**, perfusion mismatch, EVT excluded | **43.6% vs 34.2%** (RR 1.28; NNT 11) | 63% vs 55% (NS) | 2.8% vs 0% | 5.0% vs 3.2% |
-| **TIMELESS** (NEJM 2024) | 458 | 4.5–24 h; ICA/M1/M2, perfusion selection, 77% → EVT | not primary (ordinal mRS neutral) | 46.0% vs 42.4% (OR 1.18) | 3.2% vs 2.3% | 19.7% vs 18.2% |
-| **TNK-PLUS** (JAMA 2026) | 391 | 4.5–24 h; LVO, TNK **before EVT** vs EVT alone | not primary | 44.2% vs 43.2% (aRR 1.01, P=0.89) | 5.1% vs 2.6% | 12.7% vs 14.2% |
-| **RAISE** (NEJM 2024) | 1,412 | ≤4.5 h; reteplase 18+18 mg vs alteplase | ~79.5% vs 70.4% (diff 9.4 pts; **superior**) | not given | ~2.4% vs 2.0% (NS for sICH; any ICH 7.7% vs 4.9% — see Discover brief) | — |
-
-Pooled 18-RCT meta-analysis (OpenEvidence only): thrombolysis at 4.5–24 h, NNT 14 for
-mRS 0–1, sICH 3.2% vs 1.4% (NNH 57). 2026 AHA/ASA: Class IIa for 4.5–9 h with salvageable
-penumbra; Class IIb for 4.5–24 h in selected LVO patients who cannot get thrombectomy.
-
-### Early DOAC after AF-related stroke — start within ~4 days
-
-| Trial | n | Early vs late | Recurrent ischemic stroke | sICH | Primary composite |
-|---|---|---|---|---|---|
-| **ELAN** (NEJM 2023) | 2,013 | Early ≤48 h (minor/moderate) or days 6–7 (major) vs late days 3–4 / 6–7 / 12–14 | 30-d 1.4% vs 2.5% (OR 0.57) | 30-d 0.2% vs 0.2% | 30-d 2.9% vs 4.1% (RD −1.18) |
-| **OPTIMAS** (Lancet 2024) | 3,621 | ≤4 d vs 7–14 d | 90-d 0.6% vs 0.7% | reported within composite only | 90-d 3.3% vs 3.3% — **non-inferior** (P=0.0003), not superior |
-| **TIMING** (Circulation 2022) | 888 | ≤4 d vs 5–10 d | 90-d 3.11% vs 4.57% | **0 events either arm** | 90-d 6.89% vs 8.68% — **non-inferior** (P=0.004) |
-| **CATALYST** (Lancet 2025; IPD) | 5,441 (5,429 analyzed) | ≤4 d vs ≥5 d | **30-d 1.7% vs 2.6%** (OR 0.66, P=0.029) | 30-d 0.4% vs 0.4% (OR 1.02) | **30-d 2.1% vs 3.0%** (OR 0.70, P=0.039) |
-
-ELAN is an estimation trial (not superiority/noninferiority). 2026 AHA/ASA: early DOAC
-within ~4 days is reasonable in carefully selected patients (Class 2a, Level A) — no
-single best day. ESC 2024 dropped the 1-3-6-12-day rule. Individualize for parenchymal
-hematoma, very large infarct, or uncontrolled hypertension; get the 24-h CT/MRI first
-after IV thrombolysis.
-
-### Late-window & medium/distal-vessel EVT — expansion works, routine MeVO EVT does not
-
-| Trial | n | Population / window | Primary | Mortality | sICH |
-|---|---|---|---|---|---|
-| **MR CLEAN-LATE** (Lancet 2023) | 502 | Anterior LVO, 6–24 h, **CTA collaterals** (DAWN/DEFUSE-3-eligible excluded) | median mRS 3 vs 4; adj cOR 1.67 (1.20–2.32) | 24% vs 30% (aOR 0.72, NS) | 7% vs 2% (aOR 4.59) |
-| **ESCAPE-MeVO** (NEJM 2025) | 530 | M2-dominant/M3/M4, ACA, PCA; ≤12 h | mRS 0–1 41.6% vs 43.1% (aRR 0.95, P=0.61) | **13.3% vs 8.4%** (aHR 1.82) | 5.4% vs 2.2% |
-| **DISTAL** (NEJM 2025) | 543 | Non-dominant/co-dominant M2, M3/M4, ACA, PCA; ≤24 h | ordinal mRS cOR 0.90 (0.67–1.22, P=0.50) | 15.5% vs 14.0% | 5.9% vs 2.6% |
-
-2026 AHA/ASA cites both MeVO trials as showing no benefit of EVT over best medical
-management. **Boundary:** this is not a ban on all M2 EVT — vessel dominance, proximal
-vs distal anatomy, deficit severity, and the trial populations matter. Since 2025,
-DISCOUNT (n=161) stopped early for futility/safety with more sICH, while ORIENTAL-MeVO
-stands apart as the outlier favoring EVT (both OpenEvidence only).
-
-### Blood pressure after successful EVT — do not chase a low number
-
-| Trial | n | SBP targets | Result |
-|---|---|---|---|
-| **BP-TARGET** (Lancet Neurol 2021) | 324 | 100–129 vs 130–185 mm Hg (≤1 h, ×24 h) | Intraparenchymal hemorrhage at 24–36 h 42% vs 43% (aOR 0.96, P=0.84); hypotension 8% vs 3% |
-| **ENCHANTED2/MT** (Lancet 2022) | 821 | <120 vs 140–180 mm Hg (×72 h) | **Stopped early for harm:** worse ordinal mRS, cOR 1.37 (1.07–1.76); major disability OR 1.53 (1.18–1.97) |
-| **BEST-II** (JAMA 2023) | 120 | <140 vs <160 vs ≤180 mm Hg (×24 h) | Infarct volume 32.4 vs 50.7 vs 46.4 mL; utility-weighted mRS 0.51 vs 0.47 vs 0.58; future-trial success 25% / 14% |
-| **OPTIMAL-BP** (JAMA 2023) | 306 | <140 vs 140–180 mm Hg (×24 h) | mRS 0–2 **39.4% vs 54.4%** (OR 0.56, P=0.03); hypotension 30% vs 17% |
-
-The 2025 ACC/AHA hypertension guideline carries Class 3: Harm against SBP <140 in the
-first 24–72 h after successful reperfusion. Keep SBP ≤180/105 and avoid targets below
-140 — but a spontaneously low SBP is not an indication for vasopressors.
-
-### Basilar-artery occlusion
-
-| Trial | n | Window | mRS 0–3 | Mortality | sICH |
-|---|---|---|---|---|---|
-| **ATTENTION** (NEJM 2022) | 340 | ≤12 h | **46% vs 23%** (aRR 2.06, P<0.001) | 37% vs 55% | 5% vs 0% |
-| **BAOCHE** (NEJM 2022) | 217 | 6–24 h | **46% vs 24%** (aRR 1.81, P<0.001) | 31% vs 42% | 6% vs 1% |
-| **VERITAS** (IPD meta-analysis) ‡ | — | pooled basilar trials | 45% vs 30% (acOR 2.41) | 36% vs 45% | 5% vs <1% |
-
-Absolute reduction in poor outcome (mRS 4–6): 23 points (ATTENTION), 22 points (BAOCHE).
-VERITAS: benefit uncertain when NIHSS <10 (OpenEvidence only).
-
-### Tenecteplase vs alteplase — noninferior, not superior
-
-**AcT** (Lancet 2022; n=1,600): mRS 0–1 36.9% vs 34.8% (RD 2.1%); sICH 3.4% vs 3.2% —
-noninferior, not superior. TRACE-2 (n=1,430), ATTEST-2 (RD 1.99%), and ORIGINAL
-(RD 2.12%) were also noninferior; NOR-TEST 2A found excess sICH with TNK **0.4 mg/kg** —
-that dose is not used. (OpenEvidence only for the latter four.)
-
-**Reading the pattern:** reperfusion keeps expanding — late window by CTA collaterals,
-large core down to ASPECTS 3, basilar to 24 h — but only with imaging selection.
-Routine medium/distal-vessel thrombectomy does not help and ESCAPE-MeVO carried a
-mortality signal. Aggressive post-EVT BP lowering harms. Early DOAC (≤4 days) reduces
-recurrence without more bleeding. Extended-window TNK helps only when EVT is not on hand.
+| Decision | What the study found | Bedside implication |
+|---|---|---|
+| Early lytic | [AcT](https://pubmed.ncbi.nlm.nih.gov/35779553/) found mRS 0–1 at 90–120 days in 36.9% with TNK vs 34.8% with alteplase. It met its noninferiority margin. | Either is guideline-supported in eligible patients. The single bolus simplifies transfer. |
+| Large core | [ATLAS](https://pubmed.ncbi.nlm.nih.gov/42107392/) pooled 1,886 patients in six trials. The 90-day disability distribution favored EVT (adjusted generalized OR 1.63, 95% CI 1.42–1.88). | Discuss the images urgently. A large core alone does not decide transfer. |
+| Late TNK, selected LVO without access to EVT | [TRACE-III](https://pubmed.ncbi.nlm.nih.gov/38884324/) found 90-day mRS 0–1 in 33.0% vs 24.2% with standard care. Symptomatic ICH was 3.0% vs 0.8%. | Check salvageable tissue and access to EVT. Continue transfer efforts. |
+| Late TNK, selected non-LVO | [OPTION](https://pubmed.ncbi.nlm.nih.gov/41642827/) found mRS 0–1 in 43.6% vs 34.2% and symptomatic ICH in 2.8% vs 0%. | Discuss the imaging criteria and bleeding risk with stroke neurology. |
+| Late TNK before available EVT | [TNK-PLUS](https://pubmed.ncbi.nlm.nih.gov/42099212/) found 90-day independence in 44.2% vs 43.2% with EVT alone (P=.89). | Avoid routine late bridging in that proximal MCA population. Keep early IVT eligibility separate. |
+| Medium or distal occlusion | [DISTAL](https://pubmed.ncbi.nlm.nih.gov/39908430/) and [ESCAPE-MeVO](https://pubmed.ncbi.nlm.nih.gov/39908448/) were neutral. In [ORIENTAL-MeVO](https://pubmed.ncbi.nlm.nih.gov/42127389/), 90-day independence favored EVT (58.6% vs 46.6%), with symptomatic ICH in 4.7% vs 2.2%. | Review vessel anatomy, disability, trial eligibility and local practice with neuro-IR. The populations differ. |
+| BP after successful EVT | [OPTIMAL-BP](https://pubmed.ncbi.nlm.nih.gov/37668619/) found less independence with an intensive SBP target below 140 (39.4% vs 54.4%). | Avoid intensive lowering after successful reperfusion. |
+| AF-related stroke | [CATALYST](https://pubmed.ncbi.nlm.nih.gov/40570866/) compared DOAC starts ≤4 days vs ≥5 days. Recurrent ischemic stroke at 30 days was 1.7% vs 2.6%, symptomatic ICH 0.4% in both arms. | Consider early treatment in selected patients. Review infarct extent, hemorrhagic transformation, BP, contraindications and post-lysis imaging first. |
 
 ---
 
@@ -400,21 +280,8 @@ recurrence without more bleeding. Extended-window TNK helps only when EVT is not
 
 - **Large-core thrombectomy:** SELECT2, ANGEL-ASPECT and TENSION support treatment in selected large-core populations. **TESLA missed its primary efficacy threshold**, and should not be listed as independently positive. Use the 2026 selection framework and involve the thrombectomy team promptly. [TESLA primary report](https://doi.org/10.1001/jama.2024.13933).
 
-- **Short DAPT, not long.** For minor stroke / high-risk TIA, **21 days** of aspirin+clopidogrel
-  (CHANCE/POINT) beats aspirin alone; beyond 21 days you only add bleeding. **THALES** offers
-  ticagrelor+ASA.
-- **Anticoagulate AF early — it reduces recurrence.** **CATALYST** (Lancet 2025; pooling ELAN/OPTIMAS/
-  TIMING) shows **early DOAC ≤4 days lowers** recurrent ischemic stroke/sICH at 30 days **with no
-  excess sICH** — early is now preferred, not just tolerated. The 1-3-6-12 wait is out.
-- **Post-EVT, don't over-lower BP.** The **2025 ACC/AHA hypertension guideline** flags **SBP <140 in
-  the first 24–72 h after successful reperfusion as Class 3: Harm.**
-- **The cliffs tables above carry the numbers.** MR CLEAN-LATE widened late-window EVT by CTA
-  collaterals (adj cOR 1.67); routine medium/distal-vessel EVT failed (DISTAL, ESCAPE-MeVO — the
-  latter with a mortality signal, 13.3% vs 8.4%); post-EVT BP trials agree — <120 harms
-  (ENCHANTED2/MT, cOR 1.37), <140 reduces independence (OPTIMAL-BP, 39% vs 54%), 100–129 doesn't
-  reduce hemorrhage (BP-TARGET); ELAN/OPTIMAS/TIMING/CATALYST pin early DOAC at ≤4 days.
-- **Chase LDL <70** with a high-intensity statin (± ezetimibe/PCSK9); treat the **mechanism**, not
-  just "a stroke."
+- **Choose the antithrombotic by mechanism.** Short-course dual antiplatelet therapy applies to selected noncardioembolic events. For AF, see the timing data above and the [valve and bleeding-risk checks](prevention.md).
+- **After successful EVT**, avoid intensive SBP lowering. For long-term vascular targets, see [secondary prevention](prevention.md).
 
 **Key sources:** 2026 AHA/ASA acute ischemic stroke guideline & *Target: Stroke* time goals; DAWN;
 DEFUSE-3; SELECT2; ANGEL-ASPECT; TENSION; TESLA; LASTE; ATLAS (meta-analysis); ATTENTION; BAOCHE;
@@ -428,10 +295,9 @@ POINT; THALES; ELAN; OPTIMAS; TIMING; CATALYST; 2025 ACC/AHA hypertension guidel
    Stroke. 2026](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513).
 2. Nogueira RG, et al. [*Thrombectomy 6–24 h after stroke with mismatch (DAWN).* NEJM. 2018](https://www.nejm.org/doi/full/10.1056/NEJMoa1706442);
    Albers GW, et al. *DEFUSE-3.* NEJM. 2018.
-3. **Large-core thrombectomy:** trials used different imaging and time criteria; TESLA did not meet its primary efficacy threshold. The [ATLAS individual-patient meta-analysis](https://www.sciencedirect.com/science/article/pii/S0140673626008767) (Lancet 2026) supports pooled benefit (NNT 4.2 for improvement by at least one mRS point, 8.6 for independence, 14.6 for mortality). **Basilar:** [ATTENTION](https://doi.org/10.1056/NEJMoa2206317) and [BAOCHE](https://doi.org/10.1056/NEJMoa2207576) were both published in **2022**. Use the current guideline’s selection criteria above.
+3. **Large-core thrombectomy:** trials used different imaging and time criteria; TESLA did not meet its primary efficacy threshold. The [ATLAS individual-patient meta-analysis](https://www.sciencedirect.com/science/article/pii/S0140673626008767) (Lancet 2026) supports pooled functional benefit. **Basilar:** [ATTENTION](https://doi.org/10.1056/NEJMoa2206317) and [BAOCHE](https://doi.org/10.1056/NEJMoa2207576) were both published in **2022**. Use the current guideline’s selection criteria above.
 4. **Extended-window tenecteplase:** TRACE-III (NEJM 2024, LVO 4.5–24 h without EVT); OPTION (JAMA
-   2026, non-LVO mismatch 4.5–24 h); TNK-PLUS (JAMA 2026, pre-EVT bridging); **TIMELESS** (negative
-   when EVT immediately available). **Reteplase:** RAISE (NEJM 2024) — superior to alteplase for 90-day
+   2026, non-LVO mismatch 4.5–24 h); TNK-PLUS (JAMA 2026, pre-EVT bridging); **TIMELESS** (neutral in a population where most underwent EVT). **Reteplase:** RAISE (NEJM 2024) — superior to alteplase for 90-day
    excellent outcome.
 5. Wang Y, et al. *CHANCE*; Johnston SC, et al. *POINT* — 21-day DAPT in minor stroke/high-risk TIA;
    *THALES* — ticagrelor+aspirin.
@@ -455,5 +321,3 @@ POINT; THALES; ELAN; OPTIMAS; TIMING; CATALYST; 2025 ACC/AHA hypertension guidel
     meta-analysis (Lancet 2026).
 
 *Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
-
-*Cliffs audit, 28 November 2026: the trial numbers in the "Major stroke trials — 2020–2025 cliffs" section were verified by running identical questions through OpenEvidence (Osler) and clinician ChatGPT and comparing the two answers — large-core, extended-window lysis, early DOAC timing, and late-window/MeVO/BP/basilar trials agree across both tools on every headline number used. **Single-source (OpenEvidence only, not cross-checked):** LASTE, VERITAS, the pooled 18-RCT extended-window meta-analysis (NNT 14), TRACE-2/ATTEST-2/ORIGINAL/NOR-TEST 2A, and DISCOUNT/ORIENTAL-MeVO — flagged ‡ in the tables. **Not used:** INTERACT4 (ChatGPT-only, with an unresolved subgroup attribution) and a ChatGPT OPTIMAS sICH figure (90-day 2.4% vs 2.3%) that OpenEvidence contradicts — OPTIMAS sICH is reported only within its 90-day composite. ARAMIS mRS 0–1 numbers were not legibly captured in either tool and are omitted. The ATLAS NNTs (4.2 / 8.6 / 5.7 / 14.6) remain flagged as published-but-unverified: ChatGPT could not confirm the mRS 0–2 or endpoint-specific NNTs from the accessible final ATLAS abstract, and the frequently quoted 19.5% vs 7.5% independence rates trace to earlier summaries, not the final ATLAS IPD analysis.*

@@ -9,6 +9,9 @@ are common — but **much of it is treatable *contributors*, not fixed damage.**
 rehabilitate what remains. TRACK-TBI found **13.5% of mTBI** patients had a poor cognitive outcome at
 1 year (vs 4.5% of controls), **memory and processing speed** most affected.
 
+!!! danger "🚩 New confusion or deteriorating alertness"
+    New confusion, inability to stay awake, slurred speech, a seizure or focal weakness after head injury needs [emergency assessment](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html). Defer routine outpatient testing.
+
 !!! note "Impairment profiles are heterogeneous — treat the profile, not a label"
     At 6 months (TRACK-TBI), the dominant deficit in **moderate–severe** TBI was **processing speed
     (42%)**, then **memory (27%)** and **executive function (20%)**; in **mTBI**, processing speed
@@ -97,6 +100,10 @@ rehabilitate what remains. TRACK-TBI found **13.5% of mTBI** patients had a poor
 *Military note:* objective **neuropsych findings (with PVTs)** carry weight in retention/DES decisions,
 and **RBANS** predicts return-to-duty vs medical retirement — document them. See the
 [TBI hub](index.md) for the retention/aeromedical framing.
+
+## 📚 Discover — evidence brief
+
+A memory complaint can have several reversible contributors. [VA/DoD guidance](https://www.healthquality.va.gov/guidelines/Rehab/mtbi/VADoDmTBICPGFinal508.pdf#page=67) supports a short trial of clinician-directed rehabilitation when deficits persist after addressing sleep, pain, mood and other contributors. Pick a functional outcome, such as managing appointments, and reassess it.
 
 ## References
 

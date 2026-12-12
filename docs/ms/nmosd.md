@@ -80,8 +80,7 @@ of alternatives.
 
 1. **Recognise the pattern** — LETM, severe/bilateral optic neuritis, or area postrema syndrome.
 2. **Send cell-based AQP4-IgG and MOG-IgG immediately**, before steroids where possible.
-3. **Treat the attack hard and early** — steroids **and** PLEX. Do not wait to see if steroids work
-   in a severe attack.
+3. **Treat promptly with high-dose steroids.** For severe attacks, call apheresis at presentation. Consider concurrent exchange. Escalate early if recovery is insufficient.
 4. **Start maintenance therapy without waiting for a second attack.** In AQP4-positive NMOSD,
    the first attack is sufficient indication.
 5. **Choose an FDA-approved agent** over off-label rituximab where access permits.
@@ -93,21 +92,14 @@ of alternatives.
 
 ## Acute attack treatment
 
-!!! orderset "Step 1 — steroids AND plasma exchange, together"
-    - **Methylprednisolone 1000 mg IV daily × 5 days.**
-    - **PLEX 5–7 exchanges over 10–14 days**, typically every other day.
-
-    **The key difference from MS:** in NMOSD, **PLEX is not rescue therapy — it is first-line
-    alongside steroids** for any severe attack. Do not run a full steroid course, wait, reassess,
-    and only then consider exchange. Earlier PLEX predicts better visual and motor outcomes, and
-    the therapeutic window is measured in days.
-
-    For a severe attack — poor acuity, dense myelitis — **start both in parallel.**
+!!! orderset "Step 1 — start treatment and assess the need for early exchange"
+    - **Methylprednisolone 1,000 mg IV daily for 3–5 days** for an adult attack, with monitoring and a taper plan.
+    - **Severe visual loss, dense myelitis or prior poor steroid response** → arrange apheresis consultation immediately. Consider upfront plasma exchange (PLEX), including concurrent treatment in severe attacks. If access is limited, initiate transfer discussions now.
+    - Document objective visual, motor and respiratory function. If recovery on steroids is inadequate, **start apheresis early**. A typical course uses about five treatments daily or on alternate days, individualized with the apheresis team. [NEMOS recommendations A1–A6](https://pmc.ncbi.nlm.nih.gov/articles/PMC10770020/)
 
 !!! orderset "Step 2 — if refractory"
-    - **IVIG 0.4 g/kg/day × 5 days** where PLEX is unavailable or contraindicated.
-    - Escalate maintenance therapy immediately; a breakthrough attack means the current regimen
-      has failed.
+    - Reassess the diagnosis and discuss repeat attack treatment with neuroimmunology. IVIG evidence comes from small case series. Lack of onsite exchange capacity should prompt urgent transfer assessment.
+    - Review adherence, treatment timing and the maintenance plan after a breakthrough attack.
     - Consider **prolonged oral steroid taper** as a bridge while maintenance therapy takes effect —
       unlike in MS, bridging matters here because the relapse risk is immediate and high.
 

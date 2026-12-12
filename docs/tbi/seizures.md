@@ -4,9 +4,10 @@
 
 *Part of the [TBI work-up & comorbidities](index.md) hub.*
 
-**One-liner:** distinguish **early provoked seizures** from **post-traumatic epilepsy (PTE)**, and know
-the one rule that trips people up — **prophylaxis is a 7-day intervention that does *not* prevent
-epilepsy.**
+**One-liner:** separate early seizure prevention, treatment of a documented seizure, and the risk of later epilepsy. These are three different decisions.
+
+!!! danger "🚩 A seizure after a head injury needs emergency assessment"
+    Stabilize, check glucose and assess for intracranial injury now. **Convulsing at 5 minutes or recurring without recovery** → activate the [status pathway](../seizure/index.md#status-epilepticus-the-timed-escalation-ladder-the-code). Persistent unexplained impaired consciousness warrants urgent EEG assessment. A prophylactic dose is inadequate treatment for status.
 
 ## Know the risk — it stratifies sharply by severity
 
@@ -31,17 +32,10 @@ epilepsy.**
 
 ## Acute management
 
-!!! orderset "Early-seizure prophylaxis — a 7-day intervention"
-    - **Who gets it:** moderate–severe TBI **with intracranial bleeding / risk factors** → **7 days**
-      of prophylaxis. **Not recommended** in TBI **without intracranial bleeding** or in **isolated
-      traumatic SAH** (2024 ACS).
-    - **Agent — levetiracetam is preferred:** **levetiracetam 500–1000 mg IV/PO q12h** (or ~20 mg/kg
-      load) **or phenytoin** (20 mg/kg load then maintenance with levels). Meta-analyses show
-      **equivalent efficacy** (OR ~0.85), but levetiracetam has **fewer interactions, no drug-level
-      monitoring, and shorter ICU stays** — but the penetrating-TBI guideline does **not** establish a superior agent.
-    - **Blunt injury without a seizure: start early, usually stop at 7 days.** A clinical/electrographic
-      seizure changes the question from prophylaxis to treatment; discuss duration with neurology. AAN (Level A) — start ASAP after **severe** TBI to reduce early
-      PTS; **do not continue beyond 7 days** (Level B).
+!!! orderset "Seizure-free adults after blunt TBI — decide and document a stop date"
+    - **Hospitalized moderate-to-severe TBI with acute imaging abnormalities and no clinical or electrographic seizure** → assess injury risk, adverse effects and local trauma protocol. [NCS 2024](https://pubmed.ncbi.nlm.nih.gov/38316735/) allows prophylaxis or observation. The recommendation is weak.
+    - **If prophylaxis is chosen**, NCS weakly favors levetiracetam over phenytoin/fosphenytoin and a short course **≤7 days from injury**. Use the local trauma dosing protocol, including renal adjustment. Enter the stop date when ordering.
+    - **If a seizure occurs**, treat it and ask neurology to set duration. Use the separate penetrating-injury guidance below for penetrating trauma.
     - **Mild/moderate TBI:** the benefit is small — a 2024 JAMA Neurology meta-analysis found an
       absolute risk reduction of **0.6% (NNT 167)** — weigh against ASM harms and the real risk of
       **inappropriate continuation** past 7 days.
@@ -70,7 +64,7 @@ epilepsy.**
 
 ## Late seizures & follow-up
 
-!!! orderset "Late (>7-day) unprovoked seizure = post-traumatic epilepsy"
+!!! orderset "Late unprovoked seizure (>7 days) — assess recurrence risk"
     - A late **unprovoked** seizure warrants urgent neurology review, MRI/EEG, and a treatment decision.
       Epilepsy can be diagnosed after one seizure **when the estimated 10-year recurrence risk is
       ≥60%** (often after severe structural TBI); do not presume that every remote mild concussion
@@ -100,6 +94,10 @@ epilepsy.**
 *Military note:* post-traumatic **epilepsy** is handled as any seizure disorder (AR 40-501 3-31i /
 DoDI 6130.03 Vol 2 **5.26.k → action on diagnosis of epilepsy**; separate flying-duty standards apply) — see the
 [TBI hub](index.md) and [seizure page](../seizure/index.md).
+
+## 📚 Discover — evidence brief
+
+Prophylaxis targets early seizures. No evidence establishes that routinely extending it prevents later epilepsy. The [NCS guideline](https://pubmed.ncbi.nlm.nih.gov/38316735/) addresses patients without seizures. Once an unprovoked seizure has occurred, the [ILAE definition](https://www.ilae.org/guidelines/definition-and-classification/the-2014-definition-of-epilepsy-a-perspective-for-patients-and-caregivers) allows diagnosis after one event if the estimated recurrence risk is at least 60% over ten years.
 
 ## References
 

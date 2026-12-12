@@ -2,15 +2,7 @@
 
 <span class="reviewed-stamp">Last reviewed: July 2026</span>
 
-**One-liner:** a seizure is sudden, hypersynchronous cortical firing; **status epilepticus is the
-neurologic code** — treat it on a **clock**, escalate on schedule, and **don't under-dose the
-benzo** (the single most common mistake). This page covers the code, the first-seizure work-up, and
-picking an antiseizure medication (ASM).
-
-> *The ER consult usually sounds like:* "Known-or-unknown epileptic, two witnessed seizures, got 4 of
-> Ativan, now not responding — should I load them with something, and you're admitting, right?" The
-> answer to "load them?" is **yes, now** — and check whether that "not responding" is **postictal or
-> ongoing *nonconvulsive* status.**
+**One-liner:** Ongoing convulsions at 5 minutes or recurrent convulsions without recovery need immediate treatment. Go straight to the [adult status orders](#status-epilepticus-the-timed-escalation-ladder-the-code). For children, use the [pediatric emergency pathway](../presentation/pediatric-neurology.md).
 
 !!! danger "🚩 Status epilepticus — recognize it and start the clock"
     - **Definition (ILAE two-timepoint):** treat at **t1** (the seizure won't self-terminate) —
@@ -18,17 +10,23 @@ picking an antiseizure medication (ASM).
       awareness** and 10–15 min for absence; **or ≥2 seizures without recovery** between them. **t2**
       (risk of long-term injury) is ~30 min for GTC. Bottom line: **GTC at 5 min = treat now**, and
       don't wait 30 minutes for anything.
-    - **"Stopped but won't wake up" = nonconvulsive status until proven otherwise** — get **urgent
-      cEEG.** Persistent altered consciousness after visible convulsions stop is NCSE in up to ~20%.
+    - **Convulsions stopped but the patient is still unresponsive?** Assess airway, ventilation, glucose, medications and the cause. Postictal suppression, sedative effect and ongoing electrographic seizures can look alike. Get urgent neurology input and arrange continuous EEG. [ACNS](https://pmc.ncbi.nlm.nih.gov/articles/PMC4435533/) highlights no clear improvement by 10 minutes or impaired consciousness beyond 30 minutes after apparent cessation. Escalate earlier if concerned. Do not delay treating ongoing status.
     - **Under-dosing benzodiazepines** (and then blaming the "refractory" seizure) is the classic
       error — give the **full weight-based dose.**
     - **Find and fix the cause in parallel** — a seizure from **hypoglycemia, hyponatremia, a toxin,
-      or eclampsia** won't stop on ASMs until the cause is corrected.
+      or eclampsia** needs cause-specific treatment alongside seizure control.
 
 ## Status epilepticus — the timed escalation ladder (the code)
 
+!!! orderset "Adult convulsive status — first 20 minutes"
+    1. **Support airway and ventilation, monitor and check glucose now.** Correct hypoglycemia immediately. Add thiamine for deficiency risk without delaying glucose or seizure treatment.
+    2. **At 5 minutes or on recurrence without recovery**, count prior doses. Give **lorazepam 0.1 mg/kg IV (max 4 mg)**, which may be repeated once if still convulsing. **Without IV access** give **midazolam IM once** (10 mg if >40 kg, 5 mg if 13–40 kg).
+    3. **Ongoing seizures despite adequate benzodiazepine** → **levetiracetam 60 mg/kg IV (max 4,500 mg) over 10 min** or one of the alternatives in Step 2. Call neurology and ICU, arrange cEEG and treat the cause. If both lines fail, proceed to Step 3 immediately.
+
+**Full protocol and alternatives** — use this to expand the steps above. Count all doses already given.
+
 !!! orderset "Step 0 — Stabilize (0–5 min)"
-    - **ABCs**, O₂, position, suction; **IV access ×2**; **continuous ECG, BP, SpO₂.**
+    - Support **airway, breathing and circulation**. Position, suction, oxygenate and ventilate as needed. Establish IV access and monitor ECG, BP and SpO₂ continuously.
     - **Point-of-care glucose** — if low, **D50W 50 mL IV** (or local IV dextrose protocol), with prompt
       glucose recheck. Give thiamine promptly in malnutrition/alcohol-use risk, **but never delay
       correction of hypoglycemia while waiting for thiamine**.
@@ -40,17 +38,20 @@ picking an antiseizure medication (ASM).
       ABG, β-hCG, PO₄; **ECG.**
 
 !!! orderset "Step 1 — First-line benzodiazepine (5–20 min) — give the FULL dose"
-    Pick by access; **these are frequently under-dosed** — use the real weight-based dose and **repeat
-    once** if still seizing.
+    **Convulsing at 5 minutes or recurring without recovery? Give one full dose now.** Count rescue
+    medication already given by family or EMS. Support ventilation and prepare the next drug in parallel.
+    These are [AES](https://www.acep.org/siteassets/uploads/uploaded-files/acep/clinical-and-practice-management/clinical-policies/aesconvulsivestatusepilepticus.pdf#page=11) regimens for the adult pathway.
 
-    - **IV lorazepam 0.1 mg/kg (max 4 mg/dose), may repeat ×1** — first choice if IV is in.
-    - **No IV? IM midazolam 10 mg** (>40 kg) — **RAMPART** showed IM midazolam is **at least as good as
-      IV lorazepam** and faster to give; also **intranasal/buccal midazolam.**
-    - **IV diazepam 0.15–0.2 mg/kg (max 10 mg)**, or **rectal diazepam 0.2 mg/kg** if no IV.
+    - **IV available — lorazepam 0.1 mg/kg IV (max 4 mg/dose)**. May repeat once for persistent convulsions.
+    - **No IV — midazolam IM once**, **10 mg if >40 kg** or **5 mg if 13–40 kg**. The AES algorithm specifies a single IM dose. Obtain access for the next step.
+    - **Alternative IV — diazepam 0.15–0.2 mg/kg IV (max 10 mg/dose)**. May repeat once if needed.
+    - Use the [pediatric pathway](../presentation/pediatric-neurology.md) for children. Intranasal, buccal and rectal rescue products have separate dosing instructions.
 
-!!! orderset "Step 2 — Second-line ASM (20–40 min) — choose by the patient (ESETT)"
-    **ESETT (NEJM 2019) found levetiracetam, fosphenytoin, and valproate stop ~45–47% of
-    benzo-refractory status — no winner.** So **pick by the patient**, give the full load IV:
+!!! orderset "Step 2 — Still seizing despite adequate benzodiazepine treatment"
+    **Give one IV load now.** The phase times are guideposts. Do not wait for the clock to reach 20 minutes.
+    [ESETT](https://pmc.ncbi.nlm.nih.gov/articles/PMC7241415/) infused each study drug over **10 minutes**.
+    About half had no clinically apparent seizures and improved responsiveness at 60 minutes without
+    additional anticonvulsants. That was the study endpoint, not a reason to wait an hour to escalate.
 
     - **Levetiracetam 60 mg/kg IV (max 4500 mg)** — fewest interactions/contraindications; a good
       default (esp. cardiac/hepatic disease, pregnancy).
@@ -89,12 +90,6 @@ picking an antiseizure medication (ASM).
       the **allopregnanolone (brexanolone) RCT was negative** — no proven pharmacologic agent exists
       for super-refractory SE beyond anesthetics (+ immunotherapy for autoimmune causes).
     - Wean anesthetics slowly once seizure-free ~24–48 h; neurology + epileptology on board.
-
-!!! orderset "Copy-paste — first 20 minutes"
-    - **Glucose now**; D50 + thiamine if low.
-    - **Lorazepam 4 mg IV** (or **midazolam 10 mg IM** if no IV) — **repeat ×1** if seizing at ~5 min.
-    - **Levetiracetam 60 mg/kg IV** (or fosphenytoin/valproate by patient) as the seizure continues.
-    - **cEEG, ICU, and treat the cause.** No sub-therapeutic benzos, no delay to second-line.
 
 !!! warning "Toxin-driven seizures — the antidote matters"
     - **INH (isoniazid):** benzodiazepine **+ pyridoxine (vitamin B6) ~70 mg/kg, max 5 g.**

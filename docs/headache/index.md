@@ -4,20 +4,16 @@
 
 **One-liner:** Screen for secondary headache that needs urgent treatment, then identify and treat the primary phenotype. The patient may know their usual migraine better than the chart does. Ask what is different tonight.
 
-*Scale of the problem (GBD 2023):* headache disorders affect **~2.9 billion people** and are the
-**6th leading cause of health loss** worldwide, with **~2× the disability burden in women.**
-**Tension-type headache is the most *prevalent*** (~25%), but **migraine causes ~90% of headache
-disability** — and **medication overuse drives a large share of both**, so the MOH screen below earns
-its place.
+**Sudden maximal pain?** Go straight to the [thunderclap pathway](#thunderclap).
 
 !!! danger "🚩 Red flags — the full SNNOOP10 screen (any hit changes your pathway)"
     | Flag | Worry | Do now |
     |---|---|---|
-    | **S** — **Systemic** symptoms (fever, weight loss) | Meningitis, abscess, systemic illness | Labs, **LP** (image first if focal/↓LOC/papilledema) |
+    | **S** — **Systemic** symptoms (fever, weight loss) | Meningitis, abscess, systemic illness | [Suspected meningitis](../neuroinfections/index.md) → blood cultures and immediate empiric therapy. LP first only if safe and without meaningful delay. If imaging is needed, treat before imaging. |
     | **S** — **Secondary risk factors** (HIV, immunosuppression) | Opportunistic infection, abscess | LP + targeted imaging |
     | **N** — **Neoplasm** history | Brain metastasis, primary tumor | **MRI brain with contrast** |
-    | **N** — **Neurologic** deficit / ↓ consciousness / seizure | Mass, stroke, encephalitis | **MRI** (CT if emergent) |
-    | **O** — **Onset** sudden / thunderclap (max <1 min) | SAH, RCVS, dissection, CVST, apoplexy | **Non-contrast CT (6-h rule below)** → LP/CTA/MRV |
+    | **N** — **Neurologic** deficit / ↓ consciousness / seizure | Mass, stroke, encephalitis | **Emergency assessment now**. For sudden focal deficits activate the [stroke pathway](../stroke/index.md). |
+    | **O** — **Onset** sudden / thunderclap (max <1 min) | SAH, RCVS, dissection, CVST, apoplexy | **Emergency noncontrast CT now**, then use the pathway below |
     | **O** — **Older** age (new/progressive >50) | GCA, mass | **ESR/CRP** (start steroids if GCA likely), MRI |
     | **P** — **Pattern change** / progressive | New secondary process | Re-work up as a new headache |
     | **P** — **Papilledema** | ↑ICP (IIH, mass, CVST) | MRI **+ MRV**, then LP with **opening pressure** |
@@ -33,13 +29,13 @@ its place.
     *Reassuring:* an established, stereotyped, self-resolving headache with a **normal exam** and
     **no red flags** — that is where primary headache lives.
 
-!!! tip "Thunderclap workup — the 6-hour CT rule"
-    - **Non-contrast CT within 6 h of onset is ~99% sensitive for SAH** — a **negative CT in a
-      neurologically intact patient presenting <6 h reasonably excludes SAH without an LP** (2023
-      AHA/ASA).
-    - **>6 h from onset:** CT sensitivity falls (~86–97%) — **do an LP for xanthochromia** if
-      suspicion remains, and **CTA/MRV** for RCVS/dissection/CVST.
-    - The **Ottawa SAH Rule** (100% sensitive) can screen out low-likelihood patients before imaging.
+## Thunderclap headache { #thunderclap }
+
+!!! orderset "Emergency CT and what to do with the result"
+    1. **Emergency assessment and noncontrast head CT now.** Record onset, scan time, level of consciousness and neurologic deficits. If blood is present, activate the [SAH pathway](../stroke/subarachnoid-hemorrhage.md) immediately.
+    2. **Negative CT with presentation >6 hours after onset or a new neurologic deficit at any time** → LP when safe to evaluate for SAH. If unsafe, escalate immediately for specialist-directed testing.
+    3. **Within 6 hours, no new deficit, high-quality scan read by a board-certified neuroradiologist** → a negative CT can reasonably exclude aneurysmal SAH. If timing or quality is uncertain or suspicion remains high, continue evaluation.
+    4. **Still unexplained?** Assess for RCVS, dissection, venous thrombosis and other secondary causes. Choose vascular or venous imaging to match the concern. An early negative CT does not clear every cause of thunderclap headache.
 
 !!! tip "When NOT to image (AHS Grade A) — avoid the reflex MRI"
     **Neuroimaging is not needed for headaches consistent with migraine when the neurologic exam is
@@ -141,11 +137,21 @@ older patients. A normal neuro exam is a large part of what makes a primary head
 
 ---
 
-The headache vertical is complete: **[Migraine](migraine.md)**,
+Choose the next guide by phenotype. **[Migraine](migraine.md)**,
 **[Cluster & TACs](cluster-tac.md)**, **[Trigeminal neuralgia](trigeminal-neuralgia.md)**,
 **[Medication overuse headache](medication-overuse.md)**,
 **[New daily persistent headache](new-daily-persistent.md)**, and
 **[Post-traumatic headache](post-traumatic.md)**.
+
+## 📚 Discover — evidence brief
+
+A normal CT answers a narrower question than “can this patient go home?” The [AHA/ASA SAH pathway](https://www.ahajournals.org/doi/10.1161/STR.0000000000000436) depends on scan timing, interpretation and the neurologic examination. For suspected bacterial meningitis, [NICE NG240](https://www.nice.org.uk/guidance/ng240/chapter/Recommendations) puts antibiotics ahead of imaging when imaging is needed.
+
+*Scale of the problem (GBD 2023):* headache disorders affect **~2.9 billion people** and are the
+**6th leading cause of health loss** worldwide, with **~2× the disability burden in women.**
+**Tension-type headache is the most *prevalent*** (~25%), but **migraine causes ~90% of headache
+disability** — and **medication overuse drives a large share of both**, so the MOH screen below earns
+its place.
 
 ## References
 

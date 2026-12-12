@@ -56,7 +56,7 @@ risk → admit / urgent work-up.***
 2. **Risk-stratify** (ABCD², dual/crescendo pattern, known AF/carotid disease).
 3. **Complete the same-day work-up** (order set).
 4. **Start antithrombotic + statin now** (below) — before results are all back.
-5. **Mechanism-directed prevention:** AF → **early DOAC**; symptomatic carotid → **revascularize
+5. **Mechanism-directed prevention:** AF → **assess anticoagulation and valve status**; symptomatic carotid → **revascularize
    within 2 weeks**; ESUS → monitoring.
 6. **Disposition:** admit high-risk; otherwise a **rapid-access TIA pathway** with prevention started.
 
@@ -75,37 +75,22 @@ risk → admit / urgent work-up.***
 
 ## Start secondary prevention immediately
 
-!!! orderset "Antithrombotic + statin — start today (don't wait for the work-up)"
-    - **High-risk TIA (ABCD² ≥4) or minor stroke: 21-day DAPT.** **Aspirin + clopidogrel** (clopidogrel
-      300–600 mg load → 75 mg/day; ASA 81 mg) for **21 days**, then **single agent** — benefit is
-      concentrated in the first 21 days (**CHANCE/POINT**); longer DAPT only adds bleeding.
-        - **DAPT is for the *non-reperfusion, non-revascularization* patient** — the trials excluded
-          those for whom **thrombolysis, thrombectomy, or carotid revascularization** was indicated.
-          Sort out the reperfusion/carotid question *first.*
-        - **The window is wider than you think — up to 72 h.** **INSPIRES** (NEJM 2023, China,
-          n≈6,100) showed clopidogrel+aspirin started **within 72 h** still cut 90-day stroke (7.3% vs
-          9.2%) at the cost of more (still low) bleeding — a patient seen 1–3 days out **can still
-          benefit** (Asian-population data; generalizability less certain, as with CHANCE).
+!!! orderset "Before the first antiplatelet dose — check mechanism, bleeding and procedures"
+    - **Noncardioembolic high-risk TIA (ABCD² ≥4) or minor stroke (NIHSS ≤3)** without IV thrombolysis and with acceptable bleeding risk → start [aspirin plus clopidogrel](index.md#not-a-reperfusion-candidate-start-antiplatelet-therapy) **within 24 hours**. Switch to one agent after 21 days unless there is a separate indication.
+        - Coordinate with stroke and vascular teams before loading if reperfusion or urgent revascularization is planned.
+        - **24–72 hours after onset?** The [2026 guideline](https://eguideline.guidelinecentral.com/i/1542862-aha-asa-early-management-of-acute-ischemic-stroke-2026/42) supports selected noncardioembolic mild strokes (NIHSS ≤5) or high-risk TIAs (ABCD² ≥4), without IVT, with a presumed atherosclerotic cause such as relevant ≥50% stenosis or an acute infarct pattern attributable to large-artery atherosclerosis. Review imaging with stroke neurology.
         - **Ticagrelor + aspirin** (THALES) is an alternative — but **flag the bleeding signal:** it
           cut stroke/death (5.5% vs 6.6%) **at the cost of more fatal bleeding/ICH (0.4% vs 0.1%).**
-          It's **preferred in CYP2C19 loss-of-function carriers** (**CHANCE-2**; LOF present in ~25% of
+          It may be considered in **selected CYP2C19 loss-of-function carriers** (**CHANCE-2**; LOF present in ~25% of
           White and ~60% of East Asian patients; benefit concentrated in the **first week** and in
           *lower*-risk carriers), if genotyping is available.
-    - **Lower-risk TIA:** **single antiplatelet** — **aspirin or clopidogrel** (ASA-dipyridamole is no
-      longer preferred/widely available).
-    - **High-intensity statin — atorvastatin 80 mg**, target **LDL <70** (2026 dyslipidemia guideline; assess the ASCVD risk category) — escalate
-      **ezetimibe → PCSK9 inhibitor** to get there. *(European ESC/EAS guidance targets **<55** for
-      very-high-risk ASCVD, which includes most atherosclerotic stroke/TIA — a stricter goal worth
-      knowing.)*
+    - **Lower-risk noncardioembolic TIA** → single antiplatelet if eligible (e.g., aspirin 81 mg PO daily after the initial dose).
+    - **Atherosclerotic disease** → start a high-intensity statin if appropriate (e.g., atorvastatin 80 mg PO daily). [US LDL-C goals](https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia/top-things-to-know) are **<55 mg/dL** for very-high-risk ASCVD and **<70 mg/dL** for other clinical ASCVD. Recheck and intensify if needed.
     - **Blood pressure** control toward **<130/80** once stable.
     - **Full detail + the mechanism-by-mechanism playbook: [Stroke prevention page](prevention.md).**
 
 === "Atrial fibrillation"
-    **Anticoagulate — a DOAC** (over warfarin for non-valvular AF), and **start early** — after a
-    *TIA* (no infarct) begin within a day or two. **CATALYST** (Lancet 2025, IPD meta-analysis,
-    n=5,441) confirms early DOAC (≤4 days) even after ischemic *stroke* **lowers** the 30-day composite
-    (2.1% vs 3.0%, OR 0.70) **with no excess sICH** — so don't sit on it. **LAAO** if anticoagulation
-    is contraindicated.
+    With AF and a true TIA (no infarct), assess for anticoagulation promptly once hemorrhage and contraindications are excluded. Check renal function, interactions and valve disease. Use warfarin for a mechanical valve or moderate-to-severe mitral stenosis. Otherwise a DOAC is generally preferred. With infarction, use the [stroke timing assessment](index.md#major-stroke-trials-20202025-cliffs).
 
 === "Symptomatic carotid stenosis"
     **70–99% (or 50–69% in selected patients): revascularize within 2 weeks** (CEA first-line; CAS/
@@ -120,7 +105,7 @@ risk → admit / urgent work-up.***
       12 months** (vs ~2–5% with external monitors); worth it even in *non-cryptogenic* stroke
       (STROKE-AF: ~12%). Anticoagulate by **device-AF duration thresholds** (≥24 h + CHA₂DS₂-VASc ≥2 → anticoagulation is reasonable after shared assessment; <5 min without another indication → do not anticoagulate) — per the 2024 ACC arrhythmia-monitoring pathway; full detail on
       the [prevention page](prevention.md).
-    - **PFO closure** for selected adults 18–60 with an **imaging-confirmed otherwise-cryptogenic ischemic stroke**, after exclusion of other mechanisms; **isolated TIA alone is not the established closure-trial population**. Assess high-risk PFO
+    - **PFO closure assessment** for selected adults 18–60 with an **imaging-confirmed otherwise-cryptogenic nonlacunar ischemic stroke**, after exclusion of other mechanisms; **isolated TIA alone is not the established closure-trial population**. Assess high-risk PFO
       features (use the PASCAL classification).
 
 ## Disposition
@@ -149,9 +134,7 @@ risk → admit / urgent work-up.***
   it a stroke. **~Half of clinical TIAs are actually infarcts on MRI.**
 - **The danger is immediate** — highest stroke risk in the first 48 h, so **same-day imaging + started
   prevention**; rapid TIA pathways cut recurrent stroke **~80%.**
-- **21-day DAPT** for high-risk TIA/minor stroke (CHANCE/POINT), then single agent — **and the window
-  extends to 72 h** (INSPIRES), so a patient seen days out still benefits; ticagrelor+ASA / CHANCE-2
-  for CYP2C19 LOF. Add **high-intensity statin to the risk-based LDL goal**; **BP <130/80.**
+- **Write the stop date.** Use 21 days of aspirin plus clopidogrel in eligible noncardioembolic presentations, then one agent. The 24–72 hour evidence comes from a selected atherosclerotic population. A high ABCD² score alone cannot establish the mechanism.
 - **ABCD² is effectively retired as a triage gate** (2023 AHA/ASA ED statement) — ~20% of ABCD²<4
   had serious findings; **image everyone, let imaging + mechanism decide.** The **Canadian TIA Score**
   (AUC ~0.70 vs ~0.60) is the better tool. A **negative early DWI (<3–4.5 h) can be falsely
@@ -159,7 +142,7 @@ risk → admit / urgent work-up.***
 - **Sort out reperfusion/carotid before DAPT** — DAPT eligibility assumes thrombolysis/thrombectomy/
   carotid revascularization is *not* indicated. **Ticagrelor+ASA carries a fatal-bleeding/ICH signal**
   (0.4% vs 0.1%) — not a free swap.
-- **Treat the mechanism** — early DOAC for AF (CATALYST), carotid revascularization within 2 weeks for
+- **Treat the mechanism** — anticoagulation for eligible AF, carotid revascularization within 2 weeks for
   high-risk symptomatic stenosis (benefit tracks predicted risk — ECST-2), no empiric anticoagulation
   for ESUS, ICM for occult AF, PFO closure <60. Full detail on the **[prevention page](prevention.md).**
 - **Structured follow-up works** (STROKE-CARD) — book it; own the risk factors. **Factor XIa

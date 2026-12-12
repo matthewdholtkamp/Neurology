@@ -55,8 +55,7 @@ cases labeled "transverse myelitis," and an early MRI can be normal in infarctio
    sensory level by pinprick/light touch plus vibration/proprioception, perineal sensation,
    voluntary anal contraction, and bladder/bowel symptoms. Re-examine serially, including
    before and after transport or intervention.
-2. **Image emergently — assume compression until proven otherwise.** MRI of the spine
-   without and with IV contrast, centered on the clinical level; image the **whole spine**
+2. **Image emergently — assume compression until proven otherwise.** [Urgent MRI of the clinically relevant spine](https://acsearch.acr.org/docs/69484/Narrative/) using noncontrast sequences, adding contrast per suspected cause and radiology protocol; image the **whole spine**
    if cancer is suspected, because compression is often multilevel. If MRI is impossible,
    use CT myelography. Notify neurology early and involve neurosurgery/spine surgery
    immediately when compression, hematoma, instability, or rapidly progressive deficits
@@ -78,7 +77,7 @@ cases labeled "transverse myelitis," and an early MRI can be normal in infarctio
 
 1. **ABCs + neuro baseline + sensory level** (above). Admit; ICU for high cervical
    lesions or rising edema.
-2. **Emergent MRI whole spine (with contrast)** — plus brain MRI with gadolinium once
+2. **Emergent MRI of the suspected level** (whole spine for suspected metastatic compression or nonlocalizing disease). Discuss contrast with radiology. In suspected inflammatory disease add brain MRI with gadolinium once
    compression is excluded, and orbits if there are visual symptoms.
 3. **If compressive, infectious, or vascular — treat that first (Step 1).** Obtain urgent MRI to exclude compression/hematoma and assess infection/vascular mimics
    before empiric myelitis steroids. **MRI alone cannot exclude early infarction or every DAVF**;
@@ -86,8 +85,7 @@ cases labeled "transverse myelitis," and an early MRI can be normal in infarctio
    in a convincing inflammatory emergency. Malignant compression is the exception: steroids
    start on suspicion.
 4. **If inflammatory — IVMP 1,000 mg IV daily × 3–5 days** (Step 2), with disease-specific
-   escalation and taper (table below). In NMOSD, do not wait: add PLEX early, ideally
-   within 2 days.
+   escalation and taper (table below). For severe [NMOSD](ms/nmosd.md) myelitis, discuss upfront PLEX now. Arrange early apheresis if response to steroids is inadequate.
 5. **Second-tier workup in parallel once compression is excluded** (CSF, antibodies,
    systemic screen — see Workup).
 6. **Supportive care + disposition + rehabilitation** (see Disposition). Re-image and
@@ -97,7 +95,7 @@ cases labeled "transverse myelitis," and an early MRI can be normal in infarctio
 
 ## Workup
 
-**Imaging:** MRI spine without and with IV contrast (whole spine if cancer suspected);
+**Imaging:** urgent MRI of the affected region, with contrast as indicated (whole spine if metastatic compression suspected);
 MRI brain with gadolinium; orbits if visual symptoms. Spinal angiography (DSA) is the
 gold standard for dural AV fistula. CTA of the aorta if dissection is possible. CT
 myelography only if MRI is impossible. For infarction: DWI — restricted diffusion appears
@@ -306,7 +304,7 @@ dysfunction, and pressure-injury prevention.
 
 - **Compression first, always.** The 2026 ACR Appropriateness Criteria update keeps extrinsic
   cord compression as the first thing to exclude in acute-onset myelopathy, with MRI of the
-  spine without and with IV contrast as the key study — and the whole spine when cancer is
+  affected spinal region with contrast as indicated, and the whole spine when cancer is
   suspected, because multilevel compression is common.
 - **Tempo + compartment beats any single test.** Hyperacute onset points vascular;
   hours-to-days under 3 weeks points inflammatory; beyond 3 weeks it is almost never
@@ -338,7 +336,7 @@ AV fistulas (*Neurology* 2023).
 
 1. Expert Panel on Neurological Imaging, Peckham M, Hutchins TA, et al. [*ACR Appropriateness
    Criteria® Myelopathy: 2026 Update. J Am Coll Radiol. 2026*](https://doi.org/10.1016/j.jacr.2026.06.003)
-   — compression first; MRI spine without and with IV contrast as the key study.
+   — compression first. MRI protocols vary with the differential.
 2. Wingerchuk DM, et al. *International consensus diagnostic criteria for neuromyelitis optica
    spectrum disorders. Neurology. 2015* — the 2015 NMOSD criteria used on this page.
 3. Banwell B, et al. *Diagnosis of myelin oligodendrocyte glycoprotein antibody-associated

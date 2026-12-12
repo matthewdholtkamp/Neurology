@@ -23,8 +23,7 @@ while managing the comorbidities that keep it going.
 1. **Exclude a structural injury** — mechanism, anticoagulation, and exam drive whether you
    image. Use a validated decision rule for acute head injury imaging.
 2. **Define the timeline (ICHD-3):** headache developing **within 7 days** of the injury (or of
-   regaining consciousness / the ability to report). **Acute PTH** resolves within 3 months;
-   **persistent PTH** lasts > 3 months.
+   regaining consciousness or stopping medication that impaired sensing or reporting pain). **[Acute PTH](https://ichd-3.org/5-headache-attributed-to-trauma-or-injury-to-the-head-andor-neck/5-1-acute-headache-attributed-to-traumatic-injury-to-the-head/)** has resolved within 3 months or is still present before 3 months have passed. **Persistent PTH** lasts >3 months from headache onset.
 3. **Classify the phenotype** — migraine-like vs tension-type-like — and treat accordingly.
 4. **Find and treat the persistence drivers:** sleep disruption, mood (depression, PTSD),
    cervicogenic contribution, vestibular dysfunction, and **medication overuse**.
@@ -93,9 +92,7 @@ does not need routine imaging. There is no blood or imaging test that "rules in"
           unsuitable. **Track acute-treatment days; a gepant may reduce MOH concern** (observe its label’s exposure limits) given the high overuse risk here —
           *but note the gepant preference is extrapolated from migraine; there are **no PTH-specific
           gepant efficacy data**.*
-        - **Only positive acute-PTH RCT:** **metoclopramide 10 mg + diphenhydramine 25 mg IV** beat
-          placebo (a modest ~1.4-point pain improvement) — a reasonable **first-line ED** combination
-          for an acute PTH attack.
+        - **ED evidence:** [Friedman et al.](https://pubmed.ncbi.nlm.nih.gov/33762421/) randomized **160 adults**. The studied combination was **metoclopramide 20 mg IV plus diphenhydramine 25 mg IV** (81 participants) vs placebo (79). Mean pain improvement at one hour was 1.4 points greater with treatment. Adverse events were also more frequent (43% vs 28%). This is the trial exposure, not a default order. Use the acute-flare pathway below.
         - **Preventive (if frequent/disabling):** **amitriptyline or nortriptyline 10–50 mg qHS**
           (helps comorbid sleep/mood — often the best first pick in PTH); **venlafaxine (SNRI)**;
           **candesartan (ARB)**; or **propranolol**; escalate to **CGRP therapy** or
@@ -161,7 +158,7 @@ does not need routine imaging. There is no blood or imaging test that "rules in"
       60% vs 10% return-to-work in one pilot), **but the VA/DoD mTBI CPG suggests *against* it**
       (small trials, no sustained benefit at 4–6 months, seizure-risk concern) — **reserve for
       specialist/research settings.**
-    - **IV bridge** for a severe refractory flare — see the acute-flare box.
+    - **Escalate a severe refractory flare** to the monitored pathway below after reassessing for secondary injury.
 
 !!! orderset "Acute refractory PTH flare (migraine phenotype)"
     Use the [status migrainosus ER protocol](migraine.md#order-set-status-migrainosus-er)
@@ -220,8 +217,7 @@ cases.
   The strongest non-drug evidence in concussion/PTH.
 - **Nerve blocks may be *especially* effective in PTH** (~88% improve, ~73% sustained at 6 months;
   better than in migraine) — consider them **early**, not just when refractory.
-- **The only positive acute-PTH RCT is metoclopramide + diphenhydramine** (modest ~1.4-point benefit)
-  — a reasonable ED go-to for an attack. **Gepants are the theoretical acute ideal but unproven in PTH.**
+- **One hour is a short follow-up.** The ED trial supports short-term pain relief with metoclopramide plus diphenhydramine. It does not establish prevention of persistent headache. Gepant efficacy in PTH is uncertain.
 - **Treat early and identify who's at risk.** ~52% of acute PTH persists at 3 months (TRACK-TBI);
   female sex, prior migraine, acute PTH >30 days, HIT-6 >45, and cognitive symptoms predict
   persistence. Scheduled early analgesia + preventive within 4–6 weeks may prevent chronification.

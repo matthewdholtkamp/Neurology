@@ -105,7 +105,7 @@ cholinesterase inhibitors produces the same crisis.**
 ---
 
 !!! tip "TRICARE — emergency treatment and follow-up"
-    Use emergency antidote stocks and the authorized clinical/logistics pathway for atropine, pralidoxime and seizure treatment. Routine outpatient PA is not a prerequisite for treating poisoning. For residual symptoms and follow-up prescriptions, verify the exact product and service benefit.
+    Use emergency antidote stocks and the authorized clinical/logistics pathway for atropine, pralidoxime and seizure treatment. Routine outpatient PA is not a prerequisite for treating poisoning. For outpatient follow-up, verify the exact formulation and benefit in the [TRICARE Formulary Search](https://www.express-scripts.com/frontend/open-enrollment/tricare/fst).
 
     [Coverage and benefit routing](../military/tricare.md).
 

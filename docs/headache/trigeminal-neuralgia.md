@@ -99,7 +99,7 @@ in patients of **Han Chinese, Thai, or other Southeast Asian ancestry** (SJS/TEN
 
     - **Lamotrigine** — titrate **slowly** (25 mg, up over weeks to ~200–400 mg/day) for **rash/SJS**
       risk; good add-on evidence.
-    - **Gabapentin / pregabalin** — off-label alternatives or add-ons; consider particularly when continuous neuropathic pain coexists. Evidence in TN is limited. Use the [oral dose table](../seizure/asm.md#the-working-formulary) and the chosen product’s low-start titration/renal-dose instructions; monitor sedation, ataxia and respiratory risk with opioids.
+    - **Gabapentin or pregabalin** — limited evidence, off-label. For adults with normal renal function, specialist starting examples are **gabapentin 300 mg PO daily** or **pregabalin 75 mg PO twice daily**. Choose one, adjust for renal function and frailty, and reassess sedation and gait before titration. Opioids increase respiratory risk. [Practical guide, Table 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC8461413/)
     - **Baclofen** — **5–10 mg TID up to ~60–80 mg/day**; classic add-on to carbamazepine (taper on
       discontinuation).
     - **Botulinum toxin type A** — a specialist-administered **off-label adjunct**. EAN’s recommendation is weak and based on very-low-quality evidence. Studies used **25–100 units**, with variable products and injection methods; this range is **not a transferable injection prescription**, and different toxin products’ units are not interchangeable. Discuss an experienced injector’s product-specific protocol.

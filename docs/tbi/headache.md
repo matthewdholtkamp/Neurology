@@ -7,6 +7,9 @@
 **One-liner:** Headache is the most common post-TBI symptom. The rule is **treat the phenotype, start early, and cap
 acute-medication days** — PTH is a high-risk medication-overuse setting.
 
+!!! danger "🚩 Exclude a new complication first"
+    A worsening headache that persists, repeated vomiting, increasing drowsiness, confusion, seizure, weakness or unequal pupils needs [emergency evaluation](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html). Use the [acute head-injury pathway](index.md).
+
 !!! note "Name the phenotype (it drives treatment)"
     - **Migraine-like** — most common (variable by cohort); the migraine acute/preventive ladders apply.
     - **Tension-type-like.**
@@ -16,15 +19,11 @@ acute-medication days** — PTH is a high-risk medication-overuse setting.
     - **Vestibular migraine** — commonly missed; overlaps the **[vestibular/dizziness](vestibular.md)**
       domain — screen for it.
 
-**ICHD-3 framing:** **acute PTH** = onset within **7 days** of injury, resolving by **3 months**;
-**persistent PTH** = beyond **3 months**. With a **pre-existing** headache disorder, call it PTH only if
-it **clearly worsened** (≈ doubled frequency/severity) in temporal relation to the injury — the
-distinction drives escalation and VA/MEB documentation.
+!!! orderset "First visit after urgent causes are addressed"
+    1. **Date the onset.** Under [ICHD-3](https://ichd-3.org/5-headache-attributed-to-trauma-or-injury-to-the-head-andor-neck/5-1-acute-headache-attributed-to-traumatic-injury-to-the-head/), look for headache within 7 days of injury, regaining consciousness or stopping medication that impaired reporting. Acute includes ongoing headache before 3 months have passed. Persistence beyond 3 months from onset changes the classification.
+    2. **Record baseline and change.** Document the phenotype, days with headache, days using acute medication, disability, neck symptoms and sleep. Compare with any preinjury headache.
+    3. **Choose a phenotype-specific [acute plan and follow-up](../headache/post-traumatic.md)**. Write the medication limit and return precautions. Escalate for worsening symptoms or new neurologic findings.
 
-- **Acute:** stratified by severity (NSAID → triptan, or a **gepant/lasmiditan** where triptans are
-  unsuitable); a gepant may help when appropriate (follow label exposure limits). The **only positive acute-PTH RCT** is **IV metoclopramide
-  10 mg + diphenhydramine 25 mg** (n=81; 1.4 pts greater pain relief vs placebo). **Scheduled** (not
-  PRN) analgesics in the **first 72 h** post-injury are an emerging way to blunt acute-phase severity.
 - **Preventive** (start at **≥8 monthly headache days** if acute therapy is optimized and headaches
   remain disabling — Lancet Neurol 2021; **>10 days/mo or disabling** — 2025 AAPM&R):
   **amitriptyline/nortriptyline** (also helps sleep/mood), **venlafaxine, candesartan, propranolol**;
@@ -45,6 +44,10 @@ distinction drives escalation and VA/MEB documentation.
 
 **Full detail — doses, the acute/preventive ladders, the CBT and aerobic-exercise evidence, and the
 military/TRICARE specifics — are on the dedicated [post-traumatic headache page](../headache/post-traumatic.md).**
+
+## 📚 Discover — evidence brief
+
+In the [ED trial](https://pubmed.ncbi.nlm.nih.gov/33762421/), **160** people were randomized. **81** received metoclopramide **20 mg IV** plus diphenhydramine **25 mg IV**. At one hour pain improved 1.4 points more than with placebo, with more adverse events. The trial regimen is evidence for short-term relief, not a standing prescription.
 
 ## References
 

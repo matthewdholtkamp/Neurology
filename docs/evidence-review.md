@@ -2,6 +2,12 @@
 
 **Review history: initial site-wide pass 21 November 2026; independent correction pass 22 November 2026.** This site-wide review covered all **59 existing Markdown pages** in the source snapshot, including **56 clinical pages**, the military framework, home and contributing pages. Three new reference pages were added: TRICARE, deployment/medications and this review policy.
 
+## December 2026 — focused checks across 75 pages
+
+The December pass checked a selected decision or policy question in each clinical and military guide. It also checked navigation and the site’s editorial instructions. Examples include the repeat-dose distinction in convulsive status, stroke thrombolysis selection, INR-specific reversal ceilings and safe escalation after an infusion reaction. The [acute stroke table](stroke/index.md#major-stroke-trials-20202025-cliffs) links the trial populations and outcomes to the bedside decisions they inform.
+
+This was an AI-assisted source check. Existing owner review dates remain unchanged. A correct link or a checked recommendation does not validate the rest of a page. Where the evidence describes a study regimen, a drug under review or a regional benefit, do not convert that text directly to a medication order. Confirm the current protocol, population, product, contraindications and monitoring first.
+
 ## What “reviewed” means here
 
 The text was read for dangerous instructions, internal contradictions, outdated guidelines, drug-label changes, unsupported comparative claims and military/coverage assumptions. Material corrections were checked against accessible primary guidelines, trials, FDA labels and official DoD/TRICARE sources. Evidence briefs distinguish trial findings, observational data and clinical interpretation where those distinctions change a decision.

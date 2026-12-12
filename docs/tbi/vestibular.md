@@ -115,6 +115,10 @@ which shifts testing and rehab.
 injury (VEMP-testable). Document objective testing for the [TBI hub](index.md) retention/aeromedical
 framing.
 
+## 📚 Discover — evidence brief
+
+[BPPV guidance](https://pubmed.ncbi.nlm.nih.gov/28248609/) supports canalith repositioning for confirmed posterior canal BPPV. The finding that matters is the characteristic provoked nystagmus. Check cervical safety after trauma before attempting positional testing or treatment.
+
 ## References
 
 1. Gianoli GJ. *Post-concussive dizziness — review and clinical approach* (Front Neurol 2022); Fife TD,

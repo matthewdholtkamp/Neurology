@@ -167,7 +167,10 @@ result to the family and the primary team directly, and notify the organ-procure
 organization per local protocol.
 
 !!! military "Military medicine — death by neurologic criteria"
-    Follow the facility’s authorized determination policy, governing law and credentialing requirements; involve the responsible critical care/neurology team. Coordinate casualty reporting, family support, organ-donation referral and documentation through established channels. **Retention and deployment decisions are not the purpose of a brain-death determination.**
+    - **Deployability and retention:** neither determines death by neurologic criteria. Use the facility’s approved determination policy, governing law and credentialing requirements.
+    - **Profile:** duty restrictions play no role in determining death.
+    - **EPTS/LOD:** administrative determinations remain separate. Coordinate required documentation through the designated office.
+    - **MEB/IDES:** disability evaluation is separate from death determination. Follow established casualty reporting, family support and organ-donation referral procedures.
 
 ---
 

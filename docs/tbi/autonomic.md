@@ -9,13 +9,11 @@ orthostatic and **exercise intolerance**, palpitations, temperature dysregulatio
 issue, very treatable with **graded reconditioning.** **(B) Paroxysmal sympathetic hyperactivity (PSH)**
 is a **severe-TBI ICU** emergency — different population, setting, and drugs. Keep them separate.
 
-!!! note "Why it happens — and why exercise is both test and treatment"
-    mTBI causes **diffuse axonal injury of brainstem autonomic centers** and impairs **cerebrovascular
-    autoregulation**, so the brain can't hold steady perfusion when blood pressure or metabolic demand
-    changes. During exertion this creates a **demand–perfusion mismatch** → headache, dizziness, fog.
-    Standardized testing shows **blunted sympathetic baroreflex** and **reduced HR/BP variability** in
-    the first two weeks. **Graded exercise restores autonomic function and autoregulation** — which is
-    exactly why exercise is both **diagnostic (BCTT)** and **therapeutic.**
+!!! danger "🚩 Decide whether exercise testing is safe"
+    Stop testing and arrange emergency evaluation for a worsening persistent headache, new confusion, weakness or a seizure after injury. In the ICU, investigate acute deterioration before attributing it to autonomic storms. [CDC danger signs](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html)
+
+!!! note "Why symptoms can flare with exertion"
+    Changes in autonomic control and cerebral blood flow may contribute. Orthostatic symptoms alone do not localize an axonal injury. Check the medication list, hydration and orthostatic vitals before prescribing exercise.
 
 ## (A) mTBI autonomic dysfunction / exercise intolerance / POTS
 
@@ -95,6 +93,10 @@ is a **severe-TBI ICU** emergency — different population, setting, and drugs. 
 progression doubles as a **documentable** recovery metric; heat intolerance is a deployability
 consideration. See the [TBI hub](index.md) and the exercise prescription on the
 [hub Return-to-activity section](index.md#return-to-activity-duty).
+
+## 📚 Discover — evidence brief
+
+The [early aerobic exercise trial](https://pubmed.ncbi.nlm.nih.gov/30715132/) enrolled adolescent athletes within ten days of sport-related concussion. The intervention was individualized and below the symptom threshold. It cannot establish a universal mechanism for exertional symptoms in adults or an exercise protocol for severe TBI.
 
 ## References
 

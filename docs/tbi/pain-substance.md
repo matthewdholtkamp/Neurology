@@ -104,6 +104,10 @@ injury, and poor sleep/mood/PTSD.
 *Military note:* opioid/substance issues carry fitness-for-duty, drug-testing, and readiness
 implications — an added reason to stay opioid-sparing and screen early. See the [TBI hub](index.md).
 
+## 📚 Discover — evidence brief
+
+[VA/DoD guidance](https://www.healthquality.va.gov/guidelines/Pain/cot/VADoDOpioidsCPG.pdf#page=125) recommends against starting opioids for chronic noncancer pain. That recommendation concerns initiation. A patient already taking opioids needs an individualized review of benefit, risk, dependence and follow-up.
+
 ## References
 
 1. Papic C, Wyborn J, Schultz R, et al. *Prevalence, predictors, and treatment of chronic pain after

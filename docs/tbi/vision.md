@@ -96,6 +96,10 @@ concussions have **≥1** vision disorder, and **>40%** of blast-TBI veterans re
 oculomotor deficits; document objective findings (NPC, VOMS, King-Devick, fields) for the
 [TBI hub](index.md) retention/aeromedical framing.
 
+## 📚 Discover — evidence brief
+
+[CONCUSS](https://pubmed.ncbi.nlm.nih.gov/41033748/) studied symptomatic convergence insufficiency in 11–25-year-olds 4–24 weeks after concussion. Confirm the deficit before referral. The trial does not establish that all post-traumatic visual complaints respond to the same exercises.
+
 ## References
 
 1. Merezhinskaya N, Mallia RK, Park D, et al. *Visual deficits associated with TBI — SR/meta-analysis*

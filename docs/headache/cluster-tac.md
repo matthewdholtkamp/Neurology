@@ -18,7 +18,7 @@ and treatment response.** Get these right and the treatment falls out of the dia
 
 | Disorder | Attack length | Frequency | Signature | Treatment key |
 |---|---|---|---|---|
-| **Cluster headache** | 15–180 min | 1 every other day → 8/day | Agitated/restless; circadian & seasonal bouts | O₂ + SC/nasal triptan; **verapamil** prevention |
+| **Cluster headache** | 15–180 min | 1 every other day → 8/day | Agitated/restless; circadian & seasonal bouts | O₂ or an eligible triptan; **verapamil** prevention |
 | **Paroxysmal hemicrania** | 2–30 min | >5/day (>half the time) | Female-predominant | **Absolute response to indomethacin** |
 | **SUNCT / SUNA** | 1–600 sec | ≥1/day, often many | Cutaneous triggers (touch, chewing) | Lamotrigine; IV lidocaine for crisis |
 | **Hemicrania continua** | continuous | continuous + exacerbations | Background pain with autonomic flares | **Absolute response to indomethacin** |
@@ -47,7 +47,7 @@ is so treatable (the "indomethacin test").*
    interictal exam**.
 2. **Image once** (MRI, pituitary views) to exclude a secondary cause.
 3. **Time the attacks** → place them in the table above.
-4. **Cluster:** at the *same visit*, start **all three** — an **abortive** (O₂ + SC/nasal triptan),
+4. **Cluster:** at the *same visit*, start **all three** — an **abortive** (O₂ or an eligible triptan),
    a **transitional bridge**, and a **preventive**. Clusters are too disabling to titrate slowly.
 5. **Short-lasting + autonomic:** run the **indomethacin trial** before anything else.
 
@@ -56,8 +56,7 @@ is so treatable (the "indomethacin test").*
 ## Cluster headache — the prescriptive flow (what I want done, in order)
 
 1. **Confirm + image once** (MRI with pituitary views).
-2. **Abortive:** high-flow **oxygen** + **sumatriptan 6 mg SC** (or nasal triptan) — script both,
-   including a home oxygen setup.
+2. **Abortive:** arrange high-flow oxygen and assess suitability for injectable sumatriptan. Prescribe an option the patient can access during an attack.
 3. **Bridge:** a **prednisone taper** *or* a **greater occipital nerve block** to cover the gap
    until the preventive works.
 4. **Preventive:** **verapamil** (with the ECG protocol) — start the same day.
@@ -67,8 +66,8 @@ is so treatable (the "indomethacin test").*
 
 ### Acute (abortive) treatment
 
-!!! orderset "Step 1 — abort the attack (give oxygen AND a triptan; they're complementary)"
-    Both are **Level A**. Oral drugs are useless — attacks peak in minutes.
+!!! orderset "Step 1 — abort the attack (start oxygen promptly and check triptan eligibility)"
+    Oxygen and SC sumatriptan each have [strong evidence](https://pubmed.ncbi.nlm.nih.gov/37515405/). Oral agents usually act too slowly.
 
     - **High-flow oxygen: 100% at 12–15 L/min via a true non-rebreather mask, 15–20 min, sitting
       forward.** NNT ≈ 2. *The commonest "oxygen failure" is a setup failure* — a standard nasal
@@ -76,9 +75,8 @@ is so treatable (the "indomethacin test").*
       **demand-valve (or Optimask) system may beat a simple mask** — patient-preferred (~62%) and it
       cut rescue-medication use in a crossover trial — so **try a demand valve before declaring oxygen
       a failure.**
-    - **Sumatriptan 6 mg SC** — fastest and most effective (relief in ~15 min). Max 2 injections/24 h.
-    - **Zolmitriptan 5–10 mg nasal** or **sumatriptan 20 mg nasal** — when SC isn't available or is
-      declined (10 mg zolmitriptan NNT ≈ 2–3).
+    - **[Sumatriptan 6 mg SC](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4996682c-cd85-6e39-e063-6294a90a90ae)** if eligible. A second injection requires some initial response and **at least 1 hour** between doses. **Maximum 12 mg in 24 hours.** Avoid with prior stroke/TIA, coronary disease, uncontrolled hypertension or another triptan/ergot in the preceding 24 hours. Check the full contraindications and cardiovascular risk first.
+    - **No injection available?** Continue oxygen. In a triptan-eligible adult, intranasal zolmitriptan **5 mg once** is an off-label option for cluster. Check interactions and product-specific limits. The [US nasal label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05a40502-149d-41bd-966e-771e937a955b) sets **5 mg** as the usual maximum single dose for migraine. Do not stack triptans.
     - **Non-invasive vagus nerve stimulation (gammaCore)** — evidence-based **adjunct/abortive for
       episodic** cluster; useful when triptans are contraindicated or overused.
 
@@ -156,15 +154,15 @@ is so treatable (the "indomethacin test").*
           **melatonin 6–21 mg/day**, **celecoxib** (or other COX-2 inhibitor), **acemetacin**,
           **topiramate**, **greater occipital nerve blocks** (relief lasting months), and
           **non-invasive vagus nerve stimulation** as an indomethacin-sparing strategy.
-    - **SUNCT / SUNA** — do **not** respond to indomethacin. **Lamotrigine** (titrate slowly for
-      rash), then **gabapentin, topiramate, or oxcarbazepine**. **IV lidocaine** (monitored) for a
-      status-like crisis; occipital-nerve procedures in refractory cases.
+
+!!! note "SUNCT / SUNA — separate specialist pathway"
+    Arrange headache-neurology review for very brief, frequent neuralgiform attacks with cranial autonomic signs. [Open-label evidence](https://pubmed.ncbi.nlm.nih.gov/33361408/) supports lamotrigine as a preventive option. Review interactions and use the applicable slow titration schedule. A severe sustained flare may warrant monitored specialist treatment.
 
 ## Order set — quick reference
 
 !!! orderset "Acute cluster attack (copy-paste)"
     - **Oxygen 100% at 12–15 L/min via non-rebreather × 15–20 min, sitting forward**
-    - **Sumatriptan 6 mg SC** (or zolmitriptan 5–10 mg nasal if SC unavailable)
+    - **If eligible, sumatriptan 6 mg SC**. Check vascular contraindications, BP and prior triptan/ergot use first. Repeat only after some response and ≥1 hour, max 12 mg/24 h.
     - Before discharge: start a **GON block or prednisone bridge** + **verapamil (with baseline ECG)**,
       script **home oxygen**, and arrange **neurology follow-up**.
 
@@ -191,7 +189,7 @@ Outpatient. The wins are diagnostic (don't miss an indomethacin-responsive TAC) 
 
 - **The indomethacin-responsive headaches (PH, HC) are the ones you must not miss** — a complete
   response is both treatment and diagnosis.
-- **Cluster acute therapy = oxygen + subcutaneous/nasal triptan** (both **Level A**); oral agents
+- **Cluster acute therapy = high-flow oxygen or SC sumatriptan if eligible**; oral agents
   are too slow. Oxygen fails most often for **setup** reasons — insist on a non-rebreather.
 - **Verapamil is first-line prevention** and mandates **ECG surveillance** for dose-dependent
   conduction block.

@@ -11,7 +11,7 @@ ischemia, hydrocephalus, and hyponatremia in a neuro-ICU.
     - **Sudden, severe, maximal-at-onset headache** (± brief LOC, vomiting, neck stiffness, sentinel
       "warning" headache days earlier). **Don't wait for a stiff neck or a deficit.**
     - **Non-contrast CT first.** A negative scan within **6 h** can exclude SAH in selected
-      patients with a normal neurologic examination when scan quality and interpretation are adequate.
+      patients without a new deficit when a high-quality scan is read by a board-certified neuroradiologist.
       That rule is not a universal reassurance in anemia, poor-quality imaging, or neurologic deficit.
     - **Negative CT after >6 h, or with a new neurologic deficit → LP when safe** under the
       AHA/ASA pathway. Persistent high suspicion needs further evaluation. CTA is an alternative in
@@ -22,7 +22,7 @@ ischemia, hydrocephalus, and hyponatremia in a neuro-ICU.
 
 ## Rapid approach
 
-1. **Diagnose:** non-contrast CT → LP if CT negative and suspicion high → **CTA/DSA** for the aneurysm.
+1. **Diagnose:** get noncontrast CT. If negative, follow the timing and deficit criteria above for LP when safe. With SAH, use **CTA/DSA** to find the aneurysm.
 2. **Grade** severity (Hunt-Hess / WFNS) and bleed burden (**modified Fisher** → vasospasm risk).
 3. **Prevent re-bleeding** before securing: **control BP**, calm, analgesia, reverse anticoagulation.
 4. **Secure the aneurysm within 24 h** — **coil vs clip**, decided by a neurovascular team.
@@ -91,9 +91,7 @@ treat aggressively (benefit of securing + lumbar drainage holds across grades).
 ## Before the aneurysm is secured
 
 !!! orderset "Prevent the re-bleed (highest risk in the first hours)"
-    - **Blood pressure:** avoid hypertensive surges — a common target is **SBP <160** (or MAP-guided)
-      until secured; use a **titratable IV agent** (nicardipine/clevidipine/labetalol). Balance against
-      cerebral perfusion.
+    - **Until the aneurysm is secured**, monitor BP frequently and titrate short-acting IV medication per the neurovascular team. Avoid severe hypertension, hypotension and large swings. The [2023 guideline](https://www.ahajournals.org/doi/10.1161/STR.0000000000000436) does not establish one universal SBP target.
     - **Reverse any anticoagulation** — **4-factor PCC** for warfarin **and for factor Xa inhibitors**
       (apixaban/rivaroxaban; *andexanet alfa was withdrawn from the U.S. market in Dec 2025*),
       **idarucizumab** for dabigatran, **protamine** for heparin (see the
@@ -176,8 +174,7 @@ outpatient aneurysm/imaging follow-up.
 
 - **Two theaters, weighted equally (2023 AHA/ASA paradigm).** Securing the aneurysm early **and**
   neuro-critical-care management of DCI both determine outcome — manage at high-volume centers.
-- **Diagnose fast:** non-contrast CT is near-100% sensitive **<6 h**; after that, **LP for
-  xanthochromia** (or CTA) if the story fits. Then CTA/DSA for the aneurysm.
+- **Record onset, scan time and exam.** After a negative CT, presentation >6 hours from onset or a new deficit calls for LP when safe. Early CT alone depends on the patient, scanner and reader. CTA identifies vascular lesions and may reveal an incidental aneurysm. [AHA/ASA 2023, diagnostic workup](https://www.ahajournals.org/doi/10.1161/STR.0000000000000436).
 - **Secure within 24 h; coiling is generally preferred** where equivalent (**ISAT**), clipping for
   selected anatomy.
 - **Nimodipine 60 mg q4h × 21 days is Class 1** — improves outcome (neuroprotection, not

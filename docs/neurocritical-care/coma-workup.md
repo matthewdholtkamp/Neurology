@@ -309,9 +309,9 @@ and respiratory arrest can occur with relatively preserved pupils.
       opioids — monitor for recurrent respiratory depression and consider an
       infusion at ~two-thirds of the effective reversal dose per hour.
     - **Seizure (if convulsing):** **lorazepam 0.1 mg/kg IV** (max 4 mg/dose, may
-      repeat once) **or midazolam 10 mg IM** (>40 kg) **or diazepam 0.15–0.2 mg/kg IV**
+      repeat once) **or midazolam IM once** (10 mg if >40 kg, 5 mg if 13–40 kg) **or diazepam 0.15–0.2 mg/kg IV**
       (max 10 mg). Correct hypoglycemia or severe symptomatic hyponatremia **in parallel**; do not delay the
-      benzodiazepine for ongoing convulsive status while awaiting laboratory confirmation.
+      benzodiazepine for ongoing convulsive status while awaiting laboratory confirmation. Count prior doses and proceed to the [status pathway](../seizure/index.md#status-epilepticus-the-timed-escalation-ladder-the-code) if still seizing.
     - **What NOT to do in Step 1:** do not give **flumazenil** empirically (seizure
       risk in chronic benzodiazepine users and co-ingestants); do not give the
       universal "coma cocktail" to every patient; do not assume ethanol explains
@@ -468,7 +468,7 @@ toxic-metabolic) with EEG, MRI, and LP by the clock.
 - **Second-line status treatment has several supported options.** ESETT found similar
   success rates with levetiracetam, fosphenytoin and valproate and did not establish a
   superior agent. Choose by contraindications, comorbidity and local availability. First-line benzodiazepine dosing
-  (lorazepam 0.1 mg/kg, midazolam 10 mg IM, diazepam 0.15–0.2 mg/kg) is consistent
+  (lorazepam 0.1 mg/kg IV up to 4 mg, midazolam 10 mg IM once if >40 kg or 5 mg if 13–40 kg, or diazepam 0.15–0.2 mg/kg IV up to 10 mg) is consistent
   across the ACEP and AES guidelines.
 - **Herniation management is a bundle, not a single drug:** HOB 30–45°, midline neck,
   CPP 60–70 mmHg, hyperosmolar therapy (mannitol 0.5–1 g/kg or hypertonic saline),

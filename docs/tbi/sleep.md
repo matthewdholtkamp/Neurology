@@ -115,6 +115,10 @@ TBI** patients (insomnia the commonest), and a VA cohort of **~200,000 veterans*
 duty/deployability considerations — document the work-up, diagnosis, and PAP adherence. See the
 [TBI hub](index.md) for the retention/aeromedical framing.
 
+## 📚 Discover — evidence brief
+
+[VA/DoD insomnia guidance](https://healthquality.va.gov/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf#page=128) supports CBT-I for chronic insomnia. Document how the patient will get it. A sleep-hygiene handout has yet to complete a course of CBT-I on anyone’s behalf.
+
 ## References
 
 1. Ouellet MC, Beaulieu-Bonneau S, Morin CM. *Sleep-wake disturbances after TBI* (Lancet Neurol 2015) —

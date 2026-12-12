@@ -4,7 +4,7 @@
 
 **One-liner:** spontaneous (non-traumatic) bleeding into the brain parenchyma — the **other half of
 "CT shows blood vs no blood."** Higher early mortality than ischemic stroke, and the first hours are
-a **bundle of parallel actions**: reverse anticoagulation, drop the blood pressure, get neurosurgery
+a **bundle of parallel actions**: reverse anticoagulation, manage blood pressure, get neurosurgery
 on the phone, and protect against expansion. Do them **together**, not in sequence.
 
 !!! danger "🚩 First 60 minutes — the ICH bundle (do these in parallel)"
@@ -14,8 +14,8 @@ on the phone, and protect against expansion. Do them **together**, not in sequen
     1. **Blood pressure:** in eligible mild-to-moderate ICH with presenting SBP 150–220,
        target about **140** and maintain **130–150 mmHg**. Avoid overshoot below 130; severe/large
        ICH, threatened perfusion, or surgical cases need individualized targets.
-    2. **Reverse anticoagulation** to **INR <1.5** / agent-specific reversal (below).
-    3. **Glucose** to target (6.1–7.8 non-diabetic; 7.8–10 diabetic mmol/L) and **temp <37.5 °C**.
+    2. **Stop and reverse anticoagulation immediately** by agent. The INR target applies to warfarin.
+    3. **Check glucose and temperature.** Correct hypoglycemia, manage significant hyperglycemia and treat fever per ICU protocol.
     4. **Call neurosurgery now** — cerebellar bleed, hydrocephalus, or large lobar clot may need the OR.
 
     And immediately: **airway/GCS**, stop the causative drug, **repeat CT at ~6 h** (expansion is the
@@ -45,15 +45,15 @@ on the phone, and protect against expansion. Do them **together**, not in sequen
 ## The prescriptive flow (what I want done, in order)
 
 1. **Confirm ICH on CT**; record volume/IVH/location.
-2. **Run the INTERACT3 bundle** (BP <140, reversal, glucose, temp) within 1 h, hold 7 days.
+2. **Start BP, reversal, glucose and temperature management immediately.** Tailor targets to severity and perfusion. Reassess with each change in exam.
 3. **Reverse the anticoagulant** by agent (below).
-4. **Neurosurgery** for cerebellar/hydrocephalus/large supratentorial; **EVD** for IVH/hydrocephalus.
+4. **Neurosurgery** for cerebellar/hydrocephalus/large supratentorial; **urgent ventricular drainage** when hydrocephalus contributes to depressed consciousness.
 5. **ICU supportive care** — ICP, DVT prophylaxis, glucose/temp, dysphagia, no routine seizure ppx.
 6. **Work up the cause**; plan secondary prevention (BP is everything) and antithrombotic-resumption.
 
 ## Blood pressure
 
-!!! orderset "BP target — SBP <140, and don't overshoot"
+!!! orderset "BP — aim near 140 in eligible mild-to-moderate ICH"
     - In **mild-to-moderate ICH with SBP 150–220**, target about **140**, maintaining **130–150**
       with smooth control. **Below 130 may harm.** Do not apply this target indiscriminately to
       massive ICH, shock, elevated ICP/low CPP, or operative cases; agree targets with neurocritical
@@ -69,12 +69,12 @@ on the phone, and protect against expansion. Do them **together**, not in sequen
 !!! orderset "Reverse by agent — the highest-yield decision in the room"
     | On this agent | Give (dose) |
     |---|---|
-    | **Warfarin / VKA** | **4-factor PCC, INR-based** (Kcentra: **INR 2–<4 → 25 units/kg; 4–6 → 35; >6 → 50**; max 5000 units) **+ vitamin K 10 mg IV** (slow infusion). PCC preferred over FFP — faster, lower volume |
+    | **Warfarin / VKA** | **[Kcentra IV](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eee1afb8-324c-42e4-8bf0-f0c9da5e6d42)** using actual weight up to 100 kg. **INR 2 to <4 → 25 units/kg (max 2,500)**, **4–6 → 35 units/kg (max 3,500)**, **>6 → 50 units/kg (max 5,000)**. For INR below 2, use the local ICH reversal pathway. Give PCC with **vitamin K 10 mg IV** (slow infusion). PCC preferred over FFP — faster, lower volume |
     | **Dabigatran** | **Idarucizumab 5 g IV** (two 2.5 g vials) |
     | **Apixaban / rivaroxaban / edoxaban (factor Xa inhibitors)** | **4-factor PCC 50 units/kg** (fixed ~2000 units is an alternative) — **now the primary U.S. reversal agent.** *(Consider activated charcoal if last dose within ~2–4 h.)* |
     | **Unfractionated heparin** | **Protamine 1 mg IV per 100 units of heparin given in the last ~2–3 h** (**max 50 mg/dose**; give slow — hypotension/anaphylaxis) |
     | **LMWH (enoxaparin)** | **Protamine 1 mg IV per 1 mg enoxaparin** if within 8 h (**0.5 mg/mg** if >8 h; max 50 mg) — LMWH only ~60% reversed |
-    | **Antiplatelet (aspirin/clopidogrel)** | **Do NOT transfuse platelets** — PATCH showed **harm** — unless a neurosurgical procedure is planned; DDAVP may be considered |
+    | **Antiplatelet (aspirin/clopidogrel)** | Avoid routine platelet transfusion. In aspirin-associated ICH without emergency surgery it is harmful. For aspirin exposure with emergency neurosurgery, discuss possible transfusion with neurosurgery. Benefit of DDAVP is uncertain |
 
     !!! danger "Andexanet alfa (Andexxa) was WITHDRAWN from the U.S. market — 22 Dec 2025"
         The FDA determined the **excess thrombotic risk outweighed benefit** (thrombotic events
@@ -85,7 +85,7 @@ on the phone, and protect against expansion. Do them **together**, not in sequen
         **PCC had lower thrombotic risk (4.2% vs 7.9%)** with similar hemostasis once severe injuries
         were excluded. *Andexanet retains conditional EMA approval in Europe (apixaban/rivaroxaban).*
 
-    Recheck coagulation after reversal; **goal INR <1.5.** Recheck a **CT at ~6 h** for expansion.
+    Recheck INR promptly after warfarin reversal per protocol. **A normal INR cannot exclude a clinically relevant DOAC level.** [Check the drug and assay](https://pmc.ncbi.nlm.nih.gov/articles/PMC12240022/). Repeat CT per clinical course, immediately with deterioration.
 
     !!! note "Tranexamic acid — not standard of care"
         TXA does **not** improve functional outcome in unselected ICH (**TICH-2, STOP-AUST** — at most
@@ -98,7 +98,7 @@ on the phone, and protect against expansion. Do them **together**, not in sequen
 !!! orderset "Neurosurgical decisions"
     - **Cerebellar ICH with deterioration, brainstem compression, obstructive hydrocephalus,
       or volume ≥15 mL → immediate surgical evaluation/evacuation** (Class 1). **Do not** temporize these with an EVD alone.
-    - **Hydrocephalus / large IVH → external ventricular drain (EVD).**
+    - **IVH → assess for hydrocephalus and call neurosurgery.** Drain urgently if hydrocephalus contributes to decreased consciousness.
     - **Minimally invasive evacuation — benefit is LOCATION-dependent:**
         - **Selected lobar clot, 30–80 mL, within 24 h → discuss** trans-sulcal minimally invasive
           evacuation: ENRICH’s functional benefit was attributable to **lobar** hemorrhage.
@@ -124,7 +124,7 @@ on the phone, and protect against expansion. Do them **together**, not in sequen
       unexplained depressed consciousness.
     - **VTE prophylaxis:** **intermittent pneumatic compression from day 1**; add **pharmacologic
       prophylaxis after 24–48 h** once the bleed is stable.
-    - **Dysphagia screen before PO**; head of bed 30°; bowel/skin care; avoid steroids.
+    - Screen for **dysphagia before oral intake**. Elevate the head of the bed 30°, provide bowel and skin care, and avoid corticosteroids for ICH-related ICP.
     - **Don't limit care early** — prognostic pessimism in the first 24–48 h is self-fulfilling; use
       a score to communicate, not to withdraw (below).
 
@@ -184,13 +184,11 @@ capability** if you don't have it. Early rehab once stable.
 - **Care bundles beat single interventions.** **INTERACT3** (Lancet 2023) showed a goal-directed
   bundle — **early intensive BP lowering (<140), glucose and temperature control, and rapid
   anticoagulation reversal**, all within an hour and held 7 days — improved survival and function.
-- **BP: aim <140, not lower — and smooth.** Target SBP <140 (keep 130–150); **<130 is potentially
-  harmful.** **Variability is independently harmful** — use a **titratable infusion, not boluses**,
-  and **avoid nitroprusside/nitroglycerin/hydralazine** (ICP, hemostasis).
+- **Use a range.** In mild-to-moderate ICH presenting at SBP 150–220, aim for 140 and maintain 130–150 mmHg. Below 130 can harm. Individualize for severe bleeds or threatened perfusion. [AHA/ASA clinical update](https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Hemorrhagic--Stroke/2022-Guideline-for-the-Management-of-Patients-With-Spontaneous-ICH-Clinical-Update-Slides.pdf#page=12).
 - **Reverse by agent — and note the big change: andexanet alfa was WITHDRAWN from the U.S. market
   (Dec 2025)** for excess thrombosis. **4F-PCC is now the primary factor-Xa-inhibitor reversal
   agent**; idarucizumab for dabigatran; 4F-PCC + vitamin K for VKA; protamine for heparin.
-  **Don't transfuse platelets** for antiplatelet-associated ICH (**PATCH** = harm). **TXA is not
+  **Avoid routine platelet transfusion** in nonsurgical antiplatelet-associated ICH. See the surgical exception above. **TXA is not
   standard** (TICH-2/STOP-AUST negative; TICH-3 ongoing).
 - **Surgery is selective and location-dependent.** Cerebellar >3 cm / brainstem compression /
   hydrocephalus → **operate**. Minimally invasive evacuation helps **selected lobar**

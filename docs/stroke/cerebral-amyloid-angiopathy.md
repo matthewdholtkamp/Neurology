@@ -25,12 +25,8 @@ MRI) and **keep it away from anticoagulation**, because it re-bleeds.
     **severe enlarged perivascular spaces in the centrum semiovale** and **multispot white-matter
     hyperintensities.**
 
-    - **Boston criteria v2.0 (2022)** added cSS and the **non-hemorrhagic white-matter features** —
-      allowing **probable CAA without a symptomatic macrohemorrhage**, but not without MRI
-      hemorrhagic markers. In the appropriate age/clinical setting, probable CAA requires **≥2
-      strictly lobar hemorrhagic lesions**, or **1 lobar hemorrhagic lesion + 1 qualifying white-matter
-      feature**, with exclusions applied. Deep microbleeds point
-      *away* from CAA (toward hypertensive small-vessel disease). **Know its blind spot:** validation
+    - **[Boston v2.0, probable sporadic CAA by MRI](https://pmc.ncbi.nlm.nih.gov/articles/PMC9389452/)** — age **≥50** with spontaneous ICH, transient focal neurologic episodes or cognitive impairment/dementia. Require **≥2 strictly lobar hemorrhagic lesions**, or **one strictly lobar hemorrhagic lesion plus one qualifying white-matter feature**. Exclude another cause and **any deep ICH or deep microbleed**. Cerebellar hemorrhagic lesions count as neither lobar nor deep. This is a diagnostic classification, not proof that two pathologies cannot coexist.
+    - **Know its blind spot:** validation
       shows **~75% sensitivity / 95% specificity overall — but only ~55% sensitivity for *non-ICH*
       (cognitive) presentations** vs ~90% for ICH. CAA can be advanced enough to impair cognition
       *before* it meets the hemorrhagic criteria.

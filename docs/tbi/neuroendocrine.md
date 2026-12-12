@@ -108,6 +108,10 @@ changes disposition.** Pooled prevalence of **any** pituitary-axis dysfunction i
 the disposition — document the axis, the confirmatory test, and the replacement. See the
 [TBI hub](index.md) for the retention/aeromedical framing.
 
+## 📚 Discover — evidence brief
+
+With [suspected adrenal crisis](https://www.endocrinology.org/clinical-practice/clinical-guidance/adrenal-crisis/), draw cortisol and ACTH if immediately available, then treat without waiting for results. The unstable patient and the outpatient morning cortisol screen answer different clinical questions.
+
 ## References
 
 1. Kelestimur F, Agha A, Ioachimescu AG, et al. *Approach to the patient with TBI-induced pituitary

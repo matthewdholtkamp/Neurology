@@ -210,7 +210,7 @@ recognition that damage accrued early is not recoverable.
     **Anti-CD20 monoclonals** — the current workhorses of MS care.
 
     - **Ocrelizumab (Ocrevus)** — 300 mg IV × 2 doses two weeks apart, then **600 mg IV every 6
-      months.** Also the **only agent approved for PPMS** (ORATORIO).
+      months.** Approved for adult PPMS (ORATORIO).
         - **Ocrevus Zunovo** is **ocrelizumab coformulated with hyaluronidase**
           (ocrelizumab/hyaluronidase-ocsq): **920 mg/23,000 units in 23 mL SC over about 10 minutes every 6 months**, administered by a healthcare professional with label-directed premedication and observation. Approved for the **same adult indications** as IV. **Do not substitute the IV dose or route.** OCARINA II showed comparable pharmacokinetics and efficacy. [Current label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b216af61-99d0-42a3-afc2-b5bf86df1ec0).
         - **Paediatric approval, 8 May 2026** — for **relapsing–remitting MS specifically**, ages
@@ -297,20 +297,18 @@ recognition that damage accrued early is not recoverable.
 
 === "Progressive disease"
 
-    - **Ocrelizumab** — currently the **only DMT approved for PPMS**. The effect is modest and
-      concentrated in younger patients with inflammatory activity.
+    - **[Ocrelizumab IV](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9da42362-3bb5-4b83-b4bb-b59fd4e55f0d)** for adult PPMS — **300 mg IV twice, two weeks apart, then 600 mg IV every six months**, with the first 600 mg infusion six months after the first 300 mg infusion. Review screening, premedication and monitoring before ordering. The SC formulation has its own dose.
     - **Siponimod (Mayzent)** — approved for **relapsing forms of MS in adults**, which by label
       includes CIS, RRMS, **and active SPMS** — the same broad indication most relapsing-MS DMTs
       carry. It is **not label-restricted to active SPMS**, though **EXPAND** is the trial that
       makes it the natural choice there. Requires **CYP2C9 genotyping**.
 
-    **BTK inhibitors — the actual state of play.** This class targets B cells *and* CNS-resident
-    microglia, and because these agents are brain-penetrant they are the leading attempt to reach
-    the **compartmentalised inflammation** behind a closed blood–brain barrier that drives
-    progression. Recent trials have sorted the class sharply.
+    Include rehabilitation, exercise and symptom management regardless of the DMT decision.
 
-    - **Fenebrutinib** — a **highly selective, non-covalent** BTK inhibitor, and as of mid-2026
-      the most convincing agent in the class. Three positive phase 3 trials:
+!!! note "BTK inhibitors — trial and regulatory context, separate from prescribing"
+    The agents and phenotypes differ. Confirm the current indication and jurisdiction before considering treatment.
+
+    - **Fenebrutinib    - **Fenebrutinib** — the following are sponsor-reported phase 3 findings.
         - **FENtrepid (PPMS)** — met its primary endpoint of **non-inferiority to ocrelizumab** for
           12-week composite confirmed disability progression, with a **12% risk reduction**
           (HR 0.88; 95% CI 0.75–1.03). Presented ACTRIMS, February 2026. Genentech/Roche describe
@@ -320,9 +318,7 @@ recognition that damage accrued early is not recoverable.
           teriflunomide, with ARR reductions of **51.1%** and **58.5%** (n≈1,497 combined, 96
           weeks), plus reduced risk of disability worsening (26% and 20%). Presented AAN, 2026.
           Liver enzyme elevations >3× ULN were comparable to teriflunomide.
-        - **Not FDA-approved as of this audit.** Roche announced **FDA acceptance for priority review on 30 September 2026** for relapsing MS and PPMS. [Sponsor regulatory announcement](https://www.roche.com/media/releases/med-cor-2026-09-30).
-          If approved it would be the **first high-efficacy oral** covering both relapsing MS
-          and PPMS.
+        - [Roche announced FDA acceptance for priority review on 30 September 2026](https://www.roche.com/media/releases/med-cor-2026-09-30). Acceptance for review does not establish a US indication. Verify any subsequent decision against FDA labeling.
     - **Tolebrutinib** — brain-penetrant but **relatively non-selective**, and its programme is
       mixed at best. Present it accurately:
         - **HERCULES (non-relapsing SPMS)** — **positive**: a **31% reduction in the risk** of
@@ -342,9 +338,7 @@ recognition that damage accrued early is not recoverable.
           without relapses in the preceding two years, and the UAE approved it for
           non-relapsing SPMS in August 2025. Given the GEMINI and PERSEUS results, treat near-term
           US approval as genuinely uncertain rather than imminent.
-    - **Remibrutinib** — in phase 3 (**REMODEL-1** and **REMODEL-2**); no primary results yet.
-
-    **Progressive MS needs phenotype- and jurisdiction-specific counseling.** Ocrelizumab is FDA-approved for PPMS and siponimod for active SPMS. Fenebrutinib remains under FDA review. Tolebrutinib has positive HERCULES evidence and EU authorization for SPMS without recent relapses, while the US application received a CRL. Do not translate lack of a US approval into lack of any treatment evidence. Rehabilitation, exercise, symptom management and vascular-risk care remain essential. [EMA Cenrifki indication](https://www.ema.europa.eu/en/medicines/human/EPAR/cenrifki).
+    - **Remibrutinib** — [Novartis reported REMODEL-1 and REMODEL-2 results on 23 October 2026](https://www.novartis.com/news/media-releases/novartis-remibrutinib-delivered-comprehensive-disease-control-phase-iii-rms-trials-proven-robust-safety-profile). This is a sponsor report about relapsing MS. It supplies neither a PPMS result nor an MS prescribing instruction.
 
 ### Choosing — the practical decision table
 
@@ -355,7 +349,7 @@ recognition that damage accrued early is not recoverable.
 | Wants pregnancy soon | **Glatiramer** or **interferon**; or anti-CD20 timed so infusion precedes conception. **Avoid teriflunomide entirely** |
 | JCV antibody positive, high index | **Avoid natalizumab**; anti-CD20 instead |
 | Needs oral, low monitoring | S1P modulator or fumarate — accept lower efficacy |
-| Established PPMS | **Ocrelizumab** if inflammatory activity; otherwise rehabilitation-led care |
+| Established PPMS | Assess eligibility for **ocrelizumab** with an MS specialist. Discuss inflammatory activity, age, disability and infection risk. Offer rehabilitation regardless. |
 | **Active SPMS** | **Siponimod** (EXPAND) or an **anti-CD20** — "active" means relapses or new/enhancing lesions, and that activity is what predicts benefit. For **non-relapsing** SPMS there is no approved option in the US (tolebrutinib received a CRL) |
 | Cost or formulary constrained | **Rituximab** — now supported by randomised non-inferiority data (OVERLORD-MS), accepting a higher infection rate |
 | Aggressive disease failing high-efficacy therapy | Consider **aHSCT** referral to an experienced centre |
@@ -431,11 +425,7 @@ patients who reach an EDSS milestone rarely come back. The observational literat
 favours early high-efficacy therapy; **DELIVER-MS** and **TREAT-MS** are the randomised tests, and
 they had not reported primary results as of July 2026.
 
-**Where the field is heading.** Two frontiers are worth knowing about even though neither is
-standard care. **BTK inhibitors** are the first serious attempt to modulate CNS-compartmentalised
-disease — the *Lancet Neurology* 2026 class review describes them as potential harbingers of
-treatments that reach processes behind an intact blood–brain barrier, and fenebrutinib's three
-positive phase 3 trials are the strongest evidence yet that the strategy works. **CD19-directed
+**Where the field is heading.** BTK inhibitors target pathways in B cells and myeloid cells. A relapse endpoint, a comparison with an active treatment and a disability endpoint answer different questions. See the trial context above. **CD19-directed
 therapy** is the other: anti-CD20 agents spare CD20-negative plasmablasts and plasma cells, and
 CD19-targeted monoclonals or **CAR T cells** reach that compartment. Case series in autoimmune
 disease have reported dramatic benefit, and MS trials are beginning. Neither belongs in a

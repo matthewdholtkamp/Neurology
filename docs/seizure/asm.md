@@ -14,8 +14,7 @@ monotherapy first.
     - **Enzyme *inducers* (carbamazepine, phenytoin, phenobarbital, primidone) fail oral
       contraceptives** and lower warfarin/DOAC/many drug levels; **valproate inhibits lamotrigine clearance**. Use the **specific lamotrigine-with-valproate
       titration schedule**; a blanket “halve it” rule is inadequate, particularly during initiation.
-    - **Valproate and topiramate are the big teratogens** — avoid valproate in anyone who could become
-      pregnant; **lamotrigine and levetiracetam are the safest in pregnancy.**
+    - **Pregnancy potential** — avoid valproate when clinically feasible. Consider lamotrigine, levetiracetam or oxcarbazepine when appropriate for the syndrome and comorbidities. In pregnancy, contact the epilepsy team before changing an effective regimen. Abrupt withdrawal risks seizures. [AAN/AES/SMFM guideline](https://pubmed.ncbi.nlm.nih.gov/40083742/)
 
 ## Broad vs narrow spectrum (the first fork)
 
@@ -129,7 +128,7 @@ and monitoring**: equal total milligrams is useful for some conversions, not a u
 
 !!! tip "Pregnancy & people who can become pregnant (2024 AAN/AES/SMFM guideline)"
     - **Level A — avoid valproate** (major congenital malformations, autism, lower IQ) where clinically
-      feasible; **Level A — use lamotrigine, levetiracetam, or oxcarbazepine** as lower-risk options
+      feasible; **consider lamotrigine, levetiracetam or oxcarbazepine** as lower-risk options when clinically appropriate
       (oxcarbazepine is now explicitly included). **Level B — avoid topiramate** (cleft, small-for-
       gestational-age) and valproate (SGA).
     - **Don't destabilize a controlled pregnancy** — **Level B: once pregnant, be cautious about
@@ -142,8 +141,7 @@ and monitoring**: equal total milligrams is useful for some conversions, not a u
       levels, then **taper back within ~2–3 weeks postpartum** to avoid toxicity. (Levetiracetam and
       oxcarbazepine also fall in pregnancy.)
     - **Enzyme-inducers reduce contraceptive efficacy** — counsel on reliable contraception.
-    - **Valproate in anyone who could become pregnant requires a formal pregnancy-prevention
-      programme / documented counseling** (EMA/FDA).
+    - **Valproate safeguards depend on jurisdiction.** In the US, review the [indication-specific warnings and contraindications](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=db53c5aa-d7a5-49ba-8227-c2d67ced23e2), document counseling and address effective contraception. In the EU, follow the [pregnancy prevention programme](https://www.ema.europa.eu/en/news/new-measures-avoid-valproate-exposure-pregnancy-endorsed).
 
 !!! note "On the horizon"
     **Azetukalner (XEN1101)** — a **Kv7.2/7.3 potassium-channel opener** (novel mechanism) — cut focal
@@ -173,8 +171,7 @@ For **status epilepticus** loading doses (levetiracetam 60 mg/kg, fosphenytoin 2
 
 ## 📚 Discover — evidence brief
 
-- **Spectrum first:** broad-spectrum (levetiracetam/lamotrigine/valproate) is safe for any type;
-  **narrow sodium-channel agents can worsen generalized/absence/myoclonic** epilepsy.
+- **Match the drug to the seizure type.** A broad spectrum still has limits. [Lamotrigine can occasionally worsen myoclonus](https://www.nice.org.uk/guidance/ng217/chapter/5-Treating-epileptic-seizures-in-children-young-people-and-adults). Carbamazepine and oxcarbazepine can aggravate absence and myoclonic seizures.
 - **Interactions are the hidden hazard:** **inducers** (carbamazepine/phenytoin/phenobarbital) fail
   contraceptives and lower warfarin/DOAC/drug levels; **valproate inhibits** (doubles lamotrigine).
   **Levetiracetam, lacosamide, gabapentin, pregabalin, brivaracetam** are interaction-light.

@@ -22,7 +22,7 @@ Start with what the patient, nurse, or medic tells you. Open the relevant guide 
 | Sudden focal deficit | [Acute ischemic stroke](../stroke/index.md) |
 | Ongoing or recurrent convulsions without recovery | [Status epilepticus](../seizure/index.md#status-epilepticus-the-timed-escalation-ladder-the-code) |
 | Declining consciousness | [Coma workup](../neurocritical-care/coma-workup.md) |
-| Thunderclap headache | [Headache triage](../headache/index.md) |
+| Thunderclap headache | [Emergency CT and next steps](../headache/index.md#thunderclap) |
 | Possible spinal cord or cauda equina syndrome | [Acute myelopathy](../acute-myelopathy.md) |
 | Suspected meningitis or encephalitis | [Neuroinfections](../neuroinfections/index.md) |
 | Unresponsive after return of circulation | [Post–cardiac arrest care](../neurocritical-care/post-cardiac-arrest.md) |
