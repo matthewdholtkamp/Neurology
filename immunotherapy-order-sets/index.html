@@ -1,0 +1,441 @@
+
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>IVIG / PLEX / Rituximab order sets · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/immunotherapy-order-sets/">
+  <link rel="icon" href="../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../stylesheets/scutbook.css">
+  <script defer src="../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../" >On call</a>
+      <a href="../#all-topics">All topics</a>
+      <a href="../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>IVIG / PLEX / Rituximab order sets</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#rapid-approach">First steps</a>
+      
+      <a class="red" href="#note-red-flags-dont-start-immunotherapy-before-you-check-these">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#sequencing-rules-the-part-that-gets-people-in-trouble">Sequencing</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-red-flags-dont-start-immunotherapy-before-you-check-these" class="toc">Red flags — don&#39;t start immunotherapy before you check these</a><a href="#suspected-infusion-anaphylaxis-adults" class="toc">Suspected infusion anaphylaxis — adults</a><a href="#note-first-actions-during-the-infusion" class="toc">First actions during the infusion</a><a href="#diagnosis-classification-which-syndromes-this-page-covers" class="toc">Diagnosis / classification — which syndromes this page covers</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup-shared-pre-immunotherapy-checklist" class="toc">Workup — shared pre-immunotherapy checklist</a><a href="#note-order-before-any-of-the-three-do-this-first" class="toc">Order before any of the three — do this first</a><a href="#management" class="toc">Management</a><a href="#choosing-the-rescue-decision-table" class="toc">Choosing the rescue — decision table</a><a href="#note-step-1-ivig-order-set-start-here-for-most-gbs-mg-crisis-ae" class="toc">Step 1 — IVIG order set (start here for most GBS / MG crisis / AE)</a><a href="#note-step-2-plex-order-set-when-plex-is-the-pick" class="toc">Step 2 — PLEX order set (when PLEX is the pick)</a><a href="#note-step-3-rituximab-order-set-durable-control-after-rescue-never-as-the-res" class="toc">Step 3 — rituximab order set (durable control — after rescue, never as the rescue)</a><a href="#sequencing-rules-the-part-that-gets-people-in-trouble" class="toc">Sequencing rules — the part that gets people in trouble</a><a href="#note-avoid" class="toc">Avoid</a>
+  <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-order-before-any-of-the-three-do-this-first" class="toc">Order before any of the three — do this first</a><a href="#note-step-1-ivig-order-set-start-here-for-most-gbs-mg-crisis-ae" class="toc">Step 1 — IVIG order set (start here for most GBS / MG crisis / AE)</a><a href="#note-step-2-plex-order-set-when-plex-is-the-pick" class="toc">Step 2 — PLEX order set (when PLEX is the pick)</a><a href="#note-step-3-rituximab-order-set-durable-control-after-rescue-never-as-the-res" class="toc">Step 3 — rituximab order set (durable control — after rescue, never as the rescue)</a>
+  <a class="row" href="../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="ivig-plex-rituximab-order-sets"><abbr title="Intravenous Immunoglobulin">IVIG</abbr> / <abbr title="Plasma Exchange">PLEX</abbr> / Rituximab order sets<a class="headerlink" href="#ivig-plex-rituximab-order-sets" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> the prescriptive order sets for the three workhorse immunotherapies in acute neuroimmunology — <abbr title="Intravenous Immunoglobulin">IVIG</abbr>, plasma exchange (<abbr title="Plasma Exchange">PLEX</abbr>/TPE), and rituximab — across Guillain-Barré syndrome, CIDP, myasthenic crisis, <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> relapse, and autoimmune encephalitis: which rescue to start, the exact doses and rates, how to sequence them without washing one out with the next, and when rituximab belongs. For the neurologist or intensivist admitting an acute antibody-mediated attack, and for the clinician writing the orders at 2 a.m.
+Educational clinical decision-support, not medical advice — verify doses and eligibility against current labeling and guidelines before ordering.</p>
+<div class="admonition danger" id="note-red-flags-dont-start-immunotherapy-before-you-check-these">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Red flags — don't start immunotherapy before you check these</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Pattern</th>
+<th scope="col">Worry</th>
+<th scope="col">Do now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Pattern"><strong>Respiratory or bulbar weakness (<abbr title="Myasthenia Gravis">MG</abbr> crisis, <abbr title="Guillain-Barré Syndrome">GBS</abbr>)</strong></td>
+<td data-col="Worry">Ventilatory failure — the clock is the airway, not the antibody</td>
+<td data-col="Do now">Admit to ICU/step-down, forced vital capacity + negative inspiratory force, secure the airway before debating <abbr title="Intravenous Immunoglobulin">IVIG</abbr> vs <abbr title="Plasma Exchange">PLEX</abbr></td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Rapidly progressive weakness with autonomic instability (<abbr title="Guillain-Barré Syndrome">GBS</abbr>)</strong></td>
+<td data-col="Worry">Dysautonomia, arrhythmia, labile blood pressure</td>
+<td data-col="Do now">Continuous monitoring; <abbr title="Intravenous Immunoglobulin">IVIG</abbr> is preferred over <abbr title="Plasma Exchange">PLEX</abbr> here — <abbr title="Plasma Exchange">PLEX</abbr> volume shifts worsen instability</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Fever, untreated infection, or sepsis before rituximab</strong></td>
+<td data-col="Worry">B-cell depletion during active infection; HBV reactivation</td>
+<td data-col="Do now">Hold rituximab, treat the infection, screen HBsAg + anti-HBc first — see Step 3</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>IgA deficiency with prior anaphylaxis, CKD, or thrombotic history before <abbr title="Intravenous Immunoglobulin">IVIG</abbr></strong></td>
+<td data-col="Worry">Severe hypersensitivity and the boxed risks of renal injury and thrombosis</td>
+<td data-col="Do now">For prior severe hypersensitivity/anaphylaxis, obtain specialist/pharmacy review of the exact product’s contraindications before any rechallenge. Low-IgA product selection alone does not make it safe. Address renal/thrombotic risks separately</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Severe <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> attack</strong></td>
+<td data-col="Worry">Delay risks permanent visual or motor disability</td>
+<td data-col="Do now">Start high-dose steroids promptly and call apheresis now to consider concurrent exchange</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<h2 id="suspected-infusion-anaphylaxis-adults">Suspected infusion anaphylaxis — adults<a class="headerlink" href="#suspected-infusion-anaphylaxis-adults" title="Permanent link">¶</a></h2>
+<div class="admonition danger" id="note-first-actions-during-the-infusion">
+<p aria-level="3" class="admonition-title" role="heading">First actions during the infusion</p>
+<ol>
+<li><strong>Stop the infusion and call the emergency team. Give epinephrine 0.3–0.5 mg IM immediately</strong> in the mid-outer thigh using <strong>1 mg/mL</strong> solution (0.3–0.5 mL). Repeat <strong>every 5–15 minutes</strong> if symptoms persist or recur.</li>
+<li>Support airway and breathing, give oxygen, monitor circulation and provide rapid IV crystalloid for hypotension. Escalate refractory shock per the resuscitation protocol. Antihistamines and steroids must never delay epinephrine.</li>
+<li>Do not restart the infusion after suspected anaphylaxis. Monitor for recurrence and arrange specialist review before any future exposure. <a href="https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html">CDC adult anaphylaxis treatment</a></li>
+</ol>
+</div>
+<h2 id="diagnosis-classification-which-syndromes-this-page-covers">Diagnosis / classification — which syndromes this page covers<a class="headerlink" href="#diagnosis-classification-which-syndromes-this-page-covers" title="Permanent link">¶</a></h2>
+<p>This page is <strong>therapeutics, not diagnosis</strong>. It assumes the syndrome is already named. The five presentations it covers, with the rescue logic for each:</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Syndrome</th>
+<th scope="col">Rescue principle</th>
+<th scope="col">Durable control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Syndrome"><strong>Myasthenic crisis</strong> (impending or manifest)</td>
+<td data-col="Rescue principle"><abbr title="Plasma Exchange">PLEX</abbr> <strong>or</strong> <abbr title="Intravenous Immunoglobulin">IVIG</abbr> — equal efficacy in trials; expert consensus holds <abbr title="Plasma Exchange">PLEX</abbr> works faster</td>
+<td data-col="Durable control">Rituximab once stable — especially <abbr title="Muscle-Specific Kinase">MuSK</abbr>+ or refractory disease</td>
+</tr>
+<tr>
+<td data-col="Syndrome"><strong>Guillain-Barré syndrome</strong> (unable to walk, <abbr title="Guillain-Barré Syndrome">GBS</abbr>-DS ≥3, within 4 weeks of onset; or ambulatory but rapidly progressing / bulbar / respiratory risk)</td>
+<td data-col="Rescue principle"><abbr title="Intravenous Immunoglobulin">IVIG</abbr> <strong>or</strong> <abbr title="Plasma Exchange">PLEX</abbr> — equal efficacy; <strong>never both routinely</strong></td>
+<td data-col="Durable control">None — rituximab has no role in routine acute <abbr title="Guillain-Barré Syndrome">GBS</abbr>; steroids alone are ineffective</td>
+</tr>
+<tr>
+<td data-col="Syndrome"><strong><abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> relapse</strong> (<abbr title="Aquaporin-4">AQP4</abbr>+ or seronegative)</td>
+<td data-col="Rescue principle">High-dose steroids promptly. Consider concurrent <abbr title="Plasma Exchange">PLEX</abbr> for severe attacks or early <abbr title="Plasma Exchange">PLEX</abbr> for insufficient recovery</td>
+<td data-col="Durable control">Rituximab (or an approved <abbr title="Monoclonal Antibody">mAb</abbr>) after the <abbr title="Plasma Exchange">PLEX</abbr> course ends; oral steroid taper 3–6 months</td>
+</tr>
+<tr>
+<td data-col="Syndrome"><strong>Autoimmune encephalitis</strong> (esp. neuronal-surface antibody: NMDAR, LGI1, CASPR2)</td>
+<td data-col="Rescue principle">Steroids <strong>± <abbr title="Intravenous Immunoglobulin">IVIG</abbr> or <abbr title="Plasma Exchange">PLEX</abbr></strong>, started early and empirically once infection is reasonably excluded</td>
+<td data-col="Durable control">Rituximab as preferred second line; refractory → tocilizumab or bortezomib within ~1 month</td>
+</tr>
+<tr>
+<td data-col="Syndrome"><strong>CIDP</strong> (induction / maintenance)</td>
+<td data-col="Rescue principle"><abbr title="Intravenous Immunoglobulin">IVIG</abbr> first line in most; <abbr title="Plasma Exchange">PLEX</abbr> an induction alternative (5–10 sessions alternate days)</td>
+<td data-col="Durable control"><abbr title="Intravenous Immunoglobulin">IVIG</abbr> maintenance 1 g/kg q3wk, or rituximab for nodopathy / refractory disease — see <a href="../cidp/">CIDP &amp; <abbr title="Intravenous Immunoglobulin">IVIG</abbr> order set</a> for the full CIDP workup</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The one rule that governs the whole page:</strong> <abbr title="Intravenous Immunoglobulin">IVIG</abbr> and <abbr title="Plasma Exchange">PLEX</abbr> are the <strong>rescue</strong> therapies; rituximab is <strong>not</strong> a rescue drug. B-cell depletion takes weeks and does not lower existing antibody, because plasma cells are CD20-negative. Rituximab cannot replace <abbr title="Plasma Exchange">PLEX</abbr> in an acute attack — it is the bridge into maintenance, and it goes in <strong>after</strong> the rescue course ends.</p>
+<h2 id="rapid-approach">Rapid approach<a class="headerlink" href="#rapid-approach" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Secure the airway and the circulation first</strong> — respiratory/bulbar status, dysautonomia, hemodynamics, venous access. That triage decides <abbr title="Intravenous Immunoglobulin">IVIG</abbr> vs <abbr title="Plasma Exchange">PLEX</abbr> as much as the diagnosis does.</li>
+<li><strong>Name the syndrome and the tempo</strong> — fulminant/rapid (intubation, rising ventilation risk, <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> attack within 48 h, severe myelitis) favors <abbr title="Plasma Exchange">PLEX</abbr> for speed; autonomic instability, sepsis, poor access, or children favor <abbr title="Intravenous Immunoglobulin">IVIG</abbr>.</li>
+<li><strong>Order the rescue today, the durable control after</strong> — pick <abbr title="Intravenous Immunoglobulin">IVIG</abbr> or <abbr title="Plasma Exchange">PLEX</abbr> from the table below, run its order set, and plan rituximab (when indicated) only after the <abbr title="Plasma Exchange">PLEX</abbr> course is finished.</li>
+</ol>
+<hr/>
+<h2 id="the-prescriptive-flow-what-i-want-done-in-order">The prescriptive flow (what I want done, in order)<a class="headerlink" href="#the-prescriptive-flow-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Confirm the syndrome and grade severity</strong> — respiratory/bulbar exam, <abbr title="Guillain-Barré Syndrome">GBS</abbr> disability scale, <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> attack severity (optic nerve / cord / brainstem), AE severity (ICU, status epilepticus/NORSE, dysautonomia, depressed consciousness).</li>
+<li><strong>Run the shared pre-immunotherapy workup</strong> (orderset below) — labs, serologies <strong>before</strong> <abbr title="Intravenous Immunoglobulin">IVIG</abbr> (it causes false-positive antibody results for weeks), HBV screen before rituximab, infection screen, pregnancy test where applicable.</li>
+<li><strong>Pick the rescue from the decision table</strong> — <abbr title="Intravenous Immunoglobulin">IVIG</abbr> or <abbr title="Plasma Exchange">PLEX</abbr>, matched to syndrome and tempo. Start it the same day; do not wait for antibody results in a fulminant attack.</li>
+<li><strong>If the rescue is inadequate, switch by the rules, not by reflex</strong> — <abbr title="Guillain-Barré Syndrome">GBS</abbr> is the exception: routine <abbr title="Intravenous Immunoglobulin">IVIG</abbr>→<abbr title="Plasma Exchange">PLEX</abbr>, <abbr title="Plasma Exchange">PLEX</abbr>→<abbr title="Intravenous Immunoglobulin">IVIG</abbr>, or a second <abbr title="Intravenous Immunoglobulin">IVIG</abbr> course for simple poor response is <strong>not</strong> recommended. <abbr title="Myasthenia Gravis">MG</abbr> crisis, <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>, and AE <em>do</em> allow sequential/escalating therapy — see the sequencing rules.</li>
+<li><strong>Start durable control after rescue</strong> — rituximab (when indicated) after the final <abbr title="Plasma Exchange">PLEX</abbr> session, never before or between sessions. Cover <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> with an oral steroid taper for 3–6 months, because early relapses after the first rituximab dose are described.</li>
+<li><strong>Monitor for the therapy-specific harms</strong> — <abbr title="Intravenous Immunoglobulin">IVIG</abbr>: thrombosis and AKI (boxed warnings), hemolysis at 5–10 days; <abbr title="Plasma Exchange">PLEX</abbr>: hypotension, citrate toxicity, fibrinogen fall; rituximab: infusion reactions, infection, hypogammaglobulinemia, late-onset neutropenia. Disposition and follow-up below.</li>
+</ol>
+<h2 id="workup-shared-pre-immunotherapy-checklist">Workup — shared pre-immunotherapy checklist<a class="headerlink" href="#workup-shared-pre-immunotherapy-checklist" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-order-before-any-of-the-three-do-this-first">
+<p aria-level="3" class="admonition-title" role="heading">Order before any of the three — do this first</p>
+<ul>
+<li><strong>CBC with differential, CMP (creatinine, LFTs), Na/K, Mg, ionized Ca</strong> — baseline for <abbr title="Intravenous Immunoglobulin">IVIG</abbr> (renal, hemolysis), <abbr title="Plasma Exchange">PLEX</abbr> (citrate, fibrinogen), and rituximab (neutropenia).</li>
+<li><strong>Coagulation: PT/INR, aPTT, fibrinogen; blood type + antibody screen</strong> — before <abbr title="Plasma Exchange">PLEX</abbr>, and before <abbr title="Intravenous Immunoglobulin">IVIG</abbr> if plasma support could be needed.</li>
+<li><strong>Draw clinically indicated antibody/infectious serologies before <abbr title="Intravenous Immunoglobulin">IVIG</abbr> or <abbr title="Plasma Exchange">PLEX</abbr> when feasible</strong>. Select <abbr title="Acetylcholine Receptor">AChR</abbr>/<abbr title="Muscle-Specific Kinase">MuSK</abbr>, ganglioside, nodal/paranodal, <abbr title="Aquaporin-4">AQP4</abbr>/<abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>, or neuronal panels by phenotype; do not send every panel for every syndrome or delay emergency rescue for send-outs. <abbr title="Intravenous Immunoglobulin">IVIG</abbr> causes false positives that persist for weeks.</li>
+<li><strong>Infection screen</strong> — active infection review, fever workup; HCV, HIV, IGRA for TB (rituximab); do not give rituximab during a severe active infection.</li>
+<li><strong>HBV screen before rituximab: HBsAg + anti-HBc in everyone</strong> (add anti-HBs to characterize immunity). If either is positive: HBV DNA + hepatology, antiviral prophylaxis (entecavir or tenofovir) — see Step 3.</li>
+<li><strong>Quantitative IgG / IgA / IgM before rituximab</strong> — baseline IgG &lt;3 g/L predicts infection risk; IgA status matters before <abbr title="Intravenous Immunoglobulin">IVIG</abbr> if there is a history of severe/selective IgA deficiency or prior anaphylaxis.</li>
+<li><strong>Pregnancy: β-hCG</strong> before rituximab in patients of reproductive potential; contraception during treatment and for 12 months after the last dose per current product labeling, with individualized specialist counseling.</li>
+<li><strong>Vaccines before rituximab</strong> — pneumococcal, influenza, COVID-19, recombinant zoster ≥2–4 weeks before the first dose; if not VZV-immune, live varicella vaccine &gt;4 weeks before. No live vaccines during B-cell depletion.</li>
+<li><strong>Volume / cardiac / thrombotic risk assessment before <abbr title="Intravenous Immunoglobulin">IVIG</abbr></strong> — age, immobility, prior VTE or arterial events, CAD, estrogens, central lines, hyperviscosity (cryoglobulins, marked hypertriglyceridemia, monoclonal gammopathy); ensure DVT prophylaxis in immobilized inpatients and hydration.</li>
+<li><strong>Baseline brain MRI in MS</strong> (rituximab) and <strong>CD19+ B-cell count</strong> (baseline; useful later if B-cell-guided redosing is planned).</li>
+</ul>
+</div>
+<h2 id="management">Management<a class="headerlink" href="#management" title="Permanent link">¶</a></h2>
+<h3 id="choosing-the-rescue-decision-table">Choosing the rescue — decision table<a class="headerlink" href="#choosing-the-rescue-decision-table" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Syndrome</th>
+<th scope="col">First rescue</th>
+<th scope="col">Favor <abbr title="Plasma Exchange">PLEX</abbr> when</th>
+<th scope="col">Favor <abbr title="Intravenous Immunoglobulin">IVIG</abbr> when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Syndrome"><strong>Myasthenic crisis</strong></td>
+<td data-col="First rescue"><abbr title="Plasma Exchange">PLEX</abbr> <strong>or</strong> <abbr title="Intravenous Immunoglobulin">IVIG</abbr> + ICU/step-down monitoring</td>
+<td data-col="Favor PLEX when">Intubated, rapidly worsening, marked bulbar disease, need for fastest response — particularly <abbr title="Muscle-Specific Kinase">MuSK</abbr>-<abbr title="Myasthenia Gravis">MG</abbr></td>
+<td data-col="Favor IVIG when">Difficult vascular access, hemodynamic instability, sepsis, logistical preference</td>
+</tr>
+<tr>
+<td data-col="Syndrome"><strong><abbr title="Guillain-Barré Syndrome">GBS</abbr></strong></td>
+<td data-col="First rescue"><abbr title="Intravenous Immunoglobulin">IVIG</abbr> <strong>or</strong> <abbr title="Plasma Exchange">PLEX</abbr> (not both)</td>
+<td data-col="Favor PLEX when">Either is effective; useful when <abbr title="Intravenous Immunoglobulin">IVIG</abbr> unsuitable</td>
+<td data-col="Favor IVIG when">Autonomic instability, children, <abbr title="Plasma Exchange">PLEX</abbr> access limited — often the simplest practical default</td>
+</tr>
+<tr>
+<td data-col="Syndrome"><strong><abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> relapse</strong></td>
+<td data-col="First rescue">IVMP 1 g/day × 3–5 days. Assess for early <abbr title="Plasma Exchange">PLEX</abbr></td>
+<td data-col="Favor PLEX when">Severe optic neuritis, longitudinal/extensive myelitis, major motor deficit, brainstem attack, rapid tempo, prior steroid-refractory attacks — consult apheresis now and consider concurrent <abbr title="Plasma Exchange">PLEX</abbr></td>
+<td data-col="Favor IVIG when"><abbr title="Intravenous Immunoglobulin">IVIG</abbr> is <strong>not</strong> routine rescue in <abbr title="Aquaporin-4">AQP4</abbr>-<abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> — the 2025 consensus recommends against it; use only if <abbr title="Plasma Exchange">PLEX</abbr> is contraindicated</td>
+</tr>
+<tr>
+<td data-col="Syndrome"><strong>Autoimmune encephalitis</strong></td>
+<td data-col="First rescue">IVMP ± <abbr title="Intravenous Immunoglobulin">IVIG</abbr> or <abbr title="Plasma Exchange">PLEX</abbr>, started early</td>
+<td data-col="Favor PLEX when">Fulminant antibody-mediated phenotype, severe dysautonomia/status epilepticus, concomitant demyelination, high thrombotic risk</td>
+<td data-col="Favor IVIG when">Agitation/behavioral disease making line safety difficult, bleeding/coagulopathy concerns, easier logistics; <abbr title="Intravenous Immunoglobulin">IVIG</abbr> has the best safety profile</td>
+</tr>
+<tr>
+<td data-col="Syndrome"><strong>CIDP</strong></td>
+<td data-col="First rescue"><abbr title="Intravenous Immunoglobulin">IVIG</abbr> (see <a href="../cidp/">CIDP page</a>)</td>
+<td data-col="Favor PLEX when">Induction alternative when <abbr title="Intravenous Immunoglobulin">IVIG</abbr> is unsuitable or has failed; 5–10 sessions alternate days</td>
+<td data-col="Favor IVIG when">First line in most; maintenance 1 g/kg q3wk</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition orderset" id="note-step-1-ivig-order-set-start-here-for-most-gbs-mg-crisis-ae">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — <abbr title="Intravenous Immunoglobulin">IVIG</abbr> order set (start here for most <abbr title="Guillain-Barré Syndrome">GBS</abbr> / <abbr title="Myasthenia Gravis">MG</abbr> crisis / AE)</p>
+<ul>
+<li><strong><abbr title="Guillain-Barré Syndrome">GBS</abbr>: <abbr title="Intravenous Immunoglobulin">IVIG</abbr> 0.4 g/kg/day × 5 days (total 2 g/kg)</strong>, preferably begun within 2 weeks of weakness onset. <strong><abbr title="Myasthenia Gravis">MG</abbr> crisis / exacerbation: total 2 g/kg over 2–5 days</strong> (1 g/kg/day × 2 days is acceptable in selected exacerbations; benefit begins in days to weeks, lasts 4–8 weeks). <strong>CIDP induction: 2 g/kg over 2–5 days</strong>, then maintenance <strong>1 g/kg every 3 weeks</strong> (practical range 0.4–1 g/kg q2–6wk, individualized to the lowest effective dose and longest interval; use objective response and an adequate trial before declaring failure; the ICE trial’s maintained week-24 INCAT response was <strong>54% vs 21%</strong> with placebo). <strong>Severe AE: total 2 g/kg over 2–5 days.</strong></li>
+<li><strong>Dosing weight:</strong> dose on actual body weight in most patients; in obesity many centers use adjusted body weight to limit volume, viscosity, and thrombotic load.</li>
+<li><strong>Infusion rates are product-specific — follow that product's label, never transplant a rate table between products.</strong> 10% examples: Gammagard Liquid — start <strong>0.5 mL/kg/h</strong>, increase gradually as tolerated to max <strong>5.4 mL/kg/h</strong>; other 10% labels — start <strong>0.5 mg/kg/min</strong> for 15 min, increase every 15 min to max <strong>8 mg/kg/min</strong> (Gamunex-C starts 2 mg/kg/min → max 8 mg/kg/min; Privigen 0.5 → 8 mg/kg/min). Escalate stepwise ~every 15–30 min, checking vitals before each step. Use the slowest practicable rate for first-ever infusions, renal/thrombotic risk, IgA deficiency, or a product change.</li>
+<li><strong>Premedication is NOT routinely required</strong> — reserve acetaminophen + antihistamine (± hydrocortisone) for patients with prior infusion reactions.</li>
+<li><strong>Monitoring:</strong> vitals at baseline, each rate change, and end of infusion. BUN/creatinine before the first infusion and at intervals after. CBC/Hb, LDH, haptoglobin, DAT if symptomatic or high risk for hemolysis (~5–10 days post-infusion; non-O blood groups, high dose). Watch for aseptic meningitis (hours–2 days, worse with high dose or rapid rate), TRALI (within 6 h), and volume overload in heart failure.</li>
+<li><strong>Boxed warnings: thrombosis and acute kidney injury.</strong> Thrombosis ~1% per infusion in a neuropathy cohort (reported range 1–13%), mostly within 14 days — hydrate, use the minimum rate, split dosing, DVT prophylaxis. AKI risk is higher with CKD, diabetes, age &gt;65, and sucrose-stabilized products — hydrate first and avoid sucrose products.</li>
+<li><strong>Infusion symptoms</strong> → pause and assess severity. For suspected anaphylaxis, stop and activate the emergency pathway above. Changing IgA content alone does not ensure safety. A prior severe systemic reaction to human immunoglobulin is a <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e5649da-75be-4a42-8eeb-4aeba562c401">Privigen contraindication</a>.</li>
+<li><strong><abbr title="Guillain-Barré Syndrome">GBS</abbr> exception</strong> — poor response alone does not justify routine repeat <abbr title="Intravenous Immunoglobulin">IVIG</abbr> or <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/ene.16073">switching to exchange</a>. Reassess deterioration urgently with neurology, especially after initial improvement. Check <a href="../presentation/acute-weakness/#what-to-do-in-order">respiratory trends</a>. For other indications follow the sequencing rules below.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-plex-order-set-when-plex-is-the-pick">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — <abbr title="Plasma Exchange">PLEX</abbr> order set (when <abbr title="Plasma Exchange">PLEX</abbr> is the pick)</p>
+<ul>
+<li><strong>Default prescription: 1.0–1.5 total plasma volumes (TPV) per session, ~5 exchanges over 7–14 days</strong> (range 4–7; up to 10 in <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>). <strong><abbr title="Guillain-Barré Syndrome">GBS</abbr>: 4–5 exchanges, 12–15 L total</strong>, within 4 weeks of onset (best in the first week). <strong><abbr title="Myasthenia Gravis">MG</abbr> crisis: 5 sessions over 7–10 days</strong> (no benefit to routinely extending beyond 5). <strong><abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>: ~5 exchanges, daily or every other day, up to 10</strong> — start within 2 days when severe. <strong>AE: 5–7 exchanges every other day over ~10 days</strong> (5 exchanges qod is the Canadian consensus regimen for severe AE). <strong>CIDP induction: 5–10 sessions on alternate days.</strong></li>
+<li><strong>Plasma volume:</strong> Kaplan formula — <strong>0.07 × weight (kg) × (1 − hematocrit)</strong>. Removal is exponential: 1.0 PV removes ~63%, 1.5 PV ~78%.</li>
+<li><strong>Replacement fluid: 5% (4.5–5%) albumin</strong> as standard. <strong>FFP only</strong> for bleeding, low fibrinogen, or an impending procedure. Check fibrinogen serially — it falls ~60–70% per 1 PV albumin exchange; for hemorrhagic risk, maintain fibrinogen &gt;1.0 g/L (100 mg/dL) with partial FFP replacement or post-<abbr title="Plasma Exchange">PLEX</abbr> cryoprecipitate (BSH target).</li>
+<li><strong>Vascular access:</strong> peripheral first whenever technically adequate — a <strong>16–17 G apheresis/dialysis needle</strong> is ideal (16–18 G cannulas at lower flows); centrifugal TPE runs ~50–120 mL/min. If central access is needed, use a short, rigid, large-bore dual-lumen apheresis/hemodialysis catheter (<strong>11.5–12 Fr, internal jugular preferred</strong>); ultrasound-guided, sterile placement, heparin or 4% citrate locks, tPA for occlusion, remove promptly after the course. Membrane TPE needs substantially higher flow and more often requires a dialysis-type catheter.</li>
+<li><strong>Pre-<abbr title="Plasma Exchange">PLEX</abbr> checks:</strong> CBC; Na/K/creatinine; ionized Ca, Mg; PT/INR, aPTT, fibrinogen; blood type/antibody screen. <strong>Hold ACE inhibitors 24–48 h before <abbr title="Plasma Exchange">PLEX</abbr></strong> (bradykinin-mediated hypotension). Monitor vitals, BP/HR, symptoms, fluid balance, and access function during each session; reassess fibrinogen and ionized Ca serially during intensive (daily) courses.</li>
+<li><strong>Hypotension (most common complication, ~12% of patients / 2.4% of sessions):</strong> slow or pause <abbr title="Plasma Exchange">PLEX</abbr>, supine/Trendelenburg, restore intravascular volume — BSH gives <strong>250 mL 0.9% saline</strong> as the initial maneuver for vasovagal/hypovolemic events; assess for bleeding, anaphylaxis, arrhythmia. <abbr title="Guillain-Barré Syndrome">GBS</abbr> with severe dysautonomia deserves especially conservative flow and volume management.</li>
+<li><strong>Citrate toxicity / hypocalcemia:</strong> progression is perioral/acral paresthesias → cramps/tetany → QT prolongation/arrhythmia. Slow citrate delivery, give oral or IV calcium by severity; prophylactic calcium is reasonable with prior citrate reactions, baseline hypoCa/hypoMg, liver/renal dysfunction, or high citrate exposure. Target ionized Ca &gt;0.9 mmol/L. Plasma replacement adds substantial citrate — another reason albumin is preferred.</li>
+<li><strong>Other complications:</strong> catheter-related (pneumothorax, arterial puncture, bleeding, thrombosis, fibrin sheath, CLABSI — prevent with ultrasound guidance, proper locking, early removal); allergic reactions to albumin or FFP (~9.5%); infections between sessions (~12% in one cohort); removal of protein-bound drugs — give IV medications <strong>after</strong> the day's exchange.</li>
+<li><strong>Steroids can run concurrently</strong> — give after the session on <abbr title="Plasma Exchange">PLEX</abbr> days. <strong>IgG replacement</strong> if IgG falls below <strong>150 mg/dL</strong> after repeated courses (German <abbr title="Myasthenia Gravis">MG</abbr> guideline), given after <abbr title="Plasma Exchange">PLEX</abbr> is finished.</li>
+<li>→ <strong><abbr title="Plasma Exchange">PLEX</abbr> is the rescue, not the maintenance.</strong> Plan the durable control (Step 3) while the course runs. → <strong>Step 3.</strong></li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-rituximab-order-set-durable-control-after-rescue-never-as-the-res">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — rituximab order set (durable control — after rescue, never as the rescue)</p>
+<ul>
+<li><strong>Common adult schedule: rituximab 1,000 mg IV on days 1 and 15</strong>, then maintenance every ~6 months — fixed schedule, or redosed when CD19 B cells return (common trigger CD19 &gt;1% of lymphocytes; CD27+ memory B cells are an alternative and may need fewer infusions). Disease-specific regimens:<ul>
+<li><strong>Relapsing MS:</strong> 1,000 mg days 1 and 15 (HERMES — 91% fewer Gd+ lesions vs placebo), or 1,000 mg × 1 then <strong>500 mg q6mo</strong> (RIFUND-MS — 3% relapses vs 16% on dimethyl fumarate over 24 months). OLYMPUS (primary progressive MS, 1,000 mg × 2 q24wk) missed its primary endpoint.</li>
+<li><strong><abbr title="Aquaporin-4">AQP4</abbr>+ <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>:</strong> 1,000 mg days 1 and 15 (alternative 375 mg/m² weekly × 4); maintenance <strong>1,000 mg × 2 (2 g/cycle) q6mo</strong>, or redose when CD19 &gt;1%. Lower-dose regimens (500 mg q6mo; 100 mg-based) come from observational studies only. Hopkins cohort: 2 g q6mo in most patients. MENACTRIMS 2026: extending the interval by CD19 return worked as well as fixed q6mo dosing.</li>
+<li><strong>Generalized <abbr title="Myasthenia Gravis">MG</abbr>:</strong> new-onset <abbr title="Acetylcholine Receptor">AChR</abbr>+ — <strong>500 mg × 1</strong> (RINOMAX — 71% vs 29% reached minimal manifestations at week 16). Refractory / <abbr title="Muscle-Specific Kinase">MuSK</abbr>+ — <strong>375 mg/m² weekly × 4</strong>, or 1,000 mg × 2; redose at relapse or B-cell return (~6 months). BeatMG (375 mg/m² × 4, repeated at 6 months, established <abbr title="Acetylcholine Receptor">AChR</abbr>+) showed <strong>no steroid-sparing benefit</strong> — best results are in <abbr title="Muscle-Specific Kinase">MuSK</abbr>+. In one <abbr title="Muscle-Specific Kinase">MuSK</abbr> cohort, 375 mg/m² weekly × 4 followed by 2 monthly doses had fewer relapses than 1 g × 2 (18% vs 80%).</li>
+<li><strong>Autoimmune encephalitis (second line: NMDAR, LGI1, CASPR2):</strong> 1,000 mg × 2, 2 weeks apart, or 375 mg/m² weekly × 4. Pediatric: 750 mg/m² × 2 (max 1 g/dose). Usually no maintenance; consider redosing at 6 months in selected relapsing NMDAR disease. Escalate after 2–4 weeks without response to first-line therapy — rituximab was the preferred second line of ~80% of experts.</li>
+</ul>
+</li>
+<li><strong>Infusion rates (label): first infusion start 50 mg/h, increase by 50 mg/h every 30 min to a maximum of 400 mg/h. Later infusions start 100 mg/h, increase by 100 mg/h every 30 min to 400 mg/h.</strong> Dilute to 1–4 mg/mL. Do <strong>not</strong> import the accelerated 90-minute protocol as the default neurologic protocol — it is supported in selected lymphoma/chemotherapy circumstances only. SC rituximab (Rituxan Hycela) is not interchangeable, is not indicated for autoimmune disease, and must never be given IV.</li>
+<li><strong>Rituximab premedication:</strong> give acetaminophen and an antihistamine per the approved infusion protocol. The <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b172773b-3905-4a1c-ad95-bab4b6126563">Rituxan label</a> specifies <strong>methylprednisolone 100 mg IV</strong> or equivalent 30 min before each infusion for <abbr title="Regular Army">RA</abbr>, GPA, MPA and PV. For off-label neurology use, check the indication-specific protocol.</li>
+<li><strong>Infusion reactions</strong> → stop and assess. For anaphylaxis activate emergency response and give <strong>epinephrine 0.3–0.5 mg IM (1 mg/mL)</strong> immediately as above. For a mild non-anaphylactic reaction only, consider resumption after complete resolution and clinician review at <strong>no more than half the prior rate</strong>. Severe or life-threatening reactions may require permanent discontinuation.</li>
+<li><strong>HBV prophylaxis (if HBsAg+ or anti-HBc+): entecavir or tenofovir</strong> with hepatology involvement — duration is <strong>hepatology/guideline-directed</strong>, commonly <strong>at least 12 months after anti-CD20 therapy</strong>, with longer follow-up or prophylaxis in selected settings. The FDA label warns of reactivation up to 24 months; it does not set a universal prophylaxis duration.</li>
+<li><strong>Monitoring:</strong> CD19 count about every 6 months, or before each dose if redosing is CD19-guided. IgG/IgM/IgA every 6 months or before each course — IgG falls progressively with cumulative dose; if IgG stays <strong>&lt;3–4 g/L with recurrent serious infections</strong>, consider extending the dosing interval and starting Ig replacement. CBC with differential every 6 months, <strong>plus whenever there is fever or infection</strong>, to catch late-onset neutropenia. Ask about infections at each visit. Consider PJP prophylaxis if steroids or other immunosuppressants are given at the same time. Watch for HBV reactivation in patients with past infection.</li>
+<li><strong>Risks to counsel on:</strong> serious infections in 12.7% of an MS/<abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> cohort; in RINOMAX follow-up, 12.5–18.8% had a severe infection — risk higher with age &gt;65 and low IgG; IgG &lt;500 mg/dL was associated with nearly a 3-fold adjusted risk of serious infection vs IgG ≥700 mg/dL (aHR 2.98). Hypogammaglobulinemia rises with cumulative exposure — reported in up to 44% of children treated for autoimmune CNS disease, where it can be severe. <strong>Late-onset neutropenia:</strong> in 2,686 Swedish MS patients, 6.2% had any episode, grade 3–4 in 1.0%, often with infection, at a median of 360 days after starting. <strong><abbr title="Progressive Multifocal Leukoencephalopathy">PML</abbr>: very rare, but carries an FDA boxed warning</strong> — new subacute cognitive, visual, motor, or coordination symptoms or suspicious MRI lesions should trigger withholding therapy; note that the serum <abbr title="John Cunningham Virus">JCV</abbr> antibody index is <strong>not</strong> validated for rituximab <abbr title="Progressive Multifocal Leukoencephalopathy">PML</abbr> risk stratification, so serial index testing does not reproduce the natalizumab algorithm. Other: HBV reactivation (can be fatal), impaired vaccine response, colitis/IBD-like illness, serum sickness; PRES and cardiac events reported.</li>
+</ul>
+</div>
+<h3 id="sequencing-rules-the-part-that-gets-people-in-trouble">Sequencing rules — the part that gets people in trouble<a class="headerlink" href="#sequencing-rules-the-part-that-gets-people-in-trouble" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Sequence</th>
+<th scope="col">Verdict</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Sequence"><strong><abbr title="Plasma Exchange">PLEX</abbr> → <abbr title="Intravenous Immunoglobulin">IVIG</abbr></strong></td>
+<td data-col="Verdict">Pharmacologically correct order</td>
+<td data-col="Why"><abbr title="Plasma Exchange">PLEX</abbr> removes <abbr title="Intravenous Immunoglobulin">IVIG</abbr> — always give <abbr title="Intravenous Immunoglobulin">IVIG</abbr> <strong>after</strong> the <abbr title="Plasma Exchange">PLEX</abbr> course. In <abbr title="Guillain-Barré Syndrome">GBS</abbr> it adds no benefit and is not recommended; in <abbr title="Myasthenia Gravis">MG</abbr>/AE it is acceptable as a bridge once <abbr title="Plasma Exchange">PLEX</abbr> is finished</td>
+</tr>
+<tr>
+<td data-col="Sequence"><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> → <abbr title="Plasma Exchange">PLEX</abbr></strong></td>
+<td data-col="Verdict">Avoid, especially within 2 weeks of <abbr title="Intravenous Immunoglobulin">IVIG</abbr></td>
+<td data-col="Why"><abbr title="Plasma Exchange">PLEX</abbr> washes out the infused immunoglobulin. If <abbr title="Plasma Exchange">PLEX</abbr> is truly needed (<abbr title="Intravenous Immunoglobulin">IVIG</abbr> failure in crisis), accept the <abbr title="Intravenous Immunoglobulin">IVIG</abbr> investment is lost — <strong>there is no required two-week waiting interval for necessary rescue</strong>. <strong>Exception:</strong> a life-threatening crisis deteriorating after <abbr title="Intravenous Immunoglobulin">IVIG</abbr> — do not withhold necessary <abbr title="Plasma Exchange">PLEX</abbr> to preserve the <abbr title="Intravenous Immunoglobulin">IVIG</abbr> dose</td>
+</tr>
+<tr>
+<td data-col="Sequence"><strong><abbr title="Plasma Exchange">PLEX</abbr> → rituximab</strong></td>
+<td data-col="Verdict">Correct — rituximab <strong>after the last <abbr title="Plasma Exchange">PLEX</abbr> session</strong></td>
+<td data-col="Why"><abbr title="Plasma Exchange">PLEX</abbr> 24–72 h after rituximab removes ~47–54% of the dose and cuts AUC by 26%. If rituximab cannot wait until <abbr title="Plasma Exchange">PLEX</abbr> is finished: dose at least 4–6 h after a session and leave ≥48 h before the next exchange; consider a supplemental dose if exchanges follow closely. No universal "safe 24-hour interval" or supplemental dose is validated — coordinate with pharmacy/apheresis</td>
+</tr>
+<tr>
+<td data-col="Sequence"><strong>Rituximab → <abbr title="Plasma Exchange">PLEX</abbr></strong></td>
+<td data-col="Verdict">Avoid</td>
+<td data-col="Why">Same washout — hold biologics during <abbr title="Plasma Exchange">PLEX</abbr>: satralizumab, tocilizumab, inebilizumab, and natalizumab are large intravascular IgGs that <abbr title="Plasma Exchange">PLEX</abbr> removes efficiently; re-dose after the course</td>
+</tr>
+<tr>
+<td data-col="Sequence"><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> + <abbr title="Plasma Exchange">PLEX</abbr> together (<abbr title="Guillain-Barré Syndrome">GBS</abbr>)</strong></td>
+<td data-col="Verdict">Do not combine routinely</td>
+<td data-col="Why">No benefit over either alone (Hughes 1997, n=383); EAN/PNS explicitly does not recommend PE immediately followed by <abbr title="Intravenous Immunoglobulin">IVIG</abbr></td>
+</tr>
+<tr>
+<td data-col="Sequence"><strong>Second <abbr title="Intravenous Immunoglobulin">IVIG</abbr> course (<abbr title="Guillain-Barré Syndrome">GBS</abbr>)</strong></td>
+<td data-col="Verdict">Not routine</td>
+<td data-col="Why">SID-<abbr title="Guillain-Barré Syndrome">GBS</abbr>: no benefit, more thrombosis. Lack of rapid improvement 5–10 days after <abbr title="Intravenous Immunoglobulin">IVIG</abbr> in a ventilated <abbr title="Guillain-Barré Syndrome">GBS</abbr> patient is <strong>not</strong> by itself an indication to wash out <abbr title="Intravenous Immunoglobulin">IVIG</abbr> and try <abbr title="Plasma Exchange">PLEX</abbr> — axonal injury and delayed recovery explain persistent weakness</td>
+</tr>
+<tr>
+<td data-col="Sequence"><strong>Complement inhibitors + <abbr title="Plasma Exchange">PLEX</abbr></strong></td>
+<td data-col="Verdict">Supplemental dose required</td>
+<td data-col="Why"><abbr title="Plasma Exchange">PLEX</abbr> substantially removes C5 inhibitors: <strong>eculizumab — supplemental dose within 60 min after each session</strong> (300 mg if the last dose was 300 mg, 600 mg if ≥600 mg); <strong>ravulizumab — supplemental dose within 4 h</strong>. <abbr title="Neonatal Fc Receptor">FcRn</abbr> blockers (efgartigimod, rozanolixizumab, nipocalimab) are also removed by <abbr title="Plasma Exchange">PLEX</abbr> and speed clearance of <abbr title="Intravenous Immunoglobulin">IVIG</abbr> and other IgG monoclonals — reconcile every biologic with apheresis before the first exchange</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Switching, by syndrome:</strong></p>
+<ul>
+<li><strong><abbr title="Myasthenia Gravis">MG</abbr> crisis:</strong> no response to <abbr title="Intravenous Immunoglobulin">IVIG</abbr> → <abbr title="Plasma Exchange">PLEX</abbr> helped in retrospective series (do not delay necessary rescue to preserve the prior <abbr title="Intravenous Immunoglobulin">IVIG</abbr> dose). In a prolonged severe crisis with inadequate response, sequential rescue is reasonable — and when both are planned, <abbr title="Plasma Exchange">PLEX</abbr> followed by <abbr title="Intravenous Immunoglobulin">IVIG</abbr> is the favored order. Start steroids/immunosuppression after <abbr title="Plasma Exchange">PLEX</abbr>/<abbr title="Intravenous Immunoglobulin">IVIG</abbr>; delay steroids a few days because they can cause transient worsening.</li>
+<li><strong><abbr title="Guillain-Barré Syndrome">GBS</abbr>:</strong> treatment-related fluctuation (initial improvement/stabilization, then clear worsening) is different from poor response — retreatment with the <strong>same</strong> modality can be considered. ≥3 fluctuations or progression beyond ~8 weeks should trigger reconsideration of acute-onset CIDP or an autoimmune nodopathy rather than repeated empirical <abbr title="Guillain-Barré Syndrome">GBS</abbr> treatment.</li>
+<li><strong><abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>:</strong> insufficient recovery → repeat the apheresis course and/or steroids; immunoadsorption is an alternative to <abbr title="Plasma Exchange">PLEX</abbr>. Breakthrough relapse on rituximab: check CD19/CD27 repopulation and anti-drug antibodies, and switch to a monoclonal with a different mechanism (e.g. complement inhibitor or satralizumab). Prior poor response to steroids, or a good response to <abbr title="Plasma Exchange">PLEX</abbr>, in past attacks → <abbr title="Plasma Exchange">PLEX</abbr> first line next time.</li>
+<li><strong>AE:</strong> unlike <abbr title="Guillain-Barré Syndrome">GBS</abbr>, switching between first-line modalities is reasonable in refractory AE — if a steroid/<abbr title="Intravenous Immunoglobulin">IVIG</abbr> strategy has clearly failed, <abbr title="Plasma Exchange">PLEX</abbr> can be added. First-line failure is defined as no improvement or worsening after <strong>5–10 days in severe AE</strong> vs ~2–4 weeks in mild/moderate disease (Canadian consensus 2024) — deliberately earlier in severe disease so second-line rituximab is not delayed. Refractory disease → tocilizumab or bortezomib within ~1 month.</li>
+</ul>
+<div class="admonition warning" id="note-avoid">
+<p aria-level="3" class="admonition-title" role="heading">Avoid</p>
+<ul>
+<li><strong>Rituximab as acute rescue</strong> — it takes weeks to deplete B cells and does not touch existing antibody; it cannot rescue a respiratory, spinal-cord, optic-nerve, or encephalitic emergency.</li>
+<li><strong>Routine <abbr title="Intravenous Immunoglobulin">IVIG</abbr> for acute <abbr title="Aquaporin-4">AQP4</abbr>-<abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> attacks</strong> — the 2025 <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> consensus recommends against it; steroids + early <abbr title="Plasma Exchange">PLEX</abbr> is the rescue. (<abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-IgG-associated disease is different — the calculus changes.)</li>
+<li><strong>Sequential <abbr title="Plasma Exchange">PLEX</abbr> + <abbr title="Intravenous Immunoglobulin">IVIG</abbr> in <abbr title="Guillain-Barré Syndrome">GBS</abbr>, or a second <abbr title="Intravenous Immunoglobulin">IVIG</abbr> course for simple poor response</strong> — no benefit, more harm.</li>
+<li><strong>Transplanting infusion rates between <abbr title="Intravenous Immunoglobulin">IVIG</abbr> products</strong> — rates are product-specific; use the label for the product actually hanging.</li>
+<li><strong>The 90-minute accelerated rituximab protocol as a neurologic default</strong> — supported in selected lymphoma/chemotherapy settings, not as the neuroimmunology standard.</li>
+<li><strong>Serial <abbr title="John Cunningham Virus">JCV</abbr> antibody-index monitoring to stratify rituximab <abbr title="Progressive Multifocal Leukoencephalopathy">PML</abbr> risk</strong> — not validated; it does not reproduce the natalizumab algorithm.</li>
+</ul>
+</div>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p>Confirm medical versus pharmacy benefit, exact product, indication, dose and site. <abbr title="Intravenous Immunoglobulin">IVIG</abbr> brands do not share every approved indication; an infusion order does not establish insurance coverage. Current diagnosis-specific <abbr title="Prior Authorization">PA</abbr> and continuation forms were not all obtainable in this review. Submit objective diagnostic evidence, prior therapy and safety/monitoring records rather than an invented universal failure threshold.</p>
+<p><a href="../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Admit</strong> every patient in this page's scope: <abbr title="Myasthenia Gravis">MG</abbr> crisis, <abbr title="Guillain-Barré Syndrome">GBS</abbr> unable to walk or rapidly progressing, severe <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> relapse, severe AE — ICU or step-down with respiratory/bulbar monitoring, and apheresis + pharmacy coordinated before the first exchange.</li>
+<li><strong>Discharge only after</strong> the rescue course is complete, the patient is stable off respiratory support, the durable-control plan is written (rituximab date, HBV/IgG/CD19 baselines drawn, vaccine plan), and the <abbr title="Plasma Exchange">PLEX</abbr>/<abbr title="Intravenous Immunoglobulin">IVIG</abbr> washout rules are documented in the handoff so the next team does not undo the rescue.</li>
+<li><strong>Follow-up:</strong> CIDP maintenance — INCAT / I-RODS / grip strength at each infusion to confirm response and guide tapering; try reducing dose every 6–12 months for the first 2–3 years. Rituximab — CD19 and IgG every ~6 months, CBC with any fever/infection, infection review at every visit. <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> — relapse-prevention therapy started before discharge; do not leave the patient on steroids alone.</li>
+</ul>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Assess the underlying disease and treatment effects; record infection, infusion and monitoring risks in functional terms.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> Retention follows the underlying condition and Service standard. Receiving an infusion alone is not the same as a <abbr title="Physical Evaluation Board">PEB</abbr> finding. Use the <a href="../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> CENTCOM lists injectable and immunosuppressive/immune-modifying treatments. Self-injection does not bypass waiver review; describe vaccine, lab, cold-chain and missed-dose requirements. See <a href="../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><em>Written from primary guidelines and trials; source articles are a reading list, not copied.</em></p>
+<ul>
+<li><strong>Rescue first, durable control second</strong> is the organizing principle: <abbr title="Intravenous Immunoglobulin">IVIG</abbr> and <abbr title="Plasma Exchange">PLEX</abbr> work in days; rituximab works in weeks and cannot rescue an acute attack. Every sequencing error on this page — <abbr title="Plasma Exchange">PLEX</abbr> after <abbr title="Intravenous Immunoglobulin">IVIG</abbr>, rituximab before <abbr title="Plasma Exchange">PLEX</abbr> — is a washout error.</li>
+<li><strong><abbr title="Guillain-Barré Syndrome">GBS</abbr> is the exception to "switch if it didn't work."</strong> <abbr title="Intravenous Immunoglobulin">IVIG</abbr> and <abbr title="Plasma Exchange">PLEX</abbr> are equally effective, combining them adds nothing, a second <abbr title="Intravenous Immunoglobulin">IVIG</abbr> course adds harm (SID-<abbr title="Guillain-Barré Syndrome">GBS</abbr>), and persistent weakness 5–10 days after <abbr title="Intravenous Immunoglobulin">IVIG</abbr> is usually axonal injury and slow recovery, not a failed drug. Treatment-related fluctuation is the one pattern where retreatment makes sense.</li>
+<li><strong><abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></strong> — <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10770020/">NEMOS</a> supports early apheresis when recovery is inadequate and consideration of combination therapy up front for severe attacks. <abbr title="Intravenous Immunoglobulin">IVIG</abbr> rescue evidence is limited to small series.</li>
+<li><strong>Rituximab's evidence is trial-anchored but off-label in all four conditions.</strong> RIFUND-MS (1 g → 500 mg q6mo), RINOMAX (single 500 mg in new-onset <abbr title="Myasthenia Gravis">MG</abbr>), and the Hopkins <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> cohort (2 g q6mo) give the dosing; the label still governs infusion rates, premedication, and HBV screening. The 2026 OVERLORD-MS data and the Swedish late-onset-neutropenia cohort (n=2,686) are the newest safety/efficacy signals.</li>
+<li><strong>What changed recently:</strong> NEMOS attack-management recommendations and subsequent <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> consensus support early apheresis in severe attacks; the 2024 Canadian AE consensus formalizes earlier second-line escalation in severe disease (5–10 days, not 2–4 weeks).</li>
+</ul>
+<p><strong>Key sources:</strong> 2023 EAN/PNS <abbr title="Guillain-Barré Syndrome">GBS</abbr> and <strong>2021 EAN/PNS CIDP</strong> guidelines; AANEM <abbr title="Intravenous Immunoglobulin">IVIG</abbr> consensus (Muscle &amp; Nerve 2023, Tavee et al.); ASFA guidelines on therapeutic apheresis; ICE trial (CIDP); HERMES and RIFUND-MS (rituximab in MS); RINOMAX (rituximab in new-onset <abbr title="Myasthenia Gravis">MG</abbr>); NEMOS / 2025 <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> consensus; Canadian consensus on autoimmune encephalitis (2024); 2024 Nordic <abbr title="Myasthenia Gravis">MG</abbr> guidance.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Shahrizaila N et al. <a href="https://doi.org/10.1016/S0140-6736(21)00517-1"><em>Guillain-Barré syndrome.</em> Lancet. 2021</a> — <abbr title="Guillain-Barré Syndrome">GBS</abbr> presentation, <abbr title="Intravenous Immunoglobulin">IVIG</abbr> vs <abbr title="Plasma Exchange">PLEX</abbr> equivalence, treatment-related fluctuation.</li>
+<li>van Doorn <abbr title="Prior Authorization">PA</abbr>, Van den Bergh PYK, Hadden RDM, et al. <a href="https://doi.org/10.1111/ene.16073"><em>European Academy of Neurology/Peripheral Nerve Society guideline on diagnosis and treatment of Guillain-Barré syndrome.</em> Eur J Neurol. 2023</a> — <abbr title="Guillain-Barré Syndrome">GBS</abbr>: <abbr title="Intravenous Immunoglobulin">IVIG</abbr> 0.4 g/kg/day × 5 days or <abbr title="Plasma Exchange">PLEX</abbr> 4–5 exchanges/12–15 L; do not combine; no routine second course.</li>
+<li>Van den Bergh PYK et al. <a href="https://doi.org/10.1111/ene.14959"><em>European Academy of Neurology/Peripheral Nerve Society guideline on diagnosis and treatment of chronic inflammatory demyelinating polyradiculoneuropathy.</em> Eur J Neurol. 2021</a> — CIDP induction 2 g/kg, maintenance individualized from 1 g/kg q3wk; <abbr title="Plasma Exchange">PLEX</abbr> 5 exchanges over 2 weeks.</li>
+<li>Tavee J et al. <a href="https://doi.org/10.1002/mus.27922"><em>Updated consensus statement on <abbr title="Intravenous Immunoglobulin">IVIG</abbr> in neuromuscular disorders (AANEM).</em> Muscle &amp; Nerve. 2023</a> — <abbr title="Intravenous Immunoglobulin">IVIG</abbr> dosing, pre-infusion screening, thrombotic/renal risk, product-specific rates.</li>
+<li>Narayanaswami P, Sanders DB, Wolfe G, et al. <a href="https://doi.org/10.1212/WNL.0000000000011124"><em>International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update.</em> Neurology. 2021</a>. See also <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4977114/">the 2016 consensus</a> for <abbr title="Intravenous Immunoglobulin">IVIG</abbr>/<abbr title="Plasma Exchange">PLEX</abbr> rescue principles.</li>
+<li>
+<p>Kümpfel et al. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10770020/">NEMOS revised <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> recommendations, Part II — attack therapy and long-term management</a>.
+   Severe attacks may need early combined steroid/apheresis treatment; the claimed 2026 ASFA edition/category upgrade was not verified and is not relied upon here.</p>
+</li>
+<li>
+<p>Svenningsson A et al. <a href="https://doi.org/10.1016/S1474-4422(22)00209-5"><em>Safety and efficacy of rituximab versus dimethyl fumarate in relapsing-remitting multiple sclerosis (RIFUND-MS).</em> Lancet Neurol. 2022</a> — rituximab 1,000 mg × 1 then 500 mg q6mo; 3% vs 16% relapses.</p>
+</li>
+<li>Hauser SL et al. <a href="https://doi.org/10.1056/NEJMoa0706383"><em>B-cell depletion with rituximab in relapsing-remitting multiple sclerosis (HERMES).</em> N Engl J Med. 2008</a> — rituximab 1,000 mg × 2; 91% fewer Gd+ lesions.</li>
+<li>Wu J et al. <a href="https://doi.org/10.1111/ene.70418"><em>Rituximab in new-onset generalized myasthenia gravis: long-term follow-up of the RINOMAX clinical trial.</em> Eur J Neurol. 2025</a> — long-term follow-up. The <strong>71% vs 29% week-16 result</strong> comes from the <a href="https://doi.org/10.1001/jamaneurol.2022.2887">2022 RINOMAX randomized report</a>.</li>
+<li>Hahn C, Budhram A, Alikhani K, et al. <a href="https://doi.org/10.1017/cjn.2024.16"><em>Canadian consensus guidelines for the diagnosis and treatment of autoimmune encephalitis.</em> 2024</a> — severe AE: steroids + <abbr title="Intravenous Immunoglobulin">IVIG</abbr> or <abbr title="Plasma Exchange">PLEX</abbr> from the outset; first-line failure 5–10 days (severe) vs 2–4 weeks (mild/moderate); rituximab preferred second line.</li>
+<li><strong>Rituxan (rituximab) US prescribing information</strong> (Genentech; DailyMed) — infusion rates (first 50 mg/h → max 400 mg/h; subsequent 100 mg/h → 400 mg/h), premedication (acetaminophen + antihistamine + methylprednisolone 100 mg IV), HBV boxed warning, <abbr title="Progressive Multifocal Leukoencephalopathy">PML</abbr> boxed warning, contraception 12 months.</li>
+<li><strong>Gammagard Liquid (immune globulin intravenous) US prescribing information</strong> (FDA label, updated 2025-12-10) — CIDP dosing and infusion-rate titration (start 0.5 mL/kg/h → max 5.4 mL/kg/h); thrombosis and AKI boxed warnings.</li>
+<li><a href="../military/tricare/">Official TRICARE sources, retrieved forms and access limits</a>.</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#sequencing-rules-the-part-that-gets-people-in-trouble">Sequencing</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-red-flags-dont-start-immunotherapy-before-you-check-these" class="toc">Red flags — don&#39;t start immunotherapy before you check these</a><a href="#suspected-infusion-anaphylaxis-adults" class="toc">Suspected infusion anaphylaxis — adults</a><a href="#note-first-actions-during-the-infusion" class="toc">First actions during the infusion</a><a href="#diagnosis-classification-which-syndromes-this-page-covers" class="toc">Diagnosis / classification — which syndromes this page covers</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup-shared-pre-immunotherapy-checklist" class="toc">Workup — shared pre-immunotherapy checklist</a><a href="#note-order-before-any-of-the-three-do-this-first" class="toc">Order before any of the three — do this first</a><a href="#management" class="toc">Management</a><a href="#choosing-the-rescue-decision-table" class="toc">Choosing the rescue — decision table</a><a href="#note-step-1-ivig-order-set-start-here-for-most-gbs-mg-crisis-ae" class="toc">Step 1 — IVIG order set (start here for most GBS / MG crisis / AE)</a><a href="#note-step-2-plex-order-set-when-plex-is-the-pick" class="toc">Step 2 — PLEX order set (when PLEX is the pick)</a><a href="#note-step-3-rituximab-order-set-durable-control-after-rescue-never-as-the-res" class="toc">Step 3 — rituximab order set (durable control — after rescue, never as the rescue)</a><a href="#sequencing-rules-the-part-that-gets-people-in-trouble" class="toc">Sequencing rules — the part that gets people in trouble</a><a href="#note-avoid" class="toc">Avoid</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

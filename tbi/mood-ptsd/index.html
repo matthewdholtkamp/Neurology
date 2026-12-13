@@ -1,0 +1,281 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Mood and PTSD after TBI · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/tbi/mood-ptsd/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>TBI comorbidity — Mood &amp; PTSD</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      <a href="#main">Overview</a>
+      <a class="red" href="#note-screen-for-suicidal-ideation-at-every-visit">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#note-screen-for-suicidal-ideation-at-every-visit">Safety</a>
+  
+    <a href="#note-screen-and-measure-validated-tools-standard-cutoffs-2025-aapmr-strong-fo">Reassess</a>
+  
+    <a href="#note-treat-the-domains-together-theyre-bidirectional">Follow-up</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-screen-for-suicidal-ideation-at-every-visit" class="toc">Screen for suicidal ideation at every visit</a><a href="#depression-anxiety" class="toc">Depression &amp; anxiety</a><a href="#note-treat-by-target-cbt-an-antidepressant-dosed" class="toc">Treat by target — CBT + an antidepressant (dosed)</a><a href="#ptsd" class="toc">PTSD</a><a href="#note-ptsd-trauma-focused-therapy-first-vadod-2023-strong-for" class="toc">PTSD — trauma-focused therapy first (VA/DoD 2023, Strong for)</a><a href="#note-ptsd-pharmacotherapy-dosed" class="toc">PTSD — pharmacotherapy (dosed)</a><a href="#irritability-aggression" class="toc">Irritability / aggression</a><a href="#note-post-tbi-agitationaggression-dosed-and-what-to-avoid" class="toc">Post-TBI agitation/aggression (dosed) — and what to avoid</a><a href="#emerging-adjunctive" class="toc">Emerging &amp; adjunctive</a><a href="#note-mdma-assisted-therapy-not-fda-approved" class="toc">MDMA-assisted therapy — not FDA-approved</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-treat-by-target-cbt-an-antidepressant-dosed" class="toc">Treat by target — CBT + an antidepressant (dosed)</a><a href="#note-ptsd-trauma-focused-therapy-first-vadod-2023-strong-for" class="toc">PTSD — trauma-focused therapy first (VA/DoD 2023, Strong for)</a><a href="#note-ptsd-pharmacotherapy-dosed" class="toc">PTSD — pharmacotherapy (dosed)</a><a href="#note-post-tbi-agitationaggression-dosed-and-what-to-avoid" class="toc">Post-TBI agitation/aggression (dosed) — and what to avoid</a>
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="tbi-comorbidity-mood-ptsd"><abbr title="Traumatic Brain Injury">TBI</abbr> comorbidity — Mood &amp; <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr><a class="headerlink" href="#tbi-comorbidity-mood-ptsd" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><em>Part of the <a href="../"><abbr title="Traumatic Brain Injury">TBI</abbr> work-up &amp; comorbidities</a> hub.</em></p>
+<p><strong>One-liner:</strong> depression, anxiety, and <strong><abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> track tightly with <abbr title="Traumatic Brain Injury">TBI</abbr></strong> in service members and <strong>drive
+outcome more than seizure/symptom counts do</strong> — treat them explicitly, screen with validated tools, and
+<strong>screen for suicide every visit.</strong> In military/veteran <abbr title="Traumatic Brain Injury">TBI</abbr>, <strong><abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> runs ~36–37%</strong> (≈4× the odds vs
+non-<abbr title="Traumatic Brain Injury">TBI</abbr> military), <strong>depression ~30% in the first year</strong> (~80% of episodes begin within 6 months), and
+<strong>anxiety 11–24%.</strong> A 2024 JAMA Netw Open cohort showed both mild and moderate–severe <abbr title="Traumatic Brain Injury">TBI</abbr> carry a
+<strong>decade-long, non-plateauing</strong> excess risk of depression, anxiety, and suicidal ideation/attempt.</p>
+<div class="admonition danger" id="note-screen-for-suicidal-ideation-at-every-visit">
+<p aria-level="3" class="admonition-title" role="heading">Screen for suicidal ideation at every visit</p>
+<p><abbr title="Traumatic Brain Injury">TBI</abbr> <strong>independently raises suicide risk</strong> (amplified by mood/<abbr title="Post-Traumatic Stress Disorder">PTSD</abbr>, chronic pain, and repeated
+injury). Screen (<strong>C-SSRS or PHQ-9 item 9</strong>), treat the drivers aggressively, <strong>restrict means</strong>,
+and connect to behavioral health / the <strong>Veterans Crisis Line (dial 988, then 1)</strong>. (Also flagged on
+the <a href="../"><abbr title="Traumatic Brain Injury">TBI</abbr> hub</a>.) Document the receiving clinician, confirm the urgent handoff and set follow-up.</p>
+</div>
+<div class="admonition note" id="note-screen-and-measure-validated-tools-standard-cutoffs-2025-aapmr-strong-fo">
+<p aria-level="3" class="admonition-title" role="heading">Screen and measure — validated tools, standard cutoffs (2025 AAPM&amp;R, Strong for)</p>
+<p>Standard primary-care cutoffs apply <strong>without modification</strong> in <abbr title="Traumatic Brain Injury">TBI</abbr>. Screen <strong>early (~1 month)</strong> and
+<strong>again</strong> in anyone still symptomatic — <strong>peak onset is 2–6 months</strong> post-injury.</p>
+<ul>
+<li><strong>Depression</strong> — <strong>PHQ-2</strong> → <strong>PHQ-9.</strong></li>
+<li><strong>Anxiety</strong> — <strong>GAD-2</strong> → <strong>GAD-7.</strong></li>
+<li><strong><abbr title="Post-Traumatic Stress Disorder">PTSD</abbr></strong> — <strong>PCL-5.</strong></li>
+<li><strong>Suicidality</strong> — <strong>C-SSRS</strong> or <strong>PHQ-9 item 9.</strong></li>
+<li><strong>Alcohol misuse</strong> — <strong>AUDIT-C.</strong></li>
+</ul>
+</div>
+<h2 id="depression-anxiety">Depression &amp; anxiety<a class="headerlink" href="#depression-anxiety" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-treat-by-target-cbt-an-antidepressant-dosed">
+<p aria-level="3" class="admonition-title" role="heading">Treat by target — CBT + an antidepressant (dosed)</p>
+<ul>
+<li><strong>Psychotherapy:</strong> CBT / behavioral activation is first-line and combines well with medication.</li>
+<li><strong>SSRI/SNRI</strong> (depression evidence base is broad): <strong>sertraline 50 mg/day → 50–200</strong>,
+  <strong>escitalopram 10 → 20 mg</strong>, or <strong>venlafaxine XR 75 → 225 mg.</strong> Avoid highly
+  <strong>anticholinergic/sedating</strong> agents (worsen cognition).</li>
+<li><strong>Methylphenidate — strongest <em><abbr title="Traumatic Brain Injury">TBI</abbr>-specific</em> evidence for depressive symptoms.</strong> The <strong>2026 ACRM
+  practice guideline (Should be offered)</strong> recommends it when <strong>rapid response</strong> and/or
+  <strong>co-occurring cognitive impairment</strong> are priorities: <strong>start 5 mg BID</strong>, titrate toward
+  ~<strong>0.3 mg/kg BID</strong> (commonly 10–20 mg BID); monitor BP/HR. (Overlaps the
+  <a href="../cognitive/">cognitive</a> domain.)</li>
+<li><strong>Early prevention (not yet guideline-endorsed):</strong> <strong>sertraline 50 mg/day</strong> started soon after <abbr title="Traumatic Brain Injury">TBI</abbr>
+  reduced incident depression (<strong>NNT ~6</strong> in one RCT).</li>
+</ul>
+</div>
+<h2 id="ptsd"><abbr title="Post-Traumatic Stress Disorder">PTSD</abbr><a class="headerlink" href="#ptsd" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-ptsd-trauma-focused-therapy-first-vadod-2023-strong-for">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> — trauma-focused therapy first (VA/DoD 2023, Strong for)</p>
+<p><strong><abbr title="Traumatic Brain Injury">TBI</abbr> does not preclude trauma-focused therapy</strong> — these work in comorbid <abbr title="Traumatic Brain Injury">TBI</abbr>. Offer a first-line
+trauma-focused psychotherapy:</p>
+<ul>
+<li><strong>Cognitive Processing Therapy (CPT)</strong>, <strong>Prolonged Exposure (PE)</strong>, or <strong>EMDR.</strong></li>
+<li><strong>Written Exposure Therapy (WET)</strong> — 2025 APA-suggested alternative: <strong>fewer sessions, no
+  homework, lower dropout</strong> — feasible in primary care / deployed settings. A 2025 JAMA Psychiatry
+  RCT (n=700) found <strong>WET and SSRIs comparably effective</strong> in primary care; for SSRI non-responders,
+  <strong>switching to venlafaxine beat WET augmentation.</strong></li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-ptsd-pharmacotherapy-dosed">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> — pharmacotherapy (dosed)</p>
+<p>Guideline-recommended agents are <strong>specific</strong> — not all SSRIs qualify:</p>
+<ul>
+<li><strong>First-line (VA/DoD 2023, Strong for): paroxetine 20 → 60 mg</strong>, <strong>sertraline 50 → 200 mg</strong>, or
+  <strong>venlafaxine XR 75 → 225 mg.</strong> <strong>Escitalopram has insufficient evidence for a VA/DoD recommendation for <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr></strong>, and <strong>fluoxetine was dropped</strong> from the recommended list on updated evidence.</li>
+<li><strong>Prazosin — nuance the evidence.</strong> The large <strong>PACT trial (NEJM 2018, n=304 veterans) was
+  negative</strong> for nightmares/<abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> at 26 weeks. But a 2025 meta-analysis (10 RCTs, n=648) found
+  prazosin <strong>improves nightmares (SMD −0.64) and insomnia (SMD −0.65)</strong> — <strong>not overall <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr>.</strong>
+  VA/DoD <strong>suggests against</strong> it for overall <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> but gives a <strong>Weak for</strong> specifically for
+  <strong>nightmares/sleep.</strong> Use it targeted: <strong>1 mg qhs, titrate slowly (to ~5–15 mg)</strong> by
+  <strong>orthostatic-BP tolerance</strong> — a <strong>two-for-one</strong> with post-traumatic headache.</li>
+</ul>
+</div>
+<h2 id="irritability-aggression">Irritability / aggression<a class="headerlink" href="#irritability-aggression" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-post-tbi-agitationaggression-dosed-and-what-to-avoid">
+<p aria-level="3" class="admonition-title" role="heading">Post-<abbr title="Traumatic Brain Injury">TBI</abbr> agitation/aggression (dosed) — and what to avoid</p>
+<ul>
+<li><strong>Amantadine 100 mg BID</strong> — <strong>best <abbr title="Traumatic Brain Injury">TBI</abbr>-specific evidence</strong> (multiple RCTs) for irritability/
+  aggression.</li>
+<li><strong>Beta-blockers</strong> (propranolol, pindolol) — reduce the <strong>intensity</strong> of agitation (titrate from a
+  low dose as BP/HR allow).</li>
+<li><strong>Methylphenidate</strong> — improves anger measures (dose as above), doubles for depression/cognition.</li>
+<li><strong>Avoid haloperidol</strong> — may <strong>hinder neurocognitive recovery and prolong post-traumatic amnesia.</strong></li>
+<li><strong>Avoid benzodiazepines</strong> for agitation — cognitive impairment and <strong>paradoxical disinhibition.</strong></li>
+</ul>
+</div>
+<h2 id="emerging-adjunctive">Emerging &amp; adjunctive<a class="headerlink" href="#emerging-adjunctive" title="Permanent link">¶</a></h2>
+<div class="admonition note" id="note-stellate-ganglion-block-sgb-relevant-to-the-military-population">
+<p aria-level="3" class="admonition-title" role="heading">Stellate ganglion block (SGB) — relevant to the military population</p>
+<p>A local-anesthetic block of the cervical sympathetic chain. A <strong>2020 JAMA Psychiatry RCT (n=113
+active-duty)</strong> found <strong>two right-sided SGBs cut CAPS-5 by −12.2 points vs sham</strong>; a 2026 VA series
+(n=579) reported <strong>68% clinically meaningful improvement at 1 week.</strong> <strong>Hyperarousal symptoms
+respond best</strong>, effects last <strong>~3–6 months</strong>, and it can be <strong>repeated.</strong> The <strong>VA actively offers
+SGB</strong> in selected settings; VA/DoD finds <strong>insufficient evidence for or against</strong> it.
+Discuss uncertainty, procedural risk, and coverage with a specialist.</p>
+</div>
+<div class="admonition warning" id="note-mdma-assisted-therapy-not-fda-approved">
+<p aria-level="3" class="admonition-title" role="heading">MDMA-assisted therapy — not FDA-approved</p>
+<p>The <strong>FDA declined to approve</strong> MDMA-assisted psychotherapy for <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> in <strong>August 2024</strong> (trial-
+validity, expectancy, and functional-unblinding concerns); an <strong>additional Phase 3 trial</strong> is
+required. Both the <strong>2025 APA</strong> and <strong>2023 VA/DoD</strong> CPGs rate psychedelics as <strong>insufficient
+evidence</strong> to recommend for or against — don't adopt prematurely.</p>
+</div>
+<div class="admonition note" id="note-moral-injury-distinct-from-ptsd-a-military-specific-concept">
+<p aria-level="3" class="admonition-title" role="heading">Moral injury — distinct from <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> (a military-specific concept)</p>
+<p>Distress from <strong>acts (or failures to act) that violate one's moral code</strong> — presenting with
+<strong>shame, guilt, and existential distress</strong> rather than fear-based symptoms. It <strong>may not respond</strong>
+to standard trauma-focused therapies built around <strong>fear extinction.</strong> Emerging treatments include
+<strong>Adaptive Disclosure</strong> and <strong>Impact of Killing.</strong> Recognize it; screen when the narrative is about
+transgression, not threat.</p>
+</div>
+<div class="admonition tip" id="note-treat-the-domains-together-theyre-bidirectional">
+<p aria-level="3" class="admonition-title" role="heading">Treat the domains together — they're bidirectional</p>
+<ul>
+<li><strong>Venlafaxine may serve both mood and migraine prevention.</strong> Do not assume every SSRI is an
+  established headache preventive; select each drug for its supported indication and the patient.</li>
+<li><strong>Treating <a href="../sleep/">sleep</a></strong> (<abbr title="Cognitive Behavioral Therapy for Insomnia">CBT-I</abbr>; prazosin for nightmares) substantially improves mental
+  health — treat concurrently or prioritize by severity.</li>
+<li><strong>Refer for <em>headache-specific</em> CBT</strong>, not just <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> care: it improved <strong>both</strong> the headache and
+  <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> in veterans (McGeary 2022), whereas treating <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> alone did <strong>not</strong> fix the headache (see the
+  <a href="../../headache/post-traumatic/"><abbr title="Post-Traumatic Headache">PTH</abbr> page</a>).</li>
+</ul>
+</div>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p>Most drugs here treat a specific comorbid symptom, often off label after <abbr title="Traumatic Brain Injury">TBI</abbr>. Document that diagnosis, the trial and functional response. Do not promise coverage for stimulants, sleep drugs, devices, SGB or rehabilitation from the <abbr title="Traumatic Brain Injury">TBI</abbr> label alone; obtain the current drug/service-specific rule.</p>
+<p><a href="../../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<p><em>Military note:</em> <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr>, depression, and <strong>suicide risk</strong> are central to deployability, profile, and
+<abbr title="Medical Evaluation Board">MEB</abbr>/<abbr title="Disability Evaluation System">DES</abbr> decisions — document screening, diagnosis, treatment trials, and response. See the
+<a href="../"><abbr title="Traumatic Brain Injury">TBI</abbr> hub</a> for the retention/aeromedical framing.</p>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><a href="https://www.ptsd.va.gov/professional/articles/article-pdf/id1631252.pdf#page=3">VA/DoD <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> guidance</a> supports individual trauma-focused treatment with CPT, PE or EMDR. Make the referral specific. Check whether attention and memory symptoms make written prompts or shorter instructions helpful.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Halabi C, Izzy S, DiGiorgio AM, et al. <em><abbr title="Traumatic Brain Injury">TBI</abbr> and risk of incident comorbidities</em> (JAMA Netw Open 2024)
+   — decade-long excess risk of depression/anxiety/suicidality.</li>
+<li>Fakhoury M, et al. <em>Depression following <abbr title="Traumatic Brain Injury">TBI</abbr> — overview</em> (Rev Neurosci 2021); Levin HS, Diaz-Arrastia
+   RR. <em>Diagnosis/prognosis/management of <abbr title="Mild Traumatic Brain Injury">mTBI</abbr></em> (Lancet Neurol 2015) — prevalence.</li>
+<li>Silverberg ND, Lee K, Mikolić A, et al. <em>Action Collaborative on <abbr title="Traumatic Brain Injury">TBI</abbr> Care — adapted CPG</em> (Ann Fam Med
+   2025) — screening tools/timing; SSRI–headache dual benefit; treat sleep.</li>
+<li>Gitaari M, Mikolic A, Panenka WJ, Silverberg ND. <em>Diagnostic accuracy of mental-health screening
+   tools after <abbr title="Mild Traumatic Brain Injury">mTBI</abbr></em> (JAMA Netw Open 2024) — standard cutoffs valid.</li>
+<li>Schnurr PP, Hamblen JL, Wolf J, et al. <em>2023 VA/DoD <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr>/ASD CPG — synopsis</em> (Ann Intern Med 2024) —
+   CPT/PE/EMDR Strong-for; paroxetine/sertraline/venlafaxine; prazosin nightmares Weak-for.</li>
+<li>Zoellner LA, et al. <em>APA <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> treatment CPG</em> (2025) — WET alternative; psychedelics insufficient
+   evidence; Fortney JC, et al. <em>Primary-care <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> comparative effectiveness — RCT</em> (JAMA Psychiatry
+   2025).</li>
+<li>Jorge RE, Acion L, Burin DI, Robinson RG. <em>Sertraline for preventing mood disorders after <abbr title="Traumatic Brain Injury">TBI</abbr> — RCT</em>
+   (JAMA Psychiatry 2016).</li>
+<li>Arciniegas DB, Seel RT, Macciocchi SN, et al. <em>Practice guideline for methylphenidate use in persons
+   with <abbr title="Traumatic Brain Injury">TBI</abbr> — ACRM</em> (Arch Phys Med Rehabil 2026); Feinberg C, et al. <em>Pharmacological interventions in
+   <abbr title="Mild Traumatic Brain Injury">mTBI</abbr> — SR</em> (JAMA Neurol 2021).</li>
+<li>Raskind MA, Peskind ER, Chow B, et al. <em>Prazosin for <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> in veterans (PACT) — RCT</em> (N Engl J Med
+   2018); Mendes TP, et al. <em>Prazosin for nightmares/insomnia in <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> — SR/meta-regression</em> (Prog
+   Neuropsychopharmacol Biol Psychiatry 2025).</li>
+<li>Klimenko T, et al. <em>Pharmacological interventions for agitation after <abbr title="Traumatic Brain Injury">TBI</abbr> — updated SR</em> (J
+    Neurotrauma 2026); Rahmani E, et al. <em>Agitation/aggression in <abbr title="Traumatic Brain Injury">TBI</abbr> — SR of reviews</em> (J Head Trauma
+    Rehabil 2021); Hicks AJ, et al. <em>Aggression after <abbr title="Traumatic Brain Injury">TBI</abbr> — SR</em> (Front Neurol 2019).</li>
+<li>Rae Olmsted KL, Bartoszek M, Mulvaney S, et al. <em>Stellate ganglion block for <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> — RCT</em> (JAMA
+    Psychiatry 2020); Hollifield M, et al. <em>SGB for <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> — case series</em> (Int J Environ Res Public Health
+    2026); Bielawiec T, et al. <em>SGB for <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> — comprehensive review</em> (Curr Psychiatry Rep 2026).</li>
+<li>VA/DoD. <em>Management and Rehabilitation of Post-Acute <abbr title="Mild Traumatic Brain Injury">mTBI</abbr> CPG</em> (2021) — avoid bupropion (seizure
+    threshold), lithium, benzodiazepines, anticholinergics.</li>
+<li>
+<p>Mikolić A, et al. <em><abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> treatment in patients with a history of <abbr title="Traumatic Brain Injury">TBI</abbr> — SR</em> (Clin Psychol Rev 2019);
+    Ragsdale KA, Voss Horrell SC. <em>PE and CPT in veterans with <abbr title="Traumatic Brain Injury">TBI</abbr> history</em> (J Trauma Stress 2016) —
+    trauma-focused therapy effective in comorbid <abbr title="Traumatic Brain Injury">TBI</abbr>.</p>
+</li>
+<li>
+<p><a href="https://www.healthquality.va.gov/guidelines/MH/ptsd/">VA/DoD <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr> CPG</a>.</p>
+</li>
+</ol>
+<p><strong>Military follow-through:</strong> <a href="../../military/deployability/">retention/profile framework</a>, <a href="../../military/deployment-medications/">disease and medication deployment screen</a>, and <a href="../../military/tricare/">TRICARE access</a>. Apply the diagnosis-specific assessment rather than clearing duty from symptom improvement alone.</p>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#note-screen-for-suicidal-ideation-at-every-visit">Safety</a>
+  
+    <a href="#note-screen-and-measure-validated-tools-standard-cutoffs-2025-aapmr-strong-fo">Reassess</a>
+  
+    <a href="#note-treat-the-domains-together-theyre-bidirectional">Follow-up</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-screen-for-suicidal-ideation-at-every-visit" class="toc">Screen for suicidal ideation at every visit</a><a href="#depression-anxiety" class="toc">Depression &amp; anxiety</a><a href="#note-treat-by-target-cbt-an-antidepressant-dosed" class="toc">Treat by target — CBT + an antidepressant (dosed)</a><a href="#ptsd" class="toc">PTSD</a><a href="#note-ptsd-trauma-focused-therapy-first-vadod-2023-strong-for" class="toc">PTSD — trauma-focused therapy first (VA/DoD 2023, Strong for)</a><a href="#note-ptsd-pharmacotherapy-dosed" class="toc">PTSD — pharmacotherapy (dosed)</a><a href="#irritability-aggression" class="toc">Irritability / aggression</a><a href="#note-post-tbi-agitationaggression-dosed-and-what-to-avoid" class="toc">Post-TBI agitation/aggression (dosed) — and what to avoid</a><a href="#emerging-adjunctive" class="toc">Emerging &amp; adjunctive</a><a href="#note-mdma-assisted-therapy-not-fda-approved" class="toc">MDMA-assisted therapy — not FDA-approved</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

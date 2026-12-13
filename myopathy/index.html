@@ -1,0 +1,945 @@
+
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Myopathy (inflammatory, IBM, rhabdomyolysis, metabolic) · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/myopathy/">
+  <link rel="icon" href="../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../stylesheets/scutbook.css">
+  <script defer src="../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../" >On call</a>
+      <a href="../#all-topics">All topics</a>
+      <a href="../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Myopathy</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#rapid-approach">First steps</a>
+      
+      <a class="red" href="#note-red-flags-dont-miss-these">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-exertional-rhabdomyolysis-the-trainee-with-dark-urine">Rhabdo</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-red-flags-dont-miss-these" class="toc">Red flags — don&#39;t miss these</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#the-myositis-antibody-panel-what-changes-the-plan" class="toc">The myositis antibody panel — what changes the plan</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#note-myopathy-workup-order-as-a-set" class="toc">Myopathy workup — order as a set</a><a href="#note-avoid" class="toc">Avoid</a><a href="#immune-mediated-necrotizing-myopathy-imnm" class="toc">Immune-mediated necrotizing myopathy (IMNM)</a><a href="#note-step-1-imnm-induction-start-here" class="toc">Step 1 — IMNM induction (start here)</a><a href="#note-step-2a-anti-hmgcr-imnm-moderatesevere-ivig-early" class="toc">Step 2a — anti-HMGCR IMNM (moderate–severe: IVIG early)</a><a href="#note-step-2b-anti-srp-imnm-severe-rituximab-early" class="toc">Step 2b — anti-SRP IMNM (severe: rituximab early)</a><a href="#note-imnm-monitoring-and-prophylaxis" class="toc">IMNM monitoring and prophylaxis</a><a href="#dermatomyositis-polymyositis-the-treatment-ladder" class="toc">Dermatomyositis / polymyositis — the treatment ladder</a><a href="#note-step-1-dmpm-induction-muscle-dominant-disease" class="toc">Step 1 — DM/PM induction (muscle-dominant disease)</a><a href="#note-step-2-when-to-add-ivig-escalate-on-a-clock" class="toc">Step 2 — when to add IVIG (escalate on a clock)</a><a href="#note-step-3-refractory-disease-by-phenotype-not-a-mandatory-sequence" class="toc">Step 3 — refractory disease (by phenotype, not a mandatory sequence)</a><a href="#note-steroid-taper-and-maintenance-practice-based" class="toc">Steroid taper and maintenance (practice-based)</a><a href="#myositis-associated-interstitial-lung-disease" class="toc">Myositis-associated interstitial lung disease</a><a href="#note-myositis-ild-clinically-active-but-not-rapidly-progressive" class="toc">Myositis-ILD, clinically active but not rapidly progressive</a><a href="#note-rapidly-progressive-ild-especially-anti-mda5-inpatient-emergency" class="toc">Rapidly progressive ILD — especially anti-MDA5 (inpatient emergency)</a><a href="#inclusion-body-myositis-ibm" class="toc">Inclusion body myositis (IBM)</a><a href="#note-ibm-diagnosis-the-2024-enmc-framework" class="toc">IBM diagnosis — the 2024 ENMC framework</a><a href="#note-ibm-what-not-to-do" class="toc">IBM — what not to do</a><a href="#note-ibm-exercise-and-rehabilitation-the-actual-treatment" class="toc">IBM — exercise and rehabilitation (the actual treatment)</a><a href="#note-ibm-swallowing-respiratory-and-follow-up" class="toc">IBM — swallowing, respiratory, and follow-up</a><a href="#rhabdomyolysis-toxic-critical-illness-and-metabolic-myopathy" class="toc">Rhabdomyolysis, toxic, critical-illness and metabolic myopathy</a><a href="#note-exertional-rhabdomyolysis-the-trainee-with-dark-urine" class="toc">Exertional rhabdomyolysis — the trainee with dark urine</a><a href="#note-recurrent-or-unexplained-rhabdomyolysis-find-the-metabolic-myopathy" class="toc">Recurrent or unexplained rhabdomyolysis — find the metabolic myopathy</a><a href="#note-statin-steroid-critical-illness-and-periodic-paralysis" class="toc">Statin, steroid, critical-illness and periodic paralysis</a>
+  <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-myopathy-workup-order-as-a-set" class="toc">Myopathy workup — order as a set</a><a href="#note-step-1-imnm-induction-start-here" class="toc">Step 1 — IMNM induction (start here)</a><a href="#note-step-2a-anti-hmgcr-imnm-moderatesevere-ivig-early" class="toc">Step 2a — anti-HMGCR IMNM (moderate–severe: IVIG early)</a><a href="#note-step-2b-anti-srp-imnm-severe-rituximab-early" class="toc">Step 2b — anti-SRP IMNM (severe: rituximab early)</a><a href="#note-imnm-monitoring-and-prophylaxis" class="toc">IMNM monitoring and prophylaxis</a><a href="#note-step-1-dmpm-induction-muscle-dominant-disease" class="toc">Step 1 — DM/PM induction (muscle-dominant disease)</a><a href="#note-step-2-when-to-add-ivig-escalate-on-a-clock" class="toc">Step 2 — when to add IVIG (escalate on a clock)</a><a href="#note-step-3-refractory-disease-by-phenotype-not-a-mandatory-sequence" class="toc">Step 3 — refractory disease (by phenotype, not a mandatory sequence)</a><a href="#note-steroid-taper-and-maintenance-practice-based" class="toc">Steroid taper and maintenance (practice-based)</a><a href="#note-myositis-ild-clinically-active-but-not-rapidly-progressive" class="toc">Myositis-ILD, clinically active but not rapidly progressive</a><a href="#note-rapidly-progressive-ild-especially-anti-mda5-inpatient-emergency" class="toc">Rapidly progressive ILD — especially anti-MDA5 (inpatient emergency)</a><a href="#note-ibm-diagnosis-the-2024-enmc-framework" class="toc">IBM diagnosis — the 2024 ENMC framework</a><a href="#note-ibm-exercise-and-rehabilitation-the-actual-treatment" class="toc">IBM — exercise and rehabilitation (the actual treatment)</a><a href="#note-ibm-swallowing-respiratory-and-follow-up" class="toc">IBM — swallowing, respiratory, and follow-up</a><a href="#note-exertional-rhabdomyolysis-the-trainee-with-dark-urine" class="toc">Exertional rhabdomyolysis — the trainee with dark urine</a><a href="#note-recurrent-or-unexplained-rhabdomyolysis-find-the-metabolic-myopathy" class="toc">Recurrent or unexplained rhabdomyolysis — find the metabolic myopathy</a><a href="#note-statin-steroid-critical-illness-and-periodic-paralysis" class="toc">Statin, steroid, critical-illness and periodic paralysis</a>
+  <a class="row" href="../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="myopathy">Myopathy<a class="headerlink" href="#myopathy" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: October 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> the prescriptive approach to inflammatory myopathy in 2026 — which
+antibody changes the plan, the <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr> induction regimens that actually get used
+(anti-HMGCR vs anti-SRP), the dermatomyositis/polymyositis treatment ladder with
+the August 2026 brepocitinib (Lisraya) approval, myositis-associated <abbr title="Interstitial Lung Disease">ILD</abbr> from
+chronic to rapidly progressive, and inclusion body myositis under the new 2024
+ENMC framework. For the neurologist or rheumatologist seeing progressive weakness,
+a hot <abbr title="Creatine Kinase">CK</abbr>, or a myositis antibody panel that just resulted — and for the trainee with exertional
+rhabdomyolysis, the ICU patient who will not wean, and the young man with episodic paralysis.</p>
+<div class="admonition danger" id="note-red-flags-dont-miss-these">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Red flags — don't miss these</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Pattern</th>
+<th scope="col">Worry</th>
+<th scope="col">Do now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Pattern"><strong>Rapidly progressive <abbr title="Interstitial Lung Disease">ILD</abbr></strong>, especially anti-MDA5 DM — rising O₂ needs over days to weeks</td>
+<td data-col="Worry">Death from respiratory failure; this moves in days, not months</td>
+<td data-col="Do now">Inpatient, multidisciplinary, <strong>upfront combination immunosuppression</strong> — do not wait for the complete antibody panel</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Dysphagia with aspiration risk</strong> (coughing on swallows, prolonged mealtimes, weight loss) in any myopathy</td>
+<td data-col="Worry">Aspiration pneumonia — the killer in <abbr title="Inclusion Body Myositis">IBM</abbr> and severe <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr>/DM</td>
+<td data-col="Do now">Same-visit swallow screen → videofluoroscopy; dietitian; consider early <abbr title="Intravenous Immunoglobulin">IVIG</abbr> in inflammatory disease</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong><abbr title="Creatine Kinase">CK</abbr> &gt;5,000 IU/L with myoglobinuria</strong> (tea-colored urine) — classically a <strong>trainee after PT</strong></td>
+<td data-col="Worry">Rhabdomyolysis → acute kidney injury, hyperkalemia, compartment syndrome</td>
+<td data-col="Do now">Assess volume/renal/electrolyte risk; isotonic fluids when indicated, monitor, and decide admission by risk — <a href="#rhabdomyolysis-toxic-critical-illness-and-metabolic-myopathy">exertional rhabdomyolysis</a></td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Statin-exposed patient with severe proximal weakness and <abbr title="Creatine Kinase">CK</abbr> in the thousands</strong></td>
+<td data-col="Worry"><strong>Anti-HMGCR <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr></strong> — stopping the statin alone does not treat it</td>
+<td data-col="Do now">Anti-HMGCR antibody, muscle biopsy, start immunosuppression (early <abbr title="Intravenous Immunoglobulin">IVIG</abbr> for moderate–severe)</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Inflammatory muscle biopsy labeled "polymyositis"</strong> in a patient over 45 with finger-flexor/quadriceps weakness</td>
+<td data-col="Worry"><strong><abbr title="Inclusion Body Myositis">IBM</abbr> misdiagnosed as polymyositis</strong> — immunosuppression will not help and may harm</td>
+<td data-col="Do now">Reconcile biopsy with the clinical pattern (2024 ENMC framework); only 43% of <abbr title="Inclusion Body Myositis">IBM</abbr> biopsies show all three classic findings</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Systemic-sclerosis overlap</strong> about to get high-dose steroids for myositis</td>
+<td data-col="Worry"><strong>Scleroderma renal crisis</strong> precipitated by steroids</td>
+<td data-col="Do now">Rethink the steroid dose; involve rheumatology — the routine high-dose myositis approach does not apply</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<h2 id="diagnosis-classification">Diagnosis / classification<a class="headerlink" href="#diagnosis-classification" title="Permanent link">¶</a></h2>
+<p>Weakness is a pattern-recognition problem. <strong>Proximal symmetric weakness + elevated
+<abbr title="Creatine Kinase">CK</abbr> + myopathic EMG + muscle edema on MRI + inflammatory biopsy</strong> is the inflammatory
+myopathy pattern — but the antibody result re-sorts the patient into diseases with
+different organs at risk and different first moves.</p>
+<p><strong>The entities on this page:</strong></p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Entity</th>
+<th scope="col">Pattern clue</th>
+<th scope="col">Organ risks that change management</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Entity"><strong>Dermatomyositis (DM)</strong></td>
+<td data-col="Pattern clue">Heliotrope rash, Gottron papules/sign, shawl/V-sign; proximal weakness</td>
+<td data-col="Organ risks that change management"><abbr title="Interstitial Lung Disease">ILD</abbr> (esp. MDA5), malignancy (esp. TIF1-γ, NXP2), dysphagia</td>
+</tr>
+<tr>
+<td data-col="Entity"><strong>Antisynthetase syndrome</strong></td>
+<td data-col="Pattern clue">Myositis + <abbr title="Interstitial Lung Disease">ILD</abbr> + arthritis + Raynaud + mechanic's hands + fever</td>
+<td data-col="Organ risks that change management">Chronic or rapidly progressive <abbr title="Interstitial Lung Disease">ILD</abbr></td>
+</tr>
+<tr>
+<td data-col="Entity"><strong>Immune-mediated necrotizing myopathy (<abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr>)</strong></td>
+<td data-col="Pattern clue">Severe proximal weakness, <abbr title="Creatine Kinase">CK</abbr> often &gt;10× ULN, pauci-inflammatory necrotizing biopsy</td>
+<td data-col="Organ risks that change management">Anti-HMGCR (statin-associated), anti-SRP (severe, bulbar/respiratory)</td>
+</tr>
+<tr>
+<td data-col="Entity"><strong>Polymyositis (PM)</strong></td>
+<td data-col="Pattern clue">A diagnosis of <strong>exclusion</strong></td>
+<td data-col="Organ risks that change management">Before escalating "refractory PM," reconsider antisynthetase syndrome, <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr>, <abbr title="Inclusion Body Myositis">IBM</abbr>, and noninflammatory mimics</td>
+</tr>
+<tr>
+<td data-col="Entity"><strong>Inclusion body myositis (<abbr title="Inclusion Body Myositis">IBM</abbr>)</strong></td>
+<td data-col="Pattern clue">Age ≥45, ≥12 months of slowly progressive <strong>finger-flexor + quadriceps</strong> weakness, dysphagia</td>
+<td data-col="Organ risks that change management">No effective immunotherapy — exercise and supportive care are the treatment</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-myositis-antibody-panel-what-changes-the-plan">The myositis antibody panel — what changes the plan<a class="headerlink" href="#the-myositis-antibody-panel-what-changes-the-plan" title="Permanent link">¶</a></h3>
+<p>Order an <strong>expanded myositis-specific/myositis-associated antibody panel</strong>, but
+<strong>confirm anti-HMGCR is included or order it separately</strong> — some panels omit it.
+Include Ro52, PM/Scl, Ku, and U1-RNP for overlap disease.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Antibody</th>
+<th scope="col">Phenotype</th>
+<th scope="col">Risk that changes management</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Antibody"><strong>Anti-MDA5</strong></td>
+<td data-col="Phenotype">Amyopathic/hypomyopathic DM</td>
+<td data-col="Risk that changes management"><strong>Rapidly progressive <abbr title="Interstitial Lung Disease">ILD</abbr></strong> — highest-risk serology; pulmonary assessment in parallel, not after send-outs return</td>
+</tr>
+<tr>
+<td data-col="Antibody"><strong>Anti-TIF1-γ</strong></td>
+<td data-col="Phenotype">DM</td>
+<td data-col="Risk that changes management"><strong>Malignancy</strong> — strongest cancer association; full 2023 IMACS clinical-serologic cancer screening</td>
+</tr>
+<tr>
+<td data-col="Antibody"><strong>Anti-NXP2</strong></td>
+<td data-col="Phenotype">DM</td>
+<td data-col="Risk that changes management"><strong>Malignancy</strong> — strong cancer association</td>
+</tr>
+<tr>
+<td data-col="Antibody"><strong>Antisynthetase</strong> (Jo-1, PL-7, PL-12, EJ, KS)</td>
+<td data-col="Phenotype">Myositis ± <abbr title="Interstitial Lung Disease">ILD</abbr>, arthritis, Raynaud</td>
+<td data-col="Risk that changes management"><strong>High <abbr title="Interstitial Lung Disease">ILD</abbr> burden</strong>, including lung-dominant non–Jo-1 phenotypes</td>
+</tr>
+<tr>
+<td data-col="Antibody"><strong>Anti-OJ</strong></td>
+<td data-col="Phenotype">Antisynthetase</td>
+<td data-col="Risk that changes management">Notable <strong>line-blot blind spot</strong> — reference-lab immunoprecipitation may be needed</td>
+</tr>
+<tr>
+<td data-col="Antibody"><strong>Anti-HMGCR</strong></td>
+<td data-col="Phenotype"><abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr>, often statin-exposed</td>
+<td data-col="Risk that changes management">Early <abbr title="Intravenous Immunoglobulin">IVIG</abbr> for moderate–severe disease</td>
+</tr>
+<tr>
+<td data-col="Antibody"><strong>Anti-SRP</strong></td>
+<td data-col="Phenotype"><abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr>, often severe</td>
+<td data-col="Risk that changes management">Early rituximab; <abbr title="Intravenous Immunoglobulin">IVIG</abbr> bridging for bulbar/respiratory disease</td>
+</tr>
+<tr>
+<td data-col="Antibody"><strong>Anti-Mi-2</strong></td>
+<td data-col="Phenotype">Classic DM</td>
+<td data-col="Risk that changes management">More treatment-responsive phenotype</td>
+</tr>
+<tr>
+<td data-col="Antibody"><strong>Anti-SAE</strong></td>
+<td data-col="Phenotype">DM</td>
+<td data-col="Risk that changes management">Prominent dysphagia/skin disease</td>
+</tr>
+<tr>
+<td data-col="Antibody"><strong>Anti-cN1A (NT5c1A)</strong></td>
+<td data-col="Phenotype"><abbr title="Inclusion Body Myositis">IBM</abbr></td>
+<td data-col="Risk that changes management"><strong>Supportive only</strong> — ~30–76% sensitive, &gt;90–95% specific vs muscle disease, but positive in Sjögren (~36%), SLE (~20%), DM, <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr>; negative does not exclude <abbr title="Inclusion Body Myositis">IBM</abbr></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Assay cautions:</strong> do not rely on a commercial line blot alone when the phenotype
+and the result disagree. For high-risk serologies (MDA5, TIF1-γ), pulmonary and
+cancer assessment proceed <strong>in parallel</strong> with send-out testing.</p>
+<h2 id="rapid-approach">Rapid approach<a class="headerlink" href="#rapid-approach" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Sort emergent from routine on the first contact</strong> — respiratory symptoms,
+   dysphagia with aspiration, or myoglobinuria are admit-now problems; a slowly
+   progressive proximal weakness with a <abbr title="Creatine Kinase">CK</abbr> of 800 is a workup-in-clinic problem.
+   Rapidly progressive <abbr title="Interstitial Lung Disease">ILD</abbr> gets combination immunosuppression in days (below), not
+   a months-long ladder.</li>
+<li><strong>Establish the inflammatory-myopathy pattern</strong> — <abbr title="Creatine Kinase">CK</abbr>, aldolase, myopathic EMG
+   (fibrillations, small polyphasic units), muscle MRI (edema vs fatty replacement),
+   and muscle biopsy with immunostaining. Biopsy distinguishes DM (perifascicular
+   atrophy), <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr> (necrosis, sparse inflammation), and <abbr title="Inclusion Body Myositis">IBM</abbr> (rimmed vacuoles,
+   protein aggregates — but see the 2024 ENMC update below).</li>
+<li><strong>Send the antibody panel and risk-stratify by result</strong> — MDA5 → lungs now;
+   TIF1-γ/NXP2 → cancer screening now; HMGCR/SRP → <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr> induction now; cN1A →
+   supports <abbr title="Inclusion Body Myositis">IBM</abbr> but never decides it.</li>
+<li><strong>Treat the phenotype, not the <abbr title="Creatine Kinase">CK</abbr></strong> — <abbr title="Creatine Kinase">CK</abbr> improvement alone is not remission;
+   persistent weakness may be damage, steroid myopathy, or deconditioning. Reassess
+   the diagnosis (MRI, repeat biopsy review) before escalating immunosuppression
+   for a <abbr title="Creatine Kinase">CK</abbr> that will not normalize.</li>
+</ol>
+<hr/>
+<h2 id="the-prescriptive-flow-what-i-want-done-in-order">The prescriptive flow (what I want done, in order)<a class="headerlink" href="#the-prescriptive-flow-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Confirm pattern + exclude mimics</strong> — exam, <abbr title="Creatine Kinase">CK</abbr>, EMG/NCS, muscle MRI, biopsy;
+   TSH, statin/drug review, and (once) the expanded antibody panel.</li>
+<li><strong>Phenotype by antibody and organ involvement</strong> — lung (PFTs + HRCT for MDA5,
+   antisynthetase, or any dyspnea), cancer screen (TIF1-γ/NXP2 per IMACS), swallow
+   screen (dysphagia in any myopathy).</li>
+<li><strong>Start the disease-specific induction below</strong> — <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr> gets early combination;
+   DM/PM gets steroids + an early steroid-sparing agent; <abbr title="Inclusion Body Myositis">IBM</abbr> gets exercise and
+   supportive care, not immunosuppression.</li>
+<li><strong>Reassess on a clock, not on hope</strong> — no convincing improvement by ~4–6 weeks
+   on adequate therapy means reconsider the diagnosis and optimize combination
+   treatment, not more months of the same.</li>
+<li><strong>Run the monitoring and prophylaxis ordersets in parallel</strong> — PJP prophylaxis,
+   HBV screening before rituximab, vaccine review, bone health, and rehab from day one.</li>
+</ol>
+<h2 id="workup">Workup<a class="headerlink" href="#workup" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-myopathy-workup-order-as-a-set">
+<p aria-level="3" class="admonition-title" role="heading">Myopathy workup — order as a set</p>
+<ul>
+<li><strong><abbr title="Creatine Kinase">CK</abbr>, aldolase, AST/ALT</strong> (muscle source — check GGT when assessing liver),
+  creatinine, TSH, ESR/CRP.</li>
+<li><strong>Expanded myositis antibody panel</strong> — confirm anti-HMGCR included; add
+  Ro52, PM/Scl, Ku, U1-RNP. If phenotype–result mismatch, send reference-lab
+  immunoprecipitation (OJ and other line-blot blind spots).</li>
+<li><strong>EMG/NCS</strong> — myopathic pattern; in <abbr title="Inclusion Body Myositis">IBM</abbr> expect mixed short-duration and
+  large long-duration units (can mimic neurogenic disease — do not mislabel).</li>
+<li><strong>Muscle MRI</strong> — edema (active inflammation) vs fatty replacement (damage);
+  in <abbr title="Inclusion Body Myositis">IBM</abbr>, distal quadriceps "melted" appearance, anterior &gt; posterior thigh;
+  guides biopsy site.</li>
+<li><strong>Muscle biopsy with immunostaining</strong> — DM: perifascicular atrophy,
+  MAC deposition; <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr>: necrosis with sparse inflammation, MAC on non-necrotic
+  fibers; <abbr title="Inclusion Body Myositis">IBM</abbr>: endomysial CD8⁺ invasion, rimmed vacuoles, p62/TDP-43 aggregates
+  (but only 43% show all three classic findings — see 2024 ENMC).</li>
+<li><strong>Lung:</strong> PFTs + HRCT chest for anti-MDA5, antisynthetase antibodies, or any
+  dyspnea/cough — do not wait for the antibody panel if <abbr title="Rapidly Progressive Interstitial Lung Disease">RP-ILD</abbr> is suspected.</li>
+<li><strong>Cancer screening</strong> for adult DM (TIF1-γ/NXP2 highest risk) per the 2023
+  IMACS clinical-serologic framework — age- and symptom-appropriate screening
+  at minimum.</li>
+<li><strong>Swallow screen</strong> in every myopathy patient with bulbar symptoms →
+  videofluoroscopy/FEES if abnormal.</li>
+</ul>
+</div>
+<div class="admonition warning" id="note-avoid">
+<p aria-level="3" class="admonition-title" role="heading">Avoid</p>
+<ul>
+<li><strong>Do not label an inflammatory biopsy "polymyositis" without reconciling it
+  with the clinical pattern.</strong> The classic <abbr title="Inclusion Body Myositis">IBM</abbr> trap — immunosuppression will
+  not help and steroids may worsen weakness.</li>
+<li><strong>Do not chase the <abbr title="Creatine Kinase">CK</abbr>.</strong> Escalating immunosuppression for a persistently
+  elevated <abbr title="Creatine Kinase">CK</abbr> without active weakness risks toxicity without benefit —
+  distinguish active myonecrosis from fatty replacement, steroid myopathy, and
+  deconditioning first.</li>
+<li><strong>Do not use methotrexate as an <abbr title="Interstitial Lung Disease">ILD</abbr> treatment.</strong> With active <abbr title="Interstitial Lung Disease">ILD</abbr>,
+  mycophenolate, tacrolimus, or rituximab is the choice; methotrexate treats
+  muscle/skin, not lung.</li>
+</ul>
+</div>
+<h2 id="immune-mediated-necrotizing-myopathy-imnm">Immune-mediated necrotizing myopathy (<abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr>)<a class="headerlink" href="#immune-mediated-necrotizing-myopathy-imnm" title="Permanent link">¶</a></h2>
+<p><abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr> is the myopathy where <strong>early combination therapy beats prolonged steroid
+monotherapy</strong>. Anti-HMGCR (often statin-exposed — stopping the statin does not
+treat the disease) and anti-SRP (often severe, bulbar/respiratory involvement)
+drive different first moves.</p>
+<div class="admonition orderset" id="note-step-1-imnm-induction-start-here">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr> induction (start here)</p>
+<ul>
+<li><strong>Prednisone 1 mg/kg/day PO</strong> (or <strong>methylprednisolone 500–1,000 mg IV daily
+  ×3 days</strong> for severe/rapidly progressive weakness, significant dysphagia,
+  or respiratory-muscle involvement, then ~1 mg/kg/day PO).</li>
+<li><strong>Do not linger on steroid monotherapy</strong> — the second agent starts with
+  induction, not after steroids fail. Reassess every 2–4 weeks; no convincing
+  improvement by ~4–6 weeks means reconsider the diagnosis and optimize
+  combination treatment.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2a-anti-hmgcr-imnm-moderatesevere-ivig-early">
+<p aria-level="3" class="admonition-title" role="heading">Step 2a — anti-HMGCR <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr> (moderate–severe: <abbr title="Intravenous Immunoglobulin">IVIG</abbr> early)</p>
+<ul>
+<li><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> 2 g/kg per cycle</strong>, divided over 2–5 days (e.g. 1 g/kg/day ×2 days
+  or 0.4 g/kg/day ×5 days), <strong>every 4 weeks</strong> — prioritize early for
+  moderate–severe disease, alongside steroids.</li>
+<li>Add a conventional agent for maintenance: <strong>methotrexate 15 mg PO/SC weekly</strong>
+  (titrate to 20–25 mg weekly) + <strong>folic acid 1 mg PO daily</strong>, <strong>or
+  mycophenolate mofetil 500 mg PO BID</strong> (titrate to 1,000–1,500 mg BID),
+  <strong>or azathioprine 50 mg PO daily</strong> (titrate toward 2–3 mg/kg/day; check
+  <abbr title="Thiopurine Methyltransferase">TPMT</abbr>/NUDT15 before full dose).</li>
+<li>After ~2–3 monthly <abbr title="Intravenous Immunoglobulin">IVIG</abbr> cycles plus a conventional agent with still-active
+  disease, consider <strong>rituximab 1,000 mg IV ×2</strong>, two weeks apart (or
+  375 mg/m² weekly ×4).</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2b-anti-srp-imnm-severe-rituximab-early">
+<p aria-level="3" class="admonition-title" role="heading">Step 2b — anti-SRP <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr> (severe: rituximab early)</p>
+<ul>
+<li><strong>Rituximab 1,000 mg IV ×2</strong>, two weeks apart (or 375 mg/m² weekly ×4) —
+  favored early in severe anti-SRP disease.</li>
+<li><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> 2 g/kg per cycle</strong> (as above) for rapid bridging when bulbar or
+  respiratory disease cannot wait for rituximab's 8–12-week onset.</li>
+<li>Steroid backbone as in Step 1; assess emerging rituximab response around
+  8–12 weeks while bridging.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-imnm-monitoring-and-prophylaxis">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr> monitoring and prophylaxis</p>
+<ul>
+<li><strong>PJP prophylaxis</strong> when prednisone ≥20 mg/day is expected for ≥4 weeks,
+  especially with a second immunosuppressant: <strong>TMP-SMX 80/400 mg PO daily</strong>
+  or <strong>160/800 mg PO three times weekly</strong> (renal adjustment; avoid casually
+  combining with methotrexate — marrow toxicity) <strong>or atovaquone 1,500 mg PO
+  daily</strong> with food.</li>
+<li><strong>HBV screening</strong> (HBsAg, anti-HBc) before rituximab; prophylaxis/specialist
+  management if indicated; baseline immunoglobulins, CBC.</li>
+<li><strong>Conventional-agent labs:</strong> CBC with differential, AST/ALT, creatinine at
+  baseline and ~every 2–4 weeks during titration, then every 8–12 weeks when
+  stable.</li>
+<li><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr>:</strong> renal function, volume tolerance, thrombotic and hemolysis risk
+  each cycle.</li>
+</ul>
+</div>
+<h2 id="dermatomyositis-polymyositis-the-treatment-ladder">Dermatomyositis / polymyositis — the treatment ladder<a class="headerlink" href="#dermatomyositis-polymyositis-the-treatment-ladder" title="Permanent link">¶</a></h2>
+<p>Glucocorticoids plus an <strong>early</strong> steroid-sparing agent, with <abbr title="Intravenous Immunoglobulin">IVIG</abbr> introduced early
+for severe muscle or bulbar disease — not after multiple drug failures. Most
+sequencing recommendations remain low-certainty evidence and expert consensus.
+"Polymyositis" is a diagnosis of exclusion (see above).</p>
+<div class="admonition tip" id="note-2026-update-brepocitinib-lisraya-for-adult-dm">
+<p aria-level="3" class="admonition-title" role="heading">2026 update — brepocitinib (Lisraya) for adult DM</p>
+<p><a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220106Orig1s000lbl.pdf">FDA prescribing information, August 2026</a>:
+adult DM, <strong>30 mg orally daily</strong>, with pretreatment infection/laboratory/pregnancy/vaccine review.</p>
+<p><strong>Brepocitinib (Lisraya) was FDA-approved on August 27, 2026, for adult
+dermatomyositis at 30 mg PO once daily</strong> — the first new oral DM therapy in
+this space. Phase 3 (n=241): mean week-52 Total Improvement Score 46.5 vs
+31.2 placebo; skin, functional, and steroid-sparing outcomes favored 30 mg;
+serious infections ~10% vs 1%. <strong>Do not combine</strong> with another JAK/TYK2
+inhibitor or a biologic DMARD such as rituximab (label recommends against).
+The 15-mg dose is <strong>not</strong> an approved maintenance dose. Boxed warning:
+serious infection, malignancy, major cardiovascular events, thrombosis,
+mortality. Do not initiate (or interrupt) with ANC &lt;1,000/mm³, ALC &lt;500/mm³,
+or hemoglobin &lt;8 g/dL; not recommended with eGFR &lt;30 or Child-Pugh C; include
+GGT (AST/ALT may be muscle); lipids ~12 weeks after initiation. Its place
+relative to methotrexate, mycophenolate, <abbr title="Intravenous Immunoglobulin">IVIG</abbr>, and rituximab is not yet
+established by head-to-head trials — and the indication does <strong>not</strong> extend to
+polymyositis or rapidly progressive <abbr title="Interstitial Lung Disease">ILD</abbr>. <em>Verify at the TRICARE Formulary
+Search before prescribing — new approvals lag formulary updates.</em></p>
+</div>
+<div class="admonition orderset" id="note-step-1-dmpm-induction-muscle-dominant-disease">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — DM/PM induction (muscle-dominant disease)</p>
+<ul>
+<li><strong>Prednisone 0.5–1 mg/kg PO daily</strong> (usually 40–60 mg/day; higher end for
+  substantial weakness or systemic disease). Maintain the initial dose until a
+  clear response (~4–6 weeks), then taper. Severe/rapid disease:
+  <strong>methylprednisolone 500–1,000 mg IV daily ×3 days</strong> → ~1 mg/kg/day PO.</li>
+<li><strong>Plus one steroid-sparing agent from day one:</strong><ul>
+<li><strong>Methotrexate 10–15 mg PO/SC once weekly</strong> → +2.5–5 mg every 2–4 weeks
+  toward <strong>20–25 mg weekly</strong> + <strong>folic acid 1 mg PO daily</strong> (good for
+  muscle and skin; weekly — not daily; <strong>not</strong> an <abbr title="Interstitial Lung Disease">ILD</abbr> treatment), <strong>or</strong></li>
+<li><strong>Azathioprine 50 mg PO daily</strong> → toward <strong>2–3 mg/kg/day</strong> (<abbr title="Thiopurine Methyltransferase">TPMT</abbr>/NUDT15
+  first; slower onset), <strong>or</strong></li>
+<li><strong>Mycophenolate mofetil 500 mg PO BID</strong> → <strong>1,000–1,500 mg BID</strong> over
+  2–4 weeks (target 2–3 g/day; preferred with cutaneous disease or any <abbr title="Interstitial Lung Disease">ILD</abbr>).</li>
+</ul>
+</li>
+<li><strong>Measure:</strong> MMT-8, reproducible functional tasks, CDASI for skin, <abbr title="Creatine Kinase">CK</abbr> —
+  <abbr title="Creatine Kinase">CK</abbr> alone is not remission, and persistent weakness may be damage.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-when-to-add-ivig-escalate-on-a-clock">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — when to add <abbr title="Intravenous Immunoglobulin">IVIG</abbr> (escalate on a clock)</p>
+<ul>
+<li><strong>Escalate at presentation</strong> with aspiration-risk dysphagia, respiratory-muscle
+  weakness, rapidly declining ambulation, or organ-threatening disease:
+  hospital-level assessment, IV glucocorticoids, and <strong>early <abbr title="Intravenous Immunoglobulin">IVIG</abbr></strong> alongside
+  the longer-acting strategy — do not require several oral-agent failures first.</li>
+<li><strong>~4–6 weeks:</strong> no objective improvement or continued deterioration despite
+  adequate glucocorticoids → confirm active disease, adherence, and diagnosis;
+  <strong>add <abbr title="Intravenous Immunoglobulin">IVIG</abbr></strong> rather than waiting months for a slow oral agent.</li>
+<li><strong>~8–12 weeks</strong> of an optimized conventional agent with persistent activity →
+  optimize/switch the conventional agent or <strong>add <abbr title="Intravenous Immunoglobulin">IVIG</abbr>/rituximab</strong>; in DM,
+  consider brepocitinib (above).</li>
+<li><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> regimen: 2 g/kg per cycle</strong> over 2–5 days (1 g/kg/day ×2 days or
+  0.4 g/kg/day ×5 days), <strong>every 4 weeks</strong> — 2 g/kg total per cycle, not per
+  day. Assess over ~3–4 cycles (12–16 weeks) in stable disease; do not wait
+  that long if deteriorating. <strong>Octagam 10%</strong> carries the US adult-DM
+  indication (labeled max rate <strong>0.04 mL/kg/min</strong> — do not generalize to other
+  products); PM use is off-label with weaker evidence. ProDERM: 79% <abbr title="Intravenous Immunoglobulin">IVIG</abbr> vs
+  44% placebo achieved ≥minimal improvement at week 16.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-refractory-disease-by-phenotype-not-a-mandatory-sequence">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — refractory disease (by phenotype, not a mandatory sequence)</p>
+<ul>
+<li><strong>Rituximab 1,000 mg IV on days 1 and 15</strong> — guideline-supported refractory
+  option; response more likely with anti-Jo-1, anti-Mi-2, anti-SRP or
+  antisynthetase syndrome. Caveat: the RIM trial did <strong>not</strong> meet its
+  randomized primary endpoint — do not present it as placebo-controlled proof
+  of efficacy.</li>
+<li><strong>Tacrolimus ~0.075 mg/kg/day PO divided BID</strong>, trough <strong>5–10 ng/mL</strong>
+  (ACR/CHEST framework) — useful with <abbr title="Interstitial Lung Disease">ILD</abbr>; monitor trough, creatinine,
+  K⁺/Mg²⁺, BP (1–2× weekly the first month).</li>
+<li><strong>Cyclophosphamide 500–750 mg/m² IV every 4 weeks</strong> — for severe/refractory
+  disease; CBC, creatinine, urinalysis before; CBC ~10–14 days post-dose;
+  fertility, bladder toxicity, cumulative exposure counseling.</li>
+<li><strong>Tofacitinib 5 mg PO BID</strong> (off-label) — specialist option, particularly
+  with <abbr title="Interstitial Lung Disease">ILD</abbr>; TB/hepatitis screening, lipids, CV/VTE/malignancy assessment.</li>
+<li><strong>Abatacept 125 mg SC weekly</strong> — the 2025 phase 3 <strong>failed</strong> its primary
+  (56.0% vs 42.5%, P=0.083); selective use only, not ahead of <abbr title="Intravenous Immunoglobulin">IVIG</abbr>/rituximab.</li>
+<li><strong>Skin-predominant DM:</strong> photoprotection + topical corticosteroids/calcineurin
+  inhibitors; <strong>hydroxychloroquine 200–400 mg/day</strong> (retinal screening) for
+  cutaneous disease — it is <strong>not</strong> a treatment for muscle inflammation or <abbr title="Interstitial Lung Disease">ILD</abbr>.
+  Refractory skin disease: methotrexate/mycophenolate, <abbr title="Intravenous Immunoglobulin">IVIG</abbr>, or brepocitinib.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-steroid-taper-and-maintenance-practice-based">
+<p aria-level="3" class="admonition-title" role="heading">Steroid taper and maintenance (practice-based)</p>
+<ul>
+<li>Begin tapering once strength/function and organ activity are clearly
+  improving (~4–6 weeks): <strong>&gt;20 mg/day:</strong> −5–10 mg every 1–2 weeks;
+  <strong>20→10 mg/day:</strong> −2.5 mg every 2–4 weeks; <strong>&lt;10 mg/day:</strong> −1 mg every 2–4
+  weeks. Pause for documented relapse; distinguish relapse from withdrawal or
+  adrenal insufficiency.</li>
+<li>Continue the conventional agent dose that achieved control; consider cautious
+  reduction only after <strong>~12–24 months</strong> of sustained inactive disease,
+  ideally off steroids. After control on <abbr title="Intravenous Immunoglobulin">IVIG</abbr>: <strong>1 g/kg every 4 weeks</strong> or
+  lengthen toward 6–8 weeks — one change at a time. Rituximab: repeat ~every
+  24 weeks when needed, individualized. Post-cyclophosphamide: transition to
+  mycophenolate or azathioprine.</li>
+</ul>
+</div>
+<h2 id="myositis-associated-interstitial-lung-disease">Myositis-associated interstitial lung disease<a class="headerlink" href="#myositis-associated-interstitial-lung-disease" title="Permanent link">¶</a></h2>
+<p><abbr title="Interstitial Lung Disease">ILD</abbr> is a <strong>separate treatment pathway</strong>, titrated to lung severity — not a footnote
+to the muscle ladder. The two avoidable errors: treating irreversible weakness as
+persistent inflammation, and applying a months-long muscle schedule to rapidly
+worsening <abbr title="Interstitial Lung Disease">ILD</abbr>. The 2023 ACR/CHEST SARD-<abbr title="Interstitial Lung Disease">ILD</abbr> guideline and the 2026 ERS/EULAR
+CTD-<abbr title="Interstitial Lung Disease">ILD</abbr> guideline both support immunosuppression and combination treatment
+including glucocorticoids for IIM-<abbr title="Interstitial Lung Disease">ILD</abbr> (very-low-certainty evidence for much of it).</p>
+<div class="admonition orderset" id="note-myositis-ild-clinically-active-but-not-rapidly-progressive">
+<p aria-level="3" class="admonition-title" role="heading">Myositis-<abbr title="Interstitial Lung Disease">ILD</abbr>, clinically active but not rapidly progressive</p>
+<ul>
+<li><strong>Prednisone ~0.5–1 mg/kg/day PO</strong> as a short-term bridge <strong>plus
+  mycophenolate mofetil 1–1.5 g PO BID</strong> — generally the preferred first-line
+  <abbr title="Interstitial Lung Disease">ILD</abbr> immunosuppressant in ACR/CHEST guidance.</li>
+<li>Alternatives by phenotype/tolerability: <strong>azathioprine 2–3 mg/kg/day</strong>,
+  <strong>tacrolimus ~0.075 mg/kg/day</strong> divided BID (trough 5–10 ng/mL),
+  <strong>rituximab 1,000 mg IV days 1 and 15</strong>, or <strong>cyclophosphamide 500–750
+  mg/m² IV q4w</strong>.</li>
+<li><strong>Systemic-sclerosis overlap:</strong> high-dose steroids may precipitate renal
+  crisis — do not apply the routine high-dose myositis approach.</li>
+<li><strong>Escalate on confirmed progression at any time:</strong> new/rising O₂ requirement,
+  worsening dyspnea or exertional desaturation, increasing <abbr title="Interstitial Lung Disease">ILD</abbr> on HRCT, or
+  reproducible PFT decline. First exclude infection, aspiration, PE, heart
+  failure, pulmonary hypertension, anemia, and respiratory-muscle weakness.
+  Progressive pulmonary fibrosis criteria: 2 of 3 domains worsening within a
+  year without another explanation.</li>
+<li>If <abbr title="Interstitial Lung Disease">ILD</abbr> progresses on adequately dosed mycophenolate: add or switch to
+  <strong>rituximab</strong>, <strong>cyclophosphamide</strong>, or <strong>tacrolimus</strong> (more aggressive
+  disease); <strong>tofacitinib 5 mg PO BID</strong> is a specialist option. <strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> 2 g/kg</strong>
+  over 2–5 days may be added when severe muscle/bulbar disease coexists or
+  infection concerns limit further immunosuppression. Prolonged high-dose
+  glucocorticoids are <strong>not</strong> the strategy for ongoing progression.</li>
+<li>RECITAL (severe/progressive CTD-<abbr title="Interstitial Lung Disease">ILD</abbr> including myositis): <strong>rituximab 1 g at
+  weeks 0 and 2</strong> vs <strong>cyclophosphamide 600 mg/m² q4w ×6</strong> — both improved
+  <abbr title="Forced Vital Capacity">FVC</abbr>; rituximab not superior, but supported as an alternative.</li>
+<li><strong>Progressive fibrotic <abbr title="Interstitial Lung Disease">ILD</abbr> despite management:</strong> <strong>nintedanib 150 mg PO BID
+  with food</strong> (reduce to 100 mg BID for intolerance) — slows fibrotic
+  progression; it does <strong>not</strong> replace immunosuppression for active disease
+  and is <strong>not</strong> treatment for acute <abbr title="Rapidly Progressive Interstitial Lung Disease">RP-ILD</abbr>. LFTs monthly ×3, then ~every 3
+  months; watch diarrhea, weight loss, bleeding risk.</li>
+<li><strong>Monitor:</strong> PFTs every 3–6 months early, every 6–12 months when stable;
+  repeat HRCT at ~3–6 months in IIM-<abbr title="Interstitial Lung Disease">ILD</abbr> (2026 ERS/EULAR), earlier if
+  progression is suspected.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-rapidly-progressive-ild-especially-anti-mda5-inpatient-emergency">
+<p aria-level="3" class="admonition-title" role="heading">Rapidly progressive <abbr title="Interstitial Lung Disease">ILD</abbr> — especially anti-MDA5 (inpatient emergency)</p>
+<ul>
+<li>This is a <strong>multidisciplinary inpatient emergency</strong>. Progression from
+  baseline O₂ to high-flow or ventilation over days to weeks triggers urgent
+  treatment and <strong>transplant-center consideration</strong> — do not wait for the
+  complete antibody panel when the phenotype suggests myositis-associated
+  <abbr title="Rapidly Progressive Interstitial Lung Disease">RP-ILD</abbr>.</li>
+<li><strong>Methylprednisolone 500–1,000 mg IV daily ×3 days</strong>, then <strong>prednisone
+  ~1 mg/kg/day</strong> PO, individualized to response and complications.</li>
+<li><strong>Add two additional agents</strong> for confirmed or suspected anti-MDA5 <abbr title="Rapidly Progressive Interstitial Lung Disease">RP-ILD</abbr>
+  (one or two for other <abbr title="Rapidly Progressive Interstitial Lung Disease">RP-ILD</abbr> phenotypes) — "triple therapy" means
+  glucocorticoid <strong>plus two</strong> agents:<ul>
+<li><strong>Rituximab 1,000 mg IV days 1 and 15</strong>, and/or</li>
+<li><strong>Tacrolimus ~0.075 mg/kg/day</strong> divided BID (trough 5–10 ng/mL), and/or</li>
+<li><strong>Cyclophosphamide 500–750 mg/m² IV q4w</strong> (intensified anti-MDA5
+  schedules need specialist protocols), and/or</li>
+<li><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> 2 g/kg</strong> over 2–5 days (severe muscle/bulbar disease or
+  infection concerns).</li>
+</ul>
+</li>
+<li>Reasonable expert-center combinations: steroid + rituximab + tacrolimus, or
+  classical steroid + tacrolimus + cyclophosphamide. ACR/CHEST conditionally
+  favored rituximab over cyclophosphamide for anti-MDA5 <abbr title="Rapidly Progressive Interstitial Lung Disease">RP-ILD</abbr> — but <strong>no
+  single combination is established as universally superior</strong>, and a multicenter
+  cohort (Clin Exp Rheumatol 2024) did <strong>not</strong> reproduce the historical Japanese triple-therapy
+  survival benefit (higher mortality in the triple group). Treat true <abbr title="Rapidly Progressive Interstitial Lung Disease">RP-ILD</abbr>
+  with early combination and individualized selection — not automatic
+  cyclophosphamide triple for every MDA5-positive patient.</li>
+<li><strong>JAK inhibitors:</strong> tofacitinib 5 mg BID is a legitimate specialist option
+  (a 515-patient 2025 cohort linked it to better 1-year transplant-free
+  survival than CNIs, clearest in less severe/non-RP disease) — not
+  established standalone rescue for fulminant <abbr title="Rapidly Progressive Interstitial Lung Disease">RP-ILD</abbr>. A 2026 matched
+  JAKi-plus-CNI study showed no overall survival advantage; do not stack
+  immunosuppressants indiscriminately.</li>
+<li><strong>Reassess same-day</strong> for rising O₂/ventilator needs or worsening imaging:
+  disease activity vs infection, drug exposure, and whether to change the
+  combination. <strong>Plasma exchange</strong> is salvage for refractory disease, not
+  routine first-line — schedule it around rituximab/<abbr title="Intravenous Immunoglobulin">IVIG</abbr> (it removes them).
+  <abbr title="Extracorporeal Membrane Oxygenation">ECMO</abbr> is an individualized bridge, usually tied to transplant planning.</li>
+</ul>
+</div>
+<h2 id="inclusion-body-myositis-ibm">Inclusion body myositis (<abbr title="Inclusion Body Myositis">IBM</abbr>)<a class="headerlink" href="#inclusion-body-myositis-ibm" title="Permanent link">¶</a></h2>
+<p>As of October 2026, <abbr title="Inclusion Body Myositis">IBM</abbr> remains a <strong>clinical–pathological diagnosis without an
+approved, established disease-modifying drug</strong>. The major diagnostic update is the
+<strong>2024 ENMC framework</strong>, which formally incorporates muscle imaging and anti-cN1A
+antibodies. Treatment is rehabilitation, independence, and swallowing/respiratory
+management — <strong>not</strong> the immunosuppressive ladder used above.</p>
+<div class="admonition orderset" id="note-ibm-diagnosis-the-2024-enmc-framework">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Inclusion Body Myositis">IBM</abbr> diagnosis — the 2024 ENMC framework</p>
+<ul>
+<li><strong>Common presentation:</strong> onset <strong>≥45 years</strong>, progressive weakness for
+  <strong>≥12 months</strong>, <strong><abbr title="Creatine Kinase">CK</abbr> ≤15× ULN</strong>, and deep <strong>finger-flexor and/or
+  knee-extensor</strong> weakness. Uncommon presentations (younger, shorter duration,
+  higher <abbr title="Creatine Kinase">CK</abbr>, atypical distribution) need stronger corroboration, not automatic
+  exclusion.</li>
+<li><strong>Mandatory investigation:</strong> muscle biopsy showing necrotic fibers with
+  endomysial lymphocytes surrounding non-necrotic fibers, with or without
+  invasion. <strong>Rimmed vacuoles are not universally required</strong> — vacuoles and
+  protein aggregates are one supportive category, not two.</li>
+<li><strong>Four supportive findings:</strong> (1) anti-cN1A; (2) rimmed vacuoles and/or
+  cytoplasmic protein aggregates (p62/TDP-43); (3) mitochondrial abnormalities
+  exceeding age expectations; (4) typical MRI and/or muscle-ultrasound pattern.
+  Common presentation with both characteristic groups → biopsy finding alone;
+  one group → biopsy + ≥1 supportive; uncommon → biopsy + ≥2 supportive.
+  Imaging and antibodies <strong>do not replace biopsy</strong>.</li>
+<li><strong>Practical traps:</strong> a nondiagnostic biopsy does not settle it — sampling
+  fatty-replaced muscle is uninformative; reconsider muscle selection, get
+  expert review, repeat if it changes management or trial eligibility. EMG can
+  mimic neurogenic disease. Atypical or rapid course → reconsider mimics
+  (other IIM, muscular dystrophies, myofibrillar/multisystem proteinopathies,
+  neurogenic disease).</li>
+<li><strong>Anti-cN1A use:</strong> supportive, not a verdict — negative does not exclude,
+  positive does not establish. Most useful when an additional supportive finding
+  resolves an incomplete picture. Confirm the panel actually includes cN1A;
+  assay performance varies (ELISA ~30–50% sensitive). <strong>Do not use serial
+  titers to monitor</strong> — follow function, swallowing, nutrition, and
+  respiratory performance.</li>
+</ul>
+</div>
+<div class="admonition warning" id="note-ibm-what-not-to-do">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Inclusion Body Myositis">IBM</abbr> — what not to do</p>
+<ul>
+<li><strong>Do not treat <abbr title="Inclusion Body Myositis">IBM</abbr> with chronic immunosuppression.</strong> Steroids,
+  methotrexate (failed to preserve strength/function in an RCT despite
+  lowering <abbr title="Creatine Kinase">CK</abbr>), azathioprine, and other conventional agents have no convincing
+  sustained benefit — and steroids may worsen weakness. Do not escalate
+  merely because <abbr title="Creatine Kinase">CK</abbr> stays up or the biopsy is inflammatory.</li>
+<li><strong>Do not promise <abbr title="Intravenous Immunoglobulin">IVIG</abbr> for limb weakness.</strong> No established disease-modifying
+  effect; small studies suggest possible short-term swallowing benefit in
+  selected patients — insufficient for routine treatment or
+  aspiration-prevention claims. A carefully defined, time-limited trial for
+  substantial objectively documented dysphagia may be considered by an <abbr title="Inclusion Body Myositis">IBM</abbr>
+  specialist (specify the functional outcome that justifies continuing;
+  subjective improvement alone is not a reason for indefinite <abbr title="Intravenous Immunoglobulin">IVIG</abbr>).</li>
+<li><strong>Failed/investigational agents to know by name:</strong> bimagrumab (RESILIENT,
+  251 patients, failed 6-minute walk), arimoclomol (failed IBMFRS over 20
+  months), <strong>ulviprubart/ABC008</strong> (272-patient MUSCLE phase 2/3 failed IBMFRS
+  at week 76 — investigational), sirolimus (44-patient trial missed primary
+  knee-extension endpoint; secondary signals only), pioglitazone (2026
+  single-arm, no clinical improvement). Refer to a neuromuscular center for
+  trial eligibility — not for unproven off-label combinations.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-ibm-exercise-and-rehabilitation-the-actual-treatment">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Inclusion Body Myositis">IBM</abbr> — exercise and rehabilitation (the actual treatment)</p>
+<ul>
+<li><strong>Individualized exercise is generally safe</strong> and the only intervention
+  consistently showing benefit — it improves conditioning and preserves
+  selected muscle performance, but has <strong>not</strong> been proven to arrest <abbr title="Inclusion Body Myositis">IBM</abbr> or
+  change its natural history.</li>
+<li><strong>Starting framework</strong> (adapt with a neuromuscular physical therapist):
+  <strong>aerobic ~3 days/week</strong> — start 10–15 minutes, build toward 20–30 minutes,
+  recumbent cycling, conversational moderate effort; <strong>resistance ~2
+  nonconsecutive days/week</strong> — light-to-moderate, individualized repetitions,
+  focus on residual strength, avoid failure, assisted/gravity-reduced for very
+  weak muscles; <strong>range of motion + safe transfer practice, task adaptation,
+  balance training</strong>. Increase one variable at a time; back off for prolonged
+  pain, excessive fatigue, or worse next-day function. A transient post-exercise
+  <abbr title="Creatine Kinase">CK</abbr> rise without strength loss does not require stopping.</li>
+<li><strong>Target what limits independence:</strong> knee buckling, unsafe chair/toilet
+  transfers, foot drop, grip weakness, fatigue — walking aids/orthoses, raised
+  seating, bathroom adaptations, assistive utensils, powered mobility. Hand
+  weakness affects walker/wheelchair selection; assess functionally.</li>
+<li>Blood-flow-restriction training is <strong>not</strong> routine care — limited evidence,
+  trained supervision and vascular assessment only.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-ibm-swallowing-respiratory-and-follow-up">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Inclusion Body Myositis">IBM</abbr> — swallowing, respiratory, and follow-up</p>
+<ul>
+<li><strong>Swallowing:</strong> screen actively every visit (food/pills sticking, repeated
+  swallows, coughing during meals, prolonged mealtimes, texture avoidance,
+  weight loss) — low threshold for speech-language pathology;
+  <strong>videofluoroscopy</strong> for bolus transit/upper-esophageal-sphincter
+  dysfunction, FEES complementary. Manage by physiology: compensatory
+  strategies, texture/posture/bolus adjustments, dietitian; <strong>cricopharyngeal
+  dilation or myotomy</strong> for selected obstructive components; <strong>enteral
+  nutrition</strong> when oral intake is unsafe or insufficient — before an emergency
+  (a tube does not eliminate aspiration of secretions/reflux, and no
+  <abbr title="Inclusion Body Myositis">IBM</abbr>-specific survival benefit is established).</li>
+<li><strong>Respiratory:</strong> underrecognized and does not track limb weakness. Ask
+  orthopnea, morning headache, unrefreshing sleep, daytime somnolence, weak
+  cough, recurrent infections. <strong>Seated vital capacity + supine VC,
+  inspiratory/expiratory pressures or SNIP, peak cough flow ~every 6 months</strong>
+  individualized; overnight testing when hypoventilation is suspected (normal
+  daytime O₂ does not establish adequate ventilation); <strong><abbr title="Non-Invasive Ventilation">NIV</abbr></strong> for documented
+  nocturnal hypoventilation or chronic failure plus an airway-clearance plan.</li>
+<li><strong>Follow-up:</strong> neuromuscular every <strong>3–6 months</strong> — <strong>IBMFRS (0–40)</strong>,
+  bilateral finger-flexor/knee-extensor strength (quantitative when available),
+  falls/mobility/aid suitability, weight and nutrition. <strong>Do not use serial <abbr title="Creatine Kinase">CK</abbr>
+  or anti-cN1A titers as treatment targets</strong>; repeat EMG/MRI/biopsy only for a
+  new diagnostic question, an unexpected course, or research.</li>
+<li><strong>Prognosis counseling:</strong> years-to-decades course; wheelchair commonly
+  necessary ~10–15 years after onset (wide range — not an individual deadline);
+  aspiration-related respiratory disease, respiratory-muscle weakness,
+  malnutrition, and disability complications are the major preventable threats.
+  <strong>No enhanced malignancy screening</strong> — no clear excess cancer risk; continue
+  age-appropriate screening.</li>
+<li><strong>Red-flag return:</strong> new inability to maintain nutrition/hydration,
+  recurrent aspiration, orthopnea or resting dyspnea, ineffective cough during
+  infection, unexpectedly rapid weakness — sudden deterioration warrants a
+  search for a superimposed problem, not automatic attribution to <abbr title="Inclusion Body Myositis">IBM</abbr>.</li>
+</ul>
+</div>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p><strong>Lisraya 30 mg</strong> is flagged for pharmacy <abbr title="Prior Authorization">PA</abbr> and nonformulary status in the October files. <abbr title="Intravenous Immunoglobulin">IVIG</abbr>, biologics, gene/enzyme therapy and home infusions need exact product/indication/benefit review. Current manual specialty criteria were not obtained; record diagnostic evidence, prior treatment and safety testing, and obtain the current form.</p>
+<p><a href="../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<h2 id="rhabdomyolysis-toxic-critical-illness-and-metabolic-myopathy">Rhabdomyolysis, toxic, critical-illness and metabolic myopathy<a class="headerlink" href="#rhabdomyolysis-toxic-critical-illness-and-metabolic-myopathy" title="Permanent link">¶</a></h2>
+<p>The non-inflammatory myopathies that most often reach a military neurologist — and the first one
+is an occupational disease of initial-entry training.</p>
+<div class="admonition orderset" id="note-exertional-rhabdomyolysis-the-trainee-with-dark-urine">
+<p aria-level="3" class="admonition-title" role="heading">Exertional rhabdomyolysis — the trainee with dark urine</p>
+<ul>
+<li><strong>Recognize it:</strong> muscle pain, swelling and weakness out of proportion to the workout,
+  often after unaccustomed eccentric exercise, heat, dehydration or a new PT program;
+  <strong>tea-colored urine</strong> with a <strong>heme-positive dipstick but few RBCs</strong> on microscopy.</li>
+<li><strong>Labs now:</strong> <abbr title="Creatine Kinase">CK</abbr>, BMP (<strong>potassium</strong>, creatinine), calcium, phosphate, uric acid, LFTs,
+  urinalysis with microscopy; ECG if potassium is high. Check <strong>core temperature</strong> and
+  <strong>sickle cell trait</strong> status — exertional heat illness changes the disposition.</li>
+<li><strong>Fluids:</strong> isotonic crystalloid titrated to a urine output of roughly <strong>200–300 mL/h</strong>
+  until <abbr title="Creatine Kinase">CK</abbr> is clearly falling and the urine clears; watch for volume overload once AKI is
+  established. Bicarbonate and mannitol have no proven benefit.</li>
+<li><strong>Admit</strong> for AKI, hyperkalemia, <abbr title="Creatine Kinase">CK</abbr> rising on fluids, inability to take oral fluids, heat
+  illness, or <strong>compartment syndrome</strong> (pain on passive stretch, tense compartment —
+  surgical consult for pressures and fasciotomy).</li>
+<li><strong>CHAMP/USU 2025 high-risk screen:</strong> <strong><abbr title="Creatine Kinase">CK</abbr> ≥20,000 IU/L</strong>, possible compartment syndrome, <strong>McMahon score ≥6</strong>, AKI, dark urine/myoglobinuria, metabolic abnormalities, sickle cell trait, or unreliable follow-up prompt a higher level of care/inpatient consideration. For low-risk patients able to hydrate and return, restrict activity and book <strong>24–72 h</strong> review. Record intake, urine output, <abbr title="Creatine Kinase">CK</abbr>, renal and electrolyte trends and who will review repeat labs. Diagnostic <abbr title="Creatine Kinase">CK</abbr> ≥5,000 alone is not an automatic admission threshold.</li>
+<li><strong>No NSAIDs</strong> until renal function is known to be normal; no further exertion until
+  cleared.</li>
+<li><strong>Return to duty:</strong> follow the DoD <strong>CHAMP/USU clinical practice guideline for exertional
+  rhabdomyolysis</strong>, which stratifies low vs high risk and sets a phased return. High-risk
+  features include <strong>AKI, delayed recovery, a recurrent episode, rhabdomyolysis after
+  minimal exertion, exertional heat illness, sickle cell trait, or a personal or family
+  history of rhabdomyolysis or malignant hyperthermia</strong> → look for an underlying myopathy
+  (below) before full duty.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-recurrent-or-unexplained-rhabdomyolysis-find-the-metabolic-myopathy">
+<p aria-level="3" class="admonition-title" role="heading">Recurrent or unexplained rhabdomyolysis — find the metabolic myopathy</p>
+<ul>
+<li><strong>Triggers for workup:</strong> recurrent episodes, rhabdomyolysis after trivial exertion, fasting
+  or fever, exercise intolerance with cramps or a <strong>second wind</strong>, <abbr title="Creatine Kinase">CK</abbr> persistently raised
+  between episodes, or a family history.</li>
+<li><strong>Order:</strong> <strong>acylcarnitine profile</strong>, <strong>free and total carnitine</strong>, urine organic acids,
+  and a <strong>metabolic myopathy / rhabdomyolysis gene panel</strong> that includes <strong>PYGM</strong> (McArdle),
+  <strong>CPT2</strong>, <strong>RYR1</strong> and the fatty-acid-oxidation genes. Biopsy and forearm exercise testing
+  are now second-line to genetics.</li>
+<li><strong>The usual answers:</strong> <strong>CPT2 deficiency</strong> (episodes with prolonged exercise, fasting or
+  fever; normal <abbr title="Creatine Kinase">CK</abbr> between) and <strong>McArdle disease</strong> (cramps and contractures in the first
+  minutes of exercise; second-wind phenomenon). <strong>RYR1 variants</strong> link exertional
+  rhabdomyolysis, exertional heat illness and <strong>malignant hyperthermia susceptibility</strong> —
+  flag the anesthesia record.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-statin-steroid-critical-illness-and-periodic-paralysis">
+<p aria-level="3" class="admonition-title" role="heading">Statin, steroid, critical-illness and periodic paralysis</p>
+<ul>
+<li><strong>Statin myopathy:</strong> myalgia with normal or mildly raised <abbr title="Creatine Kinase">CK</abbr> resolves within weeks of
+  stopping the statin. <strong>Persistent/progressive weakness or marked <abbr title="Creatine Kinase">CK</abbr> elevation after stopping warrants evaluation for
+  anti-HMGCR <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr> and other causes</strong> — see <a href="#immune-mediated-necrotizing-myopathy-imnm"><abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr></a>.</li>
+<li><strong>Steroid myopathy:</strong> proximal, hip-flexor-first weakness with a <strong>normal <abbr title="Creatine Kinase">CK</abbr></strong> after weeks
+  of glucocorticoids. The trap is reading it as a myositis relapse and raising the dose —
+  normal <abbr title="Creatine Kinase">CK</abbr> with rising steroid exposure supports this possibility, but <strong>does not exclude
+  active inflammatory disease</strong>. Reassess strength, imaging, and the clinical pattern before
+  adjusting immunotherapy; taper glucocorticoids safely.</li>
+<li><strong>Critical illness myopathy:</strong> flaccid, often proximal weakness and <strong>failure to wean</strong>
+  after sepsis, high-dose steroids or neuromuscular blockade; <abbr title="Creatine Kinase">CK</abbr> normal or mildly raised;
+  <strong>sensation spared</strong> (unlike critical illness polyneuropathy). NCS show low <abbr title="Compound Muscle Action Potential">CMAP</abbr> amplitude
+  with <strong>prolonged <abbr title="Compound Muscle Action Potential">CMAP</abbr> duration</strong>; direct muscle stimulation separates myopathy from
+  neuropathy. Treat sepsis, control glucose, minimize steroids and NMBAs, mobilize early;
+  recovery over weeks to months is usual.</li>
+<li><strong>Hypokalemic / thyrotoxic periodic paralysis:</strong> episodic flaccid weakness in a young man,
+  often after a carbohydrate load or rest after exercise, with <strong>low K⁺ during the attack</strong>.
+  Replete <strong>cautiously — oral when possible, IV no faster than 10 mEq/h, on a cardiac
+  monitor</strong> — rebound hyperkalemia is common as potassium shifts back. Check <strong>TSH and free
+  T4</strong>: thyrotoxic periodic paralysis also responds to <strong>propranolol</strong> while the
+  thyrotoxicosis is treated.</li>
+</ul>
+</div>
+<h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Inflammatory myopathy (DM/PM/<abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr>/antisynthetase):</strong> rheumatology–neurology
+  co-management; visits every 2–4 weeks during induction, spacing as disease
+  stabilizes. PFTs every 3–6 months early when <abbr title="Interstitial Lung Disease">ILD</abbr> is present. <strong>Admit</strong> for
+  rapidly progressive <abbr title="Interstitial Lung Disease">ILD</abbr>, aspiration-risk dysphagia, rhabdomyolysis with AKI
+  risk, or respiratory-muscle weakness.</li>
+<li><strong><abbr title="Inclusion Body Myositis">IBM</abbr>:</strong> neuromuscular clinic every 3–6 months with PT/OT, speech-language
+  pathology, dietitian, and pulmonary as indicated. Most care is outpatient and
+  supportive — the interventions that matter are swallowing surveillance, <abbr title="Non-Invasive Ventilation">NIV</abbr>
+  timing, falls prevention, and equipment.</li>
+<li><strong>Goals-of-care:</strong> in <abbr title="Inclusion Body Myositis">IBM</abbr>, advance directives and feeding-tube preferences
+  before a crisis; in severe inflammatory disease with <abbr title="Interstitial Lung Disease">ILD</abbr>, transplant candidacy
+  and ceilings of care discussed early.</li>
+</ul>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Record objective strength, exertional tolerance, <abbr title="Creatine Kinase">CK</abbr> trajectory, organ injury and recovery. After exertional rhabdomyolysis use a graded return plan and recurrence/heat-risk assessment.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> Apply the diagnosed inflammatory, dystrophic, metabolic or exertional condition’s standard; a high <abbr title="Creatine Kinase">CK</abbr> alone does not decide permanent retention. Use the <a href="../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> CENTCOM history of heat stroke/rhabdomyolysis requires specific waiver review. Immunosuppression, injectables and monitoring are separate issues from the muscle diagnosis. See <a href="../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><em>Written from primary guidelines and trials; source articles are a reading list, not copied.</em></p>
+<ul>
+<li><strong>Brepocitinib is the first genuinely new thing in the DM cabinet in years.</strong>
+  Approved August 27, 2026, for adult dermatomyositis on a 241-patient phase 3
+  (week-52 Total Improvement Score 46.5 vs 31.2 placebo), it is a TYK2/JAK1
+  inhibitor dosed 30 mg daily — but the serious-infection signal (~10% vs 1%)
+  and the boxed warning mean it is a selected-refractory option, not a first-line
+  swap, and its place versus <abbr title="Intravenous Immunoglobulin">IVIG</abbr> and rituximab awaits head-to-head data.</li>
+<li><strong>The 2024 ENMC <abbr title="Inclusion Body Myositis">IBM</abbr> framework ends the rimmed-vacuole absolutism.</strong> Vacuoles
+  and protein aggregates are now one supportive category among four, imaging and
+  anti-cN1A are formally incorporated, and the criteria acknowledge what clinicians
+  knew: only 43% of <abbr title="Inclusion Body Myositis">IBM</abbr> biopsies in a 335-patient cohort showed all three classic
+  findings. Biopsy is still mandatory — antibodies and MRI support, they do not
+  replace.</li>
+<li><strong>The <abbr title="Inclusion Body Myositis">IBM</abbr> drug pipeline keeps failing, and that is the point of the page.</strong>
+  Bimagrumab (RESILIENT, n=251), arimoclomol, and now ulviprubart/ABC008 (MUSCLE,
+  n=272, failed IBMFRS at week 76) all missed their primaries. Exercise remains
+  the only active therapy with consistent benefit — which is why the <abbr title="Inclusion Body Myositis">IBM</abbr> section
+  is a rehab prescription, not a drug ladder.</li>
+<li><strong><abbr title="Rapidly Progressive Interstitial Lung Disease">RP-ILD</abbr> rewards speed and punishes ritual.</strong> The 2023 ACR/CHEST guideline
+  conditionally favors rituximab over cyclophosphamide for anti-MDA5 <abbr title="Rapidly Progressive Interstitial Lung Disease">RP-ILD</abbr>, but
+  a multicenter cohort (Clin Exp Rheumatol 2024) failed to reproduce the historical Japanese
+  triple-therapy survival benefit — the lesson is early individualized
+  combination, not automatic cyclophosphamide triple for every MDA5-positive patient.</li>
+<li><strong>"Polymyositis" is now a diagnosis of exclusion on this page</strong> — before
+  escalating apparently refractory PM, the framework forces reconsideration of
+  antisynthetase syndrome, <abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr>, <abbr title="Inclusion Body Myositis">IBM</abbr>, and mimics. Several "refractory PM" cases
+  in the literature were <abbr title="Inclusion Body Myositis">IBM</abbr> all along.</li>
+</ul>
+<p><strong>Key sources:</strong> Allenbach &amp; Benveniste, Inflammatory Myopathies (NEJM 2026);
+2023 ACR/CHEST SARD-<abbr title="Interstitial Lung Disease">ILD</abbr> guideline (Johnson et al., Arthritis Care Res 2024);
+2026 ERS/EULAR CTD-<abbr title="Interstitial Lung Disease">ILD</abbr> guideline (Antoniou et al., Eur Respir J 2026); BSR IIM
+guideline (Oldroyd et al., Rheumatology 2022); ProDERM (Aggarwal et al., NEJM
+2022); RIM rituximab trial (Oddis et al., Arthritis Rheum 2012); RECITAL (Maher
+et al., Lancet Respir Med 2022); brepocitinib phase 3 (NEJM 2026) and DailyMed
+Lisraya label (Aug 2026); 272nd ENMC <abbr title="Inclusion Body Myositis">IBM</abbr> workshop 2024; RESILIENT bimagrumab
+(Hanna et al., Lancet Neurol 2019); MUSCLE ulviprubart (Abcuro 2026); sirolimus
+(Benvéniste et al., Lancet Rheumatol 2020); MTX-vs-placebo in <abbr title="Inclusion Body Myositis">IBM</abbr> (Badrising,
+Ann Neurol 2002); tofacitinib vs CNI in MDA5-<abbr title="Interstitial Lung Disease">ILD</abbr> (Wu et al., Eur Respir J 2025).</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Allenbach Y, Benveniste O. <em>Inflammatory Myopathies.</em> N Engl J Med.
+   2026;394(19):1925–1938. <a href="https://doi.org/10.1056/NEJMra2415426">doi:10.1056/NEJMra2415426</a>
+   — the invited review framing DM/PM/<abbr title="Immune-Mediated Necrotizing Myopathy">IMNM</abbr>/<abbr title="Inclusion Body Myositis">IBM</abbr> classification and management.</li>
+<li>Oldroyd AGS, et al. <em>British Society for Rheumatology guideline on management
+   of paediatric, adolescent and adult patients with idiopathic inflammatory
+   myopathy.</em> Rheumatology (Oxford). 2022 — guideline-supported first-line and
+   sequencing for DM/PM.</li>
+<li>Johnson SR, et al. <em>2023 American College of Rheumatology (ACR)/American
+   College of Chest Physicians (CHEST) Guideline for the Treatment of Interstitial
+   Lung Disease in People with Systemic Autoimmune Rheumatic Diseases.</em>
+   Arthritis Care Res. 2024 — mycophenolate/rituximab/cyclophosphamide/nintedanib
+   options; conditional JAK-inhibitor nod for anti-MDA5.</li>
+<li>Antoniou KM, et al. <em>ERS/EULAR clinical practice guidelines for connective
+   tissue disease-associated interstitial lung disease.</em> Eur Respir J. 2026 —
+   supports immunosuppression and combination treatment including glucocorticoids
+   for IIM-<abbr title="Interstitial Lung Disease">ILD</abbr>.</li>
+<li>Aggarwal R, et al. <em>Trial of Intravenous Immune Globulin in Dermatomyositis
+   (ProDERM).</em> N Engl J Med. 2022 — <abbr title="Intravenous Immunoglobulin">IVIG</abbr> 2 g/kg/cycle q4w; 79% vs 44% ≥minimal
+   improvement at week 16; basis for the Octagam 10% adult-DM indication.</li>
+<li>Oddis CV, et al. <em>Rituximab in the treatment of refractory adult and juvenile
+   dermatomyositis and adult polymyositis: a randomized, placebo-phase trial
+   (RIM).</em> Arthritis Rheum. 2012 — did not meet its randomized primary endpoint;
+   remains a guideline-supported refractory option.</li>
+<li>Maher TM, et al. <em>Rituximab versus intravenous cyclophosphamide in patients
+   with connective tissue disease-associated interstitial lung disease in the UK
+   (RECITAL).</em> Lancet Respir Med. 2022 — both improved <abbr title="Forced Vital Capacity">FVC</abbr>; rituximab an
+   alternative, not proven superior.</li>
+<li><em>A Phase 3 Trial of Brepocitinib in Dermatomyositis.</em> N Engl J Med. May 2026
+   (n=241) — week-52 TIS 46.5 (30 mg) vs 31.2 placebo; serious infections ~10%
+   vs 1%.</li>
+<li><a href="https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&amp;query=brepocitinib">DailyMed — LISRAYA (brepocitinib) label search</a>
+   — FDA approval August 27, 2026 for adult DM at 30 mg daily; boxed warning
+   (serious infection, malignancy, MACE, thrombosis, mortality); ANC/ALC/Hgb
+   cutoffs; no routine combination with JAK/TYK2 inhibitors or biologic DMARDs.</li>
+<li><em>272nd ENMC international workshop: revision of the ENMC 2013 diagnostic
+    criteria for inclusion body myositis and clinical trial readiness, 16–18 June
+    2023.</em> Published 2024 — the 2024 ENMC <abbr title="Inclusion Body Myositis">IBM</abbr> framework (imaging + anti-cN1A
+    incorporated; vacuoles not mandatory; biopsy still required).</li>
+<li>Hanna <abbr title="Myasthenia Gravis">MG</abbr>, et al. <em>Safety and efficacy of intravenous bimagrumab in inclusion
+    body myositis (RESILIENT).</em> Lancet Neurol. 2019 (n=251) — failed primary
+    6-minute walk endpoint.</li>
+<li>Benvéniste O, et al. <em>Sirolimus for treatment of patients with inclusion body
+    myositis: a randomised, double-blind, placebo-controlled, proof-of-concept,
+    phase 2b trial.</em> Lancet Rheumatol. 2020 (n=44) — missed primary
+    knee-extension endpoint; secondary signals only.</li>
+<li>Badrising UA, et al. <em>Comparison of weakness progression in inclusion body
+    myositis during treatment with methotrexate or placebo.</em> Ann Neurol. 2002 —
+    methotrexate failed to slow weakness despite lowering <abbr title="Creatine Kinase">CK</abbr>.</li>
+<li>Abcuro — <em>Topline results from the MUSCLE study of ulviprubart (ABC008) in
+    <abbr title="Inclusion Body Myositis">IBM</abbr>, 2026</em> (n=272) — failed primary (IBMFRS change at week 76) and key
+    secondaries; investigational.</li>
+<li>Wu W, et al. <em>Effectiveness and safety of tofacitinib versus calcineurin
+    inhibitor in interstitial lung disease secondary to anti-MDA5-positive
+    dermatomyositis.</em> Eur Respir J. 2025 (n=515) — tofacitinib associated with
+    better 1-year transplant-free survival than CNIs, clearest in less
+    severe/non-RP disease.</li>
+<li><em>Triple-combination therapy did not improve prognosis in anti-MDA5 positive
+    dermatomyositis: a multicentre longitudinal cohort study.</em> Clin Exp
+    Rheumatol. 2024 — did not reproduce the historical triple-therapy benefit;
+    higher mortality in the triple group.</li>
+<li>O'Connor FG, Deuster <abbr title="Prior Authorization">PA</abbr>, et al. <em>Clinical practice guideline for the management of exertional
+    rhabdomyolysis in warfighters.</em> Consortium for Health and Military Performance (CHAMP),
+    Uniformed Services University; 2020 update — risk stratification and phased return to duty.</li>
+<li>
+<p><a href="../military/tricare/">Official TRICARE sources, retrieved forms and access limits</a>.</p>
+</li>
+<li>
+<p><a href="https://champ.usuhs.edu/sites/default/files/2025-09/WHEC_Clinical_Practice_Guidelines_ER.pdf">USU/CHAMP 2025 military exertional-rhabdomyolysis guideline</a>.</p>
+</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-exertional-rhabdomyolysis-the-trainee-with-dark-urine">Rhabdo</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-red-flags-dont-miss-these" class="toc">Red flags — don&#39;t miss these</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#the-myositis-antibody-panel-what-changes-the-plan" class="toc">The myositis antibody panel — what changes the plan</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#note-myopathy-workup-order-as-a-set" class="toc">Myopathy workup — order as a set</a><a href="#note-avoid" class="toc">Avoid</a><a href="#immune-mediated-necrotizing-myopathy-imnm" class="toc">Immune-mediated necrotizing myopathy (IMNM)</a><a href="#note-step-1-imnm-induction-start-here" class="toc">Step 1 — IMNM induction (start here)</a><a href="#note-step-2a-anti-hmgcr-imnm-moderatesevere-ivig-early" class="toc">Step 2a — anti-HMGCR IMNM (moderate–severe: IVIG early)</a><a href="#note-step-2b-anti-srp-imnm-severe-rituximab-early" class="toc">Step 2b — anti-SRP IMNM (severe: rituximab early)</a><a href="#note-imnm-monitoring-and-prophylaxis" class="toc">IMNM monitoring and prophylaxis</a><a href="#dermatomyositis-polymyositis-the-treatment-ladder" class="toc">Dermatomyositis / polymyositis — the treatment ladder</a><a href="#note-step-1-dmpm-induction-muscle-dominant-disease" class="toc">Step 1 — DM/PM induction (muscle-dominant disease)</a><a href="#note-step-2-when-to-add-ivig-escalate-on-a-clock" class="toc">Step 2 — when to add IVIG (escalate on a clock)</a><a href="#note-step-3-refractory-disease-by-phenotype-not-a-mandatory-sequence" class="toc">Step 3 — refractory disease (by phenotype, not a mandatory sequence)</a><a href="#note-steroid-taper-and-maintenance-practice-based" class="toc">Steroid taper and maintenance (practice-based)</a><a href="#myositis-associated-interstitial-lung-disease" class="toc">Myositis-associated interstitial lung disease</a><a href="#note-myositis-ild-clinically-active-but-not-rapidly-progressive" class="toc">Myositis-ILD, clinically active but not rapidly progressive</a><a href="#note-rapidly-progressive-ild-especially-anti-mda5-inpatient-emergency" class="toc">Rapidly progressive ILD — especially anti-MDA5 (inpatient emergency)</a><a href="#inclusion-body-myositis-ibm" class="toc">Inclusion body myositis (IBM)</a><a href="#note-ibm-diagnosis-the-2024-enmc-framework" class="toc">IBM diagnosis — the 2024 ENMC framework</a><a href="#note-ibm-what-not-to-do" class="toc">IBM — what not to do</a><a href="#note-ibm-exercise-and-rehabilitation-the-actual-treatment" class="toc">IBM — exercise and rehabilitation (the actual treatment)</a><a href="#note-ibm-swallowing-respiratory-and-follow-up" class="toc">IBM — swallowing, respiratory, and follow-up</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#rhabdomyolysis-toxic-critical-illness-and-metabolic-myopathy" class="toc">Rhabdomyolysis, toxic, critical-illness and metabolic myopathy</a><a href="#note-exertional-rhabdomyolysis-the-trainee-with-dark-urine" class="toc">Exertional rhabdomyolysis — the trainee with dark urine</a><a href="#note-recurrent-or-unexplained-rhabdomyolysis-find-the-metabolic-myopathy" class="toc">Recurrent or unexplained rhabdomyolysis — find the metabolic myopathy</a><a href="#note-statin-steroid-critical-illness-and-periodic-paralysis" class="toc">Statin, steroid, critical-illness and periodic paralysis</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,159 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Post–cardiac arrest care and neuroprognostication · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/neurocritical-care/post-cardiac-arrest/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Post–cardiac arrest care and neuroprognostication</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#what-to-do-in-order">First steps</a>
+      
+      <a class="red" href="#note-act-now-on-reversible-problems">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#note-step-1-first-hour-after-rosc">Do now</a>
+  
+    <a href="#note-step-2-temperature-exam-and-eeg">Reassess</a>
+  
+    <a href="#note-step-3-prognostic-synthesis-with-the-icu-team">Prognosis</a>
+  
+</nav>
+
+  <a href="#note-military-medicine" class="toc">Military medicine</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-act-now-on-reversible-problems" class="toc">Act now on reversible problems</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-first-hour-after-rosc" class="toc">Step 1 — First hour after ROSC</a><a href="#note-step-2-temperature-exam-and-eeg" class="toc">Step 2 — Temperature, exam, and EEG</a><a href="#note-step-3-prognostic-synthesis-with-the-icu-team" class="toc">Step 3 — Prognostic synthesis with the ICU team</a><a href="#family-conversation-and-disposition" class="toc">Family conversation and disposition</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-step-1-first-hour-after-rosc" class="toc">Step 1 — First hour after ROSC</a><a href="#note-step-2-temperature-exam-and-eeg" class="toc">Step 2 — Temperature, exam, and EEG</a><a href="#note-step-3-prognostic-synthesis-with-the-icu-team" class="toc">Step 3 — Prognostic synthesis with the ICU team</a>
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="postcardiac-arrest-care-and-neuroprognostication">Post–cardiac arrest care and neuroprognostication<a class="headerlink" href="#postcardiac-arrest-care-and-neuroprognostication" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> After adult ROSC, prevent secondary injury, find the cause and treat seizures early. Put the formal prognosis on the calendar after rewarming and confounder clearance.</p>
+<div class="admonition danger" id="note-act-now-on-reversible-problems">
+<p aria-level="3" class="admonition-title" role="heading">Act now on reversible problems</p>
+<p>Recurrent arrest, shock, hypoxemia, ongoing convulsions, acute focal deficits and unexplained pupillary changes warrant immediate reassessment. Obtain critical care input. If a primary brain event is plausible, pursue the appropriate <a href="../../stroke/">stroke</a>, <a href="../../stroke/intracerebral-hemorrhage/">hemorrhage</a> or <a href="../coma-workup/">coma</a> pathway.</p>
+</div>
+<h2 id="what-to-do-in-order">What to do in order<a class="headerlink" href="#what-to-do-in-order" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-first-hour-after-rosc">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — First hour after ROSC</p>
+<ul>
+<li>Record arrest circumstances, initial rhythm, resuscitation timeline, ROSC time, suspected cause, pre-arrest function and drugs received. Check ECG, glucose, relevant labs and blood gas. Use echo, CT or other tests according to the differential and stability.</li>
+<li>Give <strong>100% oxygen initially until oxygenation can be measured reliably</strong>, then titrate to avoid hypoxemia and hyperoxemia. AHA gives <strong>SpO₂ 90–98%</strong> or <strong>PaO₂ 60–105 mm Hg</strong>. Confirm with blood gas when readings are unreliable. In ventilated patients who remain comatose, generally target <strong>PaCO₂ 35–45 mm Hg</strong>, checked by blood gas when available.</li>
+<li>Maintain <strong>MAP at least 65 mm Hg</strong> and individualize for perfusion and cause of shock. Involve cardiology for persistent ST elevation or concern for ongoing ischemia, cardiogenic shock or recurrent ventricular arrhythmia.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-temperature-exam-and-eeg">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — Temperature, exam, and EEG</p>
+<ul>
+<li>For adults unresponsive to verbal commands after ROSC, start a protocolized temperature strategy. The 2025 AHA range is <strong>32–37.5°C</strong>, with <strong>at least 36 hours</strong> of temperature control reasonable. Choose the target with the ICU and document initiation, rewarming and the fever prevention plan.</li>
+<li>Trend pupils, brainstem responses and best motor response. Write down temperature, sedatives, neuromuscular blockers, renal/hepatic dysfunction and metabolic confounders alongside the exam.</li>
+<li>Obtain EEG promptly when the patient remains unresponsive. Use serial or continuous recording when appropriate and available. Treat clinical and electrographic seizures. Myoclonus needs EEG correlation. AHA advises against suppressing myoclonus without an EEG correlate solely to stop the movement. Routine seizure prophylaxis is not recommended.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-prognostic-synthesis-with-the-icu-team">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — Prognostic synthesis with the ICU team</p>
+<ul>
+<li><strong>Handoff</strong> — time of ROSC, rewarming if applicable, sedative clearance, other confounders and earliest interpretable review. Revisit uncertainty with the family.</li>
+<li><strong>Wait at least 72 hours</strong> after ROSC when hypothermic temperature control was not used, or <strong>at least 72 hours after rewarming</strong> when it was. The 2025 AHA guideline emphasizes synthesis at least 72 hours after normothermia and discontinuation of sedatives. Wait longer if sedative effect or other confounders remain.</li>
+<li>Combine serial examination with EEG, imaging and, where appropriate, somatosensory evoked potentials and biomarkers. Apply each test at its validated time and check technical quality. Use imaging patterns of diffuse injury and laboratory trends in context. Avoid universal biomarker cutoffs across assays.</li>
+<li>Review discordant results or indeterminate prognosis in a multidisciplinary discussion. Continue observation when consistent with the patient's goals. Early myoclonus, poor motor response or coma at 72 hours alone cannot establish an unfavorable outcome.</li>
+</ul>
+</div>
+<h2 id="family-conversation-and-disposition">Family conversation and disposition<a class="headerlink" href="#family-conversation-and-disposition" title="Permanent link">¶</a></h2>
+<p>Start family meetings early. Explain which treatments are underway, why the exam may be unreliable today, and when the team expects to reassess. Ask what recovery would matter to the patient. Example: “We’re treating the causes we can and watching for seizures. The medicines and temperature treatment affect the exam. We’ll put the examination, EEG, and scans together once those effects have cleared.”</p>
+<p>Patients requiring ventilatory, hemodynamic, temperature or seizure management need ICU-level care. For survivors, assess cognition, mood, mobility, fatigue and caregiver needs before discharge. Arrange appropriate cardiac and neurologic follow-up and rehabilitation.</p>
+<div class="admonition military" id="note-military-medicine">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine</p>
+<p>Give the transport team the arrest timeline, exam trend, drug times and temperature phase. During recovery document cognitive, motor and endurance limitations, plus onset and duty context for <abbr title="Existed Prior To Service">EPTS</abbr>/<abbr title="Line of Duty">LOD</abbr>. Use the <a href="../../military/deployability/">profile, retention and <abbr title="Medical Evaluation Board">MEB</abbr>/<abbr title="Integrated Disability Evaluation System">IDES</abbr> guide</a> and <a href="../../military/deployment-medications/">deployment screen</a>.</p>
+</div>
+<h2 id="discover">Discover<a class="headerlink" href="#discover" title="Permanent link">¶</a></h2>
+<p>Temperature targets are a range within an active protocol. Prognostication is a separate decision that depends on timing, confounders and the agreement of several findings. See <a href="../brain-death/">death by neurologic criteria</a> for that distinct determination.</p>
+<p>The 2026 two-year TTM2 follow-up found no significant difference in societal participation or cognitive outcomes between its temperature groups. Individual survivors could improve or decline over time. Plan rehabilitation and reassessment around the patient's actual trajectory.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care">2025 AHA adult post–cardiac arrest care guideline</a>.</li>
+<li><a href="https://doi.org/10.1007/s12028-023-01688-3">Neurocritical Care Society neuroprognostication guideline</a>.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/41697682/">TTM2 two-year outcomes, 2026</a>.</li>
+</ul>
+<p><em>Evidence/policy audit: 22 November 2026. Adult physiologic targets, temperature duration, EEG recommendations and prognosis timing checked against AHA and Neurocritical Care Society guidance.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#note-step-1-first-hour-after-rosc">Do now</a>
+  
+    <a href="#note-step-2-temperature-exam-and-eeg">Reassess</a>
+  
+    <a href="#note-step-3-prognostic-synthesis-with-the-icu-team">Prognosis</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-act-now-on-reversible-problems" class="toc">Act now on reversible problems</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-first-hour-after-rosc" class="toc">Step 1 — First hour after ROSC</a><a href="#note-step-2-temperature-exam-and-eeg" class="toc">Step 2 — Temperature, exam, and EEG</a><a href="#note-step-3-prognostic-synthesis-with-the-icu-team" class="toc">Step 3 — Prognostic synthesis with the ICU team</a><a href="#family-conversation-and-disposition" class="toc">Family conversation and disposition</a><a href="#note-military-medicine" class="toc">Military medicine</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

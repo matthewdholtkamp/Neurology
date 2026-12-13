@@ -1,0 +1,274 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Sleep after TBI · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/tbi/sleep/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>TBI comorbidity — Sleep</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      <a href="#main">Overview</a>
+      <a class="red" href="#note-sleep-gates-recovery-the-relationship-is-bidirectional">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#note-screen-and-measure-validated-instruments">Screen</a>
+  
+    <a href="#insomnia">Insomnia</a>
+  
+    <a href="#note-wake-promoting-agents-for-objective-sleepiness-not-fatigue-dosed">Sleepiness</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-sleep-gates-recovery-the-relationship-is-bidirectional" class="toc">Sleep gates recovery — the relationship is bidirectional</a><a href="#name-the-disorder-its-not-all-insomnia" class="toc">Name the disorder — it&#39;s not all insomnia</a><a href="#insomnia" class="toc">Insomnia</a><a href="#note-step-1-cbt-i-is-first-line-strong-for" class="toc">Step 1 — CBT-I is first-line (Strong for)</a><a href="#note-step-2-pharmacotherapy-if-cbt-i-is-insufficient-dosed" class="toc">Step 2 — pharmacotherapy if CBT-I is insufficient (dosed)</a><a href="#excessive-daytime-sleepiness-hypersomnia" class="toc">Excessive daytime sleepiness / hypersomnia</a><a href="#note-wake-promoting-agents-for-objective-sleepiness-not-fatigue-dosed" class="toc">Wake-promoting agents — for objective sleepiness, not fatigue (dosed)</a><a href="#obstructive-sleep-apnea" class="toc">Obstructive sleep apnea</a><a href="#note-osa-screen-test-in-tiers-treat-strong-for-pap" class="toc">OSA — screen, test in tiers, treat (Strong for PAP)</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-step-1-cbt-i-is-first-line-strong-for" class="toc">Step 1 — CBT-I is first-line (Strong for)</a><a href="#note-step-2-pharmacotherapy-if-cbt-i-is-insufficient-dosed" class="toc">Step 2 — pharmacotherapy if CBT-I is insufficient (dosed)</a><a href="#note-wake-promoting-agents-for-objective-sleepiness-not-fatigue-dosed" class="toc">Wake-promoting agents — for objective sleepiness, not fatigue (dosed)</a><a href="#note-osa-screen-test-in-tiers-treat-strong-for-pap" class="toc">OSA — screen, test in tiers, treat (Strong for PAP)</a>
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="tbi-comorbidity-sleep"><abbr title="Traumatic Brain Injury">TBI</abbr> comorbidity — Sleep<a class="headerlink" href="#tbi-comorbidity-sleep" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><em>Part of the <a href="../"><abbr title="Traumatic Brain Injury">TBI</abbr> work-up &amp; comorbidities</a> hub.</em></p>
+<p><strong>One-liner:</strong> sleep disruption <strong>sustains every other <abbr title="Traumatic Brain Injury">TBI</abbr> symptom</strong> (headache, mood, cognition,
+fatigue) — <strong>fix it first.</strong> Sleep–wake disturbance affects <strong>30–70% of <abbr title="Mild Traumatic Brain Injury">mTBI</abbr></strong> and <strong>~46% of chronic
+<abbr title="Traumatic Brain Injury">TBI</abbr></strong> patients (insomnia the commonest), and a VA cohort of <strong>~200,000 veterans</strong> confirmed <abbr title="Traumatic Brain Injury">TBI</abbr>
+<strong>independently</strong> raises the risk of insomnia, hypersomnia, and sleep apnea <strong>years</strong> after injury.</p>
+<div class="admonition danger" id="note-sleep-gates-recovery-the-relationship-is-bidirectional">
+<p aria-level="3" class="admonition-title" role="heading">Sleep gates recovery — the relationship is bidirectional</p>
+<p>Poor sleep <strong>worsens</strong> post-traumatic headache (OR ~2.9 in the first 6 weeks), cognition, and
+mood/anxiety; conversely, <strong>treating sleep improves outcomes across every other domain.</strong> The 2025
+AAPM&amp;R guideline explicitly <strong>prioritizes sleep as a treatment target</strong> because it gates recovery.
+Improving sleep often unmasks how much of the "post-concussive" picture was sleep-driven.</p>
+</div>
+<div class="admonition note" id="note-screen-and-measure-validated-instruments">
+<p aria-level="3" class="admonition-title" role="heading">Screen and measure — validated instruments</p>
+<ul>
+<li><strong>ISI</strong> (Insomnia Severity Index) — 7 items, validated in <abbr title="Traumatic Brain Injury">TBI</abbr>; <strong>≥10 = clinical insomnia.</strong></li>
+<li><strong>PSQI</strong> (Pittsburgh Sleep Quality Index) — global sleep quality; <strong>&gt;5 = poor sleep.</strong></li>
+<li><strong>ESS</strong> (Epworth Sleepiness Scale) — daytime sleepiness; <strong>≥10 = excessive.</strong></li>
+<li><strong>STOP-Bang</strong> — <abbr title="Obstructive Sleep Apnea">OSA</abbr> risk (below).</li>
+<li><strong>Actigraphy</strong> — objective sleep–wake/circadian patterns when PSG isn't indicated.</li>
+<li><strong>PSG ± MSLT</strong> — for suspected <strong><abbr title="Obstructive Sleep Apnea">OSA</abbr>, narcolepsy, or hypersomnia</strong> (MSLT confirms objective
+  sleepiness and separates it from fatigue).</li>
+</ul>
+</div>
+<p>For restless legs, narcolepsy testing and dream enactment, see <a href="../../presentation/sleep/">adult sleep disorders</a>.</p>
+<h2 id="name-the-disorder-its-not-all-insomnia">Name the disorder — it's not all insomnia<a class="headerlink" href="#name-the-disorder-its-not-all-insomnia" title="Permanent link">¶</a></h2>
+<div class="admonition note" id="note-the-post-tbi-sleep-differential-with-rough-prevalence">
+<p aria-level="3" class="admonition-title" role="heading">The post-<abbr title="Traumatic Brain Injury">TBI</abbr> sleep differential (with rough prevalence)</p>
+<ul>
+<li><strong>Insomnia</strong> — most common; onset and/or maintenance difficulty.</li>
+<li><strong>Obstructive sleep apnea</strong> — <strong>20–77%</strong> across studies; drives "refractory" fatigue/cognitive
+  complaints (work-up below).</li>
+<li><strong>Post-traumatic hypersomnia</strong> (<strong>~11–22%</strong>) — sleep need <strong>≥2 h/day above pre-injury</strong>, from
+  hypothalamic injury / reduced <strong>hypocretin (orexin)</strong> signaling.</li>
+<li><strong>Narcolepsy / narcolepsy-like</strong> (<strong>~6%</strong>) — loss of hypocretin neurons → excessive daytime
+  sleepiness, occasionally cataplexy. <strong>Exclude before starting a DORA</strong> (contraindicated).</li>
+<li><strong>Periodic limb movement disorder</strong> (<strong>~7%</strong>).</li>
+<li><strong>Parasomnias</strong> — nightmares, <strong>REM sleep behavior disorder</strong> — especially with comorbid
+  <strong><a href="../mood-ptsd/"><abbr title="Post-Traumatic Stress Disorder">PTSD</abbr></a>.</strong></li>
+<li><strong>Fatigue ≠ sleepiness.</strong> Fatigue is daytime tiredness <strong>without</strong> objective sleepiness on MSLT
+  and needs different management (activity pacing, mood/pain treatment) — <strong>do not</strong> reach for a
+  wake-promoting agent for pure fatigue.</li>
+</ul>
+</div>
+<h2 id="insomnia">Insomnia<a class="headerlink" href="#insomnia" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-cbt-i-is-first-line-strong-for">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — <abbr title="Cognitive Behavioral Therapy for Insomnia">CBT-I</abbr> is first-line (Strong for)</p>
+<p><strong><abbr title="Cognitive Behavioral Therapy for Insomnia">CBT-I</abbr> before drugs.</strong> VA/DoD <strong>2025</strong> Insomnia/<abbr title="Obstructive Sleep Apnea">OSA</abbr> CPG gives it a <strong>Strong for</strong> recommendation;
+a 2026 network meta-analysis (22 RCTs, n=1,299 <abbr title="Traumatic Brain Injury">TBI</abbr> patients) found <strong>CBT the most consistently
+effective</strong> intervention across ISI/PSQI/ESS — supporting <abbr title="Cognitive Behavioral Therapy for Insomnia">CBT-I</abbr>; indirect comparisons do not prove superiority to every drug in every patient. <strong>70–80%</strong> get
+enduring benefit and <strong>~50%</strong> reach remission.</p>
+<ul>
+<li><strong>No in-person <abbr title="Cognitive Behavioral Therapy for Insomnia">CBT-I</abbr>?</strong> Use <strong>internet-delivered <abbr title="Cognitive Behavioral Therapy for Insomnia">CBT-I</abbr> (eCBT-I / SHUTi)</strong> — a 2024 JAMA Netw Open
+  RCT in <strong>military <abbr title="Traumatic Brain Injury">TBI</abbr></strong> patients showed feasibility and efficacy, and it fixes the access barrier
+  (military <abbr title="Cognitive Behavioral Therapy for Insomnia">CBT-I</abbr> referrals rose 372% over 2005–2014).</li>
+<li>Pair with <strong>sleep-hygiene / circadian</strong> measures: fixed wake time, morning light, evening
+  screen/caffeine limits — relevant to <strong>shift work and deployment.</strong></li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-pharmacotherapy-if-cbt-i-is-insufficient-dosed">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — pharmacotherapy if <abbr title="Cognitive Behavioral Therapy for Insomnia">CBT-I</abbr> is insufficient (dosed)</p>
+<p>Adjunct to <abbr title="Cognitive Behavioral Therapy for Insomnia">CBT-I</abbr>, not a substitute. Match the drug to onset vs maintenance; <strong>reassess and taper.</strong></p>
+<ul>
+<li><strong>Melatonin (prolonged-release) 2–5 mg, ~2 h before bedtime</strong> — best <strong><abbr title="Traumatic Brain Injury">TBI</abbr>-specific</strong> evidence:
+  an RCT (n=33) improved PSQI (<strong>−1.79 vs placebo</strong>, p≤0.0001), sleep efficiency, anxiety, and
+  fatigue; a 2023 scoping review found benefit in 8/9 studies, well tolerated. <strong>Sleep-onset</strong>
+  benefit mainly — less for maintenance.</li>
+<li><strong>Dual orexin receptor antagonists (DORAs)</strong> — <strong>suvorexant 10–20 mg</strong>, <strong>lemborexant 5–10 mg</strong>,
+  or <strong>daridorexant 25–50 mg</strong> qhs. Work for <strong>both onset and maintenance</strong>, <strong>less cognitive
+  impairment</strong> than benzodiazepines, low abuse potential; a 2025 network meta-analysis shows all
+  three beat placebo. Mechanistically apt (<abbr title="Traumatic Brain Injury">TBI</abbr> disrupts the orexin system) — but <strong>contraindicated
+  in narcolepsy</strong> (exclude first). <em>Current drug-specific TRICARE criteria were not obtained; check the exact form.</em></li>
+<li><strong>Low-dose doxepin 3–6 mg qhs</strong> — FDA-approved for <strong>sleep-maintenance</strong> insomnia; the only
+  sedating antidepressant with <strong>consistent</strong> insomnia efficacy (2024 NEJM review).</li>
+<li><strong>Trazodone is suggested against for chronic insomnia in the 2025 VA/DoD guideline.</strong> It is
+  used off-label in practice, but low hypnotic doses are not adequate antidepressant treatment. <strong>No
+  <abbr title="Traumatic Brain Injury">TBI</abbr>-specific RCT</strong> and "inconsistent efficacy evidence" for general insomnia; a head-to-head vs
+  melatonin vs combination trial is underway (2026).</li>
+<li><strong>Avoid:</strong> chronic <strong>benzodiazepines / Z-drugs</strong> (cognition, dependence, fall/duty risk) and
+  <strong>antihistamines</strong> (diphenhydramine, hydroxyzine — anticholinergic/cognitive load, weak evidence).</li>
+</ul>
+</div>
+<h2 id="excessive-daytime-sleepiness-hypersomnia">Excessive daytime sleepiness / hypersomnia<a class="headerlink" href="#excessive-daytime-sleepiness-hypersomnia" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-wake-promoting-agents-for-objective-sleepiness-not-fatigue-dosed">
+<p aria-level="3" class="admonition-title" role="heading">Wake-promoting agents — for objective sleepiness, not fatigue (dosed)</p>
+<p>Check driving and work safety, sedatives, treatment adherence and residual sleepiness. Use the <a href="../../presentation/sleep/">sleep testing guide</a> before escalating.</p>
+<p>First <strong>exclude and treat <abbr title="Obstructive Sleep Apnea">OSA</abbr></strong> and confirm objective sleepiness (ESS/MSLT). Then, for
+post-traumatic hypersomnia (AASM 2021 <strong>Conditional</strong> recommendation):</p>
+<ul>
+<li><strong>Modafinil 100–200 mg</strong> each morning, <strong>or armodafinil 150–250 mg</strong> each morning. A 2025
+  meta-analysis (3 RCTs, n=158) showed reduced ESS (<strong>MD −1.65</strong>, p=0.04); <strong>armodafinil 250 mg</strong>
+  gave the clearest objective sleep-latency benefit (+7.2 vs +2.4 min). Watch for <strong>treatment-
+  emergent insomnia</strong> (RR ~3.7).</li>
+<li><strong>Schedule IV controlled substances</strong> — relevant for military prescribing and deployability.</li>
+</ul>
+</div>
+<h2 id="obstructive-sleep-apnea">Obstructive sleep apnea<a class="headerlink" href="#obstructive-sleep-apnea" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-osa-screen-test-in-tiers-treat-strong-for-pap">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Obstructive Sleep Apnea">OSA</abbr> — screen, test in tiers, treat (Strong for PAP)</p>
+<ul>
+<li><strong>Screen with STOP-Bang</strong> (Snoring, Tiredness, Observed apnea, Pressure, BMI, Age, Neck, Gender):
+  <strong>≥3 intermediate, ≥5 high</strong> risk. Have a low threshold — <abbr title="Obstructive Sleep Apnea">OSA</abbr> prevalence in <abbr title="Traumatic Brain Injury">TBI</abbr> is <strong>20–77%.</strong></li>
+<li><strong>Phased, cost-effective work-up:</strong> STOP-Bang → <strong>home sleep apnea (portable) testing</strong> →
+  <strong>lab PSG</strong> if portable testing is negative/discordant but suspicion remains.</li>
+<li><strong>PAP therapy is first-line</strong> (VA/DoD <strong>2025</strong> Insomnia/<abbr title="Obstructive Sleep Apnea">OSA</abbr> CPG). <strong>Set expectations:</strong> CPAP
+  reliably improves <strong>AHI</strong> but <strong>may not fully resolve daytime sleepiness</strong> in <abbr title="Traumatic Brain Injury">TBI</abbr> — reassess for
+  a coexisting central hypersomnia if sleepiness persists on adherent PAP.</li>
+</ul>
+</div>
+<div class="admonition note" id="note-light-therapy-non-drug-no-interactions-deployable">
+<p aria-level="3" class="admonition-title" role="heading">Light therapy — non-drug, no interactions, deployable</p>
+<p>Useful for circadian misalignment, sleepiness, and comorbid low mood — attractive in the military
+setting. <strong>Morning blue-wavelength light (~469 nm, 30 min)</strong> phase-advanced sleep, cut daytime
+sleepiness, and improved executive function in an <abbr title="Mild Traumatic Brain Injury">mTBI</abbr> RCT (n=32); a 2022 meta-analysis (6 RCTs,
+n=278) found reduced sleep disturbance (SMD −0.63) and depression (SMD −1.00). <strong>Morning bright
+light ~10,000 lux, 60 min</strong> improved insomnia, mood, and pain in a veteran cohort.</p>
+</div>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p>Most drugs here treat a specific comorbid symptom, often off label after <abbr title="Traumatic Brain Injury">TBI</abbr>. Document that diagnosis, the trial and functional response. Do not promise coverage for stimulants, sleep drugs, devices, SGB or rehabilitation from the <abbr title="Traumatic Brain Injury">TBI</abbr> label alone; obtain the current drug/service-specific rule.</p>
+<p><a href="../../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<p><em>Military note:</em> untreated <strong><abbr title="Obstructive Sleep Apnea">OSA</abbr></strong>, chronic <strong>hypnotics</strong>, and <strong>Schedule IV wake-promoting agents</strong> are
+duty/deployability considerations — document the work-up, diagnosis, and PAP adherence. See the
+<a href="../"><abbr title="Traumatic Brain Injury">TBI</abbr> hub</a> for the retention/aeromedical framing.</p>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><a href="https://healthquality.va.gov/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf#page=128">VA/DoD insomnia guidance</a> supports <abbr title="Cognitive Behavioral Therapy for Insomnia">CBT-I</abbr> for chronic insomnia. Document how the patient will get it. A sleep-hygiene handout has yet to complete a course of <abbr title="Cognitive Behavioral Therapy for Insomnia">CBT-I</abbr> on anyone’s behalf.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Ouellet MC, Beaulieu-Bonneau S, Morin CM. <em>Sleep-wake disturbances after <abbr title="Traumatic Brain Injury">TBI</abbr></em> (Lancet Neurol 2015) —
+   bidirectional relationship, <abbr title="Obstructive Sleep Apnea">OSA</abbr>/CPAP caveats.</li>
+<li>Leng Y, Byers AL, Barnes DE, et al. <em><abbr title="Traumatic Brain Injury">TBI</abbr> and incidence of sleep disorders in ~200,000 US veterans</em>
+   (Neurology 2021) — independent risk.</li>
+<li>Castriotta RJ, Murthy JN. <em>Sleep disorders in patients with <abbr title="Traumatic Brain Injury">TBI</abbr></em> (CNS Drugs 2011); Viola-Saltzman M,
+   Musleh C. <em><abbr title="Traumatic Brain Injury">TBI</abbr>-induced sleep disorders</em> (Neuropsychiatr Dis Treat 2016) — full spectrum/prevalence.</li>
+<li>Baumann CR, et al. <em>Sleep-wake disturbances 6 months after <abbr title="Traumatic Brain Injury">TBI</abbr></em> (Brain 2007); <em>Loss of hypocretin
+   neurons with <abbr title="Traumatic Brain Injury">TBI</abbr></em> (Ann Neurol 2009) — hypersomnia/narcolepsy mechanism.</li>
+<li>Wang Y, Yan J, Su L, Wang B. <em>Treatment of sleep disorders following <abbr title="Traumatic Brain Injury">TBI</abbr> — SR and network
+   meta-analysis</em> (J Head Trauma Rehabil 2026) — CBT most effective.</li>
+<li>Malarkey ME, Fu AJ, Mannan N, et al. <em>Internet-guided <abbr title="Cognitive Behavioral Therapy for Insomnia">CBT-I</abbr> in patients with <abbr title="Traumatic Brain Injury">TBI</abbr> — RCT</em> (JAMA Netw
+   Open 2024) — eCBT-I in military <abbr title="Traumatic Brain Injury">TBI</abbr>.</li>
+<li>Martin JL, Mysliwiec V, Chowdhuri S, Ulmer CS. <em>VA/DoD CPGs for sleep disorders</em> (J Clin Sleep Med
+   2020) — <abbr title="Cognitive Behavioral Therapy for Insomnia">CBT-I</abbr> and PAP Strong-for.</li>
+<li>Grima NA, et al. <em>Efficacy of melatonin for sleep disturbance following <abbr title="Traumatic Brain Injury">TBI</abbr> — RCT</em> (BMC Med 2018);
+   Cassimatis M, et al. <em>Melatonin scoping review</em> (Arch Phys Med Rehabil 2023).</li>
+<li>Morin CM, Buysse DJ. <em>Management of insomnia</em> (N Engl J Med 2024) — doxepin/trazodone/antihistamine
+   evidence; Kishi T, et al. <em>DORAs network meta-analysis</em> (Transl Psychiatry 2025).</li>
+<li>Maski K, Trotti LM, Kotagal S, et al. <em>Treatment of central disorders of hypersomnolence — AASM CPG</em>
+    (J Clin Sleep Med 2021); João RB, et al. <em>Modafinil/armodafinil for EDS after <abbr title="Traumatic Brain Injury">TBI</abbr> — SR/MA</em> (Brain
+    Inj 2025); Menn SJ, et al. <em>Armodafinil RCT</em> (J Clin Sleep Med 2014).</li>
+<li>Johnson K, et al. <em><abbr title="Obstructive Sleep Apnea">OSA</abbr> in <abbr title="Traumatic Brain Injury">TBI</abbr> — scoping review</em> (Laryngoscope 2025); Tsalatsanis A, et al. <em>Cost-
+    effectiveness of sleep-apnea diagnosis/treatment in moderate–severe <abbr title="Traumatic Brain Injury">TBI</abbr></em> (J Head Trauma Rehabil 2025).</li>
+<li>Srisurapanont K, et al. <em>Blue-wavelength light therapy for post-<abbr title="Traumatic Brain Injury">TBI</abbr> symptoms — SR/MA</em> (PLoS One
+    2022); Killgore WDS, et al. <em>Blue-light RCT in <abbr title="Mild Traumatic Brain Injury">mTBI</abbr></em> (Neurobiol Dis 2020); Elliott JE, et al.
+    <em>Morning bright light in veterans with <abbr title="Traumatic Brain Injury">TBI</abbr></em> (PLoS One 2022).</li>
+<li>
+<p>Silverberg ND, Lee K, Mikolić A, et al. <em>Action Collaborative on <abbr title="Traumatic Brain Injury">TBI</abbr> Care — adapted CPG</em> (Ann Fam
+    Med 2025) — prioritize sleep as a treatment target.</p>
+</li>
+<li>
+<p><a href="https://www.healthquality.va.gov/guidelines/CD/insomnia/">VA/DoD 2025 Insomnia/<abbr title="Obstructive Sleep Apnea">OSA</abbr> CPG</a>.</p>
+</li>
+</ol>
+<p><strong>Military follow-through:</strong> <a href="../../military/deployability/">retention/profile framework</a>, <a href="../../military/deployment-medications/">disease and medication deployment screen</a>, and <a href="../../military/tricare/">TRICARE access</a>. Apply the diagnosis-specific assessment rather than clearing duty from symptom improvement alone.</p>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#note-screen-and-measure-validated-instruments">Screen</a>
+  
+    <a href="#insomnia">Insomnia</a>
+  
+    <a href="#note-wake-promoting-agents-for-objective-sleepiness-not-fatigue-dosed">Sleepiness</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-sleep-gates-recovery-the-relationship-is-bidirectional" class="toc">Sleep gates recovery — the relationship is bidirectional</a><a href="#name-the-disorder-its-not-all-insomnia" class="toc">Name the disorder — it&#39;s not all insomnia</a><a href="#insomnia" class="toc">Insomnia</a><a href="#note-step-1-cbt-i-is-first-line-strong-for" class="toc">Step 1 — CBT-I is first-line (Strong for)</a><a href="#note-step-2-pharmacotherapy-if-cbt-i-is-insufficient-dosed" class="toc">Step 2 — pharmacotherapy if CBT-I is insufficient (dosed)</a><a href="#excessive-daytime-sleepiness-hypersomnia" class="toc">Excessive daytime sleepiness / hypersomnia</a><a href="#note-wake-promoting-agents-for-objective-sleepiness-not-fatigue-dosed" class="toc">Wake-promoting agents — for objective sleepiness, not fatigue (dosed)</a><a href="#obstructive-sleep-apnea" class="toc">Obstructive sleep apnea</a><a href="#note-osa-screen-test-in-tiers-treat-strong-for-pap" class="toc">OSA — screen, test in tiers, treat (Strong for PAP)</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

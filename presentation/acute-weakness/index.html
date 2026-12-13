@@ -1,0 +1,185 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Acute weakness and Guillain–Barré syndrome · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/presentation/acute-weakness/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Acute weakness</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#what-to-do-in-order">First steps</a>
+      
+      <a class="red" href="#note-get-help-now">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#what-to-do-in-order">Do now</a>
+  
+    <a href="#note-step-1-stabilize-and-localize">FVC checks</a>
+  
+    <a href="#disposition-and-handoff">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-ivig-and-apheresis" class="toc">TRICARE — IVIG and apheresis</a><a href="#note-military-medicine" class="toc">Military medicine</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-get-help-now" class="toc">Get help now</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-stabilize-and-localize" class="toc">Step 1 — Stabilize and localize</a><a href="#note-step-2-confirm-the-pattern-while-watching-the-airway" class="toc">Step 2 — Confirm the pattern while watching the airway</a><a href="#note-step-3-treat-gbs-and-prevent-complications" class="toc">Step 3 — Treat GBS and prevent complications</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-step-1-stabilize-and-localize" class="toc">Step 1 — Stabilize and localize</a><a href="#note-step-2-confirm-the-pattern-while-watching-the-airway" class="toc">Step 2 — Confirm the pattern while watching the airway</a><a href="#note-step-3-treat-gbs-and-prevent-complications" class="toc">Step 3 — Treat GBS and prevent complications</a>
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="acute-weakness-and-guillainbarre-syndrome">Acute weakness and Guillain–Barré syndrome<a class="headerlink" href="#acute-weakness-and-guillainbarre-syndrome" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> Check breathing and swallowing while you localize. A patient can still be talking while their respiratory reserve is shrinking.</p>
+<div class="admonition danger" id="note-get-help-now">
+<p aria-level="3" class="admonition-title" role="heading">Get help now</p>
+<p>Weak cough, difficulty handling secretions, bulbar weakness, respiratory distress, rapid progression, or marked blood pressure or heart-rate swings need early ICU and airway involvement. A reassuring oxygen saturation alone cannot exclude neuromuscular hypoventilation. Sudden asymmetric weakness goes to the <a href="../../stroke/">stroke pathway</a>. A sensory level, new retention or saddle symptoms warrants urgent <a href="../../acute-myelopathy/">spinal evaluation</a>.</p>
+</div>
+<h2 id="what-to-do-in-order">What to do in order<a class="headerlink" href="#what-to-do-in-order" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-stabilize-and-localize">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — Stabilize and localize</p>
+<ol>
+<li>Assess airway protection, voice, cough and breathing effort. Check vitals and bedside glucose. Monitor ECG and blood pressure if <abbr title="Guillain-Barré Syndrome">GBS</abbr> is suspected. Keep oral intake on hold if swallowing is unsafe.</li>
+<li>Measure <strong>forced vital capacity (<abbr title="Forced Vital Capacity">FVC</abbr>)</strong> and respiratory pressures serially. In <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/ene.16073">evolving <abbr title="Guillain-Barré Syndrome">GBS</abbr></a>, check <abbr title="Forced Vital Capacity">FVC</abbr> <strong>3–6 times daily</strong> by severity, about <strong>every 4 h</strong> if deteriorating with falling <abbr title="Forced Vital Capacity">FVC</abbr>. Record trend, position, effort and seal. <strong>Escalate immediately</strong> for weak cough, bulbar or respiratory decline or autonomic instability. Without testing, follow speech, effort and secretions while arranging transfer.</li>
+<li>Measure limb and neck strength and reflexes. Map sensory loss and check for ocular symptoms, a sensory level or sphincter dysfunction. Review the time course, recent infection, medication changes and exposures. Use targeted electrolytes, including potassium, magnesium and phosphate, and <abbr title="Creatine Kinase">CK</abbr> when the pattern suggests metabolic weakness or myopathy.</li>
+</ol>
+</div>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Pattern</th>
+<th scope="col">Working route</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Pattern">Progressive, relatively symmetric limb weakness with reduced reflexes, paresthesias or neuropathic pain</td>
+<td data-col="Working route"><abbr title="Guillain-Barré Syndrome">GBS</abbr>. Check facial, bulbar and autonomic findings. The classic pattern progresses over days and usually reaches nadir within four weeks. Variants can break the pattern.</td>
+</tr>
+<tr>
+<td data-col="Pattern">Fluctuating ptosis, diplopia or bulbar fatigue with preserved sensation</td>
+<td data-col="Working route"><a href="../../nmj/">Myasthenia</a>. Look for impending crisis.</td>
+</tr>
+<tr>
+<td data-col="Pattern">Bilateral weakness with a level, back pain, or new bowel/bladder dysfunction</td>
+<td data-col="Working route"><a href="../../acute-myelopathy/">Cord/conus/cauda equina</a>. Early cord syndromes can have depressed reflexes.</td>
+</tr>
+<tr>
+<td data-col="Pattern">Prominent proximal weakness or myalgia, or weakness after a metabolic trigger</td>
+<td data-col="Working route"><a href="../../myopathy/">Myopathy or electrolyte disorder</a>. Treat a dangerous reversible cause in parallel.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition orderset" id="note-step-2-confirm-the-pattern-while-watching-the-airway">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — Confirm the pattern while watching the airway</p>
+<ul>
+<li>In suspected <abbr title="Guillain-Barré Syndrome">GBS</abbr>, obtain CSF and EMG/NCS with neurology when feasible. Elevated CSF protein with few cells supports the diagnosis. Early CSF protein and early electrodiagnostics can be normal. Significant CSF pleocytosis or strongly atypical features should prompt a search for alternatives.</li>
+<li>Consider anti-GQ1b testing when ophthalmoplegia, ataxia and areflexia suggest Miller Fisher syndrome. Urgently image when the presentation could localize to the brainstem or spinal cord.</li>
+<li>Discuss elective ventilation with ICU when <abbr title="Forced Vital Capacity">FVC</abbr> approaches <strong>20 mL/kg</strong>, falls quickly, or airway protection deteriorates. Use the trajectory and bedside exam together. ICU escalation can be appropriate with higher <abbr title="Forced Vital Capacity">FVC</abbr> if there is bulbar weakness, dysautonomia or rapid progression.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-treat-gbs-and-prevent-complications">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — Treat <abbr title="Guillain-Barré Syndrome">GBS</abbr> and prevent complications</p>
+<ul>
+<li><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> 0.4 g/kg IV daily for five days</strong> for patients unable to walk unaided, preferably within two weeks of weakness onset. The guideline also supports considering <abbr title="Intravenous Immunoglobulin">IVIG</abbr> at two to four weeks. Coordinate early treatment with neurology for ambulatory patients with rapid progression, bulbar or respiratory involvement, or other high-risk features.</li>
+<li><strong>Plasma exchange</strong> is an alternative, typically <strong>four to five exchanges over one to two weeks</strong> for patients unable to walk unaided presenting within four weeks. Choose with neurology and apheresis based on access, contraindications and clinical stability. See <a href="../../immunotherapy-order-sets/">infusion and exchange protocols</a>.</li>
+<li>Use aspiration and thrombosis precautions as indicated, monitor autonomic instability, and start rehabilitation in hospital. Corticosteroids are ineffective for classic <abbr title="Guillain-Barré Syndrome">GBS</abbr>. Avoid routine sequential <abbr title="Intravenous Immunoglobulin">IVIG</abbr> and exchange or a second <abbr title="Intravenous Immunoglobulin">IVIG</abbr> course for predicted poor outcome. Reassess new deterioration after stabilization with neurology. Worsening beyond eight weeks from onset or three or more treatment-related fluctuations should raise acute-onset CIDP.</li>
+</ul>
+</div>
+<h2 id="disposition-and-handoff">Disposition and handoff<a class="headerlink" href="#disposition-and-handoff" title="Permanent link">¶</a></h2>
+<p>Admit suspected <abbr title="Guillain-Barré Syndrome">GBS</abbr> for serial neurologic and respiratory assessment. Escalate to ICU for respiratory, bulbar or autonomic risk. If the facility cannot provide monitoring or respiratory support, call early for transfer. Send onset and progression, last safe ambulation, cough and swallowing status, respiratory trends, and hemodynamic events.</p>
+<div class="admonition tip" id="note-tricare-ivig-and-apheresis">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — <abbr title="Intravenous Immunoglobulin">IVIG</abbr> and apheresis</p>
+<p>Acute treatment and transfer take priority. For subsequent infusions, confirm the exact product, treatment site and medical or pharmacy benefit. Use the <a href="../../military/tricare/">TRICARE authorization guide</a> and <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Formulary Search</a> for covered pharmacy products.</p>
+</div>
+<div class="admonition military" id="note-military-medicine">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine</p>
+<p>Record premorbid function, onset, exposure or duty context for <abbr title="Existed Prior To Service">EPTS</abbr>/<abbr title="Line of Duty">LOD</abbr>, and residual endurance, gait and respiratory limits. In a deployed facility with limited monitoring, coordinate early consultation and evacuation. For recovery, use the <a href="../../military/deployability/">profile, retention and <abbr title="Medical Evaluation Board">MEB</abbr>/<abbr title="Integrated Disability Evaluation System">IDES</abbr> guide</a> and <a href="../../military/deployment-medications/">deployment screen</a> for the actual theater and duty.</p>
+</div>
+<h2 id="discover">Discover<a class="headerlink" href="#discover" title="Permanent link">¶</a></h2>
+<p>EAN/PNS guidance pairs early recognition and serial respiratory monitoring with immunotherapy according to severity and timing. Laboratory confirmation can lag the bedside picture. Treatment-related fluctuation requires fresh assessment and has different implications from slow recovery.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://doi.org/10.1111/ene.16073">EAN/PNS Guillain–Barré syndrome guideline</a>.</li>
+<li><a href="https://jts.health.mil/assets/docs/cpgs/Telemedicine_Deployed_Setting_19_Sep_2023_ID94_v1.2.pdf">JTS teleconsultation in the deployed setting, version 1.2</a>.</li>
+</ul>
+<p><em>Evidence/policy audit: 22 November 2026. Diagnostic approach, respiratory escalation and treatment windows checked against the linked EAN/PNS guideline.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#what-to-do-in-order">Do now</a>
+  
+    <a href="#note-step-1-stabilize-and-localize">FVC checks</a>
+  
+    <a href="#disposition-and-handoff">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-get-help-now" class="toc">Get help now</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-stabilize-and-localize" class="toc">Step 1 — Stabilize and localize</a><a href="#note-step-2-confirm-the-pattern-while-watching-the-airway" class="toc">Step 2 — Confirm the pattern while watching the airway</a><a href="#note-step-3-treat-gbs-and-prevent-complications" class="toc">Step 3 — Treat GBS and prevent complications</a><a href="#disposition-and-handoff" class="toc">Disposition and handoff</a><a href="#note-tricare-ivig-and-apheresis" class="toc">TRICARE — IVIG and apheresis</a><a href="#note-military-medicine" class="toc">Military medicine</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

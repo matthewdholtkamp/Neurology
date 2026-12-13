@@ -1,0 +1,542 @@
+
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>CIDP &amp; IVIG order set (efgartigimod) · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/cidp/">
+  <link rel="icon" href="../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../stylesheets/scutbook.css">
+  <script defer src="../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../" >On call</a>
+      <a href="../#all-topics">All topics</a>
+      <a href="../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>CIDP &amp; IVIG Order Set</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#rapid-approach">First steps</a>
+      
+      <a class="red" href="#note-red-flags-reconsider-cidp-or-act-now">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#tapering-test-for-remission-dont-just-continue">Reassess</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-red-flags-reconsider-cidp-or-act-now" class="toc">Red flags — reconsider CIDP, or act now</a><a href="#diagnosis-classification-2021-eanpns" class="toc">Diagnosis / classification (2021 EAN/PNS)</a><a href="#typical-cidp-all-of-the-following-must-be-present" class="toc">Typical CIDP — all of the following must be present</a><a href="#variants" class="toc">Variants</a><a href="#electrodiagnostic-criteria-motor-conduction-strongly-supportive-of-demyelination" class="toc">Electrodiagnostic criteria — motor conduction (strongly supportive of demyelination)</a><a href="#certainty-how-the-pieces-combine" class="toc">Certainty — how the pieces combine</a><a href="#supportive-criteria-upgrade-possible-cidp-two-needed-or-one-objective-treatment-response-in-some-pathways" class="toc">Supportive criteria — upgrade &#34;possible&#34; → &#34;CIDP&#34; (two needed, or one + objective treatment response in some pathways)</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#note-required-cidp-workup-order-at-diagnosis" class="toc">Required CIDP workup — order at diagnosis</a><a href="#management" class="toc">Management</a><a href="#note-step-1-first-line-start-here-for-most" class="toc">Step 1 — first-line (start here for most)</a><a href="#note-step-2-switch-first-line-then-maintenance-alternatives" class="toc">Step 2 — switch first-line, then maintenance alternatives</a><a href="#note-step-3-refractory-cidp" class="toc">Step 3 — refractory CIDP</a><a href="#choosing-first-line-therapy" class="toc">Choosing first-line therapy</a><a href="#tapering-test-for-remission-dont-just-continue" class="toc">Tapering — test for remission, don&#39;t just continue</a><a href="#note-avoid" class="toc">Avoid</a><a href="#ivig-order-set-practical-prescribing" class="toc">IVIG order set — practical prescribing</a><a href="#note-ivig-order-set-for-cidp-adult-first-infusion" class="toc">IVIG order set for CIDP (adult, first infusion)</a><a href="#ivig-adverse-effects-prevention-and-management" class="toc">IVIG adverse effects — prevention and management</a>
+  <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-required-cidp-workup-order-at-diagnosis" class="toc">Required CIDP workup — order at diagnosis</a><a href="#note-step-1-first-line-start-here-for-most" class="toc">Step 1 — first-line (start here for most)</a><a href="#note-step-2-switch-first-line-then-maintenance-alternatives" class="toc">Step 2 — switch first-line, then maintenance alternatives</a><a href="#note-step-3-refractory-cidp" class="toc">Step 3 — refractory CIDP</a><a href="#note-ivig-order-set-for-cidp-adult-first-infusion" class="toc">IVIG order set for CIDP (adult, first infusion)</a>
+  <a class="row" href="../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="cidp-ivig-order-set">CIDP &amp; <abbr title="Intravenous Immunoglobulin">IVIG</abbr> Order Set<a class="headerlink" href="#cidp-ivig-order-set" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> the prescriptive approach to chronic inflammatory demyelinating
+polyneuropathy (CIDP) under the 2021 EAN/PNS criteria — how to make the diagnosis
+and not miss its mimics, first-line <abbr title="Intravenous Immunoglobulin">IVIG</abbr> vs steroids vs plasma exchange with exact
+doses, the practical <abbr title="Intravenous Immunoglobulin">IVIG</abbr> order set (labs, rates, adverse-effect plan), subcutaneous
+immunoglobulin and efgartigimod for maintenance, and what to do when CIDP is
+refractory. For the neurologist, or the PCP/internist admitting a patient with
+progressive symmetric weakness and demyelinating nerve-conduction studies.
+Educational clinical decision-support, not medical advice — verify doses and
+eligibility against current labeling and guidelines before ordering.</p>
+<div class="admonition danger" id="note-red-flags-reconsider-cidp-or-act-now">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Red flags — reconsider CIDP, or act now</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Pattern</th>
+<th scope="col">Worry</th>
+<th scope="col">Do now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Pattern"><strong>Rapidly progressive weakness</strong></td>
+<td data-col="Worry">Consider <abbr title="Guillain-Barré Syndrome">GBS</abbr>, acute-onset CIDP and other mimics. Classic <abbr title="Guillain-Barré Syndrome">GBS</abbr> usually reaches nadir within four weeks. Further worsening beyond eight weeks or three or more treatment-related fluctuations should prompt reassessment for acute-onset CIDP.</td>
+<td data-col="Do now">Use the <a href="../presentation/acute-weakness/">acute weakness pathway</a> for urgent respiratory and bulbar assessment and syndrome-specific treatment.</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Respiratory or bulbar weakness</strong></td>
+<td data-col="Worry">Ventilatory failure — rare in CIDP, dangerous whenever present</td>
+<td data-col="Do now">Admit, forced vital capacity / negative inspiratory force, ICU triage</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Marked asymmetry, severe pain, or stepwise deficits</strong></td>
+<td data-col="Worry">Vasculitic neuropathy or multifocal CIDP mimics (vasculitis, HNPP, multifocal motor neuropathy)</td>
+<td data-col="Do now">Urgent vasculitis workup; do not default to "CIDP" on asymmetry alone</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>IgM paraprotein, especially with distal sensory-predominant disease</strong></td>
+<td data-col="Worry">Anti-MAG neuropathy — no longer classed as CIDP, and it responds poorly to standard CIDP therapy</td>
+<td data-col="Do now">Anti-MAG antibody; reframe the diagnosis before escalating immunotherapy</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Sensory ataxia/pseudoathetosis with normal motor studies</strong></td>
+<td data-col="Worry">Sensory neuronopathy, CISP, or sensory CIDP — distinguish by sensory conduction and the clinical distribution</td>
+<td data-col="Do now">Dorsal-root-ganglion / paraneoplastic workup; sensory CIDP requires the pattern below</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Upper-motor-neuron signs, fasciculations with pure motor disease</strong></td>
+<td data-col="Worry">Motor neuron disease mimicking motor CIDP</td>
+<td data-col="Do now">EMG + neurology review before committing to chronic immunotherapy</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Nodal–paranodal antibody clues (e.g. severe ataxia, tremor, poor <abbr title="Intravenous Immunoglobulin">IVIG</abbr> response)</strong></td>
+<td data-col="Worry">Autoimmune nodopathy — a separate entity, not CIDP</td>
+<td data-col="Do now">Nodal–paranodal antibody panel; nodopathies may need rituximab rather than <abbr title="Intravenous Immunoglobulin">IVIG</abbr></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<h2 id="diagnosis-classification-2021-eanpns">Diagnosis / classification (2021 EAN/PNS)<a class="headerlink" href="#diagnosis-classification-2021-eanpns" title="Permanent link">¶</a></h2>
+<p>CIDP is a <strong>clinical phenotype + electrodiagnostic</strong> diagnosis. There are only two
+certainty levels — <strong>"CIDP"</strong> and <strong>"possible CIDP"</strong>. The old
+"definite/probable/possible" scheme was dropped: without a gold standard, definite
+and probable performed no differently. Diagnostic and many sequencing recommendations rest on low-certainty
+evidence; <strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> efficacy versus placebo has high-certainty support</strong>, and real-world validation found more than a third of patients meeting
+electrodiagnostic criteria fit no defined phenotype — so phenotype first, numbers
+second.</p>
+<h3 id="typical-cidp-all-of-the-following-must-be-present">Typical CIDP — all of the following must be present<a class="headerlink" href="#typical-cidp-all-of-the-following-must-be-present" title="Permanent link">¶</a></h3>
+<ul>
+<li>Symmetric weakness affecting <strong>proximal and distal</strong> muscles of the <strong>upper and
+  lower</strong> limbs</li>
+<li>Sensory involvement in <strong>≥2 limbs</strong></li>
+<li><strong>Progressive or relapsing</strong> course developing over <strong>≥8 weeks</strong> in typical CIDP. Acute-onset CIDP can initially resemble <abbr title="Guillain-Barré Syndrome">GBS</abbr>.</li>
+<li><strong>Reduced or absent tendon reflexes throughout</strong> the limbs</li>
+</ul>
+<p>For a variant, the distribution or modality differs as below; reflexes may remain
+normal in unaffected limbs.</p>
+<h3 id="variants">Variants<a class="headerlink" href="#variants" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Variant</th>
+<th scope="col">Defining clinical pattern</th>
+<th scope="col">Classic mimics to exclude</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Variant"><strong>Distal CIDP</strong> (formerly DADS)</td>
+<td data-col="Defining clinical pattern">Distal sensory loss + gait instability; weakness if present is distal, worse in legs</td>
+<td data-col="Classic mimics to exclude">Anti-MAG / IgM paraprotein (~2/3 of the phenotype), diabetic, hereditary, amyloid</td>
+</tr>
+<tr>
+<td data-col="Variant"><strong>Multifocal CIDP</strong> (Lewis–Sumner / MADSAM)</td>
+<td data-col="Defining clinical pattern">Asymmetric sensory + motor involvement in ≥2 limbs, usually starting in the arms; cranial nerves more often involved</td>
+<td data-col="Classic mimics to exclude">Vasculitis, HNPP, multifocal motor neuropathy</td>
+</tr>
+<tr>
+<td data-col="Variant"><strong>Focal CIDP</strong></td>
+<td data-col="Defining clinical pattern">Sensory + motor involvement confined to <strong>1 limb</strong></td>
+<td data-col="Classic mimics to exclude">Same as multifocal, localized</td>
+</tr>
+<tr>
+<td data-col="Variant"><strong>Motor CIDP</strong></td>
+<td data-col="Defining clinical pattern">Motor symptoms/signs only, with <strong>normal sensory studies</strong></td>
+<td data-col="Classic mimics to exclude">Multifocal motor neuropathy, motor neuron disease</td>
+</tr>
+<tr>
+<td data-col="Variant"><strong>Motor-predominant CIDP</strong></td>
+<td data-col="Defining clinical pattern">Clinically motor presentation, with sensory abnormalities detected on nerve-conduction studies</td>
+<td data-col="Classic mimics to exclude">As for motor CIDP</td>
+</tr>
+<tr>
+<td data-col="Variant"><strong>Sensory CIDP</strong></td>
+<td data-col="Defining clinical pattern">Sensory symptoms/signs only (motor conduction must be normal)</td>
+<td data-col="Classic mimics to exclude">Sensory neuronopathy, CISP, anti-MAG neuropathy</td>
+</tr>
+<tr>
+<td data-col="Variant"><strong>Sensory-predominant CIDP</strong></td>
+<td data-col="Defining clinical pattern">Sensory presentation with minor motor involvement</td>
+<td data-col="Classic mimics to exclude">As for sensory CIDP</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>No longer classed as CIDP:</strong> autoimmune nodopathies (nodal–paranodal antibodies),
+anti-MAG neuropathy, and chronic immune sensory polyradiculopathy (CISP). Calling
+them CIDP misdirects therapy.</p>
+<h3 id="electrodiagnostic-criteria-motor-conduction-strongly-supportive-of-demyelination">Electrodiagnostic criteria — motor conduction (strongly supportive of demyelination)<a class="headerlink" href="#electrodiagnostic-criteria-motor-conduction-strongly-supportive-of-demyelination" title="Permanent link">¶</a></h3>
+<p>Study <strong>&gt;4 nerves</strong>, add proximal stimulation in the upper limbs, keep limbs warm
+(palm ≥33 °C, malleolus ≥30 °C), and repeat later if criteria are not met the first
+time. At least one of the following, with nerve counts by phenotype:</p>
+<ul>
+<li>Distal motor latency <strong>≥50% above the upper limit of normal (ULN)</strong> in 2 nerves
+  (median nerve with carpal tunnel syndrome excluded)</li>
+<li>Conduction velocity <strong>≥30% below the lower limit of normal (LLN)</strong> in 2 nerves</li>
+<li>F-wave latency <strong>≥20% above ULN</strong> in 2 nerves (≥50% if distal <abbr title="Compound Muscle Action Potential">CMAP</abbr> &lt;80% LLN)</li>
+<li>Absent F-waves in 2 nerves (only if distal <abbr title="Compound Muscle Action Potential">CMAP</abbr> ≥20% LLN) <strong>plus</strong> ≥1 other
+  demyelinating parameter in ≥1 other nerve</li>
+<li>Motor conduction block — proximal/distal <abbr title="Compound Muscle Action Potential">CMAP</abbr> amplitude reduction <strong>≥30%</strong>
+  (distal <abbr title="Compound Muscle Action Potential">CMAP</abbr> ≥20% LLN) in 2 nerves, or 1 nerve + another demyelinating parameter
+  in another nerve</li>
+<li>Abnormal temporal dispersion in ≥2 nerves</li>
+<li>Distal <abbr title="Compound Muscle Action Potential">CMAP</abbr> duration prolongation in ≥1 nerve + ≥1 other demyelinating parameter
+  in another nerve</li>
+</ul>
+<p><strong>Sensory conduction abnormalities are now required:</strong> typical CIDP needs them in
+<strong>≥2 nerves</strong>.</p>
+<h3 id="certainty-how-the-pieces-combine">Certainty — how the pieces combine<a class="headerlink" href="#certainty-how-the-pieces-combine" title="Permanent link">¶</a></h3>
+<ul>
+<li><strong>Typical CIDP = "CIDP"</strong> if motor criteria are met in ≥2 nerves <strong>and</strong> sensory
+  abnormalities in ≥2 nerves; <strong>"possible"</strong> if motor criteria in only 1 nerve.</li>
+<li>If the clinical picture fits but minimal electrodiagnostic criteria are not met,
+  <strong>possible typical CIDP</strong> may be supported by <strong>objective treatment response plus at least
+  one other supportive criterion</strong>, following the guideline’s specific pathway.</li>
+<li>Distal / multifocal / focal / motor variants follow the same structure: "CIDP"
+  when ≥2 nerves meet criteria, "possible" when 1 does; the nerves must fit the
+  phenotype pattern (distal criteria are especially strict — the main source of
+  misdiagnosis).</li>
+<li><strong>Pure sensory CIDP</strong> has a maximum certainty of <strong>possible sensory CIDP</strong>. <strong>Focal CIDP
+  can meet CIDP criteria</strong> when motor criteria occur in ≥2 nerves in one limb and sensory
+  abnormalities in ≥2 affected-limb nerves; one qualifying motor nerve supports possible focal CIDP.</li>
+</ul>
+<h3 id="supportive-criteria-upgrade-possible-cidp-two-needed-or-one-objective-treatment-response-in-some-pathways">Supportive criteria — upgrade "possible" → "CIDP" (two needed, or one + objective treatment response in some pathways)<a class="headerlink" href="#supportive-criteria-upgrade-possible-cidp-two-needed-or-one-objective-treatment-response-in-some-pathways" title="Permanent link">¶</a></h3>
+<ul>
+<li>Raised CSF protein with WBC <strong>&lt;10/µL</strong></li>
+<li>Nerve ultrasound enlargement of the proximal median nerve, cervical roots, or
+  brachial plexus</li>
+<li>MRI gadolinium enhancement or hypertrophy of roots/plexus</li>
+<li>Objective improvement after treatment on validated scales</li>
+<li>Nerve biopsy (sural, occasionally superficial peroneal) showing
+  demyelination/remyelination — a positive biopsy is not specific, and a negative
+  biopsy does <strong>not</strong> exclude CIDP</li>
+</ul>
+<h2 id="rapid-approach">Rapid approach<a class="headerlink" href="#rapid-approach" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Exclude the dangerous thing first:</strong> rapidly progressive weakness, respiratory/bulbar
+   involvement, or severe pain/asymmetry → <a href="../presentation/acute-weakness/">acute weakness</a> or vasculitis pathway, not routine
+   CIDP workup.</li>
+<li><strong>Classify the phenotype</strong> from the table above — the phenotype decides which
+   electrodiagnostic counts apply and which mimic to chase.</li>
+<li><strong>Order the required workup</strong> (below) and the baseline <abbr title="Intravenous Immunoglobulin">IVIG</abbr> labs in the same
+   visit — paraprotein and antibody results change the diagnosis, and serologies
+   must be drawn before any immunoglobulin infusion.</li>
+<li><strong>Route to the tiered management below</strong> and fix an objective baseline
+   (INCAT, grip strength, I-RODS) before the first dose — without it, you cannot
+   judge response, remission, or failure.</li>
+</ol>
+<hr/>
+<h2 id="the-prescriptive-flow-what-i-want-done-in-order">The prescriptive flow (what I want done, in order)<a class="headerlink" href="#the-prescriptive-flow-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Confirm the phenotype and the electrodiagnostic criteria; complete the
+   required workup</strong> (paraprotein screen, anti-MAG if IgM, nodal–paranodal
+   antibodies, CSF, ultrasound/MRI as indicated).</li>
+<li><strong>Start Step 1 first-line therapy</strong>, matched to the patient (table below) —
+   <abbr title="Intravenous Immunoglobulin">IVIG</abbr> 2 g/kg induction for most, pulsed steroids when cost/access or lasting
+   remission is the priority, <abbr title="Plasma Exchange">PLEX</abbr> for severe disease or first-line failure.</li>
+<li><strong>Measure response objectively</strong> at the same scale points. <abbr title="Intravenous Immunoglobulin">IVIG</abbr> non-response
+   after one course is <strong>not</strong> failure — give a second course or 1 g/kg every
+   3 weeks × 2–5 doses before calling it.</li>
+<li><strong>If Step 1 fails or is not tolerated, switch to another first-line option</strong>
+   before adding anything else — and reconsider the diagnosis first, because
+   misdiagnosis is common in "refractory" CIDP.</li>
+<li><strong>Maintenance:</strong> lowest dose holding maximal improvement; try reducing every
+   6–12 months in the first 2–3 years, then every 1–2 years, to test for remission.</li>
+<li><strong>Refractory disease (Step 3):</strong> <abbr title="Plasma Exchange">PLEX</abbr> induction, then rituximab /
+   cyclophosphamide / cyclosporine with a 3–6 month stop rule; efgartigimod as a
+   maintenance alternative for IgG-mediated disease.</li>
+</ol>
+<h2 id="workup">Workup<a class="headerlink" href="#workup" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-required-cidp-workup-order-at-diagnosis">
+<p aria-level="3" class="admonition-title" role="heading">Required CIDP workup — order at diagnosis</p>
+<ul>
+<li><strong>Monoclonal gammopathy screen in every patient</strong> (serum/urine immunofixation + free light chains)</li>
+<li><strong>Anti-MAG antibody if an IgM paraprotein is present</strong></li>
+<li><strong>Nodal–paranodal antibodies when clinically indicated</strong> (e.g., atypical features or poor response): (neurofascin, contactin, Caspr1 and related targets per local panel)</li>
+<li><strong>CSF when needed for support or exclusion of mimics:</strong> protein + cell count (raised protein with WBC &lt;10/µL is supportive)</li>
+<li><strong>Supportive imaging when needed: nerve ultrasound</strong> (proximal median nerve, cervical roots, brachial plexus) <strong>or MRI</strong> of roots/plexus with gadolinium, where available</li>
+<li><strong>Nerve biopsy</strong> only when the diagnosis remains uncertain after the above — sural, occasionally superficial peroneal</li>
+<li><strong>Baseline objective scales before treatment:</strong> INCAT disability score, grip dynamometry, I-RODS, MRC sum score, timed walking</li>
+<li><strong>Draw any needed serologies BEFORE the first immunoglobulin infusion</strong> — passively transferred antibodies cause false positives, including a positive Coombs test</li>
+</ul>
+</div>
+<h2 id="management">Management<a class="headerlink" href="#management" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-first-line-start-here-for-most">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — first-line (start here for most)</p>
+<ul>
+<li><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> — 2 g/kg total, split over 2–5 days</strong> (usual daily cap ≤80 g/day). Fastest response, fewer long-term side effects than steroids; ~76% of treatment-naive patients respond. High-certainty evidence vs placebo. Then maintenance <strong>1 g/kg every 3 weeks</strong> (given in 1 day, or 0.5 g/kg on 2 consecutive days), titrating over time to the lowest effective dose, typically <strong>0.4–1 g/kg every 2–6 weeks</strong>.</li>
+<li><strong>OR corticosteroids</strong> (regimens appear equally effective — pick one): <strong>prednisone/prednisolone 60 mg/day orally</strong>, tapered slowly over 6–8 months; <strong>OR pulsed dexamethasone 40 mg/day × 4 days every 4 weeks × 6 months</strong>; <strong>OR pulsed IV methylprednisolone 500 mg/day × 4 days each month × 6 months</strong> (or 1,000 mg weekly or monthly). Pulsed regimens have fewer side effects and act faster than daily oral (low–moderate certainty). Add calcium + vitamin D, consider a bisphosphonate; watch gastric ulceration, diabetes, hypertension, cataracts, avascular necrosis.</li>
+<li><strong>OR plasma exchange — 5–10 exchanges on alternate days over 2–4 weeks</strong> for severe disease or when <abbr title="Intravenous Immunoglobulin">IVIG</abbr>/steroids are unsuitable. Similarly effective for induction, but invasive, needs venous access and specialist facilities, and is rarely used for maintenance.</li>
+<li><strong>Non-response rule:</strong> after a first <abbr title="Intravenous Immunoglobulin">IVIG</abbr> course, give either <strong>1 g/kg every 3 weeks for 2–5 doses</strong> or a <strong>second 2 g/kg course</strong> a few weeks later before calling <abbr title="Intravenous Immunoglobulin">IVIG</abbr> failure. In ProCID, 56% improved 3 weeks after the loading dose alone; maintenance response was 65% at 0.5 g/kg, 80% at 1.0 g/kg, and 92% at 2.0 g/kg every 3 weeks (only 0.5 vs 2.0 differed significantly).</li>
+<li>→ Inadequate, intolerable, or contraindicated → <strong>Step 2</strong>.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-switch-first-line-then-maintenance-alternatives">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — switch first-line, then maintenance alternatives</p>
+<ul>
+<li><strong>Switch to another first-line option before adding anything else.</strong> After <abbr title="Intravenous Immunoglobulin">IVIG</abbr> failure, 67% responded to <abbr title="Plasma Exchange">PLEX</abbr> and 59% to steroids; ~75% who then failed <abbr title="Plasma Exchange">PLEX</abbr>/steroids responded to the remaining option. Involve the patient in the choice.</li>
+<li><strong>Subcutaneous immunoglobulin (SCIg) for maintenance</strong> — FDA-approved for adult CIDP maintenance since 2018: <strong>0.2 or 0.4 g/kg/week</strong> (split 2–3 infusions/week for induction-style loading where used: 0.4 g/kg/week × 5 weeks, limited evidence). In PATH, both doses beat placebo (absolute relapse reduction 25% at 0.2 g/kg, 30% at 0.4 g/kg). Good candidates: poor venous access, headache/systemic <abbr title="Intravenous Immunoglobulin">IVIG</abbr> side effects, long distance to an infusion centre, frequent travel. More injection-site reactions; fewer systemic effects; no venous access or premedication needed.</li>
+<li><strong>Efgartigimod alfa–hyaluronidase (Vyvgart Hytrulo) — subcutaneous once weekly</strong> as a maintenance alternative: <strong>1,000 mg efgartigimod alfa + 10,000 units hyaluronidase in a prefilled syringe</strong> (patient/caregiver-administered), or <strong>1,008 mg + 11,200 units from a vial</strong>. FDA-approved for adults with CIDP June 2024 (also EMA-approved) on the ADHERE trial — see Discover. The approval is not restricted to patients who have failed <abbr title="Intravenous Immunoglobulin">IVIG</abbr>, and it applies to the subcutaneous combination product (IV Vyvgart remains labeled for generalized myasthenia gravis). No head-to-head vs <abbr title="Intravenous Immunoglobulin">IVIG</abbr> and no established superiority to <abbr title="Intravenous Immunoglobulin">IVIG</abbr>; treat as an <strong>alternative maintenance option, not a replacement for established first-line therapy</strong>. Reasonable when maintenance <abbr title="Intravenous Immunoglobulin">IVIG</abbr>/SCIg is burdensome, poorly tolerated, or contraindicated, when <abbr title="Intravenous Immunoglobulin">IVIG</abbr> supply/access is a problem, or when the patient prefers weekly home self-injection. Caution: response was lower in previously <abbr title="Intravenous Immunoglobulin">IVIG</abbr>-treated patients, and <abbr title="Neonatal Fc Receptor">FcRn</abbr> blockade acts on IgG, so presumed IgM- or IgA-mediated disease may not respond. How best to transition from IgG therapy is not yet defined, and a switch from effective <abbr title="Intravenous Immunoglobulin">IVIG</abbr> requires careful monitoring — <strong>the current label reports worsening CIDP signs/symptoms during transition from <abbr title="Intravenous Immunoglobulin">IVIG</abbr></strong>. Establish objective baselines and a monitoring/rescue plan, and reassess continuation if neurological symptoms worsen.</li>
+<li>→ Still refractory after all three first-line options → <strong>Step 3</strong>.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-refractory-cidp">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — refractory CIDP</p>
+<ul>
+<li><strong>Plasma exchange induction first: 5 exchanges over 10 days.</strong></li>
+<li><strong>Second-line (EAN/PNS, case-series evidence only):</strong> <strong>rituximab</strong>, <strong>cyclophosphamide</strong>, or <strong>cyclosporine</strong> — <strong>stop if no objective benefit within 3–6 months</strong>.</li>
+<li><strong>Steroid-/<abbr title="Intravenous Immunoglobulin">IVIG</abbr>-sparing agents:</strong> azathioprine, mycophenolate, cyclosporine — take <strong>&gt;6 months</strong> to work; evidence for azathioprine and methotrexate is not robust.</li>
+<li><strong>Investigational / last resort (flagged as such, not routine):</strong> <strong>riliprubart (C1s inhibitor)</strong> remains investigational; the <strong>MOBILIZE phase 3 refractory-CIDP study was stopped in June 2026</strong>. Earlier phase-2 response percentages do not establish phase-3 efficacy. Other <abbr title="Neonatal Fc Receptor">FcRn</abbr> inhibitors (nipocalimab, batoclimab) are in trials; small phase 2 rozanolixizumab was negative. Autologous haematopoietic stem-cell transplant has been reported to benefit selected patients. <strong>Not supported:</strong> alemtuzumab, natalizumab, fingolimod, methotrexate, and others.</li>
+<li><strong>Before escalating any "refractory" label:</strong> specialty referral and diagnostic reconsideration — many patients labeled <abbr title="Intravenous Immunoglobulin">IVIG</abbr>-refractory improve when maintenance is increased (e.g. every-2-week dosing), and misdiagnosis is common.</li>
+</ul>
+</div>
+<h3 id="choosing-first-line-therapy">Choosing first-line therapy<a class="headerlink" href="#choosing-first-line-therapy" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Patient / situation</th>
+<th scope="col">Preferred agent</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Patient / situation">Pure motor CIDP</td>
+<td data-col="Preferred agent"><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr></strong></td>
+<td data-col="Why"><strong>Avoid steroids — they can worsen motor CIDP</strong></td>
+</tr>
+<tr>
+<td data-col="Patient / situation">Severe or rapidly progressing disease</td>
+<td data-col="Preferred agent"><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr></strong> (or <abbr title="Plasma Exchange">PLEX</abbr>)</td>
+<td data-col="Why">Fastest response</td>
+</tr>
+<tr>
+<td data-col="Patient / situation">Osteoporosis, diabetes, or other steroid contraindication</td>
+<td data-col="Preferred agent"><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> / SCIg</strong></td>
+<td data-col="Why">Avoids long-term steroid toxicity</td>
+</tr>
+<tr>
+<td data-col="Patient / situation">Need for fast response</td>
+<td data-col="Preferred agent"><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr></strong></td>
+<td data-col="Why">Weeks vs months for steroids</td>
+</tr>
+<tr>
+<td data-col="Patient / situation">Cost/access matters, no steroid risk factors, lasting remission is the goal</td>
+<td data-col="Preferred agent"><strong>Corticosteroids, pulsed preferred</strong></td>
+<td data-col="Why">Cheap; pulsed regimens may give more and longer remissions at 6 months</td>
+</tr>
+<tr>
+<td data-col="Patient / situation">Severe disease, or <abbr title="Intravenous Immunoglobulin">IVIG</abbr>/steroids failed or unsuitable</td>
+<td data-col="Preferred agent"><strong>Plasma exchange</strong></td>
+<td data-col="Why">Similarly effective induction; invasive and facility-dependent</td>
+</tr>
+<tr>
+<td data-col="Patient / situation">Maintenance burden, poor venous access, <abbr title="Intravenous Immunoglobulin">IVIG</abbr> intolerance, or home-therapy preference</td>
+<td data-col="Preferred agent"><strong>SCIg, or efgartigimod weekly SC</strong></td>
+<td data-col="Why">See Step 2 doses</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="tapering-test-for-remission-dont-just-continue">Tapering — test for remission, don't just continue<a class="headerlink" href="#tapering-test-for-remission-dont-just-continue" title="Permanent link">¶</a></h3>
+<p>Record baseline and current grip or disability score, timing relative to infusion and next dose review.</p>
+<ul>
+<li><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr>:</strong> once stable, try reducing the dose (e.g. by 25% per infusion), lengthening the interval, or stopping — <strong>every 6–12 months for the first 2–3 years, then every 1–2 years</strong>. Fix end-of-dose wearing-off first by raising the dose or shortening the interval; do not mistake wearing-off for treatment failure.</li>
+<li><strong>Steroids:</strong> taper daily prednisolone slowly over 6–8 months, guided by response and side effects; pulsed regimens run 6 months, daily prednisolone up to 15 months.</li>
+<li><strong>All therapies:</strong> separate active disease from fixed axonal deficits, which will not improve with more immunotherapy. Treatment failure means failure of an adequate trial on objective scales — not persistent numbness, pain, or fatigue alone.</li>
+</ul>
+<div class="admonition warning" id="note-avoid">
+<p aria-level="3" class="admonition-title" role="heading">Avoid</p>
+<ul>
+<li><strong>Steroids in pure motor CIDP</strong> — use <abbr title="Intravenous Immunoglobulin">IVIG</abbr> first.</li>
+<li><strong>Labeling <abbr title="Intravenous Immunoglobulin">IVIG</abbr> failure after a single course</strong> — a second course or 1 g/kg every 3 weeks × 2–5 doses is required first.</li>
+<li><strong>Escalating immunotherapy for fixed axonal deficits</strong> — more drug will not recover dead axons; reassess the diagnosis instead.</li>
+<li><strong>Routine premedication for every <abbr title="Intravenous Immunoglobulin">IVIG</abbr> infusion</strong> — reserve it for high-risk patients or prior reactions (see order set).</li>
+<li><strong>Routine anti-IgA testing</strong> — low IgA alone is not a contraindication (see order set).</li>
+</ul>
+</div>
+<h2 id="ivig-order-set-practical-prescribing"><abbr title="Intravenous Immunoglobulin">IVIG</abbr> order set — practical prescribing<a class="headerlink" href="#ivig-order-set-practical-prescribing" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-ivig-order-set-for-cidp-adult-first-infusion">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Intravenous Immunoglobulin">IVIG</abbr> order set for CIDP (adult, first infusion)</p>
+<ul>
+<li><strong>Dose:</strong> <strong>2 g/kg total induction, split over 2–5 days</strong> (usual cap ≤80 g/day); maintenance <strong>1 g/kg every 3 weeks</strong>, titrating to the lowest effective dose (<strong>0.4–1 g/kg every 2–6 weeks</strong>).</li>
+<li><strong>Pre-infusion labs / screening:</strong> BUN + creatinine before the first infusion and periodically after; confirm the patient is not volume-depleted. CBC + ABO blood group (non-O groups carry higher hemolysis risk, highest in AB then A); baseline haemoglobin as the reference for post-infusion monitoring. Clot-risk review: age &gt;65, prior VTE/arterial events, atherosclerosis/cardiovascular disease, diabetes, hypertension, hypercholesterolaemia, immobility, dehydration, heart failure, kidney failure. Viscosity at baseline when hyperviscosity is possible (monoclonal gammopathy, cryoglobulins, markedly high triglycerides). Migraine history (raises aseptic-meningitis risk). <strong>IgA: low IgA alone is NOT a contraindication</strong> — <abbr title="Intravenous Immunoglobulin">IVIG</abbr> is contraindicated only in IgA-deficient patients who have anti-IgA antibodies <strong>plus</strong> a prior hypersensitivity reaction; routine anti-IgA testing adds little.</li>
+<li><strong>Premedication:</strong> <strong>routine premedication NOT required.</strong> After a prior reaction: acetaminophen or ibuprofen + diphenhydramine or a non-sedating H1 blocker, with or without hydrocortisone, <strong>1 hour before infusion</strong>. Hydration (oral or IV) before infusion helps prevent hypotension, renal injury, and aseptic meningitis — limit volume in heart failure/kidney failure. <strong>Keep epinephrine at the bedside for every infusion.</strong></li>
+<li><strong>Infusion rates (10% product; Gamunex-C CIDP label):</strong> <strong>2 mg/kg/min (0.02 mL/kg/min) for the first 30 minutes, then step up as tolerated to a maximum of 8 mg/kg/min (0.08 mL/kg/min).</strong> Use the minimum practical rate with kidney or clot risk. Other brands are product-specific (e.g. ASCENIV starts at 0.5 mg/kg/min); <strong>brands differ in approved indications, excipients, contraindications and rates</strong>; do not infer CIDP approval or interchangeability from class membership. A specialist-directed switch may improve tolerability. Reactions are most likely during the first infusion of a given product and less likely after 3 treatments with the same product.</li>
+<li><strong>Monitoring during infusion:</strong> vital signs; watch for anaphylaxis, fluid overload, and TRALI (respiratory distress, hypoxaemia, fever 1–6 hours after starting).</li>
+<li><strong>Monitoring after infusion:</strong> creatinine + urine output in at-risk patients; haemoglobin, reticulocytes, LDH, bilirubin, and direct antiglobulin test if haemolysis is suspected — haemolysis typically occurs <strong>5–10 days after a high-dose course</strong>; consider routine checks in that window for non-O patients receiving 2 g/kg. Watch clot symptoms and headache/meningism for up to 48 hours. <strong>Sodium: distinguish true hyponatraemia from pseudohyponatraemia</strong> from high serum protein — restricting water in pseudohyponatraemia worsens viscosity/clot risk. Track efficacy objectively with INCAT, grip strength, and I-RODS.</li>
+</ul>
+</div>
+<h3 id="ivig-adverse-effects-prevention-and-management"><abbr title="Intravenous Immunoglobulin">IVIG</abbr> adverse effects — prevention and management<a class="headerlink" href="#ivig-adverse-effects-prevention-and-management" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Adverse effect</th>
+<th scope="col">When / who</th>
+<th scope="col">Prevention</th>
+<th scope="col">Management</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Adverse effect">Infusion reactions (headache, flushing, chills, myalgia, BP changes)</td>
+<td data-col="When / who">During infusion; 5–15% of infusions; headache was the most common adverse event in ProCID</td>
+<td data-col="Prevention">Slow titration, hydration, premedicate after a prior reaction</td>
+<td data-col="Management">Slow or stop 15–30 min, then restart at the last tolerated rate</td>
+</tr>
+<tr>
+<td data-col="Adverse effect">Anaphylaxis / IgA-related</td>
+<td data-col="When / who">Seconds to hours; IgA deficiency with anti-IgA IgE</td>
+<td data-col="Prevention">After a serious reaction, stop and obtain allergy/immunology + neuromuscular review; a low-IgA product or SCIg is <strong>not automatically safe</strong>, and exact product contraindications apply</td>
+<td data-col="Management">Stop infusion, call emergency response and give <strong>epinephrine IM immediately</strong>. See <a href="../immunotherapy-order-sets/#suspected-infusion-anaphylaxis-adults">adult anaphylaxis dosing and support</a></td>
+</tr>
+<tr>
+<td data-col="Adverse effect">Acute kidney injury</td>
+<td data-col="When / who">Pre-existing CKD, volume depletion, older age, diabetes, sucrose-stabilized products</td>
+<td data-col="Prevention">Hydrate, avoid sucrose products, minimum rate, check creatinine first</td>
+<td data-col="Management">Stop <abbr title="Intravenous Immunoglobulin">IVIG</abbr> if kidney function worsens</td>
+</tr>
+<tr>
+<td data-col="Adverse effect">Thrombosis (MI, stroke, DVT/PE)</td>
+<td data-col="When / who">Usually at the end of or after infusion; CV risk factors, age &gt;65, hyperviscosity, immobility</td>
+<td data-col="Prevention">Hydrate, minimum rate, check viscosity if at risk, consider splitting doses over more days</td>
+<td data-col="Management">Standard clot management; reassess benefit vs risk</td>
+</tr>
+<tr>
+<td data-col="Adverse effect">Haemolysis</td>
+<td data-col="When / who">5–10 days after; blood group AB/A, dose ≥2 g/kg, first course</td>
+<td data-col="Prevention">Know the ABO group, products with reduced isoagglutinins, lower doses/splitting where possible</td>
+<td data-col="Management">Confirm with labs; supportive care; transfusion if needed</td>
+</tr>
+<tr>
+<td data-col="Adverse effect">Aseptic meningitis</td>
+<td data-col="When / who">Hours to 2 days; dose ≥2 g/kg, rapid infusion, migraine history</td>
+<td data-col="Prevention">Acetaminophen, hydration, slow rate</td>
+<td data-col="Management">Lumbar puncture to exclude infection; analgesia; stop <abbr title="Intravenous Immunoglobulin">IVIG</abbr> if possible; resolves within days with no lasting effects</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p><strong>Vyvgart Hytrulo 1,000 mg/5 mL prefilled syringe</strong> has a pharmacy <abbr title="Prior Authorization">PA</abbr> flag; <strong>HyQvia/Hizentra</strong> have 365-day prior-use/history rules. <abbr title="Intravenous Immunoglobulin">IVIG</abbr> products and clinician-administered therapies may use medical-benefit authorization. Obtain the current CIDP form, objective diagnostic/response measures and renewal criteria; payer failure counts were not independently verified.</p>
+<p><a href="../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Admit</strong> for rapidly progressive weakness, respiratory/bulbar involvement, severe
+  pain/asymmetry suggesting vasculitis, or a first <abbr title="Plasma Exchange">PLEX</abbr> course requiring central
+  access and monitoring.</li>
+<li><strong>Outpatient</strong> for stable, confirmed CIDP on maintenance therapy, with neurology
+  follow-up tied to infusion intervals and objective-scale reassessment at each
+  taper decision.</li>
+<li><strong>Follow-up:</strong> reassess INCAT/grip/I-RODS at every maintenance interval change;
+  formal taper attempts every 6–12 months in the first 2–3 years, then every 1–2 years.</li>
+</ul>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Document strength, gait, hand function, falls and measurable treatment response; restrict tasks affected by weakness or sensory loss.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> Use the applicable neuropathy/functional standards, including <abbr title="Department of Defense Instruction">DoDI</abbr> V2 <strong>5.26.i</strong> and Army Chapter 3; do not infer a board solely from receiving <abbr title="Intravenous Immunoglobulin">IVIG</abbr>. Use the <a href="../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> Weekly SC therapy, home administration or improved gait is not deployment clearance. Evaluate injections, immunomodulation, rescue needs, resupply and objective deterioration if treatment is delayed. See <a href="../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><em>Written from primary guidelines and trials; source articles are a reading list, not copied.</em></p>
+<ul>
+<li><strong>The 2021 EAN/PNS guideline rebuilt CIDP diagnosis around phenotype + electrodiagnostics</strong> and dropped "definite/probable" — a patient is "CIDP" or "possible CIDP," and <strong>pure sensory CIDP</strong> has a possible-only ceiling; <strong>focal CIDP can meet full criteria</strong>. The practical consequence is diagnostic discipline: distal CIDP criteria are strict because that phenotype is where misdiagnosis concentrates, and anti-MAG disease, nodopathies, and CISP are now separate diagnoses, not CIDP subtypes.</li>
+<li><strong>First-line therapy is a three-way tie on efficacy, not a ladder:</strong> <abbr title="Intravenous Immunoglobulin">IVIG</abbr>, steroids, and <abbr title="Plasma Exchange">PLEX</abbr> each help roughly 50–80%, and switching between them rescues most "failures" — which is why the guideline insists on an adequate trial of each (including a second <abbr title="Intravenous Immunoglobulin">IVIG</abbr> course) before declaring refractory disease.</li>
+<li><strong>Maintenance is where the field moved:</strong> SCIg (PATH) made home maintenance routine, ProCID defined the dose–response curve for <abbr title="Intravenous Immunoglobulin">IVIG</abbr> maintenance (0.5 → 1.0 → 2.0 g/kg every 3 weeks), and ADHERE added weekly subcutaneous efgartigimod as a maintenance alternative — with a 61% reduction in relapse risk vs placebo in the randomized-withdrawal phase, but no head-to-head against <abbr title="Intravenous Immunoglobulin">IVIG</abbr>.</li>
+<li><strong>The order set is the safety story:</strong> most <abbr title="Intravenous Immunoglobulin">IVIG</abbr> harm is preventable — hydration and slow titration for kidney injury and meningitis, ABO awareness for haemolysis at days 5–10, and clot-risk review before every high-dose course.</li>
+</ul>
+<p><strong>Key sources:</strong> 2021 EAN/PNS CIDP guideline; ProCID <abbr title="Intravenous Immunoglobulin">IVIG</abbr> dose-ranging trial; PATH SCIg trial; ADHERE efgartigimod trial; Gamunex-C and Privigen labeling; Ontario <abbr title="Intravenous Immunoglobulin">IVIG</abbr> Infusion Guide.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Van den Bergh PYK, et al. <a href="https://doi.org/10.1111/ene.14959">European Academy of Neurology/Peripheral Nerve Society guideline on diagnosis and treatment of chronic inflammatory demyelinating polyradiculoneuropathy: Report of a joint Task Force of the European Academy of Neurology and the Peripheral Nerve Society. <em>Eur J Neurol.</em> 2021.</a> — anchors the diagnostic criteria, phenotypes, first-line choices, and refractory pathway on this page.</li>
+<li>ProCID trial — <abbr title="Intravenous Immunoglobulin">IVIG</abbr> dose-ranging in CIDP (0.5 vs 1.0 vs 2.0 g/kg every 3 weeks; loading-dose response). Dose–response figures on this page.</li>
+<li>PATH trial — subcutaneous immunoglobulin for CIDP maintenance (0.2 and 0.4 g/kg/week vs placebo; relapse reduction). SCIg maintenance doses on this page.</li>
+<li>ADHERE trial — efgartigimod alfa–hyaluronidase in CIDP (Stage A open-label response 214/322, 66%; Stage B relapse 27.9% vs 53.6%, HR 0.39; FDA approval June 2024). Efgartigimod dosing and positioning on this page.</li>
+<li>Gamunex-C prescribing information (CIDP label) — <abbr title="Intravenous Immunoglobulin">IVIG</abbr> infusion-rate titration (2 → 8 mg/kg/min) and daily cap context.</li>
+<li>Privigen prescribing information; Ontario <abbr title="Intravenous Immunoglobulin">IVIG</abbr> Infusion Guide and Adverse Reaction Chart v3.0; Payne et al., <em>Hospital Pharmacy</em> 2025, <abbr title="Intravenous Immunoglobulin">IVIG</abbr> administration protocol review — order-set, premedication, and adverse-effect details.</li>
+<li>
+<p><a href="../military/tricare/">Official TRICARE sources, retrieved forms and access limits</a>.</p>
+</li>
+<li>
+<p><a href="https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/hyqvia">HyQvia — FDA-approved facilitated SC immunoglobulin for adult CIDP maintenance</a>.</p>
+</li>
+<li>
+<p><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7104d9e5-9910-47f5-9a93-741ac50f43b6">Vyvgart Hytrulo — current label, including transition-worsening reports</a>.</p>
+</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#tapering-test-for-remission-dont-just-continue">Reassess</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-red-flags-reconsider-cidp-or-act-now" class="toc">Red flags — reconsider CIDP, or act now</a><a href="#diagnosis-classification-2021-eanpns" class="toc">Diagnosis / classification (2021 EAN/PNS)</a><a href="#typical-cidp-all-of-the-following-must-be-present" class="toc">Typical CIDP — all of the following must be present</a><a href="#variants" class="toc">Variants</a><a href="#electrodiagnostic-criteria-motor-conduction-strongly-supportive-of-demyelination" class="toc">Electrodiagnostic criteria — motor conduction (strongly supportive of demyelination)</a><a href="#certainty-how-the-pieces-combine" class="toc">Certainty — how the pieces combine</a><a href="#supportive-criteria-upgrade-possible-cidp-two-needed-or-one-objective-treatment-response-in-some-pathways" class="toc">Supportive criteria — upgrade &#34;possible&#34; → &#34;CIDP&#34; (two needed, or one + objective treatment response in some pathways)</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#note-required-cidp-workup-order-at-diagnosis" class="toc">Required CIDP workup — order at diagnosis</a><a href="#management" class="toc">Management</a><a href="#note-step-1-first-line-start-here-for-most" class="toc">Step 1 — first-line (start here for most)</a><a href="#note-step-2-switch-first-line-then-maintenance-alternatives" class="toc">Step 2 — switch first-line, then maintenance alternatives</a><a href="#note-step-3-refractory-cidp" class="toc">Step 3 — refractory CIDP</a><a href="#choosing-first-line-therapy" class="toc">Choosing first-line therapy</a><a href="#tapering-test-for-remission-dont-just-continue" class="toc">Tapering — test for remission, don&#39;t just continue</a><a href="#note-avoid" class="toc">Avoid</a><a href="#ivig-order-set-practical-prescribing" class="toc">IVIG order set — practical prescribing</a><a href="#note-ivig-order-set-for-cidp-adult-first-infusion" class="toc">IVIG order set for CIDP (adult, first infusion)</a><a href="#ivig-adverse-effects-prevention-and-management" class="toc">IVIG adverse effects — prevention and management</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

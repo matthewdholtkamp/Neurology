@@ -1,0 +1,984 @@
+
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Neuroinfections (incl. autoimmune encephalitis, military exposures) · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/neuroinfections/">
+  <link rel="icon" href="../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../stylesheets/scutbook.css">
+  <script defer src="../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../" >On call</a>
+      <a href="../#all-topics">All topics</a>
+      <a href="../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Neuroinfections</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#rapid-approach">First steps</a>
+      
+      <a class="red" href="#note-red-flags-treat-first-prove-later">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-step-2-tailor-by-pcr-know-when-to-re-tap">HSV retest</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#military-and-regional-exposures" class="toc">Military and regional exposures</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-red-flags-treat-first-prove-later" class="toc">Red flags — treat first, prove later</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#note-suspected-meningitis-or-encephalitis" class="toc">Suspected meningitis or encephalitis</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#acute-bacterial-meningitis-adults" class="toc">Acute bacterial meningitis (adults)</a><a href="#note-step-1-empiric-antibiotics-dexamethasone-before-the-lp-if-needed" class="toc">Step 1 — empiric antibiotics + dexamethasone (before the LP if needed)</a><a href="#note-step-2-narrow-by-organism-set-the-duration" class="toc">Step 2 — narrow by organism; set the duration</a><a href="#hsv-encephalitis-adults" class="toc">HSV encephalitis (adults)</a><a href="#note-step-1-empiric-iv-acyclovir-do-not-wait-for-lp-mri-or-pcr" class="toc">Step 1 — empiric IV acyclovir (do not wait for LP, MRI, or PCR)</a><a href="#note-step-2-tailor-by-pcr-know-when-to-re-tap" class="toc">Step 2 — tailor by PCR; know when to re-tap</a><a href="#brain-abscess-adults" class="toc">Brain abscess (adults)</a><a href="#note-step-1-empiric-antibiotics-by-presumed-source" class="toc">Step 1 — empiric antibiotics by presumed source</a><a href="#note-step-2-duration-aspiration-excision" class="toc">Step 2 — duration, aspiration, excision</a><a href="#cryptococcal-meningitis-hiv-positive-adults" class="toc">Cryptococcal meningitis (HIV-positive adults)</a><a href="#note-step-1-induction-antifungals" class="toc">Step 1 — induction antifungals</a><a href="#note-step-2-manage-the-pressure-with-serial-therapeutic-lps" class="toc">Step 2 — manage the pressure with serial therapeutic LPs</a><a href="#note-step-3-consolidation-maintenance-and-art-timing" class="toc">Step 3 — consolidation, maintenance, and ART timing</a><a href="#tb-meningitis-adults" class="toc">TB meningitis (adults)</a><a href="#note-step-1-empiric-anti-tb-therapy-dexamethasone-a-treatment-emergency" class="toc">Step 1 — empiric anti-TB therapy + dexamethasone (a treatment emergency)</a><a href="#note-step-2-pressure-hydrocephalus-and-escalation" class="toc">Step 2 — pressure, hydrocephalus, and escalation</a><a href="#neurosyphilis-adults" class="toc">Neurosyphilis (adults)</a><a href="#note-step-1-high-dose-iv-penicillin-for-symptomatic-neurosyphilis" class="toc">Step 1 — high-dose IV penicillin for symptomatic neurosyphilis</a><a href="#neurocysticercosis-adults" class="toc">Neurocysticercosis (adults)</a><a href="#note-step-1-classify-with-imaging-serology" class="toc">Step 1 — classify with imaging + serology</a><a href="#note-step-2-anthelminthics-steroids-guideline-regimens-not-a-patient-specific" class="toc">Step 2 — anthelminthics + steroids (guideline regimens, not a patient-specific prescription)</a><a href="#note-step-3-when-to-avoid-or-defer-anthelminthics" class="toc">Step 3 — when to avoid or defer anthelminthics</a><a href="#autoimmune-encephalitis-workup-and-treatment-adults" class="toc">Autoimmune encephalitis — workup and treatment (adults)</a><a href="#diagnostic-criteria-graus-2016-syndrome-specific-not-one-universal-scale" class="toc">Diagnostic criteria (Graus 2016 — syndrome-specific, not one universal scale)</a><a href="#antibody-panels-paired-serum-and-csf" class="toc">Antibody panels — paired serum AND CSF</a><a href="#note-step-1-first-line-immunotherapy-start-at-the-probable-stage-do-not-wait" class="toc">Step 1 — first-line immunotherapy (start at the probable stage — do not wait for antibodies)</a><a href="#note-step-2-second-line-immunotherapy-earlier-reassessment-in-severe-disease" class="toc">Step 2 — second-line immunotherapy (earlier reassessment in severe disease)</a><a href="#note-step-3-tumor-screening-at-the-initial-evaluation-do-not-wait-for-antibod" class="toc">Step 3 — tumor screening (at the initial evaluation — do not wait for antibody results)</a><a href="#note-meningococcal-disease-in-trainees-treat-isolate-report" class="toc">Meningococcal disease in trainees — treat, isolate, report</a><a href="#note-tick-borne-and-arboviral-missouri-and-the-ozarks" class="toc">Tick-borne and arboviral — Missouri and the Ozarks</a><a href="#note-back-from-deployment-or-overseas-travel" class="toc">Back from deployment or overseas travel</a><a href="#immunocompromised-patient-two-additional-night-shift-traps" class="toc">Immunocompromised patient — two additional night-shift traps</a>
+  <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-step-1-empiric-antibiotics-dexamethasone-before-the-lp-if-needed" class="toc">Step 1 — empiric antibiotics + dexamethasone (before the LP if needed)</a><a href="#note-step-2-narrow-by-organism-set-the-duration" class="toc">Step 2 — narrow by organism; set the duration</a><a href="#note-step-1-empiric-iv-acyclovir-do-not-wait-for-lp-mri-or-pcr" class="toc">Step 1 — empiric IV acyclovir (do not wait for LP, MRI, or PCR)</a><a href="#note-step-2-tailor-by-pcr-know-when-to-re-tap" class="toc">Step 2 — tailor by PCR; know when to re-tap</a><a href="#note-step-1-empiric-antibiotics-by-presumed-source" class="toc">Step 1 — empiric antibiotics by presumed source</a><a href="#note-step-2-duration-aspiration-excision" class="toc">Step 2 — duration, aspiration, excision</a><a href="#note-step-1-induction-antifungals" class="toc">Step 1 — induction antifungals</a><a href="#note-step-2-manage-the-pressure-with-serial-therapeutic-lps" class="toc">Step 2 — manage the pressure with serial therapeutic LPs</a><a href="#note-step-3-consolidation-maintenance-and-art-timing" class="toc">Step 3 — consolidation, maintenance, and ART timing</a><a href="#note-step-1-empiric-anti-tb-therapy-dexamethasone-a-treatment-emergency" class="toc">Step 1 — empiric anti-TB therapy + dexamethasone (a treatment emergency)</a><a href="#note-step-2-pressure-hydrocephalus-and-escalation" class="toc">Step 2 — pressure, hydrocephalus, and escalation</a><a href="#note-step-1-high-dose-iv-penicillin-for-symptomatic-neurosyphilis" class="toc">Step 1 — high-dose IV penicillin for symptomatic neurosyphilis</a><a href="#note-step-1-classify-with-imaging-serology" class="toc">Step 1 — classify with imaging + serology</a><a href="#note-step-2-anthelminthics-steroids-guideline-regimens-not-a-patient-specific" class="toc">Step 2 — anthelminthics + steroids (guideline regimens, not a patient-specific prescription)</a><a href="#note-step-3-when-to-avoid-or-defer-anthelminthics" class="toc">Step 3 — when to avoid or defer anthelminthics</a><a href="#diagnostic-criteria-graus-2016-syndrome-specific-not-one-universal-scale" class="toc">Diagnostic criteria (Graus 2016 — syndrome-specific, not one universal scale)</a><a href="#note-step-1-first-line-immunotherapy-start-at-the-probable-stage-do-not-wait" class="toc">Step 1 — first-line immunotherapy (start at the probable stage — do not wait for antibodies)</a><a href="#note-step-2-second-line-immunotherapy-earlier-reassessment-in-severe-disease" class="toc">Step 2 — second-line immunotherapy (earlier reassessment in severe disease)</a><a href="#note-step-3-tumor-screening-at-the-initial-evaluation-do-not-wait-for-antibod" class="toc">Step 3 — tumor screening (at the initial evaluation — do not wait for antibody results)</a><a href="#note-meningococcal-disease-in-trainees-treat-isolate-report" class="toc">Meningococcal disease in trainees — treat, isolate, report</a><a href="#note-tick-borne-and-arboviral-missouri-and-the-ozarks" class="toc">Tick-borne and arboviral — Missouri and the Ozarks</a><a href="#note-back-from-deployment-or-overseas-travel" class="toc">Back from deployment or overseas travel</a>
+  <a class="row" href="../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="neuroinfections">Neuroinfections<a class="headerlink" href="#neuroinfections" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: October 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> fever plus a neurologic syndrome is a CNS infection until proven otherwise —
+obtain blood/CSF specimens promptly when safe, but <strong>never delay indicated antimicrobials for <abbr title="Lumbar Puncture">LP</abbr> or imaging</strong>, and when the picture is subacute encephalopathy, run the
+infectious and autoimmune workups in parallel.</p>
+<div class="admonition danger" id="note-red-flags-treat-first-prove-later">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Red flags — treat first, prove later</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Pattern</th>
+<th scope="col">Worry</th>
+<th scope="col">Do now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Pattern">Fever + neck stiffness + altered mentation</td>
+<td data-col="Worry">Acute bacterial meningitis</td>
+<td data-col="Do now">Blood cultures if no delay, <strong>antibiotics now with dexamethasone when indicated</strong> — never delay for <abbr title="Lumbar Puncture">LP</abbr> or CT</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Trainee or barracks resident</strong> + fever + petechial/purpuric rash or meningism</td>
+<td data-col="Worry"><strong>Meningococcal disease</strong></td>
+<td data-col="Do now"><strong>Ceftriaxone 2 g IV now</strong>, droplet precautions, <strong>call preventive medicine</strong> for contact prophylaxis — <a href="#military-and-regional-exposures">below</a></td>
+</tr>
+<tr>
+<td data-col="Pattern">Fever + encephalopathy or seizures <strong>after deployment or travel to a malaria zone</strong></td>
+<td data-col="Worry"><strong>Cerebral malaria</strong></td>
+<td data-col="Do now">Smears/rapid antigen now; <strong>IV artesunate</strong> — <a href="#military-and-regional-exposures">below</a></td>
+</tr>
+<tr>
+<td data-col="Pattern">Febrile encephalopathy + aphasia / focal deficit / seizures (temporal lobe)</td>
+<td data-col="Worry">HSV encephalitis</td>
+<td data-col="Do now"><strong>IV acyclovir immediately</strong> — do not wait for <abbr title="Lumbar Puncture">LP</abbr>, MRI, or PCR</td>
+</tr>
+<tr>
+<td data-col="Pattern">Headache + fever + focal deficit or seizure</td>
+<td data-col="Worry">Brain abscess</td>
+<td data-col="Do now">Blood cultures, empiric abx, urgent neurosurgical + ID assessment</td>
+</tr>
+<tr>
+<td data-col="Pattern">HIV + subacute headache, often with raised <abbr title="Intracranial Pressure">ICP</abbr></td>
+<td data-col="Worry">Cryptococcal meningitis</td>
+<td data-col="Do now"><abbr title="Lumbar Puncture">LP</abbr> with <strong>opening pressure</strong>; induction antifungals + serial therapeutic LPs</td>
+</tr>
+<tr>
+<td data-col="Pattern">Subacute meningitis + cranial neuropathies / hydrocephalus / low CSF glucose</td>
+<td data-col="Worry">TB meningitis</td>
+<td data-col="Do now"><strong>Treatment emergency</strong> — empiric <abbr title="Isoniazid, Rifampin, Pyrazinamide, Ethambutol">HRZE</abbr> after specimens; add dexamethasone</td>
+</tr>
+<tr>
+<td data-col="Pattern">Subacute memory loss / psychiatric change + seizures or movement disorder</td>
+<td data-col="Worry">Autoimmune encephalitis</td>
+<td data-col="Do now">MRI/EEG/<abbr title="Lumbar Puncture">LP</abbr> + <strong>paired serum/CSF antibody panels</strong>; start immunotherapy at the probable stage — do not wait for antibodies</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p>For procedural safety and interpreting a bloody tap, see <a href="../presentation/lumbar-puncture/"><abbr title="Lumbar Puncture">LP</abbr> and CSF interpretation</a>.</p>
+<h2 id="rapid-approach">Rapid approach<a class="headerlink" href="#rapid-approach" title="Permanent link">¶</a></h2>
+<div class="admonition danger" id="note-suspected-meningitis-or-encephalitis">
+<p aria-level="3" class="admonition-title" role="heading">Suspected meningitis or encephalitis</p>
+<p><strong>Stabilize and treat immediately.</strong> Draw blood cultures if this costs no time. Do <abbr title="Lumbar Puncture">LP</abbr> first only if immediately safe and it will not meaningfully delay therapy. <strong>Never wait for imaging, <abbr title="Lumbar Puncture">LP</abbr> or transfer to start indicated treatment.</strong></p>
+<ul>
+<li><strong>Suspected acute bacterial meningitis</strong> → <a href="./#acute-bacterial-meningitis-adults">empiric IV antibiotics now</a>. If <abbr title="Lumbar Puncture">LP</abbr> is feasible, give IV dexamethasone just before or with the first dose unless contraindicated. If <abbr title="Lumbar Puncture">LP</abbr> cannot be performed, consider dexamethasone when suspicion is strong and there is no contraindication. Never hold antibiotics for steroids. <a href="./#acute-bacterial-meningitis-adults">Dose, missed timing and stopping rules</a>.</li>
+<li><strong>Suspected encephalitis</strong> → <a href="./#hsv-encephalitis-adults">start IV acyclovir immediately</a>. If both syndromes are plausible, <strong>cover both</strong>. <a href="./#note-step-2-tailor-by-pcr-know-when-to-re-tap">Early negative HSV PCR?</a></li>
+<li><strong>Image before <abbr title="Lumbar Puncture">LP</abbr></strong> for coma, GCS <strong>&lt;10</strong>, focal signs including cranial nerve deficits, papilledema, new adult seizure or severe immunocompromise (WHO). Also image for a known or suspected intracranial mass, abnormal pupils or rapidly or progressively falling consciousness. If indicated imaging is unavailable, defer <abbr title="Lumbar Puncture">LP</abbr> and escalate. Otherwise avoid routine CT for meningitis.</li>
+<li><strong>HIV with suspected first <a href="./#cryptococcal-meningitis-hiv-positive-adults">cryptococcal meningitis</a></strong> → do not delay <abbr title="Lumbar Puncture">LP</abbr> solely for immune status. Measure opening pressure and send cryptococcal antigen promptly if otherwise safe.</li>
+</ul>
+<p><strong>For everyone</strong> — check <a href="../presentation/lumbar-puncture/#what-to-do-in-order">stability, herniation and bleeding risks</a>. Obtain CSF as soon as safe.</p>
+<p>Adult community-acquired disease outside epidemics. Follow stricter local imaging rules. Seek urgent ID input for immunocompromise, recent neurosurgery or CSF hardware. <a href="https://www.ncbi.nlm.nih.gov/sites/books/NBK614844/">WHO</a> · <a href="https://www.nice.org.uk/guidance/NG240/chapter/recommendations">NICE</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42854782/">Adult encephalitis guideline</a></p>
+</div>
+<ol>
+<li><strong>Resuscitate and draw blood cultures ×2</strong> — then start empiric antimicrobials immediately.
+   If <abbr title="Lumbar Puncture">LP</abbr> is immediately safe and causes no clinically significant delay, obtain it first;
+   otherwise give treatment now and sample as soon as safe.</li>
+<li><strong>Classify the syndrome:</strong> acute meningitic (hours–days) → bacterial; febrile encephalopathy
+   → HSV; focal lesion with fever → abscess; HIV + raised <abbr title="Intracranial Pressure">ICP</abbr> → cryptococcal; subacute/chronic
+   meningitis → TB/fungal; subacute encephalopathy → autoimmune.</li>
+<li><strong>Image when indicated, then <abbr title="Lumbar Puncture">LP</abbr> when safe</strong> — and <strong>measure the opening pressure at every <abbr title="Lumbar Puncture">LP</abbr></strong>.</li>
+<li><strong>Route to the syndrome orderset below</strong>; tailor once CSF, serology, and cultures return.</li>
+<li><strong>Treat the complications in parallel:</strong> raised <abbr title="Intracranial Pressure">ICP</abbr>, seizures, hydrocephalus, hyponatremia.</li>
+</ol>
+<hr/>
+<h2 id="the-prescriptive-flow-what-i-want-done-in-order">The prescriptive flow (what I want done, in order)<a class="headerlink" href="#the-prescriptive-flow-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Blood cultures → empiric antimicrobials + adjunctive steroids (where indicated) — now.</strong></li>
+<li><strong>Apply the <a href="../presentation/lumbar-puncture/">imaging and <abbr title="Lumbar Puncture">LP</abbr> safety checks</a></strong> and measure opening pressure when safe.</li>
+<li><strong>Send the syndrome-specific tests</strong> (CSF profile, PCR, cryptococcal antigen, Xpert Ultra,
+   VDRL, antibody panels) — but do not wait for results to treat.</li>
+<li><strong>Control pressure and seizures</strong> while antimicrobials work; get neurosurgery involved early
+   for abscess, hydrocephalus, or uncontrolled <abbr title="Intracranial Pressure">ICP</abbr>.</li>
+<li><strong>Narrow and set the duration</strong> once the organism (or antibody) is known; arrange follow-up
+   imaging, repeat LPs, and secondary prophylaxis where indicated.</li>
+</ol>
+<hr/>
+<h2 id="acute-bacterial-meningitis-adults">Acute bacterial meningitis (adults)<a class="headerlink" href="#acute-bacterial-meningitis-adults" title="Permanent link">¶</a></h2>
+<p>Community-acquired disease outside epidemics. Apply the <a href="#rapid-approach">adjunctive steroid criteria</a>. For advanced HIV, benefit is unproven. Seek urgent ID guidance. Do not use adjunctive steroids for cerebral malaria. Never delay antibiotics.</p>
+<div class="admonition orderset" id="note-step-1-empiric-antibiotics-dexamethasone-before-the-lp-if-needed">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — empiric antibiotics + dexamethasone (before the <abbr title="Lumbar Puncture">LP</abbr> if needed)</p>
+<ul>
+<li><strong>Blood cultures ×2</strong> — draw first, but never delay antibiotics for them.</li>
+<li><strong>Dexamethasone 10 mg IV q6h</strong> — give <strong>before or with the first antibiotic dose</strong>, up to
+  4 days; <strong>stop it if CSF is not consistent with bacterial meningitis</strong> (NICE: if delayed <strong>&lt;12 h after antibiotics began</strong>, give promptly; if longer, seek ID advice).
+  NICE continues dexamethasone for pneumococcus/Hib and stops it for other identified organisms.</li>
+<li><strong>Vancomycin 15–20 mg/kg IV q8–12h</strong> (IDSA: 30–45 mg/kg/day in divided doses; a
+  <strong>20–35 mg/kg loading dose</strong> is common in the critically ill) — actual body weight, adjust
+  for renal function, <strong>trough 15–20 µg/mL or AUC-guided</strong> per pharmacy — <strong>+ ceftriaxone
+  2 g IV q12h</strong> — adults 18–50.</li>
+<li><strong>Add ampicillin 2 g IV q4h</strong> (Listeria cover) if <strong>age &gt;50, pregnant, or
+  immunocompromised</strong>.</li>
+<li>Alternative cephalosporin: <strong>cefotaxime 2 g IV q4–6h</strong>.</li>
+<li><strong>Any encephalitic feature</strong> (confusion out of proportion, focal signs, seizures) → add
+  <strong>acyclovir 10 mg/kg IV q8h</strong> until HSV PCR returns — see <a href="#hsv-encephalitis-adults">HSV encephalitis</a>.</li>
+<li><strong>Image first if indicated</strong> using the <a href="#rapid-approach">adult safety checks</a>. <strong>Never delay antibiotics for CT or <abbr title="Lumbar Puncture">LP</abbr>.</strong></li>
+</ul>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Age / risk</th>
+<th scope="col">Empiric regimen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Age / risk">18–50, immunocompetent</td>
+<td data-col="Empiric regimen">Vancomycin + <strong>ceftriaxone 2 g IV q12h</strong></td>
+</tr>
+<tr>
+<td data-col="Age / risk">&gt;50, pregnant, or immunocompromised</td>
+<td data-col="Empiric regimen">Above + <strong>ampicillin 2 g IV q4h</strong></td>
+</tr>
+<tr>
+<td data-col="Age / risk">Healthcare-associated / post-neurosurgical</td>
+<td data-col="Empiric regimen">Per IDSA 2017 — vancomycin + antipseudomonal β-lactam; tailor fast</td>
+</tr>
+</tbody>
+</table></div>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">CSF</th>
+<th scope="col">Bacterial</th>
+<th scope="col">Viral</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="CSF">Cells</td>
+<td data-col="Bacterial"><strong>Neutrophilic pleocytosis</strong></td>
+<td data-col="Viral">Lymphocytic pleocytosis</td>
+</tr>
+<tr>
+<td data-col="CSF">Glucose</td>
+<td data-col="Bacterial"><strong>Low</strong></td>
+<td data-col="Viral">Normal</td>
+</tr>
+<tr>
+<td data-col="CSF">Protein</td>
+<td data-col="Bacterial"><strong>High</strong></td>
+<td data-col="Viral">Mildly elevated</td>
+</tr>
+<tr>
+<td data-col="CSF">Opening pressure</td>
+<td data-col="Bacterial">Often elevated</td>
+<td data-col="Viral">Usually normal</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p>Treat CNS infection promptly; do not await a routine outpatient authorization. Prolonged antimicrobial therapy, home infusion, immune rescue and follow-up services need their own benefit/site arrangements. Record organism, indication, duration and monitoring. Public-health access pathways for antitoxin or uncommon drugs may differ from the pharmacy benefit.</p>
+<p><a href="../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<div class="admonition orderset" id="note-step-2-narrow-by-organism-set-the-duration">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — narrow by organism; set the duration</p>
+<ul>
+<li>Narrow to organism-directed therapy once cultures/susceptibilities return; keep source
+  control (devices, sinuses, ears) moving in parallel.</li>
+<li><strong>Duration is pathogen- and course-specific.</strong> NICE examples in uncomplicated recovered
+  patients: <strong>meningococcus 5 days; pneumococcus 10 days; Hib 7 days (extend to 10 if not
+  recovered); group B streptococcus 14 days; Listeria or Enterobacterales 21 days</strong>.
+  The <strong>10-day NICE vs 7-day conditional WHO</strong> comparison concerns selected cases <strong>without
+  an identified pathogen</strong>, not all bacterial meningitis. Get ID advice for complications.</li>
+<li><strong>Healthcare-associated ventriculitis/meningitis (IDSA 2017):</strong> coagulase-negative
+  staphylococci or <em>S. aureus</em> <strong>10–14 days</strong>; gram-negative bacilli <strong>10–14 days</strong> (some
+  experts treat <strong>21 days</strong>); <strong>repeatedly positive CSF cultures → 10–14 days after the
+  last positive culture</strong>.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="hsv-encephalitis-adults">HSV encephalitis (adults)<a class="headerlink" href="#hsv-encephalitis-adults" title="Permanent link">¶</a></h2>
+<p>Febrile encephalopathy with confusion, personality/behavioral change, impaired consciousness,
+aphasia or another focal deficit, or new seizures — <strong>start acyclovir on suspicion</strong>. A normal
+early CSF cell count does <strong>not</strong> exclude it.</p>
+<div class="admonition orderset" id="note-step-1-empiric-iv-acyclovir-do-not-wait-for-lp-mri-or-pcr">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — empiric IV acyclovir (do not wait for <abbr title="Lumbar Puncture">LP</abbr>, MRI, or PCR)</p>
+<ul>
+<li><strong>Acyclovir 10 mg/kg IV q8h</strong> — start immediately; <strong>infuse each dose over ≥1 hour</strong>
+  (never rapid/bolus push); maintain hydration; monitor renal function; adjust for renal
+  impairment; dose by ideal body weight in obesity.</li>
+<li><strong>Duration 14–21 days:</strong> 14 days for an immunocompetent adult with a good response;
+  <strong>21 days if immunocompromised</strong>. (The U.S. label still lists 10 days — contemporary
+  encephalitis guidance is 14–21.)</li>
+<li>Response or complications may warrant specialist-guided extension.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-tailor-by-pcr-know-when-to-re-tap">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — tailor by PCR; know when to re-tap</p>
+<ul>
+<li>Record symptom onset and specimen time. If repeating, set the date and name the clinician responsible for reviewing PCR and continuing or stopping treatment.</li>
+<li><strong>HSV PCR negative but suspicion high:</strong> <strong>continue acyclovir</strong> and repeat CSF HSV PCR in
+  <strong>3–7 days</strong> — an early negative (first days of illness) does <strong>not</strong> rule out HSV
+  encephalitis.</li>
+<li><strong>HSV PCR positive and improving:</strong> consider repeat CSF PCR near end of therapy <strong>only</strong>
+  if the response is inadequate or the course is complicated; if PCR stays positive,
+  continue IV treatment and reassess with infectious diseases.</li>
+<li><strong>Routine end-of-treatment <abbr title="Lumbar Puncture">LP</abbr> is not required</strong> (U.S. IDSA approach; UK guidance differs
+  and favors an end-of-course <abbr title="Lumbar Puncture">LP</abbr> with continued treatment while PCR stays positive).</li>
+<li><strong>Two negative PCRs with persistent suspicion:</strong> reassess CSF timing/quality, MRI, and
+  EEG — then broaden to alternative infectious and <strong>autoimmune</strong> diagnoses with
+  specialists.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="brain-abscess-adults">Brain abscess (adults)<a class="headerlink" href="#brain-abscess-adults" title="Permanent link">¶</a></h2>
+<p>Urgent neurosurgical + ID assessment; blood cultures; abscess material for aerobic/anaerobic
+culture when feasible. <strong>For common community-acquired bacterial abscesses, ceftriaxone + metronidazole is a backbone;</strong>
+vancomycin and cefepime are scenario-specific additions.</p>
+<div class="admonition orderset" id="note-step-1-empiric-antibiotics-by-presumed-source">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — empiric antibiotics by presumed source</p>
+<ul>
+<li><strong>Sinusitis source:</strong> <strong>ceftriaxone 2 g IV q12h</strong> + <strong>metronidazole 500 mg IV q8h</strong>.
+  Add vancomycin if S. aureus/MRSA is plausible; assess the sinus focus for source control.</li>
+<li><strong>Otitis/mastoiditis source:</strong> <strong>ceftriaxone + metronidazole</strong> as above. If Pseudomonas is
+  a credible concern (especially extension from otitis externa): <strong>cefepime 2 g IV q8h</strong> in
+  place of ceftriaxone, <strong>retaining metronidazole</strong>; adjust for renal function.</li>
+<li><strong>Hematogenous source:</strong> <strong>ceftriaxone + metronidazole</strong> until the distant source is
+  established; <strong>add vancomycin</strong> with bacteremia, endocarditis, or another staphylococcal
+  source. Seek and treat the source — confirmed endocarditis gets organism-directed
+  therapy, not automatic continuation of the full empiric regimen.</li>
+<li><strong>Metronidazole's role:</strong> anaerobic coverage with good abscess penetration; it does <strong>not</strong>
+  replace the cephalosporin's aerobic coverage. Vancomycin is an addition for suspected
+  staphylococcal infection, not a metronidazole substitute.</li>
+<li>Do <strong>not</strong> delay treatment for sepsis, neurologic deterioration, impending herniation,
+  or imminent rupture. (In a stable patient, ESCMID conditionally allows withholding
+  antibiotics only if aspiration/excision happens promptly, preferably within 24 h, to
+  improve diagnostic yield.)</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-duration-aspiration-excision">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — duration, aspiration, excision</p>
+<ul>
+<li><strong>Duration:</strong> aspirated or medically managed bacterial abscess — <strong>6–8 weeks of IV therapy</strong>,
+  individualized to pathogen, drainage, course, and interval imaging. After <strong>complete
+  excision</strong>, ~4 weeks; shorter courses are expert opinion only, not a rule.</li>
+<li><strong>Aspiration is preferred for most</strong> presumed bacterial abscesses: diagnostic pus, reduces
+  the collection, reaches deep lesions with less tissue disruption (repeat aspiration may be
+  needed). Get neurosurgical source control as soon as feasible.</li>
+<li><strong>Excision is considered for:</strong> superficial lesion in non-eloquent tissue, selected
+  posterior-fossa lesions, difficult organisms (Nocardia, fungi), or a lesion not controlled
+  by aspiration. <strong>No single size cutoff</strong> decides — mass effect, location, accessibility,
+  diagnostic uncertainty, and response guide the choice.</li>
+<li>Evidence is insufficient to recommend routine early oral step-down.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="cryptococcal-meningitis-hiv-positive-adults">Cryptococcal meningitis (HIV-positive adults)<a class="headerlink" href="#cryptococcal-meningitis-hiv-positive-adults" title="Permanent link">¶</a></h2>
+<p>Three-phase therapy — <strong>induction, consolidation, maintenance</strong> — plus <strong>active pressure
+management with serial therapeutic LPs</strong>. Acetazolamide, mannitol, and routine steroids are
+<strong>not</strong> substitutes for CSF drainage.</p>
+<div class="admonition orderset" id="note-step-1-induction-antifungals">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — induction antifungals</p>
+<ul>
+<li><strong>Resource-rich setting (close inpatient monitoring):</strong> <strong>liposomal amphotericin B 3–4
+  mg/kg IV daily</strong> + <strong>flucytosine 25 mg/kg PO four times daily</strong> — <strong>for 2 weeks</strong>.
+  Monitor renal function, blood counts, drug levels when available.</li>
+<li><strong>Resource-limited setting (AMBITION regimen):</strong> <strong>liposomal amphotericin B 10 mg/kg IV
+  once on day 1</strong> + <strong>flucytosine 25 mg/kg PO four times daily</strong> + <strong>fluconazole 1,200 mg
+  PO daily for 14 days</strong>. The single amphotericin dose is <strong>not</strong> stand-alone — it depends
+  on both oral drugs.</li>
+<li>Adding flucytosine to amphotericin B gives faster fungal clearance and improves survival.
+  Liposomal amphotericin B is preferred where resources allow (less nephrotoxicity);
+  amphotericin B deoxycholate <strong>0.7–1.0 mg/kg/day</strong> remains the mainstay where cost is
+  limiting.</li>
+<li>If the patient stays unstable or CSF culture stays positive, continue induction/intensified
+  treatment rather than stepping down.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-manage-the-pressure-with-serial-therapeutic-lps">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — manage the pressure with serial therapeutic LPs</p>
+<ul>
+<li><strong>Measure opening pressure at the diagnostic <abbr title="Lumbar Puncture">LP</abbr> and at every subsequent <abbr title="Lumbar Puncture">LP</abbr>.</strong> An opening
+  pressure <strong>≥25 cm H₂O</strong> is associated with more complications — but <strong>do not use 25 cm
+  H₂O as a reason to withhold drainage from a symptomatic patient</strong>.</li>
+<li>Treat headache or neurologic signs of raised pressure promptly: drain enough CSF to
+  <strong>reduce pressure by at least half or to &lt;20 cm H₂O</strong>.</li>
+<li><strong>Repeat therapeutic LPs at least daily</strong> while symptoms or raised pressure persist;
+  consider an early repeat <abbr title="Lumbar Puncture">LP</abbr> even after a lower initial reading — pressure can rise later.</li>
+<li><strong>When daily LPs fail or cannot be tolerated:</strong> a <strong>temporary lumbar drain</strong> or
+  <strong>ventriculostomy</strong>; a <strong>ventriculoperitoneal shunt</strong> only when pressure stays raised
+  despite appropriate antifungal therapy and serial drainage (IDSA 2010). Involve
+  neurosurgery early.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-consolidation-maintenance-and-art-timing">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — consolidation, maintenance, and ART timing</p>
+<ul>
+<li><strong>Consolidation:</strong> <strong>fluconazole 800 mg PO daily for at least 8 weeks</strong>; in a stable
+  patient, NIH allows <strong>400 mg daily once CSF cultures are sterile and ART has begun</strong>.
+  Get a <strong>repeat <abbr title="Lumbar Puncture">LP</abbr> with CSF fungal culture</strong> during/at the end of induction — a
+  persistently positive cryptococcal antigen alone does not prove treatment failure.</li>
+<li><strong>Maintenance:</strong> <strong>fluconazole 200 mg PO daily for at least 1 year</strong> from the start of
+  antifungal therapy. Stop only when the patient is <strong>asymptomatic + CD4 ≥100 cells/mm³ +
+  suppressed HIV RNA on effective ART</strong>; restart if CD4 falls below 100.</li>
+<li><strong>ART timing — defer, don't rush:</strong> for a patient not already on ART, <strong>do not initiate
+  immediately</strong>; NIH recommends <strong>deferring ART until 4–6 weeks after antifungals begin</strong>,
+  individualized to clinical improvement, pressure control, and preferably CSF culture
+  sterility. Early ART increased mortality (COAT trial) — the opposite of most OIs.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="tb-meningitis-adults">TB meningitis (adults)<a class="headerlink" href="#tb-meningitis-adults" title="Permanent link">¶</a></h2>
+<p>A <strong>treatment emergency</strong>: start antituberculous therapy promptly after specimens are drawn —
+<strong>do not wait</strong> for smear, molecular, or culture confirmation.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Finding</th>
+<th scope="col">Typical <abbr title="Tuberculous Meningitis">TBM</abbr> pattern</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Finding">CSF</td>
+<td data-col="Typical TBM pattern"><strong>Lymphocytic pleocytosis, high protein, low glucose</strong></td>
+</tr>
+<tr>
+<td data-col="Finding">Opening pressure</td>
+<td data-col="Typical TBM pattern"><strong>Measure it</strong>; no validated <abbr title="Tuberculous Meningitis">TBM</abbr>-specific cutoff — follow exam and imaging, not pressure alone</td>
+</tr>
+<tr>
+<td data-col="Finding">Direct tests</td>
+<td data-col="Typical TBM pattern"><strong>Xpert MTB/RIF Ultra</strong> is the preferred rapid initial test; send <strong>AFB smear</strong> (usually insensitive), <strong>mycobacterial culture</strong> (confirms + susceptibility)</td>
+</tr>
+<tr>
+<td data-col="Finding">Yield tip</td>
+<td data-col="Typical TBM pattern"><strong>≥6 mL of CSF for TB testing</strong> improves yield; if CSF is scarce, prioritize the molecular test</td>
+</tr>
+<tr>
+<td data-col="Finding">Negative tests</td>
+<td data-col="Typical TBM pattern"><strong>Negative smear, Ultra/Xpert, or culture does NOT rule out <abbr title="Tuberculous Meningitis">TBM</abbr></strong></td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition orderset" id="note-step-1-empiric-anti-tb-therapy-dexamethasone-a-treatment-emergency">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — empiric anti-TB therapy + dexamethasone (a treatment emergency)</p>
+<ul>
+<li><strong>Drug-susceptible <abbr title="Tuberculous Meningitis">TBM</abbr>:</strong> <strong>isoniazid + rifampin + pyrazinamide + ethambutol (<abbr title="Isoniazid, Rifampin, Pyrazinamide, Ethambutol">HRZE</abbr>) daily
+  for 2 months</strong>, then <strong>isoniazid + rifampin (HR) for 7–10 months</strong>. Total <strong>9–12 months</strong>;
+  many experts use 12 months (2HRZE/10HR). Do not substitute shorter pulmonary-TB regimens.</li>
+<li><strong>Daily adult doses (ATS/CDC/IDSA 2016):</strong> <strong>isoniazid 5 mg/kg (max 300 mg)</strong>;
+  <strong>rifampin 10 mg/kg (max 600 mg)</strong>; <strong>pyrazinamide 1,000 / 1,500 / 2,000 mg</strong> and
+  <strong>ethambutol 800 / 1,200 / 1,600 mg</strong> for <strong>40–55 / 56–75 / 76–90 kg</strong>. Add <strong>pyridoxine
+  25–50 mg PO daily</strong> with isoniazid. The <strong>HARVEST trial (2025)</strong> did <strong>not</strong> show a survival benefit from its high-dose
+  rifampin regimen; do not substitute it for standard therapy by default. Involve ID and the local TB program at diagnosis.</li>
+<li><strong>Adjunctive dexamethasone — start with TB treatment</strong> (Thwaites 2004; MRC grade I = GCS
+  15 without focal deficit; II = GCS 11–14, or 15 with a focal deficit; III = GCS ≤10):<ul>
+<li><strong>Grade II–III — 8 weeks:</strong> IV <strong>0.4 mg/kg/day</strong> week 1 → <strong>0.3</strong> week 2 → <strong>0.2</strong>
+  week 3 → <strong>0.1 mg/kg/day</strong> week 4; then oral <strong>4 mg/day</strong>, falling by <strong>1 mg/day each
+  week</strong> over weeks 5–8.</li>
+<li><strong>Grade I — 6 weeks:</strong> IV <strong>0.3 mg/kg/day</strong> week 1 → <strong>0.2 mg/kg/day</strong> week 2; oral
+  <strong>0.1 mg/kg/day</strong> week 3; then oral <strong>3 mg/day</strong>, falling by <strong>1 mg/day each week</strong>
+  over weeks 4–6.</li>
+</ul>
+</li>
+<li>The survival benefit is clearest in people <strong>without HIV</strong>; in HIV-positive adults the
+  benefit was not established, so steroid use there is an individualized discussion.</li>
+<li>Seek respiratory/extraneural specimens; repeat <abbr title="Lumbar Puncture">LP</abbr> <strong>only if safe</strong> when suspicion stays
+  high — and never withhold empiric treatment while searching.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-pressure-hydrocephalus-and-escalation">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — pressure, hydrocephalus, and escalation</p>
+<ul>
+<li><strong>Do not perform serial LPs reflexively</strong> — there is no validated <abbr title="Tuberculous Meningitis">TBM</abbr>-specific
+  opening-pressure cutoff or mandatory serial-<abbr title="Lumbar Puncture">LP</abbr> protocol. Follow the neuro exam and
+  imaging.</li>
+<li>If raised pressure is symptomatic and <abbr title="Lumbar Puncture">LP</abbr> is safe, repeat therapeutic LPs may be considered
+  with specialist input.</li>
+<li><strong>Urgent neurosurgical/neurocritical-care assessment</strong> for obstructive hydrocephalus, mass
+  lesion, or herniation risk. Image for hydrocephalus, declining consciousness, or
+  refractory intracranial hypertension — options include temporary ventricular drainage and,
+  when needed, definitive CSF diversion.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="neurosyphilis-adults">Neurosyphilis (adults)<a class="headerlink" href="#neurosyphilis-adults" title="Permanent link">¶</a></h2>
+<p>A <strong>clinical and laboratory diagnosis</strong> — never a serum titer or a single CSF result alone.
+In an adult with compatible neurologic findings (meningitis, cranial neuropathy, stroke,
+cognitive change): serum serology <strong>and</strong> <abbr title="Lumbar Puncture">LP</abbr>.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Test</th>
+<th scope="col">What it tells you</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Test"><strong>Serum RPR or VDRL (quantitative)</strong></td>
+<td data-col="What it tells you">Baseline titer for follow-up</td>
+</tr>
+<tr>
+<td data-col="Test"><strong>Serum treponemal test</strong> (TP-<abbr title="Prior Authorization">PA</abbr> or immunoassay)</td>
+<td data-col="What it tells you">Confirms syphilis exposure; may stay reactive after treated disease — does not by itself establish active CNS disease</td>
+</tr>
+<tr>
+<td data-col="Test"><strong>CSF-VDRL</strong></td>
+<td data-col="What it tells you"><strong>Reactive = diagnostic</strong> (without substantial blood contamination) in a patient with neuro signs; <strong>highly specific but insensitive — a negative does NOT exclude neurosyphilis</strong></td>
+</tr>
+<tr>
+<td data-col="Test"><strong>CSF-RPR</strong></td>
+<td data-col="What it tells you"><strong>Not an interchangeable, FDA-cleared substitute</strong> for CSF-VDRL</td>
+</tr>
+<tr>
+<td data-col="Test"><strong>CSF FTA-ABS / TP-<abbr title="Prior Authorization">PA</abbr></strong></td>
+<td data-col="What it tells you">Positive is less specific than CSF-VDRL; <strong>a negative makes neurosyphilis highly unlikely</strong>, especially with nonspecific symptoms</td>
+</tr>
+<tr>
+<td data-col="Test"><strong>CSF pleocytosis</strong></td>
+<td data-col="What it tells you">&gt;5 WBC/mm³ is nonspecific; in HIV, <strong>&gt;20 WBC/mm³</strong> may improve specificity — not a stand-alone diagnostic rule</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition orderset" id="note-step-1-high-dose-iv-penicillin-for-symptomatic-neurosyphilis">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — high-dose IV penicillin for symptomatic neurosyphilis</p>
+<ul>
+<li><strong>Aqueous crystalline penicillin G 18–24 million units/day IV</strong> — as <strong>3–4 million units
+  every 4 hours</strong> or by continuous infusion — <strong>for 10–14 days</strong>. IM benzathine penicillin
+  G alone does <strong>not</strong> replace this regimen.</li>
+<li><strong>Ocular and otic syphilis get the same regimen even when CSF is normal</strong>; confirmed
+  isolated ocular or auditory disease with an otherwise normal neuro exam does not change
+  the treatment. Arrange prompt <strong>ophthalmology or otolaryngology assessment</strong>
+  respectively before treatment when possible.</li>
+<li><strong>Adjunctive corticosteroids:</strong> sometimes used for ocular/otic syphilis, but <strong>benefit has
+  not been proven</strong> — not a routine substitute for, and never a reason to delay, penicillin.
+  Any use for a specific inflammatory complication is individualized with the relevant
+  specialist.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="neurocysticercosis-adults">Neurocysticercosis (adults)<a class="headerlink" href="#neurocysticercosis-adults" title="Permanent link">¶</a></h2>
+<p>Diagnose and treat by <strong>lesion location, number, stage, and inflammation/obstruction</strong>. Seizures
+are the most common parenchymal presentation; late-onset epilepsy is a hallmark.</p>
+<div class="admonition orderset" id="note-step-1-classify-with-imaging-serology">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — classify with imaging + serology</p>
+<ul>
+<li><strong>MRI + noncontrast CT:</strong> CT detects small calcifications best; MRI (with 3D volumetric
+  sequences) delineates viable cysts, scolex, edema, ventricular/subarachnoid disease.</li>
+<li><strong>Absolute criteria:</strong> a <strong>visible scolex within a cyst</strong> on CT/MRI; histologic parasite
+  identification; direct visualization of a subretinal cysticercus.</li>
+<li><strong>Serum T. solium EITB/immunoblot is the preferred confirmatory assay</strong> (more sensitive
+  in serum for parenchymal disease, in CSF for extraparenchymal). <strong>Negative does NOT
+  exclude</strong> a single lesion or calcified-only disease; antibody positivity does not prove
+  parasites are viable. Antigen assays (serum/CSF, specialized lab) support <strong>viable</strong>
+  cysticerci and help monitor subarachnoid disease.</li>
+<li><strong>Funduscopic exam before anthelminthics</strong> to exclude intraocular cysticerci.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-anthelminthics-steroids-guideline-regimens-not-a-patient-specific">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — anthelminthics + steroids (guideline regimens, not a patient-specific prescription)</p>
+<ul>
+<li><strong>1–2 viable parenchymal cysts, no elevated <abbr title="Intracranial Pressure">ICP</abbr>:</strong> <strong>albendazole 15 mg/kg/day PO in two
+  divided doses with food, max 1,200 mg/day, for 10–14 days</strong>.</li>
+<li><strong>&gt;2 viable parenchymal cysts (no elevated <abbr title="Intracranial Pressure">ICP</abbr>):</strong> <strong>albendazole 15 mg/kg/day + praziquantel
+  50 mg/kg/day PO</strong> (praziquantel generally in three daily doses) <strong>for 10–14 days</strong> —
+  dual therapy beats monotherapy for cyst resolution. Praziquantel monotherapy is less
+  effective and not preferred.</li>
+<li><strong>Single enhancing lesion:</strong> albendazole 15 mg/kg/day with meals for 1–2 weeks is
+  suggested (weaker evidence).</li>
+<li><strong>Subarachnoid disease:</strong> anthelminthics <strong>plus high-dose anti-inflammatory therapy</strong>,
+  often far longer than parenchymal courses (can exceed a year) — specialist
+  individualization.</li>
+<li><strong>Steroids start BEFORE the cysticidal drugs</strong> whenever antiparasitic therapy is planned.
+  No universal dose: published parenchymal trial regimens include <strong>dexamethasone 0.1
+  mg/kg/day</strong> and <strong>0.2 mg/kg/day</strong>; subarachnoid disease often needs <strong>prolonged, response-guided anti-inflammatory treatment</strong>
+  and a slow taper; <strong>a generic 10-day course is not an adequate default</strong>. Screen for
+  Strongyloides and latent TB when prolonged steroids are likely; monitor CBC and liver
+  enzymes on albendazole courses &gt;14 days.</li>
+<li>Killing cysticerci can transiently worsen inflammation and neurologic symptoms — control
+  seizures, edema, <abbr title="Intracranial Pressure">ICP</abbr>, and hydrocephalus first.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-when-to-avoid-or-defer-anthelminthics">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — when to avoid or defer anthelminthics</p>
+<ul>
+<li><strong>Diffuse cerebral edema / cysticercal encephalitis:</strong> do NOT start cysticidal therapy —
+  it can precipitate fatal herniation. Steroids + <abbr title="Intracranial Pressure">ICP</abbr> control instead.</li>
+<li><strong>Untreated hydrocephalus:</strong> contraindication — CSF diversion or surgery first.</li>
+<li><strong>Intraocular cysticerci:</strong> avoid anthelminthics — <strong>surgical removal</strong>, not antiparasitic
+  drugs; treatment-induced inflammation can threaten vision.</li>
+<li><strong>Calcified-only lesions:</strong> no viable parasite — do NOT give anthelminthics; treat
+  symptoms (including seizures).</li>
+<li><strong>Removable intraventricular cysts:</strong> favor neurosurgical removal; avoid preoperative
+  anthelminthics (can inflame/disrupt the cyst).</li>
+<li><strong>Spinal NCC is not a blanket contraindication</strong> — medical or surgical per cord
+  dysfunction, cyst location, arachnoiditis, and operative feasibility; evaluate cord
+  compromise before starting anthelminthics.</li>
+<li>Antiparasitic treatment is never an emergency — seizures and <abbr title="Intracranial Pressure">ICP</abbr> come first.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="autoimmune-encephalitis-workup-and-treatment-adults">Autoimmune encephalitis — workup and treatment (adults)<a class="headerlink" href="#autoimmune-encephalitis-workup-and-treatment-adults" title="Permanent link">¶</a></h2>
+<p>Suspect AE with <strong>subacute (&lt;3 months) working-memory loss, altered behavior/psychiatric
+symptoms, new seizures, movement disorder, speech dysfunction, catatonia, dysautonomia, or
+central hypoventilation</strong>. Faciobrachial dystonic seizures point toward LGI1. <strong>Normal MRI does
+not exclude AE.</strong> Status epilepticus, hypoventilation, or severe dysautonomia warrants monitored
+inpatient care and early neuroimmunology involvement.</p>
+<p><strong>Phenotype often points to the antibody:</strong></p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Phenotype clue</th>
+<th scope="col">Think</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Phenotype clue">Days-onset viral-type prodrome → early psychiatric features → seizures, movement disorders (orofacial dyskinesias, chorea/dystonia), dysautonomia/hypoventilation</td>
+<td data-col="Think"><strong>NMDA-R</strong></td>
+</tr>
+<tr>
+<td data-col="Phenotype clue">&gt;40 y, weeks-onset faciobrachial dystonic seizures + amnesia, disorientation, hyponatremia</td>
+<td data-col="Think"><strong>LGI1</strong> (the commonest autoimmune limbic encephalitis in older adults; NMDA-R is commoner overall)</td>
+</tr>
+<tr>
+<td data-col="Phenotype clue">Males &gt;60 y, limbic features, neuromyotonia, Morvan syndrome</td>
+<td data-col="Think"><strong>CASPR2</strong></td>
+</tr>
+<tr>
+<td data-col="Phenotype clue">Limbic encephalitis with prominent early seizures (strong <abbr title="Small-Cell Lung Cancer">SCLC</abbr> association)</td>
+<td data-col="Think"><strong>GABA-B-R</strong></td>
+</tr>
+<tr>
+<td data-col="Phenotype clue">Refractory seizures/status with multifocal MRI lesions</td>
+<td data-col="Think"><strong>GABA-A-R</strong></td>
+</tr>
+<tr>
+<td data-col="Phenotype clue">Limbic encephalitis</td>
+<td data-col="Think"><strong>AMPA-R</strong></td>
+</tr>
+<tr>
+<td data-col="Phenotype clue">Insidious, often paraneoplastic, poorer immunotherapy response</td>
+<td data-col="Think">Intracellular/onconeural: <strong>Hu, Yo, Ri, Ma2, CV2/CRMP5, amphiphysin, GAD65</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="diagnostic-criteria-graus-2016-syndrome-specific-not-one-universal-scale">Diagnostic criteria (Graus 2016 — syndrome-specific, not one universal scale)<a class="headerlink" href="#diagnostic-criteria-graus-2016-syndrome-specific-not-one-universal-scale" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Classification</th>
+<th scope="col">Key requirements</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Classification"><strong>Possible AE</strong></td>
+<td data-col="Key requirements">&lt;3 months of working-memory deficit, altered mental status, or psychiatric symptoms; <strong>≥1</strong> of: new focal CNS finding, otherwise-unexplained seizure, CSF pleocytosis (&gt;5 WBC/mm³), or MRI suggestive of encephalitis; reasonable exclusion of alternatives</td>
+</tr>
+<tr>
+<td data-col="Classification"><strong>Probable antibody-negative AE</strong></td>
+<td data-col="Key requirements">Same subacute core; no better-defined AE syndrome; no well-characterized antibodies in serum <strong>and</strong> CSF; ≥2 of: suggestive MRI, inflammatory CSF (pleocytosis, CSF-specific oligoclonal bands, elevated IgG index), or inflammatory brain biopsy; exclusion of alternatives</td>
+</tr>
+<tr>
+<td data-col="Classification"><strong>Probable anti-NMDAR encephalitis</strong></td>
+<td data-col="Key requirements">Rapid onset of ≥4 of 6 groups — behavior/cognition, speech, seizures, movement, consciousness, autonomic dysfunction/hypoventilation — plus abnormal EEG or inflammatory CSF; exclusion of alternatives (3 groups with a systemic teratoma can also qualify)</td>
+</tr>
+<tr>
+<td data-col="Classification"><strong>Definite AE</strong></td>
+<td data-col="Key requirements">Syndrome-specific: definite anti-NMDAR requires a compatible symptom group + IgG anti-GluN1 in CSF with alternatives excluded; definite autoimmune <strong>limbic</strong> encephalitis can be diagnosed without an antibody — subacute limbic symptoms + bilateral medial-temporal T2/FLAIR changes + temporal EEG abnormality or CSF pleocytosis + exclusion of alternatives</td>
+</tr>
+</tbody>
+</table></div>
+<p>A negative panel alone does not establish "probable seronegative AE"; conversely, absence of an
+antibody does not exclude clinically well-supported disease.</p>
+<h3 id="antibody-panels-paired-serum-and-csf">Antibody panels — paired serum AND CSF<a class="headerlink" href="#antibody-panels-paired-serum-and-csf" title="Permanent link">¶</a></h3>
+<ul>
+<li><strong>Cell-surface/synaptic:</strong> NMDA-R (GluN1), LGI1, CASPR2, AMPA-R, GABA-A-R, GABA-B-R, DPPX,
+  mGluR5, GlyR, dopamine-2 receptor.</li>
+<li><strong>Astrocytic/demyelinating:</strong> <abbr title="Aquaporin-4">AQP4</abbr>-IgG, <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-IgG, GFAP-IgG — phenotype-directed (optic neuritis,
+  myelitis, <abbr title="Acute Disseminated Encephalomyelitis">ADEM</abbr>-like, cortical/brainstem lesions), not routine AE-panel substitutes.</li>
+<li><strong>Intracellular/onconeural (paraneoplastic):</strong> GAD65, Hu (ANNA-1), Yo (PCA-1), Ri (ANNA-2),
+  Ma2, CV2/CRMP5, amphiphysin, SOX1, Tr, KLHL11.</li>
+<li><strong>CSF is more sensitive/specific for NMDA-R; LGI1 sensitivity is often higher in serum</strong> — test
+  both. Commercial kits carry a high false-positive rate, especially serum-only (~1% of control
+  sera); confirm with a second method in a reference lab when the picture is unclear.</li>
+<li>Support with CSF analysis (oligoclonal bands, IgG index, antibody-specific indices) and
+  routine infectious exclusion (HSV, VZV, enterovirus PCR).</li>
+</ul>
+<div class="admonition orderset" id="note-step-1-first-line-immunotherapy-start-at-the-probable-stage-do-not-wait">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — first-line immunotherapy (start at the probable stage — do not wait for antibodies)</p>
+<ul>
+<li><strong>IV methylprednisolone 1 g IV daily for 3–5 days</strong> — a first-line option after
+  appropriate infectious evaluation; often followed by an oral taper with PJP and
+  osteoporosis prophylaxis.</li>
+<li><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> 2 g/kg total IV over 2–5 days</strong> (commonly 0.4 g/kg/day × 5) — combine with steroids
+  in severe disease; preferred when steroids are poorly tolerated.</li>
+<li><strong>Plasma exchange (<abbr title="Plasma Exchange">PLEX</abbr>): 5 exchanges on alternate days over ~10 days</strong> (up to 5–10 in
+  published protocols) — alternative to <abbr title="Intravenous Immunoglobulin">IVIG</abbr> alongside steroids in severe disease; do it
+  before monoclonal B-cell therapies (<abbr title="Plasma Exchange">PLEX</abbr> depletes them).</li>
+<li>For severe AE, <strong>combination first-line therapy</strong> (steroids + <abbr title="Intravenous Immunoglobulin">IVIG</abbr> or <abbr title="Plasma Exchange">PLEX</abbr>) is recommended
+  in the Canadian adult consensus.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-second-line-immunotherapy-earlier-reassessment-in-severe-disease">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — second-line immunotherapy (earlier reassessment in severe disease)</p>
+<ul>
+<li><strong>Rituximab</strong> — preferred second-line (chosen by ~80% of experts; favored for neuronal
+  cell-surface antibody disease): <strong>1,000 mg IV × 2 doses 14 days apart, OR 375 mg/m² IV
+  weekly for 4 weeks</strong>.</li>
+<li><strong>Cyclophosphamide</strong> — favored for suspected T-cell–mediated/classical paraneoplastic
+  disease, with specialist/oncology input; the optimal regimen is not established.
+  Published regimens: <strong>600–1,000 mg/m² IV monthly for 3–6 months</strong>, or <strong>15 mg/kg IV every
+  3 weeks for 4–6 months</strong>. Fertility concerns apply; monitor toxicity.</li>
+<li>Reassess objective response <strong>and the diagnosis</strong> before escalation. In severe AE,
+  <strong>no improvement/worsening after about 5–10 days</strong> of optimized first-line therapy may justify second-line treatment under the <strong>Canadian 2024 consensus</strong>. Other guidance generally uses <strong>2–4 weeks</strong>. Reassess the diagnosis and trajectory with neuroimmunology, and individualize escalation in fulminant disease. <a href="https://doi.org/10.1017/cjn.2024.16">Canadian consensus</a>.</li>
+<li>Refractory/third-line options (plasma-cell or cytokine directed): bortezomib,
+  tocilizumab, daratumumab; emerging agents (inebilizumab, ofatumumab, efgartigimod, CAR-T).</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-tumor-screening-at-the-initial-evaluation-do-not-wait-for-antibod">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — tumor screening (at the initial evaluation — do not wait for antibody results)</p>
+<ul>
+<li><strong>NMDA-R:</strong> an underlying tumor in <strong>~38%</strong> overall — almost always an <strong>ovarian
+  teratoma</strong>, usually mature (benign), most often in women aged 12–45 — <strong>pelvic
+  ultrasound/MRI</strong>, with follow-up imaging; tumor removal accelerates recovery.</li>
+<li><strong>Modality approach:</strong> CT chest/abdomen/pelvis; if negative, <strong>whole-body FDG-PET</strong>;
+  mammography ± breast MRI; testicular ultrasound in men (especially Ma2); PET does not
+  replace dedicated pelvic imaging for a possible teratoma.</li>
+<li><strong>High-risk antibody</strong> (Hu, CV2/CRMP5, Ma2, amphiphysin, GABA-B-R/<abbr title="Small-Cell Lung Cancer">SCLC</abbr>) <strong>or high-risk
+  phenotype</strong> with a negative first screen: <strong>repeat every 4–6 months for 2 years</strong> (2021
+  PNS-Care criteria — the interval the <a href="../nmj/lems/"><abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> page</a> uses); intensify with
+  older age, smoking, or cancer history.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="military-and-regional-exposures">Military and regional exposures<a class="headerlink" href="#military-and-regional-exposures" title="Permanent link">¶</a></h2>
+<p>The exposures this population actually has — recruits in open-bay barracks, field training in
+tick country, and Soldiers back from deployment. Each one changes the empiric plan.</p>
+<div class="admonition orderset" id="note-meningococcal-disease-in-trainees-treat-isolate-report">
+<p aria-level="3" class="admonition-title" role="heading">Meningococcal disease in trainees — treat, isolate, report</p>
+<ul>
+<li><strong>Fever + headache/meningism or a petechial/purpuric rash in a trainee</strong> → <strong>ceftriaxone
+  2 g IV now</strong> (do not wait for <abbr title="Lumbar Puncture">LP</abbr>), <strong>droplet precautions for the first 24 hours</strong> of
+  effective therapy, and <strong>call preventive medicine immediately</strong> — it is reportable, and
+  contact tracing starts the same day.</li>
+<li><strong>Close-contact chemoprophylaxis</strong> (<strong>public-health-defined household/room contacts or direct oral-secretion exposures</strong>
+  in the relevant pre-onset period — ideally within 24 h; not automatically an entire unit): <strong>ciprofloxacin 500 mg PO once</strong>, <strong>or rifampin 600 mg
+  PO q12h × 2 days</strong>, <strong>or ceftriaxone 250 mg IM once</strong> (the choice in pregnancy). Check
+  current CDC/local advisories for ciprofloxacin-resistant strains before relying on it.</li>
+<li><strong>MenACWY at accession lowers but does not abolish the risk</strong> — a vaccinated trainee with
+  this picture is meningococcal until proven otherwise.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-tick-borne-and-arboviral-missouri-and-the-ozarks">
+<p aria-level="3" class="admonition-title" role="heading">Tick-borne and arboviral — Missouri and the Ozarks</p>
+<ul>
+<li><strong>Fever + headache ± confusion after field time, April–September:</strong> start <strong>doxycycline
+  100 mg PO/IV q12h</strong> empirically for <strong>Rocky Mountain spotted fever and ehrlichiosis</strong>
+  (Missouri is a high-incidence state for both); continue <strong>≥3 days after defervescence,
+  minimum 5–7 days</strong>. Do not wait for serology — thrombocytopenia, leukopenia, hyponatremia
+  and transaminitis support it.</li>
+<li><strong>Heartland and Bourbon virus</strong> (Lone Star tick): fever, leukopenia, thrombocytopenia,
+  occasionally meningoencephalitis — <strong>no specific therapy</strong>; supportive care, testing
+  through the state health department/CDC. "Ehrlichiosis" that does not respond to
+  doxycycline is the clue.</li>
+<li><strong>Lyme neuroborreliosis</strong> (uncommon in Missouri — ask about prior postings and leave):
+  facial palsy, radiculoneuritis, or lymphocytic meningitis → <strong>ceftriaxone 2 g IV daily</strong>
+<strong>or doxycycline 100 mg PO BID (or 200 mg once daily)</strong> for <strong>14–21 days</strong> (IDSA/AAN/ACR
+  2020); parenchymal brain or spinal cord disease → IV.</li>
+<li><strong>West Nile neuroinvasive disease</strong> (late summer): meningitis, encephalitis, or acute
+  flaccid paralysis — <strong>CSF WNV IgM</strong>; supportive care only.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-back-from-deployment-or-overseas-travel">
+<p aria-level="3" class="admonition-title" role="heading">Back from deployment or overseas travel</p>
+<ul>
+<li><strong>Fever + encephalopathy, seizures or coma after a malaria zone = cerebral malaria until
+  proven otherwise</strong> — prophylaxis adherence does not exclude it. Thick/thin smears (repeat
+  q12–24h × 3) or rapid antigen <strong>now</strong>; do not wait for confirmation in a sick patient.
+  <strong>IV artesunate 2.4 mg/kg at 0, 12 and 24 h</strong>; reassess smears. Continue daily if needed
+  under CDC guidance until <strong>parasitemia ≤1% and oral treatment is tolerated</strong>, then give a
+  <strong>complete oral follow-on course</strong>. CDC’s <strong>August 2026 update</strong> recommends <strong>5 days/10 doses
+  of artemether-lumefantrine</strong> when used as follow-on for <strong>P. falciparum</strong>. Monitor for
+  delayed hemolytic anemia <strong>weekly through 4 weeks after treatment begins</strong>.</li>
+<li><strong>Animal bite or bat exposure, abroad or at home</strong> — rabies post-exposure prophylaxis if
+  never vaccinated: wound washing, <strong>human rabies immune globulin 20 IU/kg</strong> infiltrated into
+  and around the wound, and <strong>rabies vaccine 1 mL IM (deltoid) on days 0, 3, 7 and 14</strong>
+  (add day 28 if immunocompromised). Previously vaccinated: vaccine on <strong>days 0 and 3</strong>, no
+  HRIG. Clinical rabies is almost uniformly fatal — prevention is the whole game.</li>
+<li>Also by region: <strong>Japanese encephalitis</strong> (Asia), <strong>tick-borne encephalitis</strong> (Europe),
+  <strong>neurocysticercosis</strong> and <strong>TB meningitis</strong> (above).</li>
+</ul>
+</div>
+<hr/>
+<h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Admit:</strong> altered mentation, seizures, focal deficit, elevated opening pressure, respiratory
+  compromise, suspected HSV/<abbr title="Tuberculous Meningitis">TBM</abbr>, or any patient needing IV antimicrobials, serial LPs, or
+  immunotherapy — this is overwhelmingly an inpatient disease family.</li>
+<li><strong>ICU:</strong> status epilepticus, refractory <abbr title="Intracranial Pressure">ICP</abbr>, hydrocephalus, severe dysautonomia or
+  hypoventilation (AE), posterior-fossa abscess, or <abbr title="Tuberculous Meningitis">TBM</abbr> with declining consciousness.</li>
+<li><strong>Follow-up:</strong> repeat LPs (cryptococcal pressure/culture, <abbr title="Tuberculous Meningitis">TBM</abbr> safety), interval imaging
+  (abscess, NCC), serologic follow-up (neurosyphilis titers, cryptococcal consolidation),
+  tumor surveillance (AE/paraneoplastic), and seizure/rehab planning.</li>
+</ul>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Treat and evacuate acute CNS infection or encephalitis as indicated; coordinate public-health/preventive-medicine reporting and targeted exposure management.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> After recovery, assess residual cognition, seizures, motor function and the underlying disease. Infection diagnosis alone does not establish lifelong disability. Use the <a href="../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> Active infection, isolation needs, prolonged treatment, recurrent seizures and immunosuppression may prevent deployment; reassess diagnosis and every continuing drug before clearance. See <a href="../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><em>Written from primary guidelines and trials; source articles are a reading list, not copied.</em></p>
+<ul>
+<li><strong>Steroids ride with the first antibiotic dose</strong> in bacterial meningitis (de Gans/van de
+  Beek) — and stop when CSF says "not bacterial." NICE and WHO durations differ (10 vs 7
+  days); they are not interchangeable.</li>
+<li><strong>Treat HSV encephalitis for 14–21 days, not the 10-day label</strong>, and re-tap in 3–7 days
+  when PCR is negative but suspicion stays high.</li>
+<li><strong>Brain abscess:</strong> ceftriaxone + metronidazole is a common community-acquired backbone; the source
+  picks the third agent (cefepime for credible Pseudomonas, vancomycin for staph). Six to
+  eight weeks IV; aspiration over excision for most.</li>
+<li><strong>Cryptococcal meningitis:</strong> the AMBITION single–high-dose liposomal amphotericin B
+  regimen changed resource-limited induction; pressure is managed with <strong>serial therapeutic
+  LPs, not acetazolamide</strong>; and ART is <strong>deferred 4–6 weeks</strong> — the opposite of most OIs.</li>
+<li><strong>TB meningitis is a treatment emergency</strong> — Xpert Ultra plus empiric <abbr title="Isoniazid, Rifampin, Pyrazinamide, Ethambutol">HRZE</abbr>, with a 6–8
+  week dexamethasone taper whose survival benefit is clearest without HIV.</li>
+<li><strong>Neurocysticercosis:</strong> albendazole + praziquantel beats monotherapy for &gt;2 viable cysts;
+  steroids start <strong>before</strong> the cysticidal drugs; never treat through uncontrolled <abbr title="Intracranial Pressure">ICP</abbr> or
+  hydrocephalus.</li>
+<li><strong>Train for the exposures this force has:</strong> meningococcal disease in barracks (treat, isolate,
+  report, prophylax contacts), rickettsial infection after field time in Missouri (doxycycline
+  before serology), and cerebral malaria in anyone back from a malaria zone (IV artesunate now).</li>
+<li><strong>Autoimmune encephalitis:</strong> start immunotherapy at the <strong>probable</strong> stage on paired
+  serum+CSF panels; a negative panel neither proves seronegative AE nor excludes
+  well-supported disease; <strong>screen for tumor at presentation</strong>, not after the antibodies
+  return.</li>
+</ul>
+<p><strong>Key sources:</strong> WHO 2025 meningitis guidelines; NICE NG240 (2024); IDSA bacterial meningitis
+(2004), healthcare-associated ventriculitis/meningitis (2017), and encephalitis (2008)
+guidelines; ESCMID brain abscess guideline (Bodilsen 2024); NIH cryptococcosis OI guidelines
+(2024); WHO cryptococcal guidelines (2022); AMBITION (Jarvis, NEJM 2022) and COAT (Boulware,
+NEJM 2014); British Infection Society CNS TB guidelines; ATS/CDC/IDSA TB treatment (2016);
+Lancet Infectious Diseases <abbr title="Tuberculous Meningitis">TBM</abbr> guideline (2025); Thwaites dexamethasone <abbr title="Tuberculous Meningitis">TBM</abbr> trial (NEJM 2004);
+CDC syphilis STI and lab guidelines (2021/2024); IDSA/ASTMH neurocysticercosis guidelines
+(2018) and Del Brutto revised criteria (2017); Graus AE criteria (2016), Abboud best-practice
+recommendations (2021), Canadian AE consensus (2024), and paraneoplastic criteria update (2021).</p>
+<h2 id="immunocompromised-patient-two-additional-night-shift-traps">Immunocompromised patient — two additional night-shift traps<a class="headerlink" href="#immunocompromised-patient-two-additional-night-shift-traps" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>HIV-associated cerebral toxoplasmosis:</strong> contrast MRI, CD4 count, Toxoplasma IgG and urgent ID involvement. Typical ring-enhancing lesions may justify an empiric treatment trial while lymphoma and other diagnoses remain in the differential. One NIH-preferred regimen is <strong>TMP 5 mg/kg + SMX 25 mg/kg IV/PO twice daily</strong>, adjusted for organ function, for <strong>at least 6 weeks</strong>, then maintenance until immune-reconstitution criteria are met. Obtain a tissue diagnosis earlier for atypical findings, deterioration during the first week, or absent clinical improvement by <strong>10–14 days</strong>. Do not start steroids merely because lesions enhance; reserve them for clinically significant mass effect/edema.</li>
+<li><strong><abbr title="Progressive Multifocal Leukoencephalopathy">PML</abbr>:</strong> progressive focal deficits in an immunocompromised patient need MRI and CSF <abbr title="John Cunningham Virus">JCV</abbr> PCR; a negative result does not always exclude it. Restore immune function with specialist input (including effective ART in HIV); acyclovir does not treat <abbr title="John Cunningham Virus">JCV</abbr>. Reassess for IRIS if deterioration follows immune recovery.</li>
+</ul>
+<p><strong>2026 infectious encephalitis guideline:</strong> start IV acyclovir promptly when encephalitis is suspected. A negative multiplex panel does not replace pathogen-specific CSF testing when suspicion persists. The EAN–ESCMID guideline makes <strong>no recommendation for or against adjunct steroids in proven HSV encephalitis</strong> because evidence remains insufficient. Repeat HSV PCR/<abbr title="Lumbar Puncture">LP</abbr> according to timing and clinical suspicion; do not stop treatment from a single prematurely negative sample.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>World Health Organization. <em>WHO guidelines on meningitis diagnosis, treatment and care.</em>
+   Geneva: WHO; 2025 — empiric regimens, dexamethasone timing, CSF interpretation tables.</li>
+<li>National Institute for Health and Care Excellence. <em>Meningitis (bacterial) and meningococcal
+   disease: recognition, diagnosis and management.</em> NICE guideline NG240; 2024 — 10-day
+   duration, dexamethasone within 12 h.</li>
+<li>Tunkel <abbr title="Army Regulation">AR</abbr>, et al. <em>Practice guidelines for the management of bacterial meningitis.</em> Clin
+   Infect Dis. 2004;39:1267–1284.</li>
+<li>Tunkel <abbr title="Army Regulation">AR</abbr>, et al. <em>2017 IDSA clinical practice guidelines for healthcare-associated
+   ventriculitis and meningitis.</em> Clin Infect Dis. 2017;64:e34–e65.</li>
+<li>de Gans J, van de Beek D. <em>Dexamethasone in adults with bacterial meningitis.</em> N Engl J
+   Med. 2002;347:1549–1556 — the trial behind adjunctive dexamethasone.</li>
+<li>Tunkel <abbr title="Army Regulation">AR</abbr>, et al. <em>The management of encephalitis: clinical practice guidelines by the
+   Infectious Diseases Society of America.</em> Clin Infect Dis. 2008;47:303–327.</li>
+<li>Bodilsen J, et al. <a href="https://doi.org/10.1016/j.cmi.2023.08.016"><em>European Society of Clinical Microbiology and Infectious Diseases
+   guidelines on diagnosis and treatment of brain abscess in children and adults.</em> Clin
+   Microbiol Infect. 2024;30:66–89</a>.</li>
+<li>National Institutes of Health. <em>Cryptococcosis: Guidelines for the Prevention and
+   Treatment of Opportunistic Infections in Adults and Adolescents With HIV.</em> ClinicalInfo;
+   updated Oct 28, 2024 — induction, ART deferral, consolidation/maintenance.</li>
+<li>World Health Organization. <em>Guidelines for diagnosing, preventing and managing
+   cryptococcal disease among adults, adolescents and children living with HIV.</em> Geneva:
+   WHO; 2022 — single-dose liposomal amphotericin B regimen.</li>
+<li>Chang CC, et al. <a href="https://doi.org/10.1016/S1473-3099(23)00731-4"><em>Global guideline for the diagnosis and management of
+    cryptococcosis.</em> Lancet Infect Dis. 2024;24:e495–e512</a>.</li>
+<li>Jarvis JN, et al. <a href="https://doi.org/10.1056/NEJMoa2111904"><em>Single-dose liposomal amphotericin B treatment for cryptococcal
+    meningitis (AMBITION).</em> N Engl J Med. 2022;386:1109–1120</a>.</li>
+<li>Boulware DR, et al. <a href="https://doi.org/10.1056/NEJMoa1312884"><em>Timing of antiretroviral therapy after diagnosis of cryptococcal
+    meningitis (COAT).</em> N Engl J Med. 2014;370:2487–2498</a>
+    — early ART increased mortality; defer 4–6 weeks.</li>
+<li>British Infection Society. <em>Guidelines for the diagnosis and treatment of tuberculosis of
+    the central nervous system in adults and children</em> — <abbr title="Lumbar Puncture">LP</abbr> workup, dexamethasone schedules,
+    pressure management.</li>
+<li>Nahid P, et al. <em>Official ATS/CDC/IDSA clinical practice guidelines: treatment of
+    drug-susceptible tuberculosis.</em> Clin Infect Dis. 2016 — <abbr title="Isoniazid, Rifampin, Pyrazinamide, Ethambutol">HRZE</abbr>/HR durations.</li>
+<li><a href="https://doi.org/10.1016/S1473-3099(25)00364-0"><em>A clinical practice guideline for tuberculous meningitis.</em> Lancet Infect Dis.
+    2025</a>.</li>
+<li>Thwaites GE, et al. <a href="https://doi.org/10.1056/NEJMoa040573"><em>Dexamethasone for the treatment of tuberculous meningitis in
+    adolescents and adults.</em> N Engl J Med. 2004;351:1741–1751</a>.</li>
+<li>Centers for Disease Control and Prevention. <em>Sexually transmitted infections treatment
+    guidelines — Syphilis; Neurosyphilis, ocular syphilis, and otosyphilis.</em> 2021.</li>
+<li>Centers for Disease Control and Prevention. <em>Laboratory recommendations for syphilis
+    testing, United States, 2024.</em> MMWR. 2024.</li>
+<li>White AC Jr, et al. <a href="https://doi.org/10.1093/cid/cix1084"><em>Diagnosis and treatment of neurocysticercosis: 2017 clinical
+    practice guidelines by the IDSA and ASTMH.</em> Clin Infect Dis.
+    2018;66:e49–e75</a>.</li>
+<li>Del Brutto OH, et al. <a href="https://doi.org/10.1016/j.jns.2016.11.045"><em>Revised diagnostic criteria for neurocysticercosis.</em> J Neurol
+    Sci. 2017;372:202–210</a>.</li>
+<li>Graus F, et al. <a href="https://doi.org/10.1016/S1474-4422(15)00401-9"><em>A clinical approach to diagnosis of autoimmune encephalitis.</em> Lancet
+    Neurol. 2016;15:391–404</a>.</li>
+<li>Abboud H, et al. <a href="https://doi.org/10.1136/jnnp-2020-325300"><em>Autoimmune encephalitis: proposed best practice recommendations for
+    diagnosis and acute management.</em> J Neurol Neurosurg Psychiatry.
+    2021;92:757–768</a>.</li>
+<li>Hahn C, et al. <a href="https://doi.org/10.1017/cjn.2024.16"><em>Canadian consensus guidelines for the diagnosis and treatment of
+    autoimmune encephalitis in adults.</em> Can J Neurol Sci.
+    2024;51(6)</a>.</li>
+<li>Graus F, et al. <a href="https://doi.org/10.1212/NXI.0000000000001014"><em>Updated diagnostic criteria for paraneoplastic neurologic syndromes.</em>
+    Neurol Neuroimmunol Neuroinflamm. 2021;8:e1014</a>.</li>
+<li>Perfect JR, et al. <a href="https://doi.org/10.1086/649858"><em>Clinical practice guidelines for the management of cryptococcal
+    disease: 2010 update by the IDSA.</em> Clin Infect Dis. 2010;50:291–322</a>
+    — lumbar drain, ventriculostomy and shunt criteria for persistent raised pressure.</li>
+<li>Rybak MJ, et al. <em>Therapeutic monitoring of vancomycin for serious MRSA infections: a revised
+    consensus guideline.</em> Am J Health Syst Pharm. 2020;77:835–864 — loading dose and AUC-guided
+    dosing.</li>
+<li>Titulaer MJ, et al. <a href="https://doi.org/10.1016/S1474-4422(12)70310-1"><em>Treatment and prognostic factors for long-term outcome in patients with
+    anti-NMDA receptor encephalitis.</em> Lancet Neurol. 2013;12:157–165</a>
+    — tumor frequency (~38%, almost all ovarian teratoma).</li>
+<li>Biggs HM, et al. <em>Diagnosis and management of tickborne rickettsial diseases: RMSF and other
+    spotted fever group rickettsioses, ehrlichioses, and anaplasmosis.</em> MMWR Recomm Rep.
+    2016;65(2):1–44 — empiric doxycycline.</li>
+<li>Lantos PM, et al. <a href="https://doi.org/10.1093/cid/ciaa1215"><em>Clinical practice guidelines by IDSA, AAN, and ACR: 2020 guidelines for
+    the prevention, diagnosis and treatment of Lyme disease.</em> Clin Infect Dis.
+    2021;72:e1–e48</a> — neuroborreliosis regimens.</li>
+<li>Rupprecht CE, et al. <em>Use of a reduced (4-dose) vaccine schedule for postexposure prophylaxis
+    to prevent human rabies: ACIP recommendations.</em> MMWR Recomm Rep. 2010;59(RR-2) — PEP schedule.</li>
+<li>Centers for Disease Control and Prevention. <em>Treatment of severe malaria</em> (IV artesunate) and
+    <em>Meningococcal disease — chemoprophylaxis for close contacts</em>, clinical guidance pages
+    (accessed October 2026).</li>
+<li>
+<p><a href="../military/tricare/">Official TRICARE sources, retrieved forms and access limits</a>.</p>
+</li>
+<li>
+<p><a href="https://www.cdc.gov/malaria/hcp/clinical-guidance/iv-artesunate-us.html">CDC severe-malaria guidance, August 2026</a>.</p>
+</li>
+<li>
+<p><a href="https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cryptococcosis">NIH cryptococcosis guideline — induction, pressure management, ART timing</a>.</p>
+</li>
+<li>
+<p><a href="https://www.who.int/publications/i/item/9789240108042">WHO meningitis diagnosis, treatment and care guideline (2025)</a>.</p>
+</li>
+<li>
+<p><a href="https://doi.org/10.1111/ene.70647">EAN–ESCMID infectious encephalitis guideline, 2026</a>.</p>
+</li>
+<li>
+<p><a href="https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/toxoplasmosis">NIH adult HIV opportunistic infections — toxoplasmosis, current online guideline</a>.</p>
+</li>
+<li>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11526416/">2024 global cryptococcosis guideline</a>.</p>
+</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-step-2-tailor-by-pcr-know-when-to-re-tap">HSV retest</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-red-flags-treat-first-prove-later" class="toc">Red flags — treat first, prove later</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#note-suspected-meningitis-or-encephalitis" class="toc">Suspected meningitis or encephalitis</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#acute-bacterial-meningitis-adults" class="toc">Acute bacterial meningitis (adults)</a><a href="#note-step-1-empiric-antibiotics-dexamethasone-before-the-lp-if-needed" class="toc">Step 1 — empiric antibiotics + dexamethasone (before the LP if needed)</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-step-2-narrow-by-organism-set-the-duration" class="toc">Step 2 — narrow by organism; set the duration</a><a href="#hsv-encephalitis-adults" class="toc">HSV encephalitis (adults)</a><a href="#note-step-1-empiric-iv-acyclovir-do-not-wait-for-lp-mri-or-pcr" class="toc">Step 1 — empiric IV acyclovir (do not wait for LP, MRI, or PCR)</a><a href="#note-step-2-tailor-by-pcr-know-when-to-re-tap" class="toc">Step 2 — tailor by PCR; know when to re-tap</a><a href="#brain-abscess-adults" class="toc">Brain abscess (adults)</a><a href="#note-step-1-empiric-antibiotics-by-presumed-source" class="toc">Step 1 — empiric antibiotics by presumed source</a><a href="#note-step-2-duration-aspiration-excision" class="toc">Step 2 — duration, aspiration, excision</a><a href="#cryptococcal-meningitis-hiv-positive-adults" class="toc">Cryptococcal meningitis (HIV-positive adults)</a><a href="#note-step-1-induction-antifungals" class="toc">Step 1 — induction antifungals</a><a href="#note-step-2-manage-the-pressure-with-serial-therapeutic-lps" class="toc">Step 2 — manage the pressure with serial therapeutic LPs</a><a href="#note-step-3-consolidation-maintenance-and-art-timing" class="toc">Step 3 — consolidation, maintenance, and ART timing</a><a href="#tb-meningitis-adults" class="toc">TB meningitis (adults)</a><a href="#note-step-1-empiric-anti-tb-therapy-dexamethasone-a-treatment-emergency" class="toc">Step 1 — empiric anti-TB therapy + dexamethasone (a treatment emergency)</a><a href="#note-step-2-pressure-hydrocephalus-and-escalation" class="toc">Step 2 — pressure, hydrocephalus, and escalation</a><a href="#neurosyphilis-adults" class="toc">Neurosyphilis (adults)</a><a href="#note-step-1-high-dose-iv-penicillin-for-symptomatic-neurosyphilis" class="toc">Step 1 — high-dose IV penicillin for symptomatic neurosyphilis</a><a href="#neurocysticercosis-adults" class="toc">Neurocysticercosis (adults)</a><a href="#note-step-1-classify-with-imaging-serology" class="toc">Step 1 — classify with imaging + serology</a><a href="#note-step-2-anthelminthics-steroids-guideline-regimens-not-a-patient-specific" class="toc">Step 2 — anthelminthics + steroids (guideline regimens, not a patient-specific prescription)</a><a href="#note-step-3-when-to-avoid-or-defer-anthelminthics" class="toc">Step 3 — when to avoid or defer anthelminthics</a><a href="#autoimmune-encephalitis-workup-and-treatment-adults" class="toc">Autoimmune encephalitis — workup and treatment (adults)</a><a href="#diagnostic-criteria-graus-2016-syndrome-specific-not-one-universal-scale" class="toc">Diagnostic criteria (Graus 2016 — syndrome-specific, not one universal scale)</a><a href="#antibody-panels-paired-serum-and-csf" class="toc">Antibody panels — paired serum AND CSF</a><a href="#note-step-1-first-line-immunotherapy-start-at-the-probable-stage-do-not-wait" class="toc">Step 1 — first-line immunotherapy (start at the probable stage — do not wait for antibodies)</a><a href="#note-step-2-second-line-immunotherapy-earlier-reassessment-in-severe-disease" class="toc">Step 2 — second-line immunotherapy (earlier reassessment in severe disease)</a><a href="#note-step-3-tumor-screening-at-the-initial-evaluation-do-not-wait-for-antibod" class="toc">Step 3 — tumor screening (at the initial evaluation — do not wait for antibody results)</a><a href="#military-and-regional-exposures" class="toc">Military and regional exposures</a><a href="#note-meningococcal-disease-in-trainees-treat-isolate-report" class="toc">Meningococcal disease in trainees — treat, isolate, report</a><a href="#note-tick-borne-and-arboviral-missouri-and-the-ozarks" class="toc">Tick-borne and arboviral — Missouri and the Ozarks</a><a href="#note-back-from-deployment-or-overseas-travel" class="toc">Back from deployment or overseas travel</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#immunocompromised-patient-two-additional-night-shift-traps" class="toc">Immunocompromised patient — two additional night-shift traps</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

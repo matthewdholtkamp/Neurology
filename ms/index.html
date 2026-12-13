@@ -1,0 +1,759 @@
+
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Multiple sclerosis · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/ms/">
+  <link rel="icon" href="../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../stylesheets/scutbook.css">
+  <script defer src="../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../" >On call</a>
+      <a href="../#all-topics">All topics</a>
+      <a href="../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Multiple sclerosis</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#rapid-approach">First steps</a>
+      
+      <a class="red" href="#note-before-you-call-it-ms">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-step-1-high-dose-corticosteroids">Reassess</a>
+  
+    <a href="#note-step-2-plasma-exchange-for-steroid-refractory-relapse">Escalate</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-before-you-call-it-ms" class="toc">Before you call it MS</a><a href="#note-send-aqp4-igg-and-mog-igg-before-you-start-a-dmt" class="toc">Send AQP4-IgG and MOG-IgG before you start a DMT</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#diagnosis-the-2024-mcdonald-criteria" class="toc">Diagnosis — the 2024 McDonald criteria</a><a href="#disease-course-name-it-because-it-drives-the-dmt" class="toc">Disease course — name it, because it drives the DMT</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#acute-relapse-management" class="toc">Acute relapse management</a><a href="#note-step-1-high-dose-corticosteroids" class="toc">Step 1 — high-dose corticosteroids</a><a href="#note-step-2-plasma-exchange-for-steroid-refractory-relapse" class="toc">Step 2 — plasma exchange, for steroid-refractory relapse</a><a href="#note-step-3-ivig-when-plex-is-unavailable-or-contraindicated" class="toc">Step 3 — IVIG, when PLEX is unavailable or contraindicated</a><a href="#note-do-not" class="toc">Do not</a><a href="#disease-modifying-therapy" class="toc">Disease-modifying therapy</a><a href="#the-tiers" class="toc">The tiers</a><a href="#__tabbed_1_1" class="toc">High-efficacy</a><a href="#__tabbed_1_2" class="toc">Moderate — S1P modulators</a><a href="#__tabbed_1_3" class="toc">Platform / lower-efficacy</a><a href="#__tabbed_1_4" class="toc">Progressive disease</a><a href="#choosing-the-practical-decision-table" class="toc">Choosing — the practical decision table</a><a href="#note-before-the-first-dose-of-any-dmt" class="toc">Before the first dose of any DMT</a><a href="#symptomatic-management" class="toc">Symptomatic management</a>
+  <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-step-1-high-dose-corticosteroids" class="toc">Step 1 — high-dose corticosteroids</a><a href="#note-step-2-plasma-exchange-for-steroid-refractory-relapse" class="toc">Step 2 — plasma exchange, for steroid-refractory relapse</a><a href="#note-step-3-ivig-when-plex-is-unavailable-or-contraindicated" class="toc">Step 3 — IVIG, when PLEX is unavailable or contraindicated</a><a href="#note-before-the-first-dose-of-any-dmt" class="toc">Before the first dose of any DMT</a>
+  <a class="row" href="../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="multiple-sclerosis">Multiple sclerosis<a class="headerlink" href="#multiple-sclerosis" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> immune-mediated demyelinating disease of the CNS, defined by lesions <strong>disseminated
+in space and time</strong> — typically a young adult with relapsing neurologic events that recover
+incompletely, accumulating disability over decades.</p>
+<p><strong>Who this is for:</strong> the provider seeing a first demyelinating event, and the one managing an
+established MS patient's relapse, <abbr title="Disease-Modifying Therapy">DMT</abbr>, or board. <strong>In a military population MS matters
+disproportionately</strong> — it presents in the 20–40 window, which is the active-duty demographic, and
+it is a named referral condition under <abbr title="Army Regulation">AR</abbr> 40-501 3-31e.</p>
+<div class="admonition danger" id="note-before-you-call-it-ms">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Before you call it MS</p>
+<p><strong>MS is over-diagnosed.</strong> Misdiagnosis studies consistently find that a meaningful fraction of
+patients carrying an MS label never had it — most often because non-specific white-matter
+T2 hyperintensities (migraine, small-vessel disease) were read as demyelination, or because
+criteria were applied to a syndrome that was never a true demyelinating attack.</p>
+<p><strong>Do not diagnose MS on MRI alone.</strong> The 2024 McDonald criteria require a compatible clinical
+syndrome or a rigorously defined radiologically isolated syndrome — not "white spots."</p>
+<p><strong>Red flags that argue against MS and for a mimic:</strong></p>
+<ul>
+<li><strong>Normal brain MRI</strong> in someone with suspected MS — reconsider hard.</li>
+<li><strong>Longitudinally extensive transverse myelitis</strong> (≥3 vertebral segments) → <strong><a href="nmosd/"><abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></a></strong>
+  or <strong><a href="mogad/"><abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr></a></strong>, not MS.</li>
+<li><strong>Severe, bilateral, or steroid-dependent optic neuritis</strong>, or optic neuritis with a swollen
+  disc → <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr>/<abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>.</li>
+<li><strong>Area postrema syndrome</strong> (intractable hiccups, nausea, vomiting) → <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> until disproven.</li>
+<li><strong>Meningeal signs, fever, encephalopathy, seizures</strong> → infection, <abbr title="Acute Disseminated Encephalomyelitis">ADEM</abbr>, autoimmune encephalitis.</li>
+<li><strong>CSF pleocytosis &gt;50 cells</strong>, neutrophils, or very high protein → not typical MS.</li>
+<li><strong>Absent oligoclonal bands</strong> with an otherwise "classic" picture — still possible, but lower
+  your confidence and widen the differential.</li>
+<li><strong>Progressive myelopathy without relapses</strong> → B12/copper deficiency, HTLV-1, dural AV fistula,
+  spondylotic compression, hereditary spastic paraplegia, adrenomyeloneuropathy.</li>
+<li><strong>Systemic features</strong> (rash, arthritis, sicca, oral/genital ulcers, uveitis) → sarcoid, lupus,
+  Sjögren, Behçet.</li>
+</ul>
+</div>
+<div class="admonition warning" id="note-send-aqp4-igg-and-mog-igg-before-you-start-a-dmt">
+<p aria-level="3" class="admonition-title" role="heading">Send <abbr title="Aquaporin-4">AQP4</abbr>-IgG and <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-IgG before you start a <abbr title="Disease-Modifying Therapy">DMT</abbr></p>
+<p>This is the single highest-consequence step on the page. <strong><abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> and <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr> are not MS</strong>, and
+several MS drugs make <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> <em>worse</em> — interferon-beta, natalizumab, and fingolimod have all been
+associated with severe <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> attacks. Starting an MS <abbr title="Disease-Modifying Therapy">DMT</abbr> in an unrecognized <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> patient can
+precipitate blindness or a devastating myelitis.</p>
+<p><strong>Send serum cell-based <abbr title="Aquaporin-4">AQP4</abbr>-IgG/<abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-IgG when the syndrome raises concern for <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> or <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr></strong>,
+particularly severe/bilateral optic neuritis, <abbr title="Longitudinally Extensive Transverse Myelitis">LETM</abbr>/conus disease, <abbr title="Acute Disseminated Encephalomyelitis">ADEM</abbr>, or atypical brainstem/
+cortical presentations. Broad low-pretest-probability screening can generate misleading
+low-positive <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr> results; interpret through the published criteria before choosing a <abbr title="Disease-Modifying Therapy">DMT</abbr>. Cell-based assay,
+not ELISA. Draw <strong>before</strong> or well after steroids/<abbr title="Plasma Exchange">PLEX</abbr> where possible, since treatment lowers
+titers and produces false negatives.</p>
+</div>
+<p>For unexpected white matter spots on an unrelated scan, start with <a href="../presentation/incidental-mri/">incidental MRI findings</a>.</p>
+<h2 id="rapid-approach">Rapid approach<a class="headerlink" href="#rapid-approach" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Confirm it is a true demyelinating attack</strong> — objective, CNS-localizing, &gt;24 h, no fever/infection.</li>
+<li><strong>MRI brain and full spine with and without gadolinium</strong>, using an MS protocol.</li>
+<li><strong>Test for <abbr title="Aquaporin-4">AQP4</abbr>-IgG/<abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-IgG when the clinical/MRI phenotype warrants it</strong>; use serum
+   cell-based assays and interpret low positives cautiously. Do not delay urgent attack treatment.</li>
+<li><strong><abbr title="Lumbar Puncture">LP</abbr></strong> for oligoclonal bands and kappa free light chain index when the diagnosis isn't already
+   secure, and always when the presentation is atypical.</li>
+<li><strong>Apply the full 2024 McDonald decision framework with an MS specialist.</strong> <abbr title="Dissemination In Time">DIT</abbr> is not
+   required in every qualifying pathway; the simplified lists below are an orientation, not the
+   complete diagnostic matrix.</li>
+<li><strong>Treat the relapse</strong> if disabling (steroids → <abbr title="Plasma Exchange">PLEX</abbr> for refractory).</li>
+<li><strong>Start a <abbr title="Disease-Modifying Therapy">DMT</abbr></strong> — early, and in most cases high-efficacy.</li>
+<li><strong>Address symptoms and the military disposition</strong> — profile, and a <abbr title="Disability Evaluation System">DES</abbr> referral under 3-31e.</li>
+</ol>
+<h2 id="diagnosis-the-2024-mcdonald-criteria">Diagnosis — the 2024 McDonald criteria<a class="headerlink" href="#diagnosis-the-2024-mcdonald-criteria" title="Permanent link">¶</a></h2>
+<div class="admonition note" id="note-which-version-you-are-using">
+<p aria-level="3" class="admonition-title" role="heading">Which version you are using</p>
+<p>The current framework is the <strong>2024 revisions of the McDonald criteria</strong>, developed by the
+International Advisory Committee on Clinical Trials (<abbr title="European Committee for Treatment and Research in Multiple Sclerosis">ECTRIMS</abbr> + National MS Society) and
+<strong>published in <em>The Lancet Neurology</em> in September 2025</strong>. The "2024" in the name refers to when
+the panel reported, not the publication date — expect to see both years cited.</p>
+<p>They are new enough that <strong>published critique already exists</strong> in <em>Lancet Neurology</em>
+correspondence, largely concerning the risk of over-diagnosis as the criteria become more
+permissive. Apply them with the mimic list above in hand.</p>
+</div>
+<p><strong>What changed that matters at the bedside:</strong></p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Change</th>
+<th scope="col">What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Change"><strong>Optic nerve is now a fifth topography for <abbr title="Dissemination In Space">DIS</abbr></strong></td>
+<td data-col="What it means">The four classic regions (periventricular, cortical/juxtacortical, infratentorial, spinal cord) are joined by the <strong>optic nerve</strong> — demonstrated by orbital MRI, <abbr title="Optical Coherence Tomography">OCT</abbr> inter-eye asymmetry, or visual evoked potentials</td>
+</tr>
+<tr>
+<td data-col="Change"><strong>Kappa free light chain index</strong></td>
+<td data-col="What it means">Accepted as an <strong>alternative to oligoclonal bands</strong> for demonstrating dissemination in time. Automated, quantitative, and doesn't require electrophoresis</td>
+</tr>
+<tr>
+<td data-col="Change"><strong>Central vein sign (<abbr title="Central Vein Sign">CVS</abbr>)</strong></td>
+<td data-col="What it means">Supportive imaging biomarker; improves specificity by distinguishing demyelinating from vascular white-matter lesions</td>
+</tr>
+<tr>
+<td data-col="Change"><strong>Paramagnetic rim lesions (<abbr title="Paramagnetic Rim Lesion">PRL</abbr>)</strong></td>
+<td data-col="What it means">Supportive; marks chronic active lesions and increases diagnostic confidence</td>
+</tr>
+<tr>
+<td data-col="Change"><strong>Radiologically isolated syndrome can now become MS</strong></td>
+<td data-col="What it means"><abbr title="Radiologically Isolated Syndrome">RIS</abbr> may be diagnosed as MS when <strong><abbr title="Dissemination In Space">DIS</abbr> is met plus one of</strong>: evidence of <abbr title="Dissemination In Time">DIT</abbr>, CSF positivity, or a threshold number of <strong><abbr title="Central Vein Sign">CVS</abbr>-positive lesions (e.g. ≥6)</strong></td>
+</tr>
+<tr>
+<td data-col="Change"><strong>Unified across the lifespan and course</strong></td>
+<td data-col="What it means">One framework for relapsing and progressive disease, paediatric through late-life presentations</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Dissemination in space (<abbr title="Dissemination In Space">DIS</abbr>)</strong> — lesions in <strong>≥2 of 5</strong> CNS regions:</p>
+<ol>
+<li>Periventricular</li>
+<li>Cortical or juxtacortical</li>
+<li>Infratentorial</li>
+<li>Spinal cord</li>
+<li><strong>Optic nerve</strong> <em>(new in 2024)</em></li>
+</ol>
+<p><strong>Dissemination in time (<abbr title="Dissemination In Time">DIT</abbr>)</strong> — any one of:</p>
+<ul>
+<li>A new lesion on follow-up MRI compared with a baseline scan</li>
+<li><strong>Simultaneous enhancing and non-enhancing lesions</strong> on a single scan</li>
+<li><strong>CSF-specific oligoclonal bands</strong> <em>(substitutes for <abbr title="Dissemination In Time">DIT</abbr>)</em></li>
+<li><strong>Elevated kappa free light chain index</strong> <em>(new in 2024; substitutes for <abbr title="Dissemination In Time">DIT</abbr>)</em></li>
+<li>A second clinical attack</li>
+</ul>
+<div class="admonition tip" id="note-practical-how-the-mri-should-be-ordered">
+<p aria-level="3" class="admonition-title" role="heading">Practical: how the MRI should be ordered</p>
+<p><strong>Brain MRI with and without gadolinium</strong>, 3 mm slices, including <strong>3D FLAIR</strong>, T2, T1
+pre/post, and <strong><abbr title="Diffusion-Weighted Imaging">DWI</abbr></strong>. <strong>Full spine (cervical + thoracic) with and without contrast</strong> — cord
+lesions carry diagnostic and prognostic weight and are frequently missed when only the cervical
+spine is imaged. Add <strong>orbital MRI with fat suppression</strong> if optic nerve involvement is the
+question. Ask the radiologist explicitly for <strong>central vein sign</strong> and <strong>paramagnetic rim
+lesions</strong> if your centre has susceptibility-weighted sequences — they now carry diagnostic weight.</p>
+</div>
+<h2 id="disease-course-name-it-because-it-drives-the-dmt">Disease course — name it, because it drives the <abbr title="Disease-Modifying Therapy">DMT</abbr><a class="headerlink" href="#disease-course-name-it-because-it-drives-the-dmt" title="Permanent link">¶</a></h2>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Phenotype</th>
+<th scope="col">Pattern</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Phenotype"><strong>Clinically isolated syndrome (<abbr title="Clinically Isolated Syndrome">CIS</abbr>)</strong></td>
+<td data-col="Pattern">First demyelinating attack, criteria not yet fully met</td>
+</tr>
+<tr>
+<td data-col="Phenotype"><strong>Radiologically isolated syndrome (<abbr title="Radiologically Isolated Syndrome">RIS</abbr>)</strong></td>
+<td data-col="Pattern">Incidental MS-typical MRI lesions, <strong>no clinical attack</strong>. Under 2024 criteria a subset now qualify as MS</td>
+</tr>
+<tr>
+<td data-col="Phenotype"><strong>Relapsing–remitting (<abbr title="Relapsing-Remitting Multiple Sclerosis">RRMS</abbr>)</strong></td>
+<td data-col="Pattern">~85% at onset. Discrete attacks with variable recovery</td>
+</tr>
+<tr>
+<td data-col="Phenotype"><strong>Secondary progressive (<abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr>)</strong></td>
+<td data-col="Pattern">Gradual accumulation after an initial relapsing course; classified as <strong>active/non-active</strong> and <strong>with/without progression</strong></td>
+</tr>
+<tr>
+<td data-col="Phenotype"><strong>Primary progressive (<abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr>)</strong></td>
+<td data-col="Pattern">~10–15%. Progression from onset, no early relapses; older, more male, more often myelopathic</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong><abbr title="Progression Independent of Relapse Activity">PIRA</abbr> — progression independent of relapse activity</strong> — is the concept that reframed modern MS
+care: disability accrues even when relapses and new lesions stop. It is why "no relapses" is not the
+same as "well controlled," and why the field is chasing agents that touch smouldering inflammation.</p>
+<hr/>
+<h2 id="the-prescriptive-flow-what-i-want-done-in-order">The prescriptive flow (what I want done, in order)<a class="headerlink" href="#the-prescriptive-flow-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Is this a true relapse?</strong> New or worsening objective neurologic deficit lasting <strong>&gt;24 hours</strong>,
+   in the absence of fever or infection. <strong>Rule out pseudo-relapse</strong> — a UTI, any infection, heat,
+   or metabolic stress unmasking prior deficits. Check temperature and urinalysis <strong>before</strong> you
+   reach for steroids. Treating a pseudo-relapse with steroids does harm and no good.</li>
+<li><strong>Treat the relapse if it is disabling.</strong> Mild sensory relapses often need nothing.</li>
+<li><strong>Confirm the serology is back</strong> — <abbr title="Aquaporin-4">AQP4</abbr>-IgG and <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-IgG — before committing to an MS <abbr title="Disease-Modifying Therapy">DMT</abbr>.</li>
+<li><strong>Start a <abbr title="Disease-Modifying Therapy">DMT</abbr>.</strong> Do not "watch and wait" on active relapsing disease. Time to first effective
+   therapy is the variable that most predicts long-term disability.</li>
+<li><strong>Match the <abbr title="Disease-Modifying Therapy">DMT</abbr> to the patient</strong> — disease activity, pregnancy plans, <abbr title="John Cunningham Virus">JCV</abbr> status, comorbidity,
+   monitoring burden, and, for a service member, <strong>deployability of the monitoring regimen.</strong></li>
+<li><strong>Treat symptoms explicitly</strong> — spasticity, fatigue, bladder, neuropathic pain, mood, gait.
+   Symptom burden drives function far more than <abbr title="Expanded Disability Status Scale">EDSS</abbr> does.</li>
+<li><strong>Baseline the disability</strong> — <abbr title="Expanded Disability Status Scale">EDSS</abbr> or timed 25-foot walk and 9-hole peg, documented. You will
+   need it for the board and for judging <abbr title="Disease-Modifying Therapy">DMT</abbr> failure.</li>
+<li><strong>Start the military disposition early.</strong> MS is a named <abbr title="Disability Evaluation System">DES</abbr> referral condition.</li>
+</ol>
+<hr/>
+<h2 id="acute-relapse-management">Acute relapse management<a class="headerlink" href="#acute-relapse-management" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-high-dose-corticosteroids">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — high-dose corticosteroids</p>
+<ul>
+<li><strong>Methylprednisolone 1 g IV daily × 3–5 days.</strong> Confirm product and infusion rate with pharmacy. <a href="https://www.medicines.org.uk/emc/files/pil.1550.pdf#page=10">Solu-Medrone product guidance</a> specifies <strong>at least 30 min</strong> for high doses. Follow the local formulation protocol. Most MS relapses need no taper.</li>
+<li>Check BP and glucose, record baseline deficit and repeat the same exam during treatment. Worsening function → reassess urgently for escalation.</li>
+<li><strong>Oral is equivalent</strong> at bioequivalent dose — <strong>oral methylprednisolone 1000 mg daily × 3–5
+  days</strong> performs comparably to IV in randomised comparisons and is far easier logistically.
+  Use it when IV access or infusion capacity is the constraint.</li>
+<li><strong>Add gastroprotection</strong> (PPI), monitor glucose (especially in diabetics), and warn about
+  insomnia, mood lability, and metallic taste.</li>
+<li><strong>Do not treat a pseudo-relapse.</strong> Fever or infection first — treat that, reassess in days.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-plasma-exchange-for-steroid-refractory-relapse">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — plasma exchange, for steroid-refractory relapse</p>
+<p><strong>Escalate if there is no meaningful improvement after the steroid course</strong>, particularly for a
+severe attack (dense myelitis, severe optic neuritis with poor acuity, brainstem syndrome).</p>
+<ul>
+<li><strong><abbr title="Plasma Exchange">PLEX</abbr> — 5–7 exchanges over 10–14 days</strong>, typically every other day.</li>
+<li><strong>Start early.</strong> Benefit is greatest when initiated within days to a few weeks of onset;
+  waiting months forfeits most of the effect.</li>
+<li>Response rates in steroid-refractory demyelinating attacks are substantial, and <abbr title="Plasma Exchange">PLEX</abbr> is
+  <strong>especially important in <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></strong>, where it should be considered <strong>first-line alongside
+  steroids</strong> rather than as rescue.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-ivig-when-plex-is-unavailable-or-contraindicated">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — <abbr title="Intravenous Immunoglobulin">IVIG</abbr>, when <abbr title="Plasma Exchange">PLEX</abbr> is unavailable or contraindicated</p>
+<ul>
+<li><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> 0.4 g/kg/day × 5 days</strong> (total 2 g/kg).</li>
+<li>Evidence in acute MS relapse is <strong>weaker than for <abbr title="Plasma Exchange">PLEX</abbr></strong> — treat it as the fallback, not the
+  equal. It is a reasonable choice when vascular access, haemodynamic instability, or
+  availability rules out exchange, but is <strong>not automatically preferred in pregnancy</strong>. A disabling attack during pregnancy
+  needs individualized neurology/obstetric planning; <abbr title="Plasma Exchange">PLEX</abbr> remains an option for severe
+  steroid-refractory disease.</li>
+</ul>
+</div>
+<div class="admonition warning" id="note-do-not">
+<p aria-level="3" class="admonition-title" role="heading">Do not</p>
+<ul>
+<li>Do <strong>not</strong> give steroids for a pseudo-relapse.</li>
+<li>Do <strong>not</strong> use chronic or pulsed steroids as a disease-modifying strategy — they do not alter
+  the course.</li>
+<li>Do <strong>not</strong> delay <abbr title="Disease-Modifying Therapy">DMT</abbr> initiation waiting for the relapse to fully resolve.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="disease-modifying-therapy">Disease-modifying therapy<a class="headerlink" href="#disease-modifying-therapy" title="Permanent link">¶</a></h2>
+<p>The central modern question is <strong>strategy</strong>, not just drug: start high-efficacy immediately, or
+escalate from a platform agent? The field has moved decisively toward <strong>early high-efficacy
+treatment</strong>, driven by observational data showing better long-term disability outcomes and by the
+recognition that damage accrued early is not recoverable.</p>
+<div class="admonition note" id="note-the-evidence-status-stated-honestly">
+<p aria-level="3" class="admonition-title" role="heading">The evidence status, stated honestly</p>
+<p>The two randomised trials built to settle this — <strong>DELIVER-MS</strong> (36-month brain volume loss)
+and <strong>TREAT-MS</strong> (sustained <abbr title="Expanded Disability Status Scale">EDSS</abbr>-plus worsening) — are the definitive tests, and their
+<strong>outcome results are not posted in the trial registries as of 22 November 2026.</strong> DELIVER-MS’s registry estimates primary completion in <strong>July 2027</strong>; TREAT-MS records primary completion in <strong>July 2026</strong>. Completion dates are not outcome results. DELIVER-MS’s June 2026 treatment-decision report describes choices, not proof that one strategy improves disability. <a href="https://clinicaltrials.gov/study/NCT03535298">DELIVER-MS registry</a> · <a href="https://clinicaltrials.gov/study/NCT03500328">TREAT-MS registry</a>.</p>
+<p>Meanwhile the position has firmed. The July 2026 <em>NEJM</em> review by <strong>Hauser</strong> states that
+long-term prospective trials and real-world experience indicate the most effective control of
+relapsing disease is achieved by <strong>initiating high-efficacy therapy at the earliest possible
+time.</strong> Counsel accordingly — but say plainly that randomised confirmation is still pending.</p>
+</div>
+<h3 id="the-tiers">The tiers<a class="headerlink" href="#the-tiers" title="Permanent link">¶</a></h3>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:4">
+<div class="tabbed-content">
+<h3 id="__tabbed_1_1">High-efficacy</h3><div class="tabbed-block">
+<p><strong>Anti-CD20 monoclonals</strong> — the current workhorses of MS care.</p>
+<ul>
+<li><strong>Ocrelizumab (Ocrevus)</strong> — 300 mg IV × 2 doses two weeks apart, then <strong>600 mg IV every 6
+  months.</strong> Approved for adult <abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr> (ORATORIO).<ul>
+<li><strong>Ocrevus Zunovo</strong> is <strong>ocrelizumab coformulated with hyaluronidase</strong>
+  (ocrelizumab/hyaluronidase-ocsq): <strong>920 mg/23,000 units in 23 mL SC over about 10 minutes every 6 months</strong>, administered by a healthcare professional with label-directed premedication and observation. Approved for the <strong>same adult indications</strong> as IV. <strong>Do not substitute the IV dose or route.</strong> OCARINA II showed comparable pharmacokinetics and efficacy. <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b216af61-99d0-42a3-afc2-b5bf86df1ec0">Current label</a>.</li>
+<li><strong>Paediatric approval, 8 May 2026</strong> — for <strong>relapsing–remitting MS specifically</strong>, ages
+  <strong>≥10 years and ≥25 kg (55 lb)</strong>. Note this is <strong>narrower than the adult label</strong>, which
+  covers <em>relapsing forms</em> including <abbr title="Clinically Isolated Syndrome">CIS</abbr> and active <abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr>. Based on <strong>OPERETTA II</strong> vs
+  fingolimod (non-inferior <abbr title="Annualized Relapse Rate">ARR</abbr>; 48% fewer new/enlarging T2 and 87% fewer enhancing lesions).</li>
+</ul>
+</li>
+<li><strong>Ofatumumab (Kesimpta)</strong> — <strong>20 mg SC at weeks 0, 1, and 2; then 20 mg monthly
+  starting at week 4</strong>, self-administered after instruction. The
+  logistically simplest high-efficacy option and often the right answer for a mobile population.</li>
+<li><strong>Ublituximab (Briumvi)</strong> — <strong>150 mg IV initially, 450 mg two weeks later, then 450 mg 24 weeks after the FIRST infusion and every 24 weeks thereafter</strong>. The first infusion takes about 4 hours; later infusions about 1 hour. Use label-directed premedication and monitoring. <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761238s026lbl.pdf">FDA label</a>. <strong>Five-year ULTIMATE I/II
+  open-label extension data</strong> (<em>JAMA Neurology</em>, February 2026) confirm sustained low
+  annualised relapse rate and a favourable long-term safety profile.</li>
+<li><strong>Rituximab</strong> — <strong>off label</strong>. The OVERLORD-MS protocol used <strong>1,000 mg IV initially, then 500 mg IV every 6 months</strong> with infusion precautions. Other neurology regimens differ; use a documented MS protocol and the <a href="../immunotherapy-order-sets/">shared safety order set</a>. <a href="https://www.nejm.org/doi/suppl/10.1056/NEJMoa2600993/suppl_file/nejmoa2600993_protocol.pdf">Trial protocol</a>. <strong>No longer merely "widely used."</strong> <strong>OVERLORD-MS</strong>
+  (<em>NEJM</em>, July 2026) is the first head-to-head randomised trial: in 216 newly diagnosed
+  relapsing patients across 12 Norwegian and Swedish centres, <strong>rituximab was non-inferior to
+  ocrelizumab</strong> for freedom from new or enlarging T2 lesions between months 6 and 24
+  (<strong>92.2% vs 94.8%</strong>; risk difference <strong>−2.6 percentage points</strong>, 95% CI −9.4 to 4.3, against
+  a 10-point non-inferiority margin). Clinical activity was minimal in both arms.<ul>
+<li><strong>The caveat is infection:</strong> <strong>82% vs 69%</strong> of participants had an infection on rituximab
+  versus ocrelizumab, though serious adverse events were similar (8% vs 7%).</li>
+<li>Earlier <strong>observational</strong> data (<em>JAMA Neurology</em>, 2023) found <strong>higher relapse rates</strong>
+  with rituximab in routine practice — likely reflecting dosing and interval heterogeneity
+  rather than a true efficacy gap.</li>
+<li><strong>Practical read:</strong> rituximab is a defensible, far cheaper anti-CD20 choice with
+  randomised support, provided the dosing is disciplined and you accept a higher infection
+  burden. This matters a great deal for formulary-constrained care.</li>
+</ul>
+</li>
+</ul>
+<div class="admonition tip" id="note-extended-interval-dosing">
+<p aria-level="3" class="admonition-title" role="heading">Extended-interval dosing</p>
+<p>Extending the interval between anti-CD20 doses — rather than fixed 6-monthly infusions — is
+increasingly used to <strong>reduce infection risk, hypogammaglobulinaemia, and cost</strong>, typically
+guided by B-cell repopulation or immunoglobulin levels. It is a proposed general strategy
+rather than a labelled regimen, so document the rationale. Relevant to the TRICARE cost
+conversation and to any patient accumulating infections on standard dosing.</p>
+</div>
+<p><strong>Others:</strong></p>
+<ul>
+<li><strong>Natalizumab (Tysabri)</strong> — 300 mg IV every 4 weeks. Highly effective, but <strong><abbr title="Progressive Multifocal Leukoencephalopathy">PML</abbr> risk</strong> —
+  stratify with <strong><abbr title="John Cunningham Virus">JCV</abbr> antibody index</strong>. High index plus prior immunosuppression plus long
+  duration is the danger zone. A <strong>biosimilar (Tyruko)</strong> is available.</li>
+<li><strong>Alemtuzumab (Lemtrada)</strong> — <strong>12 mg/day IV for 5 consecutive days, then 12 mg/day for 3 days 12 months later</strong>. Specialist/REMS treatment; the label generally reserves it for inadequate response to at least two MS drugs. Give label-directed steroid premedication and herpes prophylaxis. Secondary autoimmunity (thyroid, ITP, anti-GBM) requires <strong>monthly CBC/creatinine/urinalysis and thyroid tests every 3 months until 48 months after the last infusion</strong>. <a href="https://products.sanofi.us/lemtrada/lemtrada.html">Prescribing information</a>.</li>
+<li><strong>Cladribine (Mavenclad)</strong> — <strong>3.5 mg/kg PO cumulative over two yearly courses (1.75 mg/kg per year)</strong>, each split into two cycles. Prescribe from the <strong>weight-based cycle table</strong>, not a flat daily dose. Screen for pregnancy, malignancy, infection and lymphopenia; complete the label’s pretreatment and monitoring requirements. Generally used after inadequate response/intolerance to an alternative MS drug; not recommended for <abbr title="Clinically Isolated Syndrome">CIS</abbr>. <a href="https://www.emdserono.com/us-en/pi/mavenclad-pi.pdf">Current label</a>.</li>
+<li><strong>Autologous haematopoietic stem cell transplantation (aHSCT)</strong> — <strong>off-label</strong>, but it
+  appears to provide <strong>durable long-term benefit in relapsing MS</strong>, and in selected patients
+  with aggressive, highly active disease failing conventional therapy it is a legitimate
+  consideration rather than a fringe option. Requires an experienced transplant centre;
+  treatment-related morbidity is real. A late-stage randomised trial (<strong>NCT04047628</strong>) is
+  ongoing. <em>Worth raising early in a young service member with aggressive disease, where the
+  alternative is decades of accumulating disability.</em></li>
+</ul>
+</div>
+<h3 id="__tabbed_1_2">Moderate — <abbr title="Sphingosine-1-Phosphate">S1P</abbr> modulators</h3><div class="tabbed-block">
+<ul>
+<li><strong>Fingolimod, siponimod, ozanimod, ponesimod</strong> — oral.</li>
+<li><strong>First-dose bradycardia</strong> monitoring (agent-dependent), <strong>macular oedema</strong> screening,
+  lymphopenia, and <strong>VZV serology + vaccination before starting.</strong></li>
+<li><strong>Severe rebound disease on discontinuation</strong> is a real hazard — never stop an <abbr title="Sphingosine-1-Phosphate">S1P</abbr> agent
+  abruptly without a bridging plan.</li>
+<li><strong>Siponimod</strong> is labelled for <strong>relapsing forms</strong> (<abbr title="Clinically Isolated Syndrome">CIS</abbr>, <abbr title="Relapsing-Remitting Multiple Sclerosis">RRMS</abbr>, and active <abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr>) — not
+  restricted to <abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr> — but <strong>EXPAND</strong> is why it is the usual pick in <strong>active <abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr></strong>. Requires
+  <strong>CYP2C9 genotyping.</strong></li>
+</ul>
+</div>
+<h3 id="__tabbed_1_3">Platform / lower-efficacy</h3><div class="tabbed-block">
+<ul>
+<li><strong>Interferon-beta</strong> (Avonex, Rebif, Plegridy, Betaseron) — flu-like reactions, LFTs.
+  <strong>Best pregnancy safety record</strong> of the <abbr title="Disease-Modifying Therapies">DMTs</abbr>.</li>
+<li><strong>Glatiramer acetate</strong> (Copaxone, Glatopa; a further generic approved January 2026) — injection
+  site reactions and immediate post-injection reactions. <strong>FDA boxed warning: serious/fatal
+  anaphylaxis can occur with the first dose or after years of treatment</strong>. Symptoms may overlap
+  a post-injection reaction; persistent/worsening breathing, throat, circulatory, or multisystem
+  symptoms require emergency treatment. Discuss pregnancy use individually.</li>
+<li><strong>Teriflunomide</strong> — <strong>teratogenic</strong>, long half-life, requires <strong>cholestyramine accelerated
+  elimination</strong>. Avoid in anyone who may become pregnant.</li>
+<li><strong>Fumarates</strong> — all three deliver the same active metabolite, <strong>monomethyl fumarate</strong>, and
+  share flushing, GI upset, and <strong>lymphopenia</strong> (<abbr title="Progressive Multifocal Leukoencephalopathy">PML</abbr> risk if prolonged and severe). Check
+  absolute lymphocyte count before starting and periodically.<ul>
+<li><strong>Dimethyl fumarate (Tecfidera)</strong> — the original; generic available. GI intolerance is
+  the usual reason for discontinuation.</li>
+<li><strong>Diroximel fumarate (Vumerity)</strong> — second-generation, <strong>bioequivalent monomethyl
+  fumarate exposure</strong> and therefore comparable efficacy, but <strong>substantially better GI
+  tolerability</strong> — EVOLVE-MS-2 showed a <strong>46% reduction in days with GI symptoms of at
+  least moderate severity</strong> versus dimethyl fumarate. The right switch for a patient
+  failing dimethyl fumarate on tolerability rather than efficacy.</li>
+<li><strong>Monomethyl fumarate (Bafiertam)</strong> — the active metabolite given directly; approved for
+  relapsing forms in adults.</li>
+</ul>
+</li>
+</ul>
+</div>
+<h3 id="__tabbed_1_4">Progressive disease</h3><div class="tabbed-block">
+<ul>
+<li><strong><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9da42362-3bb5-4b83-b4bb-b59fd4e55f0d">Ocrelizumab IV</a></strong> for adult <abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr> — <strong>300 mg IV twice, two weeks apart, then 600 mg IV every six months</strong>, with the first 600 mg infusion six months after the first 300 mg infusion. Review screening, premedication and monitoring before ordering. The SC formulation has its own dose.</li>
+<li><strong>Siponimod (Mayzent)</strong> — approved for <strong>relapsing forms of MS in adults</strong>, which by label
+  includes <abbr title="Clinically Isolated Syndrome">CIS</abbr>, <abbr title="Relapsing-Remitting Multiple Sclerosis">RRMS</abbr>, <strong>and active <abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr></strong> — the same broad indication most relapsing-MS <abbr title="Disease-Modifying Therapies">DMTs</abbr>
+  carry. It is <strong>not label-restricted to active <abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr></strong>, though <strong>EXPAND</strong> is the trial that
+  makes it the natural choice there. Requires <strong>CYP2C9 genotyping</strong>.</li>
+</ul>
+<p>Include rehabilitation, exercise and symptom management regardless of the <abbr title="Disease-Modifying Therapy">DMT</abbr> decision.</p>
+</div>
+</div>
+</div>
+<div class="admonition note" id="note-btk-inhibitors-trial-and-regulatory-context-separate-from-prescribing">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Bruton's Tyrosine Kinase">BTK</abbr> inhibitors — trial and regulatory context, separate from prescribing</p>
+<p>The agents and phenotypes differ. Confirm the current indication and jurisdiction before considering treatment.</p>
+<ul>
+<li><strong>Fenebrutinib</strong> — the following are sponsor-reported phase 3 findings.<ul>
+<li><strong>FENtrepid (<abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr>)</strong> — met its primary endpoint of <strong>non-inferiority to ocrelizumab</strong> for
+  12-week composite confirmed disability progression, with a <strong>12% risk reduction</strong>
+  (HR 0.88; 95% CI 0.75–1.03). Presented ACTRIMS, February 2026. Genentech/Roche describe
+  it as the first investigational agent in over a decade to reduce disability progression
+  in <abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr>.</li>
+<li><strong>FENhance 1 and 2 (relapsing MS)</strong> — both met their primary endpoint versus
+  teriflunomide, with <abbr title="Annualized Relapse Rate">ARR</abbr> reductions of <strong>51.1%</strong> and <strong>58.5%</strong> (n≈1,497 combined, 96
+  weeks), plus reduced risk of disability worsening (26% and 20%). Presented AAN, 2026.
+  Liver enzyme elevations &gt;3× ULN were comparable to teriflunomide.</li>
+<li><a href="https://www.roche.com/media/releases/med-cor-2026-09-30">Roche announced FDA acceptance for priority review on 30 September 2026</a>. Acceptance for review does not establish a US indication. Verify any subsequent decision against FDA labeling.</li>
+</ul>
+</li>
+<li><strong>Tolebrutinib</strong> — brain-penetrant but <strong>relatively non-selective</strong>, and its programme is
+  mixed at best. Present it accurately:<ul>
+<li><strong>HERCULES (non-relapsing <abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr>)</strong> — <strong>positive</strong>: a <strong>31% reduction in the risk</strong> of
+  6-month confirmed disability progression (<strong>HR 0.69; 95% CI 0.55–0.88; P=0.003</strong>).
+  <em>Note this is a hazard-ratio risk reduction, not a "delay" — the sponsor's press
+  language differs from the NEJM primary analysis.</em></li>
+<li><strong>GEMINI 1 and 2 (relapsing MS)</strong> — <strong>failed.</strong> Not superior to teriflunomide on
+  annualised relapse rate (0.13 vs 0.12 and 0.11 vs 0.11; n=1,873). A pooled 6-month
+  confirmed-disability-worsening signal favoured tolebrutinib (<strong>29% risk reduction,
+  nominal P=0.023</strong>) but <strong>could not be formally tested</strong> because the hierarchical
+  testing plan had already failed.</li>
+<li><strong>PERSEUS (<abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr>)</strong> — <strong>failed</strong> its primary endpoint (6-month composite confirmed
+  disability progression); MRI measures improved only. <strong>Sanofi will not pursue <abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr>
+  registration.</strong></li>
+<li><strong>Regulatory:</strong> <strong>FDA Complete Response Letter, December 2025</strong> — <strong>not approved in the
+  US.</strong> EU <strong>Cenrifki</strong> marketing authorisation was issued <strong>19 June 2026</strong> for adults with <abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr>
+  without relapses in the preceding two years, and the UAE approved it for
+  non-relapsing <abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr> in August 2025. Given the GEMINI and PERSEUS results, treat near-term
+  US approval as genuinely uncertain rather than imminent.</li>
+</ul>
+</li>
+<li><strong>Remibrutinib</strong> — <a href="https://www.novartis.com/news/media-releases/novartis-remibrutinib-delivered-comprehensive-disease-control-phase-iii-rms-trials-proven-robust-safety-profile">Novartis reported REMODEL-1 and REMODEL-2 results on 23 October 2026</a>. This is a sponsor report about relapsing MS. It supplies neither a <abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr> result nor an MS prescribing instruction.</li>
+</ul>
+</div>
+<h3 id="choosing-the-practical-decision-table">Choosing — the practical decision table<a class="headerlink" href="#choosing-the-practical-decision-table" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Situation</th>
+<th scope="col">Reasonable choice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Situation">Newly diagnosed, active <abbr title="Relapsing-Remitting Multiple Sclerosis">RRMS</abbr></td>
+<td data-col="Reasonable choice"><strong>Anti-CD20</strong> (ofatumumab if self-injection suits; ocrelizumab if infusion is easy)</td>
+</tr>
+<tr>
+<td data-col="Situation">Highly active / aggressive at onset</td>
+<td data-col="Reasonable choice">Anti-CD20, natalizumab (if <strong><abbr title="John Cunningham Virus">JCV</abbr> negative</strong>), or alemtuzumab/cladribine induction</td>
+</tr>
+<tr>
+<td data-col="Situation">Wants pregnancy soon</td>
+<td data-col="Reasonable choice"><strong>Glatiramer</strong> or <strong>interferon</strong>; or anti-CD20 timed so infusion precedes conception. <strong>Avoid teriflunomide entirely</strong></td>
+</tr>
+<tr>
+<td data-col="Situation"><abbr title="John Cunningham Virus">JCV</abbr> antibody positive, high index</td>
+<td data-col="Reasonable choice"><strong>Avoid natalizumab</strong>; anti-CD20 instead</td>
+</tr>
+<tr>
+<td data-col="Situation">Needs oral, low monitoring</td>
+<td data-col="Reasonable choice"><abbr title="Sphingosine-1-Phosphate">S1P</abbr> modulator or fumarate — accept lower efficacy</td>
+</tr>
+<tr>
+<td data-col="Situation">Established <abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr></td>
+<td data-col="Reasonable choice">Assess eligibility for <strong>ocrelizumab</strong> with an MS specialist. Discuss inflammatory activity, age, disability and infection risk. Offer rehabilitation regardless.</td>
+</tr>
+<tr>
+<td data-col="Situation"><strong>Active <abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr></strong></td>
+<td data-col="Reasonable choice"><strong>Siponimod</strong> (EXPAND) or an <strong>anti-CD20</strong> — "active" means relapses or new/enhancing lesions, and that activity is what predicts benefit. For <strong>non-relapsing</strong> <abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr> there is no approved option in the US (tolebrutinib received a CRL)</td>
+</tr>
+<tr>
+<td data-col="Situation">Cost or formulary constrained</td>
+<td data-col="Reasonable choice"><strong>Rituximab</strong> — now supported by randomised non-inferiority data (OVERLORD-MS), accepting a higher infection rate</td>
+</tr>
+<tr>
+<td data-col="Situation">Aggressive disease failing high-efficacy therapy</td>
+<td data-col="Reasonable choice">Consider <strong>aHSCT</strong> referral to an experienced centre</td>
+</tr>
+<tr>
+<td data-col="Situation">Breakthrough on a platform agent</td>
+<td data-col="Reasonable choice"><strong>Escalate to high-efficacy</strong> — do not switch laterally</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition warning" id="note-before-the-first-dose-of-any-dmt">
+<p aria-level="3" class="admonition-title" role="heading">Before the first dose of any <abbr title="Disease-Modifying Therapy">DMT</abbr></p>
+<p><strong>Screen:</strong> CBC with differential, CMP, <strong>hepatitis B (HBsAg + anti-HBc)</strong>, hepatitis C, HIV,
+<strong>TB (quantiferon)</strong>, <strong>VZV IgG</strong>, and pregnancy test. <strong>Vaccinate before starting</strong> — live
+vaccines are contraindicated once immunosuppressed, and <strong>anti-CD20 blunts vaccine response</strong>,
+follow the chosen product’s schedule: for anti-CD20 agents, generally <strong>≥4 weeks for live
+vaccines and, when possible, ≥2 weeks for non-live vaccines</strong> before initiation. Do not delay
+urgent disease treatment without a specialist plan.</p>
+<p><strong>Hepatitis B reactivation</strong> with anti-CD20 is a named, preventable catastrophe. Check it every
+time. <strong>Monitor immunoglobulins</strong> on long-term anti-CD20 — hypogammaglobulinaemia accumulates
+over years and drives infection risk.</p>
+</div>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p>The October pharmacy list flags <strong>Kesimpta, Mayzent, Zeposia and Mavenclad</strong> for <abbr title="Prior Authorization">PA</abbr>. <strong>Vumerity</strong> is <abbr title="Prior Authorization">PA</abbr>/nonformulary, and <strong>Gilenya</strong> has a prior-use rule. Confirm current forms and exact brand/generic requirements. Ocrelizumab, ublituximab, rituximab and other clinician-administered treatments need benefit/site-specific authorization. The live pharmacy restriction alone does not establish a medical-benefit criterion.</p>
+<p><a href="../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<hr/>
+<h2 id="symptomatic-management">Symptomatic management<a class="headerlink" href="#symptomatic-management" title="Permanent link">¶</a></h2>
+<p>Symptom control determines function more than any <abbr title="Disease-Modifying Therapy">DMT</abbr> does. Ask about all of it — patients
+under-report.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Symptom</th>
+<th scope="col">First-line</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Symptom"><strong>Spasticity</strong></td>
+<td data-col="First-line">Baclofen 5–10 mg TID titrated (max ~80 mg/day); tizanidine 2–4 mg TID (sedation, hypotension, LFTs); stretching and PT throughout. Intrathecal baclofen or botulinum toxin for focal/severe</td>
+</tr>
+<tr>
+<td data-col="Symptom"><strong>Fatigue</strong></td>
+<td data-col="First-line">Screen for <strong>sleep apnoea, depression, thyroid, anaemia, and deconditioning first</strong> — treat what you find. Exercise has the best evidence. Amantadine 100 mg BID, modafinil 100–200 mg daily</td>
+</tr>
+<tr>
+<td data-col="Symptom"><strong>Neurogenic bladder</strong></td>
+<td data-col="First-line"><strong>Post-void residual first</strong> — it determines the pathway. Retention → intermittent catheterisation. Storage/urgency → antimuscarinic or <strong>mirabegron</strong> (fewer cognitive effects); botulinum toxin for refractory detrusor overactivity. Treat UTIs promptly — they trigger pseudo-relapses</td>
+</tr>
+<tr>
+<td data-col="Symptom"><strong>Neuropathic pain / Lhermitte</strong></td>
+<td data-col="First-line">Gabapentin, pregabalin, duloxetine, amitriptyline</td>
+</tr>
+<tr>
+<td data-col="Symptom"><strong>Trigeminal neuralgia</strong></td>
+<td data-col="First-line">Common in MS and often bilateral — see <a href="../headache/trigeminal-neuralgia/">trigeminal neuralgia</a>. Carbamazepine/oxcarbazepine first</td>
+</tr>
+<tr>
+<td data-col="Symptom"><strong>Depression</strong></td>
+<td data-col="First-line">Prevalent and under-treated; <strong>suicide risk is elevated in MS.</strong> SSRI/SNRI plus psychotherapy. Screen at every visit</td>
+</tr>
+<tr>
+<td data-col="Symptom"><strong>Cognitive impairment</strong></td>
+<td data-col="First-line">Processing speed most affected. Formal neuropsych testing when duty or employment is in question</td>
+</tr>
+<tr>
+<td data-col="Symptom"><strong>Gait / walking speed</strong></td>
+<td data-col="First-line"><strong>Dalfampridine 10 mg BID</strong> (extended release) — improves walking in a responder subset. <strong>Contraindicated with seizure history or CrCl ≤50 mL/min; even CrCl 51–80 requires a careful seizure-risk/benefit assessment. Check renal function before treatment and periodically</strong></td>
+</tr>
+<tr>
+<td data-col="Symptom"><strong>Heat intolerance (Uhthoff)</strong></td>
+<td data-col="First-line">Cooling strategies, activity timing, hydration. <strong>Operationally decisive</strong> — see the military box</td>
+</tr>
+</tbody>
+</table></div>
+<hr/>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Record relapse date, residual disability, visual/motor function, fatigue and heat sensitivity; protect against tasks that amplify those deficits.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> <abbr title="Department of Defense Instruction">DoDI</abbr> V2 <strong>5.26.f</strong> and Army <strong>3-31e</strong> address demyelinating disease. Apply the specific Army standard; a monophasic syndrome and a chronic relapsing disorder are not interchangeable. Use the <a href="../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> CENTCOM MS requires stability/heat/medication assessment for waiver. SC self-injection still triggers the injectable rule; immunosuppression, infection risk and lab/infusion support require separate review. See <a href="../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><strong>What MS actually is.</strong> An adaptive-immune attack on CNS myelin with early and ongoing axonal
+loss. The relapsing phase is driven by peripheral lymphocyte trafficking across the blood–brain
+barrier — which is why drugs that deplete B cells or block trafficking work so well early. The
+progressive phase is dominated by <strong>compartmentalised inflammation behind a closed barrier</strong>:
+meningeal lymphoid aggregates, chronic active (rim) lesions, and microglial activation. That
+compartmentalisation is precisely why peripherally acting <abbr title="Disease-Modifying Therapies">DMTs</abbr> lose traction in progressive disease,
+and why brain-penetrant strategies like <abbr title="Bruton's Tyrosine Kinase">BTK</abbr> inhibition were pursued.</p>
+<p><strong>Epstein–Barr virus</strong> is now regarded as a necessary, though not sufficient, cause — the 2022
+Bjornevik cohort of over 10 million US military personnel showed a <strong>32-fold increased risk of MS
+after <abbr title="Epstein-Barr Virus">EBV</abbr> seroconversion</strong>, with no comparable signal for other viruses. The military relevance is
+direct: that landmark study was built on Department of Defense serum repository samples.</p>
+<p><strong>Why "early and effective" won the argument.</strong> Relapse-associated worsening and <abbr title="Progression Independent of Relapse Activity">PIRA</abbr> both
+contribute to disability, but the inflammatory window in which treatment demonstrably alters the
+trajectory is early. Axonal loss is not recoverable, brain volume loss proceeds silently, and
+patients who reach an <abbr title="Expanded Disability Status Scale">EDSS</abbr> milestone rarely come back. The observational literature consistently
+favours early high-efficacy therapy; <strong>DELIVER-MS</strong> and <strong>TREAT-MS</strong> are the randomised tests, and
+they had not reported primary results as of July 2026.</p>
+<p><strong>Where the field is heading.</strong> <abbr title="Bruton's Tyrosine Kinase">BTK</abbr> inhibitors target pathways in B cells and myeloid cells. A relapse endpoint, a comparison with an active treatment and a disability endpoint answer different questions. See the trial context above. <strong>CD19-directed
+therapy</strong> is the other: anti-CD20 agents spare CD20-negative plasmablasts and plasma cells, and
+CD19-targeted monoclonals or <strong>CAR T cells</strong> reach that compartment. Case series in autoimmune
+disease have reported dramatic benefit, and MS trials are beginning. Neither belongs in a
+counselling conversation yet, but both explain where the next decade of <abbr title="Disease-Modifying Therapies">DMTs</abbr> comes from.</p>
+<p><strong>Key trials and evidence:</strong></p>
+<ul>
+<li><strong>OPERA I/II</strong> — ocrelizumab vs interferon beta-1a in <abbr title="Relapsing-Remitting Multiple Sclerosis">RRMS</abbr>; superior relapse and MRI outcomes.
+  Established anti-CD20 as front-line therapy.</li>
+<li><strong>ORATORIO</strong> — ocrelizumab in <abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr>; the first positive trial in primary progressive disease.</li>
+<li><strong>ASCLEPIOS I/II</strong> — ofatumumab vs teriflunomide; brought subcutaneous self-administered
+  high-efficacy therapy into practice.</li>
+<li><strong>AFFIRM / SENTINEL</strong> — natalizumab efficacy, and the trials that surfaced <strong><abbr title="Progressive Multifocal Leukoencephalopathy">PML</abbr></strong>.</li>
+<li><strong>CARE-MS I/II</strong> — alemtuzumab; durable effect, secondary autoimmunity.</li>
+<li><strong>EXPAND</strong> — siponimod in <abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr>; benefit concentrated in <strong>active</strong> disease.</li>
+<li><strong>ULTIMATE I/II</strong> — ublituximab; <strong>5-year extension data</strong>, <em>JAMA Neurology</em> 2026.</li>
+<li><strong>OVERLORD-MS</strong> — <strong>rituximab non-inferior to ocrelizumab</strong> in newly diagnosed relapsing MS
+  (<em>NEJM</em>, July 2026); more infections with rituximab. The first anti-CD20 head-to-head.</li>
+<li><strong>HERCULES</strong> — tolebrutinib in non-relapsing <abbr title="Secondary Progressive Multiple Sclerosis">SPMS</abbr>; <strong>31% reduction in risk</strong> of 6-month confirmed
+  disability progression (HR 0.69). <strong>US outcome: Complete Response Letter, December 2025.</strong></li>
+<li><strong>GEMINI 1/2</strong> — tolebrutinib <strong>failed</strong> vs teriflunomide in relapsing MS.</li>
+<li><strong>PERSEUS</strong> — tolebrutinib <strong>failed</strong> in <abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr>; <abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr> registration abandoned.</li>
+<li><strong>FENtrepid</strong> — <strong>fenebrutinib non-inferior to ocrelizumab in <abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr></strong> (HR 0.88), ACTRIMS 2026.</li>
+<li><strong>FENhance 1/2</strong> — fenebrutinib vs teriflunomide in relapsing MS; <strong>51.1%</strong> and <strong>58.5%</strong> <abbr title="Annualized Relapse Rate">ARR</abbr>
+  reductions, AAN 2026.</li>
+<li><strong>OPERETTA II</strong> — ocrelizumab vs fingolimod in paediatric <abbr title="Relapsing-Remitting Multiple Sclerosis">RRMS</abbr>; basis of the May 2026 approval.</li>
+<li><strong>EVOLVE-MS-2</strong> — diroximel vs dimethyl fumarate; <strong>46% fewer</strong> days with moderate-or-worse GI
+  symptoms.</li>
+<li><strong>Bjornevik et al., Science 2022</strong> — <abbr title="Epstein-Barr Virus">EBV</abbr> and MS causality, from the DoD serum repository.</li>
+<li><strong>2024 revisions of the McDonald criteria</strong>, <em>Lancet Neurology</em>, September 2025.</li>
+</ul>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Montalban X, Lebrun-Frénay C, et al. <strong>Diagnosis of multiple sclerosis: 2024 revisions of the
+   McDonald criteria.</strong> <em>Lancet Neurology</em>, September 2025.
+   <a href="https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(25)00270-4/abstract">Article</a> ·
+   <a href="https://pubmed.ncbi.nlm.nih.gov/40975101/">PubMed</a> ·
+   <a href="https://ectrims.eu/app/uploads/2025/10/2024-McDonald-Criteria_Slide-Deck_06102025.pdf"><abbr title="European Committee for Treatment and Research in Multiple Sclerosis">ECTRIMS</abbr> slide deck</a></li>
+<li><strong>Concerns regarding the 2024 revisions of the McDonald criteria</strong> — correspondence and authors'
+   reply, <em>Lancet Neurology</em>, 2026.
+   <a href="https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00163-8/fulltext">Correspondence</a></li>
+<li><a href="https://www.nationalmssociety.org/understanding-ms/what-is-ms/how-ms-is-diagnosed/2024-mcdonald-diagnostic-criteria">National MS Society — 2024 McDonald diagnostic criteria</a></li>
+<li><a href="https://www.ajronline.org/doi/10.2214/AJR.25.33997">The 2024 update to the McDonald criteria: a guide for radiologists</a> — <em>AJR</em></li>
+<li>Bjornevik K, et al. <strong>Longitudinal analysis reveals high prevalence of Epstein-Barr virus
+   associated with multiple sclerosis.</strong> <em>Science</em>, 2022.</li>
+<li>Hauser SL. <strong>Advances in multiple sclerosis.</strong> <em>N Engl J Med.</em> 2026;394(1).
+   <a href="https://www.nejm.org/doi/full/10.1056/NEJMra2501195">Article</a> — the current state-of-the-art
+   review; source for the early-high-efficacy position, extended-interval dosing, aHSCT, and
+   CD19-directed strategies.</li>
+<li>Torkildsen Ø, Brustad HK, Høgestøl EA, et al. <strong>Rituximab versus ocrelizumab in newly diagnosed
+   relapsing multiple sclerosis (OVERLORD-MS).</strong> <em>N Engl J Med.</em> 2026;395(1):44-53.
+   <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2600993">Article</a></li>
+<li>Roos I, Hughes S, McDonnell G, et al. <strong>Rituximab vs ocrelizumab in relapsing-remitting MS.</strong>
+<em>JAMA Neurol.</em> 2023 — observational; higher relapse rates with rituximab.
+   <a href="https://jamanetwork.com/journals/jamaneurology/fullarticle/10.1001/jamaneurol.2023.1625">Article</a></li>
+<li>Oh J, Bar-Or A, Montalban X, et al. <strong>Bruton's tyrosine kinase inhibitors: a new class of
+   multiple sclerosis therapeutics.</strong> <em>Lancet Neurol.</em> 2026.
+   <a href="https://pubmed.ncbi.nlm.nih.gov/42309088">PubMed</a></li>
+<li>Fox RJ, Bar-Or A, Traboulsee A, et al. <strong>Tolebrutinib in nonrelapsing secondary progressive
+    multiple sclerosis (HERCULES).</strong> <em>N Engl J Med.</em> 2025.
+    <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2415988">Article</a></li>
+<li>Oh J, Arnold DL, Cree BAC, et al. <strong>Tolebrutinib versus teriflunomide in relapsing multiple
+    sclerosis (GEMINI 1 and 2).</strong> <em>N Engl J Med.</em> 2025.
+    <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2415985">Article</a></li>
+<li><a href="https://www.sanofi.com/en/media-room/press-releases/2025/2025-12-15-06-05-00-3205094">Sanofi — tolebrutinib <abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr> (PERSEUS) update, December 2025</a>
+    and <a href="https://www.sanofi.com/en/media-room/press-releases/2025/2025-12-24-06-00-00-3210238">US regulatory update (Complete Response Letter), December 2025</a></li>
+<li><a href="https://www.gene.com/media/press-releases/15098/2026-02-07/genentechs-fenebrutinib-is-the-first-inv">Roche/Genentech — fenebrutinib reduces disability progression in <abbr title="Primary Progressive Multiple Sclerosis">PPMS</abbr> (FENtrepid), February 2026</a>
+    and <a href="https://www.gene.com/media/press-releases/15109/2026-04-21/genentechs-fenebrutinib-significantly-re">FENhance 1/2 results, AAN 2026</a></li>
+<li>Cree BAC, Fox E, Hartung HP, et al. <strong>Five years of ublituximab in multiple sclerosis.</strong>
+<em>JAMA Neurol.</em> 2026.
+    <a href="https://jamanetwork.com/journals/jamaneurology/fullarticle/10.1001/jamaneurol.2026.0007">Article</a></li>
+<li>Newsome SD, Krzystanek E, Selmaj KW, et al. <strong>Subcutaneous ocrelizumab (OCARINA II).</strong>
+<em>Neurology.</em> 2025. <a href="https://pubmed.ncbi.nlm.nih.gov/40245351">PubMed</a></li>
+<li><a href="https://www.drugs.com/newdrugs/fda-approves-ocrevus-relapsing-remitting-multiple-sclerosis-pediatric-patients-10-years-age-older-6783.html">FDA approves Ocrevus for paediatric <abbr title="Relapsing-Remitting Multiple Sclerosis">RRMS</abbr>, 8 May 2026</a>
+    (OPERETTA II).</li>
+<li>Naismith RT, Wundes A, Ziemssen T, et al. <strong>Diroximel fumarate GI tolerability (EVOLVE-MS-2).</strong>
+<em>CNS Drugs.</em> 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/31953790">PubMed</a></li>
+<li><a href="https://clinicaltrials.gov/study/NCT03535298">DELIVER-MS</a> and
+    <a href="https://clinicaltrials.gov/study/NCT03500328">TREAT-MS</a> — early high-efficacy vs escalation;
+    <a href="https://pubmed.ncbi.nlm.nih.gov/42218617">DELIVER-MS decision-making data, 2026</a></li>
+<li>
+<p><strong><abbr title="Army Regulation">AR</abbr> 40-501</strong>, <em>Standards of Medical Fitness</em>, 27 June 2019 — para <strong>3-31e</strong>.
+    <strong><abbr title="Department of Defense Instruction">DoDI</abbr> 6130.03 Vol 2</strong> — para <strong>5.26.f</strong> (gated by <strong>5.26.a</strong>).</p>
+</li>
+<li>
+<p><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3">Kesimpta current FDA label (including loading doses)</a>.</p>
+</li>
+<li>
+<p><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=028fdf0e-2340-407b-bcd8-5a99accdddbf">Glatiramer acetate current FDA label and boxed warning</a>.</p>
+</li>
+<li>
+<p><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=354a97e8-35c8-418b-91b2-9e8e066cec65">Dalfampridine current FDA label</a>.</p>
+</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-step-1-high-dose-corticosteroids">Reassess</a>
+  
+    <a href="#note-step-2-plasma-exchange-for-steroid-refractory-relapse">Escalate</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-before-you-call-it-ms" class="toc">Before you call it MS</a><a href="#note-send-aqp4-igg-and-mog-igg-before-you-start-a-dmt" class="toc">Send AQP4-IgG and MOG-IgG before you start a DMT</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#diagnosis-the-2024-mcdonald-criteria" class="toc">Diagnosis — the 2024 McDonald criteria</a><a href="#disease-course-name-it-because-it-drives-the-dmt" class="toc">Disease course — name it, because it drives the DMT</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#acute-relapse-management" class="toc">Acute relapse management</a><a href="#note-step-1-high-dose-corticosteroids" class="toc">Step 1 — high-dose corticosteroids</a><a href="#note-step-2-plasma-exchange-for-steroid-refractory-relapse" class="toc">Step 2 — plasma exchange, for steroid-refractory relapse</a><a href="#note-step-3-ivig-when-plex-is-unavailable-or-contraindicated" class="toc">Step 3 — IVIG, when PLEX is unavailable or contraindicated</a><a href="#note-do-not" class="toc">Do not</a><a href="#disease-modifying-therapy" class="toc">Disease-modifying therapy</a><a href="#the-tiers" class="toc">The tiers</a><a href="#__tabbed_1_1" class="toc">High-efficacy</a><a href="#__tabbed_1_2" class="toc">Moderate — S1P modulators</a><a href="#__tabbed_1_3" class="toc">Platform / lower-efficacy</a><a href="#__tabbed_1_4" class="toc">Progressive disease</a><a href="#choosing-the-practical-decision-table" class="toc">Choosing — the practical decision table</a><a href="#note-before-the-first-dose-of-any-dmt" class="toc">Before the first dose of any DMT</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#symptomatic-management" class="toc">Symptomatic management</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

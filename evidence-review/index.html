@@ -1,0 +1,114 @@
+
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Evidence and update policy · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/evidence-review/">
+  <link rel="icon" href="../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../stylesheets/scutbook.css">
+  <script defer src="../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../" >On call</a>
+      <a href="../#all-topics">All topics</a>
+      <a href="../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Evidence and update policy</b></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      <a href="#main">Overview</a>
+      
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+  
+  <a class="toc" href="#main">Overview</a>
+  <a href="#december-2026-focused-checks-across-75-pages" class="toc">December 2026 — focused checks across 75 pages</a><a href="#13-december-2026-bedside-decisions" class="toc">13 December 2026 — bedside decisions</a><a href="#what-reviewed-means-here" class="toc">What “reviewed” means here</a><a href="#independent-correction-pass-22-november-2026" class="toc">Independent correction pass — 22 November 2026</a><a href="#how-to-use-a-clinical-page" class="toc">How to use a clinical page</a><a href="#updating-the-site" class="toc">Updating the site</a>
+  <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+  
+  
+  
+  <a class="row" href="../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="evidence-and-update-policy">Evidence and update policy<a class="headerlink" href="#evidence-and-update-policy" title="Permanent link">¶</a></h1>
+<p><strong>Review history: initial site-wide pass 21 November 2026; independent correction pass 22 November 2026.</strong> This site-wide review covered all <strong>59 existing Markdown pages</strong> in the source snapshot, including <strong>56 clinical pages</strong>, the military framework, home and contributing pages. Three new reference pages were added: TRICARE, deployment/medications and this review policy.</p>
+<h2 id="december-2026-focused-checks-across-75-pages">December 2026 — focused checks across 75 pages<a class="headerlink" href="#december-2026-focused-checks-across-75-pages" title="Permanent link">¶</a></h2>
+<p>The December pass checked a selected decision or policy question in each clinical and military guide. It also checked navigation and the site’s editorial instructions. Examples include the repeat-dose distinction in convulsive status, stroke thrombolysis selection, INR-specific reversal ceilings and safe escalation after an infusion reaction. The <a href="../stroke/#major-stroke-trials-20202025-cliffs">acute stroke table</a> links the trial populations and outcomes to the bedside decisions they inform.</p>
+<p>This was an AI-assisted source check. Existing owner review dates remain unchanged. A correct link or a checked recommendation does not validate the rest of a page. Where the evidence describes a study regimen, a drug under review or a regional benefit, do not convert that text directly to a medication order. Confirm the current protocol, population, product, contraindications and monitoring first.</p>
+<h2 id="13-december-2026-bedside-decisions">13 December 2026 — bedside decisions<a class="headerlink" href="#13-december-2026-bedside-decisions" title="Permanent link">¶</a></h2>
+<p>Editorial edits clarify instructions. Source checks cover individual claims. Pending updates await clinician sign-off. Prior review dates stand. Verify off-label dosing and infusions locally. Admission medians describe populations.</p>
+<h2 id="what-reviewed-means-here">What “reviewed” means here<a class="headerlink" href="#what-reviewed-means-here" title="Permanent link">¶</a></h2>
+<p>The text was read for dangerous instructions, internal contradictions, outdated guidelines, drug-label changes, unsupported comparative claims and military/coverage assumptions. Material corrections were checked against accessible primary guidelines, trials, FDA labels and official DoD/TRICARE sources. Evidence briefs distinguish trial findings, observational data and clinical interpretation where those distinctions change a decision.</p>
+<p>This is an <strong>AI-assisted editorial/clinical evidence review</strong>, not independent clinician certification of every sentence or a systematic review of every drug on the site. Some cited papers were accessible only as abstracts or partial full text. An automated FDA-label screen supported, but did not replace, manual review; it does not validate every dose, combination or off-label regimen. Historical statements that every dose had been “verified” through AI answer services have been removed.</p>
+<h2 id="independent-correction-pass-22-november-2026">Independent correction pass — 22 November 2026<a class="headerlink" href="#independent-correction-pass-22-november-2026" title="Permanent link">¶</a></h2>
+<p>The first proposal was <strong>not ready to publish unchanged</strong>. A second pass corrected regulatory status, device/dose distinctions, stroke-selection recommendations, safety instructions, indication-specific coverage examples and references that resolved to unrelated papers. New approvals were checked against current FDA labeling; trial statements were checked against primary reports where accessible. The dated correction record is in <code>review/site-wide-2026-11-22/50-changelog.md</code>, with source mapping and its limits in <code>40-ledger.md</code>.</p>
+<p>Research-identifier checks establish that the citation names the intended paper; they do <strong>not</strong> verify every assertion on the page. Many legacy quantitative statements still lack an individually adjudicated entry in the claim ledger. Current specialty-drug <abbr title="Prior Authorization">PA</abbr> forms were not all obtainable, and this review cannot determine an individual patient’s benefits or deployment clearance. Those gaps remain explicit rather than being filled with assumed criteria. Page footers dated 21 November identify the initial pass; original owner review stamps were preserved.</p>
+<h2 id="how-to-use-a-clinical-page">How to use a clinical page<a class="headerlink" href="#how-to-use-a-clinical-page" title="Permanent link">¶</a></h2>
+<p>The two subsequent releases added twelve guides, including the aeromedical and Reserve pathway. A focused literature recheck on 22 November covered those guides, the linked CIDP and coma changes, and the seizure treatment text used by the new pathways. The record in <code>review/literature-check-2026-11-22/40-ledger.md</code> maps each page to sources and findings. Corrections clarify pediatric dosing, checkpoint inhibitor toxicity, trial interpretation, reversibility of coma, and deployed-source attribution and access. Specialty coverage and case-specific duty determinations remain subject to the stated source limits.</p>
+<ul>
+<li>Start with red flags and the first actions. Drug doses are generally <strong>adult</strong> unless a pediatric regimen is explicitly identified; do not scale an adult order set to a child.</li>
+<li>Check indication, route, organ function, pregnancy, interactions and local administration protocol before ordering. A table is not an individualized prescription.</li>
+<li>New or conflicting safety information should prompt review of the current product label and relevant specialist guidance.</li>
+<li>Use the <a href="../military/tricare/">TRICARE page</a> for the exact coverage scope and forms retrieved. A missing form is marked as unresolved; clinical step therapy is not invented.</li>
+<li>Use the <a href="../military/deployment-medications/">deployment guide</a> for the <strong>CENTCOM-specific</strong> snapshot and the <a href="../military/deployability/">retention guide</a> for the separate Service framework.</li>
+</ul>
+<h2 id="updating-the-site">Updating the site<a class="headerlink" href="#updating-the-site" title="Permanent link">¶</a></h2>
+<p>For each material recommendation, record the source/version, applicable population, action, important exclusions and review date. Prefer the issuing society, trial report, FDA label or official policy over summaries of summaries. Cite the source beside the recommendation or in a clearly matching reference entry.</p>
+<p>When a new guideline differs from an older trial, explain which population or decision changed. Do not label a negative study as supportive, a pending application as approval, or a single observational comparison as proof of superiority. Replace a definitive instruction with a bounded recommendation when uncertainty matters.</p>
+<p>For humor, aim at bureaucracy and clinical absurdity. Keep doses, resuscitation instructions, uncertainty and vulnerable patients out of the punchline. Put the useful action before the joke; the person reading this may be holding a pager and a sandwich of uncertain provenance.</p>
+<p><strong>Before publication:</strong> a clinician should review the clinical changes, the remaining source limits and any locally applicable policy. Preview the pages and check links. Publishing requires the site owner’s explicit authorization; pushing the repository updates the public site.</p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b><a href="#main" class="toc">Overview</a>
+      <a href="#december-2026-focused-checks-across-75-pages" class="toc">December 2026 — focused checks across 75 pages</a><a href="#13-december-2026-bedside-decisions" class="toc">13 December 2026 — bedside decisions</a><a href="#what-reviewed-means-here" class="toc">What “reviewed” means here</a><a href="#independent-correction-pass-22-november-2026" class="toc">Independent correction pass — 22 November 2026</a><a href="#how-to-use-a-clinical-page" class="toc">How to use a clinical page</a><a href="#updating-the-site" class="toc">Updating the site</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="./">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,1662 @@
+
+<!doctype html>
+<html lang="en" data-root="./">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/">
+  <link rel="icon" href="assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="stylesheets/scutbook.css">
+  <script defer src="javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="./" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="./" class="selected">On call</a>
+      <a href="./#all-topics">All topics</a>
+      <a href="./#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<main class="max" id="main">
+
+  <div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="./#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div>
+  <div id="view">
+  
+<div class="split" id="home">
+  <section class="calls">
+    <div class="cap"><h1>On call</h1><a href="#symptoms">All symptoms <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+    <div class="list"><a class="row" href="stroke/#acute-stroke-checklist-what-i-want-done-in-order">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg></span>
+  <span>Sudden focal deficit</span>
+  <span class="tag">Call stroke team</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="seizure/#status-epilepticus-the-timed-escalation-ladder-the-code">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2 4 14h7l-1 8 10-13h-7z"/></svg></span>
+  <span>Ongoing seizure</span>
+  <span class="tag">Time seizure</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/coma-workup/#rapid-approach">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5v15m0-4h18v4m0-4v-4q0-3-4-3h-5v7M6 10a2 2 0 1 0 4 0a2 2 0 1 0-4 0"/></svg></span>
+  <span>Won’t wake up</span>
+  <span class="tag">Check airway</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/ams-workup/#rapid-approach">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 21v-4h5v-4h3l-3-5A7 7 0 1 0 6 15v6M9 8a2 2 0 1 1 3 2l-1 1m0 2h.1"/></svg></span>
+  <span>New confusion</span>
+  <span class="tag">Check glucose</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/#thunderclap">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v6m0 8v6M2 12h6m8 0h6M5 5l4 4m6 6 4 4M5 19l4-4m6-6 4-4"/></svg></span>
+  <span>Thunderclap headache</span>
+  <span class="tag">Assess for SAH</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neuroinfections/#rapid-approach">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14V5a3 3 0 0 1 6 0v9a5 5 0 1 1-6 0m3-5v9M4 5h2m-2 4h2"/></svg></span>
+  <span>Fever or stiff neck</span>
+  <span class="tag">Check for meningitis</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/acute-weakness/#what-to-do-in-order">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16 7 5l4-2 3 4-4 2-1 5c5-6 12-3 12 2-2 6-12 6-17 0Z"/></svg></span>
+  <span>Rapidly worsening weakness</span>
+  <span class="tag">Check breathing</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="acute-myelopathy/#rapid-approach">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2q6 5 1 10t1 10M7 6h10M7 10h9M5 14h9M5 18h9"/></svg></span>
+  <span>Back pain with new deficits</span>
+  <span class="tag">Check for compression</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a></div>
+    <nav class="mobile-actions" aria-label="Browse">
+      <a href="#all-topics">All topics</a><a href="#tools">Doses &amp; scales</a><a href="#military">Military</a>
+    </nav>
+  </section>
+  <section class="side">
+    <div class="cap"><h2>Doses & scales</h2><a href="#tools">View all <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+    <div class="list">
+      <a class="row" href="stroke/#compact-nihss-rapid-field-version">
+  
+  <span>NIHSS<small>Current cards and compact scoring guide</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/#reperfusion-step-1-iv-thrombolysis">
+  
+  <span>Tenecteplase &amp; alteplase<small>Stroke · IV thrombolysis</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/coma-workup/#score-it-gcs-and-four">
+  
+  <span>GCS &amp; FOUR<small>Coma · scoring</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="seizure/#status-first-line">
+  
+  <span>Status epilepticus<small>First-line treatment</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </div>
+    <div class="cap"><h2>Clinic & duty</h2><a href="#military">Military <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+    <div class="list">
+      <a class="row" href="headache/migraine/#preventive-treatment-the-ladder">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13 13 4a5 5 0 0 1 7 7l-9 9a5 5 0 0 1-7-7M9 8l7 7"/></svg></span>
+  <span>Migraine prevention</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+      <a class="row" href="military/tricare/#headache-current-forms-actually-retrieved">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v6q2 7 9 10 7-3 9-10V6zM8 12l3 3 5-6"/></svg></span>
+  <span>TRICARE forms</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+      <a class="row" href="military/deployability/">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6q-5-3-10-1v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg></span>
+  <span>Profiles &amp; retention</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </div>
+  </section>
+</div>
+
+<section class="browse" id="all-topics">
+  <div class="cap"><h2>All topics</h2><a href="#home">On call <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+  <nav class="topic-mode" aria-label="Topic order">
+    <a href="#all-topics" aria-current="page">By category</a>
+    <a href="#topics-az" >A–Z</a>
+  </nav>
+  
+  <div class="chapters">
+    
+    <details class="chapter">
+      <summary>Headache disorders<span>7</span></summary>
+      <a class="row" href="headache/">
+  
+  <span>Headache — overview and triage</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/migraine/">
+  
+  <span>Migraine</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/cluster-tac/">
+  
+  <span>Cluster &amp; TACs</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/trigeminal-neuralgia/">
+  
+  <span>Trigeminal neuralgia</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/medication-overuse/">
+  
+  <span>Medication overuse headache</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/new-daily-persistent/">
+  
+  <span>New daily persistent headache</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/post-traumatic/">
+  
+  <span>Post-traumatic headache — diagnosis and treatment</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>Stroke &amp; vascular neurology<span>10</span></summary>
+      <a class="row" href="stroke/">
+  
+  <span>Acute ischemic stroke</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/tia/">
+  
+  <span>Transient ischemic attack (TIA)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/intracerebral-hemorrhage/">
+  
+  <span>Intracerebral hemorrhage</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/subarachnoid-hemorrhage/">
+  
+  <span>Subarachnoid hemorrhage</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/cerebral-venous-thrombosis/">
+  
+  <span>Cerebral venous thrombosis</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/cervical-artery-dissection/">
+  
+  <span>Cervical artery dissection</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/carotid-disease/">
+  
+  <span>Carotid artery disease</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/cerebral-amyloid-angiopathy/">
+  
+  <span>Cerebral amyloid angiopathy</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/prevention/">
+  
+  <span>Stroke prevention (primary &amp; secondary)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="hypercoag-workup/">
+  
+  <span>Hypercoagulable workup</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>Seizures &amp; epilepsy<span>4</span></summary>
+      <a class="row" href="seizure/">
+  
+  <span>Seizure &amp; status epilepticus</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="seizure/asm/">
+  
+  <span>Antiseizure medications</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="seizure/epilepsy-syndromes/">
+  
+  <span>Epilepsy syndromes</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/spells/">
+  
+  <span>Spells, syncope, and functional neurologic disorder</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>Movement disorders<span>8</span></summary>
+      <a class="row" href="movement-disorder/">
+  
+  <span>Movement disorders (emergencies, TD, PD, chorea, atypical parkinsonism)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/tremor/">
+  
+  <span>Tremor in adults</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/gait-ataxia/">
+  
+  <span>Gait disorders, ataxia and falls</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="movement-disorder/#starting-treatment-for-parkinson-disease">
+  
+  <span>Parkinson disease</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="movement-disorder/#inpatient-emergencies-act-now">
+  
+  <span>Movement emergencies</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="movement-disorder/#tardive-dyskinesia-vmat2-inhibitors">
+  
+  <span>Tardive dyskinesia</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="movement-disorder/#huntingtons-disease-chorea-vmat2-inhibitors">
+  
+  <span>Huntington chorea</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="movement-disorder/#atypical-parkinsonism-msa-psp-cbs-the-discriminator-table">
+  
+  <span>Atypical parkinsonism</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>Dementia &amp; cognition<span>7</span></summary>
+      <a class="row" href="dementia/">
+  
+  <span>Approach to cognitive impairment</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="dementia/alzheimers/">
+  
+  <span>Alzheimer&#39;s disease</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="dementia/lewy-body/">
+  
+  <span>Dementia with Lewy bodies / PDD</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="dementia/frontotemporal/">
+  
+  <span>Frontotemporal dementia</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="dementia/vascular/">
+  
+  <span>Vascular cognitive impairment</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="dementia/rapidly-progressive/">
+  
+  <span>Rapidly progressive dementia</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/transient-amnesia/">
+  
+  <span>Transient global amnesia and sudden memory loss</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>Neurocritical care<span>5</span></summary>
+      <a class="row" href="neurocritical-care/coma-workup/">
+  
+  <span>Coma — approach, workup &amp; management</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/ams-workup/">
+  
+  <span>Altered mental status (AMS) — workup &amp; management</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/increased-icp/">
+  
+  <span>Increased intracranial pressure (ICP)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/post-cardiac-arrest/">
+  
+  <span>Post–cardiac arrest care and neuroprognostication</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/brain-death/">
+  
+  <span>Brain death (death by neurologic criteria)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>Head injury &amp; concussion<span>11</span></summary>
+      <a class="row" href="tbi/">
+  
+  <span>TBI — work-up &amp; return to duty</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/headache/">
+  
+  <span>TBI headache — concussion care</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/seizures/">
+  
+  <span>Post-traumatic seizures</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/cognitive/">
+  
+  <span>Cognitive symptoms after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/vestibular/">
+  
+  <span>Dizziness and vestibular symptoms after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/vision/">
+  
+  <span>Vision and eye movement problems after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/sleep/">
+  
+  <span>Sleep after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/mood-ptsd/">
+  
+  <span>Mood and PTSD after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/autonomic/">
+  
+  <span>Autonomic symptoms after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/neuroendocrine/">
+  
+  <span>Neuroendocrine disorders after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/pain-substance/">
+  
+  <span>Pain and substance use after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>MS &amp; neuroimmunology<span>4</span></summary>
+      <a class="row" href="ms/">
+  
+  <span>Multiple sclerosis</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="ms/nmosd/">
+  
+  <span>NMOSD (AQP4)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="ms/mogad/">
+  
+  <span>MOGAD (MOG)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="immunotherapy-order-sets/">
+  
+  <span>IVIG / PLEX / Rituximab order sets</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>Neuromuscular disorders<span>7</span></summary>
+      <a class="row" href="presentation/acute-weakness/">
+  
+  <span>Acute weakness and Guillain–Barré syndrome</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="nmj/">
+  
+  <span>Myasthenia gravis</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="nmj/lems/">
+  
+  <span>LEMS</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="nmj/botulism/">
+  
+  <span>Botulism</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="nmj/nerve-agent/">
+  
+  <span>Nerve agent / organophosphate</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="myopathy/">
+  
+  <span>Myopathy (inflammatory, IBM, rhabdomyolysis, metabolic)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="motor-neuron-disease/">
+  
+  <span>Motor neuron disease (ALS, PMA/PLS, SMA)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>Peripheral nerves &amp; spine<span>4</span></summary>
+      <a class="row" href="presentation/peripheral-neuropathy/">
+  
+  <span>Peripheral neuropathy and entrapment</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="cidp/">
+  
+  <span>CIDP &amp; IVIG order set (efgartigimod)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="acute-myelopathy/">
+  
+  <span>Acute myelopathy (approach)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="radiculopathy-plexopathy/">
+  
+  <span>Radiculopathy &amp; plexopathy</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>Infections &amp; neuro-oncology<span>2</span></summary>
+      <a class="row" href="neuroinfections/">
+  
+  <span>Neuroinfections (incl. autoimmune encephalitis, military exposures)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neuro-oncology/">
+  
+  <span>Neuro-oncology emergencies</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>Dizziness, vision &amp; sleep<span>3</span></summary>
+      <a class="row" href="presentation/dizziness/">
+  
+  <span>Acute dizziness and vertigo</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/neuro-ophthalmology/">
+  
+  <span>Vision loss, double vision, and facial palsy</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/sleep/">
+  
+  <span>Sleep disorders in adults</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>Exam, EEG &amp; diagnostic tests<span>5</span></summary>
+      <a class="row" href="presentation/">
+  
+  <span>Start with the symptom</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/neuro-exam/">
+  
+  <span>Focused neuro exam and localization</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/lumbar-puncture/">
+  
+  <span>Lumbar puncture and CSF interpretation</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/eeg/">
+  
+  <span>EEG interpretation on call</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/incidental-mri/">
+  
+  <span>Incidental brain MRI findings</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>Pediatrics &amp; pregnancy<span>2</span></summary>
+      <a class="row" href="presentation/pediatric-neurology/">
+  
+  <span>Pediatric neurology essentials</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/pregnancy-postpartum/">
+  
+  <span>Neurology in pregnancy and postpartum</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>Military medicine &amp; TRICARE<span>5</span></summary>
+      <a class="row" href="military/deployability/">
+  
+  <span>Profiles, MEB/MAR2 &amp; deployability</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/deployment-medications/">
+  
+  <span>Deployment — disease AND medications</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/deployed-neurology/">
+  
+  <span>Deployed neurology and evacuation</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/special-duty-reserve/">
+  
+  <span>Aeromedical, Guard, and Reserve pathways</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/tricare/">
+  
+  <span>TRICARE — coverage and prior authorization</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+    <details class="chapter">
+      <summary>About the guide<span>2</span></summary>
+      <a class="row" href="evidence-review/">
+  
+  <span>Evidence and update policy</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="contributing/">
+  
+  <span>How to add a topic</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+    </details>
+    
+  </div>
+  
+</section>
+
+<section class="browse" id="topics-az">
+  <div class="cap"><h2>All topics</h2><a href="#home">On call <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+  <nav class="topic-mode" aria-label="Topic order">
+    <a href="#all-topics" >By category</a>
+    <a href="#topics-az" aria-current="page">A–Z</a>
+  </nav>
+  
+  <div class="list"><a class="row" href="presentation/dizziness/">
+  
+  <span>Acute dizziness and vertigo</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/">
+  
+  <span>Acute ischemic stroke</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="acute-myelopathy/">
+  
+  <span>Acute myelopathy (approach)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/acute-weakness/">
+  
+  <span>Acute weakness and Guillain–Barré syndrome</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/special-duty-reserve/">
+  
+  <span>Aeromedical, Guard, and Reserve pathways</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/ams-workup/">
+  
+  <span>Altered mental status (AMS) — workup &amp; management</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="dementia/alzheimers/">
+  
+  <span>Alzheimer&#39;s disease</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="seizure/asm/">
+  
+  <span>Antiseizure medications</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="dementia/">
+  
+  <span>Approach to cognitive impairment</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/autonomic/">
+  
+  <span>Autonomic symptoms after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="nmj/botulism/">
+  
+  <span>Botulism</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/brain-death/">
+  
+  <span>Brain death (death by neurologic criteria)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/carotid-disease/">
+  
+  <span>Carotid artery disease</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/cerebral-amyloid-angiopathy/">
+  
+  <span>Cerebral amyloid angiopathy</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/cerebral-venous-thrombosis/">
+  
+  <span>Cerebral venous thrombosis</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/cervical-artery-dissection/">
+  
+  <span>Cervical artery dissection</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="cidp/">
+  
+  <span>CIDP &amp; IVIG order set (efgartigimod)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/cluster-tac/">
+  
+  <span>Cluster &amp; TACs</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/cognitive/">
+  
+  <span>Cognitive symptoms after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/coma-workup/">
+  
+  <span>Coma — approach, workup &amp; management</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="dementia/lewy-body/">
+  
+  <span>Dementia with Lewy bodies / PDD</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/deployed-neurology/">
+  
+  <span>Deployed neurology and evacuation</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/deployment-medications/">
+  
+  <span>Deployment — disease AND medications</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/vestibular/">
+  
+  <span>Dizziness and vestibular symptoms after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/eeg/">
+  
+  <span>EEG interpretation on call</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="seizure/epilepsy-syndromes/">
+  
+  <span>Epilepsy syndromes</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="evidence-review/">
+  
+  <span>Evidence and update policy</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/neuro-exam/">
+  
+  <span>Focused neuro exam and localization</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="dementia/frontotemporal/">
+  
+  <span>Frontotemporal dementia</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/gait-ataxia/">
+  
+  <span>Gait disorders, ataxia and falls</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/">
+  
+  <span>Headache — overview and triage</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="contributing/">
+  
+  <span>How to add a topic</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="hypercoag-workup/">
+  
+  <span>Hypercoagulable workup</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/incidental-mri/">
+  
+  <span>Incidental brain MRI findings</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/increased-icp/">
+  
+  <span>Increased intracranial pressure (ICP)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/intracerebral-hemorrhage/">
+  
+  <span>Intracerebral hemorrhage</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="immunotherapy-order-sets/">
+  
+  <span>IVIG / PLEX / Rituximab order sets</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="nmj/lems/">
+  
+  <span>LEMS</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/lumbar-puncture/">
+  
+  <span>Lumbar puncture and CSF interpretation</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/medication-overuse/">
+  
+  <span>Medication overuse headache</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/migraine/">
+  
+  <span>Migraine</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="ms/mogad/">
+  
+  <span>MOGAD (MOG)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/mood-ptsd/">
+  
+  <span>Mood and PTSD after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="motor-neuron-disease/">
+  
+  <span>Motor neuron disease (ALS, PMA/PLS, SMA)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="movement-disorder/">
+  
+  <span>Movement disorders (emergencies, TD, PD, chorea, atypical parkinsonism)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="ms/">
+  
+  <span>Multiple sclerosis</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="nmj/">
+  
+  <span>Myasthenia gravis</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="myopathy/">
+  
+  <span>Myopathy (inflammatory, IBM, rhabdomyolysis, metabolic)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="nmj/nerve-agent/">
+  
+  <span>Nerve agent / organophosphate</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neuro-oncology/">
+  
+  <span>Neuro-oncology emergencies</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/neuroendocrine/">
+  
+  <span>Neuroendocrine disorders after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neuroinfections/">
+  
+  <span>Neuroinfections (incl. autoimmune encephalitis, military exposures)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/pregnancy-postpartum/">
+  
+  <span>Neurology in pregnancy and postpartum</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/new-daily-persistent/">
+  
+  <span>New daily persistent headache</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="ms/nmosd/">
+  
+  <span>NMOSD (AQP4)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/pain-substance/">
+  
+  <span>Pain and substance use after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/pediatric-neurology/">
+  
+  <span>Pediatric neurology essentials</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/peripheral-neuropathy/">
+  
+  <span>Peripheral neuropathy and entrapment</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/post-cardiac-arrest/">
+  
+  <span>Post–cardiac arrest care and neuroprognostication</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/post-traumatic/">
+  
+  <span>Post-traumatic headache — diagnosis and treatment</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/seizures/">
+  
+  <span>Post-traumatic seizures</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/deployability/">
+  
+  <span>Profiles, MEB/MAR2 &amp; deployability</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="radiculopathy-plexopathy/">
+  
+  <span>Radiculopathy &amp; plexopathy</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="dementia/rapidly-progressive/">
+  
+  <span>Rapidly progressive dementia</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="seizure/">
+  
+  <span>Seizure &amp; status epilepticus</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/sleep/">
+  
+  <span>Sleep after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/sleep/">
+  
+  <span>Sleep disorders in adults</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/spells/">
+  
+  <span>Spells, syncope, and functional neurologic disorder</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/">
+  
+  <span>Start with the symptom</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/prevention/">
+  
+  <span>Stroke prevention (primary &amp; secondary)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/subarachnoid-hemorrhage/">
+  
+  <span>Subarachnoid hemorrhage</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/">
+  
+  <span>TBI — work-up &amp; return to duty</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/headache/">
+  
+  <span>TBI headache — concussion care</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/transient-amnesia/">
+  
+  <span>Transient global amnesia and sudden memory loss</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/tia/">
+  
+  <span>Transient ischemic attack (TIA)</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/tremor/">
+  
+  <span>Tremor in adults</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/tricare/">
+  
+  <span>TRICARE — coverage and prior authorization</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/trigeminal-neuralgia/">
+  
+  <span>Trigeminal neuralgia</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="dementia/vascular/">
+  
+  <span>Vascular cognitive impairment</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/vision/">
+  
+  <span>Vision and eye movement problems after TBI</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/neuro-ophthalmology/">
+  
+  <span>Vision loss, double vision, and facial palsy</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a></div>
+  
+</section>
+
+
+<section class="browse" id="symptoms">
+  <div class="cap"><h2>All symptoms</h2><a href="#home">On call <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+  <div class="list"><a class="row" href="stroke/#acute-stroke-checklist-what-i-want-done-in-order">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg></span>
+  <span>Sudden focal deficit</span>
+  <span class="tag">Call stroke team</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="seizure/#status-epilepticus-the-timed-escalation-ladder-the-code">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2 4 14h7l-1 8 10-13h-7z"/></svg></span>
+  <span>Ongoing seizure</span>
+  <span class="tag">Time seizure</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/coma-workup/#rapid-approach">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5v15m0-4h18v4m0-4v-4q0-3-4-3h-5v7M6 10a2 2 0 1 0 4 0a2 2 0 1 0-4 0"/></svg></span>
+  <span>Won’t wake up</span>
+  <span class="tag">Check airway</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/ams-workup/#rapid-approach">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 21v-4h5v-4h3l-3-5A7 7 0 1 0 6 15v6M9 8a2 2 0 1 1 3 2l-1 1m0 2h.1"/></svg></span>
+  <span>New confusion</span>
+  <span class="tag">Check glucose</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/#thunderclap">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v6m0 8v6M2 12h6m8 0h6M5 5l4 4m6 6 4 4M5 19l4-4m6-6 4-4"/></svg></span>
+  <span>Thunderclap headache</span>
+  <span class="tag">Assess for SAH</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neuroinfections/#rapid-approach">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14V5a3 3 0 0 1 6 0v9a5 5 0 1 1-6 0m3-5v9M4 5h2m-2 4h2"/></svg></span>
+  <span>Fever or stiff neck</span>
+  <span class="tag">Check for meningitis</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/acute-weakness/#what-to-do-in-order">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16 7 5l4-2 3 4-4 2-1 5c5-6 12-3 12 2-2 6-12 6-17 0Z"/></svg></span>
+  <span>Rapidly worsening weakness</span>
+  <span class="tag">Check breathing</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="acute-myelopathy/#rapid-approach">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2q6 5 1 10t1 10M7 6h10M7 10h9M5 14h9M5 18h9"/></svg></span>
+  <span>Back pain with new deficits</span>
+  <span class="tag">Check for compression</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/post-cardiac-arrest/">
+  
+  <span>After cardiac arrest</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neuro-oncology/">
+  
+  <span>Cancer with a new deficit</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="tbi/">
+  
+  <span>Head injury / concussion</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/dizziness/#the-bedside-flow">
+  
+  <span>Dizziness or vertigo</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/neuro-ophthalmology/">
+  
+  <span>Vision loss, double vision, or weak face</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/spells/">
+  
+  <span>Blackout, shaking, or a recurrent spell</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/peripheral-neuropathy/">
+  
+  <span>Burning feet, numb hands, or foot drop</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/tremor/">
+  
+  <span>Tremor or shaky hands</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/gait-ataxia/">
+  
+  <span>Unsteady gait, ataxia or falls</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/transient-amnesia/">
+  
+  <span>Sudden memory loss or repeated questions</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/sleep/">
+  
+  <span>Sleepiness, poor sleep or restless legs</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="dementia/">
+  
+  <span>Gradual memory or thinking change</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/neuro-exam/">
+  
+  <span>New deficit — where is the lesion?</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/pregnancy-postpartum/">
+  
+  <span>Pregnancy or postpartum</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/pediatric-neurology/">
+  
+  <span>Child with seizure, headache, or ataxia</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/deployed-neurology/">
+  
+  <span>Limited local resources</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a></div>
+  
+  
+    <div class="cap"><h2>Tests &amp; results</h2></div>
+    <div class="list"><a class="row" href="presentation/lumbar-puncture/">
+  
+  <span>Lumbar puncture and CSF interpretation</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/eeg/">
+  
+  <span>EEG interpretation on call</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/incidental-mri/">
+  
+  <span>Incidental brain MRI findings</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a></div>
+  
+</section>
+
+<section class="browse" id="military">
+  <div class="cap"><h2>Military medicine</h2><a href="#home">On call <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+  <div class="list"><a class="row" href="military/tricare/#start-here">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v6q2 7 9 10 7-3 9-10V6zM8 12l3 3 5-6"/></svg></span>
+  <span>TRICARE &amp; prior authorization</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/deployment-medications/">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13 13 4a5 5 0 0 1 7 7l-9 9a5 5 0 0 1-7-7M9 8l7 7"/></svg></span>
+  <span>Deployment medications</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/deployability/">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6q-5-3-10-1v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg></span>
+  <span>Profiles &amp; retention</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/special-duty-reserve/">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1"/></svg></span>
+  <span>Special duty &amp; Reserve</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/deployed-neurology/">
+  <span class="spoke"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v6q2 7 9 10 7-3 9-10V6zM8 12l3 3 5-6"/></svg></span>
+  <span>Deployed neurology</span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a></div>
+  
+  
+</section>
+
+<section class="browse" id="tools">
+  <div class="cap"><h2>Doses & scales</h2><a href="#home">On call <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+  <div class="list"><a class="row" href="stroke/#compact-nihss-rapid-field-version">
+  
+  <span>NIHSS<small>Current cards and compact scoring guide</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/#reperfusion-step-1-iv-thrombolysis">
+  
+  <span>Tenecteplase &amp; alteplase<small>Stroke · IV thrombolysis</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/coma-workup/#score-it-gcs-and-four">
+  
+  <span>GCS &amp; FOUR<small>Coma · scoring</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="seizure/#status-first-line">
+  
+  <span>Status epilepticus<small>First-line treatment</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="seizure/#status-second-line">
+  
+  <span>Levetiracetam · status<small>Status epilepticus · step 2</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="seizure/asm/#the-working-formulary">
+  
+  <span>Levetiracetam · maintenance<small>Antiseizure medication table</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="stroke/#blood-pressure-the-rules-change-by-pathway">
+  
+  <span>Blood pressure in stroke<small>Stroke · by pathway</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/migraine/#preventive-treatment-the-ladder">
+  
+  <span>Migraine prevention<small>Migraine · preventive treatment</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/migraine/#acute-abortive-treatment-the-ladder">
+  
+  <span>Migraine · acute treatment<small>Migraine · acute treatment</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/dizziness/#the-bedside-flow">
+  
+  <span>Dizziness or vertigo<small>Dizziness · bedside flow</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/tricare/#headache-current-forms-actually-retrieved">
+  
+  <span>TRICARE · headache forms<small>Coverage · headache</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/tricare/#start-here">
+  
+  <span>TRICARE coverage<small>Coverage · start here</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="military/tricare/#build-a-usable-authorization-packet">
+  
+  <span>TRICARE · authorization packet<small>Coverage · documentation</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="seizure/#first-seizure-work-up-whether-to-treat">
+  
+  <span>First seizure<small>Workup and treatment decision</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="neurocritical-care/coma-workup/#eeg-for-nonconvulsive-status-epilepticus">
+  
+  <span>EEG in coma<small>Coma · EEG</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="headache/migraine/#order-set-status-migrainosus-er">
+  
+  <span>Status migrainosus<small>Migraine · ER order set</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/tremor/#essential-tremor-treatment">
+  
+  <span>Essential tremor · propranolol and primidone<small>Adult treatment · Clinician review pending</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/sleep/#restless-legs-syndrome">
+  
+  <span>RLS · iron and gabapentin enacarbil<small>Sleep · thresholds and dosing · Clinician review pending</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/sleep/#dream-enactment-and-other-parasomnias">
+  
+  <span>REM sleep behavior disorder · melatonin<small>Sleep · immediate release · Clinician review pending</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/eeg/#does-it-meet-seizure-criteria">
+  
+  <span>EEG · seizure and status thresholds<small>ACNS criteria · Clinician review pending</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/lumbar-puncture/#anticoagulants-and-platelets">
+  
+  <span>Lumbar puncture · platelet threshold<small>Transfusion and bleeding risk · Clinician review pending</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="presentation/gait-ataxia/#pots">
+  
+  <span>Standing test · pulse and BP<small>POTS and orthostatic hypotension · Clinician review pending</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a></div>
+  
+    <a class="row" href="https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=8">NIHSS cards · pages 8–11 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  
+  
+</section>
+
+  <details id="about">
+    <summary>Full guide, review dates &amp; disclaimer</summary>
+    <article class="md-content__inner md-typeset legacy"><h1 id="neuro-scutbook">Neuro Scutbook<a class="headerlink" href="#neuro-scutbook" title="Permanent link">¶</a></h1>
+<p><strong>What do I do now, when do I reassess and what would change the plan?</strong> Adult doses unless specified. Use Sections for reassessment and handoff shortcuts.</p>
+<p><a href="presentation/">By presentation</a> · <a href="military/tricare/">TRICARE</a> · <a href="military/deployment-medications/">Deployment</a></p>
+<h2 id="quick-reference-tap-a-symptom">Quick Reference — tap a symptom<a class="headerlink" href="#quick-reference-tap-a-symptom" title="Permanent link">¶</a></h2>
+<div class="grid cards">
+<ul>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.5 4A5.5 5.5 0 0 0 2 9.5c0 .5.09 1 .22 1.5H6.3l1.27-3.37c.3-.8 1.48-.88 1.86 0L11.5 13l.59-1.42c.13-.33.48-.58.91-.58h8.78c.13-.5.22-1 .22-1.5A5.5 5.5 0 0 0 16.5 4c-1.86 0-3.5.93-4.5 2.34C11 4.93 9.36 4 7.5 4M3 12.5a1 1 0 0 0-1 1 1 1 0 0 0 1 1h2.44L11 20c1 .9 1 .9 2 0l5.56-5.5H21a1 1 0 0 0 1-1 1 1 0 0 0-1-1h-7.6l-.93 2.3c-.4 1.01-1.55.87-1.92.03L8.5 9.5l-.96 2.33c-.15.38-.49.67-.94.67z"></path></svg></span> <strong><a href="stroke/">Sudden focal deficit</a></strong></p>
+<hr/>
+<p>Activate the stroke pathway. Get last known well, glucose and emergency imaging.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 2v11h3v9l7-12h-4l4-8z"></path></svg></span> <strong><a href="seizure/#status-epilepticus-the-timed-escalation-ladder-the-code">Ongoing seizure</a></strong></p>
+<hr/>
+<p>Convulsing at 5 minutes or recurring without recovery? Start the status pathway now.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 14c1.66 0 3-1.34 3-3S8.66 8 7 8s-3 1.34-3 3 1.34 3 3 3m0-4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1m12-3h-8v8H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4m2 8h-8V9h6c1.1 0 2 .9 2 2Z"></path></svg></span> <strong><a href="neurocritical-care/coma-workup/">Won’t wake up</a></strong></p>
+<hr/>
+<p>Stabilize airway and breathing, check glucose and look for reversible causes.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.33 12.91c.09 1.55-.62 3.04-1.89 3.95l.77 1.49c.23.45.26.98.06 1.45-.19.47-.58.84-1.06 1l-.79.25a1.687 1.687 0 0 1-1.86-.55L14.44 18c-.89-.15-1.73-.53-2.44-1.1-.5.15-1 .23-1.5.23-.88 0-1.76-.27-2.5-.79-.53.16-1.07.23-1.62.22-.79.01-1.57-.15-2.3-.45a4.1 4.1 0 0 1-2.43-3.61c-.08-.72.04-1.45.35-2.11-.29-.75-.32-1.57-.07-2.33C2.3 7.11 3 6.32 3.87 5.82c.58-1.69 2.21-2.82 4-2.7 1.6-1.5 4.05-1.66 5.83-.37.42-.11.86-.17 1.3-.17 1.36-.03 2.65.57 3.5 1.64 2.04.53 3.5 2.35 3.58 4.47.05 1.11-.25 2.2-.86 3.13.07.36.11.72.11 1.09m-5-1.41c.57.07 1.02.5 1.02 1.07a1 1 0 0 1-1 1h-.63c-.32.9-.88 1.69-1.62 2.29.25.09.51.14.77.21 5.13-.07 4.53-3.2 4.53-3.25a2.59 2.59 0 0 0-2.69-2.49 1 1 0 0 1-1-1 1 1 0 0 1 1-1c1.23.03 2.41.49 3.33 1.3.05-.29.08-.59.08-.89-.06-1.24-.62-2.32-2.87-2.53-1.25-2.96-4.4-1.32-4.4-.4-.03.23.21.72.25.75a1 1 0 0 1 1 1c0 .55-.45 1-1 1-.53-.02-1.03-.22-1.43-.56-.48.31-1.03.5-1.6.56-.57.05-1.04-.35-1.07-.9a.97.97 0 0 1 .88-1.1c.16-.02.94-.14.94-.77 0-.66.25-1.29.68-1.79-.92-.25-1.91.08-2.91 1.29C6.75 5 6 5.25 5.45 7.2 4.5 7.67 4 8 3.78 9c1.08-.22 2.19-.13 3.22.25.5.19.78.75.59 1.29-.19.52-.77.78-1.29.59-.73-.32-1.55-.34-2.3-.06-.32.27-.32.83-.32 1.27 0 .74.37 1.43 1 1.83.53.27 1.12.41 1.71.4q-.225-.39-.39-.81a1.038 1.038 0 0 1 1.96-.68c.4 1.14 1.42 1.92 2.62 2.05 1.37-.07 2.59-.88 3.19-2.13.23-1.38 1.34-1.5 2.56-1.5m2 7.47-.62-1.3-.71.16 1 1.25zm-4.65-8.61a1 1 0 0 0-.91-1.03c-.71-.04-1.4.2-1.93.67-.57.58-.87 1.38-.84 2.19a1 1 0 0 0 1 1c.57 0 1-.45 1-1 0-.27.07-.54.23-.76.12-.1.27-.15.43-.15.55.03 1.02-.38 1.02-.92"></path></svg></span> <strong><a href="neurocritical-care/ams-workup/">New confusion</a></strong></p>
+<hr/>
+<p>Altered mental status — first-hour approach and delirium.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 3C9.2 3 6.2 6 6 9.7l-1.9 2.5c-.2.3 0 .8.4.8H6v3c0 1.1.9 2 2 2h1v3h7v-4.7c2.4-1.1 4-3.5 4-6.3 0-3.9-3.1-7-7-7m2 6-3.1 6 .6-4h-2l2-5H15l-1.5 3z"></path></svg></span> <strong><a href="headache/#thunderclap">Thunderclap or worst-ever headache</a></strong></p>
+<hr/>
+<p>Emergency assessment and noncontrast head CT. Check when a negative scan still needs an <abbr title="Lumbar Puncture">LP</abbr>.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .5a1.746 1.746 0 0 0-1 3.18v1.4c-.9.13-1.74.42-2.5.86L7.39 4.35c.19-.52.14-1.12-.2-1.6C6.84 2.26 6.3 2 5.75 2c-.35 0-.7.1-1 .32-.79.55-.99 1.64-.43 2.43.34.49.88.75 1.43.75l1.18 1.68c-.43.43-.77.91-1.06 1.44-.2-.08-.41-.12-.62-.12-.45 0-.9.17-1.25.5-.67.7-.67 1.8 0 2.5.29.27.64.42 1 .5 0 .54.07 1.06.18 1.56l-1.31.35c-.31-.26-.71-.41-1.12-.41-.15 0-.31 0-.46.06a1.75 1.75 0 0 0-1.23 2.15C1.27 16.5 2 17 2.75 17c.15 0 .3 0 .46-.06.57-.16 1-.58 1.18-1.1l1.51-.41c.45.79 1.05 1.49 1.75 2.07l-1.1 2c-.55.08-1.05.39-1.34.92a1.749 1.749 0 1 0 3.08 1.66c.28-.52.27-1.12.02-1.61l1.07-1.97c.81.32 1.69.5 2.62.5h.18c-.13.26-.18.56-.18.88.08.92.84 1.62 1.75 1.62h.13c.97-.08 1.69-.92 1.62-1.88-.04-.5-.29-.94-.65-1.23.47-.21.92-.48 1.34-.79l2.34 2.34c-.1.56.06 1.13.47 1.56.35.33.8.5 1.25.5s.9-.17 1.25-.5c.67-.7.67-1.8 0-2.5-.35-.33-.8-.5-1.25-.5-.1 0-.2 0-.31.03l-2.34-2.34c.49-.65.87-1.39 1.11-2.19h1.11A1.746 1.746 0 0 0 23 13a1.746 1.746 0 0 0-3.18-1H19c0-1.57-.5-3-1.4-4.19l1.34-1.34c.11.03.21.03.31.03.45 0 .9-.17 1.25-.5.67-.69.67-1.8 0-2.5-.35-.33-.8-.5-1.25-.5s-.9.17-1.25.5c-.41.43-.57 1-.47 1.56L16.19 6.4c-.92-.69-2-1.15-3.19-1.32v-1.4A1.746 1.746 0 0 0 12 .5M12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5m-1.5-8C9.67 9 9 9.67 9 10.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5S11.33 9 10.5 9m3.5 4c-.55 0-1 .45-1 1s.45 1 1 1 1-.45 1-1-.45-1-1-1"></path></svg></span> <strong><a href="neuroinfections/">Fever, neck stiffness, suspected CNS infection</a></strong></p>
+<hr/>
+<p>Suspected bacterial meningitis needs antibiotics without waiting for delayed imaging or <abbr title="Lumbar Puncture">LP</abbr>.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 7.76v8.49h4.08l.6-.91c1.16-1.79 3.25-2.59 4.79-2.59.53 0 .98.09 1.32.25.91.41 1.16 1.18 1.21 1.74.08 1.13-.5 2.29-1.5 2.97-.9.62-3.06 1.29-5.63 1.29-1.75 0-4.26-.31-6.75-1.7.29-2.45.88-6.42 1.88-9.54M7 3C4 7.09 3 18.34 3 18.34 5.9 20.31 9.08 21 11.87 21c2.99 0 5.52-.79 6.77-1.64 3-2.04 3.3-6.65 0-8.18-.64-.29-1.38-.43-2.17-.43-2.3 0-4.97 1.21-6.47 3.5H9V7.09h2L12 4z"></path></svg></span> <strong><a href="presentation/acute-weakness/">Rapidly progressive weakness</a></strong></p>
+<hr/>
+<p>Acute weakness — <abbr title="Guillain-Barré Syndrome">GBS</abbr> and mimics; assess respiratory risk.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M2 3v6h2.95l2 6H6v6h6v-4.59L17.41 11H22V5h-6v4.57L10.59 15H9.06l-2-6H8V3M4 5h2v2H4m14 0h2v2h-2M8 17h2v2H8Z"></path></svg></span> <strong><a href="acute-myelopathy/">Back pain with new deficits</a></strong></p>
+<hr/>
+<p>Acute myelopathy — cord compression until proven otherwise.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.5 4A5.5 5.5 0 0 0 2 9.5c0 .5.09 1 .22 1.5H6.3l1.27-3.37c.3-.8 1.48-.88 1.86 0L11.5 13l.59-1.42c.13-.33.48-.58.91-.58h8.78c.13-.5.22-1 .22-1.5A5.5 5.5 0 0 0 16.5 4c-1.86 0-3.5.93-4.5 2.34C11 4.93 9.36 4 7.5 4M3 12.5a1 1 0 0 0-1 1 1 1 0 0 0 1 1h2.44L11 20c1 .9 1 .9 2 0l5.56-5.5H21a1 1 0 0 0 1-1 1 1 0 0 0-1-1h-7.6l-.93 2.3c-.4 1.01-1.55.87-1.92.03L8.5 9.5l-.96 2.33c-.15.38-.49.67-.94.67z"></path></svg></span> <strong><a href="neurocritical-care/post-cardiac-arrest/">After cardiac arrest</a></strong></p>
+<hr/>
+<p>Post-ROSC care and neuroprognostication.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.33 12.91c.09 1.55-.62 3.04-1.89 3.95l.77 1.49c.23.45.26.98.06 1.45-.19.47-.58.84-1.06 1l-.79.25a1.687 1.687 0 0 1-1.86-.55L14.44 18c-.89-.15-1.73-.53-2.44-1.1-.5.15-1 .23-1.5.23-.88 0-1.76-.27-2.5-.79-.53.16-1.07.23-1.62.22-.79.01-1.57-.15-2.3-.45a4.1 4.1 0 0 1-2.43-3.61c-.08-.72.04-1.45.35-2.11-.29-.75-.32-1.57-.07-2.33C2.3 7.11 3 6.32 3.87 5.82c.58-1.69 2.21-2.82 4-2.7 1.6-1.5 4.05-1.66 5.83-.37.42-.11.86-.17 1.3-.17 1.36-.03 2.65.57 3.5 1.64 2.04.53 3.5 2.35 3.58 4.47.05 1.11-.25 2.2-.86 3.13.07.36.11.72.11 1.09m-5-1.41c.57.07 1.02.5 1.02 1.07a1 1 0 0 1-1 1h-.63c-.32.9-.88 1.69-1.62 2.29.25.09.51.14.77.21 5.13-.07 4.53-3.2 4.53-3.25a2.59 2.59 0 0 0-2.69-2.49 1 1 0 0 1-1-1 1 1 0 0 1 1-1c1.23.03 2.41.49 3.33 1.3.05-.29.08-.59.08-.89-.06-1.24-.62-2.32-2.87-2.53-1.25-2.96-4.4-1.32-4.4-.4-.03.23.21.72.25.75a1 1 0 0 1 1 1c0 .55-.45 1-1 1-.53-.02-1.03-.22-1.43-.56-.48.31-1.03.5-1.6.56-.57.05-1.04-.35-1.07-.9a.97.97 0 0 1 .88-1.1c.16-.02.94-.14.94-.77 0-.66.25-1.29.68-1.79-.92-.25-1.91.08-2.91 1.29C6.75 5 6 5.25 5.45 7.2 4.5 7.67 4 8 3.78 9c1.08-.22 2.19-.13 3.22.25.5.19.78.75.59 1.29-.19.52-.77.78-1.29.59-.73-.32-1.55-.34-2.3-.06-.32.27-.32.83-.32 1.27 0 .74.37 1.43 1 1.83.53.27 1.12.41 1.71.4q-.225-.39-.39-.81a1.038 1.038 0 0 1 1.96-.68c.4 1.14 1.42 1.92 2.62 2.05 1.37-.07 2.59-.88 3.19-2.13.23-1.38 1.34-1.5 2.56-1.5m2 7.47-.62-1.3-.71.16 1 1.25zm-4.65-8.61a1 1 0 0 0-.91-1.03c-.71-.04-1.4.2-1.93.67-.57.58-.87 1.38-.84 2.19a1 1 0 0 0 1 1c.57 0 1-.45 1-1 0-.27.07-.54.23-.76.12-.1.27-.15.43-.15.55.03 1.02-.38 1.02-.92"></path></svg></span> <strong><a href="neuro-oncology/">Cancer with a new deficit</a></strong></p>
+<hr/>
+<p>Neuro-oncology emergencies.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 3c3.88 0 7 3.14 7 7 0 2.8-1.63 5.19-4 6.31V21H9v-3H8c-1.11 0-2-.89-2-2v-3H4.5c-.42 0-.66-.5-.42-.81L6 9.66A7.003 7.003 0 0 1 13 3m0-2C8.42 1 4.61 4.43 4.06 8.91L2.5 11c-.58.72-.68 1.72-.26 2.59.36.72 1 1.21 1.76 1.36V16c0 1.86 1.28 3.43 3 3.87V23h11v-5.53c2.5-1.64 4-4.41 4-7.47 0-4.96-4.04-9-9-9m3.1 8.42V9c0-.15 0-.24-.06-.38l.89-.66c.07-.04.07-.18.07-.28l-.82-1.36c-.05-.09-.18-.14-.28-.09l-.99.42c-.18-.19-.41-.33-.65-.42L14.1 5.2c-.03-.14-.1-.2-.22-.2h-1.59c-.1 0-.19.06-.19.2l-.14 1.03c-.23.09-.46.23-.66.42l-1.03-.42c-.09-.05-.17 0-.23.09l-.8 1.36c-.05.14-.05.24.05.28l.84.66c0 .14-.03.28-.03.38 0 .14.03.28.03.42l-.84.65c-.1.05-.1.14-.05.24l.8 1.4c.06.1.14.1.23.1l.99-.43c.24.19.42.29.7.38l.14 1.08c0 .09.09.16.19.16h1.59c.12 0 .19-.07.22-.16l.16-1.08c.24-.09.47-.19.65-.37l.99.42c.1 0 .23 0 .28-.1l.82-1.4c0-.1 0-.19-.07-.24zm-3 1.03c-.78 0-1.42-.66-1.42-1.45s.61-1.41 1.42-1.41c.78 0 1.44.61 1.44 1.41s-.66 1.45-1.44 1.45"></path></svg></span> <strong><a href="tbi/">Head injury / concussion</a></strong></p>
+<hr/>
+<p><abbr title="Traumatic Brain Injury">TBI</abbr> work-up, return to activity, and return to duty.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14 8.5a1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5A1.5 1.5 0 0 0 14 8.5m0 4a1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5M10 17a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0-8.5A1.5 1.5 0 0 0 8.5 10a1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5A1.5 1.5 0 0 0 10 8.5m4 12a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5m0-3.5a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m7-3.5a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5M18 5a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0 4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0 8a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0-4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m-8-.5A1.5 1.5 0 0 0 8.5 14a1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5M10 7a1 1 0 0 0 1-1 1 1 0 0 0-1-1 1 1 0 0 0-1 1 1 1 0 0 0 1 1m0-3.5a.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5m0 17a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5m-7-7a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5m11-10a.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5M14 7a1 1 0 0 0 1-1 1 1 0 0 0-1-1 1 1 0 0 0-1 1 1 1 0 0 0 1 1m7 3.5a.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5M6 5a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1M3 9.5a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5M6 9a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0 8a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0-4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"></path></svg></span> <strong><a href="presentation/dizziness/">Dizziness or vertigo</a></strong></p>
+<hr/>
+<p>Sort by timing and triggers, not by the word “dizzy.”</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14 8.5a1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5A1.5 1.5 0 0 0 14 8.5m0 4a1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5M10 17a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0-8.5A1.5 1.5 0 0 0 8.5 10a1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5A1.5 1.5 0 0 0 10 8.5m4 12a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5m0-3.5a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m7-3.5a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5M18 5a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0 4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0 8a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0-4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m-8-.5A1.5 1.5 0 0 0 8.5 14a1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5M10 7a1 1 0 0 0 1-1 1 1 0 0 0-1-1 1 1 0 0 0-1 1 1 1 0 0 0 1 1m0-3.5a.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5m0 17a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5m-7-7a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5m11-10a.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5M14 7a1 1 0 0 0 1-1 1 1 0 0 0-1-1 1 1 0 0 0-1 1 1 1 0 0 0 1 1m7 3.5a.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5M6 5a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1M3 9.5a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5M6 9a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0 8a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0-4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"></path></svg></span> <strong><a href="presentation/neuro-ophthalmology/">Vision loss, double vision, or weak face</a></strong></p>
+<hr/>
+<p>Urgent eye and cranial nerve triage.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11 9.47V11h3.76L13 14.53V13H9.24zM13 1 6 15h5v8l7-14h-5z"></path></svg></span> <strong><a href="presentation/spells/">Blackout, shaking, or a recurrent spell</a></strong></p>
+<hr/>
+<p>Syncope vs seizure vs functional events.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18 12.24V22h-.94v-9.76c0-.15-.06-.24-.13-.35a.42.42 0 0 0-.31-.13.46.46 0 0 0-.35.13c-.09.11-.13.21-.13.35v.92h-.91v-.66c-.7-.17-1.33-.46-1.88-.87s-1.01-.89-1.39-1.44l-.35 1.2c-.11.42-.11.85-.11 1.29v.65l1.85 2.61V22H11.5v-4.66L9.82 15l-.17 3.25L6.86 22l-1.48-1.13 2.39-3.23v-4.96c0-.53.05-1.05.14-1.57l.34-1.57-1.39.78v3.31H5v-4.4l5-2.83c.29-.14.59-.22.91-.22s.63.09.92.26c.32.18.56.44.74.79l.74 1.57c.29.58.73 1.07 1.33 1.46.59.39 1.25.59 1.98.59.38 0 .7.15.98.39.28.26.4.59.4 1M12 2a2 2 0 0 1 2 2c0 1.11-.89 2-2 2a2 2 0 1 1 0-4"></path></svg></span> <strong><a href="presentation/peripheral-neuropathy/">Burning feet, numb hands, or foot drop</a></strong></p>
+<hr/>
+<p>Neuropathy and entrapment — localize the pattern.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.33 12.91c.09 1.55-.62 3.04-1.89 3.95l.77 1.49c.23.45.26.98.06 1.45-.19.47-.58.84-1.06 1l-.79.25a1.687 1.687 0 0 1-1.86-.55L14.44 18c-.89-.15-1.73-.53-2.44-1.1-.5.15-1 .23-1.5.23-.88 0-1.76-.27-2.5-.79-.53.16-1.07.23-1.62.22-.79.01-1.57-.15-2.3-.45a4.1 4.1 0 0 1-2.43-3.61c-.08-.72.04-1.45.35-2.11-.29-.75-.32-1.57-.07-2.33C2.3 7.11 3 6.32 3.87 5.82c.58-1.69 2.21-2.82 4-2.7 1.6-1.5 4.05-1.66 5.83-.37.42-.11.86-.17 1.3-.17 1.36-.03 2.65.57 3.5 1.64 2.04.53 3.5 2.35 3.58 4.47.05 1.11-.25 2.2-.86 3.13.07.36.11.72.11 1.09m-5-1.41c.57.07 1.02.5 1.02 1.07a1 1 0 0 1-1 1h-.63c-.32.9-.88 1.69-1.62 2.29.25.09.51.14.77.21 5.13-.07 4.53-3.2 4.53-3.25a2.59 2.59 0 0 0-2.69-2.49 1 1 0 0 1-1-1 1 1 0 0 1 1-1c1.23.03 2.41.49 3.33 1.3.05-.29.08-.59.08-.89-.06-1.24-.62-2.32-2.87-2.53-1.25-2.96-4.4-1.32-4.4-.4-.03.23.21.72.25.75a1 1 0 0 1 1 1c0 .55-.45 1-1 1-.53-.02-1.03-.22-1.43-.56-.48.31-1.03.5-1.6.56-.57.05-1.04-.35-1.07-.9a.97.97 0 0 1 .88-1.1c.16-.02.94-.14.94-.77 0-.66.25-1.29.68-1.79-.92-.25-1.91.08-2.91 1.29C6.75 5 6 5.25 5.45 7.2 4.5 7.67 4 8 3.78 9c1.08-.22 2.19-.13 3.22.25.5.19.78.75.59 1.29-.19.52-.77.78-1.29.59-.73-.32-1.55-.34-2.3-.06-.32.27-.32.83-.32 1.27 0 .74.37 1.43 1 1.83.53.27 1.12.41 1.71.4q-.225-.39-.39-.81a1.038 1.038 0 0 1 1.96-.68c.4 1.14 1.42 1.92 2.62 2.05 1.37-.07 2.59-.88 3.19-2.13.23-1.38 1.34-1.5 2.56-1.5m2 7.47-.62-1.3-.71.16 1 1.25zm-4.65-8.61a1 1 0 0 0-.91-1.03c-.71-.04-1.4.2-1.93.67-.57.58-.87 1.38-.84 2.19a1 1 0 0 0 1 1c.57 0 1-.45 1-1 0-.27.07-.54.23-.76.12-.1.27-.15.43-.15.55.03 1.02-.38 1.02-.92"></path></svg></span> <strong><a href="dementia/">Memory or thinking change</a></strong></p>
+<hr/>
+<p>Approach to cognitive impairment.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 8c.56 0 1 .43 1 1a1 1 0 0 1-1 1c-.57 0-1-.45-1-1 0-.57.43-1 1-1M2 2v9c0 2.96 2.19 5.5 5.14 5.91.62 3.01 3.28 5.09 6.36 5.09a6.5 6.5 0 0 0 6.5-6.5v-3.69c1.16-.42 2-1.52 2-2.81a3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 1.29.84 2.4 2 2.81v3.6c0 2.5-2 4.5-4.5 4.5-2 0-3.68-1.21-4.28-3.01C12 16.3 14 13.8 14 11V2h-4v3h2v6a4 4 0 0 1-4 4 4 4 0 0 1-4-4V5h2V2z"></path></svg></span> <strong><a href="presentation/neuro-exam/">New deficit — where is the lesion?</a></strong></p>
+<hr/>
+<p>Focused neuro exam and localization.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 8c.56 0 1 .43 1 1a1 1 0 0 1-1 1c-.57 0-1-.45-1-1 0-.57.43-1 1-1M2 2v9c0 2.96 2.19 5.5 5.14 5.91.62 3.01 3.28 5.09 6.36 5.09a6.5 6.5 0 0 0 6.5-6.5v-3.69c1.16-.42 2-1.52 2-2.81a3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 1.29.84 2.4 2 2.81v3.6c0 2.5-2 4.5-4.5 4.5-2 0-3.68-1.21-4.28-3.01C12 16.3 14 13.8 14 11V2h-4v3h2v6a4 4 0 0 1-4 4 4 4 0 0 1-4-4V5h2V2z"></path></svg></span> <strong><a href="presentation/pregnancy-postpartum/">Pregnancy or postpartum</a></strong></p>
+<hr/>
+<p>Headache, seizure, or weakness in pregnancy / postpartum.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 8c.56 0 1 .43 1 1a1 1 0 0 1-1 1c-.57 0-1-.45-1-1 0-.57.43-1 1-1M2 2v9c0 2.96 2.19 5.5 5.14 5.91.62 3.01 3.28 5.09 6.36 5.09a6.5 6.5 0 0 0 6.5-6.5v-3.69c1.16-.42 2-1.52 2-2.81a3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 1.29.84 2.4 2 2.81v3.6c0 2.5-2 4.5-4.5 4.5-2 0-3.68-1.21-4.28-3.01C12 16.3 14 13.8 14 11V2h-4v3h2v6a4 4 0 0 1-4 4 4 4 0 0 1-4-4V5h2V2z"></path></svg></span> <strong><a href="presentation/pediatric-neurology/">Child with seizure, headache, or ataxia</a></strong></p>
+<hr/>
+<p>Pediatric neurology essentials.</p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 11c0 5.55-3.84 10.74-9 12-5.16-1.26-9-6.45-9-12V5l9-4 9 4zm-9 10c3.75-1 7-5.46 7-9.78V6.3l-7-3.12L5 6.3v4.92C5 15.54 8.25 20 12 21m3.05-5-3.08-1.85L8.9 16l.81-3.5L7 10.16l3.58-.31 1.39-3.3 1.4 3.29 3.58.31-2.72 2.35z"></path></svg></span> <strong><a href="military/deployed-neurology/">Limited local resources</a></strong></p>
+<hr/>
+<p>Deployed neurology and evacuation.</p>
+</li>
+</ul>
+</div>
+<p>For physicians, NPs, PAs and medics working within scope. Follow the bedside steps first. Use <strong>Discover</strong> for the evidence and the military section for duty and coverage questions.</p>
+<div class="admonition tip inline end" id="note-fastest-way-in">
+<p aria-level="3" class="admonition-title" role="heading">Fastest way in</p>
+<p>Press <kbd>/</kbd> anywhere and type a symptom, drug, or trial name.</p>
+</div>
+<div class="admonition danger" id="note-disclaimer-read-first">
+<p aria-level="3" class="admonition-title" role="heading">Disclaimer — read first</p>
+<p>This site is <strong>educational clinical decision-support</strong>. It is <strong>not</strong> a substitute for
+professional clinical judgment, formal consultation, or individual medical advice, and
+it does <strong>not</strong> establish a provider–patient relationship. Dosing, protocols, and
+military standards change — <strong>verify everything against current guidelines, product
+labeling, and the governing regulation before acting on it.</strong> Use reflects your own
+professional responsibility.</p>
+</div>
+<h2 id="topics">Topics<a class="headerlink" href="#topics" title="Permanent link">¶</a></h2>
+<div class="grid cards">
+<ul>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 3C9.2 3 6.2 6 6 9.7l-1.9 2.5c-.2.3 0 .8.4.8H6v3c0 1.1.9 2 2 2h1v3h7v-4.7c2.4-1.1 4-3.5 4-6.3 0-3.9-3.1-7-7-7m2 6-3.1 6 .6-4h-2l2-5H15l-1.5 3z"></path></svg></span> <strong><a href="headache/">Headache</a></strong></p>
+<hr/>
+<p>Red flags and SNNOOP10 triage, then dosed order sets for each phenotype.</p>
+<p><a href="headache/migraine/">Migraine</a> · <a href="headache/cluster-tac/">Cluster &amp; TACs</a> ·
+<a href="headache/trigeminal-neuralgia/">Trigeminal neuralgia</a> ·
+<a href="headache/medication-overuse/">Medication overuse</a> ·
+<a href="headache/new-daily-persistent/"><abbr title="New Daily Persistent Headache">NDPH</abbr></a> · <a href="headache/post-traumatic/">Post-traumatic</a></p>
+<p><a href="headache/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Triage hub</a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.5 4A5.5 5.5 0 0 0 2 9.5c0 .5.09 1 .22 1.5H6.3l1.27-3.37c.3-.8 1.48-.88 1.86 0L11.5 13l.59-1.42c.13-.33.48-.58.91-.58h8.78c.13-.5.22-1 .22-1.5A5.5 5.5 0 0 0 16.5 4c-1.86 0-3.5.93-4.5 2.34C11 4.93 9.36 4 7.5 4M3 12.5a1 1 0 0 0-1 1 1 1 0 0 0 1 1h2.44L11 20c1 .9 1 .9 2 0l5.56-5.5H21a1 1 0 0 0 1-1 1 1 0 0 0-1-1h-7.6l-.93 2.3c-.4 1.01-1.55.87-1.92.03L8.5 9.5l-.96 2.33c-.15.38-.49.67-.94.67z"></path></svg></span> <strong>Stroke &amp; cerebrovascular</strong></p>
+<hr/>
+<p>Ten pages, from the acute thrombolysis/thrombectomy window through prevention, the
+less-common vasculopathies, and the hypercoagulable workup.</p>
+<p><a href="stroke/">Acute ischemic stroke</a> · <a href="stroke/tia/"><abbr title="Transient Ischemic Attack">TIA</abbr></a> ·
+<a href="stroke/prevention/">Prevention</a> · <a href="stroke/intracerebral-hemorrhage/">ICH</a> ·
+<a href="stroke/subarachnoid-hemorrhage/"><abbr title="Subarachnoid Hemorrhage">SAH</abbr></a> · <a href="stroke/cerebral-venous-thrombosis/"><abbr title="Cerebral Venous Sinus Thrombosis">CVST</abbr></a> ·
+<a href="hypercoag-workup/">Hypercoagulable workup</a> ·
+<a href="stroke/cervical-artery-dissection/">Dissection</a> ·
+<a href="stroke/cerebral-amyloid-angiopathy/">CAA</a> · <a href="stroke/carotid-disease/">Carotid disease</a></p>
+<p><a href="stroke/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Start with acute stroke</a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 2v11h3v9l7-12h-4l4-8z"></path></svg></span> <strong>Seizure &amp; epilepsy</strong></p>
+<hr/>
+<p>The status epilepticus ladder, ILAE 2022 syndromes, and an antiseizure-medication
+formulary with interactions and IV↔PO conversion.</p>
+<p><a href="seizure/">Status epilepticus</a> · <a href="seizure/epilepsy-syndromes/">Syndromes</a> ·
+<a href="seizure/asm/">ASMs</a></p>
+<p><a href="seizure/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Seizure &amp; status epilepticus</a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 3c3.88 0 7 3.14 7 7 0 2.8-1.63 5.19-4 6.31V21H9v-3H8c-1.11 0-2-.89-2-2v-3H4.5c-.42 0-.66-.5-.42-.81L6 9.66A7.003 7.003 0 0 1 13 3m0-2C8.42 1 4.61 4.43 4.06 8.91L2.5 11c-.58.72-.68 1.72-.26 2.59.36.72 1 1.21 1.76 1.36V16c0 1.86 1.28 3.43 3 3.87V23h11v-5.53c2.5-1.64 4-4.41 4-7.47 0-4.96-4.04-9-9-9m3.1 8.42V9c0-.15 0-.24-.06-.38l.89-.66c.07-.04.07-.18.07-.28l-.82-1.36c-.05-.09-.18-.14-.28-.09l-.99.42c-.18-.19-.41-.33-.65-.42L14.1 5.2c-.03-.14-.1-.2-.22-.2h-1.59c-.1 0-.19.06-.19.2l-.14 1.03c-.23.09-.46.23-.66.42l-1.03-.42c-.09-.05-.17 0-.23.09l-.8 1.36c-.05.14-.05.24.05.28l.84.66c0 .14-.03.28-.03.38 0 .14.03.28.03.42l-.84.65c-.1.05-.1.14-.05.24l.8 1.4c.06.1.14.1.23.1l.99-.43c.24.19.42.29.7.38l.14 1.08c0 .09.09.16.19.16h1.59c.12 0 .19-.07.22-.16l.16-1.08c.24-.09.47-.19.65-.37l.99.42c.1 0 .23 0 .28-.1l.82-1.4c0-.1 0-.19-.07-.24zm-3 1.03c-.78 0-1.42-.66-1.42-1.45s.61-1.41 1.42-1.41c.78 0 1.44.61 1.44 1.41s-.66 1.45-1.44 1.45"></path></svg></span> <strong>Traumatic brain injury</strong></p>
+<hr/>
+<p>Acute ER management and return-to-activity, plus <strong>ten comorbidity sub-pages</strong> — the
+domains that actually drive persistent symptoms after <abbr title="Mild Traumatic Brain Injury">mTBI</abbr>.</p>
+<p><a href="tbi/headache/">Headache</a> · <a href="tbi/sleep/">Sleep</a> · <a href="tbi/mood-ptsd/">Mood &amp; <abbr title="Post-Traumatic Stress Disorder">PTSD</abbr></a> ·
+<a href="tbi/cognitive/">Cognitive</a> · <a href="tbi/vestibular/">Vestibular</a> · <a href="tbi/vision/">Vision</a> ·
+<a href="tbi/neuroendocrine/">Neuroendocrine</a> · <a href="tbi/autonomic/">Autonomic</a> ·
+<a href="tbi/seizures/">Seizures</a> · <a href="tbi/pain-substance/">Pain &amp; substance</a></p>
+<p><a href="tbi/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> <abbr title="Traumatic Brain Injury">TBI</abbr> work-up &amp; return to duty</a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14 8.5a1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5A1.5 1.5 0 0 0 14 8.5m0 4a1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5M10 17a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0-8.5A1.5 1.5 0 0 0 8.5 10a1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5A1.5 1.5 0 0 0 10 8.5m4 12a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5m0-3.5a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m7-3.5a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5M18 5a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0 4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0 8a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0-4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m-8-.5A1.5 1.5 0 0 0 8.5 14a1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5M10 7a1 1 0 0 0 1-1 1 1 0 0 0-1-1 1 1 0 0 0-1 1 1 1 0 0 0 1 1m0-3.5a.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5m0 17a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5m-7-7a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5m11-10a.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5M14 7a1 1 0 0 0 1-1 1 1 0 0 0-1-1 1 1 0 0 0-1 1 1 1 0 0 0 1 1m7 3.5a.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5M6 5a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1M3 9.5a.5.5 0 0 0-.5.5.5.5 0 0 0 .5.5.5.5 0 0 0 .5-.5.5.5 0 0 0-.5-.5M6 9a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0 8a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0-4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"></path></svg></span> <strong>Demyelinating disease</strong></p>
+<hr/>
+<p>MS on the 2024 McDonald criteria — and the two diseases that are <strong>not</strong> MS and must not
+be treated as such.</p>
+<p><a href="ms/">Multiple sclerosis</a> · <a href="ms/nmosd/"><abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></a> · <a href="ms/mogad/"><abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr></a></p>
+<p><a href="ms/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Multiple sclerosis</a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11 9.47V11h3.76L13 14.53V13H9.24zM13 1 6 15h5v8l7-14h-5z"></path></svg></span> <strong>Neuromuscular junction</strong></p>
+<hr/>
+<p>Fatigable and acute weakness at the synapse — the autoimmune prototype, its mimics, and
+two toxins including a <abbr title="Chemical, Biological, Radiological, and Nuclear">CBRN</abbr> emergency.</p>
+<p><a href="nmj/">Myasthenia gravis</a> · <a href="nmj/lems/"><abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr></a> · <a href="nmj/botulism/">Botulism</a> ·
+<a href="nmj/nerve-agent/">Nerve agent / organophosphate</a></p>
+<p><a href="nmj/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Myasthenia gravis</a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18 12.24V22h-.94v-9.76c0-.15-.06-.24-.13-.35a.42.42 0 0 0-.31-.13.46.46 0 0 0-.35.13c-.09.11-.13.21-.13.35v.92h-.91v-.66c-.7-.17-1.33-.46-1.88-.87s-1.01-.89-1.39-1.44l-.35 1.2c-.11.42-.11.85-.11 1.29v.65l1.85 2.61V22H11.5v-4.66L9.82 15l-.17 3.25L6.86 22l-1.48-1.13 2.39-3.23v-4.96c0-.53.05-1.05.14-1.57l.34-1.57-1.39.78v3.31H5v-4.4l5-2.83c.29-.14.59-.22.91-.22s.63.09.92.26c.32.18.56.44.74.79l.74 1.57c.29.58.73 1.07 1.33 1.46.59.39 1.25.59 1.98.59.38 0 .7.15.98.39.28.26.4.59.4 1M12 2a2 2 0 0 1 2 2c0 1.11-.89 2-2 2a2 2 0 1 1 0-4"></path></svg></span> <strong>Movement disorders</strong></p>
+<hr/>
+<p>The ward emergencies first — <abbr title="Neuroleptic Malignant Syndrome">NMS</abbr>, parkinsonism-hyperpyrexia, the NPO Parkinson patient —
+then TD, PD adjuncts, <abbr title="Neurogenic Orthostatic Hypotension">nOH</abbr>, psychosis, chorea and atypical parkinsonism.</p>
+<p><a href="movement-disorder/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Movement disorders</a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 7.76v8.49h4.08l.6-.91c1.16-1.79 3.25-2.59 4.79-2.59.53 0 .98.09 1.32.25.91.41 1.16 1.18 1.21 1.74.08 1.13-.5 2.29-1.5 2.97-.9.62-3.06 1.29-5.63 1.29-1.75 0-4.26-.31-6.75-1.7.29-2.45.88-6.42 1.88-9.54M7 3C4 7.09 3 18.34 3 18.34 5.9 20.31 9.08 21 11.87 21c2.99 0 5.52-.79 6.77-1.64 3-2.04 3.3-6.65 0-8.18-.64-.29-1.38-.43-2.17-.43-2.3 0-4.97 1.21-6.47 3.5H9V7.09h2L12 4z"></path></svg></span> <strong>Motor neuron disease &amp; myopathy</strong></p>
+<hr/>
+<p><abbr title="Amyotrophic Lateral Sclerosis">ALS</abbr>, <abbr title="Spinal Muscular Atrophy">SMA</abbr> and their mimics; inflammatory myopathy, <abbr title="Inclusion Body Myositis">IBM</abbr>, and exertional rhabdomyolysis in
+trainees.</p>
+<p><a href="motor-neuron-disease/">Motor neuron disease</a> · <a href="myopathy/">Myopathy</a></p>
+<p><a href="motor-neuron-disease/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Motor neuron disease</a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M2 3v6h2.95l2 6H6v6h6v-4.59L17.41 11H22V5h-6v4.57L10.59 15H9.06l-2-6H8V3M4 5h2v2H4m14 0h2v2h-2M8 17h2v2H8Z"></path></svg></span> <strong>Spinal cord, root &amp; peripheral nerve</strong></p>
+<hr/>
+<p>Localize the lesion, then treat — acute myelopathy, radiculopathy and plexopathy, and
+CIDP with its <abbr title="Intravenous Immunoglobulin">IVIG</abbr> order set.</p>
+<p><a href="acute-myelopathy/">Acute myelopathy</a> ·
+<a href="radiculopathy-plexopathy/">Radiculopathy &amp; plexopathy</a> · <a href="cidp/">CIDP &amp; <abbr title="Intravenous Immunoglobulin">IVIG</abbr></a></p>
+<p><a href="acute-myelopathy/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Acute myelopathy</a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m11.15 15.18-1.42-1.41 1.42-1.42 1.41 1.42 1.41-1.42-1.41-1.41 1.41-1.41 1.42 1.41 1.41-1.41-2.83-2.83-7.07 7.07 2.83 2.83zM3.08 19l3.12-3.11-2.12-2.12 9.89-9.9L16.1 6l1.4-1.42-1.4-1.42 1.4-1.41L21.75 6l-1.41 1.4L18.92 6 17.5 7.4l2.13 2.13-9.9 9.89-2.12-2.12-4.53 4.54z"></path></svg></span> <strong>Neuroimmunology therapeutics</strong></p>
+<hr/>
+<p>Ready-to-use <abbr title="Intravenous Immunoglobulin">IVIG</abbr>, <abbr title="Plasma Exchange">PLEX</abbr> and rituximab order sets — dosing, premedication, monitoring and
+the checks before the first infusion.</p>
+<p><a href="immunotherapy-order-sets/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> <abbr title="Intravenous Immunoglobulin">IVIG</abbr> / <abbr title="Plasma Exchange">PLEX</abbr> / Rituximab order sets</a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.33 12.91c.09 1.55-.62 3.04-1.89 3.95l.77 1.49c.23.45.26.98.06 1.45-.19.47-.58.84-1.06 1l-.79.25a1.687 1.687 0 0 1-1.86-.55L14.44 18c-.89-.15-1.73-.53-2.44-1.1-.5.15-1 .23-1.5.23-.88 0-1.76-.27-2.5-.79-.53.16-1.07.23-1.62.22-.79.01-1.57-.15-2.3-.45a4.1 4.1 0 0 1-2.43-3.61c-.08-.72.04-1.45.35-2.11-.29-.75-.32-1.57-.07-2.33C2.3 7.11 3 6.32 3.87 5.82c.58-1.69 2.21-2.82 4-2.7 1.6-1.5 4.05-1.66 5.83-.37.42-.11.86-.17 1.3-.17 1.36-.03 2.65.57 3.5 1.64 2.04.53 3.5 2.35 3.58 4.47.05 1.11-.25 2.2-.86 3.13.07.36.11.72.11 1.09m-5-1.41c.57.07 1.02.5 1.02 1.07a1 1 0 0 1-1 1h-.63c-.32.9-.88 1.69-1.62 2.29.25.09.51.14.77.21 5.13-.07 4.53-3.2 4.53-3.25a2.59 2.59 0 0 0-2.69-2.49 1 1 0 0 1-1-1 1 1 0 0 1 1-1c1.23.03 2.41.49 3.33 1.3.05-.29.08-.59.08-.89-.06-1.24-.62-2.32-2.87-2.53-1.25-2.96-4.4-1.32-4.4-.4-.03.23.21.72.25.75a1 1 0 0 1 1 1c0 .55-.45 1-1 1-.53-.02-1.03-.22-1.43-.56-.48.31-1.03.5-1.6.56-.57.05-1.04-.35-1.07-.9a.97.97 0 0 1 .88-1.1c.16-.02.94-.14.94-.77 0-.66.25-1.29.68-1.79-.92-.25-1.91.08-2.91 1.29C6.75 5 6 5.25 5.45 7.2 4.5 7.67 4 8 3.78 9c1.08-.22 2.19-.13 3.22.25.5.19.78.75.59 1.29-.19.52-.77.78-1.29.59-.73-.32-1.55-.34-2.3-.06-.32.27-.32.83-.32 1.27 0 .74.37 1.43 1 1.83.53.27 1.12.41 1.71.4q-.225-.39-.39-.81a1.038 1.038 0 0 1 1.96-.68c.4 1.14 1.42 1.92 2.62 2.05 1.37-.07 2.59-.88 3.19-2.13.23-1.38 1.34-1.5 2.56-1.5m2 7.47-.62-1.3-.71.16 1 1.25zm-4.65-8.61a1 1 0 0 0-.91-1.03c-.71-.04-1.4.2-1.93.67-.57.58-.87 1.38-.84 2.19a1 1 0 0 0 1 1c.57 0 1-.45 1-1 0-.27.07-.54.23-.76.12-.1.27-.15.43-.15.55.03 1.02-.38 1.02-.92"></path></svg></span> <strong>Dementia &amp; cognitive impairment</strong></p>
+<hr/>
+<p>The approach to cognitive complaint, then Alzheimer's, Lewy body, frontotemporal, vascular
+and rapidly progressive dementia.</p>
+<p><a href="dementia/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Approach to cognitive impairment</a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .5a1.746 1.746 0 0 0-1 3.18v1.4c-.9.13-1.74.42-2.5.86L7.39 4.35c.19-.52.14-1.12-.2-1.6C6.84 2.26 6.3 2 5.75 2c-.35 0-.7.1-1 .32-.79.55-.99 1.64-.43 2.43.34.49.88.75 1.43.75l1.18 1.68c-.43.43-.77.91-1.06 1.44-.2-.08-.41-.12-.62-.12-.45 0-.9.17-1.25.5-.67.7-.67 1.8 0 2.5.29.27.64.42 1 .5 0 .54.07 1.06.18 1.56l-1.31.35c-.31-.26-.71-.41-1.12-.41-.15 0-.31 0-.46.06a1.75 1.75 0 0 0-1.23 2.15C1.27 16.5 2 17 2.75 17c.15 0 .3 0 .46-.06.57-.16 1-.58 1.18-1.1l1.51-.41c.45.79 1.05 1.49 1.75 2.07l-1.1 2c-.55.08-1.05.39-1.34.92a1.749 1.749 0 1 0 3.08 1.66c.28-.52.27-1.12.02-1.61l1.07-1.97c.81.32 1.69.5 2.62.5h.18c-.13.26-.18.56-.18.88.08.92.84 1.62 1.75 1.62h.13c.97-.08 1.69-.92 1.62-1.88-.04-.5-.29-.94-.65-1.23.47-.21.92-.48 1.34-.79l2.34 2.34c-.1.56.06 1.13.47 1.56.35.33.8.5 1.25.5s.9-.17 1.25-.5c.67-.7.67-1.8 0-2.5-.35-.33-.8-.5-1.25-.5-.1 0-.2 0-.31.03l-2.34-2.34c.49-.65.87-1.39 1.11-2.19h1.11A1.746 1.746 0 0 0 23 13a1.746 1.746 0 0 0-3.18-1H19c0-1.57-.5-3-1.4-4.19l1.34-1.34c.11.03.21.03.31.03.45 0 .9-.17 1.25-.5.67-.69.67-1.8 0-2.5-.35-.33-.8-.5-1.25-.5s-.9.17-1.25.5c-.41.43-.57 1-.47 1.56L16.19 6.4c-.92-.69-2-1.15-3.19-1.32v-1.4A1.746 1.746 0 0 0 12 .5M12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5m-1.5-8C9.67 9 9 9.67 9 10.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5S11.33 9 10.5 9m3.5 4c-.55 0-1 .45-1 1s.45 1 1 1 1-.45 1-1-.45-1-1-1"></path></svg></span> <strong>Neuroinfections</strong></p>
+<hr/>
+<p>Treat first, prove later — meningitis, HSV, abscess, cryptococcal and TB meningitis,
+autoimmune encephalitis, and the exposures this force has: barracks meningococcus, Missouri
+ticks, and cerebral malaria.</p>
+<p><a href="neuroinfections/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Neuroinfections</a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 14c1.66 0 3-1.34 3-3S8.66 8 7 8s-3 1.34-3 3 1.34 3 3 3m0-4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1m12-3h-8v8H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4m2 8h-8V9h6c1.1 0 2 .9 2 2Z"></path></svg></span> <strong>Neurocritical care</strong></p>
+<hr/>
+<p>The altered or comatose patient and the swelling brain — AMS and coma workups, tiered
+<abbr title="Intracranial Pressure">ICP</abbr> management, and death by neurologic criteria under the 2023 guideline.</p>
+<p><a href="neurocritical-care/ams-workup/">AMS workup</a> · <a href="neurocritical-care/coma-workup/">Coma</a> ·
+<a href="neurocritical-care/increased-icp/">Increased <abbr title="Intracranial Pressure">ICP</abbr></a> ·
+<a href="neurocritical-care/brain-death/">Brain death</a></p>
+<p><a href="neurocritical-care/coma-workup/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Coma — approach &amp; workup</a></p>
+</li>
+</ul>
+</div>
+<h2 id="the-military-layer">The military layer<a class="headerlink" href="#the-military-layer" title="Permanent link">¶</a></h2>
+<div class="grid cards">
+<ul>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 11c0 5.55-3.84 10.74-9 12-5.16-1.26-9-6.45-9-12V5l9-4 9 4zm-9 10c3.75-1 7-5.46 7-9.78V6.3l-7-3.12L5 6.3v4.92C5 15.54 8.25 20 12 21m3.05-5-3.08-1.85L8.9 16l.81-3.5L7 10.16l3.58-.31 1.39-3.3 1.4 3.29 3.58.31-2.72 2.35z"></path></svg></span> <strong>Profiles, <abbr title="Medical Evaluation Board">MEB</abbr>/<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr> &amp; deployability</strong></p>
+<hr/>
+<p>Does this condition trigger a retention review? Document the functional limits, work through the <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr> and disability evaluation pathways, and identify who needs to act next.</p>
+<p><a href="military/deployability/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Open the military reference</a></p>
+</li>
+<li>
+<p><span class="twemoji lg middle"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.56 3.91c.59.59.59 1.54 0 2.12l-3.89 3.89 2.12 9.19-1.41 1.42-3.88-7.43L9.6 17l.36 2.47-1.07 1.06-1.76-3.18-3.19-1.77L5 14.5l2.5.37L11.37 11 3.94 7.09l1.42-1.41 9.19 2.12 3.89-3.89c.56-.58 1.56-.58 2.12 0"></path></svg></span> <strong>Aeromedical, Guard, and Reserve</strong></p>
+<hr/>
+<p>Where to route flight restrictions and waiver questions, Guard and Reserve profiles, and line-of-duty documentation.</p>
+<p><a href="military/special-duty-reserve/"><span class="twemoji"><svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Open the special-duty and Reserve guide</a></p>
+</li>
+</ul>
+</div>
+<p>Every clinical page carries a <strong>Military medicine</strong> box or links to the relevant shared framework, applying it to
+the condition — deployability, profile, <abbr title="Existed Prior To Service">EPTS</abbr>/<abbr title="Line of Duty">LOD</abbr>, retention standards, and <abbr title="Medical Evaluation Board">MEB</abbr>/<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr> referral.</p>
+<h2 id="how-to-use-this">How to use this<a class="headerlink" href="#how-to-use-this" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>On call or at the bedside?</strong> Open the topic and read top-to-bottom: red flags → rapid
+  approach → workup → <strong>tiered Step 1→2→3 order sets with doses</strong> → disposition.</li>
+<li><strong>Prescribing?</strong> Look for the <strong>TRICARE</strong> box wherever drugs appear — preferred versus
+  <abbr title="Prior Authorization">PA</abbr>-gated, and what the authorization needs.</li>
+<li><strong>Studying or teaching?</strong> Jump to the <strong>Discover</strong> brief at the bottom of each page for the
+  evidence and the key trials.</li>
+<li><strong>Search</strong> — press <code>/</code> anywhere and type a symptom, drug, or trial name.</li>
+</ul>
+<div class="admonition note" id="note-how-current-is-this">
+<p aria-level="3" class="admonition-title" role="heading">How current is this?</p>
+<p><strong>December 2026 update.</strong> The latest pass checked selected decisions across the guides, including emergency orders and drug safety. Review dates refer to individual pages. Check current local protocols, drug labeling and policy before acting.</p>
+<p>This is an <strong>AI-assisted evidence review</strong>, not clinician certification of every claim. See <a href="evidence-review/">review scope and source limits</a>, <a href="military/tricare/">TRICARE <abbr title="Prior Authorization">PA</abbr>/MN requirements</a>, and <a href="military/deployment-medications/">deployment — disease AND medications</a>. Some specialty <abbr title="Prior Authorization">PA</abbr> criteria and controlled policy procedures still need current-source confirmation.</p>
+</div></article>
+  </details>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

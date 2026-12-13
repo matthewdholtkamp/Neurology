@@ -1,0 +1,920 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Coma — approach, workup &amp; management · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/neurocritical-care/coma-workup/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Coma</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#rapid-approach">First steps</a>
+      
+      <a class="red" href="#note-red-flags-treat-now-image-as-you-go">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-eeg-indications-duration-interpretation">EEG</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-red-flags-treat-now-image-as-you-go" class="toc">Red flags — treat now, image as you go</a><a href="#note-suspected-meningitis-or-encephalitis" class="toc">Suspected meningitis or encephalitis</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#score-it-gcs-and-four" class="toc">Score it — GCS and FOUR</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#the-clock" class="toc">The clock</a><a href="#imaging-ct-vs-mri-vs-cta" class="toc">Imaging — CT vs MRI vs CTA</a><a href="#note-imaging-what-when-and-why" class="toc">Imaging — what, when, and why</a><a href="#eeg-for-nonconvulsive-status-epilepticus" class="toc">EEG — for nonconvulsive status epilepticus</a><a href="#note-eeg-indications-duration-interpretation" class="toc">EEG — indications, duration, interpretation</a><a href="#lumbar-puncture" class="toc">Lumbar puncture</a><a href="#note-lp-indications-and-safety" class="toc">LP — indications and safety</a><a href="#laboratory-testing-tiered" class="toc">Laboratory testing — tiered</a><a href="#localization-the-p-e-m-b-exam" class="toc">Localization — the P-E-M-B exam</a><a href="#pupils" class="toc">Pupils</a><a href="#eye-movements" class="toc">Eye movements</a><a href="#motor-responses" class="toc">Motor responses</a><a href="#breathing-patterns" class="toc">Breathing patterns</a><a href="#herniation-rostral-to-caudal-progression" class="toc">Herniation — rostral-to-caudal progression</a><a href="#management" class="toc">Management</a><a href="#note-step-1-first-minutes-stabilize-and-reverse-every-patient-immediately" class="toc">Step 1 — First minutes: stabilize and reverse (every patient, immediately)</a><a href="#note-step-2-cause-directed-management-the-four-categories-in-parallel" class="toc">Step 2 — Cause-directed management (the four categories, in parallel)</a><a href="#note-step-3-escalate-icu-ceeg-mri-lp-and-prognostication" class="toc">Step 3 — Escalate: ICU, cEEG, MRI, LP, and prognostication</a><a href="#note-avoid" class="toc">Avoid</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  <a class="row" href="#score-it-gcs-and-four">
+  
+  <span>GCS &amp; FOUR<small>Coma · scoring</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="#eeg-for-nonconvulsive-status-epilepticus">
+  
+  <span>EEG in coma<small>Coma · EEG</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+  <a href="#score-it-gcs-and-four" class="toc">Score it — GCS and FOUR</a><a href="#note-imaging-what-when-and-why" class="toc">Imaging — what, when, and why</a><a href="#note-eeg-indications-duration-interpretation" class="toc">EEG — indications, duration, interpretation</a><a href="#note-lp-indications-and-safety" class="toc">LP — indications and safety</a><a href="#note-step-1-first-minutes-stabilize-and-reverse-every-patient-immediately" class="toc">Step 1 — First minutes: stabilize and reverse (every patient, immediately)</a><a href="#note-step-2-cause-directed-management-the-four-categories-in-parallel" class="toc">Step 2 — Cause-directed management (the four categories, in parallel)</a><a href="#note-step-3-escalate-icu-ceeg-mri-lp-and-prognostication" class="toc">Step 3 — Escalate: ICU, cEEG, MRI, LP, and prognostication</a>
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="coma-approach-workup-management">Coma — approach, workup &amp; management<a class="headerlink" href="#coma-approach-workup-management" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> an adult who cannot be roused — unresponsive to voice and to noxious
+stimulation, eyes closed, no purposeful movement. For the on-call neuro / ED / ICU
+provider: coma is a neurologic emergency, and the first hour decides the outcome —
+stabilize, reverse what is reversible, localize with the exam, and image before the
+cause declares itself.</p>
+<div class="admonition danger" id="note-red-flags-treat-now-image-as-you-go">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Red flags — treat now, image as you go</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Pattern</th>
+<th scope="col">Worry</th>
+<th scope="col">Do now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Pattern">Blown (unilateral fixed dilated) pupil, extensor posturing, Cushing response (hypertension + bradycardia + irregular breathing), rostral–caudal decline</td>
+<td data-col="Worry">Uncal / transtentorial herniation, raised <abbr title="Intracranial Pressure">ICP</abbr></td>
+<td data-col="Do now"><strong>Brain code:</strong> HOB 30–45°, neck midline, hyperosmolar therapy, brief hyperventilation as bridge, neurosurgery — see Step 2</td>
+</tr>
+<tr>
+<td data-col="Pattern">Abrupt coma + abnormal ocular motility, quadriparesis, or extensor posturing with a relatively unrevealing CT</td>
+<td data-col="Worry">Basilar artery occlusion</td>
+<td data-col="Do now"><strong><abbr title="CT Angiography">CTA</abbr> head/neck immediately</strong> — time-critical, potentially reversible; do not wait for MRI</td>
+</tr>
+<tr>
+<td data-col="Pattern">Fever + meningismus / seizure / immunocompromise / petechiae</td>
+<td data-col="Worry">Bacterial meningitis or HSV encephalitis</td>
+<td data-col="Do now"><strong>Treat before CT.</strong> Antibiotics for suspected bacterial meningitis with dexamethasone if indicated. IV acyclovir for suspected encephalitis. Cover both if uncertain. <strong>CT before <abbr title="Lumbar Puncture">LP</abbr></strong>. <a href="#note-suspected-meningitis-or-encephalitis">Safety checklist</a></td>
+</tr>
+<tr>
+<td data-col="Pattern">Subtle twitching (face/eyelids/limbs), gaze deviation, nystagmus, fluctuating exam, or coma that persists after a convulsion stops</td>
+<td data-col="Worry">Nonconvulsive status epilepticus (NCSE)</td>
+<td data-col="Do now"><strong>Urgent EEG / continuous EEG</strong> — NCSE occurs in 8–30% of unexplained altered mental status</td>
+</tr>
+<tr>
+<td data-col="Pattern">Ataxic (Biot) breathing, loss of cough/gag, progressive loss of brainstem reflexes</td>
+<td data-col="Worry">Medullary failure / impending apnea</td>
+<td data-col="Do now">Airway now; ICU; do not leave the bedside</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="admonition danger" id="note-suspected-meningitis-or-encephalitis">
+<p aria-level="3" class="admonition-title" role="heading">Suspected meningitis or encephalitis</p>
+<p><strong>Stabilize and treat immediately.</strong> Draw blood cultures if this costs no time. Do <abbr title="Lumbar Puncture">LP</abbr> first only if immediately safe and it will not meaningfully delay therapy. <strong>Never wait for imaging, <abbr title="Lumbar Puncture">LP</abbr> or transfer to start indicated treatment.</strong></p>
+<ul>
+<li><strong>Suspected acute bacterial meningitis</strong> → <a href="../../neuroinfections/#acute-bacterial-meningitis-adults">empiric IV antibiotics now</a>. If <abbr title="Lumbar Puncture">LP</abbr> is feasible, give IV dexamethasone just before or with the first dose unless contraindicated. If <abbr title="Lumbar Puncture">LP</abbr> cannot be performed, consider dexamethasone when suspicion is strong and there is no contraindication. Never hold antibiotics for steroids. <a href="../../neuroinfections/#acute-bacterial-meningitis-adults">Dose, missed timing and stopping rules</a>.</li>
+<li><strong>Suspected encephalitis</strong> → <a href="../../neuroinfections/#hsv-encephalitis-adults">start IV acyclovir immediately</a>. If both syndromes are plausible, <strong>cover both</strong>. <a href="../../neuroinfections/#note-step-2-tailor-by-pcr-know-when-to-re-tap">Early negative HSV PCR?</a></li>
+<li><strong>Image before <abbr title="Lumbar Puncture">LP</abbr></strong> for coma, GCS <strong>&lt;10</strong>, focal signs including cranial nerve deficits, papilledema, new adult seizure or severe immunocompromise (WHO). Also image for a known or suspected intracranial mass, abnormal pupils or rapidly or progressively falling consciousness. If indicated imaging is unavailable, defer <abbr title="Lumbar Puncture">LP</abbr> and escalate. Otherwise avoid routine CT for meningitis.</li>
+<li><strong>HIV with suspected first <a href="../../neuroinfections/#cryptococcal-meningitis-hiv-positive-adults">cryptococcal meningitis</a></strong> → do not delay <abbr title="Lumbar Puncture">LP</abbr> solely for immune status. Measure opening pressure and send cryptococcal antigen promptly if otherwise safe.</li>
+</ul>
+<p><strong>For everyone</strong> — check <a href="../../presentation/lumbar-puncture/#what-to-do-in-order">stability, herniation and bleeding risks</a>. Obtain CSF as soon as safe.</p>
+<p>Adult community-acquired disease outside epidemics. Follow stricter local imaging rules. Seek urgent ID input for immunocompromise, recent neurosurgery or CSF hardware. <a href="https://www.ncbi.nlm.nih.gov/sites/books/NBK614844/">WHO</a> · <a href="https://www.nice.org.uk/guidance/NG240/chapter/recommendations">NICE</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42854782/">Adult encephalitis guideline</a></p>
+</div>
+<h2 id="diagnosis-classification">Diagnosis / classification<a class="headerlink" href="#diagnosis-classification" title="Permanent link">¶</a></h2>
+<p><strong>Coma</strong> is unarousable unresponsiveness: no eye opening, no command following, no
+purposeful movement, no intelligible speech. It localizes to <strong>either</strong> bilateral
+cerebral hemispheric dysfunction <strong>or</strong> dysfunction of the ascending reticular
+activating system (ARAS) in the diencephalon / upper brainstem. That single fact
+drives the whole exam: a focal or asymmetric finding points to a <strong>structural</strong>
+lesion; a symmetric exam with preserved brainstem reflexes points to a
+<strong>toxic-metabolic</strong> cause — with the exceptions listed in the pitfalls below.</p>
+<p><strong>The single most useful bedside rule:</strong> reactive pupils alongside otherwise absent
+brainstem reflexes strongly favor a toxic-metabolic cause. Structural brainstem
+damage usually takes out the pupillary reflex early.</p>
+<h3 id="score-it-gcs-and-four">Score it — GCS and FOUR<a class="headerlink" href="#score-it-gcs-and-four" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Scale</th>
+<th scope="col">Components</th>
+<th scope="col">Range</th>
+<th scope="col">Use it for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Scale"><strong>GCS</strong></td>
+<td data-col="Components">Eyes 1–4, Verbal 1–5, Motor 1–6</td>
+<td data-col="Range">3–15</td>
+<td data-col="Use it for">Standard serial assessment, especially trauma. <strong>Limitations:</strong> does not test pupils, brainstem reflexes, eye movements, or respiratory drive; the verbal score is unusable once intubated. GCS 3–8 is the severe-impairment range that usually prompts airway and critical-care consideration.</td>
+</tr>
+<tr>
+<td data-col="Scale"><strong>FOUR score</strong></td>
+<td data-col="Components">Eye, Motor, Brainstem, Respiration — 0–4 each</td>
+<td data-col="Range">0–16</td>
+<td data-col="Use it for">Preferred in intubated and deeply comatose ICU patients and for brainstem evaluation; detects locked-in syndrome, which GCS misses. In ICU cohorts FOUR predicted mortality better than GCS; most patients with GCS 3 scored 1–8 on FOUR because brainstem function was preserved.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>FOUR score in full</strong> (document it — or the GCS subscores plus brainstem reflexes —
+for every GCS 3T or deeply comatose patient):</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Domain</th>
+<th scope="col">4</th>
+<th scope="col">3</th>
+<th scope="col">2</th>
+<th scope="col">1</th>
+<th scope="col">0</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Domain"><strong>Eye</strong></td>
+<td data-col="4">Eyelids open, tracking or blinking to command</td>
+<td data-col="3">Eyelids open but not tracking</td>
+<td data-col="2">Eyelids closed, open to loud voice</td>
+<td data-col="1">Eyelids closed, open to pain</td>
+<td data-col="0">Eyelids remain closed with pain</td>
+</tr>
+<tr>
+<td data-col="Domain"><strong>Motor</strong> (upper limbs)</td>
+<td data-col="4">Thumbs-up, fist, or peace sign</td>
+<td data-col="3">Localizing to pain</td>
+<td data-col="2">Flexion response to pain</td>
+<td data-col="1">Extension response to pain</td>
+<td data-col="0">No response, or generalized myoclonus status</td>
+</tr>
+<tr>
+<td data-col="Domain"><strong>Brainstem</strong></td>
+<td data-col="4">Pupil and corneal reflexes present</td>
+<td data-col="3">One pupil wide and fixed</td>
+<td data-col="2">Pupil <strong>or</strong> corneal reflex absent</td>
+<td data-col="1">Pupil <strong>and</strong> corneal reflex absent</td>
+<td data-col="0">Absent pupil, corneal, <strong>and</strong> cough reflexes</td>
+</tr>
+<tr>
+<td data-col="Domain"><strong>Respiration</strong></td>
+<td data-col="4">Not intubated, regular breathing</td>
+<td data-col="3">Not intubated, Cheyne–Stokes</td>
+<td data-col="2">Not intubated, irregular breathing</td>
+<td data-col="1">Breathes above ventilator rate</td>
+<td data-col="0">Breathes at ventilator rate, or apnea</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="rapid-approach">Rapid approach<a class="headerlink" href="#rapid-approach" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>ABCs before GCS</strong> — hypoxia and hypotension lower the score. Assess airway
+   patency, respiratory pattern, SpO₂, ventilation, secretions, cough/gag. <strong>GCS ≤8
+   triggers an immediate airway assessment but is not by itself an absolute indication
+   for intubation</strong> — intubate for inadequate oxygenation/ventilation, apnea or severe
+   hypoventilation, loss of protective reflexes, inability to handle secretions, or
+   progressive deterioration. A rapidly reversible cause (hypoglycemia, opioids) may
+   make intubation avoidable. <strong>Document the neuro exam — especially pupils, eye
+   position/movements, corneals, motor response and laterality — before paralytics
+   or sedatives when feasible.</strong></li>
+<li><strong>Reverse the reversible, in parallel</strong> — finger-stick glucose, then dextrose if
+   low; thiamine if at risk; naloxone if opioid respiratory depression. Do not give
+   the old universal "coma cocktail" to everyone — use each intervention per bedside
+   findings and risk factors. <strong>Suspected CNS infection</strong> → <a href="#note-suspected-meningitis-or-encephalitis">treat before CT</a>. Image before <abbr title="Lumbar Puncture">LP</abbr> in coma.</li>
+<li><strong>Localize with the P-E-M-B exam</strong> — Pupils → Eyes → Motor → Breathing/Brainstem
+   (below). Pupils and eye movements carry the strongest localizing information; GCS
+   quantifies severity, not anatomy.</li>
+<li><strong>Image emergently</strong> — noncontrast head CT (± <abbr title="CT Angiography">CTA</abbr>) once stable for transport.</li>
+<li><strong>Work the four immediately treatable categories in parallel</strong> — structural brain
+   injury, nonconvulsive seizures/status, CNS infection/inflammation, toxic-metabolic
+   causes — then escalate to EEG, MRI, and <abbr title="Lumbar Puncture">LP</abbr> by the clock in the Workup section.</li>
+</ol>
+<hr/>
+<h2 id="the-prescriptive-flow-what-i-want-done-in-order">The prescriptive flow (what I want done, in order)<a class="headerlink" href="#the-prescriptive-flow-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Minutes 0–15: stabilize + reverse.</strong> ABCs, monitor, two IVs, core temperature,
+   finger-stick glucose → dextrose if &lt;~70 mg/dL (Step 1). Brief neuro exam before
+   sedation/paralysis. Collateral history immediately (EMS, family, witnesses,
+   records): last known well, onset/course, preceding headache/seizure/trauma, meds
+   (anticoagulants, insulin, sedatives), substance exposures, epilepsy, diabetes,
+   renal/hepatic disease, malignancy.</li>
+<li><strong>Minutes 15–60: CT + first labs + treat the threat.</strong> Noncontrast head CT
+   emergently; add <abbr title="CT Angiography">CTA</abbr> if basilar/large-vessel occlusion is plausible. Core labs and
+   toxicology (below). Empiric antimicrobials immediately if infection is plausible
+   — do not wait for CT or <abbr title="Lumbar Puncture">LP</abbr>. Herniation signs → brain-code measures now.</li>
+<li><strong>Hours 1–6: localize, then <abbr title="Lumbar Puncture">LP</abbr> and EEG.</strong> Re-examine (P-E-M-B) and trend the
+   FOUR score. <abbr title="Lumbar Puncture">LP</abbr> as soon as safe after CT and review of contraindications, if
+   CNS infection/inflammation is suspected. Start EEG/cEEG if the cause is still
+   unclear or there are subtle seizure signs.</li>
+<li><strong>Hours 24–48: MRI + second-line labs + re-examine.</strong> MRI if still unexplained
+   (sooner for suspected brainstem ischemia, encephalitis, PRES, diffuse axonal
+   injury, or hypoxic injury). Do not label a persistently comatose patient
+   "metabolic" or "postictal" without EEG + targeted MRI ± CSF.</li>
+<li><strong>Day 3 and beyond: prognosticate multimodally, never from one exam.</strong> After
+   cardiac arrest, use the <a href="../post-cardiac-arrest/">post-arrest prognosis pathway</a> for timing after ROSC or rewarming and clearance of confounders.
+   Consider brain-death evaluation only when the prerequisites in Step 3 are met.</li>
+</ol>
+<h2 id="workup">Workup<a class="headerlink" href="#workup" title="Permanent link">¶</a></h2>
+<h3 id="the-clock">The clock<a class="headerlink" href="#the-clock" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Window</th>
+<th scope="col">Do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Window"><strong>0–1 hour</strong></td>
+<td data-col="Do">Core labs + toxicology; noncontrast CT (± <abbr title="CT Angiography">CTA</abbr>, ± C-spine imaging); empiric antimicrobials if infection possible</td>
+</tr>
+<tr>
+<td data-col="Window"><strong>1–6 hours</strong></td>
+<td data-col="Do"><abbr title="Lumbar Puncture">LP</abbr> as soon as safe after CT and review of contraindications; start EEG if cause still unclear or subtle seizure signs</td>
+</tr>
+<tr>
+<td data-col="Window"><strong>24–48 hours</strong></td>
+<td data-col="Do">MRI if still unexplained; second-line labs; re-examine. If CT is nondiagnostic, work a checklist: poisoning, infection, NCSE, endocrinopathy, and the rest of the toxic-metabolic panel</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="imaging-ct-vs-mri-vs-cta">Imaging — CT vs MRI vs <abbr title="CT Angiography">CTA</abbr><a class="headerlink" href="#imaging-ct-vs-mri-vs-cta" title="Permanent link">¶</a></h3>
+<div class="admonition orderset" id="note-imaging-what-when-and-why">
+<p aria-level="3" class="admonition-title" role="heading">Imaging — what, when, and why</p>
+<ul>
+<li><strong>Noncontrast head CT — obtain emergently.</strong> First-line in unexplained coma
+  after stabilization. Rapidly identifies hemorrhage, mass effect/herniation,
+  hydrocephalus, large infarction/edema, and most traumatic lesions. The 2024 ACR
+  Appropriateness Criteria rate it "Usually Appropriate" as initial imaging when
+  intracranial pathology or a focal deficit is suspected. Also: chest X-ray,
+  especially after intubation.</li>
+<li><strong><abbr title="CT Angiography">CTA</abbr> head/neck — add immediately</strong> when basilar or other large-vessel occlusion
+  is plausible (abrupt coma, abnormal ocular motility, quadriparesis, extensor
+  posturing with a relatively unrevealing CT), or when arterial occlusion,
+  aneurysmal <abbr title="Subarachnoid Hemorrhage">SAH</abbr>, dissection, or cerebral venous sinus thrombosis is suspected.
+  Basilar occlusion is time-critical and potentially reversible — do not wait for
+  MRI. Consider <abbr title="CT Venography">CTV</abbr> for venous thrombosis.</li>
+<li><strong>MRI brain — the key second-line test,</strong> when CT does not explain the exam or
+  the suspected lesion is in the posterior fossa/brainstem. In one ICU cohort,
+  adding MRI changed management in 76% of patients with acute disorders of
+  consciousness, including a revised diagnosis in 20%. Get it <strong>within 24–48
+  hours</strong> for suspected stroke or encephalitis, as soon as the patient is stable;
+  add gadolinium if infection, tumor, or inflammation is suspected. MRI first is
+  reasonable in a stable patient with known malignancy, HIV, or endocarditis, or
+  with suspected CNS infection/inflammation. After cardiac arrest, MRI is best on
+  <strong>days 3–5</strong> — <abbr title="Diffusion-Weighted Imaging">DWI</abbr> can be normal in the first 1–2 days. MRI finds what CT
+  misses: encephalitis (e.g., HSV temporal-lobe involvement), PRES, hypoxic-
+  ischemic injury, diffuse axonal injury and microbleeds, Wernicke
+  encephalopathy, osmotic demyelination, and subtle <abbr title="Subarachnoid Hemorrhage">SAH</abbr>.</li>
+<li><strong>Do not delay treatment for imaging.</strong> In suspected meningitis/encephalitis,
+  draw blood cultures and give empiric therapy before CT.</li>
+</ul>
+</div>
+<h3 id="eeg-for-nonconvulsive-status-epilepticus">EEG — for nonconvulsive status epilepticus<a class="headerlink" href="#eeg-for-nonconvulsive-status-epilepticus" title="Permanent link">¶</a></h3>
+<div class="admonition orderset" id="note-eeg-indications-duration-interpretation">
+<p aria-level="3" class="admonition-title" role="heading">EEG — indications, duration, interpretation</p>
+<ul>
+<li><strong>Obtain urgent EEG / continuous EEG when:</strong> coma is unexplained after initial
+  CT and labs; consciousness stays impaired after a clinical seizure or
+  convulsive status; subtle repetitive phenomena (eyelid/facial twitching,
+  nystagmus, gaze deviation, rhythmic limb movements, episodic posturing,
+  fluctuating consciousness); acute cortical injury associated with seizures
+  (ICH, <abbr title="Subarachnoid Hemorrhage">SAH</abbr>, ischemic stroke, <abbr title="Traumatic Brain Injury">TBI</abbr>, encephalitis, cardiac arrest); unexplained
+  episodic autonomic events; or treatment with anesthetic infusions for
+  refractory status. ACNS recommends continuous EEG for suspected NCSE, started
+  as soon as feasible.</li>
+<li><strong>Duration:</strong> at least <strong>24 hours</strong> of monitoring is typical in comatose
+  patients; consider <strong>≥48 hours</strong> when the patient remains comatose, is sedated,
+  or has periodic/epileptiform discharges. About <strong>80–95%</strong> of patients ultimately
+  found to have nonconvulsive seizures are detected in the first 24–48 hours,
+  though seizures may appear later in comatose or sedated patients. If seizures
+  are detected, continue cEEG until they have been controlled
+  electrographically for at least <strong>24 hours</strong>. The 2HELPS2B score from the first
+  hour can shorten monitoring when early risk is low.</li>
+<li><strong>After cardiac arrest:</strong> AHA / Neurocritical Care Society recommend starting
+  EEG as early as possible and continuing <strong>72–120 hours</strong> if the patient does
+  not wake. If continuous EEG is unavailable, do daily intermittent EEGs or
+  transfer.</li>
+<li><strong>Interpretation:</strong> sedatives and antiseizure drugs affect the reading. EEG also
+  aids diagnosis. <a href="../../presentation/eeg/#ictal-interictal-continuum">Triphasic morphology</a> is nonspecific. It neither establishes a metabolic cause nor excludes seizures. Lateralized
+  periodic discharges suggest a focal lesion. A 20–60-minute routine EEG can
+  identify obvious NCSE, diffuse slowing, and triphasic morphology, but a
+  negative routine EEG does not exclude NCSE.</li>
+</ul>
+</div>
+<p>See <a href="../../presentation/eeg/">EEG interpretation on call</a> for seizure burden, periodic discharges and the ictal-interictal continuum.</p>
+<h3 id="lumbar-puncture">Lumbar puncture<a class="headerlink" href="#lumbar-puncture" title="Permanent link">¶</a></h3>
+<div class="admonition orderset" id="note-lp-indications-and-safety">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Lumbar Puncture">LP</abbr> — indications and safety</p>
+<ul>
+<li><strong>Indications:</strong> suspected meningitis or encephalitis (fever, meningismus,
+  immunosuppression, or no other explanation); suspected <abbr title="Subarachnoid Hemorrhage">SAH</abbr> with a negative CT
+  (&gt;6 hours from onset); autoimmune or paraneoplastic encephalitis;
+  carcinomatous meningitis; unexplained coma with MRI or EEG suggestive of
+  encephalitis. In immunosuppressed patients, lower the threshold and broaden
+  the testing.</li>
+<li><strong>Coma requires imaging before <abbr title="Lumbar Puncture">LP</abbr>. Treat suspected CNS infection before CT.</strong> Give antibiotics for suspected bacterial meningitis with adjunctive dexamethasone when indicated. Start IV acyclovir immediately for possible encephalitis. Cover both if plausible.</li>
+<li><strong>Defer <abbr title="Lumbar Puncture">LP</abbr></strong> for instability, ongoing seizures, herniation risk, dangerous mass effect, obstructive hydrocephalus, local infection or unresolved bleeding risk. Review <a href="../../presentation/lumbar-puncture/">antithrombotics and procedural safety</a> even with a reassuring CT.</li>
+<li><strong>CSF, at minimum:</strong> opening pressure, WBC with differential, RBC, protein,
+  CSF glucose with simultaneous serum glucose, Gram stain, bacterial culture.
+  Then phenotype-directed: HSV-1/2 PCR, VZV PCR, enterovirus PCR, cryptococcal
+  antigen, fungal/mycobacterial studies, meningitis/encephalitis multiplex PCR
+  where appropriate, oligoclonal bands / IgG index, autoimmune encephalitis
+  antibodies, cytology / flow cytometry, xanthochromia. Send fresh cytology promptly and check extra specimen storage with the lab. A very early negative HSV PCR does not completely exclude
+  HSV encephalitis — if clinical/MRI suspicion remains high, repeat CSF testing.</li>
+</ul>
+</div>
+<p>See <a href="../../presentation/lumbar-puncture/"><abbr title="Lumbar Puncture">LP</abbr> and CSF interpretation</a> for bleeding risk, pressure measurement and traumatic taps.</p>
+<h3 id="laboratory-testing-tiered">Laboratory testing — tiered<a class="headerlink" href="#laboratory-testing-tiered" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Tier</th>
+<th scope="col">Tests</th>
+<th scope="col">Timing / trigger</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Tier"><strong>Immediate (all patients)</strong></td>
+<td data-col="Tests">Point-of-care glucose; ABG/VBG with lactate; co-oximetry (CO, methemoglobin); CBC; CMP (Na, Ca, Mg, phosphate, BUN/Cr, LFTs); coagulation studies; ECG; troponin; pregnancy test</td>
+<td data-col="Timing / trigger">On arrival</td>
+</tr>
+<tr>
+<td data-col="Tier"><strong>Toxicology</strong></td>
+<td data-col="Tests">Serum ethanol, acetaminophen, salicylate, measured osmolality with osmolar gap, urine drug screen; levels of home medications (lithium, antiseizure drugs, baclofen)</td>
+<td data-col="Timing / trigger">On arrival. Urine drug screens miss synthetic opioids and many benzodiazepines, and give false results — do not rely on a negative screen alone</td>
+</tr>
+<tr>
+<td data-col="Tier"><strong>Hepatic / endocrine</strong></td>
+<td data-col="Tests">Ammonia, TSH ± free T4, cortisol</td>
+<td data-col="Timing / trigger">Initial panel when the cause is unclear</td>
+</tr>
+<tr>
+<td data-col="Tier"><strong>Infection</strong></td>
+<td data-col="Tests">Blood cultures, urinalysis + culture, chest X-ray; HIV, syphilis serology</td>
+<td data-col="Timing / trigger">Before antibiotics if possible</td>
+</tr>
+<tr>
+<td data-col="Tier"><strong>Second-line</strong></td>
+<td data-col="Tests">Thiamine level (draw before treatment, but never delay treatment), B12, <abbr title="Creatine Kinase">CK</abbr>, autoimmune/paraneoplastic antibodies in serum and CSF, heavy metals, expanded toxicology (LC-MS)</td>
+<td data-col="Timing / trigger">When the first round of tests is unrevealing</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="localization-the-p-e-m-b-exam">Localization — the P-E-M-B exam<a class="headerlink" href="#localization-the-p-e-m-b-exam" title="Permanent link">¶</a></h2>
+<h3 id="pupils">Pupils<a class="headerlink" href="#pupils" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Finding</th>
+<th scope="col">Suggests</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Finding">Small, reactive</td>
+<td data-col="Suggests">Metabolic cause (common); or bilateral pontine lesion</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Pinpoint</strong> (1–2 mm), reactive</td>
+<td data-col="Suggests">Pontine lesion, or opioid effect</td>
+</tr>
+<tr>
+<td data-col="Finding">Midposition, fixed</td>
+<td data-col="Suggests">Midbrain lesion (or severe midbrain dysfunction)</td>
+</tr>
+<tr>
+<td data-col="Finding">Dilated, fixed, unilateral</td>
+<td data-col="Suggests">Transtentorial (uncal) herniation or CN III lesion</td>
+</tr>
+<tr>
+<td data-col="Finding">Dilated, fixed, bilateral</td>
+<td data-col="Suggests">Severe midbrain dysfunction or catastrophic anoxic injury</td>
+</tr>
+<tr>
+<td data-col="Finding">Dilated, reactive</td>
+<td data-col="Suggests">Sympathetic response / mydriatic drug effect</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Symmetric, reactive pupils in deep coma</strong></td>
+<td data-col="Suggests">Diffuse hemispheric dysfunction or toxic-metabolic cause</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Asymmetry or early loss of pupillary reactivity</strong></td>
+<td data-col="Suggests">Structural (focal/brainstem) lesion</td>
+</tr>
+<tr>
+<td data-col="Finding">Unequal, with ptosis and eye turned "down and out"</td>
+<td data-col="Suggests">CN III lesion — consider uncal herniation if acute</td>
+</tr>
+<tr>
+<td data-col="Finding">Horner syndrome (miosis + ptosis + anhidrosis)</td>
+<td data-col="Suggests">Ipsilateral sympathetic interruption (hypothalamus → brainstem → cord)</td>
+</tr>
+<tr>
+<td data-col="Finding">Light–near dissociation (reacts to near but not light)</td>
+<td data-col="Suggests">Dorsal midbrain (Parinaud) lesion</td>
+</tr>
+<tr>
+<td data-col="Finding">Fixed midposition pupils with loss of all other brainstem reflexes</td>
+<td data-col="Suggests"><strong>Severe brainstem dysfunction or a toxic/metabolic mimic</strong> — urgent structural and toxicological evaluation; no favorable prognosis can be inferred from this finding alone</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Pupil rule:</strong> reactive pupils + otherwise absent brainstem reflexes strongly favor
+a toxic-metabolic cause; asymmetric or early loss of pupillary reactivity favors
+structural disease. A single-point exam is not enough — trend the pupils with the
+FOUR score.</p>
+<h3 id="eye-movements">Eye movements<a class="headerlink" href="#eye-movements" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Finding</th>
+<th scope="col">Suggests</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Finding"><strong>Roving eye movements</strong> (slow, wandering, conjugate)</td>
+<td data-col="Suggests">Hemispheres impaired, brainstem intact — good sign in coma</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Ping-pong gaze</strong> (rapid horizontal oscillation)</td>
+<td data-col="Suggests">Bilateral hemispheric disease with intact brainstem</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Ocular bobbing</strong> (rapid downward, slow upward)</td>
+<td data-col="Suggests">Pontine lesion</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Ocular dipping</strong> (slow downward, rapid upward)</td>
+<td data-col="Suggests">Anoxic encephalopathy / diffuse cortical dysfunction</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Conjugate gaze toward the lesion side</strong> (eyes look toward the lesion)</td>
+<td data-col="Suggests">Acute frontal lobe lesion ("looks toward the lesion"); <strong>overcome by doll's-eyes</strong> (oculocephalic) maneuver</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Conjugate gaze away from the lesion</strong></td>
+<td data-col="Suggests">Pontine lesion ("looks away"); <strong>cannot</strong> be overcome by doll's-eyes</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>"Wrong-way" eyes</strong> (conjugate deviation <strong>toward the hemiparetic side</strong>, away from the hemispheric lesion)</td>
+<td data-col="Suggests">Thalamic hemorrhage</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Oculocephalic reflex (doll's eyes) intact</strong></td>
+<td data-col="Suggests">Brainstem and vestibular pathways intact — a good prognostic sign</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Skew deviation</strong> (vertical misalignment)</td>
+<td data-col="Suggests">Brainstem lesion (commonly pontine) or cerebellar disease</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Internuclear ophthalmoplegia</strong> (adduction failure)</td>
+<td data-col="Suggests">MLF lesion (brainstem)</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Oculovestibular reflex (cold caloric) absent</strong></td>
+<td data-col="Suggests">Vestibular nerve/brainstem pathway or midbrain/pons dysfunction</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Ocular movements absent</strong></td>
+<td data-col="Suggests">Brainstem dysfunction — a marker for brain-death evaluation</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="motor-responses">Motor responses<a class="headerlink" href="#motor-responses" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Finding</th>
+<th scope="col">Suggests</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Finding">Symmetric withdrawal / localizing</td>
+<td data-col="Suggests">Intact motor pathways — a diffuse/toxic-metabolic cause</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Decorticate posturing</strong> (flexion)</td>
+<td data-col="Suggests">Lesion above the midbrain</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Decerebrate posturing</strong> (extension)</td>
+<td data-col="Suggests">Midbrain / upper pontine lesion — worse</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Asymmetric motor response</strong> (one side localizes, the other postures or is flaccid)</td>
+<td data-col="Suggests"><strong>Focal structural lesion</strong> — a hemispheric mass or unilateral injury</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Flaccid, no motor response</strong></td>
+<td data-col="Suggests">Severe bilateral hemispheric, brainstem, or spinal cord injury; or the expected effect of sedatives/paralytics</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Extensor posturing that changes with stimulation</strong></td>
+<td data-col="Suggests">Uncal herniation or acute structural shift</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Acute flaccid quadriparesis + coma</strong></td>
+<td data-col="Suggests">Brainstem lesion; high cervical injury explains quadriparesis but <strong>does not itself explain coma</strong></td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Unilateral flaccid limb</strong></td>
+<td data-col="Suggests">Focal lesion or peripheral process</td>
+</tr>
+<tr>
+<td data-col="Finding"><strong>Generalized myoclonus</strong> (especially post-arrest)</td>
+<td data-col="Suggests">Consider status myoclonus, or myoclonic status epilepticus</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="breathing-patterns">Breathing patterns<a class="headerlink" href="#breathing-patterns" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Pattern</th>
+<th scope="col">Suggests</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Pattern">Cheyne–Stokes (crescendo–decrescendo)</td>
+<td data-col="Suggests">Bilateral hemispheric / diencephalic dysfunction, or congestive heart failure</td>
+</tr>
+<tr>
+<td data-col="Pattern">Central neurogenic hyperventilation (&gt;40/min sustained)</td>
+<td data-col="Suggests">Midbrain / upper pontine lesion</td>
+</tr>
+<tr>
+<td data-col="Pattern">Apneustic breathing (prolonged inspiration)</td>
+<td data-col="Suggests">Pontine lesion</td>
+</tr>
+<tr>
+<td data-col="Pattern">Cluster breathing</td>
+<td data-col="Suggests">Lower pontine / upper medullary lesion</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Ataxic (Biot) breathing</strong> (irregular, gasping)</td>
+<td data-col="Suggests"><strong>Medullary lesion — ominous, impending apnea</strong></td>
+</tr>
+<tr>
+<td data-col="Pattern">Kussmaul breathing (deep, rapid)</td>
+<td data-col="Suggests">Metabolic acidosis (DKA, uremia, sepsis)</td>
+</tr>
+<tr>
+<td data-col="Pattern">Slow, shallow breathing</td>
+<td data-col="Suggests">Opioid / sedative effect, or medullary failure</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="herniation-rostral-to-caudal-progression">Herniation — rostral-to-caudal progression<a class="headerlink" href="#herniation-rostral-to-caudal-progression" title="Permanent link">¶</a></h3>
+<p>In transtentorial herniation the sequence is: unilateral pupil dilation → loss of
+consciousness and eye movements → extensor posturing → midposition fixed pupils
+with loss of oculocephalic reflex → irregular breathing. In downward herniation,
+the pupil changes first (third nerve compression); in central herniation the
+respiratory pattern deteriorates first. <strong>Central herniation:</strong> early confusion →
+pinpoint pupils → apneusis → ataxic breathing. <strong>Tonsillar herniation:</strong> bradycardia
+and respiratory arrest can occur with relatively preserved pupils.</p>
+<h2 id="management">Management<a class="headerlink" href="#management" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-first-minutes-stabilize-and-reverse-every-patient-immediately">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — First minutes: stabilize and reverse (every patient, immediately)</p>
+<ul>
+<li><strong>Airway / breathing:</strong> assess and secure the airway (intubate if indicated
+  above). Document the neuro exam before paralytics or sedatives when feasible.
+  If trauma is possible, use rapid-sequence induction with in-line cervical-spine
+  stabilization. Target normocapnia (PaCO₂ 35–45 mmHg) unless herniation is
+  suspected — then briefly hyperventilate to <strong>PaCO₂ 30–35 mmHg</strong> as a bridge.</li>
+<li><strong>Circulation:</strong> establish two IV lines. Assess for hemorrhage, shock, or sepsis.
+  Maintain perfusion; correct hypotension promptly (avoid both hypo- and
+  hyperperfusion).</li>
+<li><strong>Glucose (check immediately, in every comatose patient):</strong> point-of-care glucose.
+  If <strong>&lt;~70 mg/dL</strong> or symptomatic: <strong>D50 25 g IV</strong> (50 mL) <strong>or D10 in 100 mL
+  boluses</strong>; repeat until the patient wakes or glucose normalizes. Recheck within
+  <strong>15 minutes</strong>. If no IV access: <strong>glucagon 1 mg IM</strong>. For sulfonylurea-induced
+  hypoglycemia: dextrose infusion + <strong>octreotide 50–100 mcg SC/IV q6–8h</strong>, observe
+  ≥24 hours (prolonged hypoglycemia risk). Do not delay dextrose to wait for
+  thiamine.</li>
+<li><strong>Thiamine (if at risk — malnutrition, alcohol use, possible Wernicke):</strong>
+  For <strong>suspected Wernicke</strong>, give <strong>500 mg IV over 30 min every 8 h initially</strong>, or the
+  institution’s evidence-based treatment regimen; see <a href="../ams-workup/">AMS</a>. A one-off 100 mg
+  dose is not the treatment regimen. Give promptly alongside dextrose without delaying glucose.</li>
+<li><strong>Naloxone (if opioid toxicity with respiratory depression):</strong> <strong>naloxone
+  0.04–0.4 mg IV</strong> titrated to adequate breathing, up to <strong>2 mg</strong>; repeat doses
+  as needed. Goal is breathing, not arousal. Fentanyl analogues may need larger
+  doses. Xylazine does not respond. Naloxone wears off before long-acting
+  opioids — monitor for recurrent respiratory depression and consider an
+  infusion at ~two-thirds of the effective reversal dose per hour.</li>
+<li><strong>Adult convulsive status</strong> — support ventilation and count home/EMS doses. If untreated give <strong>lorazepam 0.1 mg/kg IV</strong> (max 4 mg, ≤2 mg/min) or, without access, <strong>midazolam IM once</strong> (10 mg if &gt;40 kg, 5 mg if 13–40 kg). Correct hypoglycemia or severe symptomatic hyponatremia in parallel. Reassess at 5 min. <a href="../../seizure/#status-first-line">Check repeat timing and alternatives</a> before redosing. Prepare the load now.</li>
+<li><strong>What NOT to do in Step 1:</strong> do not give <strong>flumazenil</strong> empirically (seizure
+  risk in chronic benzodiazepine users and co-ingestants); do not give the
+  universal "coma cocktail" to every patient; do not assume ethanol explains
+  the coma until structural injury and other toxic-metabolic causes are
+  excluded; do not delay CT for a full laboratory panel.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-cause-directed-management-the-four-categories-in-parallel">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — Cause-directed management (the four categories, in parallel)</p>
+<ul>
+<li><strong>Herniation / acute intracranial hypertension (brain code):</strong> head of bed
+  <strong>30–45°</strong>, head/neck midline, adequate analgesia/sedation, ventilator
+  synchrony. <strong>Hyperosmolar therapy: mannitol 0.5–1 g/kg IV or hypertonic saline
+  23.4% 30 mL central / 3% 250–500 mL</strong> (hypertonic saline preferred first —
+  see the <a href="../increased-icp/"><abbr title="Intracranial Pressure">ICP</abbr> page</a>). Monitor sodium, chloride, osmolality/osmolar gap, renal function, and perfusion.
+  <strong>These are toxicity/safety checks, not targets to exceed</strong>; see the <abbr title="Intracranial Pressure">ICP</abbr> page for qualified limits. Target CPP 60–70 mmHg. Treat
+  hyperthermia; maintain euvolemia. <strong>Dexamethasone only for vasogenic edema
+  from tumor</strong>; abscess steroids only for severe edema/impending herniation under a
+  specialist plan — harmful in <abbr title="Traumatic Brain Injury">TBI</abbr>. Evacuate mass lesions; EVD for
+  obstructive hydrocephalus. For refractory <abbr title="Intracranial Pressure">ICP</abbr>: barbiturate coma to burst
+  suppression, mild hypothermia 35–36 °C, or decompressive craniectomy.</li>
+<li><strong>Status epilepticus</strong> — still seizing after adequate benzodiazepine? <a href="../../seizure/#status-second-line">Give a second-line load now</a>, e.g. levetiracetam 60 mg/kg IV over 10 min (max 4,500 mg). If both lines fail, escalate immediately to airway control, ICU, continuous EEG and anesthetic therapy. If convulsions stop without expected recovery, obtain <a href="../../presentation/eeg/">urgent EEG</a> for possible nonconvulsive status.</li>
+<li><strong>Hypoglycemia (severe, recurrent, or drug-induced):</strong> dextrose as in Step 1;
+  identify the cause (sulfonylurea, insulin, sepsis, liver failure, endogenous
+  hyperinsulinism). Sulfonylurea: dextrose infusion + octreotide (above),
+  observe ≥24 h. Rapid correction of a reversible toxic-metabolic cause is one
+  of the strongest predictors of a good outcome.</li>
+<li><strong>Toxic / metabolic:</strong> supportive ICU care first, specific antidote when
+  indicated, early Poison Center / medical toxicology involvement for serious or
+  uncertain poisoning. <strong>TCA with wide QRS:</strong> sodium bicarbonate <strong>1–2 mEq/kg
+  IV boluses</strong>. <strong>CO poisoning:</strong> 100% oxygen ± hyperbaric oxygen; obtain
+  co-oximetry (standard pulse oximetry may appear normal). <strong>Toxic alcohols:</strong>
+  fomepizole ± hemodialysis. <strong>Lithium, salicylate, valproate, selected barbiturates:</strong>
+  consult toxicology/nephrology for <strong>EXTRIP-based dialysis indications</strong>, rather than dialyzing
+  every exposure. <strong>Acetaminophen:</strong> N-acetylcysteine. <strong>Organophosphates:</strong> atropine</li>
+<li>pralidoxime. <strong>Adrenal crisis:</strong> hydrocortisone <strong>100 mg IV</strong>. <strong>Myxedema:</strong>
+  IV levothyroxine + hydrocortisone first. <strong>DKA/HHS:</strong> fluids + insulin, slow
+  osmolality correction. <strong>Uremia:</strong> dialysis. <strong>Hypercapnia:</strong> ventilation.
+  <strong>Hypothermia:</strong> rewarming. <strong>Sepsis:</strong> source control + early antibiotics.
+  <strong>Hepatic encephalopathy:</strong> treat precipitants + hyperammonemia; acute liver
+  failure with cerebral edema is a distinct neurocritical emergency.
+  <strong>Hypernatremia/hyperosmolar states:</strong> restore circulating volume and correct
+  the water deficit at a controlled rate while treating the underlying cause.</li>
+<li><strong>Infection</strong> → <strong>treat immediately before CT</strong>. Use the <a href="../../neuroinfections/#acute-bacterial-meningitis-adults">bacterial meningitis regimen</a> or <a href="../../neuroinfections/#hsv-encephalitis-adults">encephalitis regimen</a> as indicated. Cover both when plausible.</li>
+<li><strong>Structural (hemorrhage, mass, hydrocephalus):</strong> correct coagulopathy, reverse
+  anticoagulants, neurosurgery consultation early. Suspected basilar occlusion →
+  <abbr title="CT Angiography">CTA</abbr> immediately, stroke team, thrombectomy consideration — see the
+  <a href="../../stroke/">stroke page</a>.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-escalate-icu-ceeg-mri-lp-and-prognostication">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — Escalate: ICU, cEEG, MRI, <abbr title="Lumbar Puncture">LP</abbr>, and prognostication</p>
+<ul>
+<li><strong>ICU admission</strong> for coma that persists after initial stabilization, for
+  herniation/<abbr title="Intracranial Pressure">ICP</abbr> management, refractory seizures, or any patient requiring airway
+  support or frequent neuro checks.</li>
+<li><strong>Continuous EEG</strong> if the cause is unclear after initial workup, after convulsive
+  status, or with subtle seizure signs (above). Continue until seizures are
+  controlled electrographically for ≥24 h.</li>
+<li><strong>MRI</strong> if CT is unrevealing or the cause is still unclear at 24–48 h (above).</li>
+<li><strong><abbr title="Lumbar Puncture">LP</abbr></strong> once CT excludes mass effect and coagulopathy is corrected (above).</li>
+<li><strong>Prognosis — multimodal, never from a single exam:</strong> etiology is the strongest
+  determinant. Toxic/metabolic causes can be reversible even in deep coma with absent
+  brainstem reflexes. Outcome depends on the cause, duration and associated brain injury. <strong>Avoid the
+  self-fulfilling prophecy.</strong> After cardiac arrest, defer formal prognostication until <strong>≥72 h
+  after ROSC</strong>, or <strong>≥72 h after rewarming if hypothermia was used</strong>, with sedation and other
+  confounders excluded. Use an explicit <strong>multimodal guideline algorithm</strong>, not a tally of
+  loosely timed findings. Absent early corneals, myoclonus without EEG, or an isolated NSE value
+  must not determine withdrawal. <strong>Persistent coma at 72 h is not itself a poor-outcome
+  prediction</strong>; indeterminate cases may require longer observation.</li>
+</ul>
+<p>Features favoring recovery: rapid correction of a reversible cause; preserved
+  pupillary, corneal, oculocephalic/vestibular and cough reflexes; improving motor
+  responses and spontaneous eye opening; reactive/continuous EEG background.
+- <strong>Brain-death evaluation (<abbr title="Brain Death / Death by Neurologic Criteria">BD/DNC</abbr>):</strong> consider <strong>only</strong> with coma + absent
+  brainstem reflexes + no respiratory drive <strong>and</strong> prerequisites met per the
+  2023 AAN/AAP/CNS/SCCM guideline: known catastrophic permanent mechanism with
+  consistent imaging; observation <strong>≥24 h</strong> after hypoxic-ischemic injury
+  (≥24 h after rewarming to ≥36 °C if hypothermia ≤35.5 °C); core temp <strong>≥36 °C</strong>;
+  SBP <strong>≥100 mmHg and MAP ≥75 mmHg</strong>; no severe metabolic/endocrine derangement; sedatives cleared
+  (~5 half-lives or levels); neuromuscular blockade reversed (train-of-four).
+  Do not evaluate if there is any consciousness, preserved brainstem reflex,
+  brain-mediated movement, or spontaneous breathing. Ancillary blood-flow studies
+  (nuclear perfusion, catheter angiography, transcranial Doppler) only when the
+  exam/apnea test cannot be completed or another accepted indication applies; <strong>ancillary
+  testing cannot bypass hypothermia or high sedative levels</strong>. Full
+  exam and apnea-test details: see the <a href="../brain-death/">brain death page</a>.</p>
+</div>
+<div class="admonition warning" id="note-avoid">
+<p aria-level="3" class="admonition-title" role="heading">Avoid</p>
+<ul>
+<li>Do <strong>not</strong> intubate reflexively for GCS ≤8 without assessing oxygenation,
+  ventilation, and protective reflexes — but do not delay when the airway is
+  failing.</li>
+<li>Do <strong>not</strong> give flumazenil empirically, and do <strong>not</strong> use the universal coma
+  cocktail as a reflex.</li>
+<li>Do <strong>not</strong> label a comatose patient "metabolic" or "postictal" without EEG and
+  targeted MRI ± CSF.</li>
+<li>Do <strong>not</strong> delay empiric antimicrobials for CT or <abbr title="Lumbar Puncture">LP</abbr> in suspected CNS infection.</li>
+<li>Do <strong>not</strong> evaluate for brain death before the prerequisites are met, and do
+  <strong>not</strong> use a single early exam, a single biomarker, or a low GCS alone to
+  prognosticate — especially after cardiac arrest.</li>
+<li>Do <strong>not</strong> attribute coma to ethanol (or to any single cause) until structural
+  injury and other toxic-metabolic causes are excluded.</li>
+<li>Do <strong>not</strong> wait for MRI to treat suspected basilar occlusion or herniation.</li>
+</ul>
+</div>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p>Emergency stabilization and inpatient treatment must proceed through the clinical/facility pathway. Outpatient drugs, prolonged home infusions and follow-up services may need separate benefit authorization. The official list flags <strong>Xifaxan 550 mg</strong> for <abbr title="Prior Authorization">PA</abbr>; exact indication and quantity rules matter. Do not extrapolate this to every rifaximin strength or to all ICU drugs.</p>
+<p><a href="../../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>ICU admission</strong> for persistent coma, herniation/<abbr title="Intracranial Pressure">ICP</abbr> management, refractory
+  seizures, or airway support. Continuous EEG, frequent neuro checks (FOUR score
+  trending), <abbr title="Intracranial Pressure">ICP</abbr> management as needed.</li>
+<li><strong>Step-down / ward</strong> only for rapidly reversing causes (hypoglycemia, opioid
+  toxicity) with return to baseline, normal imaging, and a clear plan for the
+  underlying cause.</li>
+<li><strong>Goals-of-care discussion early</strong> when the cause is catastrophic, the patient is
+  elderly or has advanced directives, or prognostication is poor — but never
+  prognosticate from a single early exam, and never withdraw support based on a
+  single finding.</li>
+<li><strong>Follow-up:</strong> after discharge, address the underlying cause — epilepsy
+  management, substance-use treatment, metabolic workup, driving restrictions
+  after seizures, and rehabilitation for any residual deficits.</li>
+</ul>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Resuscitate and transfer to appropriate neurologic/critical care capability. Do not postpone treatment for an administrative readiness decision.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> A temporary acute restriction does not establish permanent unfitness. After recovery, use the diagnosed cause and residual function to determine profile, retention and rehabilitation needs. Use the <a href="../../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> Active coma, delirium or intracranial hypertension is incompatible with routine operational duty. Reassess only after stabilization; document the underlying disease and all continuing drugs. See <a href="../../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><strong>What this page covers:</strong> the first-hour approach to an adult in coma — stabilize,
+reverse the reversible, localize with the P-E-M-B exam, image emergently, then work
+the four immediately treatable categories (structural, seizures, infection,
+toxic-metabolic) with EEG, MRI, and <abbr title="Lumbar Puncture">LP</abbr> by the clock.</p>
+<p><strong>What the evidence says:</strong></p>
+<ul>
+<li>The <strong>2024 ACR Appropriateness Criteria</strong> (Soares et al., JACR 2024) rate noncontrast
+  head CT as "Usually Appropriate" as the first imaging test in unexplained coma, with
+  <abbr title="CT Angiography">CTA</abbr> added for suspected basilar or large-vessel occlusion — a finding mirrored in the
+  NCS ENLS coma pathway.</li>
+<li><strong>EEG is not optional in unexplained coma.</strong> NCSE occurs in 8–30% of unclear altered
+  mental status; about 80–95% of nonconvulsive seizures are detected within the first
+  24–48 hours of continuous EEG. Both sources in this run agreed that a persistently
+  comatose patient should not be labeled "metabolic" or "postictal" without EEG.</li>
+<li><strong>Second-line status treatment has several supported options.</strong> ESETT found similar
+  success rates with levetiracetam, fosphenytoin and valproate and did not establish a
+  superior agent. Choose by contraindications, comorbidity and local availability. First-line benzodiazepine dosing
+  (lorazepam 0.1 mg/kg IV up to 4 mg, midazolam 10 mg IM once if &gt;40 kg or 5 mg if 13–40 kg, or diazepam 0.15–0.2 mg/kg IV up to 10 mg) is consistent
+  across the ACEP and AES guidelines.</li>
+<li><strong>Herniation management is a bundle, not a single drug:</strong> HOB 30–45°, midline neck,
+  CPP 60–70 mmHg, hyperosmolar therapy (mannitol 0.5–1 g/kg or hypertonic saline),
+  normocapnia (PaCO₂ 30–35 only as a brief bridge), and dexamethasone for tumor-related vasogenic edema or <strong>selected severe abscess-associated edema/herniation</strong>, not routine abscess treatment. See the <a href="../increased-icp/"><abbr title="Intracranial Pressure">ICP</abbr> page</a> for the
+  full tiered approach.</li>
+<li><strong>Prognostication after cardiac arrest is multimodal and time-gated.</strong> The ERC-ESICM
+  2021 algorithm and NCS 2023 guidance differ in predictor details. Use a complete current
+  protocol, including ≥72 h after ROSC/rewarming and absence of confounding, rather than
+  ≥2 of six predictors (absent pupillary + corneal reflexes at ≥72 h, absent N20 SSEP,
+  highly malignant EEG after 24 h, status myoclonus within 72 h, NSE &gt;60 µg/L, diffuse
+  anoxic injury on imaging) before a poor outcome is considered likely — and 0–1
+  predictors means indeterminate, not good.</li>
+<li><strong>Brain death requires the complete 2023 AAN/AAP/CNS/SCCM prerequisites and examination.</strong> In adults, maintain <strong>SBP ≥100 AND MAP ≥75 mmHg</strong>; clear confounding drugs with adequate time for the actual exposure, renal/hepatic function and temperature. Follow the specified observation, apnea-testing and ancillary-test requirements. Use the <a href="../brain-death/">brain-death page</a> and the facility policy rather than a shortened checklist.</li>
+</ul>
+<p><strong>Limits:</strong> a coma syndrome does not supply a single retention paragraph. Diagnose and treat the cause, and reassess residual function after recovery. Empiric antimicrobial regimens are detailed on the <a href="../../neuroinfections/">neuroinfection page</a>; adjust to local resistance, organ function and the individual patient.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/26294138/">Blinded review of triphasic morphology</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10619142/">CSF handling for cytology</a>.</p>
+<ol>
+<li>Veauthier C, et al. "Coma: A Review." <em>Am Fam Physician.</em> 2021.</li>
+<li>Wahlster S, Johnson NJ. "Coma." <em>Continuum (Minneap Minn).</em> 2024.</li>
+<li>Soares BP, et al. "ACR Appropriateness Criteria® Altered Mental Status, Coma,
+   Delirium, and Psychosis: 2024 Update." <em>J Am Coll Radiol.</em> 2024.</li>
+<li>Neurocritical Care Society. "Emergency Neurological Life Support (ENLS) — Coma
+   Pathway." 2025.</li>
+<li>Greer DM, et al. "Pediatric and Adult Brain Death/Death by Neurologic Criteria
+   Consensus Guideline." <em>Neurology.</em> 2023 (AAN/AAP/CNS/SCCM).</li>
+<li>Lewis A, et al. "Comparison of the 2023 AAN/AAP/CNS/SCCM Brain Death Guideline."
+   <em>Neurol Clin Pract.</em> 2023.</li>
+<li>American College of Emergency Physicians. "Clinical Policy: Critical Issues in
+   the Initial Approach to Patients Presenting with Altered Mental Status."
+   <em>Ann Emerg Med.</em> 1999.</li>
+<li>American Epilepsy Society. "Guideline for Treatment of Prolonged Seizures in
+   Children and Adults." 2016.</li>
+<li>American College of Emergency Physicians. "Convulsive Status Epilepticus Guideline."
+   2016.</li>
+<li>ESETT Investigators. "Efficacy of Levetiracetam, Fosphenytoin, and Valproate for
+    Status Epilepticus (ESETT)." <em>N Engl J Med.</em> 2019.</li>
+<li>Stevens RD, et al. "Emergency Neurological Life Support: Intracranial Hypertension
+    and Herniation." <em>Neurocrit Care.</em> 2015.</li>
+<li>Neurocritical Care Society. "Acute Treatment of Cerebral Edema in Neurocritical
+    Care Patients — Guideline Summary." <em>Guideline Central.</em> 2020.</li>
+<li>American Diabetes Association. "Diabetes Care in the Hospital: Standards of Care."
+    <em>Diabetes Care.</em> 2024.</li>
+<li>American Diabetes Association. "Glycemic Goals, Hypoglycemia, and Hyperglycemic
+    Crises." <em>Diabetes Care.</em> 2024.</li>
+<li>American Heart Association. "Part 10: Adult and Pediatric Special Circumstances of
+    Resuscitation." 2020.</li>
+<li>ERC-ESICM. "Post-Resuscitation Care Guidelines." <em>Resuscitation.</em> 2021.</li>
+<li>Neurocritical Care Society. "Post-Arrest Prognostication Guidance." 2023.</li>
+<li>
+<p>American Clinical Neurophysiology Society. "Consensus Statement on Continuous EEG
+    in Critically Ill Adults and Children." 2015.</p>
+</li>
+<li>
+<p><a href="https://link.springer.com/article/10.1007/s12028-023-01688-3">NCS cardiac-arrest neuroprognostication guideline</a>.</p>
+</li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5440422/">Functional outcome after prolonged hypoglycemic encephalopathy, multicenter cohort</a>. Persistent coma after glucose correction can reflect brain injury and requires individualized assessment.</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-eeg-indications-duration-interpretation">EEG</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-red-flags-treat-now-image-as-you-go" class="toc">Red flags — treat now, image as you go</a><a href="#note-suspected-meningitis-or-encephalitis" class="toc">Suspected meningitis or encephalitis</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#score-it-gcs-and-four" class="toc">Score it — GCS and FOUR</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#the-clock" class="toc">The clock</a><a href="#imaging-ct-vs-mri-vs-cta" class="toc">Imaging — CT vs MRI vs CTA</a><a href="#note-imaging-what-when-and-why" class="toc">Imaging — what, when, and why</a><a href="#eeg-for-nonconvulsive-status-epilepticus" class="toc">EEG — for nonconvulsive status epilepticus</a><a href="#note-eeg-indications-duration-interpretation" class="toc">EEG — indications, duration, interpretation</a><a href="#lumbar-puncture" class="toc">Lumbar puncture</a><a href="#note-lp-indications-and-safety" class="toc">LP — indications and safety</a><a href="#laboratory-testing-tiered" class="toc">Laboratory testing — tiered</a><a href="#localization-the-p-e-m-b-exam" class="toc">Localization — the P-E-M-B exam</a><a href="#pupils" class="toc">Pupils</a><a href="#eye-movements" class="toc">Eye movements</a><a href="#motor-responses" class="toc">Motor responses</a><a href="#breathing-patterns" class="toc">Breathing patterns</a><a href="#herniation-rostral-to-caudal-progression" class="toc">Herniation — rostral-to-caudal progression</a><a href="#management" class="toc">Management</a><a href="#note-step-1-first-minutes-stabilize-and-reverse-every-patient-immediately" class="toc">Step 1 — First minutes: stabilize and reverse (every patient, immediately)</a><a href="#note-step-2-cause-directed-management-the-four-categories-in-parallel" class="toc">Step 2 — Cause-directed management (the four categories, in parallel)</a><a href="#note-step-3-escalate-icu-ceeg-mri-lp-and-prognostication" class="toc">Step 3 — Escalate: ICU, cEEG, MRI, LP, and prognostication</a><a href="#note-avoid" class="toc">Avoid</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

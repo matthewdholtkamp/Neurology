@@ -1,0 +1,180 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Focused neuro exam and localization · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/presentation/neuro-exam/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Focused neuro exam and localization</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      <a href="#main">Overview</a>
+      <a class="red" href="#note-move-before-you-finish-the-exam">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#the-bedside-pass">Do now</a>
+  
+    <a href="#note-examine-localize-repeat">Repeat exam</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-military-medicine" class="toc">Military medicine</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-move-before-you-finish-the-exam" class="toc">Move before you finish the exam</a><a href="#the-bedside-pass" class="toc">The bedside pass</a><a href="#note-examine-localize-repeat" class="toc">Examine, localize, repeat</a><a href="#where-is-the-lesion" class="toc">Where is the lesion?</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-examine-localize-repeat" class="toc">Examine, localize, repeat</a>
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="focused-neuro-exam-and-localization">Focused neuro exam and localization<a class="headerlink" href="#focused-neuro-exam-and-localization" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> Find the deficit that changes what you do next, then write it down so the next clinician can tell whether it changed.</p>
+<div class="admonition danger" id="note-move-before-you-finish-the-exam">
+<p aria-level="3" class="admonition-title" role="heading">Move before you finish the exam</p>
+<ul>
+<li>Sudden focal deficit, including new aphasia, visual field loss, or inability to walk: activate the <a href="../../stroke/">stroke pathway</a>. Establish last known well and check bedside glucose in parallel.</li>
+<li>Falling consciousness, new pupil asymmetry with deterioration, ongoing convulsions, or respiratory/bulbar weakness: get help and stabilize immediately. See <a href="../../neurocritical-care/coma-workup/">coma</a>, <a href="../../seizure/">status epilepticus</a>, and <a href="../acute-weakness/">acute weakness</a>.</li>
+<li>New bilateral limb deficits with a sensory level or bladder symptoms: pursue <a href="../../acute-myelopathy/">cord or cauda equina evaluation</a> urgently. Early cord injury can be flaccid.</li>
+</ul>
+</div>
+<h2 id="the-bedside-pass">The bedside pass<a class="headerlink" href="#the-bedside-pass" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-examine-localize-repeat">
+<p aria-level="3" class="admonition-title" role="heading">Examine, localize, repeat</p>
+<ol>
+<li><strong>Set the clock.</strong> Establish onset, last known normal, baseline deficits, and whether the change was abrupt, progressive, episodic, or fluctuating. Record sedatives, glucose, pain, and anything that limits the exam.</li>
+<li><strong>Attention and language.</strong> Check alertness, orientation, and attention, then ask the patient to name an object, repeat a phrase, and follow a command. Describe language separately from articulation. Account for language barriers and hearing loss.</li>
+<li><strong>Eyes and face.</strong> Compare pupils in light and dark, test fields in each eye, examine gaze and alignment, and check facial movement. Add acuity, color comparison and a swinging flashlight test when vision is the complaint. Assess speech, voice and secretion handling.</li>
+<li><strong>Motor and reflexes.</strong> Compare arm drift, finger taps, and strength at proximal and distal joints. Grade and name the muscles if weak. Compare tone, tendon reflexes and plantar responses as indicated.</li>
+<li><strong>Sensation and coordination.</strong> Compare sides for touch and pin, test vibration and joint position when needed, and look for a truncal level or extinction. Check finger–nose and heel–shin with weakness accounted for.</li>
+<li><strong>Stance and gait, when safe.</strong> Watch the patient stand, start, turn and walk. Use assistance and document when testing is unsafe. If gait is the symptom, a normal supine exam leaves the key question unanswered.</li>
+</ol>
+</div>
+<h2 id="where-is-the-lesion">Where is the lesion?<a class="headerlink" href="#where-is-the-lesion" title="Permanent link">¶</a></h2>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Pattern to look for</th>
+<th scope="col">Likely level or next question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Pattern to look for">Aphasia, neglect, gaze preference, field cut, or face/arm/leg weakness on one side</td>
+<td data-col="Likely level or next question">Hemisphere. Acute onset goes to the stroke pathway, even with few findings. A pure motor deficit can be subcortical or brainstem.</td>
+</tr>
+<tr>
+<td data-col="Pattern to look for">Diplopia or dysarthria with long-tract findings; cranial nerve signs on one side and body findings on the other</td>
+<td data-col="Likely level or next question">Brainstem. Look for dysphagia, nystagmus, ataxia and other subtle findings.</td>
+</tr>
+<tr>
+<td data-col="Pattern to look for">Dysmetria, truncal instability or lateral veering out of proportion to weakness or sensory loss</td>
+<td data-col="Likely level or next question">Cerebellar or vestibular pathways. Sudden severe imbalance can be a stroke. Compare with <a href="../dizziness/">acute dizziness</a>.</td>
+</tr>
+<tr>
+<td data-col="Pattern to look for">Bilateral limb findings below a level, back pain or new bladder dysfunction</td>
+<td data-col="Likely level or next question">Cord or cauda equina. Compare upper and lower limb findings, and check for sacral symptoms.</td>
+</tr>
+<tr>
+<td data-col="Pattern to look for">Myotomal weakness with reflex change, or weakness crossing roots within a single named nerve</td>
+<td data-col="Likely level or next question">Root versus peripheral nerve. Map weak <strong>and spared</strong> muscles. See <a href="../../radiculopathy-plexopathy/">radiculopathy</a> and <a href="../peripheral-neuropathy/">neuropathy</a>.</td>
+</tr>
+<tr>
+<td data-col="Pattern to look for">Fluctuating ocular or bulbar symptoms, or symmetric proximal weakness</td>
+<td data-col="Likely level or next question">Consider neuromuscular junction or muscle. Check sensation, reflexes, fatigability, respiratory function and time course.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Handoff example:</strong> “Last known well 01:10. Awake, follows two-step commands. New right lower facial weakness, right arm drift and word-finding difficulty. Baseline walks independently. Glucose checked. Stroke team activated.” Name the next exam time and callback trigger. Repeat the same exam before transfer and immediately for any change.</p>
+<h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
+<p>New or progressing focal deficits, declining alertness, unsafe swallowing or breathing, inability to walk safely, and suspected cord compression need emergency evaluation. For stable outpatient findings, document the working localization, the test or referral that would change it, and the escalation instructions.</p>
+<div class="admonition military" id="note-military-medicine">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine</p>
+<p>Record observable function such as gait, hand dexterity, visual fields and fatigability. Document onset and duty or injury context for <abbr title="Existed Prior To Service">EPTS</abbr>/<abbr title="Line of Duty">LOD</abbr>. Use the <a href="../../military/deployability/">profile, retention and <abbr title="Medical Evaluation Board">MEB</abbr>/<abbr title="Integrated Disability Evaluation System">IDES</abbr> guide</a> and <a href="../../military/deployment-medications/">deployment and medication screen</a> for the confirmed diagnosis, task limitations and applicable theater or special-duty standards.</p>
+</div>
+<h2 id="discover">Discover<a class="headerlink" href="#discover" title="Permanent link">¶</a></h2>
+<p>The AAN clinical neurology curriculum ties the exam to localization, time course and urgent management. This page adapts that framework for a short handoff. Expand the exam where the deficit points, and use the disease-specific pathway when a time-critical syndrome is suspected.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6453766/">AAN core curriculum for a required clinical neurology experience</a>.</li>
+<li><a href="https://doi.org/10.1161/STR.0000000000000513">AHA/ASA guideline for early management of acute ischemic stroke</a>.</li>
+</ul>
+<p><em>Evidence/policy audit: 22 November 2026. Exam structure and urgent routing checked against the linked curriculum and stroke guidance.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#the-bedside-pass">Do now</a>
+  
+    <a href="#note-examine-localize-repeat">Repeat exam</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-move-before-you-finish-the-exam" class="toc">Move before you finish the exam</a><a href="#the-bedside-pass" class="toc">The bedside pass</a><a href="#note-examine-localize-repeat" class="toc">Examine, localize, repeat</a><a href="#where-is-the-lesion" class="toc">Where is the lesion?</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine" class="toc">Military medicine</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

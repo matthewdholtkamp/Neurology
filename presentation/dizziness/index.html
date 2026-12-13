@@ -1,0 +1,153 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Acute dizziness and vertigo · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/presentation/dizziness/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Dizziness &amp; vertigo</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#the-bedside-flow">First steps</a>
+      
+      <a class="red" href="#note-think-posterior-circulation-early">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#the-bedside-flow">Do now</a>
+  
+    <a href="#note-step-2-choose-the-bedside-test-and-imaging">Reassess</a>
+  
+    <a href="#treatment-and-disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-military-medicine" class="toc">Military medicine</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-think-posterior-circulation-early" class="toc">Think posterior circulation early</a><a href="#the-bedside-flow" class="toc">The bedside flow</a><a href="#note-step-1-classify-the-syndrome" class="toc">Step 1 — Classify the syndrome</a><a href="#note-step-2-choose-the-bedside-test-and-imaging" class="toc">Step 2 — Choose the bedside test and imaging</a><a href="#treatment-and-disposition" class="toc">Treatment and disposition</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-step-1-classify-the-syndrome" class="toc">Step 1 — Classify the syndrome</a><a href="#note-step-2-choose-the-bedside-test-and-imaging" class="toc">Step 2 — Choose the bedside test and imaging</a>
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="acute-dizziness-and-vertigo">Acute dizziness and vertigo<a class="headerlink" href="#acute-dizziness-and-vertigo" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> Ask when it started, whether it stops, and what brings on a new episode. “Spinning” alone will send you down several corridors.</p>
+<div class="admonition danger" id="note-think-posterior-circulation-early">
+<p aria-level="3" class="admonition-title" role="heading">Think posterior circulation early</p>
+<p>New focal deficits, severe gait or truncal instability, sudden head/neck pain with neurologic symptoms, or new unilateral hearing loss with continuous acute vertigo warrant urgent assessment for a central cause. Activate the <a href="../../stroke/">stroke pathway</a> when indicated. A negative head CT cannot clear a suspected posterior circulation infarct.</p>
+</div>
+<p>If walking is the main problem, see <a href="../gait-ataxia/">adult gait, ataxia and falls</a>.</p>
+<h2 id="the-bedside-flow">The bedside flow<a class="headerlink" href="#the-bedside-flow" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-classify-the-syndrome">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — Classify the syndrome</p>
+<ol>
+<li>Document last known well, episode duration, symptoms at rest, and whether turning the head <strong>starts</strong> a discrete attack or merely worsens ongoing dizziness. Check vitals, ocular movements, hearing, coordination and safe gait.</li>
+<li><strong>Continuous, still symptomatic</strong> with nausea or gait instability: acute vestibular syndrome. Assess for stroke versus a peripheral vestibulopathy.</li>
+<li><strong>Brief episodes triggered by position</strong> with relative baseline between them: test for <abbr title="Benign Paroxysmal Positional Vertigo">BPPV</abbr>. If standing is the trigger and the patient feels faint, assess orthostasis and use the <a href="../spells/">blackout pathway</a> as appropriate.</li>
+<li><strong>Spontaneous episodes</strong>: use the history and focal exam to assess <abbr title="Transient Ischemic Attack">TIA</abbr>, vestibular migraine, Ménière disease or a nonvestibular cause. Examine between attacks, but remember a resolved episode can leave a normal exam.</li>
+</ol>
+</div>
+<div class="admonition orderset" id="note-step-2-choose-the-bedside-test-and-imaging">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — Choose the bedside test and imaging</p>
+<p><strong>Document</strong> syndrome, spontaneous nystagmus, <abbr title="Head-Impulse, Nystagmus, Test-of-Skew">HINTS</abbr> eligibility, examiner training and observed gait if safe. Stroke concern → <a href="../../stroke/">activate stroke care</a>.</p>
+<ul>
+<li><strong>Continuous syndrome with spontaneous nystagmus:</strong> <abbr title="Head-Impulse, Nystagmus, Test-of-Skew">HINTS</abbr> is for trained clinicians in this setting. A normal head impulse, direction-changing gaze-evoked nystagmus, or skew is concerning for a central cause. Check for new unilateral hearing loss as well.</li>
+<li><strong>No spontaneous nystagmus:</strong> do not use <abbr title="Head-Impulse, Nystagmus, Test-of-Skew">HINTS</abbr> to clear stroke. Assess gait and truncal stability, and use the focal exam and clinical risk to guide the stroke workup.</li>
+<li><strong>Central or equivocal <abbr title="Head-Impulse, Nystagmus, Test-of-Skew">HINTS</abbr>, or stroke concern without a trained examiner:</strong> involve the stroke team and pursue appropriate imaging. GRACE-3 recommends MRI/MRA for central or equivocal <abbr title="Head-Impulse, Nystagmus, Test-of-Skew">HINTS</abbr>. In a stroke activation, follow the local acute imaging pathway without waiting for elective MRI. With persistent concern after early negative MRI, reassess with neurology.</li>
+<li><strong>Triggered positional spells:</strong> use Dix–Hallpike for suspected posterior canal <abbr title="Benign Paroxysmal Positional Vertigo">BPPV</abbr>. Brief, characteristic upbeat-torsional nystagmus supports that diagnosis. If compatible, use the Epley maneuver on the affected side, adapting or deferring positional maneuvers when neck mobility or injury makes them unsafe. With a compatible history and horizontal or absent positional nystagmus on Dix–Hallpike, use the supine roll test or refer for lateral canal assessment.</li>
+<li><strong>Spontaneous episodic symptoms with <abbr title="Transient Ischemic Attack">TIA</abbr> concern:</strong> use the <a href="../../stroke/tia/"><abbr title="Transient Ischemic Attack">TIA</abbr> pathway</a> and discuss <abbr title="CT Angiography">CTA</abbr> or MRA for large-vessel pathology. The scan should answer the vascular question.</li>
+</ul>
+</div>
+<h2 id="treatment-and-disposition">Treatment and disposition<a class="headerlink" href="#treatment-and-disposition" title="Permanent link">¶</a></h2>
+<p>Use repositioning for typical posterior canal <abbr title="Benign Paroxysmal Positional Vertigo">BPPV</abbr> and review fall precautions. Routine imaging and vestibular suppressants are unnecessary in a characteristic, confirmed case. Arrange reassessment within one month, sooner for ongoing disability or atypical findings. For probable vestibular neuritis after a central cause has been addressed, review hydration, symptom support and vestibular rehabilitation. GRACE-3 treats corticosteroids in the first three days as a shared decision with very low certainty of benefit. Use local prescribing guidance if considering them.</p>
+<p>Observe, admit, or transfer when stroke remains plausible, walking is unsafe, oral intake is inadequate, or timely evaluation cannot be completed locally. For a secure peripheral diagnosis, document gait and reassessment, arrange follow-up, and give return instructions for new neurologic symptoms or worsening imbalance. For symptoms after head injury, use <a href="../../tbi/vestibular/">post-<abbr title="Traumatic Brain Injury">TBI</abbr> vestibular care</a>.</p>
+<div class="admonition military" id="note-military-medicine">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine</p>
+<p>Document whether symptoms impair safe driving, climbing, weapons handling, or flight duties. Record onset and exposure or injury history for <abbr title="Existed Prior To Service">EPTS</abbr>/<abbr title="Line of Duty">LOD</abbr>. Use <a href="../../military/deployability/">profile, retention and <abbr title="Medical Evaluation Board">MEB</abbr>/<abbr title="Integrated Disability Evaluation System">IDES</abbr> guidance</a> and the <a href="../../military/deployment-medications/">deployment medication screen</a>. Review sedating medications and involve flight medicine for covered duties.</p>
+</div>
+<h2 id="discover">Discover<a class="headerlink" href="#discover" title="Permanent link">¶</a></h2>
+<p>GRACE-3 organizes adult ED dizziness by timing and triggers. Its bedside eye-movement recommendations depend on examiner training and syndrome selection. The positional <abbr title="Benign Paroxysmal Positional Vertigo">BPPV</abbr> recommendations support a maneuver-first workflow for the characteristic presentation.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://www.saem.org/publications/grace/grace-3">SAEM GRACE-3 adult ED dizziness guideline</a>.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/28248609/">AAO-HNS <abbr title="Benign Paroxysmal Positional Vertigo">BPPV</abbr> clinical practice guideline update</a>.</li>
+</ul>
+<p><em>Evidence/policy audit: 22 November 2026. Syndrome selection, imaging and bedside maneuvers checked against GRACE-3 and the <abbr title="Benign Paroxysmal Positional Vertigo">BPPV</abbr> guideline.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#the-bedside-flow">Do now</a>
+  
+    <a href="#note-step-2-choose-the-bedside-test-and-imaging">Reassess</a>
+  
+    <a href="#treatment-and-disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-think-posterior-circulation-early" class="toc">Think posterior circulation early</a><a href="#the-bedside-flow" class="toc">The bedside flow</a><a href="#note-step-1-classify-the-syndrome" class="toc">Step 1 — Classify the syndrome</a><a href="#note-step-2-choose-the-bedside-test-and-imaging" class="toc">Step 2 — Choose the bedside test and imaging</a><a href="#treatment-and-disposition" class="toc">Treatment and disposition</a><a href="#note-military-medicine" class="toc">Military medicine</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

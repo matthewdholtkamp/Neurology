@@ -1,0 +1,547 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Antiseizure medications · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/seizure/asm/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Antiseizure medications (ASMs)</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#the-working-formulary">Formulary</a>
+      
+      <a class="red" href="#note-three-prescribing-traps">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#the-working-formulary">Doses</a>
+  
+    <a href="#note-practical-npo-rules">NPO plan</a>
+  
+    <a href="#note-start-monitor-switch-stop">Follow-up</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-three-prescribing-traps" class="toc">Three prescribing traps</a><a href="#broad-vs-narrow-spectrum-the-first-fork" class="toc">Broad vs narrow spectrum (the first fork)</a><a href="#the-working-formulary" class="toc">The working formulary</a><a href="#routes-of-administration-po-iv-conversion" class="toc">Routes of administration &amp; PO ↔ IV conversion</a><a href="#practical-prescribing" class="toc">Practical prescribing</a><a href="#note-start-monitor-switch-stop" class="toc">Start · monitor · switch · stop</a><a href="#note-idiosyncratic-reactions-to-know-on-sight" class="toc">Idiosyncratic reactions to know on sight</a><a href="#emergency-iv-loading" class="toc">Emergency IV loading</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  <a class="row" href="../#status-second-line">
+  
+  <span>Levetiracetam · status<small>Status epilepticus · step 2</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="#the-working-formulary">
+  
+  <span>Levetiracetam · maintenance<small>Antiseizure medication table</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+  <a href="#the-working-formulary" class="toc">The working formulary</a><a href="#note-start-monitor-switch-stop" class="toc">Start · monitor · switch · stop</a>
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="antiseizure-medications-asms">Antiseizure medications (ASMs)<a class="headerlink" href="#antiseizure-medications-asms" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> a bedside formulary and prescribing guide. Two questions decide almost everything:
+<strong>broad- or narrow-spectrum</strong> (match the <a href="../epilepsy-syndromes/">syndrome</a>), and <strong>does the patient
+have interaction/comorbidity/pregnancy constraints</strong> that pick the agent for you. Start low, go slow,
+monotherapy first.</p>
+<div class="admonition danger" id="note-three-prescribing-traps">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Three prescribing traps</p>
+<ul>
+<li><strong>These aggravate generalized/absence/myoclonic seizures — use broad-spectrum if the type is
+  generalized or unknown:</strong> <strong>carbamazepine, oxcarbazepine, eslicarbazepine, phenytoin,
+  gabapentin, and pregabalin</strong> (and <strong>tiagabine/vigabatrin</strong> can worsen myoclonus).</li>
+<li><strong>Enzyme <em>inducers</em> (carbamazepine, phenytoin, phenobarbital, primidone) fail oral
+  contraceptives</strong> and lower warfarin/DOAC/many drug levels; <strong>valproate inhibits lamotrigine clearance</strong>. Use the <strong>specific lamotrigine-with-valproate
+  titration schedule</strong>; a blanket “halve it” rule is inadequate, particularly during initiation.</li>
+<li><strong>Pregnancy potential</strong> — avoid valproate when clinically feasible. Consider lamotrigine, levetiracetam or oxcarbazepine when appropriate for the syndrome and comorbidities. In pregnancy, contact the epilepsy team before changing an effective regimen. Abrupt withdrawal risks seizures. <a href="https://pubmed.ncbi.nlm.nih.gov/40083742/">AAN/AES/SMFM guideline</a></li>
+</ul>
+</div>
+<h2 id="broad-vs-narrow-spectrum-the-first-fork">Broad vs narrow spectrum (the first fork)<a class="headerlink" href="#broad-vs-narrow-spectrum-the-first-fork" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Broad-spectrum (focal <em>and</em> generalized):</strong> <strong>levetiracetam, lamotrigine, valproate</strong>, topiramate,
+  zonisamide, perampanel, clobazam, cannabidiol, brivaracetam, rufinamide, phenobarbital.</li>
+<li><strong>Focal-predominant drugs (not interchangeable across generalized syndromes):</strong> <strong>carbamazepine, oxcarbazepine,
+  eslicarbazepine, phenytoin, lacosamide, gabapentin, pregabalin</strong>, tiagabine, vigabatrin.</li>
+<li><strong>Absence-specific:</strong> <strong>ethosuximide.</strong></li>
+</ul>
+<div class="admonition tip" id="note-first-line-defaults-sanad-ii">
+<p aria-level="3" class="admonition-title" role="heading">First-line defaults (SANAD II)</p>
+<ul>
+<li><strong>Focal epilepsy → lamotrigine</strong> (beat levetiracetam on time-to-remission, tolerability, and
+  cost; per-protocol superior to levetiracetam <em>and</em> zonisamide). <strong>Levetiracetam is the alternative
+  when you need rapid titration</strong> (ED, unknown type) or lamotrigine is contraindicated; lacosamide
+  is another option.</li>
+<li><strong>Generalized epilepsy → valproate</strong> (most effective) — but <strong>not</strong> in anyone who could become
+  pregnant → <strong>lamotrigine or levetiracetam</strong> (levetiracetam preferred over lamotrigine in <strong>JME</strong>).</li>
+</ul>
+</div>
+<h2 id="the-working-formulary">The working formulary<a class="headerlink" href="#the-working-formulary" title="Permanent link">¶</a></h2>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col"><abbr title="Anti-Seizure Medication">ASM</abbr></th>
+<th scope="col">Spectrum</th>
+<th scope="col">Mechanism</th>
+<th scope="col">Typical adult maintenance</th>
+<th scope="col">Watch for / monitoring</th>
+<th scope="col">Enzyme effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="ASM"><strong>Levetiracetam</strong></td>
+<td data-col="Spectrum">Broad</td>
+<td data-col="Mechanism">SV2A</td>
+<td data-col="Typical adult maintenance">500–1500 mg BID</td>
+<td data-col="Watch for / monitoring"><strong>Irritability/mood/psychosis</strong>; renal dose</td>
+<td data-col="Enzyme effect">None (clean)</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Brivaracetam</strong></td>
+<td data-col="Spectrum">Labeled for focal seizures; generalized use off-label</td>
+<td data-col="Mechanism">SV2A (higher affinity)</td>
+<td data-col="Typical adult maintenance">25–100 mg BID</td>
+<td data-col="Watch for / monitoring">Fewer behavioral AEs than LEV; <strong>don't co-prescribe with LEV</strong> (shared target); useful <strong>switch from LEV ~10:1–15:1, no titration</strong></td>
+<td data-col="Enzyme effect">Minimal</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Lamotrigine</strong></td>
+<td data-col="Spectrum">Broad</td>
+<td data-col="Mechanism">Na-channel + others</td>
+<td data-col="Typical adult maintenance">100–200 mg BID (titrate <strong>slowly</strong>)</td>
+<td data-col="Watch for / monitoring"><strong>Rash/SJS</strong> (fast titration/valproate); <strong>cardiac-conduction/arrhythmia warning in relevant heart disease</strong>; <strong>may worsen myoclonus in JME (~4–8%)</strong>; low-risk in pregnancy</td>
+<td data-col="Enzyme effect">None (UGT; valproate ↑ it, inducers ↓ it)</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Valproate</strong></td>
+<td data-col="Spectrum">Broad</td>
+<td data-col="Mechanism">Multiple (GABA, etc.)</td>
+<td data-col="Typical adult maintenance">500–1500 mg/day (÷)</td>
+<td data-col="Watch for / monitoring"><strong>Teratogen</strong>, hepatotoxicity, <strong>hyperammonemia</strong>, pancreatitis, tremor, weight, thrombocytopenia</td>
+<td data-col="Enzyme effect"><strong>Inhibitor</strong> (↑ lamotrigine)</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Topiramate</strong></td>
+<td data-col="Spectrum">Broad</td>
+<td data-col="Mechanism">Multiple</td>
+<td data-col="Typical adult maintenance">50–200 mg BID</td>
+<td data-col="Watch for / monitoring"><strong>Word-finding/cognition</strong>, paresthesias, <strong>kidney stones, glaucoma</strong>, weight loss, teratogen (cleft)</td>
+<td data-col="Enzyme effect">Weak inducer (high dose)</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Zonisamide</strong></td>
+<td data-col="Spectrum">Broad</td>
+<td data-col="Mechanism">Na/Ca</td>
+<td data-col="Typical adult maintenance">100–400 mg/day</td>
+<td data-col="Watch for / monitoring">Stones, oligohidrosis, cognition, weight loss; <strong>sulfa</strong></td>
+<td data-col="Enzyme effect">Minimal</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Perampanel</strong></td>
+<td data-col="Spectrum">Broad</td>
+<td data-col="Mechanism">AMPA antagonist</td>
+<td data-col="Typical adult maintenance">4–12 mg <strong>qHS</strong></td>
+<td data-col="Watch for / monitoring"><strong>Black-box: behavioral/psychiatric</strong>; dizziness</td>
+<td data-col="Enzyme effect">Minor</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Carbamazepine</strong></td>
+<td data-col="Spectrum">Narrow</td>
+<td data-col="Mechanism">Na-channel</td>
+<td data-col="Typical adult maintenance">600–1200 mg/day (÷)</td>
+<td data-col="Watch for / monitoring"><strong>HLA-B*15:02 (SJS)</strong>, hyponatremia, leukopenia, <strong>aplastic anemia</strong>, diplopia; auto-induction</td>
+<td data-col="Enzyme effect"><strong>Strong inducer</strong></td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Oxcarbazepine</strong></td>
+<td data-col="Spectrum">Narrow</td>
+<td data-col="Mechanism">Na-channel</td>
+<td data-col="Typical adult maintenance">900–2400 mg/day (÷)</td>
+<td data-col="Watch for / monitoring"><strong>Hyponatremia</strong>, rash (HLA-B*15:02), diplopia</td>
+<td data-col="Enzyme effect">Moderate inducer</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Eslicarbazepine</strong></td>
+<td data-col="Spectrum">Narrow</td>
+<td data-col="Mechanism">Na-channel</td>
+<td data-col="Typical adult maintenance">800–1600 mg <strong>daily</strong></td>
+<td data-col="Watch for / monitoring">Hyponatremia; once-daily, fewer interactions</td>
+<td data-col="Enzyme effect">Mild inducer</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Phenytoin</strong></td>
+<td data-col="Spectrum">Narrow*</td>
+<td data-col="Mechanism">Na-channel</td>
+<td data-col="Typical adult maintenance">300–400 mg/day (<strong>level 10–20</strong>)</td>
+<td data-col="Watch for / monitoring"><strong>Zero-order kinetics</strong>, gingival hyperplasia, ataxia/nystagmus, hirsutism, SJS, cerebellar atrophy</td>
+<td data-col="Enzyme effect"><strong>Strong inducer</strong></td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Lacosamide</strong></td>
+<td data-col="Spectrum">Focal; also adjunctive primary generalized tonic-clonic</td>
+<td data-col="Mechanism">Na-channel (slow)</td>
+<td data-col="Typical adult maintenance">100–200 mg BID</td>
+<td data-col="Watch for / monitoring"><strong>PR prolongation</strong> (ECG); well tolerated</td>
+<td data-col="Enzyme effect">Minimal</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Gabapentin</strong></td>
+<td data-col="Spectrum">Narrow</td>
+<td data-col="Mechanism">α2δ Ca-channel</td>
+<td data-col="Typical adult maintenance">300–1200 mg TID</td>
+<td data-col="Watch for / monitoring">Sedation, weight, edema; renal dose</td>
+<td data-col="Enzyme effect">None</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Pregabalin</strong></td>
+<td data-col="Spectrum">Narrow</td>
+<td data-col="Mechanism">α2δ Ca-channel</td>
+<td data-col="Typical adult maintenance">75–300 mg BID</td>
+<td data-col="Watch for / monitoring">Sedation, weight, edema; <strong>misuse potential (Schedule V)</strong>; renal dose</td>
+<td data-col="Enzyme effect">None</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Ethosuximide</strong></td>
+<td data-col="Spectrum">Absence only</td>
+<td data-col="Mechanism">T-type Ca</td>
+<td data-col="Typical adult maintenance">500–1500 mg/day</td>
+<td data-col="Watch for / monitoring">GI upset, idiosyncratic; <strong>absence only</strong></td>
+<td data-col="Enzyme effect">Minimal</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Phenobarbital / primidone</strong></td>
+<td data-col="Spectrum">Broad</td>
+<td data-col="Mechanism">GABA-A</td>
+<td data-col="Typical adult maintenance">PB 60–180 mg/day (<strong>level 20–40</strong>)</td>
+<td data-col="Watch for / monitoring">Sedation, dependence, cognition</td>
+<td data-col="Enzyme effect"><strong>Strong inducer</strong></td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Cenobamate</strong></td>
+<td data-col="Spectrum">Narrow (focal; generalized trials ongoing)</td>
+<td data-col="Mechanism">Na + GABA-A</td>
+<td data-col="Typical adult maintenance">Titrate to 200 (–400) mg <strong>daily</strong></td>
+<td data-col="Watch for / monitoring"><strong>DRESS: 12.5 mg/day for 2 weeks, then label titration every 2 weeks</strong>; <strong>contraindicated familial short-QT syndrome</strong>; baseline LFTs; strong observational focal effectiveness</td>
+<td data-col="Enzyme effect">Inhibits/induces (adjust others)</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Fenfluramine</strong></td>
+<td data-col="Spectrum">(syndrome-specific)</td>
+<td data-col="Mechanism">5-HT / sigma-1</td>
+<td data-col="Typical adult maintenance">per weight</td>
+<td data-col="Watch for / monitoring">FDA-approved <strong>Dravet + Lennox-Gastaut</strong>; <strong>requires echocardiography</strong> (valvulopathy/pulmonary-HTN monitoring)</td>
+<td data-col="Enzyme effect">Minimal</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Ganaxolone</strong></td>
+<td data-col="Spectrum">(syndrome-specific)</td>
+<td data-col="Mechanism">Neurosteroid GABA-A</td>
+<td data-col="Typical adult maintenance">per weight</td>
+<td data-col="Watch for / monitoring">FDA-approved for <strong>CDKL5 deficiency disorder</strong>; somnolence</td>
+<td data-col="Enzyme effect">Minimal</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Phenytoin is sometimes used for generalized convulsive seizures acutely, but is not broad-spectrum
+for absence/myoclonic.</em></p>
+<h2 id="routes-of-administration-po-iv-conversion">Routes of administration &amp; PO ↔ IV conversion<a class="headerlink" href="#routes-of-administration-po-iv-conversion" title="Permanent link">¶</a></h2>
+<p>The bedside question is usually: <strong>"my patient just went NPO / is being transferred — can I keep the
+same drug IV?"</strong> Several ASMs have an IV form. <strong>Have pharmacy verify formulation, frequency, infusion rate,
+and monitoring</strong>: equal total milligrams is useful for some conversions, not a universal substitution rule.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col"><abbr title="Anti-Seizure Medication">ASM</abbr></th>
+<th scope="col">Routes available</th>
+<th scope="col">PO ↔ IV conversion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="ASM"><strong>Levetiracetam</strong></td>
+<td data-col="Routes available">PO (tab/soln/XR), <strong>IV</strong></td>
+<td data-col="PO ↔ IV conversion"><strong>1:1</strong> (same total daily dose), infuse over 15 min</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Brivaracetam</strong></td>
+<td data-col="Routes available">PO, <strong>IV</strong></td>
+<td data-col="PO ↔ IV conversion"><strong>1:1</strong>; IV push or short infusion</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Valproate / divalproex</strong></td>
+<td data-col="Routes available">PO (tab/XR/soln), <strong>IV</strong></td>
+<td data-col="PO ↔ IV conversion">Usually equivalent total daily dose; <strong>verify formulation conversion, divided-dose frequency and trough levels</strong>. IV equivalence studied with q6h dosing; longer intervals may lower troughs</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Phenytoin</strong></td>
+<td data-col="Routes available">PO (cap/susp), <strong>IV</strong></td>
+<td data-col="PO ↔ IV conversion"><strong>1:1</strong>; <strong>use <em>fosphenytoin</em> IV</strong> (dosed in <strong>mg PE</strong> = phenytoin-equivalents; safer than IV phenytoin)</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Lacosamide</strong></td>
+<td data-col="Routes available">PO, <strong>IV</strong></td>
+<td data-col="PO ↔ IV conversion"><strong>1:1</strong>; infuse ~15–30 min (watch PR interval)</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Phenobarbital</strong></td>
+<td data-col="Routes available">PO, <strong>IV</strong> (also IM)</td>
+<td data-col="PO ↔ IV conversion"><strong>1:1</strong></td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Lamotrigine</strong></td>
+<td data-col="Routes available"><strong>PO only</strong></td>
+<td data-col="PO ↔ IV conversion">Plan a bridge if NPO. <a href="#lamotrigine-restart">Check before restarting</a>.</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Carbamazepine / oxcarbazepine / eslicarbazepine</strong></td>
+<td data-col="Routes available"><strong>PO only</strong> (susp available for CBZ/OXC)</td>
+<td data-col="PO ↔ IV conversion"><em>(no IV)</em></td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Topiramate / zonisamide / perampanel</strong></td>
+<td data-col="Routes available"><strong>PO only</strong></td>
+<td data-col="PO ↔ IV conversion"><em>(no IV)</em> — perampanel/zonisamide once-daily helps</td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Gabapentin / pregabalin</strong></td>
+<td data-col="Routes available"><strong>PO only</strong></td>
+<td data-col="PO ↔ IV conversion"><em>(no IV)</em></td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Ethosuximide</strong></td>
+<td data-col="Routes available"><strong>PO only</strong></td>
+<td data-col="PO ↔ IV conversion"><em>(no IV)</em></td>
+</tr>
+<tr>
+<td data-col="ASM"><strong>Cenobamate / primidone</strong></td>
+<td data-col="Routes available"><strong>PO only</strong></td>
+<td data-col="PO ↔ IV conversion"><em>(no IV)</em></td>
+</tr>
+</tbody>
+</table></div>
+<p><span id="lamotrigine-restart"></span>
+<strong>Restarting lamotrigine?</strong> Check last dose, why it stopped and interacting drugs. After <strong>more than 5 half-lives</strong>, follow the <a href="https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4&amp;type=display">initial titration schedule</a>. The number of days varies with other drugs. After a rash, avoid restarting unless specialist review finds benefits clearly outweigh risks.</p>
+<div class="admonition tip" id="note-practical-npo-rules">
+<p aria-level="3" class="admonition-title" role="heading">Practical NPO rules</p>
+<ul>
+<li><strong>Common IV substitutions (pharmacy review required):</strong> <strong>levetiracetam, valproate, lacosamide, brivaracetam, phenobarbital,
+  and phenytoin (as fosphenytoin).</strong> Keep the same total daily dose.</li>
+<li><strong>No IV option:</strong> <strong>lamotrigine, carbamazepine, oxcarbazepine, eslicarbazepine, topiramate,
+  zonisamide, gabapentin/pregabalin, ethosuximide, perampanel, cenobamate, primidone</strong> — for a
+  truly NPO patient, use the <strong>suspension via NG/OG tube</strong> where one exists, or <strong>temporarily bridge
+  with an IV-available broad-spectrum agent</strong> (usually levetiracetam or valproate) until the home
+  drug can be resumed. <strong>Never just skip doses</strong> of a chronic <abbr title="Anti-Seizure Medication">ASM</abbr> — withdrawal seizures/status.</li>
+<li><strong>Enteral tube:</strong> most tablets/capsules can't be crushed if XR — switch to <strong>immediate-release
+  or a suspension</strong>; separate <strong>phenytoin suspension from tube feeds</strong> (binding lowers absorption).</li>
+</ul>
+</div>
+<h2 id="practical-prescribing">Practical prescribing<a class="headerlink" href="#practical-prescribing" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-start-monitor-switch-stop">
+<p aria-level="3" class="admonition-title" role="heading">Start · monitor · switch · stop</p>
+<ul>
+<li><strong>Start:</strong> <strong>monotherapy</strong>, lowest effective dose, titrate to seizure control or side effects
+  before adding a second agent.</li>
+<li><strong>Drug-resistant epilepsy = failure of 2 tolerated, appropriately-chosen, adequately-dosed ASMs</strong>
+  (mono- or combination; <strong>ILAE/Kwan 2010</strong>) → <strong>refer to an epilepsy center — early.</strong> Median time
+  to surgery is still ~20 years despite better outcomes with earlier referral; don't sit on it (see
+  the <a href="../">seizure page</a>).</li>
+<li><strong>Check levels only when useful</strong> — <strong>narrow-therapeutic agents (phenytoin, carbamazepine,
+  valproate, phenobarbital)</strong>, suspected toxicity/non-adherence, pregnancy, or renal/hepatic
+  change. <strong>Levetiracetam/lacosamide/lamotrigine don't need routine levels.</strong></li>
+<li><strong>Switch by cross-taper</strong> — titrate the new drug up to an effective dose <em>before</em> tapering the
+  old one off; never stop abruptly (withdrawal seizures/status).</li>
+<li><strong>Stop/withdraw</strong> only after a <strong>sustained seizure-free period (commonly ~2–4 years)</strong> with a
+  shared decision — taper slowly, and counsel on driving/recurrence.</li>
+</ul>
+</div>
+<div class="admonition warning" id="note-idiosyncratic-reactions-to-know-on-sight">
+<p aria-level="3" class="admonition-title" role="heading">Idiosyncratic reactions to know on sight</p>
+<ul>
+<li><strong>SJS/TEN/DRESS:</strong> lamotrigine (rapid titration), phenytoin, cenobamate (fast titration), and the
+  <strong>carbamazepine/oxcarbazepine/eslicarbazepine</strong> class → <strong>stop the drug, don't rechallenge.</strong><ul>
+<li><strong>HLA screening (check the applicable guideline):</strong> classically <strong>HLA-B*15:02</strong> in Southeast/East Asian ancestry
+  before carbamazepine/oxcarbazepine; newer guidance (2026 UK CERSI-PGx) recommends testing
+  <strong>HLA-B*15:02, HLA-B*15:11, <em>and</em> HLA-A*31:01 in <em>all</em> treatment-naïve patients</strong> before
+  carbamazepine/oxcarbazepine/eslicarbazepine — this is <strong>UK guidance, not a uniform US FDA testing requirement</strong>. Follow US labeling, ancestry,
+  local policy, and pharmacogenetics advice. <strong>HLA-A*31:01</strong> covers the <em>full</em> spectrum
+  (SJS/TEN, DRESS, maculopapular) and is common across ethnicities (~5–9% Japanese, ~2–3%
+  European).</li>
+</ul>
+</li>
+<li><strong>Hepatotoxicity / hyperammonemic encephalopathy / pancreatitis:</strong> valproate.
+  <strong>Contraindicated with POLG-related mitochondrial disease, urea-cycle disorders, and significant
+  hepatic disease.</strong> New confusion on valproate → consider ammonia even with normal LFTs.</li>
+<li><strong>Aplastic anemia / agranulocytosis:</strong> carbamazepine (and felbamate).</li>
+<li><strong>Hyponatremia:</strong> carbamazepine, oxcarbazepine, eslicarbazepine.</li>
+<li><strong>Irreversible visual-field loss:</strong> vigabatrin (mandatory eye monitoring).</li>
+<li><strong>Behavioral/psychiatric:</strong> levetiracetam (irritability), perampanel (black box).</li>
+</ul>
+</div>
+<div class="admonition tip" id="note-pregnancy-people-who-can-become-pregnant-2024-aanaessmfm-guideline">
+<p aria-level="3" class="admonition-title" role="heading">Pregnancy &amp; people who can become pregnant (2024 AAN/AES/SMFM guideline)</p>
+<ul>
+<li><strong>Level A — avoid valproate</strong> (major congenital malformations, autism, lower IQ) where clinically
+  feasible; <strong>consider lamotrigine, levetiracetam or oxcarbazepine</strong> as lower-risk options when clinically appropriate
+  (oxcarbazepine is now explicitly included). <strong>Level B — avoid topiramate</strong> (cleft, small-for-
+  gestational-age) and valproate (SGA).</li>
+<li><strong>Don't destabilize a controlled pregnancy</strong> — <strong>Level B: once pregnant, be cautious about
+  removing/replacing an effective <abbr title="Anti-Seizure Medication">ASM</abbr> (even valproate)</strong> if it's controlling GTC seizures; a
+  convulsive seizure can be worse than the drug. Optimize <em>before</em> pregnancy.</li>
+<li><strong>Many newer ASMs (lacosamide, eslicarbazepine, perampanel, cenobamate) have limited pregnancy
+  data</strong> — counsel accordingly.</li>
+<li><strong>Folic acid ≥0.4 mg/day</strong> for anyone of childbearing potential on an <abbr title="Anti-Seizure Medication">ASM</abbr>.</li>
+<li><strong>Lamotrigine clearance rises up to ~2–2.7× by the third trimester</strong> — increase the dose with
+  levels, then <strong>taper back within ~2–3 weeks postpartum</strong> to avoid toxicity. (Levetiracetam and
+  oxcarbazepine also fall in pregnancy.)</li>
+<li><strong>Enzyme-inducers reduce contraceptive efficacy</strong> — counsel on reliable contraception.</li>
+<li><strong>Valproate safeguards depend on jurisdiction.</strong> In the US, review the <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=db53c5aa-d7a5-49ba-8227-c2d67ced23e2">indication-specific warnings and contraindications</a>, document counseling and address effective contraception. In the EU, follow the <a href="https://www.ema.europa.eu/en/news/new-measures-avoid-valproate-exposure-pregnancy-endorsed">pregnancy prevention programme</a>.</li>
+</ul>
+</div>
+<div class="admonition note" id="note-on-the-horizon">
+<p aria-level="3" class="admonition-title" role="heading">On the horizon</p>
+<p><strong>Azetukalner (XEN1101)</strong> — a <strong>Kv7.2/7.3 potassium-channel opener</strong> (novel mechanism) — cut focal
+seizures dose-dependently in a phase-2b RCT (~53% vs ~18% placebo) with <strong>no titration needed</strong>
+(~10-day half-life); <strong>X-TOLE2 phase 3 reported positive topline results in March 2026</strong>, and an <strong>NDA for focal
+seizures was submitted September 17, 2026</strong>. It remains <strong>investigational as of this review</strong>;
+submission is not approval, and topline sponsor data need full peer-reviewed appraisal.</p>
+</div>
+<h2 id="emergency-iv-loading">Emergency IV loading<a class="headerlink" href="#emergency-iv-loading" title="Permanent link">¶</a></h2>
+<p>For <strong>status epilepticus</strong> loading doses (levetiracetam 60 mg/kg, fosphenytoin 20 mg PE/kg, valproate
+40 mg/kg, etc.) and the timed escalation, see the <strong><a href="../">seizure &amp; status epilepticus page</a>.</strong></p>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p>Use the exact <abbr title="Anti-Seizure Medication">ASM</abbr>, strength and formulation in the live formulary. This review did not establish a blanket <abbr title="Prior Authorization">PA</abbr> requirement for newer ASMs or unrestricted coverage for every generic. Document seizure type, previous trials and the rescue plan for any requested exception. Do not delay status treatment for outpatient <abbr title="Prior Authorization">PA</abbr>.</p>
+<p><a href="../../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Restrict driving and duties involving weapons, heights, water, flight or isolated operations after a seizure until the appropriate clinician/authority clears them. Record state-specific driving advice separately.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> Diagnosed epilepsy: <abbr title="Department of Defense Instruction">DoDI</abbr> V2 <strong>5.26.k</strong>, action on diagnosis; provoked seizures: <strong>5.26.j</strong>. Army <strong>3-31i</strong> applies. Distinguish acute symptomatic events, epilepsy and nonepileptic attacks. Use the <a href="../../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> CENTCOM seizure activity in the preceding year is not waiverable; stable treatment with a year seizure-free may be considered. <abbr title="Anti-Seizure Medication">ASM</abbr> indication and controlled-substance status matter separately. See <a href="../../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Match the drug to the seizure type.</strong> A broad spectrum still has limits. <a href="https://www.nice.org.uk/guidance/ng217/chapter/5-Treating-epileptic-seizures-in-children-young-people-and-adults">Lamotrigine can occasionally worsen myoclonus</a>. Carbamazepine and oxcarbazepine can aggravate absence and myoclonic seizures.</li>
+<li><strong>Interactions are the hidden hazard:</strong> <strong>inducers</strong> (carbamazepine/phenytoin/phenobarbital) fail
+  contraceptives and lower warfarin/DOAC/drug levels; <strong>valproate inhibits</strong> (doubles lamotrigine).
+  <strong>Levetiracetam, lacosamide, gabapentin, pregabalin, brivaracetam</strong> are interaction-light.</li>
+<li><strong>Monotherapy, lowest effective dose, cross-taper to switch, don't stop abruptly.</strong> Check levels
+  only for narrow-therapeutic drugs or a clinical question.</li>
+<li><strong>Pregnancy (2024 AAN/AES/SMFM):</strong> <strong>lamotrigine, levetiracetam, or oxcarbazepine</strong> preferred; <strong>avoid
+  valproate and topiramate</strong>; folic acid ≥0.4 mg; lamotrigine clearance rises up to ~2.7× and must be
+  tapered back postpartum; <strong>don't destabilize a controlled pregnancy</strong> to switch off valproate.</li>
+<li><strong>Refractory focal epilepsy:</strong> <strong>cenobamate</strong> gives the <strong>best seizure-freedom among newer adjuncts</strong>
+  (~32% at 12 mo vs 11–17% for brivaracetam/lacosamide/perampanel; slow titration for DRESS).</li>
+<li><strong>Brivaracetam:</strong> don't co-prescribe with levetiracetam; use it as a <strong>switch from levetiracetam</strong>
+  (~10:1) when behavioral side effects are the problem.</li>
+<li><strong>Screen HLA broadly</strong> (B*15:02 / B*15:11 / A*31:01) before the carbamazepine class. <strong>Azetukalner</strong>
+  (Kv7 opener) is the notable pipeline agent.</li>
+<li><strong>Know which ASMs go IV (1:1) for the NPO/transfer patient:</strong> <strong>levetiracetam, valproate, lacosamide,
+  brivaracetam, phenobarbital, phenytoin (as fosphenytoin).</strong> The rest are <strong>PO-only</strong> — bridge with an
+  IV agent rather than skip doses.</li>
+</ul>
+<p><strong>Key sources:</strong> SANAD II (Marson, Lancet 2021 — lamotrigine focal / valproate generalized); Smith
+(NEJM 2021) &amp; Kanner/Bicchi (JAMA 2022) <abbr title="Anti-Seizure Medication">ASM</abbr> reviews; <strong>AAN/AES/SMFM pregnancy guideline (Pack et al.,
+Neurology 2024)</strong>; cenobamate comparative-effectiveness (JAMA Neurol 2026); UK CERSI-PGx HLA guideline
+(2026); Kwan et al. drug-resistant definition (2010); XEN1101/azetukalner phase-2b (JAMA Neurol 2023).</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Marson A, et al. <em>SANAD II</em> (lamotrigine focal; valproate generalized). Lancet 2021; Smith PEM.
+   <a href="https://www.nejm.org/doi/full/10.1056/NEJMcp2024526"><em>Initial Management of Seizure in Adults.</em> NEJM. 2021</a>;
+   Kanner AM, Bicchi MM. <a href="https://jamanetwork.com/journals/jama/fullarticle/2790484"><em>Antiseizure Medications for Adults With Epilepsy.</em> JAMA. 2022</a>.</li>
+<li>Pack AM, et al. <em>Teratogenesis/neurodevelopmental outcomes after in-utero <abbr title="Anti-Seizure Medication">ASM</abbr> exposure — AAN/AES/
+   SMFM practice guideline.</em> Neurology 2024 (avoid valproate/topiramate; use lamotrigine/levetiracetam/
+   oxcarbazepine; folic acid ≥0.4 mg; don't switch mid-pregnancy if GTC-controlled).</li>
+<li>Cerulli Irelli E, et al. <em>Cenobamate vs brivaracetam/lacosamide/perampanel</em> (JAMA Neurol 2026);
+   Bresnahan R, et al. <em>Brivaracetam — do not combine with levetiracetam</em> (Cochrane 2022).</li>
+<li><strong>HLA / pipeline:</strong> UK CERSI-PGx <em>HLA testing for carbamazepine/oxcarbazepine/eslicarbazepine</em>
+   (2026, all ancestries; B*15:02/B*15:11/A*31:01); Kwan P, et al. <em>ILAE drug-resistant definition</em>
+   (2010); French JA, et al. <em>Azetukalner (XEN1101) phase-2b</em> (JAMA Neurol 2023).</li>
+<li>Source scutbook: <em>Seizure</em> (M. Holtkamp) — per-drug MOA/metabolism/adverse/spectrum formulary.</li>
+<li><a href="../../military/tricare/">Official TRICARE sources, retrieved forms and access limits</a>.</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 6 December 2026: removed a duplicated valproate sentence (no clinical content changed). <a href="../../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#the-working-formulary">Doses</a>
+  
+    <a href="#note-practical-npo-rules">NPO plan</a>
+  
+    <a href="#note-start-monitor-switch-stop">Follow-up</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-three-prescribing-traps" class="toc">Three prescribing traps</a><a href="#broad-vs-narrow-spectrum-the-first-fork" class="toc">Broad vs narrow spectrum (the first fork)</a><a href="#the-working-formulary" class="toc">The working formulary</a><a href="#routes-of-administration-po-iv-conversion" class="toc">Routes of administration &amp; PO ↔ IV conversion</a><a href="#practical-prescribing" class="toc">Practical prescribing</a><a href="#note-start-monitor-switch-stop" class="toc">Start · monitor · switch · stop</a><a href="#note-idiosyncratic-reactions-to-know-on-sight" class="toc">Idiosyncratic reactions to know on sight</a><a href="#emergency-iv-loading" class="toc">Emergency IV loading</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

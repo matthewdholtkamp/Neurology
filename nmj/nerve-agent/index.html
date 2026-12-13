@@ -1,0 +1,263 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>— Nerve agent / organophosphate · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/nmj/nerve-agent/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Nerve agent &amp; organophosphate poisoning</b><small>Last reviewed: July 2026</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#the-prescriptive-flow-what-i-want-done-in-order">First steps</a>
+      
+      <a class="red" href="#note-recognize-the-cholinergic-toxidrome-and-protect-yourself-first">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+  <a href="#note-military-autoinjectors-the-field-antidote" class="toc">Military autoinjectors — the field antidote</a><a href="#note-tricare-emergency-treatment-and-follow-up" class="toc">TRICARE — emergency treatment and follow-up</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-recognize-the-cholinergic-toxidrome-and-protect-yourself-first" class="toc">Recognize the cholinergic toxidrome — and protect yourself first</a><a href="#note-protect-responders-decontamination-and-lifesaving-treatment-run-together" class="toc">Protect responders; decontamination and lifesaving treatment run together</a><a href="#mechanism-in-one-line" class="toc">Mechanism in one line</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#treatment" class="toc">Treatment</a><a href="#note-step-1-atropine-titrated-to-secretions" class="toc">Step 1 — atropine, titrated to secretions</a><a href="#note-step-2-pralidoxime-oxime-before-the-enzyme-ages" class="toc">Step 2 — pralidoxime (oxime), before the enzyme ages</a><a href="#note-step-3-benzodiazepine-for-seizures-severe-exposure" class="toc">Step 3 — benzodiazepine for seizures / severe exposure</a><a href="#note-what-not-to-do" class="toc">What not to do</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+  
+  
+  <a href="#note-step-1-atropine-titrated-to-secretions" class="toc">Step 1 — atropine, titrated to secretions</a><a href="#note-step-2-pralidoxime-oxime-before-the-enzyme-ages" class="toc">Step 2 — pralidoxime (oxime), before the enzyme ages</a><a href="#note-step-3-benzodiazepine-for-seizures-severe-exposure" class="toc">Step 3 — benzodiazepine for seizures / severe exposure</a><a href="#note-military-autoinjectors-the-field-antidote" class="toc">Military autoinjectors — the field antidote</a>
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="nerve-agent-organophosphate-poisoning">Nerve agent &amp; organophosphate poisoning<a class="headerlink" href="#nerve-agent-organophosphate-poisoning" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: July 2026</span></p>
+<p><strong>US emergency contacts</strong> — call <strong>911</strong> for immediate danger. <a href="https://poisonhelp.hrsa.gov/contact-us">Poison Help</a> connects to the local poison center at <strong>1-800-222-1222</strong>. Use the hospital emergency pathway on site.</p>
+<p><strong>One-liner:</strong> poisoning of the synaptic enzyme — <strong>acetylcholinesterase inhibition</strong> floods every
+cholinergic synapse with acetylcholine, producing a <strong>cholinergic crisis</strong>: muscarinic secretions,
+nicotinic paralysis, and CNS seizures. Death is by <strong>respiratory failure</strong>. The antidotes are
+<strong>atropine and pralidoxime</strong>, and <strong>decontamination protects everyone else.</strong></p>
+<p><strong>Who this is for:</strong> the provider facing a cholinergic-crisis patient — nerve agent (sarin, VX,
+Novichok) in a <abbr title="Chemical, Biological, Radiological, and Nuclear">CBRN</abbr> or terrorism setting, or the far commoner <strong>organophosphate/carbamate pesticide
+poisoning.</strong> Recognize the shared cholinergic toxidrome, but <strong>oxime benefit differs by agent</strong>;
+known isolated carbamate poisoning needs toxicology advice rather than automatic <abbr title="Organophosphate">OP</abbr> extrapolation.</p>
+<div class="admonition danger" id="note-recognize-the-cholinergic-toxidrome-and-protect-yourself-first">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Recognize the cholinergic toxidrome — and protect yourself first</p>
+<p><strong>Two mnemonics, both worth knowing:</strong></p>
+<ul>
+<li><strong>Muscarinic — DUMBELS:</strong> Defecation, Urination, Miosis, Bronchorrhea/Bronchospasm, Emesis,
+  Lacrimation, Salivation. <strong>Bronchorrhea and bronchospasm are what kill</strong> — the patient drowns
+  in secretions.</li>
+<li><strong>Nicotinic — "days of the week" MTWtHF:</strong> Mydriasis (can occur), Tachycardia, Weakness,
+  <strong>Twitching/fasciculations</strong>, Hypertension, Fasciculations. Progresses to <strong>flaccid paralysis</strong>,
+  including the diaphragm.</li>
+<li><strong>CNS:</strong> agitation, <strong>seizures</strong>, coma.</li>
+</ul>
+<p><strong>The classic bedside signal is pinpoint pupils + copious secretions + fasciculations in a
+collapsing patient.</strong></p>
+<div class="admonition warning" id="note-protect-responders-decontamination-and-lifesaving-treatment-run-together">
+<p aria-level="3" class="admonition-title" role="heading">Protect responders; decontamination and lifesaving treatment run together</p>
+<p>Nerve agents and OPs are <strong>absorbed through skin and off-gas from clothing and vomit.</strong>
+A provider who treats an undecontaminated patient becomes the next casualty.</p>
+<ul>
+<li><strong>Don appropriate PPE.</strong> Remove all clothing (removes the majority of contaminant).
+  Decontaminate skin (copious water; the RSDL kit for military nerve-agent decon).</li>
+<li><strong>This is a mass-casualty pattern</strong> — one index case with a cholinergic toxidrome and no
+  trauma should raise a <strong>release/exposure event</strong> and trigger the <abbr title="Chemical, Biological, Radiological, and Nuclear">CBRN</abbr> chain.</li>
+</ul>
+</div>
+</div>
+<h2 id="mechanism-in-one-line">Mechanism in one line<a class="headerlink" href="#mechanism-in-one-line" title="Permanent link">¶</a></h2>
+<p>Acetylcholinesterase normally clears acetylcholine from the synapse. <strong>Inhibit it, and ACh piles up
+everywhere</strong> — at muscarinic (parasympathetic), nicotinic (neuromuscular junction and autonomic
+ganglia), and central synapses. This is the mechanistic <strong>opposite of myasthenia gravis</strong> (too
+little cholinergic transmission) — and, tellingly, an <strong>overdose of pyridostigmine or other
+cholinesterase inhibitors produces the same crisis.</strong></p>
+<hr/>
+<h2 id="the-prescriptive-flow-what-i-want-done-in-order">The prescriptive flow (what I want done, in order)<a class="headerlink" href="#the-prescriptive-flow-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Protect responders — scene safety and appropriate PPE.</strong> Begin decontamination while
+   protected personnel give lifesaving antidotes, suction, oxygen, and ventilation; do not wait
+   for the end of decontamination in a crashing casualty.</li>
+<li><strong>Airway and oxygen</strong> — suction the secretions; prepare for intubation.</li>
+<li><strong>Atropine, immediately and aggressively</strong> — titrate to <em>drying of secretions</em>, not pupils or
+   heart rate.</li>
+<li><strong>Pralidoxime (an oxime)</strong> — reactivate the enzyme, <strong>before it "ages."</strong></li>
+<li><strong>Benzodiazepine</strong> — for seizures, and empirically in severe exposure.</li>
+<li><strong>Escalate and support</strong> — mechanical ventilation, ICU, repeat/continuous atropine.</li>
+<li><strong>Report</strong> — <abbr title="Chemical, Biological, Radiological, and Nuclear">CBRN</abbr>, public health, and (for occupational/pesticide) the appropriate authority.</li>
+</ol>
+<h2 id="treatment">Treatment<a class="headerlink" href="#treatment" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-atropine-titrated-to-secretions">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — atropine, titrated to secretions</p>
+<ul>
+<li><strong>Atropine 1–3 mg IV</strong> (2–6 mg in severe cases), <strong>doubling every 3–5 minutes</strong> until
+  <strong>bronchial secretions dry and ventilation eases.</strong></li>
+<li><strong>The endpoint is drying of secretions and improved oxygenation — NOT pupil size or heart
+  rate.</strong> Miosis and bradycardia can persist despite adequate atropinization; chasing them
+  leads to under- or over-dosing.</li>
+<li><strong>Severe poisoning can require tens to hundreds of milligrams</strong> over the resuscitation, then a
+  continuous infusion. Do not under-dose out of caution about "normal" doses.</li>
+<li>Atropine blocks the <strong>muscarinic</strong> effects; it does <strong>nothing for nicotinic weakness/paralysis</strong>
+  — which is why the oxime matters.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-pralidoxime-oxime-before-the-enzyme-ages">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — pralidoxime (oxime), before the enzyme ages</p>
+<ul>
+<li><strong>Pralidoxime (<abbr title="Pralidoxime">2-PAM</abbr>) 1–2 g IV</strong> over ~15–30 min (avoid bolus-induced hypertension), then a
+  continuous infusion for severe poisoning.</li>
+<li><strong>Reactivates acetylcholinesterase before aging</strong> — an antidote addressing the <strong>nicotinic</strong>
+  (neuromuscular) weakness.</li>
+<li><strong>"Aging" is the clock:</strong> the agent–enzyme bond becomes irreversible over time and the oxime
+  no longer works. <strong>Aging is fast for some agents (soman in ~2 minutes), slower for most <abbr title="Organophosphate">OP</abbr>
+  pesticides (hours).</strong> Give the oxime <strong>as early as possible</strong> — do not withhold it waiting for
+  atropine to work; they are complementary.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-benzodiazepine-for-seizures-severe-exposure">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — benzodiazepine for seizures / severe exposure</p>
+<ul>
+<li><strong>Adult seizure rescue:</strong> <strong>midazolam 10 mg IM if &gt;40 kg</strong> when IV access is unavailable; with IV access, <strong>diazepam 0.15–0.2 mg/kg IV (maximum 10 mg)</strong> is an alternative. Support ventilation and follow the <a href="../../seizure/#status-epilepticus-the-timed-escalation-ladder-the-code">status-epilepticus escalation protocol</a> for persistent seizures.</li>
+<li><strong>Severe nerve-agent exposure:</strong> give the authorized field benzodiazepine per the <abbr title="Chemical, Biological, Radiological, and Nuclear">CBRN</abbr> protocol even before overt seizures when indicated. Do not replace the antidote/ventilation plan with a sedative alone.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-military-autoinjectors-the-field-antidote">
+<p aria-level="3" class="admonition-title" role="heading">Military autoinjectors — the field antidote</p>
+<p>Warfighter self-aid/buddy-aid for nerve-agent exposure delivers the same three drugs:</p>
+<ul>
+<li><strong><abbr title="Antidote Treatment Nerve Agent Autoinjector">ATNAA</abbr> / DuoDote</strong> — a single autoinjector combining <strong>atropine (2.1 mg) + pralidoxime
+  (600 mg)</strong> (<abbr title="Antidote Treatment Nerve Agent Autoinjector">ATNAA</abbr> is the military designation; DuoDote the civilian EMS equivalent; the older
+  <strong>Mark I</strong> kit was two separate injectors).</li>
+<li><strong><abbr title="Convulsant Antidote, Nerve Agent">CANA</abbr> (Convulsant Antidote, Nerve Agent) — diazepam 10 mg</strong> autoinjector for seizures.</li>
+<li>Doctrine: repeat atropine/<abbr title="Pralidoxime">2-PAM</abbr> autoinjectors per symptoms and training, then evacuate to
+  definitive care and continuous therapy.</li>
+</ul>
+</div>
+<div class="admonition warning" id="note-what-not-to-do">
+<p aria-level="3" class="admonition-title" role="heading">What not to do</p>
+<ul>
+<li><strong>Do not give succinylcholine</strong> — it is metabolized by the same cholinesterase the agent has
+  inhibited, so its paralytic effect is <strong>massively prolonged.</strong> Use a non-depolarizing agent if
+  paralysis is needed for intubation.</li>
+<li><strong>Do not delay the oxime</strong> waiting to see the atropine response — aging is irreversible.</li>
+<li><strong>Do not treat before decontamination</strong> unless you are in PPE — you will become a casualty.</li>
+</ul>
+</div>
+<hr/>
+<div class="admonition tip" id="note-tricare-emergency-treatment-and-follow-up">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — emergency treatment and follow-up</p>
+<p>Use emergency antidote stocks and the authorized clinical/logistics pathway for atropine, pralidoxime and seizure treatment. Routine outpatient <abbr title="Prior Authorization">PA</abbr> is not a prerequisite for treating poisoning. For outpatient follow-up, verify the exact formulation and benefit in the <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">TRICARE Formulary Search</a>.</p>
+<p><a href="../../military/tricare/">Coverage and benefit routing</a>.</p>
+</div>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Bulbar or respiratory weakness is an evacuation/airway problem before it is a profile problem. After stabilization document fatigability, strength, swallowing, autonomic effects and task endurance.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> Generalized <abbr title="Myasthenia Gravis">MG</abbr>: <abbr title="Department of Defense Instruction">DoDI</abbr> V2 <strong>5.26.l</strong>, Army <strong>3-31c</strong>; ocular-only disease has a specific exception. <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>, botulism and toxic paralysis require the applicable neuromuscular/functional standard, trajectory and recovery assessment. Use the <a href="../../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> Assess crisis risk, treatment interruption, infection, monitoring, immunosuppression and injection/infusion support. Acute botulism/nerve-agent injury needs treatment/evacuation and exposure reporting, followed by cause-specific clearance. See <a href="../../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><strong>One enzyme, every cholinergic synapse.</strong> Acetylcholinesterase terminates cholinergic signaling by
+hydrolyzing acetylcholine in the synaptic cleft. Organophosphates and nerve agents <strong>phosphorylate
+the enzyme's active site</strong>, and while it is inhibited, acetylcholine accumulates at muscarinic,
+nicotinic, and central synapses simultaneously — which is why the toxidrome is so florid and
+multi-system. <strong>Atropine competitively blocks the muscarinic receptors</strong> (drying the lethal
+secretions), while <strong>pralidoxime attacks the problem upstream</strong>, prising the phosphoryl group off the
+enzyme to restore acetylcholinesterase itself — the only way to fix the <strong>nicotinic</strong> weakness that
+atropine can't touch.</p>
+<p><strong>"Aging" is why minutes matter.</strong> The phosphorylated enzyme undergoes a spontaneous chemical
+change — loss of an alkyl group — that makes the bond <strong>permanent</strong>. After aging, pralidoxime is
+useless and recovery depends on synthesizing new enzyme over days to weeks. Aging half-times vary
+enormously: <strong>soman ages in about two minutes</strong>, making oxime therapy nearly futile once symptoms
+are established, whereas many pesticide OPs age over many hours, leaving a real reactivation window.
+This single kinetic fact drives the doctrine of <strong>giving the oxime as early as possible</strong> and the
+military interest in <strong>pretreatment</strong> to shield a fraction of enzyme before exposure.</p>
+<p><strong>The <abbr title="Myasthenia Gravis">MG</abbr> connection, both directions.</strong> Nerve-agent poisoning is mechanistically an
+<strong>acetylcholinesterase-inhibitor overdose</strong> — the same drug class (<a href="../">pyridostigmine</a>) used
+to <em>treat</em> myasthenia gravis. Push a cholinesterase inhibitor too far and you convert therapy into a
+cholinergic crisis; that is exactly the "cholinergic crisis vs myasthenic crisis" distinction at the
+<abbr title="Myasthenia Gravis">MG</abbr> bedside, and it is the reason pyridostigmine pretreatment against nerve agents is dosed and
+monitored so carefully.</p>
+<p><strong>Key references:</strong></p>
+<ul>
+<li><strong>CHEMM (HHS) — Medical Countermeasures: atropine, pralidoxime</strong> for nerve-agent/<abbr title="Organophosphate">OP</abbr> exposure.</li>
+<li><strong>Organophosphorus nerve-agent poisoning — managing the poisoned patient</strong> (<em>Br J Anaesth</em> 2020).</li>
+<li><strong>Nerve agents — StatPearls.</strong></li>
+</ul>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li><a href="https://chemm.hhs.gov/countermeasure_atropine-sulfate.htm">CHEMM — Atropine sulfate, medical countermeasure (HHS)</a></li>
+<li><a href="https://www.bjanaesthesia.org.uk/article/S0007-0912(19)30401-5/fulltext">Organophosphorus nerve agent poisoning: managing the poisoned patient</a>
+   — <em>Br J Anaesth</em> 2020.</li>
+<li><a href="https://www.ncbi.nlm.nih.gov/books/NBK493158/">Nerve agents — StatPearls</a></li>
+<li>
+<p>Applicable <strong><abbr title="Chemical, Biological, Radiological, and Nuclear">CBRN</abbr> medical doctrine</strong> and <strong><abbr title="Army Regulation">AR</abbr> 40-501</strong> para <strong>3-31</strong> / <strong><abbr title="Department of Defense Instruction">DoDI</abbr> 6130.03 Vol 2</strong>
+   para <strong>5.26</strong> for residual deficit.</p>
+</li>
+<li>
+<p><a href="https://chemm.hhs.gov/na_hospital_mmg.htm">HHS CHEMM nerve-agent hospital management</a>.</p>
+</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b><a href="#main" class="toc">Overview</a>
+      <a href="#note-recognize-the-cholinergic-toxidrome-and-protect-yourself-first" class="toc">Recognize the cholinergic toxidrome — and protect yourself first</a><a href="#note-protect-responders-decontamination-and-lifesaving-treatment-run-together" class="toc">Protect responders; decontamination and lifesaving treatment run together</a><a href="#mechanism-in-one-line" class="toc">Mechanism in one line</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#treatment" class="toc">Treatment</a><a href="#note-step-1-atropine-titrated-to-secretions" class="toc">Step 1 — atropine, titrated to secretions</a><a href="#note-step-2-pralidoxime-oxime-before-the-enzyme-ages" class="toc">Step 2 — pralidoxime (oxime), before the enzyme ages</a><a href="#note-step-3-benzodiazepine-for-seizures-severe-exposure" class="toc">Step 3 — benzodiazepine for seizures / severe exposure</a><a href="#note-military-autoinjectors-the-field-antidote" class="toc">Military autoinjectors — the field antidote</a><a href="#note-what-not-to-do" class="toc">What not to do</a><a href="#note-tricare-emergency-treatment-and-follow-up" class="toc">TRICARE — emergency treatment and follow-up</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

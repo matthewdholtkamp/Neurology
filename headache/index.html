@@ -1,0 +1,366 @@
+
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Headache — overview and triage · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/headache/">
+  <link rel="icon" href="../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../stylesheets/scutbook.css">
+  <script defer src="../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../" >On call</a>
+      <a href="../#all-topics">All topics</a>
+      <a href="../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Headache triage</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#thunderclap">First steps</a>
+      
+      <a class="red" href="#note-red-flags-the-full-snnoop10-screen-any-hit-changes-your-pathway">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#thunderclap">Thunderclap</a>
+  
+    <a href="#note-emergency-ct-and-what-to-do-with-the-result">CT result</a>
+  
+    <a href="#dont-miss-secondary-headaches-quick-recognition">Other causes</a>
+  
+</nav>
+
+  <a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-red-flags-the-full-snnoop10-screen-any-hit-changes-your-pathway" class="toc">Red flags — the full SNNOOP10 screen (any hit changes your pathway)</a><a href="#thunderclap" class="toc">Thunderclap headache</a><a href="#note-emergency-ct-and-what-to-do-with-the-result" class="toc">Emergency CT and what to do with the result</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#dont-miss-secondary-headaches-quick-recognition" class="toc">Don&#39;t-miss secondary headaches (quick recognition)</a><a href="#note-rcvs-recurrent-thunderclaps-and-do-not-give-steroids" class="toc">RCVS — recurrent thunderclaps, and do NOT give steroids</a><a href="#note-iih-vs-sih-same-positional-opposite-pressure-and-treatment" class="toc">IIH vs SIH — same &#34;positional,&#34; opposite pressure and treatment</a><a href="#note-gca-dont-wait-for-the-biopsy" class="toc">GCA — don&#39;t wait for the biopsy</a><a href="#note-pregnancy-postpartum-headache-a-broad-dangerous-differential" class="toc">Pregnancy &amp; postpartum headache — a broad, dangerous differential</a><a href="#pres" class="toc">Posterior reversible encephalopathy syndrome (PRES)</a><a href="#history-exam-essentials" class="toc">History &amp; exam essentials</a>
+  <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-emergency-ct-and-what-to-do-with-the-result" class="toc">Emergency CT and what to do with the result</a>
+  <a class="row" href="../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="headache-overview-triage">Headache — overview &amp; triage<a class="headerlink" href="#headache-overview-triage" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> Screen for secondary headache that needs urgent treatment, then identify and treat the primary phenotype. The patient may know their usual migraine better than the chart does. Ask what is different tonight.</p>
+<p><strong>Sudden maximal pain?</strong> Go straight to the <a href="#thunderclap">thunderclap pathway</a>.</p>
+<p><a href="migraine/">Migraine</a> · <a href="cluster-tac/">Cluster and TACs</a> · <a href="trigeminal-neuralgia/">Trigeminal neuralgia</a> · <a href="medication-overuse/">Medication overuse</a> · <a href="new-daily-persistent/">New daily persistent</a> · <a href="post-traumatic/">Post-traumatic</a></p>
+<div class="admonition danger" id="note-red-flags-the-full-snnoop10-screen-any-hit-changes-your-pathway">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Red flags — the full SNNOOP10 screen (any hit changes your pathway)</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Flag</th>
+<th scope="col">Worry</th>
+<th scope="col">Do now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Flag"><strong>S</strong> — <strong>Systemic</strong> symptoms (fever, weight loss)</td>
+<td data-col="Worry">Meningitis, abscess, systemic illness</td>
+<td data-col="Do now"><a href="../neuroinfections/">Suspected meningitis</a> → blood cultures and immediate empiric therapy. <abbr title="Lumbar Puncture">LP</abbr> first only if safe and without meaningful delay. If imaging is needed, treat before imaging.</td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>S</strong> — <strong>Secondary risk factors</strong> (HIV, immunosuppression)</td>
+<td data-col="Worry">Opportunistic infection, abscess</td>
+<td data-col="Do now"><abbr title="Lumbar Puncture">LP</abbr> + targeted imaging</td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>N</strong> — <strong>Neoplasm</strong> history</td>
+<td data-col="Worry">Brain metastasis, primary tumor</td>
+<td data-col="Do now"><strong>MRI brain with contrast</strong></td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>N</strong> — <strong>Neurologic</strong> deficit / ↓ consciousness / seizure</td>
+<td data-col="Worry">Mass, stroke, encephalitis</td>
+<td data-col="Do now"><strong>Emergency assessment now</strong>. For sudden focal deficits activate the <a href="../stroke/">stroke pathway</a>.</td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>O</strong> — <strong>Onset</strong> sudden / thunderclap (max &lt;1 min)</td>
+<td data-col="Worry"><abbr title="Subarachnoid Hemorrhage">SAH</abbr>, RCVS, dissection, <abbr title="Cerebral Venous Sinus Thrombosis">CVST</abbr>, apoplexy</td>
+<td data-col="Do now"><strong>Emergency noncontrast CT now</strong>, then use the pathway below</td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>O</strong> — <strong>Older</strong> age (new/progressive &gt;50)</td>
+<td data-col="Worry"><abbr title="Giant Cell Arteritis">GCA</abbr>, mass</td>
+<td data-col="Do now"><strong>ESR/CRP</strong> (start steroids if <abbr title="Giant Cell Arteritis">GCA</abbr> likely), MRI</td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>P</strong> — <strong>Pattern change</strong> / progressive</td>
+<td data-col="Worry">New secondary process</td>
+<td data-col="Do now">Re-work up as a new headache</td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>P</strong> — <strong>Papilledema</strong></td>
+<td data-col="Worry">↑<abbr title="Intracranial Pressure">ICP</abbr> (<abbr title="Idiopathic Intracranial Hypertension">IIH</abbr>, mass, <abbr title="Cerebral Venous Sinus Thrombosis">CVST</abbr>)</td>
+<td data-col="Do now">Urgent eye exam and MRI <strong>+ <abbr title="MR Venography">MRV</abbr></strong>, then <abbr title="Lumbar Puncture">LP</abbr> if safe. <strong>Vision declining → emergency referral</strong></td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>P</strong> — <strong>Positional</strong> — worse <strong>standing</strong></td>
+<td data-col="Worry"><strong>Low pressure (<abbr title="Spontaneous Intracranial Hypotension">SIH</abbr> — CSF leak)</strong></td>
+<td data-col="Do now">MRI (pachymeningeal enhancement/brain sag) → blood patch</td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>P</strong> — <strong>Positional</strong> — worse <strong>lying / on waking</strong></td>
+<td data-col="Worry"><strong>High pressure (<abbr title="Idiopathic Intracranial Hypertension">IIH</abbr>, mass)</strong></td>
+<td data-col="Do now">MRI/<abbr title="MR Venography">MRV</abbr> → <abbr title="Lumbar Puncture">LP</abbr> opening pressure if safe</td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>P</strong> — <strong>Precipitated</strong> by Valsalva / exertion / sex</td>
+<td data-col="Worry"><abbr title="Subarachnoid Hemorrhage">SAH</abbr>, RCVS, posterior-fossa lesion</td>
+<td data-col="Do now">CT + <strong><abbr title="CT Angiography">CTA</abbr> head/neck</strong>; MRI</td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>P</strong> — <strong>Pregnancy / puerperium</strong></td>
+<td data-col="Worry">Pre-eclampsia, <abbr title="Cerebral Venous Sinus Thrombosis">CVST</abbr>, RCVS, PRES, apoplexy</td>
+<td data-col="Do now">See the pregnancy box below</td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>P</strong> — <strong>Painful red eye</strong> ± autonomic features</td>
+<td data-col="Worry"><strong>Acute angle-closure glaucoma</strong> (fixed mid-dilated pupil, nausea — vision loss in hours), cavernous sinus, Tolosa-Hunt, pituitary</td>
+<td data-col="Do now"><strong>Check IOP / ophthalmology STAT</strong>; MRI</td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>P</strong> — <strong>Post-traumatic</strong> onset</td>
+<td data-col="Worry">Structural injury / <a href="post-traumatic/"><abbr title="Post-Traumatic Headache">PTH</abbr></a></td>
+<td data-col="Do now">Head-CT rule; see <abbr title="Post-Traumatic Headache">PTH</abbr> page</td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>P</strong> — <strong>Pathology of the immune system</strong></td>
+<td data-col="Worry">Opportunistic infection, <abbr title="Progressive Multifocal Leukoencephalopathy">PML</abbr>, lymphoma</td>
+<td data-col="Do now"><abbr title="Lumbar Puncture">LP</abbr> + MRI with contrast</td>
+</tr>
+<tr>
+<td data-col="Flag"><strong>P</strong> — <strong>Painkiller overuse</strong> or a <strong>new drug</strong></td>
+<td data-col="Worry"><a href="medication-overuse/"><abbr title="Medication Overuse Headache">MOH</abbr></a>; drug effect</td>
+<td data-col="Do now">Medication review; count acute-med days</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Reassuring:</em> an established, stereotyped, self-resolving headache with a <strong>normal exam</strong> and
+<strong>no red flags</strong> — that is where primary headache lives.</p>
+</div>
+<h2 id="thunderclap">Thunderclap headache<a class="headerlink" href="#thunderclap" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-emergency-ct-and-what-to-do-with-the-result">
+<p aria-level="3" class="admonition-title" role="heading">Emergency CT and what to do with the result</p>
+<ol>
+<li><strong>Emergency assessment and noncontrast head CT now.</strong> Record onset, time to peak, CT time, alertness, deficits and exam reliability. If blood is present, activate the <a href="../stroke/subarachnoid-hemorrhage/"><abbr title="Subarachnoid Hemorrhage">SAH</abbr> pathway</a> immediately.</li>
+<li><strong>Negative CT with presentation &gt;6 hours after onset or a new neurologic deficit at any time</strong> → <abbr title="Lumbar Puncture">LP</abbr> when safe to evaluate for <abbr title="Subarachnoid Hemorrhage">SAH</abbr>. If unsafe, escalate immediately for specialist-directed testing.</li>
+<li><strong>Within 6 hours, no new deficit, high-quality scan read by a board-certified neuroradiologist</strong> → a negative CT can reasonably exclude aneurysmal <abbr title="Subarachnoid Hemorrhage">SAH</abbr>. Uncertain timing, scan quality or exam, or persistent suspicion? Follow the <a href="../stroke/subarachnoid-hemorrhage/#rapid-approach"><abbr title="Subarachnoid Hemorrhage">SAH</abbr> pathway</a>.</li>
+<li><strong>Still unexplained?</strong> Assess for RCVS, dissection, venous thrombosis and other secondary causes. Choose vascular or venous imaging to match the concern. An early negative CT does not clear every cause of thunderclap headache.</li>
+</ol>
+</div>
+<div class="admonition tip" id="note-when-not-to-image-ahs-grade-a-avoid-the-reflex-mri">
+<p aria-level="3" class="admonition-title" role="heading">When NOT to image (AHS Grade A) — avoid the reflex MRI</p>
+<p><strong>Neuroimaging is not needed for headaches consistent with migraine when the neurologic exam is
+normal and there are no atypical features or red flags</strong> (AHS 2020). The prevalence of a
+significant intracranial abnormality in that group is <strong>~0.2%.</strong> Over-imaging drives cost,
+incidental findings, and anxiety — reserve it for a red-flag hit (relevant where imaging access is
+limited, e.g., deployed/austere settings).</p>
+<p><em>On the horizon (not clinic-ready):</em> blood biomarkers (<strong>GFAP, neurofilament light</strong>) are being
+studied to separate serious secondary from primary headache — promising, <strong>not yet validated for
+use.</strong></p>
+</div>
+<h2 id="rapid-approach">Rapid approach<a class="headerlink" href="#rapid-approach" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Screen for red flags</strong> (SNNOOP10 table). Any hit → secondary work-up pathway.</li>
+<li><strong>Normal exam + no red flags?</strong> Classify the primary headache by phenotype.</li>
+<li><strong>Route to the diagnosis:</strong><ul>
+<li>Recurrent, moderate–severe, disabling, ± photophobia/phonophobia/nausea/aura →
+  <strong><a href="migraine/">Migraine</a></strong> <em>(confirm the phenotype; referral alone does not establish migraine)</em><ul>
+<li><strong>Quick screen — ID Migraine</strong> (&lt;2 min, AHS-endorsed): in the last 3 months, did headaches
+  (1) <strong>limit your activities ≥1 day?</strong> (2) <strong>cause nausea?</strong> (3) <strong>make you sensitive to
+  light?</strong> <strong>≥2 “yes” → screen positive for probable migraine; confirm clinically</strong> (≈84% sensitive, <strong>93% PPV</strong>).</li>
+<li><strong>"Sinus headache" is migraine until proven otherwise</strong> — up to <strong>88%</strong> of self-diagnosed
+  sinus headaches meet migraine criteria (recurrent, predictable, photophobia/nausea, normal
+  exam → migraine, not antibiotics).</li>
+</ul>
+</li>
+<li>Headache <strong>during or after SARS-CoV-2 infection</strong> → <strong>treat by phenotype</strong> (usually migraine- or
+  tension-type-like); COVID is a recognized trigger for <strong><a href="new-daily-persistent/"><abbr title="New Daily Persistent Headache">NDPH</abbr></a></strong> —
+  re-work up if the pattern changes.</li>
+<li><strong>Bilateral, pressing/tightening, mild–moderate, NOT worsened by activity, no nausea</strong> →
+  <strong>tension-type headache</strong> — analgesics (ibuprofen, high-dose acetaminophen) ± <strong>amitriptyline</strong>
+  if frequent (VA/DoD 2023). <em>But if it's disabling or frequent enough to reach you, reconsider
+  migraine.</em></li>
+<li>Severe <strong>unilateral</strong> attacks with <strong>ipsilateral autonomic features</strong> (tearing, ptosis,
+  rhinorrhea), restless/agitated → <strong><a href="cluster-tac/">Trigeminal autonomic cephalalgias</a></strong>
+  (cluster, paroxysmal hemicrania, <abbr title="Short-lasting Unilateral Neuralgiform headache with Conjunctival injection and Tearing">SUNCT</abbr>/<abbr title="Short-lasting Unilateral Neuralgiform headache with cranial Autonomic symptoms">SUNA</abbr>)</li>
+<li>Brief, electric, <strong>triggered</strong> stabs in a trigeminal division → <strong><a href="trigeminal-neuralgia/">Trigeminal
+  neuralgia</a></strong> — and remember <strong>MS can present this way</strong></li>
+<li><strong>Neck-driven</strong> pain with reduced cervical range of motion, reproducible from the neck →
+  <strong>cervicogenic headache</strong> — manual therapy/PT ± nerve blocks (a top-3 secondary headache per
+  VA/DoD; common in service members with neck trauma/load-bearing)</li>
+<li>Headache <strong>≥15 days/month with acute-med overuse</strong> → <strong><a href="medication-overuse/">Medication overuse
+  headache</a></strong></li>
+<li><strong>Daily and unremitting from a remembered onset</strong>, with or without a prior episodic headache history →
+  <strong><a href="new-daily-persistent/">New daily persistent headache</a></strong></li>
+<li>Headache after head/neck trauma → <strong><a href="post-traumatic/">Post-traumatic headache</a></strong></li>
+</ul>
+</li>
+</ol>
+<h2 id="dont-miss-secondary-headaches-quick-recognition">Don't-miss secondary headaches (quick recognition)<a class="headerlink" href="#dont-miss-secondary-headaches-quick-recognition" title="Permanent link">¶</a></h2>
+<div class="admonition danger" id="note-rcvs-recurrent-thunderclaps-and-do-not-give-steroids">
+<p aria-level="3" class="admonition-title" role="heading">RCVS — recurrent thunderclaps, and do NOT give steroids</p>
+<p><strong>Reversible cerebral vasoconstriction syndrome</strong> — the 2nd commonest cause of thunderclap
+headache after <abbr title="Subarachnoid Hemorrhage">SAH</abbr>. <strong>Recurrent thunderclaps over days–weeks</strong>, often triggered by <strong>vasoactive
+drugs, sexual activity, exertion, or the postpartum state</strong>; may cause <strong>convexity (not basal)
+<abbr title="Subarachnoid Hemorrhage">SAH</abbr></strong>, and <abbr title="CT Angiography">CTA</abbr>/MRA shows <strong>"string of beads"</strong> vasoconstriction. <strong>Use the RCVS² score</strong> (≥5 →
+~90% sensitive/~99% specific in the <a href="https://pubmed.ncbi.nlm.nih.gov/30635475/">study population</a>. A low score weighs against RCVS but cannot independently clear the patient). <strong>Steroids are associated with <a href="https://pubmed.ncbi.nlm.nih.gov/27940651/">worsening in RCVS</a></strong> — the key distinction
+from primary CNS angiitis. <strong>Stop vasoactive triggers, involve neurology, and monitor for stroke/hemorrhage.</strong>
+Nimodipine is often used for headache relief, but controlled evidence that it prevents stroke
+or changes the disease course is lacking. Early vascular imaging may be normal; repeat when
+clinical suspicion remains high.</p>
+</div>
+<div class="admonition danger" id="note-iih-vs-sih-same-positional-opposite-pressure-and-treatment">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Idiopathic Intracranial Hypertension">IIH</abbr> vs <abbr title="Spontaneous Intracranial Hypotension">SIH</abbr> — same "positional," opposite pressure and treatment</p>
+<ul>
+<li><strong>Papilledema or suspected <abbr title="Idiopathic Intracranial Hypertension">IIH</abbr></strong> → document acuity, pupils, fields, fundus and BP. Arrange urgent ophthalmology and brain imaging with venography to exclude mass and venous thrombosis. <strong>Declining vision is an emergency.</strong> Involve neuro-ophthalmology and neurosurgery now for possible vision-saving intervention.</li>
+<li>If safe after imaging, obtain <a href="../presentation/lumbar-puncture/"><abbr title="Lumbar Puncture">LP</abbr> opening pressure</a> in relaxed lateral decubitus. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4916517/">Revised adult criteria</a> use <strong>≥25 cm H₂O</strong>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6166610/">UK consensus</a> specifies <strong>&gt;25 cm H₂O</strong>. At the boundary, review technique, eye findings, imaging and CSF composition. A single reading cannot establish <abbr title="Idiopathic Intracranial Hypertension">IIH</abbr>.</li>
+<li>For confirmed <abbr title="Idiopathic Intracranial Hypertension">IIH</abbr>, arrange visual monitoring, weight management where appropriate and specialist review for acetazolamide. Do not let an outpatient medication trial delay treatment of threatened vision.</li>
+<li><strong>Suspected spontaneous intracranial hypotension (<abbr title="Spontaneous Intracranial Hypotension">SIH</abbr>)</strong> → new orthostatic headache relieved by lying down. Request contrast-enhanced brain MRI and whole-spine MRI. Normal imaging does not exclude a spinal CSF leak. Avoid <abbr title="Lumbar Puncture">LP</abbr> solely to check pressure. Refer early for specialist evaluation and consideration of epidural blood patch. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10511987/"><abbr title="Spontaneous Intracranial Hypotension">SIH</abbr> consensus</a>.</li>
+</ul>
+</div>
+<div class="admonition danger" id="note-gca-dont-wait-for-the-biopsy">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Giant Cell Arteritis">GCA</abbr> — don't wait for the biopsy</p>
+<p>New headache <strong>&gt;50</strong> with <strong>jaw claudication, scalp tenderness, visual symptoms, or PMR</strong> →
+<strong>ESR/CRP + temporal artery exam.</strong> If <abbr title="Giant Cell Arteritis">GCA</abbr> is likely, <strong>start high-dose corticosteroids
+immediately</strong> (vision loss is preventable but irreversible) and arrange temporal-artery biopsy /
+vascular imaging.</p>
+</div>
+<div class="admonition danger" id="note-pregnancy-postpartum-headache-a-broad-dangerous-differential">
+<p aria-level="3" class="admonition-title" role="heading">Pregnancy &amp; postpartum headache — a broad, dangerous differential</p>
+<p>Secondary causes underlie <strong>&gt;⅓</strong> of acute headaches referred for neuro consult in pregnancy.
+Actively consider: <strong>pre-eclampsia/eclampsia, <abbr title="Cerebral Venous Sinus Thrombosis">CVST</abbr>, RCVS, PRES, cervical artery dissection,
+pituitary apoplexy, and post-dural-puncture headache.</strong></p>
+<ul>
+<li><strong>Pregnancy-specific red flags:</strong> third trimester, <strong>elevated BP, thrombocytopenia, elevated
+  liver enzymes or creatinine.</strong></li>
+<li><strong>Imaging:</strong> <strong>MRI preferred</strong> (limit gadolinium); non-contrast CT acceptable in emergencies.</li>
+<li>Activate a <strong>maternal stroke team</strong> (vascular neurology + maternal-fetal medicine + obstetric
+  anesthesiology) for stroke-like symptoms (2026 AHA/ASA).</li>
+</ul>
+</div>
+<h3 id="pres">Posterior reversible encephalopathy syndrome (PRES)<a class="headerlink" href="#pres" title="Permanent link">¶</a></h3>
+<p><strong>New seizures, encephalopathy, visual loss or headache</strong> with BP elevation, renal failure, pregnancy/postpartum or cytotoxic or immunosuppressive treatment warrants emergency assessment. Normal BP does not rule this out.</p>
+<ol>
+<li>Stabilize, check glucose and BP, treat <a href="../seizure/">ongoing seizures</a> and evaluate for stroke or hemorrhage in parallel. In pregnancy or postpartum, activate the <a href="../presentation/pregnancy-postpartum/">obstetric emergency pathway</a> for possible eclampsia.</li>
+<li>Get urgent brain imaging. CT can miss PRES. MRI including FLAIR, diffusion and susceptibility sequences helps identify vasogenic edema, infarction and bleeding.</li>
+<li>Admit for monitoring. Escalate to ICU for declining consciousness, status or severe hypertension. Manage hypertensive emergency with monitored, controlled lowering per protocol. Review the suspected trigger with the treating team immediately. The word “reversible” is a hope, not a discharge criterion. <a href="https://pubmed.ncbi.nlm.nih.gov/34696929/">PRES review</a>.</li>
+</ol>
+<h2 id="history-exam-essentials">History &amp; exam essentials<a class="headerlink" href="#history-exam-essentials" title="Permanent link">¶</a></h2>
+<p><strong>History — cover the core elements:</strong> <strong>onset &amp; tempo</strong>, <strong>character</strong>, <strong>location</strong>, <strong>severity</strong>,
+<strong>duration &amp; frequency</strong>, <strong>associated symptoms</strong> (aura, nausea, photophobia, autonomic), <strong>triggers</strong>,
+<strong>medications</strong> (including <strong>acute-med days/month</strong> — the <abbr title="Medication Overuse Headache">MOH</abbr> screen), and <strong>comorbidities</strong> (mood,
+sleep, prior head/neck trauma). <strong>Have every patient keep a headache diary</strong> (frequency, duration,
+acute-med days, triggers) for ≥1 month — it's the single most useful diagnostic <em>and</em> monitoring tool.</p>
+<p><strong>Exam:</strong> vitals (including <strong>BP</strong> and temperature), <strong>fundoscopy for papilledema</strong>, cranial nerves,
+visual fields, focal motor/sensory screen, gait, neck stiffness, and <strong>temporal artery</strong> palpation in
+older patients. A normal neuro exam is a large part of what makes a primary headache diagnosis safe.</p>
+<hr/>
+<p>Choose the next guide by phenotype. <strong><a href="migraine/">Migraine</a></strong>,
+<strong><a href="cluster-tac/">Cluster &amp; TACs</a></strong>, <strong><a href="trigeminal-neuralgia/">Trigeminal neuralgia</a></strong>,
+<strong><a href="medication-overuse/">Medication overuse headache</a></strong>,
+<strong><a href="new-daily-persistent/">New daily persistent headache</a></strong>, and
+<strong><a href="post-traumatic/">Post-traumatic headache</a></strong>.</p>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p>A normal CT answers a narrower question than “can this patient go home?” The <a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000436">AHA/ASA <abbr title="Subarachnoid Hemorrhage">SAH</abbr> pathway</a> depends on scan timing, interpretation and the neurologic examination. For suspected bacterial meningitis, <a href="https://www.nice.org.uk/guidance/ng240/chapter/Recommendations">NICE NG240</a> puts antibiotics ahead of imaging when imaging is needed.</p>
+<p><em>Scale of the problem (GBD 2023):</em> headache disorders affect <strong>~2.9 billion people</strong> and are the
+<strong>6th leading cause of health loss</strong> worldwide, with <strong>~2× the disability burden in women.</strong>
+<strong>Tension-type headache is the most <em>prevalent</em></strong> (~25%), but <strong>migraine causes ~90% of headache
+disability</strong> — and <strong>medication overuse drives a large share of both</strong>, so the <abbr title="Medication Overuse Headache">MOH</abbr> screen below earns
+its place.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Do TP, et al. <a href="https://www.neurology.org/doi/10.1212/WNL.0000000000006697"><em>Red and orange flags for secondary headaches (SNNOOP10 list).</em> Neurology. 2019</a>.</li>
+<li><strong>Department of Veterans Affairs / DoD.</strong> <a href="https://www.healthquality.va.gov/guidelines/pain/headache/"><em>Clinical Practice Guideline for the Management of
+   Headache</em> (2023)</a> — the current
+   DoD/VA guideline (<abbr title="Tension-Type Headache">TTH</abbr>, cervicogenic, <abbr title="Medication Overuse Headache">MOH</abbr>, gepants/ditans, neuromodulation).</li>
+<li>GBD 2023 Headache Collaborators. <em>Global burden of headache disorders, 1990–2023.</em> Lancet Neurol.
+   2025 (~2.9 billion affected; 6th leading cause of health loss).</li>
+<li>Robbins MS. <a href="https://jamanetwork.com/journals/jama/fullarticle/2778238"><em>Diagnosis and Management of Headache: A Review.</em> JAMA. 2021</a>
+   ("sinus headache" = migraine pitfall).</li>
+<li><strong>Screening &amp; imaging:</strong> Schwedt TJ, et al. <em>Routine migraine screening — AHS position statement</em>
+   (Headache 2025) and Lipton RB, et al. <em>ID Migraine validation</em> (Neurology 2003); Evans RW, et al.
+   <em>AHS neuroimaging-for-migraine guideline</em> (Headache 2020 — Grade A, no imaging if normal exam/no
+   flags).</li>
+<li>Rocha EA, et al. <em>RCVS² score.</em> Neurology. 2019; Singhal AB. <em>RCVS review.</em> Int J Stroke. 2023.</li>
+<li><strong><abbr title="Subarachnoid Hemorrhage">SAH</abbr> work-up:</strong> 2023 AHA/ASA aneurysmal <abbr title="Subarachnoid Hemorrhage">SAH</abbr> guideline; Dubosh NM, et al. <em>6-h CT sensitivity</em>
+   (Stroke 2016); Perry JJ, et al. <em>Ottawa <abbr title="Subarachnoid Hemorrhage">SAH</abbr> Rule / 6-h CT rule</em> (Stroke 2020).</li>
+<li><strong>CVT:</strong> Saposnik G, et al. <em>Diagnosis and Management of Cerebral Venous Thrombosis — AHA scientific
+   statement</em> (Stroke 2024; D-dimer sensitivity falls to ~74% in isolated-headache presentations).</li>
+<li><strong>COVID:</strong> Mitsikostas DD, et al. <em>Headache attributed to SARS-CoV-2 — systematic review</em> (Eur J
+   Neurol 2024); AAPM&amp;R PASC guidance (2023).</li>
+<li><strong>Pregnancy:</strong> ACOG <em>Headaches in Pregnancy and Postpartum</em> CPG No. 3 (2022); AHA <em>Maternal Stroke</em>
+   scientific statement (2026).</li>
+</ol>
+<p><strong>Military follow-through:</strong> <a href="../military/deployability/">retention/profile framework</a>, <a href="../military/deployment-medications/">disease and medication deployment screen</a>, and <a href="../military/tricare/">TRICARE access</a>. Apply the diagnosis-specific assessment rather than clearing duty from symptom improvement alone.</p>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#thunderclap">Thunderclap</a>
+  
+    <a href="#note-emergency-ct-and-what-to-do-with-the-result">CT result</a>
+  
+    <a href="#dont-miss-secondary-headaches-quick-recognition">Other causes</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-red-flags-the-full-snnoop10-screen-any-hit-changes-your-pathway" class="toc">Red flags — the full SNNOOP10 screen (any hit changes your pathway)</a><a href="#thunderclap" class="toc">Thunderclap headache</a><a href="#note-emergency-ct-and-what-to-do-with-the-result" class="toc">Emergency CT and what to do with the result</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#dont-miss-secondary-headaches-quick-recognition" class="toc">Don&#39;t-miss secondary headaches (quick recognition)</a><a href="#note-rcvs-recurrent-thunderclaps-and-do-not-give-steroids" class="toc">RCVS — recurrent thunderclaps, and do NOT give steroids</a><a href="#note-iih-vs-sih-same-positional-opposite-pressure-and-treatment" class="toc">IIH vs SIH — same &#34;positional,&#34; opposite pressure and treatment</a><a href="#note-gca-dont-wait-for-the-biopsy" class="toc">GCA — don&#39;t wait for the biopsy</a><a href="#note-pregnancy-postpartum-headache-a-broad-dangerous-differential" class="toc">Pregnancy &amp; postpartum headache — a broad, dangerous differential</a><a href="#pres" class="toc">Posterior reversible encephalopathy syndrome (PRES)</a><a href="#history-exam-essentials" class="toc">History &amp; exam essentials</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

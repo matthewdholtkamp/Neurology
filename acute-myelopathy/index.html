@@ -1,0 +1,608 @@
+
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Acute myelopathy (approach) · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/acute-myelopathy/">
+  <link rel="icon" href="../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../stylesheets/scutbook.css">
+  <script defer src="../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../" >On call</a>
+      <a href="../#all-topics">All topics</a>
+      <a href="../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Acute myelopathy</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#rapid-approach">First steps</a>
+      
+      <a class="red" href="#note-red-flags-escalate-immediately">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-step-1-treat-the-surgical-infectious-or-vascular-cause-first-before-any">Escalate</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-red-flags-escalate-immediately" class="toc">Red flags — escalate immediately</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#inflammatory-myelitis-ms-vs-nmosd-vs-mogad" class="toc">Inflammatory myelitis — MS vs NMOSD vs MOGAD</a><a href="#management" class="toc">Management</a><a href="#note-step-1-treat-the-surgical-infectious-or-vascular-cause-first-before-any" class="toc">Step 1 — treat the surgical, infectious, or vascular cause first (before any myelitis therapy)</a><a href="#note-step-2-inflammatory-myelitis-ivmp-then-disease-specific-escalation-and-t" class="toc">Step 2 — inflammatory myelitis: IVMP, then disease-specific escalation and taper</a><a href="#note-step-3-mimics-and-refractory-disease" class="toc">Step 3 — mimics and refractory disease</a><a href="#note-avoid" class="toc">Avoid</a>
+  <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-step-1-treat-the-surgical-infectious-or-vascular-cause-first-before-any" class="toc">Step 1 — treat the surgical, infectious, or vascular cause first (before any myelitis therapy)</a><a href="#note-step-2-inflammatory-myelitis-ivmp-then-disease-specific-escalation-and-t" class="toc">Step 2 — inflammatory myelitis: IVMP, then disease-specific escalation and taper</a><a href="#note-step-3-mimics-and-refractory-disease" class="toc">Step 3 — mimics and refractory disease</a>
+  <a class="row" href="../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="acute-myelopathy">Acute myelopathy<a class="headerlink" href="#acute-myelopathy" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> acute spinal cord dysfunction — a syndrome, not a diagnosis. The first job is
+to exclude a compressive, vascular, or infectious cause that needs a surgeon or antibiotics
+<em>now</em>; only then does it become an inflammatory-myelitis problem. For the on-call provider
+seeing new weakness, a sensory level, or sphincter dysfunction: image the cord first, and
+do not give empiric steroids for "transverse myelitis" before the MRI.</p>
+<div class="admonition danger" id="note-red-flags-escalate-immediately">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Red flags — escalate immediately</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Pattern</th>
+<th scope="col">Worry</th>
+<th scope="col">Do now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Pattern">Rapidly progressive weakness, new sphincter dysfunction</td>
+<td data-col="Worry">Compressive lesion needing surgical decompression</td>
+<td data-col="Do now">Emergent MRI whole spine; neurosurgery/spine surgery now</td>
+</tr>
+<tr>
+<td data-col="Pattern">Fever, IV drug use, bacteremia, recent spinal instrumentation, CRP often &gt;100 mg/L, ESR &gt;60 mm/h</td>
+<td data-col="Worry">Spinal epidural abscess</td>
+<td data-col="Do now">Blood cultures, then empiric antibiotics immediately; emergent decompression if deficit</td>
+</tr>
+<tr>
+<td data-col="Pattern">Known cancer with new back pain (pain precedes myelopathy by weeks in most patients)</td>
+<td data-col="Worry">Malignant spinal cord compression</td>
+<td data-col="Do now">Dexamethasone on suspicion, even before imaging; surgery and/or radiotherapy</td>
+</tr>
+<tr>
+<td data-col="Pattern">Anticoagulation, coagulopathy, or recent procedure/surgery</td>
+<td data-col="Worry">Epidural hematoma</td>
+<td data-col="Do now">Reverse coagulopathy; urgent decompression</td>
+</tr>
+<tr>
+<td data-col="Pattern">Apoplectic onset with tearing back or chest pain</td>
+<td data-col="Worry">Aortic dissection or spinal cord infarction</td>
+<td data-col="Do now">Aorta imaging (<abbr title="CT Angiography">CTA</abbr> if dissection possible); support perfusion</td>
+</tr>
+<tr>
+<td data-col="Pattern">Ascending level in a cervical lesion, respiratory compromise</td>
+<td data-col="Worry">Rising cervical edema, ventilatory failure</td>
+<td data-col="Do now">ICU; monitor vital capacity; airway plan</td>
+</tr>
+<tr>
+<td data-col="Pattern">Worsening after steroids</td>
+<td data-col="Worry">Dural AV fistula, or lymphoma steroids may obscure</td>
+<td data-col="Do now">Stop and rethink; spinal angiography; do not re-dose blindly</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<h2 id="diagnosis-classification">Diagnosis / classification<a class="headerlink" href="#diagnosis-classification" title="Permanent link">¶</a></h2>
+<p><strong>Tempo is the first classifier — and it beats any single test:</strong></p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Tempo</th>
+<th scope="col">Think first</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Tempo">Hyperacute — nadir in minutes to hours</td>
+<td data-col="Think first">Spinal cord infarction, epidural hematoma, aortic dissection</td>
+</tr>
+<tr>
+<td data-col="Tempo">Acute/subacute — nadir in hours to days, under 3 weeks</td>
+<td data-col="Think first">Inflammatory myelitis (MS, <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>, <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr>, sarcoid, SLE/Sjögren, Behçet), infectious myelopathy, epidural abscess</td>
+</tr>
+<tr>
+<td data-col="Tempo">Progressive beyond 3 weeks</td>
+<td data-col="Think first">Tumor, compression, dural AV fistula, metabolic causes, sarcoid — transverse myelitis is unlikely here</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Anatomic compartment on MRI is the second classifier:</strong> an extradural or intradural
+extramedullary process deforming the cord is compressive until proven otherwise; an
+intramedullary lesion is inflammatory, infectious, vascular, or neoplastic. Categories
+overlap — an epidural abscess is both infectious <em>and</em> compressive.</p>
+<p><strong>Syndromes (localize before you image):</strong> complete cord syndrome, anterior cord syndrome
+(dissociated sensory loss — pain/temperature lost, vibration/proprioception spared),
+Brown-Séquard syndrome (ipsilateral weakness + proprioception loss, contralateral
+pain/temperature loss), central cord syndrome, and conus/cauda equina syndrome. Early cord
+injury is often <strong>flaccid and areflexic</strong> — neither absent hyperreflexia nor an initially
+indistinct sensory level excludes myelopathy, and flaccidity alone is not Guillain–Barré
+syndrome.</p>
+<p><strong>Pitfalls that mislead:</strong> enhancement, CSF pleocytosis, and raised protein do <strong>not</strong>
+reliably separate myelitis from mimics — spondylotic myelopathy can show pleocytosis in
+12.5% of cases and enhancement in up to 80%. Spinal cord infarction makes up 14–16% of
+cases labeled "transverse myelitis," and an early MRI can be normal in infarction.</p>
+<h2 id="rapid-approach">Rapid approach<a class="headerlink" href="#rapid-approach" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Stabilize and localize.</strong> Protect ventilation (cervical lesions) and perfusion — avoid
+   hypotension, especially if infarction is possible. Record a reproducible baseline: exact
+   onset and time to worst deficit, strength in all four limbs, tone, reflexes, plantars,
+   sensory level by pinprick/light touch plus vibration/proprioception, perineal sensation,
+   voluntary anal contraction, and bladder/bowel symptoms. Re-examine serially, including
+   before and after transport or intervention.</li>
+<li><strong>Image emergently — assume compression until proven otherwise.</strong> <a href="https://acsearch.acr.org/docs/69484/Narrative/">Urgent MRI of the clinically relevant spine</a> using noncontrast sequences, adding contrast per suspected cause and radiology protocol; image the <strong>whole spine</strong>
+   if cancer is suspected, because compression is often multilevel. If MRI is contraindicated, discuss urgent alternatives with radiology and spine surgery. For <a href="https://www.nice.org.uk/guidance/ng234/chapter/recommendations#imaging-investigations">suspected metastatic cord compression</a>, obtain CT in that setting. Reserve myelography for selected unresolved cases at a specialist center. Notify neurology early and involve neurosurgery/spine surgery
+   immediately when compression, hematoma, instability, or rapidly progressive deficits
+   are suspected — those discussions proceed while the workup continues. If MRI or spinal surgery is unavailable, arrange urgent transfer. <strong>Handoff</strong> — serial strength, bladder and respiratory findings, scan status, accepting surgeon or center and next exam.</li>
+<li><strong>Draw labs in parallel. Do not delay MRI.</strong> CBC, ESR/CRP, blood cultures if any
+   infection risk, coagulation studies, glucose, electrolytes. B12/copper come later for
+   subacute cases.</li>
+<li><strong>Treat the cause, in cause order:</strong> compression → surgery/steroids/antibiotics per
+   Step 1 below; infarction → perfusion + aorta; fistula → angiography, never steroids;
+   inflammatory → IVMP, then <abbr title="Plasma Exchange">PLEX</abbr> early where indicated.</li>
+<li><strong>Support and dispose:</strong> bladder scan/catheter for retention, respiratory monitoring
+   (vital capacity) in cervical lesions, DVT prophylaxis once bleeding risk allows,
+   spinal cord unit, and rehabilitation once stable.</li>
+</ol>
+<hr/>
+<h2 id="the-prescriptive-flow-what-i-want-done-in-order">The prescriptive flow (what I want done, in order)<a class="headerlink" href="#the-prescriptive-flow-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>ABCs + neuro baseline + sensory level</strong> (above). Admit; ICU for high cervical
+   lesions or rising edema.</li>
+<li><strong>Emergent MRI of the suspected level</strong> (whole spine for suspected metastatic compression or nonlocalizing disease). Discuss contrast with radiology. In suspected inflammatory disease add brain MRI with gadolinium once
+   compression is excluded, and orbits if there are visual symptoms.</li>
+<li><strong>If compressive, infectious, or vascular — treat that first (Step 1).</strong> Obtain urgent MRI to exclude compression/hematoma and assess infection/vascular mimics
+   before empiric myelitis steroids. <strong>MRI alone cannot exclude early infarction or every DAVF</strong>;
+   pursue <abbr title="Diffusion-Weighted Imaging">DWI</abbr>/repeat imaging/angiography when indicated without creating an unnecessary delay
+   in a convincing inflammatory emergency. Malignant compression is the exception: steroids
+   start on suspicion.</li>
+<li><strong>If inflammatory — IVMP 1,000 mg IV daily × 3–5 days</strong> (Step 2), with disease-specific
+   escalation and taper (table below). For severe <a href="../ms/nmosd/"><abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></a> myelitis, discuss upfront <abbr title="Plasma Exchange">PLEX</abbr> now. Arrange early apheresis if response to steroids is inadequate.</li>
+<li><strong>Second-tier workup in parallel once compression is excluded</strong> (CSF, antibodies,
+   systemic screen — see Workup).</li>
+<li><strong>Supportive care + disposition + rehabilitation</strong> (see Disposition). Re-image and
+   reconsider the diagnosis if the course breaks the tempo rules — progression beyond
+   3 weeks, or enhancement that persists, points away from demyelinating myelitis,
+   toward sarcoidosis in particular.</li>
+</ol>
+<h2 id="workup">Workup<a class="headerlink" href="#workup" title="Permanent link">¶</a></h2>
+<p><strong>Imaging:</strong> urgent MRI of the affected region, with contrast as indicated (whole spine if metastatic compression suspected);
+MRI brain with gadolinium; orbits if visual symptoms. Spinal angiography (DSA) is the
+gold standard for dural AV fistula. <abbr title="CT Angiography">CTA</abbr> of the aorta if dissection is possible. CT
+myelography only if MRI is impossible. For infarction: <abbr title="Diffusion-Weighted Imaging">DWI</abbr> — restricted diffusion appears
+before T2 change, in an anterior or watershed distribution, with no early enhancement;
+early enhancement argues against infarction. Associated vertebral body infarction or an
+adjacent arterial dissection/occlusion supports infarction.</p>
+<p><strong>CSF (after imaging excludes compression):</strong> cell count and differential, protein,
+glucose, paired oligoclonal bands/IgG index, cytology. Add Gram stain and culture plus
+viral PCR (HSV, VZV, enterovirus) when infection is possible.</p>
+<p><strong>Serum antibodies — cell-based assays, drawn before steroids/<abbr title="Plasma Exchange">PLEX</abbr> where feasible:</strong>
+<abbr title="Aquaporin-4">AQP4</abbr>-IgG by live cell-based assay (sensitivity &gt;80%, specificity &gt;99%; ELISA can give
+false-positive low titers — confirm on a cell-based assay if the picture is atypical;
+false negatives occur during immunosuppression or after <abbr title="Plasma Exchange">PLEX</abbr>, so retest off treatment or
+during a relapse; CSF <abbr title="Aquaporin-4">AQP4</abbr> testing adds little) and <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-IgG (live assays more specific
+than fixed; low-positive titers require phenotype/MRI support and exclusion of a better diagnosis; titers fluctuate and can be negative outside
+attacks in up to 57% of patients). Coexistence of both antibodies is rare.</p>
+<p><strong>Systemic screen:</strong> ANA, ENA (SSA/SSB), dsDNA, antiphospholipid antibodies, ACE, chest
+CT or PET for sarcoidosis, B12/copper (a normal B12 does not exclude deficiency — check
+MMA and homocysteine; nitrous oxide inactivates B12), HIV, syphilis; paraneoplastic panel
+if suspected. For infarction: echocardiography, lipids, diabetes workup.</p>
+<h2 id="inflammatory-myelitis-ms-vs-nmosd-vs-mogad">Inflammatory myelitis — MS vs <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> vs <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr><a class="headerlink" href="#inflammatory-myelitis-ms-vs-nmosd-vs-mogad" title="Permanent link">¶</a></h2>
+<p>The three diseases that dominate inflammatory myelitis, distinguished by lesion length
+and position, CSF oligoclonal bands, and cell-based antibody assays. Full disease pages:
+<a href="../ms/nmosd/"><abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></a>, <a href="../ms/mogad/"><abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr></a>, <a href="../ms/">MS</a>.</p>
+<p><strong>2015 <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> criteria (Wingerchuk et al.):</strong> <abbr title="Aquaporin-4">AQP4</abbr>-IgG positive — one core clinical
+characteristic plus exclusion of other diagnoses is enough; a single attack can establish
+the diagnosis. <abbr title="Aquaporin-4">AQP4</abbr>-IgG negative or unknown — two or more <em>different</em> core characteristics
+(dissemination in space; dissemination in time is <strong>not</strong> required), at least one of
+which must be optic neuritis, myelitis with <abbr title="Longitudinally Extensive Transverse Myelitis">LETM</abbr>, or area postrema syndrome with a dorsal
+medulla lesion, plus the additional MRI requirements, and exclusion of alternatives.
+Up to 40% of patients who were <abbr title="Aquaporin-4">AQP4</abbr>-negative turn out <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-IgG positive and are now
+classified as <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr>.</p>
+<p><strong>2023 international <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr> panel criteria — all three required:</strong> (1) one core clinical
+event — optic neuritis, myelitis, <abbr title="Acute Disseminated Encephalomyelitis">ADEM</abbr>, cerebral monofocal or polyfocal deficits,
+brainstem/cerebellar deficits, or cortical encephalitis; (2) positive <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-IgG on a
+cell-based assay — a clear positive (fixed-assay titer ≥1:100, or live-assay positive at
+its standard cutoff) needs no further support, while a low-positive, titer-unavailable, or
+CSF-only result requires at least one supporting clinical or MRI feature; (3) exclusion
+of better explanations, especially MS. For MS, apply the McDonald criteria once a typical
+clinically isolated syndrome is established and alternatives are unlikely.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Feature</th>
+<th scope="col">MS</th>
+<th scope="col"><abbr title="Aquaporin-4">AQP4</abbr>+ <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></th>
+<th scope="col"><abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Feature">Cord lesion length</td>
+<td data-col="MS">Under 1 segment, rarely more than 3; often several</td>
+<td data-col="AQP4+ NMOSD"><abbr title="Longitudinally Extensive Transverse Myelitis">LETM</abbr> (≥3 segments)</td>
+<td data-col="MOGAD"><abbr title="Longitudinally Extensive Transverse Myelitis">LETM</abbr> common; short lesions also occur</td>
+</tr>
+<tr>
+<td data-col="Feature">Axial / location</td>
+<td data-col="MS">Peripheral (dorsal/lateral), wedge-shaped; cervical</td>
+<td data-col="AQP4+ NMOSD">Central, cord swelling, bright spotty lesions; cervicothoracic</td>
+<td data-col="MOGAD">Gray matter only (H-sign); conus/caudal cord</td>
+</tr>
+<tr>
+<td data-col="Feature">Enhancement / evolution</td>
+<td data-col="MS">Focal or ring enhancement</td>
+<td data-col="AQP4+ NMOSD">Prominent, sometimes ring; lesions persist and cause atrophy</td>
+<td data-col="MOGAD">Often none; lesions often resolve</td>
+</tr>
+<tr>
+<td data-col="Feature">Brain MRI</td>
+<td data-col="MS">Periventricular, juxtacortical, Dawson fingers, inferior temporal lesions</td>
+<td data-col="AQP4+ NMOSD">Near ventricles and aqueduct, hypothalamus, dorsal medulla</td>
+<td data-col="MOGAD"><abbr title="Acute Disseminated Encephalomyelitis">ADEM</abbr>-like fluffy lesions, deep gray matter, cerebellar peduncles, leptomeningeal enhancement</td>
+</tr>
+<tr>
+<td data-col="Feature">CSF</td>
+<td data-col="MS">Oligoclonal bands 90–95%</td>
+<td data-col="AQP4+ NMOSD">Oligoclonal bands 20–30%; pleocytosis ~35%, sometimes neutrophils/eosinophils</td>
+<td data-col="MOGAD">Oligoclonal bands 10–20%; pleocytosis ~35%</td>
+</tr>
+<tr>
+<td data-col="Feature">Demographics / course</td>
+<td data-col="MS">Relapsing, can progress</td>
+<td data-col="AQP4+ NMOSD">Female:male ~9:1; severe attacks, incomplete recovery</td>
+<td data-col="MOGAD">Female:male ~1:1; ~50% monophasic; better recovery</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Other inflammatory causes:</strong></p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Cause</th>
+<th scope="col">Cord MRI</th>
+<th scope="col">Distinguishing clues</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Cause">Neurosarcoidosis</td>
+<td data-col="Cord MRI"><abbr title="Longitudinally Extensive Transverse Myelitis">LETM</abbr> (short lesions less often); long-lasting subpial/leptomeningeal enhancement, "trident sign" (dorsal subpial + central canal enhancement, axial)</td>
+<td data-col="Distinguishing clues">Subacute or progressive course beyond 3 weeks; low CSF glucose, raised CSF ACE, sometimes normal CSF; systemic disease</td>
+</tr>
+<tr>
+<td data-col="Cause">SLE</td>
+<td data-col="Cord MRI"><abbr title="Longitudinally Extensive Transverse Myelitis">LETM</abbr> with swelling, can span whole cord and medulla; gray-matter vs white-matter myelitis forms</td>
+<td data-col="Distinguishing clues">Antiphospholipid-related myelopathy (thoracic, patchy, little enhancement); check <abbr title="Aquaporin-4">AQP4</abbr> — overlap occurs</td>
+</tr>
+<tr>
+<td data-col="Cause">Sjögren syndrome</td>
+<td data-col="Cord MRI"><abbr title="Longitudinally Extensive Transverse Myelitis">LETM</abbr>, mostly cervical, can extend to medulla; confluent, enhancing</td>
+<td data-col="Distinguishing clues">Frequently overlaps with <abbr title="Aquaporin-4">AQP4</abbr>+ <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>; sicca/parotid/systemic disease, neuropathy; anti-SSA positivity alone does <strong>not</strong> prove Sjögren caused the lesion; no validated pathognomonic Sjögren MRI signature</td>
+</tr>
+<tr>
+<td data-col="Cause">Behçet disease</td>
+<td data-col="Cord MRI">Cervical or thoracic <abbr title="Longitudinally Extensive Transverse Myelitis">LETM</abbr> (short lesions less often); "bagel sign" (T2 center darker than a bright rim); enhancement uncommon</td>
+<td data-col="Distinguishing clues">Recurrent oral/genital ulcers, uveitis/retinal vasculitis, characteristic skin disease; CSF neutrophilic, lymphocytic, or mixed pleocytosis, OCBs usually absent; HLA-B51 is neither diagnostic nor exclusionary</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="management">Management<a class="headerlink" href="#management" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-treat-the-surgical-infectious-or-vascular-cause-first-before-any">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — treat the surgical, infectious, or vascular cause first (before any myelitis therapy)</p>
+<ul>
+<li><strong>Malignant spinal cord compression with neurological symptoms/signs — dexamethasone 16 mg PO (or equivalent parenteral dose) promptly, then 16 mg/day while awaiting surgery/radiotherapy</strong> (NICE NG234). <strong>Start on suspicion, even before imaging</strong>; taper after definitive treatment. Stop if compression/metastasis is excluded. Monitor glucose and provide gastric protection.
+  Steroids are a bridge to surgery and/or radiotherapy. In unexplained epidural
+  lesions, possible lymphoma is a reason for caution — hold steroids if lymphoma is
+  possible and the patient is stable enough to wait for tissue, because chemosensitive
+  tumors are managed differently.</li>
+<li><strong>Spinal epidural abscess — blood cultures first, then vancomycin + ceftriaxone
+  immediately.</strong> Use <strong>cefepime instead of ceftriaxone</strong> for people who inject drugs,
+  surgical-site infection, sepsis, or substantial neurologic deficits. Dosing
+  (verify renal function; pharmacy to dose): <strong>vancomycin 15–20 mg/kg IV q8–12h</strong>
+  by actual body weight in normal renal function; <strong>cefepime 2 g IV q8h</strong> when
+  CrCl &gt;60 mL/min, reduced or interval-extended in renal impairment. <strong>Urgent decompression for new/progressive deficits or significant compression</strong> —
+  consult immediately. <strong>Do not wait 48–72 hours</strong>; neurological status and delay to
+  source control affect recovery.
+  Withholding antibiotics until image-guided biopsy is reasonable <em>only</em> when the
+  patient is neurologically intact, not septic, has no cord compression on MRI, and
+  can be closely monitored.</li>
+<li><strong>Epidural hematoma — reverse the coagulopathy and decompress urgently.</strong></li>
+<li><strong>Disc herniation / spondylosis</strong> (the commonest extrinsic compression, mostly
+  cervical) — decompression per spine surgery; contributing factors include
+  malalignment, instability, and a congenitally narrow canal.</li>
+<li><strong>Spinal cord infarction — support perfusion and find the cause.</strong> No established universal reperfusion/antithrombotic regimen. Use neurology/vascular
+  assessment and the suspected mechanism; an observational aspirin-plus-LMWH regimen
+  is not a standard prescription. Evaluate the aorta
+  (<abbr title="CT Angiography">CTA</abbr> if dissection possible). Avoid hypotension.</li>
+<li><strong>Dural AV fistula — do NOT give steroids</strong> (rapid deterioration in about half of
+  patients). DSA is the gold standard; treatment is embolization or surgical
+  disconnection. Surgery is permanent; embolization is not possible if the feeder
+  also supplies the anterior spinal artery.</li>
+</ul>
+<p>→ Urgent imaging and clinical assessment support inflammatory myelitis, with compression
+excluded and infection/vascular mimics addressed → <strong>Step 2</strong>.</p>
+</div>
+<div class="admonition orderset" id="note-step-2-inflammatory-myelitis-ivmp-then-disease-specific-escalation-and-t">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — inflammatory myelitis: IVMP, then disease-specific escalation and taper</p>
+<ul>
+<li><strong>IVMP — methylprednisolone 1,000 mg IV daily for 3–5 days</strong> (children:
+  <strong>30 mg/kg/day, maximum 1 g</strong>). Equivalent high-dose oral steroids may work about as
+  well as IV.</li>
+<li><strong><abbr title="Aquaporin-4">AQP4</abbr>+ <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> — IVMP plus early or upfront <abbr title="Plasma Exchange">PLEX</abbr> for myelitis; myelitis responded
+  better to <abbr title="Plasma Exchange">PLEX</abbr> than to IVMP in one study.</strong> Start <abbr title="Plasma Exchange">PLEX</abbr> <strong>first-line or within days,
+  ideally within 2 days</strong>. Then <strong>prednisone 1 mg/kg/day, tapered to 10–15 mg/day over
+  2–3 weeks</strong>, with low-dose maintenance for <strong>3–6 months</strong> to prevent early relapse
+  until long-term immunotherapy takes effect. Untreated <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> attacks leave only
+  21.6% fully recovered — do not wait.</li>
+<li><strong><abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr> — IVMP; add early <abbr title="Plasma Exchange">PLEX</abbr> for severe or inadequately responding attacks.</strong> Rescue with <strong><abbr title="Plasma Exchange">PLEX</abbr> or <abbr title="Intravenous Immunoglobulin">IVIG</abbr></strong>
+  (<abbr title="Intravenous Immunoglobulin">IVIG</abbr> <strong>2 g/kg total over 2–5 days</strong>); apheresis within 4.5 days improved recovery,
+  and early escalation was linked to fewer relapses in children. <strong>Slow taper over up
+  to 6 months is common</strong> — relapses cluster below about <strong>10 mg prednisone</strong> and
+  within 2 months of stopping. <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr> usually responds well to steroids.</li>
+<li><strong>MS — IVMP alone in about 93% of cases; usually no taper.</strong> <abbr title="Plasma Exchange">PLEX</abbr> for severe attacks
+  that do not respond to steroids. MS attacks are usually milder than <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> attacks.</li>
+<li><strong><abbr title="Plasma Exchange">PLEX</abbr> regimen — about 5 exchanges, daily or every other day; up to 10 have been
+  used</strong> (pediatric reviews describe 5–7 exchanges over 2 weeks). Timing matters most:
+  earlier is better, and in steroid-refractory cases <abbr title="Plasma Exchange">PLEX</abbr> gave moderate to marked
+  improvement in 42% vs 6% with sham.</li>
+<li><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> — 2 g/kg total over 2–5 days</strong>, as rescue when steroids fail and as an
+  alternative to <abbr title="Plasma Exchange">PLEX</abbr> mainly in <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr> and children. Its role in adult <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> or MS
+  myelitis is limited.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-mimics-and-refractory-disease">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — mimics and refractory disease</p>
+<ul>
+<li><strong>B12 / copper deficiency myelopathy — replace urgently; it halts or improves with
+  replacement, and delayed treatment leaves residual deficits.</strong> Check MMA and
+  homocysteine when B12 is normal, and copper, ceruloplasmin, and zinc (zinc excess,
+  e.g. denture cream, drives copper deficiency). B12 deficiency shows dorsal-column
+  sensory ataxia and spasticity, often with neuropathy, and symmetric posterior or
+  lateral column T2 signal, usually thoracic, rarely enhancing. Copper deficiency
+  looks identical. <em>Replacement dosing was not pinned in this research round — use
+  local protocol and verify before prescribing.</em></li>
+<li><strong>Infectious myelopathy — HSV, VZV, CMV, <abbr title="Epstein-Barr Virus">EBV</abbr>, West Nile virus, Borrelia, TB,
+  syphilis, histoplasma, HIV, HTLV-1.</strong> Clues: fever, immunosuppression, CSF
+  pleocytosis, positive serology/PCR. Treat the organism; do not anchor on steroids.</li>
+<li><strong>Sarcoid / SLE / Sjögren / Behçet</strong> — disease-specific workup and rheumatology;
+  see the table above. Worsening beyond 3 weeks or persistently enhancing lesions
+  should re-open the sarcoid question.</li>
+<li><strong>Other mimics to exclude:</strong> intramedullary neoplasm or lymphoma, paraneoplastic
+  myelopathy (tract-specific lesions; Hu, CRMP5, amphiphysin antibodies), delayed
+  radiation myelopathy, hematomyelia, hereditary myeloneuropathies (chronic
+  presentations).</li>
+<li><strong>Refractory inflammatory myelitis</strong> — if appropriately delivered therapies
+  repeatedly fail, reconsider the diagnosis before adding more immunotherapy.</li>
+</ul>
+</div>
+<div class="admonition warning" id="note-avoid">
+<p aria-level="3" class="admonition-title" role="heading">Avoid</p>
+<ul>
+<li><strong>Empiric steroids for "transverse myelitis" before MRI</strong> — compression, abscess,
+  hematoma, and ischemia must be excluded first (malignant compression on suspicion
+  is the exception). Steroids can blur the diagnosis and, in DAVF, cause rapid,
+  lasting worsening.</li>
+<li><strong>MS disease-modifying drugs in <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> — interferon-β, natalizumab, fingolimod and
+  other <abbr title="Sphingosine-1-Phosphate">S1P</abbr> modulators, alemtuzumab, and dimethyl fumarate</strong> have been reported to
+  trigger severe attacks. Do not start an MS <abbr title="Disease-Modifying Therapy">DMT</abbr> until <abbr title="Aquaporin-4">AQP4</abbr>-IgG is back.
+  Glatiramer acetate is a different case: it is <em>ineffective</em> at preventing <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>
+  attacks rather than a reported exacerbation trigger.</li>
+<li><strong>Anchoring on enhancement or CSF pleocytosis</strong> to call something myelitis — see
+  Pitfalls above.</li>
+</ul>
+</div>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p>Urgent MRI, surgery and inpatient rescue treatment should not wait for routine outpatient <abbr title="Prior Authorization">PA</abbr>. Continuing immune treatment, outpatient <abbr title="Plasma Exchange">PLEX</abbr>/infusions and rehabilitation require their own benefit/site review. Use the cause-specific diagnosis and evidence; “myelopathy” alone does not establish every drug indication.</p>
+<p><a href="../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
+<p><strong>Admit with neurosurgical access; ICU for high cervical lesions or rising edema.</strong>
+Neuro checks must include respiratory function (vital capacity) in cervical lesions.
+Transfer early if surgery is unavailable. After stabilization, a dedicated spinal cord
+unit plans care for respiration, mobility, voiding and bowel, spasticity, autonomic
+dysfunction, and pressure-injury prevention.</p>
+<ul>
+<li><strong>Bladder and bowel:</strong> check the post-void residual or place an indwelling catheter for
+  retention in the acute phase; move to intermittent catheterization (or suprapubic
+  catheter when needed) plus a scheduled laxative and bowel program. (Specific PVR
+  thresholds and timing of catheter removal were not addressed in the sources used here.)</li>
+<li>
+<p><strong>DVT prophylaxis:</strong> use mechanical prophylaxis while bleeding risk prohibits anticoagulant prophylaxis, then start LMWH when the spine/surgical team judges it safe. Adjust for renal function, weight, procedures, and bleeding. Select duration with the spinal cord rehabilitation team according to mobility and VTE risk; do not prescribe an extended course from an incompletely captured research regimen.</p>
+</li>
+<li>
+<p><strong>Rehabilitation:</strong> start mobilization and rehabilitation once the patient is medically
+  and surgically stable, ideally during the acute admission in a spinal cord unit, then
+  move to secondary rehabilitation. Specific timing trials for non-traumatic myelopathy
+  are limited.</p>
+</li>
+</ul>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Cause</th>
+<th scope="col">Prognosis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Cause">Epidural abscess</td>
+<td data-col="Prognosis"><strong>Emergency spine/ID assessment and prompt source control</strong>; do not use a 48–72h window as permission to wait</td>
+</tr>
+<tr>
+<td data-col="Cause">Metastatic compression</td>
+<td data-col="Prognosis">Prompt treatment prevents paralysis; function before treatment drives outcome</td>
+</tr>
+<tr>
+<td data-col="Cause">Spinal cord infarction</td>
+<td data-col="Prognosis">Outcome varies with initial severity and cause; substantial late recovery is possible. Avoid applying a single cohort’s outcome percentage to every patient</td>
+</tr>
+<tr>
+<td data-col="Cause">Dural AV fistula</td>
+<td data-col="Prognosis">Treatable; strength and gait improve more than pain or sphincter function; delay causes permanent deficit</td>
+</tr>
+<tr>
+<td data-col="Cause">B12 / copper deficiency</td>
+<td data-col="Prognosis">Halts or improves with replacement; delayed treatment leaves residual deficits</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> A new cord syndrome requires urgent care/transfer. Subsequently document mobility, hand function, bladder/bowel, sensation and respiratory support.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> Retention depends on cause, residual function and recovery; inflammatory demyelination, trauma, tumor and permanent paralysis invoke different standards. Use the <a href="../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> Assess recurrence, need for assistance, autonomic risk and access to rehabilitation/specialty care. Immunotherapy and anticoagulation create separate medication issues. See <a href="../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><em>Written from primary guidelines and trials; source articles are a reading list, not copied.</em></p>
+<ul>
+<li><strong>Compression first, always.</strong> The 2026 ACR Appropriateness Criteria update keeps extrinsic
+  cord compression as the first thing to exclude in acute-onset myelopathy, with MRI of the
+  affected spinal region with contrast as indicated, and the whole spine when cancer is
+  suspected, because multilevel compression is common.</li>
+<li><strong>Tempo + compartment beats any single test.</strong> Hyperacute onset points vascular;
+  hours-to-days under 3 weeks points inflammatory; beyond 3 weeks it is almost never
+  transverse myelitis. Enhancement and CSF pleocytosis do not separate myelitis from
+  spondylotic mimics.</li>
+<li><strong><abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> is the time-critical inflammatory myelitis.</strong> Untreated attacks leave only 21.6%
+  fully recovered, and <abbr title="Plasma Exchange">PLEX</abbr> belongs first-line or within days — ideally within 2 — not as
+  a salvage after weeks of steroids. <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr> is the mirror image: steroid-responsive, slow
+  taper over up to 6 months, relapses clustering below ~10 mg prednisone.</li>
+<li><strong>Steroids are dangerous in the wrong myelopathy.</strong> Empiric steroids before MRI risk
+  masking lymphoma and worsening a dural AV fistula (rapid deterioration in about half);
+  malignant cord compression is the one setting where steroids start on suspicion.</li>
+<li><strong>Antibody assay quality decides the diagnosis.</strong> Live cell-based <abbr title="Aquaporin-4">AQP4</abbr>-IgG (sensitivity<blockquote>
+<p>80%, specificity &gt;99%) and <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-IgG with the ≥1:100 clear-positive threshold — ELISA
+  low titers and off-attack <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr> titers mislead in both directions.</p>
+</blockquote>
+</li>
+<li><strong>Supportive care is outcome care.</strong> Bladder/bowel programs, LMWH within 72 hours when
+  safe, a spinal cord unit, and rehabilitation starting once stable — with prognosis set
+  by cause and by function before treatment, especially in metastatic compression and
+  infarction (severity at nadir strongly influences recovery; a single cohort percentage is not a universal prognosis).</li>
+</ul>
+<p><strong>Key sources:</strong> ACR Appropriateness Criteria Myelopathy 2026 Update; Wingerchuk et al.
+2015 <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> criteria; 2023 international <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr> panel criteria (Banwell et al., <em>Lancet
+Neurology</em>); JAMA Neurology 2019 <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr> myelitis comparison; Ciccarelli et al., <em>Lancet
+Neurology</em> 2019; Cortese et al., <em>Neurology</em> 2023; MENACTRIMS <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> consensus (<em>CNS Drugs</em>
+2026); NEJM spinal epidural abscess review (April 23, 2026); Essibayi et al., spinal dural
+AV fistulas (<em>Neurology</em> 2023).</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Expert Panel on Neurological Imaging, Peckham M, Hutchins TA, et al. <a href="https://doi.org/10.1016/j.jacr.2026.06.003"><em>ACR Appropriateness
+   Criteria® Myelopathy: 2026 Update. J Am Coll Radiol. 2026</em></a>
+   — compression first. MRI protocols vary with the differential.</li>
+<li>Wingerchuk DM, et al. <em>International consensus diagnostic criteria for neuromyelitis optica
+   spectrum disorders. Neurology. 2015</em> — the 2015 <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> criteria used on this page.</li>
+<li>Banwell B, et al. <em>Diagnosis of myelin oligodendrocyte glycoprotein antibody-associated
+   disease: International <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr> Panel proposed criteria. Lancet Neurol. 2023</em> — the 2023
+   <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr> criteria used on this page.</li>
+<li><em>Clinical, Radiologic, and Prognostic Features of Myelitis Associated With Myelin
+   Oligodendrocyte Glycoprotein Autoantibody. JAMA Neurol. 2019</em> — H-sign, little
+   enhancement in <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr> myelitis vs swollen central <abbr title="Longitudinally Extensive Transverse Myelitis">LETM</abbr> in <abbr title="Aquaporin-4">AQP4</abbr> disease vs short peripheral
+   MS lesions.</li>
+<li>Ciccarelli O, Cohen JA, Reingold SC, Weinshenker BG, et al. <em>Spinal Cord Involvement in
+   Multiple Sclerosis and Neuromyelitis Optica Spectrum Disorders. Lancet Neurol. 2019.</em></li>
+<li>Cortese R, Prados Carrasco F, Tur C, et al. <em>Differentiating Multiple Sclerosis From
+   <abbr title="Aquaporin-4">AQP4</abbr>-Neuromyelitis Optica Spectrum Disorder and <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-Antibody Disease With Imaging.
+   Neurology. 2023.</em></li>
+<li>Yamout B, Gouider R, Al-Roughani R, et al. <em>Consensus Recommendations for the Diagnosis and
+   Treatment of Neuromyelitis Optica Spectrum Disorders (<abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>): The MENACTRIMS Guidelines.
+   CNS Drugs. 2026</em> — <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> oral taper and low-dose maintenance framing.</li>
+<li><em>Spinal Epidural Abscess. N Engl J Med. 2026</em> (review; surgical-vs-nonoperative decision
+   figure April 23, 2026) — abscess antibiotics, biopsy-deferral conditions, 48–72 h
+   decompression window.</li>
+<li>Essibayi MA, Srinivasan VM, Catapano JS, Graffeo CS, Lawton MT. <em>Spinal Dorsal Intradural
+   Arteriovenous Fistulas: Natural History, Imaging, and Management. Neurology. 2023</em> —
+   DAVF clues, missing-piece sign, DSA and disconnection.</li>
+<li><em>Long-Term Outcomes After Periprocedural and Spontaneous Spinal Cord Infarctions:
+    A Population-Based Cohort Study</em> — infarction prognosis.</li>
+<li><a href="../military/tricare/">Official TRICARE sources, retrieved forms and access limits</a>.</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-step-1-treat-the-surgical-infectious-or-vascular-cause-first-before-any">Escalate</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-red-flags-escalate-immediately" class="toc">Red flags — escalate immediately</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#inflammatory-myelitis-ms-vs-nmosd-vs-mogad" class="toc">Inflammatory myelitis — MS vs NMOSD vs MOGAD</a><a href="#management" class="toc">Management</a><a href="#note-step-1-treat-the-surgical-infectious-or-vascular-cause-first-before-any" class="toc">Step 1 — treat the surgical, infectious, or vascular cause first (before any myelitis therapy)</a><a href="#note-step-2-inflammatory-myelitis-ivmp-then-disease-specific-escalation-and-t" class="toc">Step 2 — inflammatory myelitis: IVMP, then disease-specific escalation and taper</a><a href="#note-step-3-mimics-and-refractory-disease" class="toc">Step 3 — mimics and refractory disease</a><a href="#note-avoid" class="toc">Avoid</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

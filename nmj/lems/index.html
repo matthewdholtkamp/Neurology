@@ -1,0 +1,505 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>— LEMS · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/nmj/lems/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Lambert-Eaton myasthenic syndrome (LEMS)</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#the-prescriptive-flow-what-i-want-done-in-order">First steps</a>
+      
+      <a class="red" href="#note-lems-is-a-paraneoplastic-red-flag-until-proven-otherwise">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#the-prescriptive-flow-what-i-want-done-in-order">Do now</a>
+  
+    <a href="#diagnosis">Screening</a>
+  
+    <a href="#note-step-2-treat-the-underlying-driver">Next steps</a>
+  
+</nav>
+
+  <a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-lems-is-a-paraneoplastic-red-flag-until-proven-otherwise" class="toc">LEMS is a paraneoplastic red flag until proven otherwise</a><a href="#the-triad-that-separates-it-from-mg" class="toc">The triad that separates it from MG</a><a href="#diagnosis" class="toc">Diagnosis</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#treatment" class="toc">Treatment</a><a href="#note-step-1-symptomatic-amifampridine" class="toc">Step 1 — symptomatic: amifampridine</a><a href="#note-step-2-treat-the-underlying-driver" class="toc">Step 2 — treat the underlying driver</a><a href="#note-do-not-extrapolate-the-myasthenia-biologics-to-lems" class="toc">Do not extrapolate the myasthenia biologics to LEMS</a><a href="#note-two-exposures-that-catch-lems-patients-out" class="toc">Two exposures that catch LEMS patients out</a><a href="#note-same-nmj-drug-cautions-as-mg" class="toc">Same NMJ-drug cautions as MG</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-step-1-symptomatic-amifampridine" class="toc">Step 1 — symptomatic: amifampridine</a><a href="#note-step-2-treat-the-underlying-driver" class="toc">Step 2 — treat the underlying driver</a>
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="lambert-eaton-myasthenic-syndrome-lems">Lambert-Eaton myasthenic syndrome (<abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>)<a class="headerlink" href="#lambert-eaton-myasthenic-syndrome-lems" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: August 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> an antibody attack on <strong>presynaptic</strong> voltage-gated calcium channels that throttles
+acetylcholine <em>release</em> — proximal weakness, autonomic dysfunction, and hyporeflexia. Half the time
+it is the first sign of a <strong>small-cell lung cancer.</strong></p>
+<p><strong>Who this is for:</strong> anyone working up proximal weakness that looks like myasthenia but isn't
+behaving — and the reason the page exists is that <strong>finding <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> means starting a cancer hunt.</strong></p>
+<div class="admonition danger" id="note-lems-is-a-paraneoplastic-red-flag-until-proven-otherwise">
+<p aria-level="3" class="admonition-title" role="heading">🚩 <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> is a paraneoplastic red flag until proven otherwise</p>
+<p><strong>~50–60% of <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> is paraneoplastic, and the tumor is almost always small-cell lung cancer
+(<abbr title="Small-Cell Lung Cancer">SCLC</abbr>).</strong> The neurologic syndrome frequently <strong>precedes the cancer diagnosis by months to
+years</strong> — so a new <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> diagnosis is a mandate to search, and to keep searching if the first
+scan is clean.</p>
+<ul>
+<li>
+<p><strong>Begin with high-quality chest CT</strong>; add <strong>FDG-PET/CT</strong> when initial imaging is negative
+  or equivocal and suspicion remains, or under the specialist’s high-risk screening plan.
+  Do not infer that every patient needs simultaneous CT and PET from a small sensitivity series.
+  A chest radiograph is inadequate to exclude <abbr title="Small-Cell Lung Cancer">SCLC</abbr>.</p>
+</li>
+<li>
+<p><strong>Repeat imaging every 4–6 months for 2 years</strong> if the initial search is negative (2021
+  PNS-Care criteria for high-risk phenotypes) — the tumor may not yet be radiologically
+  visible.</p>
+</li>
+<li><strong>Two years is a common initial surveillance framework, not a guarantee of no future cancer:</strong> 91–92% of SCLCs are found within 3 months of the
+  <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> diagnosis and <strong>96% within 1 year.</strong> Detections beyond 2 years occurred almost entirely
+  in patients who had been screened inadequately.</li>
+<li><strong>The strongest single risk factor is smoking.</strong> A smoker with <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> has <abbr title="Small-Cell Lung Cancer">SCLC</abbr> until proven
+  otherwise.</li>
+</ul>
+</div>
+<h2 id="the-triad-that-separates-it-from-mg">The triad that separates it from <abbr title="Myasthenia Gravis">MG</abbr><a class="headerlink" href="#the-triad-that-separates-it-from-mg" title="Permanent link">¶</a></h2>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Feature</th>
+<th scope="col"><abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr></th>
+<th scope="col">Myasthenia gravis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Feature"><strong>Weakness pattern</strong></td>
+<td data-col="LEMS"><strong>Proximal, legs &gt; arms</strong>; gait first</td>
+<td data-col="Myasthenia gravis">Ocular/bulbar first; fatigable</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>On brief exercise</strong></td>
+<td data-col="LEMS"><strong>Transiently <em>improves</em></strong> (post-exercise facilitation)</td>
+<td data-col="Myasthenia gravis">Worsens</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Reflexes</strong></td>
+<td data-col="LEMS"><strong>Reduced or absent</strong> — and may <strong>return after exercise</strong></td>
+<td data-col="Myasthenia gravis">Normal</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Autonomic features</strong></td>
+<td data-col="LEMS"><strong>Prominent</strong> — dry mouth, erectile dysfunction, constipation, orthostasis</td>
+<td data-col="Myasthenia gravis">Absent</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Ocular involvement</strong></td>
+<td data-col="LEMS">Mild or late</td>
+<td data-col="Myasthenia gravis">Common, early</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Antibody</strong></td>
+<td data-col="LEMS"><strong>P/Q-type <abbr title="Voltage-Gated Calcium Channel">VGCC</abbr></strong> (~90%; near 100% in <abbr title="Small-Cell Lung Cancer">SCLC</abbr>-associated disease)</td>
+<td data-col="Myasthenia gravis"><abbr title="Acetylcholine Receptor">AChR</abbr> / <abbr title="Muscle-Specific Kinase">MuSK</abbr></td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Cancer link</strong></td>
+<td data-col="LEMS"><strong><abbr title="Small-Cell Lung Cancer">SCLC</abbr> in ~50–60%</strong></td>
+<td data-col="Myasthenia gravis">Thymoma in 10–15%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The counterintuitive sign:</strong> strength and reflexes that <strong>improve after a few seconds of
+exercise</strong> (facilitation) point to <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>, not <abbr title="Myasthenia Gravis">MG</abbr>. Dry mouth is the most consistent autonomic clue and
+is easy to ask about.</p>
+<h2 id="diagnosis">Diagnosis<a class="headerlink" href="#diagnosis" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Serology — P/Q-type voltage-gated calcium channel (<abbr title="Voltage-Gated Calcium Channel">VGCC</abbr>) antibody</strong>, positive in <strong>~90%</strong>
+  (range 85–95%; approaching 100% in <abbr title="Small-Cell Lung Cancer">SCLC</abbr>-associated disease, ~91% in non-cancer <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>).<ul>
+<li><strong>Do not order N-type <abbr title="Voltage-Gated Calcium Channel">VGCC</abbr> antibody</strong> — it lacks diagnostic value in <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>.</li>
+<li><strong>P/Q-type positivity does not distinguish paraneoplastic from non-paraneoplastic disease</strong>
+  and has no role in cancer risk stratification. <strong>SOX1 antibody does</strong> — 95% specific but only
+  65% sensitive for <abbr title="Small-Cell Lung Cancer">SCLC</abbr>-<abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>, so a positive result is informative and a negative one is not.</li>
+</ul>
+</li>
+<li><strong>Electrodiagnostics are characteristic and confirmatory:</strong><ul>
+<li><strong>Low baseline <abbr title="Compound Muscle Action Potential">CMAP</abbr> amplitude.</strong></li>
+<li><strong>Decrement on low-frequency (2–5 Hz, usually 3 Hz) <abbr title="Repetitive Nerve Stimulation">RNS</abbr></strong>, ≥10% — like <abbr title="Myasthenia Gravis">MG</abbr>, present in 94–98%
+  but not specific.</li>
+<li><strong>But marked facilitation — <abbr title="Compound Muscle Action Potential">CMAP</abbr> amplitude increase ≥60%</strong> after 10 seconds of maximal
+  exercise or after 20 Hz stimulation. <strong>Use ≥60% as the operating threshold</strong> (97% sensitive,
+  99% specific); the older ≥100% cut-off is more specific but misses 4–16%. This post-exercise
+  facilitation is the signature and distinguishes it from <abbr title="Myasthenia Gravis">MG</abbr>.</li>
+<li><strong>High-frequency (20–50 Hz) stimulation works but is very painful — avoid it when
+  post-exercise testing is feasible.</strong></li>
+<li><strong>A subtler discriminator:</strong> on low-frequency <abbr title="Repetitive Nerve Stimulation">RNS</abbr> the decrement nadir falls at the
+  <strong>7th–10th stimulus in <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> vs the 4th–5th in <abbr title="Myasthenia Gravis">MG</abbr></strong> (cut-off 6.5, AUC 0.90).</li>
+</ul>
+</li>
+<li>
+<p><strong>The DELTA-P score</strong> stratifies <abbr title="Small-Cell Lung Cancer">SCLC</abbr> risk and guides how aggressively to hunt — <strong>1 point each,
+  maximum 6</strong>, assessed at onset or within 3 months:</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Component</th>
+<th scope="col"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Component">Age at onset <strong>≥50 years</strong></td>
+<td data-col="">1</td>
+</tr>
+<tr>
+<td data-col="Component"><strong>Smoking</strong> at diagnosis</td>
+<td data-col="">1</td>
+</tr>
+<tr>
+<td data-col="Component"><strong>Weight loss ≥5%</strong></td>
+<td data-col="">1</td>
+</tr>
+<tr>
+<td data-col="Component"><strong>Bulbar involvement</strong></td>
+<td data-col="">1</td>
+</tr>
+<tr>
+<td data-col="Component"><strong>Erectile dysfunction</strong> (males)</td>
+<td data-col="">1</td>
+</tr>
+<tr>
+<td data-col="Component"><strong>Karnofsky performance status &lt;70</strong></td>
+<td data-col="">1</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>0–1 → 0–2.6% probability of <abbr title="Small-Cell Lung Cancer">SCLC</abbr>; 4–6 → 83.9–100%.</strong> Prospective validation AUC <strong>82.5%</strong>
+(the 94% figure comes from the derivation cohort and overstates real-world performance).
+<strong>The score shortens the surveillance interval — it never cancels the search.</strong> Every <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>
+patient is screened regardless of score.</p>
+</li>
+</ul>
+<hr/>
+<h2 id="the-prescriptive-flow-what-i-want-done-in-order">The prescriptive flow (what I want done, in order)<a class="headerlink" href="#the-prescriptive-flow-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Recognize the triad</strong> — proximal weakness + autonomic features + hyporeflexia, with
+   facilitation.</li>
+<li><strong>Confirm</strong> — <abbr title="Voltage-Gated Calcium Channel">VGCC</abbr> antibody + <abbr title="Electrodiagnostics">EDx</abbr> showing post-exercise facilitation.</li>
+<li><strong>Hunt for cancer — this is the priority.</strong> CT chest, PET/CT when indicated → risk-adapted repeat imaging, often every 4–6
+   months for 2 years in high-risk patients. Score DELTA-P to set the interval, not to decide whether to look.
+   Assign the next scan and reviewer even after negative initial imaging. New concerning symptoms warrant earlier review.</li>
+<li><strong>Treat symptoms</strong> — amifampridine, in divided doses. Titrate to function and tolerability within the local product limits.</li>
+<li><strong>Treat the cause</strong> — the tumor (paraneoplastic) or immunotherapy (autoimmune/non-tumor).</li>
+<li><strong>Military disposition</strong> — and note that a paraneoplastic <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> is a cancer diagnosis first.</li>
+</ol>
+<h2 id="treatment">Treatment<a class="headerlink" href="#treatment" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-symptomatic-amifampridine">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — symptomatic: amifampridine</p>
+<p><strong>Amifampridine (3,4-diaminopyridine; Firdapse)</strong> — the <strong>FDA-approved first-line symptomatic
+therapy</strong> (2018; label covers <strong>adults and children ≥6 years</strong>). A potassium-channel blocker
+that prolongs the presynaptic action potential, increasing calcium influx and ACh release.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Adults / ≥45 kg</th>
+<th scope="col">Children &lt;45 kg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col=""><strong>Start</strong></td>
+<td data-col="Adults / ≥45 kg"><strong>15–30 mg/day</strong></td>
+<td data-col="Children &lt;45 kg"><strong>5–15 mg/day</strong></td>
+</tr>
+<tr>
+<td data-col=""><strong>Titrate</strong></td>
+<td data-col="Adults / ≥45 kg"><strong>+5 mg/day every 3–4 days</strong></td>
+<td data-col="Children &lt;45 kg"><strong>+2.5 mg/day every 3–4 days</strong></td>
+</tr>
+<tr>
+<td data-col=""><strong>Max single dose</strong></td>
+<td data-col="Adults / ≥45 kg"><strong>20 mg</strong></td>
+<td data-col="Children &lt;45 kg"><strong>10 mg</strong></td>
+</tr>
+<tr>
+<td data-col=""><strong>Max daily</strong></td>
+<td data-col="Adults / ≥45 kg"><strong>100 mg (US label)</strong></td>
+<td data-col="Children &lt;45 kg"><strong>50 mg</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Divided dosing is mandatory, not stylistic — 3–5 times daily.</strong> The half-life is <strong>1.8–2.5
+  hours</strong> (Tmax 20 min–1 h), so twice-daily dosing produces symptomatic troughs. Patients feel
+  each dose within the hour.</li>
+<li><strong>Choose the correct label before titrating.</strong> For adults the <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f015fe60-3128-4a43-8c31-19fc6b5def3f">US label</a> caps a single dose at <strong>20 mg</strong> and the daily total at <strong>100 mg</strong>. A ceiling is not a target. In the EU the <a href="https://www.ema.europa.eu/en/documents/product-information/firdapse-epar-product-information_en.pdf">EMA product information, sections 4.2 and 4.4</a> specifies <strong>60 mg/day maximum</strong> in 3–4 divided doses, up to 20 mg per dose, with ECG monitoring at initiation and annually.</li>
+<li><strong>Lower the starting dose</strong> in <strong>renal impairment (CLcr 15–90)</strong>, <strong>any hepatic impairment</strong>,
+  <strong>age ≥65</strong>, and — most importantly — <strong>NAT2 poor metabolizers.</strong> <em>No dosing recommendation
+  exists for ESRD or dialysis; it has not been studied.</em></li>
+<li><strong>NAT2 status matters more than renal function, and it is not a rare edge case.</strong> Poor
+  acetylators have <strong>3.5–4.5× the Cmax and 5.6–9× the AUC</strong> of rapid acetylators. Prevalence is
+  <strong>40–60% in White and African American populations</strong>, 10–30% in Japanese, Chinese and Korean
+  populations. Start low.</li>
+<li><strong>Check seizure history before prescribing.</strong> Under the US label, previous seizure or hypersensitivity to amifampridine or another aminopyridine is a contraindication. Review drugs that lower seizure threshold. Seizures have occurred at recommended doses even without a prior seizure history.</li>
+<li><strong>Expect paresthesia — it is the commonest adverse effect at 62%.</strong> Perioral and digital,
+  starting within minutes of a ≥10 mg dose and lasting 5–10 minutes. Warn the patient in
+  advance; most come to treat it as a marker that the dose has landed rather than a reason to
+  stop. Also &gt;10%: URI 33%; abdominal pain, nausea, diarrhea, headache, elevated LFTs and back
+  pain ~14% each.</li>
+<li><strong>In children, watch weight</strong> — clinically significant weight loss occurred at doses
+  ≥60 mg/day.</li>
+</ul>
+</div>
+<div class="admonition tip" id="note-pyridostigmine-not-a-substitute-but-worth-a-trial-as-an-add-on">
+<p aria-level="3" class="admonition-title" role="heading">Pyridostigmine — not a substitute, but worth a trial as an add-on</p>
+<p>The page used to say it "adds little," which is stronger than the evidence supports. <strong>The only
+randomized trial was intravenous, single-dose, and enrolled 9 patients</strong> (pyridostigmine alone
+was no better than placebo, and adding it to IV <abbr title="3,4-Diaminopyridine (amifampridine)">3,4-DAP</abbr> conferred no extra benefit). <strong>Chronic
+oral co-administration has never been randomized</strong>, and the observational signal runs the other
+way: <strong>68% of a long-term cohort used it and 67% reported subjective benefit</strong>, and 13 of 25
+patients in an open-label extension improved further when it was added.</p>
+<p><strong>Reasonable position: amifampridine first and always; a trial of oral pyridostigmine is
+justified in incomplete responders</strong>, where the risk is low and the potential benefit real.</p>
+</div>
+<div class="admonition orderset" id="note-step-2-treat-the-underlying-driver">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — treat the underlying driver</p>
+<p><strong>Paraneoplastic <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>: treat the <abbr title="Small-Cell Lung Cancer">SCLC</abbr>.</strong> Cancer treatment improves the neurologic syndrome —
+7 of 11 patients surviving &gt;2 months after tumor therapy improved substantially, one to
+complete remission at 7 years, though in 3 the improvement was transient. <strong>A pretreatment <abbr title="Compound Muscle Action Potential">CMAP</abbr>
+amplitude &gt;3.0 mV predicts a better neurologic outcome.</strong> Expect <strong>6–12 months</strong>, not weeks.</p>
+<p><strong>Non-tumor (autoimmune) <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>: immunotherapy.</strong> Be honest with yourself about the evidence —
+<strong>no randomized trial exists for any oral immunosuppressant, or for plasma exchange, in <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>.</strong></p>
+<ul>
+<li><strong>Prednisone + azathioprine</strong> — first-line immunosuppression, open-label evidence only.
+  Needed in <strong>70% of non-tumor</strong> <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> vs 44% of <abbr title="Small-Cell Lung Cancer">SCLC</abbr>-<abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>. The regimen behind the best-reported
+  results is <strong>prednisolone 60–100 mg on alternate days plus azathioprine 2.5 mg/kg/day</strong>
+  (near-complete remission in 3 of 6 non-cancer patients within 6–12 months). <strong>Check <abbr title="Thiopurine Methyltransferase">TPMT</abbr> and
+  NUDT15 before azathioprine</strong>, and monitor CBC — see the <a href="../#immunotherapy-tiers"><abbr title="Myasthenia Gravis">MG</abbr> page</a>
+  for the full monitoring schedule and the allopurinol interaction. <strong>Mycophenolate mofetil
+  1,000 mg PO BID</strong> is a reasonable substitute if azathioprine is not tolerated, but has <strong>no
+  <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>-specific data at all</strong> — and carries a boxed warning for embryofetal toxicity.</li>
+<li><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr> 2 g/kg over 2 days</strong> — the one crossover RCT (n=9) showed significant limb, bulbar and
+  respiratory gains with a fall in <abbr title="Voltage-Gated Calcium Channel">VGCC</abbr> titre; <strong>peak at 2–4 weeks, declining by 8.</strong> An acute
+  or bridging option; selected refractory patients may receive individualized maintenance,
+  with limited supporting evidence.</li>
+<li><strong>Plasma exchange</strong> — open-label only; 8 of 9 responded, peak at 10–15 days. For acute severe
+  or rapidly progressive weakness.</li>
+<li><strong>Rituximab</strong> — fourth-line, for refractory disease, on case-level evidence only. <strong>No
+  <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>-specific protocol exists</strong>; the borrowed <abbr title="Myasthenia Gravis">MG</abbr> regimens are <strong>375 mg/m² IV weekly × 4</strong> or
+  <strong>1 g IV × 2 doses two weeks apart.</strong> Off-label. <strong>Screen HBsAg and anti-HBc before the first
+  dose</strong> — boxed warning.</li>
+<li><strong>Give it time.</strong> Treatment effect on functional scales is generally reached at <strong>6–12
+  months</strong>; escalating before then is usually premature. Treatment is typically indefinite, but
+  sustained remission does occur — 5 of 63 patients stopped everything at a median of 4 years
+  and stayed in remission for a median of 12 — so <strong>a cautious withdrawal trial is reasonable
+  in durable remission.</strong></li>
+</ul>
+</div>
+<div class="admonition warning" id="note-do-not-extrapolate-the-myasthenia-biologics-to-lems">
+<p aria-level="3" class="admonition-title" role="heading">Do not extrapolate the myasthenia biologics to <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr></p>
+<p>None of the agents that reorganized <abbr title="Myasthenia Gravis">MG</abbr> care has been trialed in <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>. For <strong>complement
+inhibitors (eculizumab, ravulizumab, zilucoplan) this is a mechanistic mismatch, not merely a
+gap in the evidence</strong> — <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> neuromuscular junctions do not show complement deposits, <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> IgG
+works just as well in C5-deficient mice, and complement-incapable F(ab')₂ fragments transfer
+the phenotype. The mechanism is <strong>cross-linking and depletion of calcium channels</strong>, not
+membrane attack complex. <strong>Complement inhibition should not be expected to work here.</strong></p>
+<p><strong><abbr title="Neonatal Fc Receptor">FcRn</abbr> inhibitors</strong> have a better theoretical rationale, since <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> is IgG-mediated — but
+remain <strong>untested in <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>.</strong> Anti-CD19 CAR T has two case reports in <abbr title="Myasthenia Gravis">MG</abbr>/<abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> <em>overlap</em>:
+striking (wheelchair to full mobility in 2 months) and <strong>investigational, n=2.</strong></p>
+</div>
+<div class="admonition danger" id="note-two-exposures-that-catch-lems-patients-out">
+<p aria-level="3" class="admonition-title" role="heading">Two exposures that catch <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> patients out</p>
+<ul>
+<li><strong>Anesthesia and neuromuscular blockade.</strong> <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> patients are markedly sensitive to
+  neuromuscular blocking drugs. In a series of 37 patients across 60 operations, <strong>4 (11%) had
+  respiratory complications — and 3 of those were undiagnosed or untreated at the time.</strong> The
+  risk concentrates in the patient nobody knew had <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>. <strong>Tell anesthesia before any
+  procedure</strong>, especially before thoracic surgery in a paraneoplastic case.</li>
+<li><strong>Immune checkpoint inhibitors</strong> can worsen pre-existing <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> and have been reported to
+  trigger <strong>de novo <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr></strong> in neurologically asymptomatic <abbr title="Small-Cell Lung Cancer">SCLC</abbr> patients. The causal evidence is
+  graded low and rests largely on case reports — treat it as <strong>grounds for vigilance, not an
+  established causal link.</strong> It matters increasingly, because checkpoint inhibitors are
+  standard in exactly this population.</li>
+</ul>
+</div>
+<div class="admonition warning" id="note-same-nmj-drug-cautions-as-mg">
+<p aria-level="3" class="admonition-title" role="heading">Same NMJ-drug cautions as <abbr title="Myasthenia Gravis">MG</abbr></p>
+<p><abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> shares <abbr title="Myasthenia Gravis">MG</abbr>'s sensitivity to neuromuscular-blocking drugs — <strong>aminoglycosides,
+fluoroquinolones, IV magnesium, and neuromuscular blockers</strong> can all worsen it. If a
+paraneoplastic patient is heading for thoracic surgery or chemotherapy, flag the NMJ
+sensitivity to the anesthesia and oncology teams. See the
+<a href="../"><abbr title="Myasthenia Gravis">MG</abbr> precipitant list</a>.</p>
+</div>
+<hr/>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Bulbar or respiratory weakness is an evacuation/airway problem before it is a profile problem. After stabilization document fatigability, strength, swallowing, autonomic effects and task endurance.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> Generalized <abbr title="Myasthenia Gravis">MG</abbr>: <abbr title="Department of Defense Instruction">DoDI</abbr> V2 <strong>5.26.l</strong>, Army <strong>3-31c</strong>; ocular-only disease has a specific exception. <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>, botulism and toxic paralysis require the applicable neuromuscular/functional standard, trajectory and recovery assessment. Use the <a href="../../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> Assess crisis risk, treatment interruption, infection, monitoring, immunosuppression and injection/infusion support. Acute botulism/nerve-agent injury needs treatment/evacuation and exposure reporting, followed by cause-specific clearance. See <a href="../../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p><strong>Firdapse requires pharmacy <abbr title="Prior Authorization">PA</abbr></strong> in the official October 2026 list. The current manual diagnostic/prior-treatment/renewal form was not obtained; document the confirmed <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> diagnosis and response, then obtain the form before promising approval. <abbr title="Intravenous Immunoglobulin">IVIG</abbr>/immune therapy may need medical-benefit and site authorization.</p>
+<p><a href="../../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><strong>Presynaptic, not postsynaptic — and that is the whole story.</strong> In <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>, antibodies against
+<strong>P/Q-type voltage-gated calcium channels</strong> on the motor nerve terminal reduce the calcium influx
+that triggers acetylcholine vesicle release. Fewer quanta are released per impulse, so the first
+contraction is weak — but a burst of activity <strong>transiently loads the terminal with calcium</strong>,
+briefly <em>increasing</em> release and producing the facilitation that defines the syndrome on exam and on
+EMG. The same channels sit on autonomic terminals, which is why dry mouth and orthostasis travel
+with the weakness. It is the mirror image of myasthenia gravis, where the defect is
+<strong>postsynaptic</strong> receptor loss and repeated activity only worsens transmission.</p>
+<p><strong>The tumor connection is mechanistic.</strong> Small-cell lung cancer <strong>expresses functional
+voltage-gated calcium channels</strong>, and the anti-tumor immune response cross-reacts with the identical
+channels at the neuromuscular junction. <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> is, in a real sense, the immune system finding the
+cancer before the radiologist does — which is exactly why the neurologic diagnosis obligates the
+search.</p>
+<p><strong>And that immune response appears to help.</strong> <strong><abbr title="Small-Cell Lung Cancer">SCLC</abbr> with <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> carries substantially better
+survival than <abbr title="Small-Cell Lung Cancer">SCLC</abbr> alone</strong> — median <strong>17 vs 7 months</strong> in the Dutch registry and <strong>18 vs 9.5</strong> in a
+prospective UK cohort, with <strong>5-year survival 21% vs 4.4%.</strong> The advantage persists in extensive
+disease and survives adjustment for stage, age, sex, performance status and sodium, so it is not
+simply lead-time bias from earlier detection. Tellingly, <abbr title="Small-Cell Lung Cancer">SCLC</abbr> patients with low-titre <abbr title="Voltage-Gated Calcium Channel">VGCC</abbr>
+antibodies but <strong>no clinical <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr></strong> get no survival benefit — it appears to be the functionally
+pathogenic antibody response that matters. NCCN states plainly that the presence of <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> <strong>does not
+imply metastatic or incurable disease.</strong> Counsel the patient accordingly; a paraneoplastic
+diagnosis here is not the worst version of an <abbr title="Small-Cell Lung Cancer">SCLC</abbr> diagnosis.</p>
+<p><strong>But do not use the <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> as a tumor monitor.</strong> This is the counterintuitive correction to a
+tempting assumption. Of 9 patients followed through tumor recurrence, <strong>only 2 had simultaneous
+worsening of their <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>, and in both the link was questionable.</strong> The syndrome frequently does not
+flare when the cancer comes back. <strong>Oncologic surveillance runs on its own schedule; neurologic
+stability is not reassurance.</strong></p>
+<p><strong>Key evidence:</strong></p>
+<ul>
+<li><strong>Firdapse (amifampridine) FDA approval, 2018</strong>, expanded to <strong>children ≥6 years</strong> — the only
+  amifampridine product now marketed in the US.</li>
+<li><strong>P/Q-type <abbr title="Voltage-Gated Calcium Channel">VGCC</abbr> antibody</strong> — the confirmatory serology (<strong>~90%</strong>); <strong>SOX1</strong> for cancer risk.</li>
+<li><strong>DELTA-P score</strong> — stratifies <abbr title="Small-Cell Lung Cancer">SCLC</abbr> risk at diagnosis (prospective AUC 82.5%).</li>
+<li><strong>2021 PNS-Care criteria</strong> — 4–6 monthly surveillance for 2 years in high-risk phenotypes.</li>
+<li><strong>Wirtz 2009</strong> — the only randomized pyridostigmine trial (IV, n=9), and the reason the
+  oral-add-on question is still open.</li>
+<li><strong>Amifampridine failed in myasthenia gravis (2026)</strong> — a negative randomized crossover trial of
+  amifampridine added to pyridostigmine in <abbr title="Acetylcholine Receptor">AChR</abbr>-positive <abbr title="Myasthenia Gravis">MG</abbr>. The presynaptic drug does not
+  transfer to the postsynaptic disease, which is a neat confirmation of the mechanism.</li>
+</ul>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Firdapse (amifampridine) FDA label</strong>, effective 2026-04-16 — dosing by weight, NAT2 and
+   organ-impairment adjustments, seizure contraindication, adverse-reaction frequencies.
+   <a href="https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&amp;query=FIRDAPSE">DailyMed</a></li>
+<li>Titulaer MJ, Lang B, Verschuuren JJ. <strong>Lambert-Eaton myasthenic syndrome: from clinical
+   characteristics to therapeutic strategies.</strong> <em>Lancet Neurol.</em> 2011.
+   <a href="https://pubmed.ncbi.nlm.nih.gov/21930099/">PubMed</a> — the reference review; DELTA-P, screening
+   strategy, and the complement-mechanism argument.</li>
+<li>Graus F, Vogrig A, Muñiz-Castrillo S, et al. <strong>Updated diagnostic criteria for paraneoplastic
+   neurologic syndromes (PNS-Care).</strong> <em>Neurol Neuroimmunol Neuroinflamm.</em> 2021.
+   <a href="https://nn.neurology.org/content/8/4/e1014">Article</a> — the <strong>4–6 monthly / 2-year</strong>
+   surveillance recommendation.</li>
+<li>Keogh M, Sedehizadeh S, Maddison P. <strong>Treatment for Lambert-Eaton myasthenic syndrome.</strong>
+<em>Cochrane Database Syst Rev.</em> 2011. <a href="https://pubmed.ncbi.nlm.nih.gov/21328290/">PubMed</a> — and
+   the source of the fact that <strong>no RCT exists</strong> for oral immunosuppressants or <abbr title="Plasma Exchange">PLEX</abbr> in <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>.</li>
+<li>Wirtz PW, Verschuuren JJ, van Dijk JG, et al. <strong>Efficacy of 3,4-diaminopyridine and
+   pyridostigmine in <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>.</strong> <em>Clin Pharmacol Ther.</em> 2009.
+   <a href="https://pubmed.ncbi.nlm.nih.gov/19776734/">PubMed</a> — the n=9 <strong>intravenous</strong> trial behind the
+   pyridostigmine question.</li>
+<li>Lipka AF, Boldingh MI, van Zwet EW, et al. <strong>Long-term follow-up, quality of life, and survival
+   in <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>.</strong> <em>Neurology.</em> 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/32300063/">PubMed</a> — survival
+   advantage, remission rates, and the finding that <strong><abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> does not track tumour recurrence.</strong></li>
+<li>Maddison P, Gozzard P, Grainge MJ, Lang B. <strong>Long-term survival in paraneoplastic <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>.</strong>
+<em>Neurology.</em> 2017. <a href="https://pubmed.ncbi.nlm.nih.gov/28801340/">PubMed</a></li>
+<li>Titulaer MJ, Maddison P, Sont JK, et al. <strong>DELTA-P prediction score.</strong> <em>J Clin Oncol.</em> 2011;
+   prospective validation: Maddison P, et al. <em>Sci Rep.</em> 2020.
+   <a href="https://pubmed.ncbi.nlm.nih.gov/21172893/">PubMed</a></li>
+<li>Weingarten TN, Araka CN, Mogensen ME, et al. <strong><abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> during anesthesia: a report of 37
+   patients.</strong> <em>J Clin Anesth.</em> 2014. <a href="https://pubmed.ncbi.nlm.nih.gov/25172483/">PubMed</a></li>
+<li><a href="https://www.mda.org/disease/lambert-eaton-myasthenic-syndrome/medical-management"><abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> medical management — MDA</a></li>
+<li><strong><abbr title="Army Regulation">AR</abbr> 40-501</strong> (27 Jun 2019) paras <strong>3-1</strong>, <strong>3-2 Note</strong>, <strong>3-3c</strong>, <strong>3-31k</strong>, <strong>3-34</strong>,
+    <strong>4-27</strong>, <strong>4-30b</strong>; <strong><abbr title="Department of Defense Instruction">DoDI</abbr> 6130.03 Vol 2</strong> (Chg 2, 6 Feb 2026) paras <strong>5.26.a</strong>, <strong>5.26.e</strong>,
+    <strong>5.26.i</strong>, <strong>5.26.n</strong>, <strong>5.29</strong>; <strong><abbr title="Department of Defense Instruction">DoDI</abbr> 6130.03 Vol 1</strong> (Chg 6, 3 Feb 2026) paras <strong>6.26.n</strong>,
+    <strong>6.26.q</strong>, <strong>6.29.b</strong> — see the military box for why <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> is cited by analogy throughout.</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#the-prescriptive-flow-what-i-want-done-in-order">Do now</a>
+  
+    <a href="#diagnosis">Screening</a>
+  
+    <a href="#note-step-2-treat-the-underlying-driver">Next steps</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-lems-is-a-paraneoplastic-red-flag-until-proven-otherwise" class="toc">LEMS is a paraneoplastic red flag until proven otherwise</a><a href="#the-triad-that-separates-it-from-mg" class="toc">The triad that separates it from MG</a><a href="#diagnosis" class="toc">Diagnosis</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#treatment" class="toc">Treatment</a><a href="#note-step-1-symptomatic-amifampridine" class="toc">Step 1 — symptomatic: amifampridine</a><a href="#note-step-2-treat-the-underlying-driver" class="toc">Step 2 — treat the underlying driver</a><a href="#note-do-not-extrapolate-the-myasthenia-biologics-to-lems" class="toc">Do not extrapolate the myasthenia biologics to LEMS</a><a href="#note-two-exposures-that-catch-lems-patients-out" class="toc">Two exposures that catch LEMS patients out</a><a href="#note-same-nmj-drug-cautions-as-mg" class="toc">Same NMJ-drug cautions as MG</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

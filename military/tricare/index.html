@@ -1,0 +1,416 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>TRICARE — coverage and prior authorization · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/military/tricare/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>TRICARE</b><small>Coverage sources checked: 22 November 2026</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#start-here">First steps</a>
+      
+      
+      <a href="#build-a-usable-authorization-packet">Packet</a>
+      
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#start-here">Start here</a>
+  
+    <a href="#build-a-usable-authorization-packet">Packet</a>
+  
+    <a href="#medical-benefit-east-botulinum-and-us-family-health-plan">Benefit</a>
+  
+</nav>
+
+  <a href="#primary-sources-and-remaining-access-limits" class="toc">Primary sources and remaining access limits</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#start-here" class="toc">Start here</a><a href="#headache-current-forms-actually-retrieved" class="toc">Headache — current forms actually retrieved</a><a href="#retrieved-headache-forms" class="toc">Retrieved headache forms</a><a href="#botulinum-toxin-medical-benefit-and-regional-criteria" class="toc">Botulinum toxin — medical benefit and regional criteria</a><a href="#other-neurology-drugs-what-was-and-was-not-verified" class="toc">Other neurology drugs — what was and was not verified</a><a href="#additional-criteria-from-dated-dod-committee-records" class="toc">Additional criteria from dated DoD committee records</a><a href="#specialty-pharmacy-initiation-and-renewal" class="toc">Specialty pharmacy: initiation and renewal</a><a href="#medical-benefit-east-botulinum-and-us-family-health-plan" class="toc">Medical benefit, East botulinum, and US Family Health Plan</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+  
+  
+  
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="tricare-getting-the-treatment-to-the-patient">TRICARE — getting the treatment to the patient<a class="headerlink" href="#tricare-getting-the-treatment-to-the-patient" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Coverage sources checked: 22 November 2026</span></p>
+<p><strong>One-liner:</strong> first identify the exact product, strength, indication and benefit. “FDA-approved,” “formulary,” “no <abbr title="Prior Authorization">PA</abbr>” and “deployable” answer four different questions. The fax machine, regrettably, still has opinions.</p>
+<h2 id="start-here">Start here<a class="headerlink" href="#start-here" title="Permanent link">¶</a></h2>
+<ol>
+<li>Open the <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">TRICARE Formulary Search</a> for the <strong>exact strength/form</strong>, beneficiary and pharmacy venue. Record the result and date; retrieve the linked current <abbr title="Prior Authorization">PA</abbr> and medical-necessity forms.</li>
+<li>Separate <strong>pharmacy benefit</strong> (Express Scripts) from <strong>medical benefit</strong> (regional contractor/authorized treatment site). An infusion or clinician-administered drug may need a medical authorization even if absent from the pharmacy <abbr title="Prior Authorization">PA</abbr> list. Home self-injection may use a different pathway from the vial.</li>
+<li>Distinguish <strong><abbr title="Prior Authorization">PA</abbr></strong> (coverage criteria), <strong>nonformulary medical necessity (MN)</strong>, quantity limits, referral and site-of-care approval. One approval does not automatically satisfy the others.</li>
+<li>For an <strong>active-duty Service member</strong>, nonformulary drugs require medical necessity under the current pharmacy rules. The retrieved <abbr title="Prior Authorization">PA</abbr> forms direct the prescriber to submit to Express Scripts first even when approval appears unlikely. Subsequent reconsideration may be available through the appropriate <abbr title="Military Treatment Facility">MTF</abbr>. For other beneficiaries, a nonformulary drug may be available at network/mail pharmacies at higher cost without MN, while <abbr title="Prior Authorization">PA</abbr> still applies; MN matters for <abbr title="Military Treatment Facility">MTF</abbr> access or reduced cost share. Confirm the specific plan and venue.</li>
+<li>Submit the current form/electronic <abbr title="Prior Authorization">PA</abbr> with the needed records. Save the approval dates, quantity, route, indication and renewal requirements. Do not delay an emergency treatment while pursuing routine outpatient authorization.</li>
+</ol>
+<h2 id="headache-current-forms-actually-retrieved">Headache — current forms actually retrieved<a class="headerlink" href="#headache-current-forms-actually-retrieved" title="Permanent link">¶</a></h2>
+<p>The following is a <strong>21 November 2026 snapshot</strong>, not a promise of approval. Pharmacy history can satisfy some automated rules; a manually completed form may still be needed when that history is absent or incomplete.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Product / indication</th>
+<th scope="col">Verified access rule</th>
+<th scope="col">What the current manual form asks for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Product / indication"><strong>Emgality 120 mg migraine formulation</strong></td>
+<td data-col="Verified access rule">Uniform formulary; <strong>no <abbr title="Prior Authorization">PA</abbr> displayed</strong> in the live lookup</td>
+<td data-col="What the current manual form asks for">Exact migraine product matters. Do not apply the cluster formulation’s <abbr title="Prior Authorization">PA</abbr> to the 120 mg pens. Check loading and dispensing quantities</td>
+</tr>
+<tr>
+<td data-col="Product / indication"><strong>Emgality 100 mg ×3, episodic cluster</strong></td>
+<td data-col="Verified access rule">Formulary <strong>with <abbr title="Prior Authorization">PA</abbr></strong></td>
+<td data-col="What the current manual form asks for">Adult; neurologist prescribing/consultation; not pregnant/trying; <strong>episodic</strong> cluster; failure/intolerance/contraindication to verapamil <strong>or</strong> topiramate <strong>or</strong> lithium; no concurrent preventive <abbr title="Calcitonin Gene-Related Peptide">CGRP</abbr> therapy. Initial <strong>6 months</strong>, renewal documents ≥50% reduction in weekly attacks</td>
+</tr>
+<tr>
+<td data-col="Product / indication"><strong>Ubrelvy 50/100 mg acute</strong></td>
+<td data-col="Verified access rule">Formulary with <abbr title="Prior Authorization">PA</abbr>/history-based rule</td>
+<td data-col="What the current manual form asks for">Adult; neurologist/consultation; failure after <strong>2 months each of two</strong> listed triptans (sumatriptan, rizatriptan, zolmitriptan, eletriptan), or documented intolerance/contraindication; no other gepant. Form shows <strong>no expiration</strong> after approval</td>
+</tr>
+<tr>
+<td data-col="Product / indication"><strong>Qulipta, prevention</strong></td>
+<td data-col="Verified access rule">Formulary with <abbr title="Prior Authorization">PA</abbr>/history-based rule</td>
+<td data-col="What the current manual form asks for">Adult; neurologist/consultation; chronic migraine, or qualifying episodic frequency/disability below; no other gepant; failure/intolerance/contraindication to one drug from <strong>two oral preventive classes</strong> AND <strong>one injectable <abbr title="Calcitonin Gene-Related Peptide">CGRP</abbr> preventive</strong>, with the form’s <strong>2-month</strong> trials. Initial <strong>6 months</strong>, response-based renewal</td>
+</tr>
+<tr>
+<td data-col="Product / indication"><strong>Nurtec ODT, acute</strong></td>
+<td data-col="Verified access rule"><strong>Nonformulary + <abbr title="Prior Authorization">PA</abbr>; MN is a separate decision</strong></td>
+<td data-col="What the current manual form asks for"><abbr title="Prior Authorization">PA</abbr>: adult, neurologist/consultation, no other gepant, <strong>two listed triptans plus Ubrelvy</strong> failed/intolerable/contraindicated. MN: <strong>Ubrelvy and three formulary triptans</strong> documented separately. Do not confuse the <abbr title="Prior Authorization">PA</abbr>’s two-triptan requirement with the MN form’s three</td>
+</tr>
+<tr>
+<td data-col="Product / indication"><strong>Nurtec ODT, episodic prevention</strong></td>
+<td data-col="Verified access rule"><strong>Nonformulary + <abbr title="Prior Authorization">PA</abbr>; MN separate</strong></td>
+<td data-col="What the current manual form asks for">Qualifying episodic migraine; <strong>two oral classes + one injectable <abbr title="Calcitonin Gene-Related Peptide">CGRP</abbr> preventive + Qulipta</strong>, each with required trial/contraindication/intolerance evidence. The current <abbr title="Prior Authorization">PA</abbr> form has an exception to the Qulipta trial for patients already stable on Nurtec prevention. Initial <strong>6 months</strong>, response-based renewal; MN asks for Qulipta + injectable preventive history</td>
+</tr>
+<tr>
+<td data-col="Product / indication"><strong>Aimovig / Ajovy</strong></td>
+<td data-col="Verified access rule">Official list has a <strong>365-day prior-use/history <abbr title="Prior Authorization">PA</abbr> rule</strong>; live Aimovig result directs users to preferred Emgality 120 mg</td>
+<td data-col="What the current manual form asks for">Do not label them universally “no <abbr title="Prior Authorization">PA</abbr>.” Current manual criteria were not successfully retrieved for this review; obtain the exact current form before telling the patient how many failures qualify</td>
+</tr>
+<tr>
+<td data-col="Product / indication"><strong>Zavzpret</strong></td>
+<td data-col="Verified access rule">Official October list: <strong><abbr title="Prior Authorization">PA</abbr> required; nonformulary</strong></td>
+<td data-col="What the current manual form asks for">See the dated DoD committee criteria below and obtain the current <abbr title="Prior Authorization">PA</abbr> and MN forms</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Episodic preventive thresholds:</strong> both forms accept <strong>4–7 migraine days/month for 3 months plus MIDAS &gt;11 or HIT-6 &gt;50</strong>. The alternative on Qulipta is <strong>8–14 days/month for 3 months</strong>. The May 2026 Nurtec form says <strong>at least 8 days/month for 3 months</strong>, within a confirmed <strong>episodic-migraine</strong> preventive indication. Qulipta separately has a chronic-migraine pathway.</p>
+<p><strong>Preventive renewal:</strong> the retrieved Qulipta/Nurtec forms accept <strong>≥50% reduction in monthly headache days</strong> or specified functional improvement: MIDAS baseline 11–20 falls ≥5 points; baseline &gt;20 falls ≥30%; HIT-6 falls ≥5; MPFID falls ≥5. Nurtec acute renewal asks for a positive clinical response. These are payer criteria, not the only ways a patient can benefit clinically.</p>
+<p><strong>Quantities are separate from treatment safety.</strong> The live 100 mg Ubrelvy result showed 16 tablets/30 days and 48/90 days at mail/<abbr title="Military Treatment Facility">MTF</abbr>; Nurtec showed 8/30 days acute versus 16/30 days preventive. Individual authorization and dispensing edits may differ. A prescription quantity limit is not evidence that more frequent clinical exposure is safe.</p>
+<h3 id="retrieved-headache-forms">Retrieved headache forms<a class="headerlink" href="#retrieved-headache-forms" title="Permanent link">¶</a></h3>
+<p>Use the live search if these versioned links stop resolving. Dates below are the dates printed on forms returned by the live tool in this review, not invented revision dates.</p>
+<ul>
+<li><a href="https://www.express-scripts.com/interaction/member-proxinator/1/member/v1/drugpricing/prelogin/fst/drug/forms/content?repository=EIS_P8_DC%3AesiCPS&amp;documentId=%7BD0158396-0000-C217-B73A-7BD201F0FD2B%7D">Ubrelvy <abbr title="Prior Authorization">PA</abbr> — 30 April 2025</a>.</li>
+<li><a href="https://www.express-scripts.com/interaction/member-proxinator/1/member/v1/drugpricing/prelogin/fst/drug/forms/content?repository=EIS_P8_DC%3AesiCPS&amp;documentId=%7B00F5FF8A-0000-CB16-BACB-14ACD0F3969B%7D">Emgality episodic-cluster <abbr title="Prior Authorization">PA</abbr> — 6 January 2021</a>.</li>
+<li><a href="https://www.express-scripts.com/interaction/member-proxinator/1/member/v1/drugpricing/prelogin/fst/drug/forms/content?repository=EIS_P8_DC%3AesiCPS&amp;documentId=%7B80D13B8C-0000-CC10-AED7-2536DAEB820D%7D">Qulipta <abbr title="Prior Authorization">PA</abbr> — 6 December 2023</a>.</li>
+<li><a href="https://www.express-scripts.com/interaction/member-proxinator/1/member/v1/drugpricing/prelogin/fst/drug/forms/content?repository=EIS_P8_DC%3AesiCPS&amp;documentId=%7BD0324B9E-0000-C51B-86A9-A0EA96507A4E%7D">Nurtec <abbr title="Prior Authorization">PA</abbr> — 21 May 2026</a>.</li>
+<li><a href="https://www.express-scripts.com/interaction/member-proxinator/1/member/v1/drugpricing/prelogin/fst/drug/forms/content?repository=EIS_P8_DC%3AesiCPS&amp;documentId=%7B00BC8296-0000-C514-B6C3-98F562976F3B%7D">Nurtec medical necessity — 30 April 2025</a>.</li>
+</ul>
+<h2 id="botulinum-toxin-medical-benefit-and-regional-criteria">Botulinum toxin — medical benefit and regional criteria<a class="headerlink" href="#botulinum-toxin-medical-benefit-and-regional-criteria" title="Permanent link">¶</a></h2>
+<p>TRICARE’s coverage policy distinguishes <strong>chronic migraine</strong> from episodic migraine, cluster, tension-type and other daily headaches. A <abbr title="Post-Traumatic Headache">PTH</abbr> or <abbr title="New Daily Persistent Headache">NDPH</abbr> phenotype does not automatically create a covered indication. Establish the actual diagnosis; do not relabel a patient to obtain payment.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Region / source</th>
+<th scope="col">Practical documentation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Region / source"><strong>West</strong> — policy revised <strong>20 August 2025</strong>, retrieved November 2026</td>
+<td data-col="Practical documentation">Adult; ≥15 headache days/month for &gt;3 months, ≥8 with migraine features and ≥4-hour headache duration; at least one first-line oral preventive failed or prior botulinum treatment, and specialist involvement. Initial first treatment plus two subsequent treatments over six months; continuation requires documented improvement or maintained benefit</td>
+</tr>
+<tr>
+<td data-col="Region / source"><strong>East</strong> — public MP22-030E returned at review</td>
+<td data-col="Practical documentation">Adult; headache frequency ≥15 days/month for ≥3 months, qualifying migraine duration/features; preventive medication ineffective/not tolerated for <strong>≥3 months</strong>. Confirm current requested product, units, procedure, follow-up authorization and continuation rules with the contractor</td>
+</tr>
+</tbody>
+</table></div>
+<p>The regional policies are not identical. Use the current region’s authorization route rather than importing a pharmacy gepant <abbr title="Prior Authorization">PA</abbr> or another insurer’s checklist.</p>
+<ul>
+<li><a href="https://tricare.mil/CoveredServices/IsItCovered/BotoxInjections.aspx">TRICARE botulinum coverage</a>.</li>
+<li><a href="https://tricare.triwest.com/globalassets/tricare/provider/TRICARE-West-Region-Botulinum-Toxins-PK.pdf">West botulinum policy</a>.</li>
+<li><a href="https://www.humanamilitary.com/content/dam/sites/humana-military-com/provider/clinical/Botulinum%20Toxins_MP22-030E.pdf">East botulinum policy MP22-030E</a>.</li>
+</ul>
+<h2 id="other-neurology-drugs-what-was-and-was-not-verified">Other neurology drugs — what was and was not verified<a class="headerlink" href="#other-neurology-drugs-what-was-and-was-not-verified" title="Permanent link">¶</a></h2>
+<p>These entries come from the <strong>official October 2026 <abbr title="Prior Authorization">PA</abbr>/NF files</strong> (<abbr title="Prior Authorization">PA</abbr> worksheet internally dated <strong>7 October 2026</strong>, posted 29 October). <strong>A <abbr title="Prior Authorization">PA</abbr> flag establishes a restriction, not the clinical criteria.</strong> Unless stated above, the drug-specific manual criteria were not independently obtained in this review; the packet below helps gather records, but is not a substitute for the form.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Drug / exact formulation</th>
+<th scope="col">Verified restriction or route</th>
+<th scope="col">What to obtain before prescribing through insurance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Drug / exact formulation"><strong>Firdapse</strong></td>
+<td data-col="Verified restriction or route">Pharmacy <abbr title="Prior Authorization">PA</abbr> required</td>
+<td data-col="What to obtain before prescribing through insurance">Current <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> diagnostic, prescriber and continuation criteria; diagnosis/objective testing and response records</td>
+</tr>
+<tr>
+<td data-col="Drug / exact formulation"><strong>Ingrezza, Austedo</strong></td>
+<td data-col="Verified restriction or route">Pharmacy <abbr title="Prior Authorization">PA</abbr> required</td>
+<td data-col="What to obtain before prescribing through insurance">Current indication-specific TD/HD criteria and required prior treatment; baseline and follow-up movement/function scale</td>
+</tr>
+<tr>
+<td data-col="Drug / exact formulation"><strong>Nuplazid</strong></td>
+<td data-col="Verified restriction or route">Pharmacy <abbr title="Prior Authorization">PA</abbr> + nonformulary</td>
+<td data-col="What to obtain before prescribing through insurance">Current Parkinson psychosis <abbr title="Prior Authorization">PA</abbr>/MN, previous treatment and safety documentation</td>
+</tr>
+<tr>
+<td data-col="Drug / exact formulation"><strong>Radicava ORS, Evrysdi</strong></td>
+<td data-col="Verified restriction or route">Pharmacy <abbr title="Prior Authorization">PA</abbr> required</td>
+<td data-col="What to obtain before prescribing through insurance">Current <abbr title="Amyotrophic Lateral Sclerosis">ALS</abbr>/<abbr title="Spinal Muscular Atrophy">SMA</abbr> diagnosis, functional/respiratory or genetic criteria, renewal measures and specialty-pharmacy route; do not invent a universal <abbr title="Forced Vital Capacity">FVC</abbr> cutoff</td>
+</tr>
+<tr>
+<td data-col="Drug / exact formulation"><strong>Vyvgart Hytrulo 1,000 mg/5 mL prefilled syringe</strong></td>
+<td data-col="Verified restriction or route">New-to-market pharmacy <abbr title="Prior Authorization">PA</abbr> flag</td>
+<td data-col="What to obtain before prescribing through insurance">Exact CIDP versus <abbr title="Generalized Myasthenia Gravis">gMG</abbr> criteria and self-administration route. The 1,008 mg vial and IV Vyvgart are different products/benefit pathways</td>
+</tr>
+<tr>
+<td data-col="Drug / exact formulation"><strong>HyQvia / Hizentra</strong></td>
+<td data-col="Verified restriction or route">Prior-use lookback rule: <abbr title="Prior Authorization">PA</abbr> when no prior use in <strong>365 days</strong></td>
+<td data-col="What to obtain before prescribing through insurance">Current indication, prior Ig response, dose conversion and continuation form. <abbr title="Intravenous Immunoglobulin">IVIG</abbr> brand indications are not interchangeable</td>
+</tr>
+<tr>
+<td data-col="Drug / exact formulation"><strong>Kesimpta, Mayzent, Zeposia, Mavenclad, Enspryng, Zilbrysq</strong></td>
+<td data-col="Verified restriction or route">Pharmacy <abbr title="Prior Authorization">PA</abbr> required</td>
+<td data-col="What to obtain before prescribing through insurance">Product-specific diagnosis/serostatus, label safety screening, prior therapies and renewal criteria</td>
+</tr>
+<tr>
+<td data-col="Drug / exact formulation"><strong>Gilenya</strong></td>
+<td data-col="Verified restriction or route">Prior-use lookback rule: <strong>390 days</strong></td>
+<td data-col="What to obtain before prescribing through insurance">Exact brand/generic and current form; do not apply its history rule to every <abbr title="Sphingosine-1-Phosphate">S1P</abbr> agent</td>
+</tr>
+<tr>
+<td data-col="Drug / exact formulation"><strong>Vumerity</strong></td>
+<td data-col="Verified restriction or route">Pharmacy <abbr title="Prior Authorization">PA</abbr>; nonformulary in October file</td>
+<td data-col="What to obtain before prescribing through insurance">Exact current <abbr title="Prior Authorization">PA</abbr> and MN criteria; do not assume brand restrictions equal generic dimethyl fumarate rules</td>
+</tr>
+<tr>
+<td data-col="Drug / exact formulation"><strong>Lisraya 30 mg</strong></td>
+<td data-col="Verified restriction or route">New-to-market pharmacy <abbr title="Prior Authorization">PA</abbr>; nonformulary</td>
+<td data-col="What to obtain before prescribing through insurance">Current dermatomyositis <abbr title="Prior Authorization">PA</abbr>/MN and safety monitoring requirements; FDA approval does not imply unrestricted access</td>
+</tr>
+<tr>
+<td data-col="Drug / exact formulation"><strong>Leqembi IQLIK initiation pack / 360-mg maintenance device</strong></td>
+<td data-col="Verified restriction or route">New-to-market <strong>pharmacy <abbr title="Prior Authorization">PA</abbr></strong> flags</td>
+<td data-col="What to obtain before prescribing through insurance">Verify the NDC and pack. The July FDA label supplies a <strong>500-mg starting dose as two 250-mg injections</strong> and a separate <strong>360-mg maintenance device</strong>. The October payer file describes the starting pack as 500 mg/2.5 mL. Confirm current benefit, pack and authorization with pharmacy</td>
+</tr>
+<tr>
+<td data-col="Drug / exact formulation"><strong>Lecanemab IV / donanemab; ocrelizumab, alemtuzumab, rituximab, C5 therapies, inebilizumab, clinician-administered Ig; Spinraza, Qalsody, Itvisma</strong></td>
+<td data-col="Verified restriction or route">Often medical-benefit/specialty-site review. West’s medical-drug list explicitly includes <strong>Leqembi and Kisunla</strong></td>
+<td data-col="What to obtain before prescribing through insurance">Current regional drug + procedure/site authorization. Absence from the pharmacy list does <strong>not</strong> mean no <abbr title="Prior Authorization">PA</abbr>. Obtain the current indication-specific checklist before promising access</td>
+</tr>
+<tr>
+<td data-col="Drug / exact formulation"><strong>Livsayis (cemdisiran), Klygefa (gefurulimab), Sunharbo (asundexian)</strong></td>
+<td data-col="Verified restriction or route">FDA approvals in <strong>November 2026</strong>, after the October pharmacy snapshot</td>
+<td data-col="What to obtain before prescribing through insurance">Confirm the current benefit, exact product, <abbr title="Prior Authorization">PA</abbr>/MN and administration route directly. For complement therapies, also confirm REMS access. Current individual coverage was not established by this review</td>
+</tr>
+<tr>
+<td data-col="Drug / exact formulation"><strong>Generic acute/maintenance drugs</strong></td>
+<td data-col="Verified restriction or route">No blanket “generic = no <abbr title="Prior Authorization">PA</abbr>” rule</td>
+<td data-col="What to obtain before prescribing through insurance">Search exact strength/form and benefit. Lacosamide/modafinil absence from this list alone does not prove unrestricted coverage. Quantity, age, diagnosis or other edits may apply</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="additional-criteria-from-dated-dod-committee-records">Additional criteria from dated DoD committee records<a class="headerlink" href="#additional-criteria-from-dated-dod-committee-records" title="Permanent link">¶</a></h2>
+<p>The October 2026 files confirm the restrictions listed above. These older committee records give details useful for preparing documentation. Confirm them against the <strong>current form</strong> before using a specific restriction, trial length, or renewal threshold.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Drug</th>
+<th scope="col">What the dated official criteria requested</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Drug"><strong>Zavzpret</strong></td>
+<td data-col="What the dated official criteria requested">Adult acute migraine, neurologist prescribing or consultation, no concurrent small-molecule <abbr title="Calcitonin Gene-Related Peptide">CGRP</abbr> drug, and failed/intolerable/contraindicated <strong>intranasal sumatriptan AND either Nurtec or Ubrelvy</strong>. Initial <strong>6 months</strong>, then document clinical benefit. Confirm current <abbr title="Prior Authorization">PA</abbr> and separate nonformulary MN. <a href="https://www.health.mil/Reference-Center/Meeting-References/2023/10/30/August-2023-DoD-PT-Committee-Meeting-Minutes">August 2023 DoD minutes</a></td>
+</tr>
+<tr>
+<td data-col="Drug"><strong>Evrysdi</strong></td>
+<td data-col="What the dated official criteria requested">Neurologist, documented <strong>SMN1</strong> molecular diagnosis, <strong>≥2 SMN2 copies</strong> in this version, <abbr title="Spinal Muscular Atrophy">SMA</abbr> type, weight and dose, reproductive counseling when applicable, and restrictions on concurrent nusinersen and advanced ventilator dependence/paralysis. Initial <strong>6 months</strong>, then documented improvement or stabilization for annual renewal. The 2023 age/dose table predates later label changes. Confirm the current form, especially for infants, tablet use or combination/sequential treatment. <a href="https://www.health.mil/Reference-Center/Meeting-References/2023/10/30/August-2023-DoD-PT-Committee-Meeting-Minutes">August 2023 DoD minutes</a></td>
+</tr>
+<tr>
+<td data-col="Drug"><strong>Briviact tablet or oral solution</strong></td>
+<td data-col="What the dated official criteria requested">October claims rule references prior brivaracetam or levetiracetam use within <strong>180 days</strong>. The May 2024 manual criteria specified neurologist prescribing, focal-onset seizures, and insufficient response, intolerance or contraindication to levetiracetam. This version did not expire. Confirm the exact formulation and current rule. <a href="https://www.health.mil/Reference-Center/Meeting-References/2024/07/30/PT-Minutes-May-2024">May 2024 DoD minutes</a></td>
+</tr>
+<tr>
+<td data-col="Drug"><strong>Zilbrysq</strong></td>
+<td data-col="What the dated official criteria requested">The 2024 criteria asked for adult <abbr title="Acetylcholine Receptor">AChR</abbr>-positive <abbr title="Generalized Myasthenia Gravis">gMG</abbr>, neurologist prescribing, prior pyridostigmine, steroid-sparing treatment and <abbr title="Neonatal Fc Receptor">FcRn</abbr> antagonist history, vaccination documentation, and no concurrent <abbr title="Neonatal Fc Receptor">FcRn</abbr>/C5 therapy. Initial <strong>6 months</strong>, with annual renewal based on documented benefit. Separate payer requirements from the current FDA vaccination and REMS requirements. <a href="https://www.health.mil/Reference-Center/Meeting-References/2024/07/30/PT-Minutes-May-2024">May 2024 DoD minutes</a></td>
+</tr>
+<tr>
+<td data-col="Drug"><strong>Nuplazid</strong></td>
+<td data-col="What the dated official criteria requested">Adult hallucinations or delusions due to Parkinson disease psychosis, neurologist/psychiatrist/geriatric specialist involvement, attempted adjustment of PD medicines, QT/arrhythmia assessment, and no additional antipsychotic. The 2024 revision shows an MMSE item being edited. Confirm the current form before applying a cognitive cutoff. This version listed no <abbr title="Prior Authorization">PA</abbr> expiration. <a href="https://www.health.mil/Reference-Center/Meeting-References/2025/06/05/Nov-2024-DoD-PT-Committee-Meeting-Minutes-v2">November 2024 DoD minutes</a></td>
+</tr>
+<tr>
+<td data-col="Drug"><strong>Firdapse</strong></td>
+<td data-col="What the dated official criteria requested">The published records requested neurologist/oncologist prescribing and laboratory evidence of <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr>. Older records predate the pediatric label and include historical Ruzurgi language. Use the current form for age, step therapy and renewal. <a href="https://www.health.mil/Reference-Center/Meeting-References/2019/04/29/PT-Minutes-February-2019">February 2019 DoD minutes</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="build-a-usable-authorization-packet">Build a usable authorization packet<a class="headerlink" href="#build-a-usable-authorization-packet" title="Permanent link">¶</a></h2>
+<ul>
+<li>Beneficiary/plan/region and prescriber details; exact <strong>generic + brand, strength, formulation, route, dose, quantity/day supply, indication</strong> and requested site.</li>
+<li>Diagnostic evidence relevant to the requested drug: e.g., headache diary/MIDAS/HIT-6; seizure type; <abbr title="Acetylcholine Receptor">AChR</abbr>/<abbr title="Aquaporin-4">AQP4</abbr> results; electrodiagnostic CIDP evidence; amyloid confirmation and baseline MRI; genetic diagnosis. Include only what the form and clinical indication require.</li>
+<li>A treatment table with <strong>drug, dose, start/stop dates, duration, adherence, response, adverse reaction</strong>, and specific reason a contraindicated option cannot be used. “Failed everything” is not documentation.</li>
+<li>Label-required safety testing, vaccines/REMS where applicable, and a monitoring plan. These clinical requirements and payer step therapy are different things.</li>
+<li>Continuation evidence using the same baseline measure and actual response; approval dates and impending renewal deadline.</li>
+<li>While pending, agree on a safe interim clinical plan with the prescriber. Record the next check and who will call the patient.</li>
+<li>If denied, read the reason: wrong benefit/site, missing data, nonformulary MN and lack of coverage are different problems. Use the plan’s reconsideration/appeal route with the relevant records and evidence.</li>
+</ul>
+<h2 id="specialty-pharmacy-initiation-and-renewal">Specialty pharmacy: initiation and renewal<a class="headerlink" href="#specialty-pharmacy-initiation-and-renewal" title="Permanent link">¶</a></h2>
+<p>These are <strong>dated DoD criteria for packet preparation</strong>. Confirm the current form and prior approval in the live tool before submission. A new indication or device on the FDA label can precede an updated payer form. Use the exact presentation. Pharmacy rules for a prefilled syringe cannot be carried over to an infusion.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Product</th>
+<th scope="col">Initial documentation in the cited source</th>
+<th scope="col">Continuation in that version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Product"><strong>Vyvgart Hytrulo prefilled syringe, 1,000 mg/5 mL</strong></td>
+<td data-col="Initial documentation in the cited source">August 2025 minutes: adult, neurologist, CIDP or <abbr title="Acetylcholine Receptor">AChR</abbr>-positive <abbr title="Generalized Myasthenia Gravis">gMG</abbr>. For <abbr title="Generalized Myasthenia Gravis">gMG</abbr> the record required inadequate response or intolerance to pyridostigmine <strong>and</strong> a steroid-sparing agent, plus a restriction on concurrent <abbr title="Neonatal Fc Receptor">FcRn</abbr>/C5 treatment. Recheck serostatus because subsequent FDA labeling changed. <a href="https://www.health.mil/Reference-Center/Meeting-References/2025/08/15/August-2025--P-and-T-committee-minutes">Committee minutes, Appendix C</a></td>
+<td data-col="Continuation in that version"><strong>6 months initially</strong>. Prior approval and documented improvement and stabilization to justify continued treatment.</td>
+</tr>
+<tr>
+<td data-col="Product"><strong>Austedo IR/XR and Ingrezza</strong></td>
+<td data-col="Initial documentation in the cited source">November 2023 minutes: adult, indication-specific specialist and diagnosis. TD requires documented functional impact, mood/suicide assessment and consideration of changing the culprit drug. For Huntington chorea, check the tetrabenazine prerequisite in the current form. <a href="https://health.mil/Reference-Center/Meeting-References/2024/01/30/November-2023-PT-Meeting-Minutes">Committee minutes, Appendix C</a></td>
+<td data-col="Continuation in that version"><strong>1 year initially</strong>. Then prior approval and treatment response, including <strong>AIMS improvement of at least 2 points for TD</strong> or clinician-assessed improvement for Huntington chorea, with continued mood/suicide monitoring.</td>
+</tr>
+<tr>
+<td data-col="Product"><strong>Radicava ORS</strong></td>
+<td data-col="Initial documentation in the cited source">August 2022 record: adult with <abbr title="Amyotrophic Lateral Sclerosis">ALS</abbr>, neurologist, disease duration <strong>≤2 years</strong>, <strong><abbr title="ALS Functional Rating Scale – Revised">ALSFRS-R</abbr> ≥2 on every item</strong> and <strong><abbr title="Forced Vital Capacity">FVC</abbr> ≥80%</strong>. These are the dated payer thresholds, separate from the FDA indication. <a href="https://health.mil/Reference-Center/Meeting-References/2022/09/13/Background-Advisory-Panel-Meeting-Minutes-for-Sept-29-PT-Committee-Meeting">DoD August 2022 background record</a></td>
+<td data-col="Continuation in that version">No expiry specified in the 2022 criteria. Confirm the current form and submit dated baseline measures.</td>
+</tr>
+<tr>
+<td data-col="Product"><strong>Kesimpta</strong></td>
+<td data-col="Initial documentation in the cited source">November 2020 minutes: adult relapsing MS, neurologist, no active HBV or concomitant disease-modifying therapy. The old record also addressed previous Ocrevus failure. Check current criteria before applying any sequencing restriction. <a href="https://health.mil/Reference-Center/Meeting-References/2021/01/29/PT-Minutes-November-2020">Committee minutes, Appendix C</a></td>
+<td data-col="Continuation in that version">No expiry specified in the 2020 criteria. Confirm current approval terms and the correct product.</td>
+</tr>
+<tr>
+<td data-col="Product"><strong>Enspryng</strong></td>
+<td data-col="Initial documentation in the cited source">May 2025 committee recommendation, published in the 2026 advisory packet: adult, neurologist, documented <abbr title="Aquaporin-4">AQP4</abbr>-positive <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> and attack dates. The recommendation counted the presenting attack and required at least two in two years, with at least one in the preceding year. Check the current form for its safety, concurrent-biologic and preferred-product questions. <a href="https://health.mil/Reference-Center/Meeting-References/2026/05/28/Background-Information-May-2025-PT-Committee-recommendations">Advisory packet, pp. 16–17</a></td>
+<td data-col="Continuation in that version">No expiry in the recommendation. Confirm the implemented criteria and approval terms with the pharmacy benefit.</td>
+</tr>
+<tr>
+<td data-col="Product"><strong>Leqembi IQLIK maintenance</strong></td>
+<td data-col="Initial documentation in the cited source">November 2025 minutes: specialist, MCI or mild dementia due to Alzheimer disease and documentation of <strong>18 months of initial IV lecanemab</strong>. That record predates the 500-mg SC initiation option. Confirm the initiation and maintenance packs separately. <a href="https://health.mil/Reference-Center/Meeting-References/2025/11/06/November-2025-PandT-Committee-Meeting-Minutes">Committee minutes, Appendix C</a></td>
+<td data-col="Continuation in that version">No expiry specified for that maintenance form. Confirm current terms and provide baseline clinical stage, therapy dates and safety monitoring when requested.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Start the renewal from the approval letter.</strong> Record the expiration date, approved product and units, site of care, and whether a change in dose, formulation or site needs a new request. Attach the baseline and current score using the same instrument, along with adverse effects, missed doses and relevant safety monitoring. If the current product form is missing, call the pharmacy benefit team for it. Ask for initial and continuation criteria separately.</p>
+<h2 id="medical-benefit-east-botulinum-and-us-family-health-plan">Medical benefit, East botulinum, and US Family Health Plan<a class="headerlink" href="#medical-benefit-east-botulinum-and-us-family-health-plan" title="Permanent link">¶</a></h2>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Route</th>
+<th scope="col">What to request</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Route"><strong>East medical benefit</strong></td>
+<td data-col="What to request">Use <a href="https://www.humanamilitary.com/provider/refsauths">Humana Military provider referrals and authorizations</a> and the plan's current policy. The public <a href="https://www.humanamilitary.com/content/dam/sites/humana-military-com/provider/clinical/Botulinum%20Toxins_MP22-030E.pdf">MP22-030E botulinum policy</a> specifies chronic migraine eligibility. Request separate reauthorization instructions from East. Send baseline versus current headache/migraine days, response, treatment dates, dose/units and requested service period.</td>
+</tr>
+<tr>
+<td data-col="Route"><strong>West medical benefit</strong></td>
+<td data-col="What to request">Confirm drug/HCPCS, diagnosis, site and whether the West medical list or Express Scripts applies. Use <a href="https://tricare.triwest.com/en/provider/tricare-provider-handbook/tricare-referrals-and-authorizations">TriWest prior authorization resources</a> and the current drug or regional policy. Apply West’s botulinum continuation criteria only to West.</td>
+</tr>
+<tr>
+<td data-col="Route"><strong>US Family Health Plan</strong></td>
+<td data-col="What to request">Identify the designated USFHP organization from the <a href="https://www.tricare.mil/Plans/HealthPlans/USFHP">official service-area directory</a>. Use its pharmacy network and its own medication <abbr title="Prior Authorization">PA</abbr>, renewal and specialty-referral forms. Direct the request through the member’s designated plan. Express Scripts and military pharmacy routing do not apply to USFHP prescriptions.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="primary-sources-and-remaining-access-limits">Primary sources and remaining access limits<a class="headerlink" href="#primary-sources-and-remaining-access-limits" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://tricare.mil/CoveredServices/Pharmacy/Drugs/PriorAuth">TRICARE pharmacy prior authorization</a> and <a href="https://tricare.mil/Authorization">medical authorization overview</a>.</li>
+<li><a href="https://health.mil/Reference-Center/Meeting-References/2026/10/29/Prior-Auth-Medication-List">Official <abbr title="Prior Authorization">PA</abbr> medication list, 29 October 2026</a> and <a href="https://health.mil/Reference-Center/Meeting-References/2026/10/29/Non-Formulary-Drugs">nonformulary drug file</a>.</li>
+<li><a href="https://www.triwest.com/globalassets/TRICARE/provider/PolicyKeys/Unlisted-and-ESI-Drugs-T-5-PK.pdf">West medical-drug/ESI benefit-routing policy, revised 31 July 2026</a>.</li>
+</ul>
+<p><strong>Still needs benefit confirmation:</strong> current specialty-drug clinical forms beyond those retrieved, some product tiers and quantities, the live Ajovy result, separate written East botulinum continuation criteria, and each USFHP plan’s drug-specific rules. Use the current form or contractor decision for these items.</p>
+<p>Deployment is a separate question: <a href="../deployment-medications/">disease and medication screening</a>. See <a href="../../evidence-review/">Evidence and update policy</a> for the review scope.</p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#start-here">Start here</a>
+  
+    <a href="#build-a-usable-authorization-packet">Packet</a>
+  
+    <a href="#medical-benefit-east-botulinum-and-us-family-health-plan">Benefit</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#start-here" class="toc">Start here</a><a href="#headache-current-forms-actually-retrieved" class="toc">Headache — current forms actually retrieved</a><a href="#retrieved-headache-forms" class="toc">Retrieved headache forms</a><a href="#botulinum-toxin-medical-benefit-and-regional-criteria" class="toc">Botulinum toxin — medical benefit and regional criteria</a><a href="#other-neurology-drugs-what-was-and-was-not-verified" class="toc">Other neurology drugs — what was and was not verified</a><a href="#additional-criteria-from-dated-dod-committee-records" class="toc">Additional criteria from dated DoD committee records</a><a href="#build-a-usable-authorization-packet" class="toc">Build a usable authorization packet</a><a href="#specialty-pharmacy-initiation-and-renewal" class="toc">Specialty pharmacy: initiation and renewal</a><a href="#medical-benefit-east-botulinum-and-us-family-health-plan" class="toc">Medical benefit, East botulinum, and US Family Health Plan</a><a href="#primary-sources-and-remaining-access-limits" class="toc">Primary sources and remaining access limits</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

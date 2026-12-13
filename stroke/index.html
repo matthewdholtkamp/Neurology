@@ -1,0 +1,611 @@
+
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Acute ischemic stroke · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/stroke/">
+  <link rel="icon" href="../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../stylesheets/scutbook.css">
+  <script defer src="../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../" >On call</a>
+      <a href="../#all-topics">All topics</a>
+      <a href="../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Acute ischemic stroke</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#acute-stroke-checklist-what-i-want-done-in-order">First steps</a>
+      
+      <a class="red" href="#note-the-clock-is-the-whole-game-establish-these-first">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="figure-view" aria-label="Clinical teaching figure">
+  <div class="head">
+    <button type="button" data-zoom="fit">Fit</button>
+    <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+    <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+    <button type="button" class="close" autofocus>Close</button>
+  </div>
+  <div class="figure-pan" tabindex="0" role="region" aria-label="Scroll to pan the enlarged figure"><img alt=""></div>
+</dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#acute-stroke-checklist-what-i-want-done-in-order">Do now</a>
+  
+    <a href="#blood-pressure-the-rules-change-by-pathway">Recheck BP</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-discharge-prescriptions" class="toc">TRICARE — discharge prescriptions</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-the-clock-is-the-whole-game-establish-these-first" class="toc">The clock is the whole game — establish these first</a><a href="#acute-stroke-checklist-what-i-want-done-in-order" class="toc">Acute stroke checklist — what I want done, in order</a><a href="#note-code-stroke-the-sequence" class="toc">Code stroke — the sequence</a><a href="#note-run-the-stroke-clock-do-not-wait-for-a-target-time" class="toc">Run the stroke clock — do not wait for a target time</a><a href="#compact-nihss-rapid-field-version" class="toc">Compact NIHSS (rapid field version)</a><a href="#imaging-the-reperfusion-fork" class="toc">Imaging &amp; the reperfusion fork</a><a href="#reperfusion-step-1-iv-thrombolysis" class="toc">Reperfusion — Step 1: IV thrombolysis</a><a href="#note-eligible-adults-with-a-disabling-deficit-iv-thrombolysis-within-45-h" class="toc">Eligible adults with a disabling deficit — IV thrombolysis within 4.5 h</a><a href="#note-label-vs-guideline-a-3-hour-nuance-for-tenecteplase" class="toc">Label vs. guideline — a 3-hour nuance for tenecteplase</a><a href="#note-stop-before-the-bolus-use-the-complete-stroke-checklist" class="toc">Stop before the bolus — use the complete stroke checklist</a><a href="#note-get-stroke-neurology-on-the-line-now-keep-the-thrombectomy-evaluation-mo" class="toc">Get stroke neurology on the line now — keep the thrombectomy evaluation moving</a><a href="#note-extended-window-thrombolysis-call-stroke-neurology" class="toc">Extended-window thrombolysis — call stroke neurology</a><a href="#note-recent-asundexian-sunharbo-exposure" class="toc">Recent asundexian (Sunharbo) exposure</a><a href="#reperfusion-step-2-endovascular-thrombectomy-lvo" class="toc">Reperfusion — Step 2: endovascular thrombectomy (LVO)</a><a href="#note-mechanical-thrombectomy-for-large-vessel-occlusion-give-lytic-too-if-eli" class="toc">Mechanical thrombectomy — for large-vessel occlusion; give lytic too if eligible</a><a href="#after-reperfusion-the-post-lytic-order-set" class="toc">After reperfusion — the post-lytic order set</a><a href="#note-post-thrombolysis-orders-first-24-h" class="toc">Post-thrombolysis orders (first 24 h)</a><a href="#note-symptomatic-ich-after-thrombolysis-stop-and-reverse" class="toc">Symptomatic ICH after thrombolysis — stop and reverse</a><a href="#blood-pressure-the-rules-change-by-pathway" class="toc">Blood pressure — the rules change by pathway</a><a href="#note-dont-over-lower-after-a-successful-thrombectomy" class="toc">Don&#39;t over-lower after a successful thrombectomy</a><a href="#not-a-reperfusion-candidate-start-antiplatelet-therapy" class="toc">Not a reperfusion candidate? Start antiplatelet therapy</a><a href="#note-antiplatelets-exclude-hemorrhage-check-mechanism-and-settle-reperfusion" class="toc">Antiplatelets — exclude hemorrhage, check mechanism and settle reperfusion first</a><a href="#secondary-prevention-start-it-before-discharge" class="toc">Secondary prevention — start it before discharge</a><a href="#note-before-discharge-check-indication-and-contraindications" class="toc">Before discharge — check indication and contraindications</a><a href="#tia-a-treated-emergency-not-a-pass" class="toc">TIA — a treated emergency, not &#34;a pass&#34;</a><a href="#supportive-care-admission" class="toc">Supportive care &amp; admission</a><a href="#note-stroke-unit-admission-bundle" class="toc">Stroke-unit admission bundle</a><a href="#ct-perfusion-example" class="toc">CT perfusion example</a><a href="#major-stroke-trials-20202025-cliffs" class="toc">Major stroke trials — what changes the decision</a>
+  <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+    <a class="row" href="https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=8">NIHSS cards · pages 8–11 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  
+  <a class="row" href="#compact-nihss-rapid-field-version">
+  
+  <span>NIHSS<small>Current cards and compact scoring guide</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="#reperfusion-step-1-iv-thrombolysis">
+  
+  <span>Tenecteplase &amp; alteplase<small>Stroke · IV thrombolysis</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="#blood-pressure-the-rules-change-by-pathway">
+  
+  <span>Blood pressure in stroke<small>Stroke · by pathway</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+  <a href="#note-code-stroke-the-sequence" class="toc">Code stroke — the sequence</a><a href="#note-run-the-stroke-clock-do-not-wait-for-a-target-time" class="toc">Run the stroke clock — do not wait for a target time</a><a href="#note-eligible-adults-with-a-disabling-deficit-iv-thrombolysis-within-45-h" class="toc">Eligible adults with a disabling deficit — IV thrombolysis within 4.5 h</a><a href="#note-extended-window-thrombolysis-call-stroke-neurology" class="toc">Extended-window thrombolysis — call stroke neurology</a><a href="#note-mechanical-thrombectomy-for-large-vessel-occlusion-give-lytic-too-if-eli" class="toc">Mechanical thrombectomy — for large-vessel occlusion; give lytic too if eligible</a><a href="#note-post-thrombolysis-orders-first-24-h" class="toc">Post-thrombolysis orders (first 24 h)</a><a href="#note-antiplatelets-exclude-hemorrhage-check-mechanism-and-settle-reperfusion" class="toc">Antiplatelets — exclude hemorrhage, check mechanism and settle reperfusion first</a><a href="#note-before-discharge-check-indication-and-contraindications" class="toc">Before discharge — check indication and contraindications</a><a href="#note-stroke-unit-admission-bundle" class="toc">Stroke-unit admission bundle</a>
+  <a class="row" href="../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="acute-ischemic-stroke">Acute ischemic stroke<a class="headerlink" href="#acute-ischemic-stroke" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> Sudden focal deficit → activate the stroke team. Get last known well and glucose now, move to CT and evaluate IV thrombolysis and thrombectomy in parallel. A low <abbr title="NIH Stroke Scale">NIHSS</abbr> can still mean a disabling stroke.</p>
+<div class="admonition danger" id="note-the-clock-is-the-whole-game-establish-these-first">
+<p aria-level="3" class="admonition-title" role="heading">🚩 The clock is the whole game — establish these first</p>
+<ul>
+<li><strong>Record last known well (LKW) and discovery time separately.</strong> Ask the patient, family or EMS. Wake-up and unknown-onset cases may qualify for imaging-based pathways.</li>
+<li><strong>Glucose now.</strong> Correct hypoglycemia immediately and reassess. If history suggests anticoagulation, thrombocytopenia or a bleeding disorder, review the relevant tests before lysis.</li>
+<li><strong>Noncontrast head CT now.</strong> Obtain head and neck <abbr title="CT Angiography">CTA</abbr> for suspected large-vessel occlusion in parallel. Do not delay eligible IV thrombolysis for advanced imaging.</li>
+<li><strong>BP depends on the pathway.</strong> Before IV thrombolysis get below <strong>185/110</strong>. For planned thrombectomy without lysis, <strong>≤185/110</strong> is reasonable. Check for a concurrent hypertensive emergency even when neither treatment is planned.</li>
+<li><strong>Mimics:</strong> hypoglycemia, seizure/Todd's, complex migraine, Bell's palsy, functional,
+  toxic-metabolic. But <strong>a focal deficit is a stroke until proven otherwise</strong> — don't stall the
+  code chasing a mimic.</li>
+</ul>
+</div>
+<h2 id="acute-stroke-checklist-what-i-want-done-in-order">Acute stroke checklist — what I want done, in order<a class="headerlink" href="#acute-stroke-checklist-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-code-stroke-the-sequence">
+<p aria-level="3" class="admonition-title" role="heading">Code stroke — the sequence</p>
+<ol>
+<li><strong>Activate the stroke team now.</strong> Check airway, glucose and BP. Record last known well, discovery time, baseline function and the last dose of any anticoagulant. Correct hypoglycemia and reassess immediately.</li>
+<li><strong>Focused exam + <a href="#compact-nihss-rapid-field-version"><abbr title="NIH Stroke Scale">NIHSS</abbr> and cards</a>.</strong> What can the patient no longer do? A low score can still be disabling.</li>
+<li><strong>Noncontrast head CT now.</strong> For suspected large-vessel occlusion, obtain <abbr title="CT Angiography">CTA</abbr> head and neck urgently and alert the thrombectomy team. Do not delay eligible IV thrombolysis for <abbr title="CT Angiography">CTA</abbr>, perfusion studies or transfer.</li>
+<li><strong>Labs</strong> (do not delay reperfusion for routine results <strong>unless history or examination raises
+   concern for anticoagulant exposure, thrombocytopenia, or coagulopathy</strong>): CBC/platelets, PT/INR/aPTT, BMP, troponin, type
+   &amp; screen, hCG if applicable; <strong>ECG + telemetry</strong>.</li>
+<li><strong>Two large-bore IVs.</strong> Check the <a href="#blood-pressure-the-rules-change-by-pathway">BP target and titration</a> for the planned intervention.</li>
+<li><strong>Weigh the patient</strong> in parallel. Confirm the dose against the stroke protocol before the bolus.</li>
+<li><strong>Disabling deficit within 4.5 h</strong> → check <a href="#reperfusion-step-1-iv-thrombolysis">IV thrombolysis eligibility</a> immediately. BP must be <strong>&lt;185/110</strong> before IVT. For wake-up, unknown or later onset, assess imaging-based eligibility urgently. Evaluate for thrombectomy in parallel, including selected patients out to 24 h.</li>
+<li><strong>If LVO:</strong> activate neuro-interventional / arrange transfer <strong>immediately</strong> — in parallel with
+   giving lytic ("drip and ship").</li>
+</ol>
+</div>
+<div class="admonition orderset" id="note-run-the-stroke-clock-do-not-wait-for-a-target-time">
+<p aria-level="3" class="admonition-title" role="heading">Run the stroke clock — do not wait for a target time</p>
+<p>Activate the team on suspicion. Get to imaging immediately, check eligibility in parallel and initiate transfer as soon as the need is clear. The <a href="https://www.heart.org/-/media/files/professional/quality-improvement/target-stroke/target-stroke-phase-iii/9-17-update/ds14860-time-interval-one-pager_v2.pdf?la=en#page=1">AHA Target: Stroke Phase III intervals</a> are suggested quality benchmarks. Use the local pathway.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Door-to-needle pathway</th>
+<th scope="col">Start CT/MRI by</th>
+<th scope="col">Interpret by</th>
+<th scope="col">Start eligible IVT by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Door-to-needle pathway">30-minute pathway</td>
+<td data-col="Start CT/MRI by">15 min</td>
+<td data-col="Interpret by">25 min</td>
+<td data-col="Start eligible IVT by">30 min</td>
+</tr>
+<tr>
+<td data-col="Door-to-needle pathway">45-minute pathway</td>
+<td data-col="Start CT/MRI by">20 min</td>
+<td data-col="Interpret by">35 min</td>
+<td data-col="Start eligible IVT by">45 min</td>
+</tr>
+<tr>
+<td data-col="Door-to-needle pathway">60-minute pathway</td>
+<td data-col="Start CT/MRI by">25 min</td>
+<td data-col="Interpret by">45 min</td>
+<td data-col="Start eligible IVT by">60 min</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Direct arrival for EVT, 90-minute device pathway</strong> → aim for arterial puncture by <strong>75 minutes</strong> and device by <strong>90 minutes</strong>. Track referring-hospital departure separately.</p>
+</div>
+<h3 id="compact-nihss-rapid-field-version">Compact <abbr title="NIH Stroke Scale">NIHSS</abbr> (rapid field version)<a class="headerlink" href="#compact-nihss-rapid-field-version" title="Permanent link">¶</a></h3>
+<p><strong><abbr title="NIH Stroke Scale">NIHSS</abbr> cards · English</strong> — open the requested page in the <a href="https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=8">2025 LERN stroke packet</a>. If your viewer starts at the cover, swipe to pages <strong>8–11</strong>.</p>
+<div class="nihss-cards">
+<a href="https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=8">8 · Picture</a>
+<a href="https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=9">9 · Naming</a>
+<a href="https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=10">10 · Sentences</a>
+<a href="https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=11">11 · Words</a>
+</div>
+<p>Use the <a href="https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale">NINDS scoring instructions</a> for the full exam. The picture is <strong>Precarious Painter</strong> and the naming sheet starts with a bucket and bicycle. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10832390/#F1">Published picture and naming sheet</a>. Show one card at a time without coaching. Use this packet for stimuli only.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Domain</th>
+<th scope="col">Quick check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Domain"><strong>1a–1c LOC</strong></td>
+<td data-col="Quick check">Alert / drowsy / stupor; month + age; open then close eyes, grip then release the nonparetic hand</td>
+</tr>
+<tr>
+<td data-col="Domain"><strong>2 Gaze</strong></td>
+<td data-col="Quick check">Eyes midline, partial gaze palsy, or forced deviation</td>
+</tr>
+<tr>
+<td data-col="Domain"><strong>3 Visual fields</strong></td>
+<td data-col="Quick check">Full / partial / complete / bilateral hemianopia</td>
+</tr>
+<tr>
+<td data-col="Domain"><strong>4 Facial palsy</strong></td>
+<td data-col="Quick check">Symmetric / minor / partial / complete</td>
+</tr>
+<tr>
+<td data-col="Domain"><strong>5–6 Motor arm/leg</strong></td>
+<td data-col="Quick check">Test each arm for 10 s at <strong>90° sitting or 45° supine</strong>. Test each leg supine for 5 s at 30°.</td>
+</tr>
+<tr>
+<td data-col="Domain"><strong>7 Ataxia</strong></td>
+<td data-col="Quick check">Finger-nose, heel-shin — out of proportion to weakness</td>
+</tr>
+<tr>
+<td data-col="Domain"><strong>8 Sensory</strong></td>
+<td data-col="Quick check">Pinprick: normal / mild / severe loss</td>
+</tr>
+<tr>
+<td data-col="Domain"><strong>9 Language</strong></td>
+<td data-col="Quick check">Aphasia: none / mild / severe / mute-global</td>
+</tr>
+<tr>
+<td data-col="Domain"><strong>10 Dysarthria</strong></td>
+<td data-col="Quick check">Normal / slurred / unintelligible</td>
+</tr>
+<tr>
+<td data-col="Domain"><strong>11 Extinction/neglect</strong></td>
+<td data-col="Quick check">None / one modality / profound</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Record what the deficit prevents the patient from doing.</strong> The score alone cannot exclude a disabling deficit or a large-vessel occlusion. If LVO is suspected, obtain vascular imaging and involve the thrombectomy team.</p>
+<h2 id="imaging-the-reperfusion-fork">Imaging &amp; the reperfusion fork<a class="headerlink" href="#imaging-the-reperfusion-fork" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Non-contrast CT:</strong> rules out hemorrhage; look for early ischemic change / ASPECTS.</li>
+<li><strong><abbr title="CT Angiography">CTA</abbr> head &amp; neck:</strong> finds the <strong>LVO</strong> (ICA, M1/M2, basilar) and any tandem/dissection.</li>
+<li><strong>Advanced imaging:</strong> perfusion imaging or MRI mismatch helps select extended-window lysis and
+  some EVT candidates. <strong>It is not mandatory for every 6–24-hour thrombectomy candidate</strong> under
+  current pathways; contact the receiving stroke team and do not delay transfer to obtain a study
+  they do not need.</li>
+</ul>
+<p>Two independent decisions, made in parallel — <strong>a patient can get both:</strong></p>
+<h2 id="reperfusion-step-1-iv-thrombolysis">Reperfusion — Step 1: IV thrombolysis<a class="headerlink" href="#reperfusion-step-1-iv-thrombolysis" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-eligible-adults-with-a-disabling-deficit-iv-thrombolysis-within-45-h">
+<p aria-level="3" class="admonition-title" role="heading">Eligible adults with a disabling deficit — IV thrombolysis within 4.5 h</p>
+<p><strong>Ask what the patient still cannot do.</strong> A low <abbr title="NIH Stroke Scale">NIHSS</abbr> can conceal disabling aphasia or loss of hand function.
+If a disabling ischemic deficit persists and the patient is otherwise eligible, treat promptly even if improving.
+For mild <strong>nondisabling</strong> deficits, IV thrombolysis has no demonstrated benefit. Assess the antiplatelet pathway below.</p>
+<p><strong>Choose one</strong> of the two 2026 AHA/ASA Class 1 agents for eligible adults.</p>
+<ul>
+<li><strong>Tenecteplase (TNK) 0.25 mg/kg IV, maximum 25 mg, single bolus over 5 seconds.</strong> Use the stroke dosing chart, never the myocardial infarction chart. <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e647640d-c395-4b4b-a0be-1162f9c21d84">US label, Table 1</a> uses <strong>&lt;60 kg → 15 mg, 60 to &lt;70 → 17.5 mg, 70 to &lt;80 → 20 mg, 80 to &lt;90 → 22.5 mg, ≥90 → 25 mg</strong>. With a reliable weight below 50 kg, <a href="https://eguideline.guidelinecentral.com/i/1542862-aha-asa-early-management-of-acute-ischemic-stroke-2026/26">AHA/ASA allows 1-kg bands</a>. Follow one approved local dosing method.</li>
+<li><strong>Alteplase (tPA) 0.9 mg/kg IV (max 90 mg)</strong> — <strong>10% as a bolus over 1 min, remainder over
+  60 min.</strong></li>
+</ul>
+<div class="admonition warning" id="note-label-vs-guideline-a-3-hour-nuance-for-tenecteplase">
+<p aria-level="3" class="admonition-title" role="heading">Label vs. guideline — a 3-hour nuance for tenecteplase</p>
+<p>The FDA approved <strong>TNKase (tenecteplase) for AIS on 3 Mar 2025.</strong> The <em>indication</em> itself is
+broad — "acute ischemic stroke in adults," <strong>no time window stated</strong> — but the label's
+<strong>Recommended Dosage section says to "initiate treatment as soon as possible and within
+3 hours after onset."</strong> So using TNK in the <strong>3–4.5 h</strong> window is <strong>guideline-supported
+(2026 AHA/ASA, Class 1) but beyond the labeled dosing timing</strong> — fine to do, just know the
+distinction and document it. (Alteplase is similar: ≤3 h labeled, 3–4.5 h by guideline/
+evidence.) The agents are clinically co-equal across 4.5 h; the labeling nuance is a
+timing footnote, not a reason to prefer one drug.</p>
+</div>
+<p><strong>Before the bolus:</strong> verify hemorrhage-excluding imaging, glucose, BP <strong>&lt;185/110</strong>, eligibility/
+bleeding-risk checklist, and weight-based dose. <strong>Obtain ECG and troponin in parallel; neither
+should delay eligible reperfusion.</strong></p>
+<div class="admonition danger" id="note-stop-before-the-bolus-use-the-complete-stroke-checklist">
+<p aria-level="3" class="admonition-title" role="heading">Stop before the bolus — use the complete stroke checklist</p>
+<p><strong>Do not give IV thrombolysis</strong> with intracranial hemorrhage, suspected <abbr title="Subarachnoid Hemorrhage">SAH</abbr>, active internal bleeding, persistent BP ≥185 systolic or ≥110 diastolic despite treatment, suspected aortic dissection or infective endocarditis. Extensive established hypodensity responsible for the deficit, intra-axial tumor and recent serious CNS injury need immediate stroke-team review. Check the selected drug’s contraindications.</p>
+<p><strong>Do not treat</strong> if platelets &lt;100,000/µL, INR &gt;1.7, aPTT &gt;40 seconds or PT &gt;15 seconds. If anticoagulant use is possible, identify the drug, last dose and renal function. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12240022/">Routine PT/aPTT can be normal with clinically important DOAC exposure</a>.</p>
+</div>
+<div class="admonition warning" id="note-get-stroke-neurology-on-the-line-now-keep-the-thrombectomy-evaluation-mo">
+<p aria-level="3" class="admonition-title" role="heading">Get stroke neurology on the line now — keep the thrombectomy evaluation moving</p>
+<ul>
+<li><strong>Anti-amyloid therapy?</strong> Flag possible <a href="../dementia/alzheimers/#note-if-aria-occurs-what-to-actually-do">ARIA</a> before lysis. Give the stroke team drug, last administration, symptoms and latest MRI. Review <a href="cerebral-amyloid-angiopathy/">CAA risk</a>.</li>
+<li><strong>Check anticoagulant exposure.</strong> For a DOAC within 48 hours, safety of lysis is uncertain. Hold the bolus for urgent assessment of timing, clearance, drug-specific testing where available, risks and alternatives. Neither a normal INR nor reversal alone establishes eligibility.</li>
+<li><strong>Prior ischemic stroke within 3 months</strong> — consider timing, prior infarct size and hemorrhage risk individually.</li>
+<li><strong>Intracranial or spinal surgery or moderate-to-severe <abbr title="Traumatic Brain Injury">TBI</abbr></strong> — within 14 days, generally exclude from IVT. From 14 days through 3 months, review injury details, imaging, neurosurgical advice, the drug label and local protocol before any exception.</li>
+<li>Review recent major surgery or bleeding, vascular lesions, pregnancy/postpartum status and other special circumstances against <a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000513">AHA/ASA 2026, Table 8</a>. A seizure at onset can coexist with acute stroke. Determine what accounts for the persistent deficit.</li>
+</ul>
+</div>
+<p><strong>Call the stroke team with</strong> onset or last known well, discovery time, disabling features, <abbr title="NIH Stroke Scale">NIHSS</abbr>, glucose, BP, weight, last anticoagulant dose, relevant labs, CT/<abbr title="CT Angiography">CTA</abbr> findings and unresolved eligibility questions. Say which results are pending.</p>
+<div class="admonition quote" id="note-explaining-the-decision">
+<p aria-level="3" class="admonition-title" role="heading">Explaining the decision</p>
+<p>“This treatment can improve the chance of recovering without disability. It works best early. It can also cause serious bleeding in the brain, sometimes fatal.”</p>
+<p>In <a href="https://pubmed.ncbi.nlm.nih.gov/25106063/">pooled alteplase trials</a>, the average absolute gain in disability-free survival was about 10 percentage points within 3 hours and 5 points at 3–4.5 hours. Explain individual risks and uncertainty.</p>
+</div>
+</div>
+<div class="admonition orderset" id="note-extended-window-thrombolysis-call-stroke-neurology">
+<p aria-level="3" class="admonition-title" role="heading">Extended-window thrombolysis — call stroke neurology</p>
+<p>Advanced imaging can identify patients eligible beyond the standard window. The time anchor, vessel, imaging criteria and access to thrombectomy determine the protocol.</p>
+<ul>
+<li><strong>Unknown onset/wake-up:</strong> MRI <abbr title="Diffusion-Weighted Imaging">DWI</abbr>–FLAIR mismatch supports treatment in selected patients within <strong>4.5 h of symptom recognition</strong>. Perfusion selection is a separate pathway for <strong>4.5–9 h from last known well</strong>, or <strong>within 9 h of the midpoint of sleep</strong> for wake-up stroke, under local protocol.</li>
+<li><strong>4.5–24 h with LVO and unavailable EVT:</strong> TRACE-III supports tenecteplase in a selected population with salvageable tissue. Continue to pursue transfer and use an approved stroke-team pathway.</li>
+<li><strong>4.5–24 h without LVO:</strong> OPTION found greater excellent outcome (44% vs 34%) but more symptomatic ICH (2.8% vs 0%) in perfusion-selected patients. This 2026 trial is not a blanket indication for late TNK. Discuss eligibility and hemorrhage risk with the stroke team. <a href="https://doi.org/10.1001/jama.2026.0210">OPTION trial</a></li>
+<li><strong>4.5–24 h with immediately available EVT:</strong> avoid routine late bridging lysis. TNK-PLUS in selected anterior LVO did not improve functional independence, and ATTENTION LATE in basilar occlusion did not improve its primary functional outcome. Neither trial changes early-window lysis for otherwise eligible patients. <a href="https://doi.org/10.1001/jama.2026.4292">TNK-PLUS</a> · <a href="https://doi.org/10.1001/jama.2026.15496">ATTENTION LATE</a></li>
+</ul>
+</div>
+<div class="admonition warning" id="note-recent-asundexian-sunharbo-exposure">
+<p aria-level="3" class="admonition-title" role="heading">Recent asundexian (Sunharbo) exposure</p>
+<p>Ask specifically about this newly approved FXIa inhibitor. The label states that exposure in the <strong>48 h before thrombolysis has not been studied</strong> and bleeding risk is unknown. Obtain urgent stroke-team advice rather than applying the ordinary antiplatelet pathway. The label advises <strong>withholding Sunharbo for at least 24 h after thrombolysis</strong>. <a href="https://labeling.bayerhealthcare.com/html/products/pi/Sunharbo_PI.pdf">Current prescribing information</a>.</p>
+</div>
+<h2 id="reperfusion-step-2-endovascular-thrombectomy-lvo">Reperfusion — Step 2: endovascular thrombectomy (LVO)<a class="headerlink" href="#reperfusion-step-2-endovascular-thrombectomy-lvo" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-mechanical-thrombectomy-for-large-vessel-occlusion-give-lytic-too-if-eli">
+<p aria-level="3" class="admonition-title" role="heading">Mechanical thrombectomy — for large-vessel occlusion; give lytic too if eligible</p>
+<p>Thrombolysis and thrombectomy are <strong>not either/or</strong> — a lytic-eligible LVO patient gets <strong>both</strong>
+(don't wait to see if the lytic works). Activate neuro-IR / transfer the moment <abbr title="CT Angiography">CTA</abbr> shows an LVO.</p>
+<p><strong>Current 2026 AHA/ASA selection anchors:</strong></p>
+<ul>
+<li><strong>ICA/M1, ≤6 h:</strong> Class I with <abbr title="NIH Stroke Scale">NIHSS</abbr> ≥6, prestroke mRS 0–1 and <strong>ASPECTS 3–10</strong>.</li>
+<li><strong>ICA/M1, 6–24 h:</strong> Class I for selected patients with ASPECTS ≥6; the guideline also recommends EVT for selected <strong>ASPECTS 3–5</strong> patients who are <strong>&lt;80</strong>, have <abbr title="NIH Stroke Scale">NIHSS</abbr> ≥6, prestroke mRS 0–1 and no significant mass effect.</li>
+<li><strong>ICA/M1, ASPECTS 0–2 within 6 h:</strong> EVT is reasonable in selected patients under the guideline’s additional criteria. Seek immediate neuro-IR review rather than excluding from transfer solely by the score.</li>
+<li><strong>Basilar occlusion, ≤24 h:</strong> Class I when baseline mRS 0–1, <abbr title="NIH Stroke Scale">NIHSS</abbr> ≥10 and PC-ASPECTS ≥6. Lower <abbr title="NIH Stroke Scale">NIHSS</abbr> and other exclusions require individualized assessment.</li>
+</ul>
+<p>These anchors do not replace the full eligibility assessment. DAWN and DEFUSE-3 remain landmark evidence, but the 2019 16–24 h Class IIa restriction is superseded. <a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000513">2026 AHA/ASA guideline, sections 4.7.2–4.7.3</a>.</p>
+</div>
+<h2 id="after-reperfusion-the-post-lytic-order-set">After reperfusion — the post-lytic order set<a class="headerlink" href="#after-reperfusion-the-post-lytic-order-set" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-post-thrombolysis-orders-first-24-h">
+<p aria-level="3" class="admonition-title" role="heading">Post-thrombolysis orders (first 24 h)</p>
+<ul>
+<li><strong>ICU/stroke-unit monitoring ≥24 h.</strong> Neuro checks + <strong>BP q15 min ×2 h → q30 min ×6 h → q1 h</strong>
+  to complete 24 h.</li>
+<li><strong>Keep BP &lt;180/105 ×24 h</strong> (labetalol pushes ± nicardipine gtt).</li>
+<li><strong>Generally withhold antithrombotics for 24 h</strong> and check follow-up imaging first. Any compelling exception requires stroke-team assessment.</li>
+<li><strong>Avoid for 24 h:</strong> central lines, arterial sticks, NG tube, urinary catheter, <abbr title="Lumbar Puncture">LP</abbr> (or any
+  non-compressible puncture).</li>
+<li>For atherosclerotic stroke, <a href="#secondary-prevention-start-it-before-discharge">select lipid therapy</a> during admission once swallowing or enteral access is safe.</li>
+<li><strong>Repeat non-contrast CT at 24 h</strong> before starting antithrombotics. <strong>Any acute decline → STAT CT</strong> (think symptomatic hemorrhage).</li>
+</ul>
+</div>
+<div class="admonition danger" id="note-symptomatic-ich-after-thrombolysis-stop-and-reverse">
+<p aria-level="3" class="admonition-title" role="heading">Symptomatic ICH after thrombolysis — stop and reverse</p>
+<p>Sudden decline, new headache, vomiting, or BP spike within 24 h:</p>
+<ol>
+<li><strong>Stop alteplase if still infusing.</strong> Tenecteplase is a completed bolus. Alert the stroke team now. <strong>STAT non-contrast CT.</strong></li>
+<li><strong>Labs:</strong> CBC/platelets, PT/INR/aPTT, <strong>fibrinogen</strong>, type &amp; cross; repeat q2–4 h until stable.</li>
+<li><strong>If symptomatic intracranial bleeding is confirmed</strong>, activate the post-lysis hemorrhage protocol. Give <strong>cryoprecipitate 10 units IV over 10–30 min</strong>, recheck fibrinogen and redose to maintain <strong>≥150 mg/dL</strong>.</li>
+<li><strong>If cryoprecipitate is delayed or blood products cannot be used</strong>, discuss <strong>tranexamic acid 1 g IV over 10 min</strong> immediately. This is an option under the reversal protocol, not an automatic second order. <a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000513">AHA/ASA 2026, Table 5</a></li>
+<li><strong>Correct additional coagulopathy</strong> with hematology/transfusion medicine.</li>
+<li><strong>Neurosurgery</strong> for possible decompression/EVD; treat elevated <abbr title="Intracranial Pressure">ICP</abbr>; frequent neuro checks.</li>
+</ol>
+</div>
+<h2 id="blood-pressure-the-rules-change-by-pathway">Blood pressure — the rules change by pathway<a class="headerlink" href="#blood-pressure-the-rules-change-by-pathway" title="Permanent link">¶</a></h2>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Situation</th>
+<th scope="col">Target</th>
+<th scope="col">How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Situation"><strong>Before thrombolysis</strong></td>
+<td data-col="Target"><strong>&lt;185/110</strong></td>
+<td data-col="How">Labetalol 10–20 mg IV over 2 min, may repeat once per stroke protocol. Monitor BP and HR. Avoid with asthma, severe bradycardia, advanced heart block or overt heart failure. Alternative → nicardipine below.</td>
+</tr>
+<tr>
+<td data-col="Situation"><strong>After thrombolysis (24 h)</strong></td>
+<td data-col="Target"><strong>&lt;180/105</strong></td>
+<td data-col="How">Same; nicardipine/clevidipine gtt if labile</td>
+</tr>
+<tr>
+<td data-col="Situation"><strong>Planned EVT without IVT</strong></td>
+<td data-col="Target"><strong>≤185/110</strong> is reasonable before the procedure</td>
+<td data-col="How">Coordinate with the interventional team</td>
+</tr>
+<tr>
+<td data-col="Situation"><strong>During EVT and for 24 h afterward</strong></td>
+<td data-col="Target">Generally <strong>≤180/105</strong></td>
+<td data-col="How">Individualize for perfusion. See the 72 h caution below.</td>
+</tr>
+<tr>
+<td data-col="Situation"><strong>No IVT or EVT, no other BP emergency</strong></td>
+<td data-col="Target"><strong>First 48–72 h</strong> — if SBP &lt;220 and DBP &lt;120, routine lowering does not improve death or dependency</td>
+<td data-col="How">If either threshold is reached, benefit of early treatment is uncertain. Discuss individualized, cautious lowering with the stroke team.</td>
+</tr>
+<tr>
+<td data-col="Situation"><strong>Concurrent emergency</strong></td>
+<td data-col="Target">Use the condition-specific target immediately</td>
+<td data-col="How">Examples include aortic dissection, acute heart failure and severe preeclampsia. Avoid hypotension.</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=1c9d496d-cace-4283-82bb-6dcd3828b73e#page=1">Labetalol precautions</a> · <strong>Nicardipine IV</strong> — if selected for an adult not on oral nicardipine, start <strong>5 mg/h</strong>. Increase by <strong>2.5 mg/h every 5–15 min</strong> to target, max <strong>15 mg/h</strong>. Monitor BP and HR continuously. Stop for unacceptable hypotension or tachycardia. Avoid in advanced aortic stenosis. <a href="https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=372a4381-7302-4df7-81bb-a9521907f867&amp;type=display">US label</a>.</p>
+<div class="admonition warning" id="note-dont-over-lower-after-a-successful-thrombectomy">
+<p aria-level="3" class="admonition-title" role="heading">Don't over-lower after a successful thrombectomy</p>
+<p>After successful anterior-circulation LVO reperfusion (mTICI 2b–3), <strong>do not target SBP &lt;140 for the first 72 h</strong> absent another indication. This concerns intensive treatment, not raising a spontaneously lower pressure. Individualize if reperfusion is incomplete. <a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000513">AHA/ASA 2026, §4.3</a>.</p>
+</div>
+<h2 id="not-a-reperfusion-candidate-start-antiplatelet-therapy">Not a reperfusion candidate? Start antiplatelet therapy<a class="headerlink" href="#not-a-reperfusion-candidate-start-antiplatelet-therapy" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-antiplatelets-exclude-hemorrhage-check-mechanism-and-settle-reperfusion">
+<p aria-level="3" class="admonition-title" role="heading">Antiplatelets — exclude hemorrhage, check mechanism and settle reperfusion first</p>
+<ul>
+<li><strong>After IVT</strong>, generally withhold antithrombotics until the 24-hour scan excludes hemorrhage. Coordinate stenting or other urgent exceptions with the stroke team.</li>
+<li><strong>No IVT and antiplatelet eligible</strong> → aspirin <strong>160–325 mg</strong> within 24–48 hours. Use an appropriate nonoral route if swallowing is unsafe. Check for prior doses, bleeding and planned procedures.</li>
+<li><strong>Noncardioembolic minor stroke (<abbr title="NIH Stroke Scale">NIHSS</abbr> ≤3) or high-risk <abbr title="Transient Ischemic Attack">TIA</abbr> (ABCD² ≥4), no IVT, acceptable bleeding risk</strong> → start aspirin and clopidogrel within 24 hours. After aspirin loading, use <strong>aspirin 81 mg PO daily</strong> plus <strong>clopidogrel 300 mg PO once then 75 mg daily</strong>, for <strong>21 days total</strong>, then single therapy. Document the stop date.</li>
+<li>See <a href="tia/"><abbr title="Transient Ischemic Attack">TIA</abbr></a> for selected delayed presentations and <a href="prevention/">prevention</a> for severe intracranial stenosis. AF-related stroke needs an anticoagulation decision.</li>
+</ul>
+</div>
+<h2 id="secondary-prevention-start-it-before-discharge">Secondary prevention — start it before discharge<a class="headerlink" href="#secondary-prevention-start-it-before-discharge" title="Permanent link">¶</a></h2>
+<p>Secondary prevention is <strong>owned on this admission</strong> and continued in clinic. The <strong>full
+mechanism-by-mechanism playbook lives on the <a href="prevention/">Stroke prevention page</a></strong> — the
+essentials to start in-hospital:</p>
+<div class="admonition orderset" id="note-before-discharge-check-indication-and-contraindications">
+<p aria-level="3" class="admonition-title" role="heading">Before discharge — check indication and contraindications</p>
+<ul>
+<li><strong>Atherosclerotic stroke</strong> → check lipids and start or continue high-intensity treatment during admission if tolerated. <strong>Atorvastatin 80 mg PO daily</strong> is a common choice. Consider <strong>rosuvastatin 20 mg PO daily</strong> for atorvastatin intolerance or a CYP3A4 interaction only after <a href="prevention/#lipids">checking interactions and dose limits</a>. Avoid 20 mg with CrCl &lt;30 off dialysis. The US label starts Asian patients at 5 mg.</li>
+<li><strong>Recheck LDL-C in 4–12 weeks</strong> after starting or changing therapy. Aim for <strong>&lt;55 mg/dL</strong> in very-high-risk ASCVD and <strong>&lt;70 mg/dL</strong> in other clinical ASCVD. If above goal on a confirmed maximally tolerated statin, add <strong>ezetimibe 10 mg PO daily</strong> for a modest gap. For a larger gap or persistent elevation, consider a <strong>PCSK9 monoclonal antibody</strong>. <a href="prevention/#lipids">Risk criteria and escalation</a>.</li>
+<li><strong>Antithrombotic matched to mechanism</strong> — single antiplatelet for most; <strong>21-day DAPT</strong> only for eligible noncardioembolic minor stroke or high-risk <abbr title="Transient Ischemic Attack">TIA</abbr> (see exclusions above); <strong>assess AF anticoagulation timing and valve status</strong> (below);
+  never reflexively combine antiplatelet + anticoagulant.</li>
+<li><strong>BP &lt;130/80 long term</strong> for most with hypertension. Review diabetes, <strong>smoking cessation</strong>, diet/
+  exercise, weight.</li>
+<li><strong>Determine the mechanism</strong> (cardioembolic / large-artery / small-vessel / ESUS) — it drives
+  carotid revascularization, PFO closure evaluation in selected patients aged 18–60, and prolonged rhythm monitoring. → full detail on
+  the <a href="prevention/">prevention page</a>.</li>
+<li>Inpatient basics: <strong>dysphagia screen before anything PO</strong>, DVT prophylaxis, early mobilization.</li>
+</ul>
+</div>
+<h2 id="tia-a-treated-emergency-not-a-pass"><abbr title="Transient Ischemic Attack">TIA</abbr> — a treated emergency, not "a pass"<a class="headerlink" href="#tia-a-treated-emergency-not-a-pass" title="Permanent link">¶</a></h2>
+<p>A <abbr title="Transient Ischemic Attack">TIA</abbr> is a transient deficit <strong>without infarction</strong> but with a high, front-loaded early stroke risk —
+<strong>same-day work-up and immediately-started prevention.</strong> Full detail (ABCD², the work-up order set,
+21-day DAPT, mechanism-directed therapy) is on the <strong><a href="tia/">dedicated <abbr title="Transient Ischemic Attack">TIA</abbr> page</a>.</strong> In brief:
+<strong>Urgent brain + vessel imaging and rhythm assessment → mechanism/risk assessment → indicated
+antiplatelet/DAPT + statin → disposition through a reliable rapid pathway.</strong> ABCD² alone cannot
+identify who may safely skip urgent evaluation. Don't send a real <abbr title="Transient Ischemic Attack">TIA</abbr> home without a plan.</p>
+<h2 id="supportive-care-admission">Supportive care &amp; admission<a class="headerlink" href="#supportive-care-admission" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-stroke-unit-admission-bundle">
+<p aria-level="3" class="admonition-title" role="heading">Stroke-unit admission bundle</p>
+<ul>
+<li><strong>Dysphagia screen before any PO</strong> (meds, food, water) — aspiration is a top early killer.</li>
+<li><strong>Glucose</strong> — correct hypoglycemia. For persistent hyperglycemia, <strong>140–180 mg/dL</strong> is reasonable with close monitoring to avoid lows. <a href="https://www.ahajournals.org/doi/pdf/10.1161/STR.0000000000000513#page=37">AHA/ASA 2026, §4.5</a>. Treat fever and maintain normoxia (O₂ if saturation &lt;94%).</li>
+<li><strong>DVT prophylaxis</strong> — <strong>intermittent pneumatic compression</strong> immediately; pharmacologic
+  prophylaxis once bleeding risk allows (and ≥24 h post-lytic).</li>
+<li><strong>Early mobilization + therapy</strong> (PT/OT/SLP); swallow eval; secondary-prevention teaching.</li>
+<li><strong>Telemetry ≥24–48 h</strong> hunting for AF.</li>
+</ul>
+</div>
+<div class="admonition tip" id="note-tricare-discharge-prescriptions">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — discharge prescriptions</p>
+<p>Confirm outpatient access to the selected preventive drugs in the <a href="../military/tricare/">TRICARE Formulary Search</a> before discharge. Resolve prior authorization or identify a safe available alternative with pharmacy. Keep acute reperfusion decisions separate.</p>
+</div>
+<h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Now</strong> — stroke unit or ICU after IVT/EVT. Arrange urgent LVO transfer if needed. For transient symptoms use the <a href="tia/#disposition"><abbr title="Transient Ischemic Attack">TIA</abbr> disposition pathway</a>.</li>
+<li><strong>Each day</strong> — check exam and BP trends, perfusion, swallowing, mobility and rehab needs. When stable, review oral BP therapy and document held drugs. No fixed day to normalize BP.</li>
+<li><strong>Before discharge</strong> — confirm a safe destination, prevention plan, BP follow-up, pending tests and who will act on them.</li>
+</ul>
+<details class="note">
+<summary>How long might admission last?</summary>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9613506/">US ischemic stroke data, 2019</a> — median <strong>4 days</strong> (middle half <strong>2–6</strong>). Monitoring, stability, complications and rehabilitation needs determine readiness.</p>
+</details>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Restrict hazardous duties while evaluating a new vascular event; document residual vision, strength, language, cognition, recurrence risk and bleeding risk.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> <abbr title="Department of Defense Instruction">DoDI</abbr> V2 <strong>5.26.b</strong> and Army <strong>3-31f</strong> guide cerebrovascular retention assessment. Workup for a clotting disorder alone does not establish a permanent disability. Use the <a href="../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> Therapeutic anticoagulation is a major CENTCOM exclusion; nonaspirin antiplatelets create a separate waiver issue. Do not stop indicated treatment to make a member deployable. See <a href="../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="ct-perfusion-example">CT perfusion example<a class="headerlink" href="#ct-perfusion-example" title="Permanent link">¶</a></h2>
+<p><a class="expand-image" href="../assets/clinical/stroke-ct-perfusion.jpg" title="Enlarge figure"><img alt="CT perfusion maps showing a small estimated core in pink and a larger delayed-perfusion region in green" class="teaching-image" decoding="async" height="237" loading="lazy" src="../assets/clinical/stroke-ct-perfusion.jpg" width="756"/></a></p>
+<p>In this published example, the estimated core is <strong>15 mL</strong> in pink and the delayed-perfusion volume is <strong>160 mL</strong> in green. The difference is <strong>145 mL</strong>. Software estimates need source-image, vascular and clinical review. Do not decide reperfusion eligibility from the colors alone.</p>
+<p><a class="expand-image" href="../assets/clinical/stroke-ct-perfusion.jpg">Enlarge figure</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10378392/#diagnostics-13-02425-f001">Mangiardi et al. © 2023, Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Original figure, unchanged.</p>
+<h2 id="major-stroke-trials-20202025-cliffs">Major stroke trials — what changes the decision<a class="headerlink" href="#major-stroke-trials-20202025-cliffs" title="Permanent link">¶</a></h2>
+<p><strong>Read the entry criteria first.</strong> The abstract has never met the patient on your stretcher.
+The comparisons below use the reported trial endpoints. Hemorrhage definitions differ across trials.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Decision</th>
+<th scope="col">What the study found</th>
+<th scope="col">Bedside implication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Decision">Early lytic</td>
+<td data-col="What the study found"><a href="https://pubmed.ncbi.nlm.nih.gov/35779553/">AcT</a> found mRS 0–1 at 90–120 days in 36.9% with TNK vs 34.8% with alteplase. It met its noninferiority margin.</td>
+<td data-col="Bedside implication">Either is guideline-supported in eligible patients. The single bolus simplifies transfer.</td>
+</tr>
+<tr>
+<td data-col="Decision">Large core</td>
+<td data-col="What the study found"><a href="https://pubmed.ncbi.nlm.nih.gov/42107392/">ATLAS</a> pooled 1,886 patients in six trials. The 90-day disability distribution favored EVT (adjusted generalized OR 1.63, 95% CI 1.42–1.88).</td>
+<td data-col="Bedside implication">Discuss the images urgently. A large core alone does not decide transfer.</td>
+</tr>
+<tr>
+<td data-col="Decision">Late TNK, selected LVO without access to EVT</td>
+<td data-col="What the study found"><a href="https://pubmed.ncbi.nlm.nih.gov/38884324/">TRACE-III</a> found 90-day mRS 0–1 in 33.0% vs 24.2% with standard care. Symptomatic ICH was 3.0% vs 0.8%.</td>
+<td data-col="Bedside implication">Check salvageable tissue and access to EVT. Continue transfer efforts.</td>
+</tr>
+<tr>
+<td data-col="Decision">Late TNK, selected non-LVO</td>
+<td data-col="What the study found"><a href="https://pubmed.ncbi.nlm.nih.gov/41642827/">OPTION</a> found mRS 0–1 in 43.6% vs 34.2% and symptomatic ICH in 2.8% vs 0%.</td>
+<td data-col="Bedside implication">Discuss the imaging criteria and bleeding risk with stroke neurology.</td>
+</tr>
+<tr>
+<td data-col="Decision">Late TNK before available EVT</td>
+<td data-col="What the study found"><a href="https://pubmed.ncbi.nlm.nih.gov/42099212/">TNK-PLUS</a> found 90-day independence in 44.2% vs 43.2% with EVT alone (P=.89).</td>
+<td data-col="Bedside implication">Avoid routine late bridging in that proximal MCA population. Keep early IVT eligibility separate.</td>
+</tr>
+<tr>
+<td data-col="Decision">Medium or distal occlusion</td>
+<td data-col="What the study found"><a href="https://pubmed.ncbi.nlm.nih.gov/39908430/">DISTAL</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/39908448/">ESCAPE-MeVO</a> were neutral. In <a href="https://pubmed.ncbi.nlm.nih.gov/42127389/">ORIENTAL-MeVO</a>, 90-day independence favored EVT (58.6% vs 46.6%), with symptomatic ICH in 4.7% vs 2.2%.</td>
+<td data-col="Bedside implication">Review vessel anatomy, disability, trial eligibility and local practice with neuro-IR. The populations differ.</td>
+</tr>
+<tr>
+<td data-col="Decision">BP after successful EVT</td>
+<td data-col="What the study found"><a href="https://pubmed.ncbi.nlm.nih.gov/37668619/">OPTIMAL-BP</a> found less independence with an intensive SBP target below 140 (39.4% vs 54.4%).</td>
+<td data-col="Bedside implication">Avoid intensive lowering after successful reperfusion.</td>
+</tr>
+<tr>
+<td data-col="Decision">AF-related stroke</td>
+<td data-col="What the study found"><a href="https://pubmed.ncbi.nlm.nih.gov/40570866/">CATALYST</a> compared DOAC starts ≤4 days vs ≥5 days. Recurrent ischemic stroke at 30 days was 1.7% vs 2.6%, symptomatic ICH 0.4% in both arms.</td>
+<td data-col="Bedside implication">Consider early treatment in selected patients. Review infarct extent, hemorrhagic transformation, BP, contraindications and post-lysis imaging first.</td>
+</tr>
+</tbody>
+</table></div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>The whole field is time + vessel.</strong> Two parallel decisions: <strong>thrombolysis</strong> (drug, ≤4.5 h or
+  perfusion-selected later) and <strong>thrombectomy</strong> (large-vessel occlusion, out to 24 h). Eligible
+  patients get <strong>both.</strong></li>
+<li><strong>Tenecteplase has arrived</strong> (with a label caveat). The <strong>2026 AHA/ASA guideline</strong> makes <strong>TNK
+  0.25 mg/kg</strong> and <strong>alteplase 0.9 mg/kg</strong> co-equal Class 1 within 4.5 h; TNK's single bolus is
+  operationally simpler. Note the <strong>FDA label approves TNK only to 3 h</strong> — 3–4.5 h is guideline-based
+  but off-label. <strong>RAISE (2024)</strong> found more excellent outcomes with reteplase than alteplase. Symptomatic ICH estimates were imprecise, and <strong>any ICH was more frequent (7.7% vs 4.9%)</strong>. It does not justify claiming equal bleeding safety or replacing the local approved lysis pathway. <a href="https://doi.org/10.1056/NEJMoa2400314">Primary trial</a>.</li>
+<li>
+<p><strong>Late thrombolysis depends on the population.</strong> TRACE-III enrolled LVO with limited access to EVT. OPTION enrolled non-LVO with salvageable tissue and found more excellent outcomes alongside more symptomatic hemorrhage. TNK-PLUS and ATTENTION LATE found no functional benefit from routine late bridging at EVT-capable centers. Use the applicable pathway and involve stroke neurology.</p>
+</li>
+<li>
+<p><strong>Large-core thrombectomy:</strong> SELECT2, ANGEL-ASPECT and TENSION support treatment in selected large-core populations. <strong>TESLA missed its primary efficacy threshold</strong>, and should not be listed as independently positive. Use the 2026 selection framework and involve the thrombectomy team promptly. <a href="https://doi.org/10.1001/jama.2024.13933">TESLA primary report</a>.</p>
+</li>
+<li>
+<p><strong>Choose the antithrombotic by mechanism.</strong> Short-course dual antiplatelet therapy applies to selected noncardioembolic events. For AF, see the timing data above and the <a href="prevention/">valve and bleeding-risk checks</a>.</p>
+</li>
+<li><strong>After successful EVT</strong>, avoid intensive SBP lowering. For long-term vascular targets, see <a href="prevention/">secondary prevention</a>.</li>
+</ul>
+<p><strong>Key sources:</strong> 2026 AHA/ASA acute ischemic stroke guideline &amp; <em>Target: Stroke</em> time goals; DAWN;
+DEFUSE-3; SELECT2; ANGEL-ASPECT; TENSION; TESLA; LASTE; ATLAS (meta-analysis); ATTENTION; BAOCHE;
+VERITAS (basilar IPD); WAKE-UP; EXTEND; TRACE-III; OPTION; TNK-PLUS; TIMELESS; RAISE (reteplase);
+MR CLEAN-LATE; DISTAL; ESCAPE-MeVO; BP-TARGET; ENCHANTED2/MT; BEST-II; OPTIMAL-BP; AcT; CHANCE;
+POINT; THALES; ELAN; OPTIMAS; TIMING; CATALYST; 2025 ACC/AHA hypertension guideline; SPARCL/TST (lipids).</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li><a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"><em>2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: AHA/ASA.</em>
+   Stroke. 2026</a>.</li>
+<li>Nogueira RG, et al. <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa1706442"><em>Thrombectomy 6–24 h after stroke with mismatch (DAWN).</em> NEJM. 2018</a>;
+   Albers GW, et al. <em>DEFUSE-3.</em> NEJM. 2018.</li>
+<li><strong>Large-core thrombectomy:</strong> trials used different imaging and time criteria; TESLA did not meet its primary efficacy threshold. The <a href="https://www.sciencedirect.com/science/article/pii/S0140673626008767">ATLAS individual-patient meta-analysis</a> (Lancet 2026) supports pooled functional benefit. <strong>Basilar:</strong> <a href="https://doi.org/10.1056/NEJMoa2206317">ATTENTION</a> and <a href="https://doi.org/10.1056/NEJMoa2207576">BAOCHE</a> were both published in <strong>2022</strong>. Use the current guideline’s selection criteria above.</li>
+<li><strong>Extended-window tenecteplase:</strong> TRACE-III (NEJM 2024, LVO 4.5–24 h without EVT); OPTION (JAMA
+   2026, non-LVO mismatch 4.5–24 h); TNK-PLUS (JAMA 2026, pre-EVT bridging); <strong>TIMELESS</strong> (neutral in a population where most underwent EVT). <strong>Reteplase:</strong> RAISE (NEJM 2024) — superior to alteplase for 90-day
+   excellent outcome.</li>
+<li>Wang Y, et al. <em>CHANCE</em>; Johnston SC, et al. <em>POINT</em> — 21-day DAPT in minor stroke/high-risk <abbr title="Transient Ischemic Attack">TIA</abbr>;
+   <em>THALES</em> — ticagrelor+aspirin.</li>
+<li>Fischer U, et al. <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2303048"><em>Early vs later anticoagulation for stroke with AF (ELAN).</em> NEJM. 2023</a>;
+   OPTIMAS; TIMING; and the <strong>CATALYST</strong> individual-patient meta-analysis (<a href="https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)00439-8/fulltext">Lancet. 2025</a>)
+   — early DOAC ≤4 days reduces recurrence without excess sICH.</li>
+<li><strong>2025 ACC/AHA hypertension guideline</strong> — Class 3: Harm against SBP &lt;140 mmHg 24–72 h after
+   successful EVT reperfusion.</li>
+<li>Source scutbook: <em>STROKE</em> (M. Holtkamp) — acute checklist, "million-dollar presentation," consent
+   framing, and post-lytic order set (modernized to the 2026 guideline).</li>
+<li><strong>JTS Clinical Practice Guideline:</strong> <a href="https://jts.health.mil/assets/docs/cpgs/Stroke_Cerebrovascular_Emergencies_Deployed_Setting_03_July_2024.pdf"><em>Management of Stroke and Cerebrovascular Emergencies in the
+   Deployed Setting</em> (03 Jul 2024)</a>.</li>
+<li><strong>Late-window &amp; medium/distal-vessel EVT:</strong> MR CLEAN-LATE (Lancet 2023); DISTAL and ESCAPE-MeVO
+    (both NEJM 2025).</li>
+<li><strong>Blood pressure after successful EVT:</strong> BP-TARGET (Lancet Neurol 2021); ENCHANTED2/MT (Lancet
+    2022); BEST-II and OPTIMAL-BP (both JAMA 2023).</li>
+<li><strong>Basilar occlusion &amp; tenecteplase noninferiority:</strong> ATTENTION and BAOCHE (both NEJM 2022);
+    VERITAS individual-patient meta-analysis; AcT (Lancet 2022) — tenecteplase 0.25 mg/kg noninferior
+    to alteplase; TRACE-2, ATTEST-2, ORIGINAL (noninferior); NOR-TEST 2A (excess sICH at 0.4 mg/kg).</li>
+<li><strong>Large-core update:</strong> LASTE (2024) — ASPECTS ≤5 with no lower limit; ATLAS individual-patient
+    meta-analysis (Lancet 2026).</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#acute-stroke-checklist-what-i-want-done-in-order">Do now</a>
+  
+    <a href="#blood-pressure-the-rules-change-by-pathway">Recheck BP</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-the-clock-is-the-whole-game-establish-these-first" class="toc">The clock is the whole game — establish these first</a><a href="#acute-stroke-checklist-what-i-want-done-in-order" class="toc">Acute stroke checklist — what I want done, in order</a><a href="#note-code-stroke-the-sequence" class="toc">Code stroke — the sequence</a><a href="#note-run-the-stroke-clock-do-not-wait-for-a-target-time" class="toc">Run the stroke clock — do not wait for a target time</a><a href="#compact-nihss-rapid-field-version" class="toc">Compact NIHSS (rapid field version)</a><a href="#imaging-the-reperfusion-fork" class="toc">Imaging &amp; the reperfusion fork</a><a href="#reperfusion-step-1-iv-thrombolysis" class="toc">Reperfusion — Step 1: IV thrombolysis</a><a href="#note-eligible-adults-with-a-disabling-deficit-iv-thrombolysis-within-45-h" class="toc">Eligible adults with a disabling deficit — IV thrombolysis within 4.5 h</a><a href="#note-label-vs-guideline-a-3-hour-nuance-for-tenecteplase" class="toc">Label vs. guideline — a 3-hour nuance for tenecteplase</a><a href="#note-stop-before-the-bolus-use-the-complete-stroke-checklist" class="toc">Stop before the bolus — use the complete stroke checklist</a><a href="#note-get-stroke-neurology-on-the-line-now-keep-the-thrombectomy-evaluation-mo" class="toc">Get stroke neurology on the line now — keep the thrombectomy evaluation moving</a><a href="#note-extended-window-thrombolysis-call-stroke-neurology" class="toc">Extended-window thrombolysis — call stroke neurology</a><a href="#note-recent-asundexian-sunharbo-exposure" class="toc">Recent asundexian (Sunharbo) exposure</a><a href="#reperfusion-step-2-endovascular-thrombectomy-lvo" class="toc">Reperfusion — Step 2: endovascular thrombectomy (LVO)</a><a href="#note-mechanical-thrombectomy-for-large-vessel-occlusion-give-lytic-too-if-eli" class="toc">Mechanical thrombectomy — for large-vessel occlusion; give lytic too if eligible</a><a href="#after-reperfusion-the-post-lytic-order-set" class="toc">After reperfusion — the post-lytic order set</a><a href="#note-post-thrombolysis-orders-first-24-h" class="toc">Post-thrombolysis orders (first 24 h)</a><a href="#note-symptomatic-ich-after-thrombolysis-stop-and-reverse" class="toc">Symptomatic ICH after thrombolysis — stop and reverse</a><a href="#blood-pressure-the-rules-change-by-pathway" class="toc">Blood pressure — the rules change by pathway</a><a href="#note-dont-over-lower-after-a-successful-thrombectomy" class="toc">Don&#39;t over-lower after a successful thrombectomy</a><a href="#not-a-reperfusion-candidate-start-antiplatelet-therapy" class="toc">Not a reperfusion candidate? Start antiplatelet therapy</a><a href="#note-antiplatelets-exclude-hemorrhage-check-mechanism-and-settle-reperfusion" class="toc">Antiplatelets — exclude hemorrhage, check mechanism and settle reperfusion first</a><a href="#secondary-prevention-start-it-before-discharge" class="toc">Secondary prevention — start it before discharge</a><a href="#note-before-discharge-check-indication-and-contraindications" class="toc">Before discharge — check indication and contraindications</a><a href="#tia-a-treated-emergency-not-a-pass" class="toc">TIA — a treated emergency, not &#34;a pass&#34;</a><a href="#supportive-care-admission" class="toc">Supportive care &amp; admission</a><a href="#note-stroke-unit-admission-bundle" class="toc">Stroke-unit admission bundle</a><a href="#note-tricare-discharge-prescriptions" class="toc">TRICARE — discharge prescriptions</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#ct-perfusion-example" class="toc">CT perfusion example</a><a href="#major-stroke-trials-20202025-cliffs" class="toc">Major stroke trials — what changes the decision</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

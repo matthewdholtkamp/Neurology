@@ -1,0 +1,408 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Intracerebral hemorrhage · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/stroke/intracerebral-hemorrhage/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Intracerebral hemorrhage (ICH)</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#rapid-approach">First steps</a>
+      
+      <a class="red" href="#note-first-60-minutes-the-ich-bundle-do-these-in-parallel">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="figure-view" aria-label="Clinical teaching figure">
+  <div class="head">
+    <button type="button" data-zoom="fit">Fit</button>
+    <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+    <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+    <button type="button" class="close" autofocus>Close</button>
+  </div>
+  <div class="figure-pan" tabindex="0" role="region" aria-label="Scroll to pan the enlarged figure"><img alt=""></div>
+</dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#note-first-60-minutes-the-ich-bundle-do-these-in-parallel">Do now</a>
+  
+    <a href="#note-bp-aim-near-140-in-eligible-mild-to-moderate-ich">Recheck BP</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-first-60-minutes-the-ich-bundle-do-these-in-parallel" class="toc">First 60 minutes — the ICH bundle (do these in parallel)</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#diagnosis-etiology-where-the-bleed-is-tells-you-why" class="toc">Diagnosis &amp; etiology (where the bleed is tells you why)</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#blood-pressure" class="toc">Blood pressure</a><a href="#note-bp-aim-near-140-in-eligible-mild-to-moderate-ich" class="toc">BP — aim near 140 in eligible mild-to-moderate ICH</a><a href="#anticoagulation-antiplatelet-reversal" class="toc">Anticoagulation &amp; antiplatelet reversal</a><a href="#note-reverse-by-agent-the-highest-yield-decision-in-the-room" class="toc">Reverse by agent — the highest-yield decision in the room</a><a href="#note-andexanet-alfa-andexxa-was-withdrawn-from-the-us-market-22-dec-2025" class="toc">Andexanet alfa (Andexxa) was WITHDRAWN from the U.S. market — 22 Dec 2025</a><a href="#surgery" class="toc">Surgery</a><a href="#note-neurosurgical-decisions" class="toc">Neurosurgical decisions</a><a href="#supportive-care" class="toc">Supportive care</a><a href="#note-icu-bundle" class="toc">ICU bundle</a><a href="#note-prognosis-score-it-but-dont-let-it-become-a-self-fulfilling-prophecy" class="toc">Prognosis — score it, but don&#39;t let it become a self-fulfilling prophecy</a><a href="#secondary-prevention-restarting-antithrombotics" class="toc">Secondary prevention &amp; restarting antithrombotics</a><a href="#ct-clues-to-a-secondary-hemorrhage" class="toc">CT clues to a secondary hemorrhage</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-bp-aim-near-140-in-eligible-mild-to-moderate-ich" class="toc">BP — aim near 140 in eligible mild-to-moderate ICH</a><a href="#note-reverse-by-agent-the-highest-yield-decision-in-the-room" class="toc">Reverse by agent — the highest-yield decision in the room</a><a href="#note-neurosurgical-decisions" class="toc">Neurosurgical decisions</a><a href="#note-icu-bundle" class="toc">ICU bundle</a><a href="#note-prognosis-score-it-but-dont-let-it-become-a-self-fulfilling-prophecy" class="toc">Prognosis — score it, but don&#39;t let it become a self-fulfilling prophecy</a>
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="intracerebral-hemorrhage-ich">Intracerebral hemorrhage (ICH)<a class="headerlink" href="#intracerebral-hemorrhage-ich" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> spontaneous (non-traumatic) bleeding into the brain parenchyma — the <strong>other half of
+"CT shows blood vs no blood."</strong> Higher early mortality than ischemic stroke, and the first hours are
+a <strong>bundle of parallel actions</strong>: reverse anticoagulation, manage blood pressure, get neurosurgery
+on the phone, and protect against expansion. Do them <strong>together</strong>, not in sequence.</p>
+<div class="admonition danger" id="note-first-60-minutes-the-ich-bundle-do-these-in-parallel">
+<p aria-level="3" class="admonition-title" role="heading">🚩 First 60 minutes — the ICH bundle (do these in parallel)</p>
+<p>Start these measures in parallel. When acute BP treatment is appropriate, <a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000407">starting within 2 h of onset and reaching target within 1 h of starting</a> can help. Start promptly even if the patient presents later.</p>
+<ol>
+<li><strong>Blood pressure:</strong> in eligible mild-to-moderate ICH with presenting SBP 150–220,
+   target about <strong>140</strong> and maintain <strong>130–150 mmHg</strong>. Avoid overshoot below 130; severe/large
+   ICH, threatened perfusion, or surgical cases need individualized targets.</li>
+<li><strong>Stop and reverse anticoagulation immediately</strong> by agent. The INR target applies to warfarin.</li>
+<li><strong>Check glucose and temperature.</strong> Correct hypoglycemia, manage significant hyperglycemia and treat fever per ICU protocol.</li>
+<li><strong>Call neurosurgery now</strong> — cerebellar bleed, hydrocephalus, or large lobar clot may need the OR.</li>
+</ol>
+<p>And immediately: <strong>airway/GCS</strong>, stop the causative drug, <strong>repeat CT at ~6 h</strong> (expansion is the
+enemy), elevate head of bed 30°, treat herniation.</p>
+</div>
+<h2 id="rapid-approach">Rapid approach<a class="headerlink" href="#rapid-approach" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>CT confirms blood</strong> → this is ICH; note <strong>location, volume, IVH, and midline shift</strong>.</li>
+<li><strong>Start the bundle</strong> (BP, reversal, glucose, temp) within the hour.</li>
+<li><strong>Reverse the specific anticoagulant</strong> (below) — the single highest-yield drug decision.</li>
+<li><strong>Neurosurgery consult</strong> for cerebellar/large/hydrocephalus; <strong>ICU</strong> for everyone.</li>
+<li><strong>Find the cause</strong> — deep (hypertensive) vs lobar (CAA/secondary); image the vessels if atypical.</li>
+<li><strong>Do not prognosticate early</strong> — avoid new DNR/care limits in the first 24–48 h (self-fulfilling).</li>
+</ol>
+<h2 id="diagnosis-etiology-where-the-bleed-is-tells-you-why">Diagnosis &amp; etiology (where the bleed is tells you why)<a class="headerlink" href="#diagnosis-etiology-where-the-bleed-is-tells-you-why" title="Permanent link">¶</a></h2>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Location</th>
+<th scope="col">Usual cause</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Location"><strong>Deep</strong> — basal ganglia, thalamus, pons, cerebellum</td>
+<td data-col="Usual cause"><strong>Hypertensive</strong> (small-vessel/Charcot-Bouchard)</td>
+</tr>
+<tr>
+<td data-col="Location"><strong>Lobar</strong> — cortical/subcortical, elderly</td>
+<td data-col="Usual cause"><strong>Cerebral amyloid angiopathy (CAA)</strong></td>
+</tr>
+<tr>
+<td data-col="Location"><strong>Lobar, young/normotensive, or atypical</strong></td>
+<td data-col="Usual cause"><strong>Secondary</strong> — AVM, aneurysm, dural AV fistula, tumor, <strong><abbr title="Cerebral Venous Sinus Thrombosis">CVST</abbr></strong>, vasculitis, drugs (sympathomimetics)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Image the vessels/lesion (<abbr title="CT Angiography">CTA</abbr> ± MRI/<abbr title="MR Venography">MRV</abbr>)</strong> in the young, normotensive, lobar, or atypical bleed —
+  don't miss an operable AVM, aneurysm, tumor, or <strong>venous</strong> cause.</li>
+<li><strong><abbr title="CT Angiography">CTA</abbr> "spot sign"</strong> predicts hematoma expansion.</li>
+</ul>
+<h2 id="the-prescriptive-flow-what-i-want-done-in-order">The prescriptive flow (what I want done, in order)<a class="headerlink" href="#the-prescriptive-flow-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Confirm ICH on CT</strong>; record volume/IVH/location.</li>
+<li><strong>Start BP, reversal, glucose and temperature management immediately.</strong> Tailor targets to severity and perfusion. Reassess with each change in exam.</li>
+<li><strong>Reverse the anticoagulant</strong> by agent (below).</li>
+<li><strong>Neurosurgery</strong> for cerebellar/hydrocephalus/large supratentorial; <strong>urgent ventricular drainage</strong> when hydrocephalus contributes to depressed consciousness.</li>
+<li><strong>ICU supportive care</strong> — <abbr title="Intracranial Pressure">ICP</abbr>, DVT prophylaxis, glucose/temp, dysphagia, no routine seizure ppx.</li>
+<li><strong>Work up the cause</strong>; plan secondary prevention (BP is everything) and antithrombotic-resumption.</li>
+</ol>
+<h2 id="blood-pressure">Blood pressure<a class="headerlink" href="#blood-pressure" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-bp-aim-near-140-in-eligible-mild-to-moderate-ich">
+<p aria-level="3" class="admonition-title" role="heading">BP — aim near 140 in eligible mild-to-moderate ICH</p>
+<ul>
+<li>In <strong>mild-to-moderate ICH with SBP 150–220</strong>, target about <strong>140</strong>, maintaining <strong>130–150</strong>
+  with smooth control. <strong>Below 130 may harm.</strong> Do not apply this target indiscriminately to
+  massive ICH, shock, elevated <abbr title="Intracranial Pressure">ICP</abbr>/low CPP, or operative cases; agree targets with neurocritical
+  care. INTERACT3’s seven-day bundle is a trial protocol, not a universal fixed BP order.</li>
+<li><strong>BP variability is independently harmful</strong> (INTERACT2/ATACH-2) — so <strong>use a titratable
+  <em>infusion</em> (nicardipine or clevidipine) for smooth, sustained control, not intermittent
+  boluses.</strong> Add labetalol only as needed. Use an arterial line for moderate/large bleeds.</li>
+<li><strong>Avoid venous vasodilators — nitroprusside, nitroglycerin, hydralazine</strong> — they can <strong>raise
+  <abbr title="Intracranial Pressure">ICP</abbr></strong>, impair hemostasis, and give unpredictable control.</li>
+</ul>
+</div>
+<h2 id="anticoagulation-antiplatelet-reversal">Anticoagulation &amp; antiplatelet reversal<a class="headerlink" href="#anticoagulation-antiplatelet-reversal" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-reverse-by-agent-the-highest-yield-decision-in-the-room">
+<p aria-level="3" class="admonition-title" role="heading">Reverse by agent — the highest-yield decision in the room</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">On this agent</th>
+<th scope="col">Give (dose)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="On this agent"><strong>Warfarin / VKA</strong></td>
+<td data-col="Give (dose)"><strong><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eee1afb8-324c-42e4-8bf0-f0c9da5e6d42">Kcentra IV</a></strong> using actual weight up to 100 kg. <strong>INR 2 to &lt;4 → 25 units/kg (max 2,500)</strong>, <strong>4–6 → 35 units/kg (max 3,500)</strong>, <strong>&gt;6 → 50 units/kg (max 5,000)</strong>. For INR below 2, use the local ICH reversal pathway. Give PCC with <strong>vitamin K 10 mg IV over ≥10 min</strong> (<a href="https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=e8808230-2c44-44c6-8cab-8f29b6b34051&amp;type=display">≤1 mg/min</a>, monitor for severe hypersensitivity). Order repeat INR per local reversal protocol. PCC preferred over FFP — faster, lower volume</td>
+</tr>
+<tr>
+<td data-col="On this agent"><strong>Dabigatran</strong></td>
+<td data-col="Give (dose)"><strong>Idarucizumab 5 g IV</strong> (two 2.5 g vials)</td>
+</tr>
+<tr>
+<td data-col="On this agent"><strong>Apixaban / rivaroxaban / edoxaban (factor Xa inhibitors)</strong></td>
+<td data-col="Give (dose)"><strong>4-factor PCC 50 units/kg</strong> (fixed ~2000 units is an alternative) — <strong>now the primary U.S. reversal agent.</strong> <em>(Consider activated charcoal if last dose within ~2–4 h.)</em></td>
+</tr>
+<tr>
+<td data-col="On this agent"><strong>Unfractionated heparin</strong></td>
+<td data-col="Give (dose)"><strong>Protamine 1 mg IV per 100 units of heparin given in the last ~2–3 h</strong> (<a href="https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c76876da-b9a8-45d0-9278-7df3288d3a06">over 10 min, max 50 mg</a>, monitor for hypotension and anaphylaxis)</td>
+</tr>
+<tr>
+<td data-col="On this agent"><strong>LMWH (enoxaparin)</strong></td>
+<td data-col="Give (dose)"><strong>Protamine 1 mg IV per 1 mg enoxaparin</strong> if within 8 h (<strong>0.5 mg/mg</strong> if &gt;8 h, check whether still needed by timing and clearance. Infuse over 10 min, max 50 mg) — LMWH only ~60% reversed</td>
+</tr>
+<tr>
+<td data-col="On this agent"><strong>Antiplatelet (aspirin/clopidogrel)</strong></td>
+<td data-col="Give (dose)">Avoid routine platelet transfusion. In aspirin-associated ICH without emergency surgery it is harmful. For aspirin exposure with emergency neurosurgery, discuss possible transfusion with neurosurgery. Benefit of DDAVP is uncertain</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition danger" id="note-andexanet-alfa-andexxa-was-withdrawn-from-the-us-market-22-dec-2025">
+<p aria-level="3" class="admonition-title" role="heading">Andexanet alfa (Andexxa) was WITHDRAWN from the U.S. market — 22 Dec 2025</p>
+<p>The FDA determined the <strong>excess thrombotic risk outweighed benefit</strong> (thrombotic events
+~10% vs 5.6%; more ischemic strokes and MIs), and AstraZeneca withdrew it. <strong>It is no longer
+available in the U.S. — use 4-factor PCC</strong> for factor Xa-inhibitor-associated ICH. (ANNEXA-I
+showed better hemostasis but the benefit was in <em>small</em> expansions only, with no mortality/
+disability benefit and nearly doubled thrombosis.) A retrospective comparison found
+<strong>PCC had lower thrombotic risk (4.2% vs 7.9%)</strong> with similar hemostasis once severe injuries
+were excluded. <em>Andexanet retains conditional EMA approval in Europe (apixaban/rivaroxaban).</em></p>
+</div>
+<p>Recheck INR promptly after warfarin reversal per protocol. <strong>A normal INR cannot exclude a clinically relevant DOAC level.</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12240022/">Check the drug and assay</a>. Repeat CT per clinical course, immediately with deterioration.</p>
+<div class="admonition note" id="note-tranexamic-acid-not-standard-of-care">
+<p aria-level="3" class="admonition-title" role="heading">Tranexamic acid — not standard of care</p>
+<p>TXA does <strong>not</strong> improve functional outcome in unselected ICH (<strong>TICH-2, STOP-AUST</strong> — at most
+a marginal reduction in expansion). It <strong>may</strong> reduce expansion in <strong><abbr title="CT Angiography">CTA</abbr> spot-sign-positive</strong>
+patients (meta-analysis OR ~0.65), and <strong>TICH-3</strong> (early-mortality endpoint) is ongoing — but
+<strong>don't give it routinely</strong> outside a trial.</p>
+</div>
+</div>
+<h2 id="surgery">Surgery<a class="headerlink" href="#surgery" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-neurosurgical-decisions">
+<p aria-level="3" class="admonition-title" role="heading">Neurosurgical decisions</p>
+<ul>
+<li><strong>Cerebellar ICH with deterioration, brainstem compression, obstructive hydrocephalus,
+  or volume ≥15 mL → immediate surgical evaluation/evacuation</strong> (Class 1). <strong>Do not</strong> temporize these with an EVD alone.</li>
+<li><strong>IVH → assess for hydrocephalus and call neurosurgery.</strong> Drain urgently if hydrocephalus contributes to decreased consciousness.</li>
+<li><strong>Minimally invasive evacuation — benefit is LOCATION-dependent:</strong><ul>
+<li><strong>Selected lobar clot, 30–80 mL, within 24 h → discuss</strong> trans-sulcal minimally invasive
+  evacuation: ENRICH’s functional benefit was attributable to <strong>lobar</strong> hemorrhage.
+  Anterior basal-ganglia enrollment stopped for futility; do not extend the positive result
+  to that subgroup.</li>
+<li><strong>Deep bleeds → don't expect benefit:</strong> <strong>MIND</strong> (2025, Artemis device, 70% deep) was
+  <strong>negative</strong> at 180 days — early disability gains faded. Surgical decisions remain device-,
+  location-, severity-, and timing-specific; do not infer routine deep-ICH benefit.</li>
+</ul>
+</li>
+<li><strong>Routine open craniotomy is not beneficial</strong> for most supratentorial ICH (STICH/STICH II
+  negative; MISTIE III neutral).</li>
+<li><strong>Severe deep ICH (30–100 mL):</strong> <strong>decompressive craniectomy <em>without</em> clot evacuation</strong> showed
+  a <strong>trend</strong> toward less death/severe disability in <strong>SWITCH</strong> (2024; RR 0.77, p=0.057) but was
+  underpowered and <strong>most survivors remained severely disabled</strong> — reasonable to <em>consider</em> in
+  selected patients, with frank goals-of-care discussion.</li>
+<li><strong>Deteriorating / herniating:</strong> osmotherapy (hypertonic saline or mannitol), head up, treat the
+  cause; decompression is a salvage option.</li>
+</ul>
+</div>
+<h2 id="supportive-care">Supportive care<a class="headerlink" href="#supportive-care" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-icu-bundle">
+<p aria-level="3" class="admonition-title" role="heading">ICU bundle</p>
+<ul>
+<li><strong>Glucose</strong> to target; <strong>temperature &lt;37.5 °C</strong>; euvolemia with isotonic fluids (no hypotonic).</li>
+<li><strong>Seizures:</strong> treat clinical/electrographic seizures; <strong>no routine prophylaxis.</strong> cEEG if
+  unexplained depressed consciousness.</li>
+<li><strong>VTE prophylaxis:</strong> <strong>intermittent pneumatic compression from day 1</strong>; add <strong>pharmacologic
+  prophylaxis after 24–48 h</strong> once the bleed is stable.</li>
+<li>Screen for <strong>dysphagia before oral intake</strong>. Elevate the head of the bed 30°, provide bowel and skin care, and avoid corticosteroids for ICH-related <abbr title="Intracranial Pressure">ICP</abbr>.</li>
+<li><strong>Don't limit care early</strong> — prognostic pessimism in the first 24–48 h is self-fulfilling; use
+  a score to communicate, not to withdraw (below).</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-prognosis-score-it-but-dont-let-it-become-a-self-fulfilling-prophecy">
+<p aria-level="3" class="admonition-title" role="heading">Prognosis — score it, but don't let it become a self-fulfilling prophecy</p>
+<p><strong>ICH score (0–6)</strong> — one point each unless noted: <strong>GCS 3–4 = 2, GCS 5–12 = 1</strong> (GCS 13–15 = 0);
+<strong>volume ≥30 mL = 1</strong>; <strong>IVH present = 1</strong>; <strong>infratentorial origin = 1</strong>; <strong>age ≥80 = 1</strong>.
+Higher score → higher 30-day mortality.</p>
+<ul>
+<li><strong>Estimate volume fast with ABC/2</strong> (A × B × C ÷ 2, in cm on CT) — the key input for the score
+  <em>and</em> for surgical decisions.</li>
+<li><strong>Caveat:</strong> the ICH score was derived in cohorts with <strong>frequent early care limitation</strong>, so it
+  <strong>overestimates mortality when aggressive care is given.</strong> The <strong>Max-ICH score</strong> was built to
+  reduce that confounding and is better for <em>treatment</em> decisions. <strong>Communicate uncertainty and goals early, but do not use a score alone to limit treatment.</strong>
+  Respect established advance directives and distinguish a DNAR order from withholding other care.</li>
+</ul>
+</div>
+<h2 id="secondary-prevention-restarting-antithrombotics">Secondary prevention &amp; restarting antithrombotics<a class="headerlink" href="#secondary-prevention-restarting-antithrombotics" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Blood pressure control is the dominant lever</strong> — long-term <strong>&lt;130/80</strong> prevents recurrence
+  (deep/hypertensive bleeds especially).</li>
+<li><strong>CAA (lobar, elderly, microbleeds)</strong> carries a <strong>high re-bleed risk</strong> — be cautious with any
+  antithrombotic; avoid anticoagulation where possible.</li>
+<li><strong>Restarting anticoagulation after ICH (e.g., for AF) — genuinely uncertain, individualize.</strong>
+  Observational and small-RCT data (<strong>COCROACH</strong> meta-analysis) suggest resuming an oral
+  anticoagulant <strong>cuts ischemic events (HR ~0.27)</strong> but with a <strong>non-significant trend toward more
+  re-bleeding</strong>; <strong>APACHE-AF</strong> and <strong>SoSTART</strong> showed high event rates either way and did <strong>not</strong>
+  prove anticoagulation safe (SoSTART: 8% vs 4% recurrent ICH). <strong>PRESTIGE-AF was published in 2025</strong>: DOACs reduced ischemic stroke but increased
+  recurrent ICH. This is a genuine competing-risk decision, not proof that restarting is safe.
+  Discuss hemorrhage mechanism, MRI markers, BP, thromboembolic risk, and alternatives with
+  stroke/cardiology; verify the status of other trials separately.<ul>
+<li>If restarting, a common practice is to <strong>defer ~4–8 weeks</strong> and weigh the thrombotic indication
+  against re-bleed risk.</li>
+<li><strong>Location matters:</strong> <strong>lobar / CAA bleeds carry a substantially higher re-bleed risk</strong> than
+  deep/hypertensive bleeds — lean <em>away</em> from anticoagulation in CAA. <strong>LAAO</strong> is an option when
+  anticoagulation is too risky.</li>
+</ul>
+</li>
+</ul>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p>Determine outpatient drug coverage separately from emergency stroke treatment. Anticoagulant, antiplatelet, lipid-drug, dose and quantity rules are product/indication specific; do not infer “no <abbr title="Prior Authorization">PA</abbr>” from generic status. Reversal agents and inpatient reperfusion use the facility pathway. Medical authorization for procedures is distinct from pharmacy coverage.</p>
+<p><a href="../../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
+<p><strong>ICU / neuro-critical-care</strong> for everyone; transfer to a center with <strong>neurosurgery and EVD
+capability</strong> if you don't have it. Early rehab once stable.</p>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Restrict hazardous duties while evaluating a new vascular event; document residual vision, strength, language, cognition, recurrence risk and bleeding risk.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> <abbr title="Department of Defense Instruction">DoDI</abbr> V2 <strong>5.26.b</strong> and Army <strong>3-31f</strong> guide cerebrovascular retention assessment. Workup for a clotting disorder alone does not establish a permanent disability. Use the <a href="../../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> Therapeutic anticoagulation is a major CENTCOM exclusion; nonaspirin antiplatelets create a separate waiver issue. Do not stop indicated treatment to make a member deployable. See <a href="../../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="ct-clues-to-a-secondary-hemorrhage">CT clues to a secondary hemorrhage<a class="headerlink" href="#ct-clues-to-a-secondary-hemorrhage" title="Permanent link">¶</a></h2>
+<p><a class="expand-image" href="../../assets/clinical/ich-secondary-causes.jpg" title="Enlarge figure"><img alt="Examples of intracerebral blood with potential vascular clues, including dense sagittal sinus in A and adjacent calcification in B" class="teaching-image" decoding="async" height="347" loading="lazy" src="../../assets/clinical/ich-secondary-causes.jpg" width="622"/></a></p>
+<p><strong>A</strong> — look beyond the small cortical-adjacent bleed for a dense superior sagittal sinus. Consider venous thrombosis. <strong>B</strong> — calcification near a parietal bleed raises the possibility of an underlying vascular malformation. These are prompts to review vascular imaging with the stroke team. Neither sign proves the cause.</p>
+<p><a class="expand-image" href="../../assets/clinical/ich-secondary-causes.jpg">Enlarge figure</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12866644/#f2">Pensato et al. © 2026, Fig. 2</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Original figure, unchanged.</p>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Care bundles beat single interventions.</strong> <strong>INTERACT3</strong> (Lancet 2023) showed a goal-directed
+  bundle — <strong>early intensive BP lowering (&lt;140), glucose and temperature control, and rapid
+  anticoagulation reversal</strong>, all within an hour and held 7 days — improved survival and function.</li>
+<li><strong>Use a range.</strong> In mild-to-moderate ICH presenting at SBP 150–220, aim for 140 and maintain 130–150 mmHg. Below 130 can harm. Individualize for severe bleeds or threatened perfusion. <a href="https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Hemorrhagic--Stroke/2022-Guideline-for-the-Management-of-Patients-With-Spontaneous-ICH-Clinical-Update-Slides.pdf#page=12">AHA/ASA clinical update</a>.</li>
+<li><strong>Reverse by agent — and note the big change: andexanet alfa was WITHDRAWN from the U.S. market
+  (Dec 2025)</strong> for excess thrombosis. <strong>4F-PCC is now the primary factor-Xa-inhibitor reversal
+  agent</strong>; idarucizumab for dabigatran; 4F-PCC + vitamin K for VKA; protamine for heparin.
+  <strong>Avoid routine platelet transfusion</strong> in nonsurgical antiplatelet-associated ICH. See the surgical exception above. <strong>TXA is not
+  standard</strong> (TICH-2/STOP-AUST negative; TICH-3 ongoing).</li>
+<li><strong>Surgery is selective and location-dependent.</strong> Cerebellar &gt;3 cm / brainstem compression /
+  hydrocephalus → <strong>operate</strong>. Minimally invasive evacuation helps <strong>selected lobar</strong>
+  clots (<strong>ENRICH</strong>; no established benefit in its basal-ganglia subgroup) but <strong>not deep</strong> ICH (<strong>MIND</strong> negative). <strong>SWITCH</strong> (2024): decompressive
+  craniectomy for severe deep ICH trended toward benefit but was underpowered (most survivors severely
+  disabled). Open craniotomy (STICH/STICH II) and MISTIE III were not beneficial.</li>
+<li><strong>Restarting anticoagulation is unresolved</strong> — COCROACH/APACHE-AF/SoSTART are inconclusive;
+  <strong>PRESTIGE-AF (2025)</strong> reduced ischemic stroke but increased recurrent ICH;
+  weigh both outcomes and verify other trials individually. Lobar/CAA bleeds re-bleed more — lean away from anticoagulation.</li>
+<li><strong>Don't call it early</strong> — the ICH score overestimates mortality when full care is given (use
+  <strong>Max-ICH</strong> for treatment decisions); prognostic nihilism is self-fulfilling.</li>
+</ul>
+<p><strong>Key sources:</strong> 2022 AHA/ASA spontaneous ICH guideline; INTERACT3 (bundle); <strong>FDA andexanet
+withdrawal (Dec 2025)</strong> + ANNEXA-I; PATCH (platelets); ENRICH (positive lobar) and MIND (negative
+deep) MIS trials; SWITCH (decompressive craniectomy); TICH-2/STOP-AUST (TXA); COCROACH/APACHE-AF/
+SoSTART (anticoagulation resumption); ICH score / Max-ICH.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Greenberg SM, et al. <a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000407"><em>2022 Guideline for the Management of Patients With Spontaneous
+   Intracerebral Hemorrhage: AHA/ASA.</em> Stroke. 2022</a>.</li>
+<li>Ma L, et al. <a href="https://www.thelancet.com/article/S0140-6736(23)00806-1/fulltext"><em>The third Intensive Care Bundle with Blood Pressure Reduction in Acute Cerebral
+   Haemorrhage (INTERACT3).</em> Lancet. 2023</a>.</li>
+<li>Connolly SJ, et al. <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2313040"><em>Andexanet for Factor Xa Inhibitor–Associated Acute ICH (ANNEXA-I).</em> NEJM.
+   2024</a>; <strong>FDA Safety Communication —
+   <a href="https://www.fda.gov/safety/medical-product-safety-information/update-safety-andexxa-astrazeneca-fda-safety-communication">Update on the Safety of Andexxa</a>
+   (U.S. market withdrawal, 22 Dec 2025).</strong> Panos NG, et al. <em>PCC vs andexanet for FXa-inhibitor ICH</em>
+   (Crit Care Med 2025) — PCC lower thrombotic risk.</li>
+<li><strong>Surgery:</strong> Pradilla G, et al. <em>ENRICH</em> (NEJM 2024, positive in selected lobar hemorrhage);
+   Arthur AS, et al. <em>MIND</em> (JAMA Neurol 2025, negative for deep ICH); Beck J, et al. <em>SWITCH</em>
+   (Lancet 2024, decompressive craniectomy for severe deep ICH).</li>
+<li>Baharoglu MI, et al. <em>Platelet transfusion in antiplatelet-associated ICH (PATCH)</em> — harm.
+   <strong>TXA:</strong> TICH-2, STOP-AUST (negative); TICH-3 (ongoing).</li>
+<li><strong>Anticoagulation resumption:</strong> Al-Shahi Salman R, et al. <em>COCROACH</em> (Lancet Neurol 2023);
+   APACHE-AF; SoSTART; PRESTIGE-AF (2025; ischemic benefit with recurrent-ICH harm); other trial status to verify.</li>
+<li>
+<p><a href="../../military/tricare/">Official TRICARE sources, retrieved forms and access limits</a>.</p>
+</li>
+<li>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/40023176/">PRESTIGE-AF phase 3 results (2025)</a>.</p>
+</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#note-first-60-minutes-the-ich-bundle-do-these-in-parallel">Do now</a>
+  
+    <a href="#note-bp-aim-near-140-in-eligible-mild-to-moderate-ich">Recheck BP</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-first-60-minutes-the-ich-bundle-do-these-in-parallel" class="toc">First 60 minutes — the ICH bundle (do these in parallel)</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#diagnosis-etiology-where-the-bleed-is-tells-you-why" class="toc">Diagnosis &amp; etiology (where the bleed is tells you why)</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#blood-pressure" class="toc">Blood pressure</a><a href="#note-bp-aim-near-140-in-eligible-mild-to-moderate-ich" class="toc">BP — aim near 140 in eligible mild-to-moderate ICH</a><a href="#anticoagulation-antiplatelet-reversal" class="toc">Anticoagulation &amp; antiplatelet reversal</a><a href="#note-reverse-by-agent-the-highest-yield-decision-in-the-room" class="toc">Reverse by agent — the highest-yield decision in the room</a><a href="#note-andexanet-alfa-andexxa-was-withdrawn-from-the-us-market-22-dec-2025" class="toc">Andexanet alfa (Andexxa) was WITHDRAWN from the U.S. market — 22 Dec 2025</a><a href="#surgery" class="toc">Surgery</a><a href="#note-neurosurgical-decisions" class="toc">Neurosurgical decisions</a><a href="#supportive-care" class="toc">Supportive care</a><a href="#note-icu-bundle" class="toc">ICU bundle</a><a href="#note-prognosis-score-it-but-dont-let-it-become-a-self-fulfilling-prophecy" class="toc">Prognosis — score it, but don&#39;t let it become a self-fulfilling prophecy</a><a href="#secondary-prevention-restarting-antithrombotics" class="toc">Secondary prevention &amp; restarting antithrombotics</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#ct-clues-to-a-secondary-hemorrhage" class="toc">CT clues to a secondary hemorrhage</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

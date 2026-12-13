@@ -1,0 +1,294 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Deployment — disease AND medications · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/military/deployment-medications/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Deployment — check the disease AND the medication</b><small>Policy checked: 22 November 2026</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      <a href="#main">Overview</a>
+      
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#which-decision-are-you-making">Do now</a>
+  
+    <a href="#medication-screen-centcom">Drug review</a>
+  
+    <a href="#a-waiver-packet-that-answers-the-question">Packet</a>
+  
+</nav>
+
+  
+  <a class="toc" href="#main">Overview</a>
+  <a href="#which-decision-are-you-making" class="toc">Which decision are you making?</a><a href="#disease-screen-centcom" class="toc">Disease screen — CENTCOM</a><a href="#medication-screen-centcom" class="toc">Medication screen — CENTCOM</a><a href="#a-waiver-packet-that-answers-the-question" class="toc">A waiver packet that answers the question</a><a href="#sources" class="toc">Sources</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+  
+  
+  
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="deployment-check-the-disease-and-the-medication">Deployment — check the disease AND the medication<a class="headerlink" href="#deployment-check-the-disease-and-the-medication" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Policy checked: 22 November 2026</span></p>
+<p><strong>One-liner:</strong> “stable on treatment” starts the discussion. It does not finish the deployment screen. The destination, job, resupply, monitoring and consequences of a missed dose all matter.</p>
+<h2 id="which-decision-are-you-making">Which decision are you making?<a class="headerlink" href="#which-decision-are-you-making" title="Permanent link">¶</a></h2>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Decision</th>
+<th scope="col">Authority / action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Decision">Retention in Service</td>
+<td data-col="Authority / action">Current <abbr title="Department of Defense Instruction">DoDI</abbr> 6130.03 V2 + Service standards; <a href="../deployability/">profiles and <abbr title="Disability Evaluation System">DES</abbr>/<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr> guide</a></td>
+</tr>
+<tr>
+<td data-col="Decision">Medical readiness category</td>
+<td data-col="Authority / action"><abbr title="Department of Defense Instruction">DoDI</abbr> 6025.19 distinguishes deployable, deployable with limitations, temporarily nondeployable, and permanently nondeployable; use the formal criteria and readiness system</td>
+</tr>
+<tr>
+<td data-col="Decision">A particular deployment</td>
+<td data-col="Authority / action">Current combatant-command/component requirements, assignment and waiver authority</td>
+</tr>
+<tr>
+<td data-col="Decision">Aviation / dive / other special duty</td>
+<td data-col="Authority / action">Separate Service standards and waiver process, even if the member can deploy in another role</td>
+</tr>
+</tbody>
+</table></div>
+<p>See <a href="../special-duty-reserve/">aeromedical and Reserve Component routing</a> for special-duty and component decisions. For an acute illness while deployed, open <a href="../deployed-neurology/">deployed neurology and evacuation</a>.</p>
+<p><strong>The table below is specifically CENTCOM <abbr title="Medical Operational Definition (deployment standards)">MOD</abbr> 18 Tab A.</strong> Do not export its time intervals or drug exclusions to every theater. The controlling theater/component publication at the time of screening takes precedence over this summary.</p>
+<h2 id="disease-screen-centcom">Disease screen — CENTCOM<a class="headerlink" href="#disease-screen-centcom" title="Permanent link">¶</a></h2>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Condition</th>
+<th scope="col">What <abbr title="Medical Operational Definition (deployment standards)">MOD</abbr> 18 says / what to document</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Condition"><strong>Seizure disorder</strong></td>
+<td data-col="What MOD 18 says / what to document">Seizure activity <strong>within the last year is not waiverable</strong>. A stable anticonvulsant regimen with <strong>one year seizure-free</strong> may be considered for waiver; current anticonvulsant use for prior seizures requires review. This theater rule does not replace retention action for diagnosed epilepsy</td>
+</tr>
+<tr>
+<td data-col="Condition"><strong>Migraine</strong></td>
+<td data-col="What MOD 18 says / what to document">Waiver when frequent/severe attacks disrupt duty. Include attack frequency, severity, functional impact, response with/without therapy, abortive success and previous/current regimens; neurologist endorsement is encouraged</td>
+</tr>
+<tr>
+<td data-col="Condition"><strong><abbr title="Traumatic Brain Injury">TBI</abbr></strong></td>
+<td data-col="What MOD 18 says / what to document">Predeployment evaluation is required for any severity. <abbr title="Medical Operational Definition (deployment standards)">MOD</abbr> 18 lists release after <strong>24 symptom-free hours after one <abbr title="Mild Traumatic Brain Injury">mTBI</abbr></strong>, <strong>7 symptom-free days after a second within 12 months</strong>, and neurologic <strong>and</strong> psychological evaluation after <strong>three TBIs of any severity</strong>. These are theater screening requirements, not replacements for <abbr title="Traumatic Brain Injury Center of Excellence">TBICoE</abbr> progressive return-to-activity or proof of recovery</td>
+</tr>
+<tr>
+<td data-col="Condition"><strong>MS</strong></td>
+<td data-col="What MOD 18 says / what to document">Waiver request must address stability, functional limitations, heat vulnerability and medication requirements. Apply Service retention standards independently</td>
+</tr>
+<tr>
+<td data-col="Condition"><strong>Recurrent syncope / vertigo</strong></td>
+<td data-col="What MOD 18 says / what to document">Document cause, control and incapacity risk; recurrent syncope requires waiver review. Vertiginous disorders need review unless controlled on medication available in theater</td>
+</tr>
+<tr>
+<td data-col="Condition"><strong>History of heat stroke / rhabdomyolysis</strong></td>
+<td data-col="What MOD 18 says / what to document">Waiver assessment includes recency, recurrence, organ damage/sequelae and ability to perform rigorous duty in similar heat. Do not clear from a normalized <abbr title="Creatine Kinase">CK</abbr> alone</td>
+</tr>
+<tr>
+<td data-col="Condition"><strong>Stroke / <abbr title="Transient Ischemic Attack">TIA</abbr> / <abbr title="Cerebral Venous Sinus Thrombosis">CVST</abbr> / dissection</strong></td>
+<td data-col="What MOD 18 says / what to document">Assess deficits, recurrence, cause and monitoring; therapeutic anticoagulation or nonaspirin antiplatelet therapy creates a separate medication issue below. A healed image alone does not settle clearance</td>
+</tr>
+<tr>
+<td data-col="Condition"><strong><abbr title="Myasthenia Gravis">MG</abbr> / <abbr title="Lambert-Eaton Myasthenic Syndrome">LEMS</abbr> / CIDP / <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> / <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr> / inflammatory myopathy</strong></td>
+<td data-col="What MOD 18 says / what to document">No blanket clearance based on outpatient stability. Apply general condition criteria plus infusion/injection, immunosuppression, infection, lab, cold-chain and missed-dose risks. Explain rescue needs and whether the receiving location can actually provide them</td>
+</tr>
+<tr>
+<td data-col="Condition"><strong>Progressive neurologic disease / dementia</strong></td>
+<td data-col="What MOD 18 says / what to document">Duty and retention assessment comes first. Respiratory, bulbar, mobility or cognitive impairment and dependence on specialty care can preclude deployment even without a named theater paragraph</td>
+</tr>
+<tr>
+<td data-col="Condition"><strong>Pregnancy</strong></td>
+<td data-col="What MOD 18 says / what to document">Listed in <abbr title="Medical Operational Definition (deployment standards)">MOD</abbr> 18 Tab A §7.A.13 as a condition precluding routine clearance. Route through obstetrics and the component medical authority. After birth, check the separate Service deferment. <a href="https://h2f.army.mil/Portals/141/pdfs/ARN43152-ARMY_DIR_2025-02-000-WEB-1.pdf">Army Directive 2025-02 §4.d</a> provides a 365-day operational and training deferment for Soldiers who give birth, including deployment and mobilization</td>
+</tr>
+<tr>
+<td data-col="Condition"><strong>Neuro-oncology / cancer</strong></td>
+<td data-col="What MOD 18 says / what to document"><abbr title="Medical Operational Definition (deployment standards)">MOD</abbr> 18 Tab A §7.E lists continuing treatment, need for specialist exam or lab/imaging during the planned deployment, or less than one year of complete remission as conditions precluding routine clearance. Document remission dates, residual deficits and treatment or surveillance needs</td>
+</tr>
+<tr>
+<td data-col="Condition"><strong>Recovery after cardiac arrest</strong></td>
+<td data-col="What MOD 18 says / what to document">Assess the cause and recurrence risk under the applicable theater criteria. Document ongoing cardiac care, any device or medication requirements, and residual cognitive, motor or endurance limitations. The cause and ability to perform duties drive the disposition</td>
+</tr>
+<tr>
+<td data-col="Condition"><strong><abbr title="Obstructive Sleep Apnea">OSA</abbr></strong></td>
+<td data-col="What MOD 18 says / what to document"><strong>Mild</strong> (AHI and RDI &lt;15/h) generally requires no waiver. <strong>Moderate</strong> (AHI 15–30/h) can proceed without waiver when asymptomatic, adherent, and Epworth &lt;10. <strong>Severe</strong> (AHI &gt;30/h) requires a waiver. <strong>AHI &gt;60/h</strong> also needs a deployment recommendation from a pulmonologist, neurologist or sleep specialist. Symptomatic <abbr title="Obstructive Sleep Apnea">OSA</abbr> is not waiverable. Complex/central apnea and ASV/AVAPS are nondeployable under this policy. Document PAP ≥4 hours on &gt;70% of nights over 30 days for moderate/severe <abbr title="Obstructive Sleep Apnea">OSA</abbr>, and bring rechargeable backup and supplies</td>
+</tr>
+<tr>
+<td data-col="Condition"><strong>Acute encephalitis / meningitis / botulism / nerve-agent injury / new cord syndrome</strong></td>
+<td data-col="What MOD 18 says / what to document">Stabilize, treat and evacuate as indicated. Return-to-duty/deployment decisions follow recovery, residual deficits, treatment and current theater requirements; discharge from hospital is not deployment clearance</td>
+</tr>
+</tbody>
+</table></div>
+<p><abbr title="Medical Operational Definition (deployment standards)">MOD</abbr> 18 general criteria include stability, low likelihood of deterioration/evacuation, feasible treatment, and no more than quarterly routine visits. A diagnosis absent from this table can still be disqualifying under those criteria.</p>
+<h2 id="medication-screen-centcom">Medication screen — CENTCOM<a class="headerlink" href="#medication-screen-centcom" title="Permanent link">¶</a></h2>
+<p>Document indication, last dose change, clinical stability, access to monitoring and when the applicable theater policy was checked.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Drug or class</th>
+<th scope="col">Practical rule under <abbr title="Medical Operational Definition (deployment standards)">MOD</abbr> 18 Tab A section I</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Drug or class"><strong>Therapeutic anticoagulants</strong> (warfarin, apixaban, rivaroxaban; also assess other agents)</td>
+<td data-col="Practical rule under MOD 18 Tab A section I">The policy calls the named therapeutic anticoagulants <strong>strictly disqualifying</strong>. Do not promise an available waiver. Obtain the component medical authority’s disposition; do not stop indicated anticoagulation to pass screening</td>
+</tr>
+<tr>
+<td data-col="Drug or class"><strong>Nonaspirin antiplatelets</strong> (e.g., clopidogrel, ticagrelor, prasugrel)</td>
+<td data-col="Practical rule under MOD 18 Tab A section I">Listed as disqualifying medications requiring waiver review. Medically indicated aspirin use must be documented. The policy lists dabigatran in this section, but <strong>clinically it is an anticoagulant</strong>, not an antiplatelet</td>
+</tr>
+<tr>
+<td data-col="Drug or class"><strong>Asundexian (Sunharbo)</strong></td>
+<td data-col="Practical rule under MOD 18 Tab A section I">Newly approved after <abbr title="Medical Operational Definition (deployment standards)">MOD</abbr> 18 was issued. Apply the general anticoagulant, bleeding-risk and medication criteria through the component medical authority. Its absence from the named examples does not establish deployment clearance</td>
+</tr>
+<tr>
+<td data-col="Drug or class"><strong>Antiseizure drugs for epilepsy or behavioral health</strong></td>
+<td data-col="Practical rule under MOD 18 Tab A section I">Medication and underlying condition require review. CENTCOM’s one-year seizure rule applies separately</td>
+</tr>
+<tr>
+<td data-col="Drug or class"><strong>Anticonvulsants for migraine/neuropathic pain</strong></td>
+<td data-col="Practical rule under MOD 18 Tab A section I">Generally <strong>not intrinsically limiting</strong> when the condition meets theater criteria. <strong>Named exceptions: valproate/divalproex, carbamazepine, lamotrigine</strong> still require medication waiver review. A separate controlled-substance, adverse-effect or monitoring rule can still apply</td>
+</tr>
+<tr>
+<td data-col="Drug or class"><strong>Topiramate / gabapentin for eligible non-BH conditions</strong></td>
+<td data-col="Practical rule under MOD 18 Tab A section I">Not automatically disqualifying solely because they are anticonvulsants. Check cognition, balance, heat intolerance/oligohidrosis, stones, sedation and mission fit; topiramate is not a heat-exposure waiver</td>
+</tr>
+<tr>
+<td data-col="Drug or class"><strong>Controlled substances, CSA I–V</strong></td>
+<td data-col="Practical rule under MOD 18 Tab A section I">Waiver category includes benzodiazepines, opioids, sedative-hypnotics, stimulants and other controlled agents. <strong>Pregabalin, lacosamide, brivaracetam, cenobamate, modafinil/armodafinil and lasmiditan</strong> require assessment under this rule even when a different drug-class exception seems favorable. Confirm the current schedule of the exact drug</td>
+</tr>
+<tr>
+<td data-col="Drug or class"><strong><abbr title="Calcitonin Gene-Related Peptide">CGRP</abbr> antibodies; other SC/IM/IV therapies</strong></td>
+<td data-col="Practical rule under MOD 18 Tab A section I"><strong>Injectable medication of any type requires waiver</strong>, except EpiPens. This includes home injections; self-administration does not erase the rule. Address storage, supply and injection/infusion support</td>
+</tr>
+<tr>
+<td data-col="Drug or class"><strong>Botulinum toxin</strong></td>
+<td data-col="Practical rule under MOD 18 Tab A section I">Current/recent use for severe pain is specifically listed; injections also trigger the general injectable rule. Include indication, response, interval, wear-off and consequences of delay</td>
+</tr>
+<tr>
+<td data-col="Drug or class"><strong>Immunosuppressants / immune modifiers</strong></td>
+<td data-col="Practical rule under MOD 18 Tab A section I">Chronic systemic steroids, relevant antineoplastics even for noncancer use, and biologic modifiers are listed. Describe infection risk, vaccines, CBC/LFT/Ig monitoring, and missed-dose/relapse consequences for anti-CD20, complement/<abbr title="Neonatal Fc Receptor">FcRn</abbr> therapies and other immune treatments</td>
+</tr>
+<tr>
+<td data-col="Drug or class"><strong>Dopamine agonists</strong> (ropinirole, pramipexole, etc.)</td>
+<td data-col="Practical rule under MOD 18 Tab A section I">Specifically listed. Assess sudden sleep, hallucinations, impulse-control and orthostatic effects; levodopa is assessed on its own indication, effects and support needs</td>
+</tr>
+<tr>
+<td data-col="Drug or class"><strong>Antipsychotics / lithium</strong></td>
+<td data-col="Practical rule under MOD 18 Tab A section I">Specifically listed regardless of the nonpsychiatric reason for use; quetiapine for sleep is still quetiapine</td>
+</tr>
+<tr>
+<td data-col="Drug or class"><strong>Any medicine needing titration, lab monitoring or special storage; any with dangerous missed-dose consequences</strong></td>
+<td data-col="Practical rule under MOD 18 Tab A section I">General medication criteria can require waiver even if the drug is absent from the examples. Include the <strong>indication</strong>, dose, route, stability interval, adverse effects, monitoring and resupply plan</td>
+</tr>
+<tr>
+<td data-col="Drug or class"><strong>Oral triptan / gepant / beta-blocker / antidepressant</strong></td>
+<td data-col="Practical rule under MOD 18 Tab A section I">No universal drug-class clearance. Evaluate migraine or other diagnosis, adverse effects, monitoring and mission. Absence from a named list is not proof of deployability</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Do not destabilize effective care to make a form easier.</strong> <abbr title="Medical Operational Definition (deployment standards)">MOD</abbr> 18 itself favors requesting a waiver over changing the route of a stable effective treatment. Explain the options to the member and coordinate with the waiver authority. Pharmacy coverage and deployment suitability remain separate decisions.</p>
+<h2 id="a-waiver-packet-that-answers-the-question">A waiver packet that answers the question<a class="headerlink" href="#a-waiver-packet-that-answers-the-question" title="Permanent link">¶</a></h2>
+<ol>
+<li>Destination, dates, duty/<abbr title="Military Occupational Specialty">MOS</abbr>, austere exposure, medical support and evacuation access.</li>
+<li>Diagnosis, objective confirmation, event/relapse dates, stability interval, residual examination and functional limits.</li>
+<li>Drug list with indication, route, dose, last change, adverse effects, cold-chain limits, monitoring frequency and next scheduled treatment.</li>
+<li>Previous failures and why the current regimen is needed; consequences and rescue plan if medication or a visit is delayed.</li>
+<li>Supply plan through deployment and transit, storage/power needs, realistic local follow-up and contingency care.</li>
+<li>Specialist assessment of likely deterioration, incapacitation, mission impact and evacuation risk; current profile and relevant tests.</li>
+<li>Route through the <strong>Service component medical waiver channel</strong>. The theater/component surgeon or designated authority decides; the treating clinician recommends and supplies evidence.</li>
+</ol>
+<h2 id="sources">Sources<a class="headerlink" href="#sources" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="https://www.centcom.mil/CONTACT/THEATRE-MEDICAL-REQUIREMENTS/">CENTCOM current theater medical requirements</a>.</li>
+<li><a href="https://api.army.mil/e2/c/downloads/2025/12/11/aa159f14/mod18-tab-a-amplification-of-the-minimal-standards-of-fitness-for.pdf"><abbr title="Medical Operational Definition (deployment standards)">MOD</abbr> 18 Tab A — official Army-hosted public copy</a>, sections 1, 7A, 7E and 7I. Verify the theater’s latest version before screening.</li>
+<li><a href="https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/602519p.pdf"><abbr title="Department of Defense Instruction">DoDI</abbr> 6025.19, current 2026 change</a>.</li>
+<li><a href="https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/613003_vol2.PDF"><abbr title="Department of Defense Instruction">DoDI</abbr> 6130.03 Volume 2</a>.</li>
+</ul>
+<p>See <a href="../../evidence-review/">Evidence and update policy</a> for scope. This is a clinical interpretation of the cited policy, not an issued waiver or a guarantee of eligibility.</p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#which-decision-are-you-making">Do now</a>
+  
+    <a href="#medication-screen-centcom">Drug review</a>
+  
+    <a href="#a-waiver-packet-that-answers-the-question">Packet</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#which-decision-are-you-making" class="toc">Which decision are you making?</a><a href="#disease-screen-centcom" class="toc">Disease screen — CENTCOM</a><a href="#medication-screen-centcom" class="toc">Medication screen — CENTCOM</a><a href="#a-waiver-packet-that-answers-the-question" class="toc">A waiver packet that answers the question</a><a href="#sources" class="toc">Sources</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

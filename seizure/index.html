@@ -1,0 +1,465 @@
+
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Seizure &amp; status epilepticus · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/seizure/">
+  <link rel="icon" href="../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../stylesheets/scutbook.css">
+  <script defer src="../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../" >On call</a>
+      <a href="../#all-topics">All topics</a>
+      <a href="../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Seizure &amp; status</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#status-epilepticus-the-timed-escalation-ladder-the-code">First steps</a>
+      
+      <a class="red" href="#note-status-epilepticus-recognize-it-and-start-the-clock">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#status-epilepticus-the-timed-escalation-ladder-the-code">Do now</a>
+  
+    <a href="#status-second-line">After rescue</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-status-epilepticus-recognize-it-and-start-the-clock" class="toc">Status epilepticus — recognize it and start the clock</a><a href="#status-epilepticus-the-timed-escalation-ladder-the-code" class="toc">Status epilepticus — the timed escalation ladder (the code)</a><a href="#note-adult-convulsive-status-first-20-minutes" class="toc">Adult convulsive status — first 20 minutes</a><a href="#note-step-0-stabilize-05-min" class="toc">Step 0 — Stabilize (0–5 min)</a><a href="#status-first-line" class="toc">Step 1 — First-line benzodiazepine (5–20 min) — give the FULL dose</a><a href="#status-second-line" class="toc">Step 2 — Still seizing despite adequate benzodiazepine treatment</a><a href="#note-step-3-refractory-status-40-min-or-2-lines-failed-anesthetize-ceeg" class="toc">Step 3 — Both treatment lines failed. Escalate immediately to ICU and cEEG</a><a href="#note-step-4-super-refractory-24-h-or-recurs-on-weaning" class="toc">Step 4 — Super-refractory (&gt;24 h, or recurs on weaning)</a><a href="#note-toxin-driven-seizures-the-antidote-matters" class="toc">Toxin-driven seizures — the antidote matters</a><a href="#is-it-actually-a-seizure-mimics" class="toc">Is it actually a seizure? (mimics)</a><a href="#first-seizure-work-up-whether-to-treat" class="toc">First seizure — work-up &amp; whether to treat</a><a href="#note-first-unprovoked-seizure-the-work-up-outpatient-is-ok-if-back-to-baselin" class="toc">First unprovoked seizure — the work-up (outpatient is OK if back to baseline, no deficits, low infection concern)</a><a href="#picking-an-asm-by-seizure-type-the-patient" class="toc">Picking an ASM (by seizure type &amp; the patient)</a><a href="#note-match-the-drug-to-the-seizure-and-the-person" class="toc">Match the drug to the seizure and the person</a><a href="#classify-it-ilae-2025-update" class="toc">Classify it (ILAE 2025 update)</a><a href="#counseling-rescue-plan-driving" class="toc">Counseling, rescue plan &amp; driving</a><a href="#note-give-a-seizure-action-plan-with-a-rescue-medication-for-cluster-prone-pa" class="toc">Give a seizure action plan with a rescue medication (for cluster-prone patients)</a><a href="#note-sudep-discuss-it-early-not-just-when-uncontrolled" class="toc">SUDEP — discuss it early, not just when uncontrolled</a>
+  <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  <a class="row" href="#status-first-line">
+  
+  <span>Status epilepticus<small>First-line treatment</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="#status-second-line">
+  
+  <span>Levetiracetam · status<small>Status epilepticus · step 2</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a><a class="row" href="asm/#the-working-formulary">
+  
+  <span>Levetiracetam · maintenance<small>Antiseizure medication table</small></span>
+  
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+</a>
+  <a href="#note-adult-convulsive-status-first-20-minutes" class="toc">Adult convulsive status — first 20 minutes</a><a href="#note-step-0-stabilize-05-min" class="toc">Step 0 — Stabilize (0–5 min)</a><a href="#status-first-line" class="toc">Step 1 — First-line benzodiazepine (5–20 min) — give the FULL dose</a><a href="#status-second-line" class="toc">Step 2 — Still seizing despite adequate benzodiazepine treatment</a><a href="#note-step-3-refractory-status-40-min-or-2-lines-failed-anesthetize-ceeg" class="toc">Step 3 — Both treatment lines failed. Escalate immediately to ICU and cEEG</a><a href="#note-step-4-super-refractory-24-h-or-recurs-on-weaning" class="toc">Step 4 — Super-refractory (&gt;24 h, or recurs on weaning)</a><a href="#note-first-unprovoked-seizure-the-work-up-outpatient-is-ok-if-back-to-baselin" class="toc">First unprovoked seizure — the work-up (outpatient is OK if back to baseline, no deficits, low infection concern)</a><a href="#note-match-the-drug-to-the-seizure-and-the-person" class="toc">Match the drug to the seizure and the person</a><a href="#note-give-a-seizure-action-plan-with-a-rescue-medication-for-cluster-prone-pa" class="toc">Give a seizure action plan with a rescue medication (for cluster-prone patients)</a>
+  <a class="row" href="../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="seizure-status-epilepticus">Seizure &amp; status epilepticus<a class="headerlink" href="#seizure-status-epilepticus" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> Ongoing convulsions at 5 minutes or recurrent convulsions without recovery need immediate treatment. Go straight to the <a href="#status-epilepticus-the-timed-escalation-ladder-the-code">adult status orders</a>. For children, use the <a href="../presentation/pediatric-neurology/">pediatric emergency pathway</a>.</p>
+<div class="admonition danger" id="note-status-epilepticus-recognize-it-and-start-the-clock">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Status epilepticus — recognize it and start the clock</p>
+<ul>
+<li><strong>Definition (ILAE two-timepoint):</strong> treat at <strong>t1</strong> (the seizure won't self-terminate) —
+  <strong>5 min for a generalized tonic-clonic</strong> seizure, but <strong>10 min for focal SE with impaired
+  awareness</strong> and 10–15 min for absence; <strong>or ≥2 seizures without recovery</strong> between them. <strong>t2</strong>
+  (risk of long-term injury) is ~30 min for GTC. Bottom line: <strong>GTC at 5 min = treat now</strong>, and
+  don't wait 30 minutes for anything.</li>
+<li><strong>Convulsions stopped but the patient is still unresponsive?</strong> Assess airway, ventilation, glucose, medications and the cause. Postictal suppression, sedative effect and ongoing electrographic seizures can look alike. Get urgent neurology input and arrange continuous EEG. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4435533/">ACNS</a> highlights no clear improvement by 10 minutes or impaired consciousness beyond 30 minutes after apparent cessation. Escalate earlier if concerned. Do not delay treating ongoing status.</li>
+<li><strong>Under-dosing benzodiazepines</strong> (and then blaming the "refractory" seizure) is the classic
+  error — give the <strong>full weight-based dose.</strong></li>
+<li><strong>Find and fix the cause in parallel</strong> — a seizure from <strong>hypoglycemia, hyponatremia, a toxin,
+  or eclampsia</strong> needs cause-specific treatment alongside seizure control.</li>
+</ul>
+</div>
+<h2 id="status-epilepticus-the-timed-escalation-ladder-the-code">Status epilepticus — the timed escalation ladder (the code)<a class="headerlink" href="#status-epilepticus-the-timed-escalation-ladder-the-code" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-adult-convulsive-status-first-20-minutes">
+<p aria-level="3" class="admonition-title" role="heading">Adult convulsive status — first 20 minutes</p>
+<ol>
+<li><strong>Support airway and ventilation, monitor and check glucose now.</strong> Correct hypoglycemia immediately. Add thiamine for deficiency risk without delaying glucose or seizure treatment.</li>
+<li><strong>Convulsing at 5 minutes or recurring without recovery</strong> → count rescue doses already given. <strong>Lorazepam 0.1 mg/kg IV (max 4 mg per dose, ≤2 mg/min)</strong> or, without IV access, <strong>midazolam IM once</strong> (10 mg if &gt;40 kg, 5 mg if 13–40 kg). Prepare the second-line load now.</li>
+<li><strong>Reassess breathing and convulsions 5 min after dose 1.</strong> If still seizing after IV lorazepam, repeat once at the <a href="#status-first-line">local protocol interval</a> (US label 10–15 min). Count EMS doses. IM midazolam is a single dose in this algorithm.</li>
+<li><strong>Ongoing seizures despite adequate benzodiazepine</strong> → <strong>levetiracetam 60 mg/kg IV (max 4,500 mg) over 10 min</strong> or one of the alternatives in Step 2. Call neurology and ICU, arrange cEEG and treat the cause. If both lines fail, proceed to Step 3 immediately.</li>
+</ol>
+</div>
+<p><strong>Full protocol and alternatives</strong> — use this to expand the steps above. Count all doses already given.</p>
+<div class="admonition orderset" id="note-step-0-stabilize-05-min">
+<p aria-level="3" class="admonition-title" role="heading">Step 0 — Stabilize (0–5 min)</p>
+<ul>
+<li>Support <strong>airway, breathing and circulation</strong>. Position, suction, oxygenate and ventilate as needed. Establish IV access and monitor ECG, BP and SpO₂ continuously.</li>
+<li><strong>Point-of-care glucose</strong> — if low, <strong>D50W 50 mL IV</strong> (or local IV dextrose protocol), with prompt
+  glucose recheck. Give thiamine promptly in malnutrition/alcohol-use risk, <strong>but never delay
+  correction of hypoglycemia while waiting for thiamine</strong>.<ul>
+<li><strong>100 mg IV is prophylaxis.</strong> If Wernicke encephalopathy is <em>suspected</em> rather than merely
+  being prevented, that dose is inadequate — give the <strong>treatment</strong> regimen instead:
+  <strong>thiamine 500 mg IV over 30 min every 8 h</strong>. See
+  <a href="../dementia/rapidly-progressive/#management">rapidly progressive dementia</a>.</li>
+</ul>
+</li>
+<li><strong>STAT labs:</strong> CBC, BMP, Ca, Mg, glucose, <strong><abbr title="Anti-Seizure Medication">ASM</abbr> levels</strong>, ± LFTs, tox screen (blood + urine),
+  ABG, β-hCG, PO₄; <strong>ECG.</strong></li>
+</ul>
+</div>
+<div class="admonition orderset" id="status-first-line">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — First-line benzodiazepine (5–20 min) — give the FULL dose</p>
+<p><strong>Convulsing at 5 minutes or recurring without recovery? Give one full dose now.</strong> Count rescue
+medication already given by family or EMS. Support ventilation and prepare the next drug in parallel.</p>
+<ul>
+<li><strong>IV available — lorazepam 0.1 mg/kg IV (max 4 mg/dose)</strong>. Give at <strong>≤2 mg/min</strong>. Repeat once only if still convulsing at the protocol interval. Do not give another dose once convulsions stop.</li>
+<li><strong>No IV — midazolam IM once</strong>, <strong>10 mg if &gt;40 kg</strong> or <strong>5 mg if 13–40 kg</strong>. The AES algorithm specifies a single IM dose. Obtain access for the next step.</li>
+<li><strong>Alternative IV — diazepam 0.15–0.2 mg/kg IV (max 10 mg/dose)</strong>. <a href="https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c8e95ff5-c177-1ec3-e053-2995a90a6d78">Allow at least 1 min per 5 mg</a>. Support ventilation. Repeat once only if still seizing at the local protocol interval.</li>
+<li>Use the <a href="../presentation/pediatric-neurology/">pediatric pathway</a> for children. Intranasal, buccal and rectal rescue products have separate dosing instructions.</li>
+</ul>
+<p><strong>Reassess at 5 minutes after the first dose.</strong> If still convulsing, <a href="https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures">NICE</a> uses a <strong>5–10 minute</strong> interval for a second benzodiazepine. The <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=462a13da-259a-40e7-bd5b-f7f42ae025b7">US lorazepam label</a> specifies <strong>10–15 minutes</strong>. Use the local status protocol. Never wait for a repeat interval to prepare second-line therapy. After two adequate benzodiazepine doses, proceed to Step 2 immediately if still seizing. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/">AES algorithm</a>.</p>
+</div>
+<div class="admonition orderset" id="status-second-line">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — Still seizing despite adequate benzodiazepine treatment</p>
+<p><strong>Give one IV load now.</strong> Prepare airway support, arrange continuous EEG and call ICU. If convulsions persist after two adequate lines, escalate immediately to Step 3.</p>
+<ul>
+<li><strong>Levetiracetam 60 mg/kg IV over 10 minutes</strong> (max <strong>4500 mg</strong>). Few drug interactions. Review renal function for maintenance.</li>
+<li><strong>Fosphenytoin 20 mg PE/kg IV over at least 10 minutes</strong> (max <strong>1500 mg PE</strong>). <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0def32c-e693-43e5-9509-0cef9642441c">Never exceed <strong>150 mg PE/min</strong> in adults</a>. Monitor ECG, BP and breathing continuously during and after infusion. Avoid in hypotension, significant bradycardia or heart block.</li>
+<li><strong>Valproate 40 mg/kg IV over 10 minutes</strong> (max <strong>3000 mg</strong>). Avoid with hepatic disease, POLG-related mitochondrial disease or a urea cycle disorder. Prefer an alternative in pregnancy or pregnancy potential.</li>
+</ul>
+<p><strong>Before handoff</strong> — reconcile home and rescue doses. Record load completion time. Order <a href="asm/#the-working-formulary">maintenance</a> with drug, dose, route and <strong>first dose due at ___</strong> per agent and protocol. Check <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=47cfe577-b4cb-d35e-e063-6394a90ad8c4">renal</a> and hepatic adjustment. Name the EEG reviewer. If these options are unsuitable, call neurocritical care now.</p>
+<p><strong>Convulsions stopped, still impaired?</strong> Check ventilation, glucose and sedatives. <a href="../presentation/eeg/">Consider urgent cEEG</a> for no clear improvement by 10 min or impaired consciousness beyond 30 min after cessation. Escalate sooner if worried.</p>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7241415/">ESETT</a> infused each study drug over 10 minutes. About half had stopped seizing clinically and were more responsive by 60 minutes without additional antiseizure therapy. <strong>Do not wait an hour to escalate.</strong></p>
+</div>
+<div class="admonition orderset" id="note-step-3-refractory-status-40-min-or-2-lines-failed-anesthetize-ceeg">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — Both treatment lines failed. Escalate immediately to ICU and cEEG</p>
+<p><strong>If seizures persist after adequate benzodiazepine and one adequate second-line load, act now. Do not wait for minute 40.</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12062632/">Adult critical care guidance</a>.</p>
+<p><strong>Intubate</strong>, admit to <strong>ICU</strong>, start <strong>continuous EEG</strong>, and begin a <strong>continuous anesthetic
+infusion.</strong> <strong>Target seizure suppression, not routine burst-suppression</strong> — induced burst
+suppression wasn't associated with better outcomes (Fisch 2023), and seizure suppression alone
+tracked with better function; reserve burst-suppression for <strong>seizures recurring despite adequate
+anesthetic dosing.</strong></p>
+<ul>
+<li><strong>Midazolam</strong> — load 0.2 mg/kg, then 0.05–2.9 mg/kg/h.</li>
+<li><strong>Propofol</strong> — load ~1–2 mg/kg, then 1–15 mg/kg/h (watch <strong>propofol-infusion syndrome</strong> —
+  <strong>avoid in suspected mitochondrial disease or on a ketogenic diet</strong>; limit dose/duration).</li>
+<li><strong>Ketamine</strong> — increasingly used (NMDA-mediated late status), usually <strong>with</strong> a
+  GABAergic agent.</li>
+<li>Keep the second-line <abbr title="Anti-Seizure Medication">ASM</abbr> on board for maintenance.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-4-super-refractory-24-h-or-recurs-on-weaning">
+<p aria-level="3" class="admonition-title" role="heading">Step 4 — Super-refractory (&gt;24 h, or recurs on weaning)</p>
+<ul>
+<li><strong>Pentobarbital/thiopental</strong> infusion (load 5 mg/kg → titrate; <strong>hypotension is expected</strong> —
+  pressors ready), titrated to seizure/burst suppression.</li>
+<li><strong>Hunt hard for the cause</strong> — <strong>autoimmune/paraneoplastic (NORSE/FIRES)</strong>, CNS infection,
+  PRES/RCVS, toxic-metabolic; consider <strong>immunotherapy</strong> (steroids/IVIg/<abbr title="Plasma Exchange">PLEX</abbr>) empirically in NORSE.</li>
+<li><strong>Ketogenic diet</strong> is used adjunctively in super-refractory SE (especially <strong>FIRES/NORSE</strong>).</li>
+<li><strong>Don't reach for unproven add-ons:</strong> <strong>hypothermia adds nothing</strong> beyond standard therapy, and
+  the <strong>allopregnanolone (brexanolone) RCT was negative</strong> — no proven pharmacologic agent exists
+  for super-refractory SE beyond anesthetics (+ immunotherapy for autoimmune causes).</li>
+<li>Wean anesthetics slowly once seizure-free ~24–48 h; neurology + epileptology on board.</li>
+</ul>
+</div>
+<div class="admonition warning" id="note-toxin-driven-seizures-the-antidote-matters">
+<p aria-level="3" class="admonition-title" role="heading">Toxin-driven seizures — the antidote matters</p>
+<ul>
+<li><strong>INH (isoniazid):</strong> benzodiazepine <strong>+ pyridoxine (vitamin B6) ~70 mg/kg, max 5 g.</strong></li>
+<li><strong>Tricyclic antidepressants:</strong> wide QRS → <strong>sodium bicarbonate.</strong></li>
+<li><strong>Organophosphates:</strong> <strong>atropine + pralidoxime</strong> (+ benzodiazepine).</li>
+<li><strong>Alcohol/benzo withdrawal:</strong> escalating benzodiazepines. <strong>Eclampsia: magnesium</strong> (+ deliver).</li>
+</ul>
+</div>
+<p>For ongoing impaired consciousness or new periodic discharges, use <a href="../presentation/eeg/">EEG interpretation on call</a>.</p>
+<h2 id="is-it-actually-a-seizure-mimics">Is it actually a seizure? (mimics)<a class="headerlink" href="#is-it-actually-a-seizure-mimics" title="Permanent link">¶</a></h2>
+<p>Before you commit to lifelong ASMs, exclude the imitators — <strong>syncope</strong> (convulsive syncope after a
+faint; get an ECG/cardiac workup — cardiac syncope can kill), <strong>psychogenic non-epileptic seizures
+(PNES)</strong>, <abbr title="Transient Ischemic Attack">TIA</abbr>, <a href="../presentation/transient-amnesia/">transient global amnesia</a>, migraine, and sleep disorders. For the full
+seizure-vs-syncope-vs-functional differentiation table and workup, see
+<a href="../presentation/spells/">Spells, syncope, and functional neurologic disorder</a>.</p>
+<ul>
+<li><strong>PNES tells (not diagnostic alone; confirm with video-EEG):</strong> <strong>side-to-side head shaking</strong>, eye
+  <strong>closure</strong> (epileptic seizures usually have eyes open), pelvic thrusting, <strong>asynchronous</strong> flailing,
+  a <strong>waxing–waning</strong> course, prolonged duration, crying/stuttering, <strong>preserved awareness despite
+  bilateral movements</strong>, and resistance to eye opening. Manage with <strong>diagnosis delivery + behavioral
+  health</strong>, not more ASMs.</li>
+</ul>
+<h2 id="first-seizure-work-up-whether-to-treat">First seizure — work-up &amp; whether to treat<a class="headerlink" href="#first-seizure-work-up-whether-to-treat" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-first-unprovoked-seizure-the-work-up-outpatient-is-ok-if-back-to-baselin">
+<p aria-level="3" class="admonition-title" role="heading">First unprovoked seizure — the work-up (outpatient is OK if back to baseline, no deficits, low infection concern)</p>
+<ul>
+<li><strong>Labs:</strong> CBC, BMP, Ca/Mg, glucose, LFTs, tox, ± ESR/CRP; <strong>β-hCG.</strong></li>
+<li><strong>New nontraumatic seizure</strong> — noncontrast CT for urgent hemorrhage or mass concern. Arrange epilepsy-protocol MRI as appropriate. <a href="https://acsearch.acr.org/docs/69479/Narrative/">Noncontrast MRI is usually appropriate initially</a>. Add contrast for a specific indication such as suspected tumor or infection.</li>
+<li><strong>EEG</strong> — urgent for persistent altered consciousness. For stable patients see <a href="#disposition">follow-up timing</a>.</li>
+<li>For possible CNS infection, <a href="../neuroinfections/#rapid-approach">start indicated empiric therapy now</a>. A new adult seizure warrants imaging before <abbr title="Lumbar Puncture">LP</abbr>. For suspected <abbr title="Subarachnoid Hemorrhage">SAH</abbr> follow the <a href="../stroke/subarachnoid-hemorrhage/">hemorrhage pathway</a>.</li>
+</ul>
+</div>
+<div class="admonition tip" id="note-start-an-asm-after-a-first-seizure-individualize-aanaes-2015">
+<p aria-level="3" class="admonition-title" role="heading">Start an <abbr title="Anti-Seizure Medication">ASM</abbr> after a <em>first</em> seizure? — individualize (AAN/AES 2015)</p>
+<p>Immediate <abbr title="Anti-Seizure Medication">ASM</abbr> <strong>reduces recurrence over the first 2 years but does NOT improve long-term remission
+or quality of life.</strong> Recurrence after a first unprovoked seizure is <strong>~21–45% at 2 years.</strong></p>
+<ul>
+<li><strong>Treat now if recurrence risk is high:</strong> a <strong>prior brain insult</strong> (stroke/tumor/trauma), an
+  <strong>epileptiform EEG</strong>, a <strong>relevant lesion on MRI</strong>, or a <strong>nocturnal</strong> seizure.</li>
+<li><strong>Reasonable to wait</strong> in a low-risk, normal-work-up first seizure — with a shared decision
+  (weigh <abbr title="Anti-Seizure Medication">ASM</abbr> adverse effects, ~7–31%).</li>
+<li>An <strong>acute <em>provoked</em> (symptomatic) seizure</strong> — fix the provocation; long-term <abbr title="Anti-Seizure Medication">ASM</abbr> usually isn't
+  needed.</li>
+<li><strong>Seizure after <abbr title="Traumatic Brain Injury">TBI</abbr>?</strong> Distinguish early provoked seizures from <strong>post-traumatic epilepsy</strong> —
+  see <a href="../tbi/seizures/">Post-traumatic seizures</a>. Prophylaxis is a 7-day intervention that does
+  <em>not</em> prevent epilepsy.</li>
+</ul>
+</div>
+<h2 id="picking-an-asm-by-seizure-type-the-patient">Picking an <abbr title="Anti-Seizure Medication">ASM</abbr> (by seizure type &amp; the patient)<a class="headerlink" href="#picking-an-asm-by-seizure-type-the-patient" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-match-the-drug-to-the-seizure-and-the-person">
+<p aria-level="3" class="admonition-title" role="heading">Match the drug to the seizure <em>and</em> the person</p>
+<p><strong>SANAD II reset the defaults</strong> (Lancet 2021): <strong>lamotrigine is first-line for focal epilepsy</strong>
+(beat levetiracetam on treatment failure, tolerability, and cost), and <strong>valproate is the most
+effective for generalized epilepsy</strong> (with the childbearing caveat). <strong>Levetiracetam is the
+alternative when you need <em>rapid</em> titration</strong> (lamotrigine must be titrated slowly for rash) — e.g.,
+the ED first seizure of unknown type.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Situation</th>
+<th scope="col">Preferred → alternative</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Situation"><strong>Focal (most adults)</strong></td>
+<td data-col="Preferred → alternative"><strong>Lamotrigine</strong> (best tolerated/cost) → <strong>levetiracetam</strong> (when rapid titration needed) or <strong>lacosamide</strong>; oxcarbazepine/carbamazepine</td>
+</tr>
+<tr>
+<td data-col="Situation"><strong>Generalized (GTC)</strong></td>
+<td data-col="Preferred → alternative"><strong>Valproate</strong> (most effective) → <strong>lamotrigine</strong> or <strong>levetiracetam</strong> <em>(avoid valproate when clinically feasible in people who could become pregnant; involve an epilepsy specialist and do not abruptly stop effective therapy during pregnancy)</em></td>
+</tr>
+<tr>
+<td data-col="Situation"><strong>Absence</strong></td>
+<td data-col="Preferred → alternative">Ethosuximide, valproate, lamotrigine</td>
+</tr>
+<tr>
+<td data-col="Situation"><strong>Myoclonic (e.g., JME)</strong></td>
+<td data-col="Preferred → alternative"><strong>Valproate, levetiracetam</strong> <em>(avoid carbamazepine/oxcarbazepine/phenytoin — worsen myoclonus/absence)</em></td>
+</tr>
+<tr>
+<td data-col="Situation"><strong>Childbearing potential</strong></td>
+<td data-col="Preferred → alternative"><strong>Lamotrigine or levetiracetam</strong> — <strong>avoid valproate</strong> (neural-tube defects, low IQ)</td>
+</tr>
+<tr>
+<td data-col="Situation"><strong>Older adults</strong></td>
+<td data-col="Preferred → alternative"><strong>Lamotrigine or levetiracetam</strong> (fewer interactions, better tolerated)</td>
+</tr>
+<tr>
+<td data-col="Situation"><strong>Comorbid depression/mood</strong></td>
+<td data-col="Preferred → alternative">Lamotrigine (avoid levetiracetam's irritability); <strong>renal</strong> → lamotrigine; <strong>hepatic</strong> → levetiracetam/gabapentin</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Screen HLA-B*15:02</strong> before carbamazepine/oxcarbazepine in at-risk (Southeast/East Asian)
+  ancestry (SJS/TEN); some guidelines also screen <strong>HLA-A*31:01</strong> (European/Japanese ancestry —
+  DRESS/SJS).</li>
+</ul>
+<div class="admonition tip" id="note-drug-resistant-focal-epilepsy-cenobamate-is-the-standout-newer-asm">
+<p aria-level="3" class="admonition-title" role="heading">Drug-resistant focal epilepsy — cenobamate is the standout newer <abbr title="Anti-Seizure Medication">ASM</abbr></p>
+<p>Among the newer adjuncts, <strong>cenobamate</strong> gives the <strong>best chance of seizure freedom</strong> (~32% at
+12 months; out-performs brivaracetam, lacosamide, and perampanel on 50%-responder rate even
+after many failed ASMs). The trade-offs: <strong>titrate slowly (DRESS risk with fast titration)</strong>
+and a <strong>higher overall adverse-effect rate.</strong> Worth it for refractory focal epilepsy.</p>
+</div>
+<ul>
+<li><strong>Refractory (failed 2 appropriate ASMs) = drug-resistant epilepsy</strong> → refer to an <strong>epilepsy
+  center.</strong> The <strong>2022 ILAE surgical-referral consensus</strong> is emphatic: <strong>offer a surgical
+  evaluation to <em>every</em> drug-resistant patient up to age 70</strong>, regardless of epilepsy duration,
+  seizure type, localization, or comorbidity (including psychiatric disease or comorbid PNES) —
+  plus consider VNS/<abbr title="Repetitive Nerve Stimulation">RNS</abbr>/DBS and video-EEG.</li>
+</ul>
+</div>
+<h2 id="classify-it-ilae-2025-update">Classify it (ILAE 2025 update)<a class="headerlink" href="#classify-it-ilae-2025-update" title="Permanent link">¶</a></h2>
+<p>Describe <strong>seizure type → epilepsy type → epilepsy syndrome</strong>. The 2025 seizure classification
+uses <strong>focal, generalized, unknown whether focal or generalized, and unclassified</strong>. For focal and
+unknown seizures, document <strong>preserved or impaired consciousness</strong>, assessed through awareness
+(recall) and responsiveness; describe the chronological semiology. Translate older records using
+2017 “aware/impaired-awareness” terms rather than treating them as new diagnoses. Seizure type
+still drives <abbr title="Anti-Seizure Medication">ASM</abbr> choice: some sodium-channel agents aggravate generalized/myoclonic syndromes.</p>
+<h2 id="counseling-rescue-plan-driving">Counseling, rescue plan &amp; driving<a class="headerlink" href="#counseling-rescue-plan-driving" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Driving is restricted after a seizure</strong> — the seizure-free interval is <strong>state/country-specific
+  (commonly ~3–12 months; 6 months is typical)</strong>; some states have <strong>mandatory physician reporting.</strong>
+  Document the counseling.</li>
+<li><strong>Safety:</strong> no swimming/bathing alone, heights, or operating dangerous machinery until controlled;
+  sleep, alcohol moderation, adherence.</li>
+</ul>
+<div class="admonition orderset" id="note-give-a-seizure-action-plan-with-a-rescue-medication-for-cluster-prone-pa">
+<p aria-level="3" class="admonition-title" role="heading">Give a seizure action plan with a rescue medication (for cluster-prone patients)</p>
+<p>Prescribe an <strong>outpatient rescue benzodiazepine</strong> and a written action plan — standard of care for
+epilepsy at risk of clusters/prolonged seizures. FDA-approved options:</p>
+<ul>
+<li><strong>Midazolam nasal spray (Nayzilam), age ≥12:</strong> <strong>5 mg</strong> in one nostril. If prescribed and needed, <strong>5 mg</strong> in the other nostril after <strong>10 minutes</strong>. Maximum <strong>2 doses</strong> per cluster. Do not give the second dose with trouble breathing or unusually excessive sedation. <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2b29422e-54d5-4a49-8522-e9cf752368c3">FDA labeling on DailyMed</a></li>
+<li><strong>Diazepam nasal spray (Valtoco), age ≥2:</strong> use the labeled age/weight device table (<strong>0.5 mg/kg</strong> age 2–5, <strong>0.3 mg/kg</strong> age 6–11, <strong>0.2 mg/kg</strong> age ≥12, rounded to the dispensed device dose). If prescribed, a second dose is <strong>at least 4 h</strong> later. Maximum <strong>2 doses</strong> per episode. <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211635Orig1s012corrected_lbl.pdf">FDA prescribing information</a></li>
+<li><strong>Rectal diazepam gel, age ≥2:</strong> use its own age/weight prescribing table and caregiver action plan. Do not substitute nasal device strengths or redosing rules.</li>
+</ul>
+<p><strong>Write the EMS trigger explicitly.</strong> A convulsion lasting 5 minutes, recurring without recovery, or associated with breathing difficulty needs emergency care. The interval before a repeat outpatient rescue dose does not justify waiting to call EMS.</p>
+</div>
+<div class="admonition warning" id="note-sudep-discuss-it-early-not-just-when-uncontrolled">
+<p aria-level="3" class="admonition-title" role="heading">SUDEP — discuss it early, not just when uncontrolled</p>
+<p>Sudden unexpected death in epilepsy is <strong>~1/1,000 adults with epilepsy per year, rising to ~6–9/
+1,000 in drug-resistant epilepsy.</strong> Per the ILAE SUDEP task force, <strong>offer SUDEP communication to
+<em>every</em> patient at diagnosis and revisit it periodically</strong> (not only the uncontrolled). <strong>Modifiable
+risk factors:</strong> <strong>uncontrolled generalized tonic-clonic seizures</strong> (the biggest), <strong>nocturnal
+seizures</strong>, <strong>medication non-adherence</strong>, and <strong>lack of nocturnal supervision</strong> — target each.</p>
+</div>
+<h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Status</strong> → ICU with cEEG. Escalate immediately for persistent impairment or recurrent seizures without recovery. Admit for a concerning cause, prolonged postictal state or unsafe home situation.</li>
+<li><strong>First unprovoked seizure in an adult</strong> — <a href="https://www.abem.org/wp-content/uploads/2024/07/key-advances_-adult-patients-with-seizures_clinical-policy-alert.pdf#page=2">discharge may be appropriate</a> after recovery to baseline, reassuring evaluation and reliable follow-up. Document the <abbr title="Anti-Seizure Medication">ASM</abbr> decision, safety and driving advice, and emergency return plan.</li>
+<li><strong>Book before discharge</strong> — if indicated, EEG as soon as possible, ideally within <strong>72 h of seizure</strong>. Specialist review within <strong>2 weeks</strong> (<a href="https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy">NICE benchmarks</a>).</li>
+</ul>
+<details class="note">
+<summary>How long might admission last?</summary>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10390911/">US epilepsy-related admissions, 2013–2018</a> — median <strong>4 days</strong> (middle half <strong>2–5</strong>) for commercially insured adults aged 19–64. This excludes ED-only visits and cannot predict duration for first seizure or ICU status.</p>
+</details>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p>Use the exact <abbr title="Anti-Seizure Medication">ASM</abbr>, strength and formulation in the live formulary. This review did not establish a blanket <abbr title="Prior Authorization">PA</abbr> requirement for newer ASMs or unrestricted coverage for every generic. Document seizure type, previous trials and the rescue plan for any requested exception. Do not delay status treatment for outpatient <abbr title="Prior Authorization">PA</abbr>.</p>
+<p><a href="../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Restrict driving and duties involving weapons, heights, water, flight or isolated operations after a seizure until the appropriate clinician/authority clears them. Record state-specific driving advice separately.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> Diagnosed epilepsy: <abbr title="Department of Defense Instruction">DoDI</abbr> V2 <strong>5.26.k</strong>, action on diagnosis; provoked seizures: <strong>5.26.j</strong>. Army <strong>3-31i</strong> applies. Distinguish acute symptomatic events, epilepsy and nonepileptic attacks. Use the <a href="../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> CENTCOM seizure activity in the preceding year is not waiverable; stable treatment with a year seizure-free may be considered. <abbr title="Anti-Seizure Medication">ASM</abbr> indication and controlled-substance status matter separately. See <a href="../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Treat status on a clock, not on a hunch.</strong> The <strong>AES 2016</strong> algorithm: stabilize (0–5 min) →
+  <strong>full-dose benzo (5–20 min)</strong> → <strong>second-line <abbr title="Anti-Seizure Medication">ASM</abbr> (20–40 min)</strong> → <strong>anesthetize + cEEG (&gt;40 min).</strong></li>
+<li><strong>ESETT 2019 found similar second-line success rates</strong> of about 45–47% with
+  levetiracetam, fosphenytoin and valproate. No agent was established as superior.
+  <strong>Choose by contraindications and comorbidity</strong>, and give the full recommended load.</li>
+<li><strong>Benzos are under-dosed</strong> — that's the commonest "refractory status" that wasn't. <strong>RAMPART</strong>:
+  IM midazolam ≥ IV lorazepam when there's no IV.</li>
+<li><strong>"Won't wake up" → cEEG</strong> for nonconvulsive status.</li>
+<li><strong>First seizure:</strong> immediate <abbr title="Anti-Seizure Medication">ASM</abbr> cuts early recurrence but not long-term remission (<strong>AAN/AES
+  2015</strong>) — treat when recurrence risk is high (lesion, epileptiform EEG, nocturnal), otherwise a
+  shared decision.</li>
+<li><strong>Second-line is broadening</strong> — <strong>lacosamide</strong> (non-inferior to fosphenytoin, TRENdS; kinder
+  hemodynamics) and brivaracetam are increasingly used alongside the ESETT triad.</li>
+<li><strong>Refractory SE: target <em>seizure</em> suppression, not routine burst-suppression</strong> (Fisch 2023); no
+  proven drug beyond anesthetics (<strong>allopregnanolone RCT negative</strong>; hypothermia adds nothing);
+  ketogenic diet in FIRES/NORSE.</li>
+<li><strong>SANAD II reset the maintenance defaults</strong> — <strong>lamotrigine first-line for focal</strong> epilepsy,
+  <strong>valproate most effective for generalized</strong> (levetiracetam is the rapid-titration alternative). For
+  <strong>drug-resistant focal epilepsy, cenobamate</strong> gives the best seizure-freedom odds (slow titration,
+  DRESS risk).</li>
+<li><strong>Two failed ASMs = drug-resistant → refer for surgical evaluation</strong> — the <strong>2022 ILAE consensus</strong>:
+  offer it to <em>every</em> such patient up to 70, regardless of type/duration/comorbidity.</li>
+<li><strong>Give a rescue plan</strong> (Nayzilam/Valtoco/Diastat) and <strong>discuss SUDEP at diagnosis</strong> (biggest
+  modifiable factor: uncontrolled GTC seizures).</li>
+</ul>
+<p><strong>Key sources:</strong> AES 2016 status-epilepticus guideline (Glauser et al.); <strong>Gettings et al., Lancet
+Neurol 2025 SE review</strong>; ESETT (Kapur, NEJM 2019); TRENdS (lacosamide); RAMPART (Silbergleit, NEJM
+2012); Fisch et al. (burst-suppression, Neurology 2023); AAN/AES 2015 first-seizure guideline;
+<strong>SANAD II</strong> (Marson, Lancet 2021); cenobamate comparative-effectiveness (JAMA Neurol 2026); ILAE 2022
+surgical-referral consensus; ILAE SUDEP task force (Epilepsia 2026); <strong>ILAE 2025 seizure classification</strong> (2017 terminology retained in older records).</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Glauser T, et al. <a href="https://pubmed.ncbi.nlm.nih.gov/26900382/"><em>Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in
+   Children and Adults — AES.</em> Epilepsy Curr. 2016</a>.</li>
+<li>Kapur J, et al. <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa1905795"><em>Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus
+   (ESETT).</em> NEJM. 2019</a>.</li>
+<li>Silbergleit R, et al. <em>Intramuscular vs intravenous therapy for prehospital status epilepticus
+   (RAMPART).</em> NEJM. 2012.</li>
+<li>Gettings JV, et al. <a href="https://pubmed.ncbi.nlm.nih.gov/39637874/"><em>Diagnosis and Management of Status Epilepticus.</em> Lancet Neurol. 2025</a>;
+   Husain AM, et al. <em>Lacosamide vs fosphenytoin for nonconvulsive seizures (TRENdS)</em> (Ann Neurol);
+   Fisch U, et al. <em>Burst suppression &amp; outcomes in refractory SE</em> (Neurology 2023).</li>
+<li>Krumholz A, et al. <a href="https://www.neurology.org/doi/10.1212/WNL.0000000000001487"><em>Management of an unprovoked first seizure in adults (AAN/AES).</em> Neurology.
+   2015</a>; Fisher RS, et al. <em>ILAE 2017
+   classification.</em></li>
+<li><strong>Maintenance ASMs:</strong> Marson A, et al. <em>SANAD II</em> (focal &amp; generalized, Lancet 2021); Smith PEM
+   <em>Initial management of seizure</em> (NEJM 2021); Kanner AM, Bicchi MM (JAMA 2022); Cerulli Irelli E,
+   et al. <em>Cenobamate vs brivaracetam/lacosamide/perampanel</em> (JAMA Neurol 2026).</li>
+<li><strong>Epilepsy care:</strong> Jehi L, et al. <em>ILAE surgical-referral consensus</em> (Epilepsia 2022); Aschner A,
+   et al. <em>ILAE SUDEP-communication scoping review</em> (Epilepsia 2026); seizure-cluster rescue reviews
+   (Nayzilam/Valtoco/Diastat).</li>
+<li>Source scutbook: <em>Seizure</em> (M. Holtkamp) — ER checklist, escalation, toxin antidotes, PNES
+   semiology, first-seizure work-up, <abbr title="Anti-Seizure Medication">ASM</abbr>-by-population approach (modernized to AES 2016 / ESETT).</li>
+<li>
+<p><a href="../military/tricare/">Official TRICARE sources, retrieved forms and access limits</a>.</p>
+</li>
+<li>
+<p><a href="https://www.ilae.org/news-and-media/news-about-ilae/the-international-league-against-epilepsy-updates-classification-of-epileptic-seizures">ILAE 2025 seizure classification update</a>.</p>
+</li>
+<li>
+<p><a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211635Orig1s012corrected_lbl.pdf">Current FDA Valtoco prescribing information</a>.</p>
+</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 6 December 2026: added cross-link to the post-traumatic seizures page (no clinical content changed). 7 December 2026: added cross-link to the spells page from the mimics section. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#status-epilepticus-the-timed-escalation-ladder-the-code">Do now</a>
+  
+    <a href="#status-second-line">After rescue</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-status-epilepticus-recognize-it-and-start-the-clock" class="toc">Status epilepticus — recognize it and start the clock</a><a href="#status-epilepticus-the-timed-escalation-ladder-the-code" class="toc">Status epilepticus — the timed escalation ladder (the code)</a><a href="#note-adult-convulsive-status-first-20-minutes" class="toc">Adult convulsive status — first 20 minutes</a><a href="#note-step-0-stabilize-05-min" class="toc">Step 0 — Stabilize (0–5 min)</a><a href="#status-first-line" class="toc">Step 1 — First-line benzodiazepine (5–20 min) — give the FULL dose</a><a href="#status-second-line" class="toc">Step 2 — Still seizing despite adequate benzodiazepine treatment</a><a href="#note-step-3-refractory-status-40-min-or-2-lines-failed-anesthetize-ceeg" class="toc">Step 3 — Both treatment lines failed. Escalate immediately to ICU and cEEG</a><a href="#note-step-4-super-refractory-24-h-or-recurs-on-weaning" class="toc">Step 4 — Super-refractory (&gt;24 h, or recurs on weaning)</a><a href="#note-toxin-driven-seizures-the-antidote-matters" class="toc">Toxin-driven seizures — the antidote matters</a><a href="#is-it-actually-a-seizure-mimics" class="toc">Is it actually a seizure? (mimics)</a><a href="#first-seizure-work-up-whether-to-treat" class="toc">First seizure — work-up &amp; whether to treat</a><a href="#note-first-unprovoked-seizure-the-work-up-outpatient-is-ok-if-back-to-baselin" class="toc">First unprovoked seizure — the work-up (outpatient is OK if back to baseline, no deficits, low infection concern)</a><a href="#picking-an-asm-by-seizure-type-the-patient" class="toc">Picking an ASM (by seizure type &amp; the patient)</a><a href="#note-match-the-drug-to-the-seizure-and-the-person" class="toc">Match the drug to the seizure and the person</a><a href="#classify-it-ilae-2025-update" class="toc">Classify it (ILAE 2025 update)</a><a href="#counseling-rescue-plan-driving" class="toc">Counseling, rescue plan &amp; driving</a><a href="#note-give-a-seizure-action-plan-with-a-rescue-medication-for-cluster-prone-pa" class="toc">Give a seizure action plan with a rescue medication (for cluster-prone patients)</a><a href="#note-sudep-discuss-it-early-not-just-when-uncontrolled" class="toc">SUDEP — discuss it early, not just when uncontrolled</a><a href="#disposition" class="toc">Disposition</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

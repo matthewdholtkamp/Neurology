@@ -1,0 +1,546 @@
+
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>— NMOSD (AQP4) · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/ms/nmosd/">
+  <link rel="icon" href="../../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../../stylesheets/scutbook.css">
+  <script defer src="../../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../../" >On call</a>
+      <a href="../../#all-topics">All topics</a>
+      <a href="../../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Neuromyelitis optica spectrum disorder (NMOSD)</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#the-prescriptive-flow-what-i-want-done-in-order">First steps</a>
+      
+      <a class="red" href="#note-why-this-distinction-is-urgent">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#note-step-1-start-treatment-and-assess-the-need-for-early-exchange">Do now</a>
+  
+    <a href="#note-step-2-if-refractory">Reassess</a>
+  
+    <a href="#monitoring-and-long-term-care">Follow-up</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-why-this-distinction-is-urgent" class="toc">Why this distinction is urgent</a><a href="#when-to-suspect-it-over-ms" class="toc">When to suspect it over MS</a><a href="#note-seronegative-nmosd" class="toc">Seronegative NMOSD</a><a href="#diagnosis-2015-international-consensus-criteria" class="toc">Diagnosis (2015 international consensus criteria)</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#acute-attack-treatment" class="toc">Acute attack treatment</a><a href="#note-step-1-start-treatment-and-assess-the-need-for-early-exchange" class="toc">Step 1 — start treatment and assess the need for early exchange</a><a href="#note-step-2-if-refractory" class="toc">Step 2 — if refractory</a><a href="#maintenance-therapy-prevent-the-next-attack" class="toc">Maintenance therapy — prevent the next attack</a><a href="#note-how-good-are-the-approved-agents-really-read-the-comparative-data-carefu" class="toc">How good are the approved agents really — read the comparative data carefully</a><a href="#note-stopping-or-switching-a-complement-inhibitor-rebound-risk" class="toc">Stopping or switching a complement inhibitor — rebound risk</a><a href="#note-seronegative-nmosd-no-approved-options" class="toc">Seronegative NMOSD — no approved options</a><a href="#note-before-any-complement-inhibitor-meningococcal-risk" class="toc">Before any complement inhibitor — meningococcal risk</a><a href="#note-do-not-use-in-nmosd" class="toc">Do not use in NMOSD</a><a href="#monitoring-and-long-term-care" class="toc">Monitoring and long-term care</a>
+  <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-step-1-start-treatment-and-assess-the-need-for-early-exchange" class="toc">Step 1 — start treatment and assess the need for early exchange</a><a href="#note-step-2-if-refractory" class="toc">Step 2 — if refractory</a>
+  <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="neuromyelitis-optica-spectrum-disorder-nmosd">Neuromyelitis optica spectrum disorder (<abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>)<a class="headerlink" href="#neuromyelitis-optica-spectrum-disorder-nmosd" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> an antibody-mediated astrocytopathy — <strong>not a variant of MS</strong> — in which <abbr title="Aquaporin-4">AQP4</abbr>-IgG
+attacks aquaporin-4 water channels on astrocytes, producing severe optic neuritis and
+longitudinally extensive myelitis with <strong>poor recovery and high relapse-related disability</strong>.</p>
+<p><strong>Who this is for:</strong> anyone evaluating optic neuritis or myelitis. The entire reason this page
+exists is that <strong>treating <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> as MS can blind or paralyse the patient.</strong></p>
+<div class="admonition danger" id="note-why-this-distinction-is-urgent">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Why this distinction is urgent</p>
+<p><strong>Disability in <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> is relapse-driven.</strong> Unlike MS, there is no meaningful progressive phase —
+patients accumulate disability in <strong>discrete, devastating attacks.</strong> A single untreated
+myelitis can end ambulation; a single severe optic neuritis can end vision. Preventing the
+next attack is the whole game.</p>
+<p><strong>Several MS drugs make <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> worse.</strong> <strong>Interferon-beta</strong>, <strong>natalizumab</strong>, and <strong>fingolimod</strong>
+have all been associated with severe <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> exacerbations. Starting one in a misdiagnosed
+patient is an iatrogenic catastrophe.</p>
+<p><strong>Therefore: send cell-based serum <abbr title="Aquaporin-4">AQP4</abbr>-IgG in every optic neuritis and every myelitis, and
+do not start an MS <abbr title="Disease-Modifying Therapy">DMT</abbr> until it is back.</strong></p>
+</div>
+<h2 id="when-to-suspect-it-over-ms">When to suspect it over MS<a class="headerlink" href="#when-to-suspect-it-over-ms" title="Permanent link">¶</a></h2>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Feature</th>
+<th scope="col">Points to <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Feature"><strong>Myelitis</strong></td>
+<td data-col="Points to NMOSD"><strong>Longitudinally extensive</strong> — ≥3 contiguous vertebral segments. Central cord, often with swelling and enhancement</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Optic neuritis</strong></td>
+<td data-col="Points to NMOSD"><strong>Severe, bilateral or rapidly sequential</strong>, posterior/chiasmal, poor visual recovery, steroid-dependent</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Area postrema syndrome</strong></td>
+<td data-col="Points to NMOSD"><strong>Intractable hiccups, nausea, or vomiting</strong> lasting days — a highly specific <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> presentation and often the <em>first</em> attack. Frequently misread as GI disease</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Brain MRI</strong></td>
+<td data-col="Points to NMOSD">Often normal early, or lesions in <abbr title="Aquaporin-4">AQP4</abbr>-rich regions — periependymal around third/fourth ventricles, hypothalamus, dorsal brainstem, area postrema</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>CSF</strong></td>
+<td data-col="Points to NMOSD"><strong>Pleocytosis can be marked</strong> (&gt;50 cells, sometimes neutrophilic); oligoclonal bands usually <strong>absent</strong> (~15–30%)</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Demographics</strong></td>
+<td data-col="Points to NMOSD">Female predominance is <strong>strong</strong> (~9:1), median onset older than MS, over-represented in Black and Asian populations</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Coexisting autoimmunity</strong></td>
+<td data-col="Points to NMOSD">Lupus, Sjögren, thyroid disease, myasthenia gravis</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Recovery</strong></td>
+<td data-col="Points to NMOSD"><strong>Poor</strong> — incomplete recovery from attacks is the norm</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition warning" id="note-seronegative-nmosd">
+<p aria-level="3" class="admonition-title" role="heading">Seronegative <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></p>
+<p>Roughly <strong>10–25%</strong> of clinically definite <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> is <strong><abbr title="Aquaporin-4">AQP4</abbr>-IgG negative.</strong> A negative test does
+<strong>not</strong> exclude the diagnosis.</p>
+<p>In seronegative patients, <strong>send <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-IgG</strong> — a substantial share prove to be
+<strong><a href="../mogad/"><abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr></a></strong>, which is a different disease with a different prognosis and treatment.
+<strong>That is the key point about the 10–25% figure: much of it is not seronegative <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> at all,
+it is unrecognised <abbr title="Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease">MOGAD</abbr>.</strong></p>
+<p><strong>True double-negative <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></strong> (negative for both <abbr title="Aquaporin-4">AQP4</abbr>-IgG and <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-IgG) is a diagnosis of
+careful exclusion requiring the stricter 2015 clinical criteria — and it looks biologically
+different. A <strong>2026 systematic review</strong> found it <strong>highly relapsing (73.6% relapsed)</strong> with a
+female-to-male ratio of only about <strong>1.5:1</strong>, against roughly <strong>9:1</strong> in <abbr title="Aquaporin-4">AQP4</abbr>-positive disease.
+Do not assume it behaves like seropositive <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>; treat it aggressively (see below), but
+recognise the evidence base is thin.</p>
+<p><strong>Test with a cell-based assay, not ELISA.</strong> ELISA generates false positives at low titre that
+have caused real harm. And <strong>draw before steroids/<abbr title="Plasma Exchange">PLEX</abbr></strong> where feasible — treatment suppresses
+titres and produces false negatives.</p>
+</div>
+<h2 id="diagnosis-2015-international-consensus-criteria">Diagnosis (2015 international consensus criteria)<a class="headerlink" href="#diagnosis-2015-international-consensus-criteria" title="Permanent link">¶</a></h2>
+<p><strong>With <abbr title="Aquaporin-4">AQP4</abbr>-IgG positive:</strong> ≥1 core clinical characteristic + positive cell-based assay +
+exclusion of alternatives.</p>
+<p><strong>Without <abbr title="Aquaporin-4">AQP4</abbr>-IgG (or unknown status):</strong> stricter — <strong>≥2 core characteristics</strong> from ≥1 attack,
+with <strong>at least one being optic neuritis, longitudinally extensive transverse myelitis, or area
+postrema syndrome</strong>, plus <strong>dissemination in space</strong>, plus supporting MRI findings, plus exclusion
+of alternatives.</p>
+<p><strong>The six core clinical characteristics:</strong></p>
+<ol>
+<li>Optic neuritis</li>
+<li>Acute myelitis</li>
+<li><strong>Area postrema syndrome</strong> — otherwise unexplained hiccups, nausea, vomiting</li>
+<li>Acute brainstem syndrome</li>
+<li>Symptomatic narcolepsy or acute diencephalic syndrome with <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>-typical MRI lesions</li>
+<li>Symptomatic cerebral syndrome with <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>-typical brain lesions</li>
+</ol>
+<hr/>
+<h2 id="the-prescriptive-flow-what-i-want-done-in-order">The prescriptive flow (what I want done, in order)<a class="headerlink" href="#the-prescriptive-flow-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Recognise the pattern</strong> — <abbr title="Longitudinally Extensive Transverse Myelitis">LETM</abbr>, severe/bilateral optic neuritis, or area postrema syndrome.</li>
+<li><strong>Send cell-based <abbr title="Aquaporin-4">AQP4</abbr>-IgG and <abbr title="Myelin Oligodendrocyte Glycoprotein">MOG</abbr>-IgG immediately</strong>, before steroids where possible.</li>
+<li><strong>Treat promptly with high-dose steroids.</strong> For severe attacks, call apheresis at presentation. Consider concurrent exchange. Escalate early if recovery is insufficient.</li>
+<li><strong>Start maintenance therapy without waiting for a second attack.</strong> In <abbr title="Aquaporin-4">AQP4</abbr>-positive <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>,
+   the first attack is sufficient indication.</li>
+<li><strong>Choose an FDA-approved agent</strong> over off-label rituximab where access permits.</li>
+<li><strong>Screen for meningococcal disease risk</strong> before any complement inhibitor.</li>
+<li><strong>Screen for coexisting autoimmunity.</strong></li>
+<li><strong>Start the military disposition</strong> — this is a <abbr title="Disability Evaluation System">DES</abbr> referral condition.</li>
+</ol>
+<hr/>
+<h2 id="acute-attack-treatment">Acute attack treatment<a class="headerlink" href="#acute-attack-treatment" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-start-treatment-and-assess-the-need-for-early-exchange">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — start treatment and assess the need for early exchange</p>
+<ul>
+<li><strong>Methylprednisolone 1,000 mg IV daily for 3–5 days</strong> for an adult attack, with monitoring and a taper plan.</li>
+<li><strong>Severe visual loss, dense myelitis or prior poor steroid response</strong> → arrange apheresis consultation immediately. Consider upfront plasma exchange (<abbr title="Plasma Exchange">PLEX</abbr>), including concurrent treatment in severe attacks. If access is limited, initiate transfer discussions now.</li>
+<li>Record acuity, strength, respiratory function, next exam time and apheresis contact. If recovery on steroids is inadequate, <strong>start apheresis early</strong>. A typical course uses about five treatments daily or on alternate days, individualized with the apheresis team. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10770020/">NEMOS recommendations A1–A6</a></li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-if-refractory">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — if refractory</p>
+<ul>
+<li>Reassess the diagnosis and discuss repeat attack treatment with neuroimmunology. <abbr title="Intravenous Immunoglobulin">IVIG</abbr> evidence comes from small case series.</li>
+<li>Review adherence, treatment timing and the maintenance plan after a breakthrough attack.</li>
+<li>Consider <strong>prolonged oral steroid taper</strong> as a bridge while maintenance therapy takes effect —
+  unlike in MS, bridging matters here because the relapse risk is immediate and high.</li>
+</ul>
+</div>
+<h2 id="maintenance-therapy-prevent-the-next-attack">Maintenance therapy — prevent the next attack<a class="headerlink" href="#maintenance-therapy-prevent-the-next-attack" title="Permanent link">¶</a></h2>
+<p><strong>Four monoclonal antibodies are FDA-approved for <abbr title="Aquaporin-4">AQP4</abbr>-IgG-seropositive <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>.</strong> In a disease where
+disability is entirely relapse-driven, this is the intervention that changes the patient's life.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Agent</th>
+<th scope="col">Target</th>
+<th scope="col">Dosing</th>
+<th scope="col">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Agent"><strong>Eculizumab (Soliris)</strong></td>
+<td data-col="Target"><strong>C5</strong> complement</td>
+<td data-col="Dosing"><strong>900 mg IV weekly ×4; 1,200 mg at week 5, then q2wk</strong></td>
+<td data-col="Notes">PREVENT trial. <strong>Meningococcal vaccination mandatory</strong></td>
+</tr>
+<tr>
+<td data-col="Agent"><strong>Ravulizumab (Ultomiris)</strong></td>
+<td data-col="Target"><strong>C5</strong> complement</td>
+<td data-col="Dosing"><strong>Weight-based IV loading; first maintenance 2 weeks later, then q8wk</strong> (use current adult weight table)</td>
+<td data-col="Notes"><strong>Approved 2024</strong> (CHAMPION-<abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>). Same target as eculizumab, engineered for a longer half-life — <strong>q8wk instead of q2wk</strong></td>
+</tr>
+<tr>
+<td data-col="Agent"><strong>Inebilizumab (Uplizna)</strong></td>
+<td data-col="Target"><strong>CD19</strong> B cells</td>
+<td data-col="Dosing"><strong>300 mg IV on days 1 and 15; then 300 mg q6mo from first infusion</strong></td>
+<td data-col="Notes">N-MOmentum. Broader B-cell depletion than anti-CD20 (includes plasmablasts)</td>
+</tr>
+<tr>
+<td data-col="Agent"><strong>Satralizumab (Enspryng)</strong></td>
+<td data-col="Target"><strong>IL-6 receptor</strong></td>
+<td data-col="Dosing"><strong>120 mg SC at weeks 0, 2, 4, then q4wk</strong></td>
+<td data-col="Notes">SAkuraSky/SAkuraStar. Self-administered after loading; refrigeration, immunosuppression, monitoring and theater clearance still apply</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition note" id="note-eculizumab-biosimilar-indications-have-expanded-check-the-current-produc">
+<p aria-level="3" class="admonition-title" role="heading">Eculizumab biosimilar indications have expanded — check the current product label</p>
+<p>The original approvals were restricted, but the <strong>current 2026 FDA labels for Bkemv and
+Epysqli include adult <abbr title="Aquaporin-4">AQP4</abbr>-IgG-positive <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> and adult <abbr title="Acetylcholine Receptor">AChR</abbr>-positive <abbr title="Generalized Myasthenia Gravis">gMG</abbr></strong>, in addition to
+PNH/aHUS. Do not use an old approval announcement to deny the newer indication. Verify the
+exact product, indication, interchangeability, REMS requirements, and benefit authorization
+with pharmacy; biosimilar status alone does not guarantee payer substitution or approval.</p>
+</div>
+<p><strong>Off-label but genuinely useful options:</strong></p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Agent</th>
+<th scope="col">Target</th>
+<th scope="col">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Agent"><strong>Tocilizumab</strong></td>
+<td data-col="Target"><strong>IL-6 receptor</strong> (same as satralizumab)</td>
+<td data-col="Notes"><strong>TANGO</strong> (<em>Lancet Neurol</em> 2020, phase 2, open-label, n=118): superior to azathioprine in highly relapsing <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> — <strong>median time to first relapse 78.9 vs 56.7 weeks, P=0.0026.</strong> Real-world data show <abbr title="Annualized Relapse Rate">ARR</abbr> falling from ~1.9 to ~0.1. Included in the <strong>2026 MENACTRIMS guidelines</strong> alongside the approved agents, and a <strong>substantially cheaper</strong> route to IL-6 blockade when satralizumab <abbr title="Prior Authorization">PA</abbr> is denied</td>
+</tr>
+<tr>
+<td data-col="Agent"><strong>Rituximab</strong></td>
+<td data-col="Target">CD20</td>
+<td data-col="Notes"><strong>375 mg/m² weekly × 4</strong>, or <strong>1000 mg × 2 doses two weeks apart</strong>; re-dose <strong>every 6 months</strong> or guided by <strong>CD19/CD20 B-cell reconstitution.</strong> See the caveats below</td>
+</tr>
+<tr>
+<td data-col="Agent"><strong>Mycophenolate mofetil</strong></td>
+<td data-col="Target">Antiproliferative</td>
+<td data-col="Notes">Widely used globally; 5-year relapse-free survival ~<strong>51%</strong></td>
+</tr>
+<tr>
+<td data-col="Agent"><strong>Azathioprine</strong></td>
+<td data-col="Target">Antiproliferative</td>
+<td data-col="Notes">Slow onset — requires steroid bridging for months; 5-year relapse-free survival ~<strong>35%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition warning" id="note-how-good-are-the-approved-agents-really-read-the-comparative-data-carefu">
+<p aria-level="3" class="admonition-title" role="heading">How good are the approved agents <em>really</em> — read the comparative data carefully</p>
+<p>The often-quoted figure is <strong>5-year relapse-free survival of 100% for the C5 inhibitors,
+inebilizumab, and satralizumab versus 69.7% for rituximab</strong> (with MMF <strong>51.1%</strong> and
+azathioprine <strong>35.3%</strong>). That comes from <strong>Bilodeau et al., 2026</strong> — a <strong>single-centre
+retrospective cohort</strong> at Mass General Brigham (176 patients, 2000–2024, median 9 years'
+follow-up), <strong>not head-to-head randomised data.</strong></p>
+<p><strong>The nuance matters, and it cuts against a simple "approved beats rituximab" reading.</strong> When
+the same study combined efficacy <em>with</em> safety and tolerability into a composite
+relapse/serious-infection/treatment-limiting-event-free endpoint:</p>
+<ul>
+<li><strong>C5 inhibitors 91%</strong> vs <strong>rituximab 55%</strong> at 5 years — the C5 inhibitors clearly separate.</li>
+<li><strong>Inebilizumab 38%</strong> and <strong>satralizumab 79%</strong> (3-year data), and <strong>neither was statistically
+  superior to rituximab</strong> on the composite: <strong>inebilizumab HR 1.23 (95% CI 0.24–3.12)</strong>,
+  <strong>satralizumab HR 1.01 (95% CI 0.16–2.68)</strong>.</li>
+</ul>
+<p><strong>So: the C5 inhibitors have the strongest comparative case. For inebilizumab and satralizumab,
+the advantage over rituximab is a relapse-prevention signal that does not survive into a
+composite including harms</strong> — in a small single-centre cohort with wide confidence intervals.
+Do not overstate it to a patient or a formulary reviewer.</p>
+<p>Rituximab's own cost is concrete: in that cohort <strong>28% of rituximab treatment periods involved
+a serious infection</strong>, 34% a mild infection, and 13% hypogammaglobulinaemia. Long-term
+anti-CD20 exposure can produce <strong>hypogammaglobulinaemia requiring indefinite <abbr title="Intravenous Immunoglobulin">IVIG</abbr> replacement</strong>
+— monitor immunoglobulins on every patient, indefinitely.</p>
+</div>
+<div class="admonition note" id="note-indirect-ranking-the-network-meta-analysis">
+<p aria-level="3" class="admonition-title" role="heading">Indirect ranking — the network meta-analysis</p>
+<p>A <strong>Bayesian network meta-analysis</strong> (<em>J Neurol</em>, 2025; 8 RCTs, 851 patients, 84% seropositive)
+ranked <strong>ravulizumab first</strong> for time to relapse — <strong>HR 0.00 (95% CrI 0.00–0.03), SUCRA 0.99</strong>,
+a 98% probability of being the superior agent — followed by <strong>eculizumab (0.76)</strong>,
+<strong>tocilizumab (0.49)</strong>, <strong>rituximab (0.47)</strong>, and <strong>inebilizumab (0.45)</strong>.</p>
+<p>These are <strong>indirect comparisons across trials with different populations and endpoints</strong>, not
+head-to-head data, and the ravulizumab point estimate of exactly 0.00 reflects <strong>zero
+adjudicated relapses</strong> in CHAMPION-<abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> rather than infinite efficacy. Treat the ranking as
+directional support for complement inhibition, not as a league table.</p>
+</div>
+<div class="admonition danger" id="note-stopping-or-switching-a-complement-inhibitor-rebound-risk">
+<p aria-level="3" class="admonition-title" role="heading">Stopping or switching a complement inhibitor — rebound risk</p>
+<p>A provider who successfully stabilises a patient on eculizumab needs to know this <strong>before</strong>
+any future switch, including one forced by formulary change or deployment.</p>
+<p><strong>Disease reactivation clusters in the first ~3 months after eculizumab is stopped</strong>, including
+in patients relapse-free for years. Severe attacks have been reported <strong>around five half-lives
+after the last dose</strong> — eculizumab's half-life is only about <strong>11 days</strong>, so protection is
+gone within weeks. One published case describes a severe attack <strong>11 weeks</strong> after the final
+infusion during a switch to satralizumab.</p>
+<p>Other series report uneventful switches, so this is a <strong>real risk rather than an inevitability</strong>
+— but it must be planned for:</p>
+<ul>
+<li><strong>Never stop a complement inhibitor without an overlapping bridge</strong> to the next agent.</li>
+<li><strong>Account for onset lag</strong> — anti-CD20 and IL-6 agents take weeks to months to protect.</li>
+<li>Consider <strong>steroid cover</strong> through the transition.</li>
+<li><strong>Ravulizumab's half-life is roughly 5× longer than eculizumab's</strong> (~64 vs ~11 days), which
+  gives a considerably wider and more forgiving window if a switch away from complement
+  inhibition becomes necessary.</li>
+</ul>
+</div>
+<div class="admonition warning" id="note-seronegative-nmosd-no-approved-options">
+<p aria-level="3" class="admonition-title" role="heading">Seronegative <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> — no approved options</p>
+<p><strong>All four FDA-approved agents are indicated only for <abbr title="Aquaporin-4">AQP4</abbr>-IgG-positive disease.</strong> For
+seronegative patients the mainstays remain <strong>rituximab, mycophenolate mofetil, and
+azathioprine</strong> — this is a genuine unmet need, not a preference.</p>
+<p><strong>Treat aggressively anyway.</strong> A 2025 multicentre study found high-efficacy immunosuppression
+reduced relapse risk comparably in both groups — <strong>HR 0.27 in <abbr title="Aquaporin-4">AQP4</abbr>-positive and HR 0.21 in
+seronegative</strong> disease. Seronegativity is not a reason to under-treat.</p>
+</div>
+<div class="admonition danger" id="note-before-any-complement-inhibitor-meningococcal-risk">
+<p aria-level="3" class="admonition-title" role="heading">Before any complement inhibitor — meningococcal risk</p>
+<p>Eculizumab and ravulizumab block terminal complement and produce a <strong>profound, lasting
+susceptibility to <em>Neisseria meningitidis</em>.</strong> Both carry a <strong>boxed warning</strong>.</p>
+<ul>
+<li><strong>Vaccinate against meningococcus (ACWY and B) at least 2 weeks before the first dose.</strong></li>
+<li>If treatment cannot wait 2 weeks, vaccinate and give <strong>antibiotic prophylaxis</strong> to cover
+  the interval.</li>
+<li>Give the patient a <strong>wallet card</strong> and explicit instructions: <strong>any fever is an emergency.</strong></li>
+<li><strong>Vaccination and antibiotics do not eliminate the risk.</strong> Evaluate possible meningitis/
+  meningococcemia urgently even with mild initial symptoms, a completed vaccine series, or
+  prophylaxis. CDC advises <strong>MenACWY boosters every 5 years</strong> and <strong>MenB booster 1 year after
+  the primary series, then every 2–3 years</strong> while risk persists. Consider ongoing antibiotic
+  prophylaxis with the treating specialist.</li>
+</ul>
+</div>
+<div class="admonition warning" id="note-do-not-use-in-nmosd">
+<p aria-level="3" class="admonition-title" role="heading">Do not use in <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></p>
+<p><strong>Interferon-beta, natalizumab, and fingolimod</strong> are associated with <strong>worsening <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></strong> and
+are contraindicated. If a patient labelled "MS" deteriorates unexpectedly after starting one of
+these, <strong>send <abbr title="Aquaporin-4">AQP4</abbr>-IgG immediately</strong> — you may be watching a misdiagnosis declare itself.</p>
+<p><strong>Extend the caution to the whole <abbr title="Sphingosine-1-Phosphate">S1P</abbr> class</strong> — siponimod, ozanimod, ponesimod. The published
+case-series evidence is largely for fingolimod, but the mechanism of concern (lymphocyte
+<strong>sequestration</strong> rather than depletion) is shared across the class. There is no reason to
+take the risk when effective alternatives exist.</p>
+</div>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p><strong>Enspryng</strong> has a pharmacy <abbr title="Prior Authorization">PA</abbr> flag. C5-antibody infusions and inebilizumab need product/indication-specific medical-benefit review. Obtain <abbr title="Aquaporin-4">AQP4</abbr> serostatus, previous treatment, required safety screening and the current regional continuation criteria. Use the actual formulation and biosimilar label; a pharmacy list does not establish authorization for an infusion.</p>
+<p><a href="../../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<h2 id="monitoring-and-long-term-care">Monitoring and long-term care<a class="headerlink" href="#monitoring-and-long-term-care" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Immunoglobulins</strong> — check at baseline and periodically on any B-cell-depleting agent.
+  Hypogammaglobulinaemia accumulates over years and can require <strong>indefinite <abbr title="Intravenous Immunoglobulin">IVIG</abbr> replacement</strong>.</li>
+<li><strong>Meningococcal vaccination status</strong> — track and revaccinate on schedule for the whole duration
+  of complement inhibition.</li>
+<li><strong>Relapse surveillance</strong> — clinical, with MRI as indicated. Attacks are stepwise, so document
+  <strong>visual acuity, fields, and objective motor/sensory findings</strong> at each visit; you cannot
+  reconstruct increments retrospectively.</li>
+<li><strong>Screen for coexisting autoimmunity</strong> — lupus, Sjögren, thyroid disease, myasthenia gravis.</li>
+</ul>
+<div class="admonition note" id="note-gfap-an-emerging-relapse-biomarker">
+<p aria-level="3" class="admonition-title" role="heading">GFAP — an emerging relapse biomarker</p>
+<p><strong>Serum/plasma glial fibrillary acidic protein</strong>, released from damaged astrocytes, is under
+study for confirming and predicting relapse — which is mechanistically apt, since <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> is an
+astrocytopathy. In a real-world IL-6-blockade cohort, <strong>baseline plasma GFAP &gt;220 pg/mL</strong> was
+associated with substantially higher subsequent relapse risk (reported OR ~20).</p>
+<p><strong>Not yet standard of care</strong> and not a substitute for clinical judgement, but worth knowing
+about as it moves toward the clinic.</p>
+</div>
+<div class="admonition tip" id="note-pregnancy-plan-it-deliberately">
+<p aria-level="3" class="admonition-title" role="heading">Pregnancy — plan it deliberately</p>
+<p>With a <strong>female-to-male ratio near 9:1</strong>, most <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> patients are women of childbearing age,
+and this conversation should happen early rather than at the positive test.</p>
+<ul>
+<li>The <strong>2026 MENACTRIMS guidelines</strong> recommend planning conception after <strong>≥12 months of
+  disease stability</strong>, and <strong>resuming treatment early postpartum</strong> — the postpartum period
+  carries elevated relapse risk.</li>
+<li>Safety data across agents are <strong>limited</strong>; several appear relatively safe in pregnancy but
+  none is well characterised. Coordinate with maternal-fetal medicine.</li>
+<li><strong>Do not simply stop therapy on a positive pregnancy test</strong> — an unplanned withdrawal,
+  especially of a complement inhibitor, carries the rebound risk described above. Plan the
+  transition.</li>
+</ul>
+</div>
+<div class="admonition note" id="note-inebilizumab-now-carries-indications-beyond-nmosd">
+<p aria-level="3" class="admonition-title" role="heading">Inebilizumab now carries indications beyond <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></p>
+<p>Inebilizumab (Uplizna) has since been approved for <strong>IgG4-related disease</strong> and for
+<strong>generalised myasthenia gravis</strong> (<abbr title="Acetylcholine Receptor">AChR</abbr>- or <abbr title="Muscle-Specific Kinase">MuSK</abbr>-positive adults). Not directly relevant to
+<abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> management, but it can change formulary positioning and the <abbr title="Prior Authorization">PA</abbr> pathway — worth knowing
+when arguing an authorisation.</p>
+</div>
+<hr/>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Record relapse date, residual disability, visual/motor function, fatigue and heat sensitivity; protect against tasks that amplify those deficits.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> <abbr title="Department of Defense Instruction">DoDI</abbr> V2 <strong>5.26.f</strong> and Army <strong>3-31e</strong> address demyelinating disease. Apply the specific Army standard; a monophasic syndrome and a chronic relapsing disorder are not interchangeable. Use the <a href="../../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> CENTCOM MS requires stability/heat/medication assessment for waiver. SC self-injection still triggers the injectable rule; immunosuppression, infection risk and lab/infusion support require separate review. See <a href="../../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><strong>The mechanism explains the phenotype.</strong> <abbr title="Aquaporin-4">AQP4</abbr> is the dominant water channel on astrocyte
+end-feet, and it is most densely expressed exactly where <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> strikes: the optic nerves, the
+central grey matter of the spinal cord, and the circumventricular organs — including the <strong>area
+postrema</strong>, which lacks a blood–brain barrier and is therefore directly exposed to circulating
+antibody. That anatomical fact is why intractable hiccups and vomiting are a <em>neurologic</em> presenting
+syndrome, and why the attack is an <strong>astrocytopathy</strong> with secondary demyelination rather than a
+primary attack on myelin. Complement activation following <abbr title="Aquaporin-4">AQP4</abbr>-IgG binding drives the necrotic,
+cavitating lesions that account for the poor recovery — and is precisely why C5 inhibition works
+so well.</p>
+<p><strong>The therapeutic era changed the disease.</strong> Before 2019, <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> was managed with off-label
+immunosuppression and carried a grim trajectory. Four approved biologics later, relapse-free
+survival at five years approaches 100% in trial and comparative cohorts. Few neurologic diseases
+have been transformed so completely in so short a span — which is exactly why the misdiagnosis
+question matters so much. The cost of calling <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr> "MS" is no longer a mislabelled chart; it is a
+forfeited, highly effective treatment.</p>
+<p><strong>Key trials:</strong></p>
+<ul>
+<li><strong>PREVENT</strong> — eculizumab; dramatic relapse reduction in <abbr title="Aquaporin-4">AQP4</abbr>-positive <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>.</li>
+<li><strong>CHAMPION-<abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr></strong> — ravulizumab; extended q8-week dosing, <strong>FDA approval 2024</strong>.</li>
+<li><strong>N-MOmentum</strong> — inebilizumab (anti-CD19).</li>
+<li><strong>SAkuraSky / SAkuraStar</strong> — satralizumab (anti-IL-6R), with and without background therapy.</li>
+<li><strong>Wingerchuk et al., 2015</strong> — international consensus diagnostic criteria.</li>
+</ul>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Wingerchuk DM, et al. <strong>International consensus diagnostic criteria for neuromyelitis optica
+   spectrum disorders.</strong> <em>Neurology</em>, 2015.</li>
+<li>Wingerchuk DM, Lucchinetti CF. <strong>Neuromyelitis optica spectrum disorder.</strong> <em>N Engl J Med.</em> 2022.
+   <a href="https://www.nejm.org/doi/full/10.1056/NEJMra1904655">Article</a></li>
+<li>Bilodeau <abbr title="Prior Authorization">PA</abbr>, Wruble Clark M, Ganguly A, et al. <strong>Real-world efficacy and safety of <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>
+   disease-modifying treatments.</strong> <em>Neurol Neuroimmunol Neuroinflamm.</em> 2026;13(2):e200536.
+   <a href="https://www.neurology.org/doi/10.1212/NXI.0000000000200536">Article</a> ·
+   <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12794545/">PMC</a> — single-centre, n=176; source of the
+   relapse-free-survival <strong>and</strong> composite-endpoint figures.</li>
+<li>Yamout B, Gouider R, Al-Roughani R, et al. <strong>Consensus recommendations for the diagnosis and
+   treatment of <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>: the MENACTRIMS guidelines.</strong> <em>CNS Drugs.</em> 2026.
+   <a href="https://pubmed.ncbi.nlm.nih.gov/41591715">PubMed</a></li>
+<li>Kümpfel T, Giglhuber K, Aktas O, et al. <strong>NEMOS revised recommendations, Part II: attack therapy
+   and long-term management.</strong> <em>J Neurol.</em> 2024.
+   <a href="https://pubmed.ncbi.nlm.nih.gov/37676297">PubMed</a></li>
+<li>Zhang C, Zhang M, Qiu W, et al. <strong>Tocilizumab vs azathioprine in highly relapsing <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>
+   (TANGO).</strong> <em>Lancet Neurol.</em> 2020;19:391-401.
+   <a href="https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(20)30070-3/abstract">Article</a>
+<em>(a correction was published in 2025)</em></li>
+<li>John N, Lim A, Sunthar SR, et al. <strong>Immunotherapies in neuromyelitis optica: Bayesian network
+   meta-analysis.</strong> <em>J Neurol.</em> 2025.
+   <a href="https://link.springer.com/article/10.1007/s00415-025-13279-7">Article</a> ·
+   <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12331795/">PMC</a></li>
+<li>Pittock SJ, Barnett M, Bennett JL, et al. <strong>Ravulizumab in <abbr title="Aquaporin-4">AQP4</abbr>-positive <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>
+   (CHAMPION-<abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>).</strong> <em>Ann Neurol.</em> 2023.
+   <a href="https://pubmed.ncbi.nlm.nih.gov/36866852">PubMed</a></li>
+<li>Cree BAC, Kim HJ, Weinshenker BG, et al. <strong>Inebilizumab end-of-study results, N-MOmentum
+   open-label period.</strong> <em>Lancet Neurol.</em> 2024.
+   <a href="https://pubmed.ncbi.nlm.nih.gov/38760098">PubMed</a></li>
+<li>Maillart E, Dubessy AL, Shor N, et al. <strong>Severe relapse after switching from eculizumab to
+    satralizumab in <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>.</strong> <em>Neurology.</em> 2025.
+    <a href="https://www.neurology.org/doi/10.1212/WNL.0000000000213399">Article</a></li>
+<li>Malvaso A, Bovis F, Greco G, et al. <strong>Double-negative <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>: a systematic review and
+    meta-analysis.</strong> <em>Neurol Neuroimmunol Neuroinflamm.</em> 2026.
+    <a href="https://pubmed.ncbi.nlm.nih.gov/42468026">PubMed</a></li>
+<li>Siriratnam P, Sanfilippo P, van der Walt A, et al. <strong>Predictors of relapse risk and treatment
+    response in <abbr title="Aquaporin-4">AQP4</abbr>-IgG positive and seronegative <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>.</strong> <em>J Neurol Neurosurg Psychiatry.</em> 2025.
+    <a href="https://pubmed.ncbi.nlm.nih.gov/39231582">PubMed</a></li>
+<li>Yang S, Zhang C, Zhang TX, et al. <strong>Real-world IL-6 receptor blockade in <abbr title="Neuromyelitis Optica Spectrum Disorder">NMOSD</abbr>.</strong>
+<em>J Neurol.</em> 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/36066625">PubMed</a> — source of the GFAP
+    threshold.</li>
+<li><a href="https://www.fda.gov/news-events/press-announcements/fda-approves-first-interchangeable-biosimilar-two-rare-diseases">FDA — Bkemv and Epysqli eculizumab biosimilars</a>
+    (historical initial approval; see current product labels for expanded indications).</li>
+<li>
+<p><strong><abbr title="Army Regulation">AR</abbr> 40-501</strong> para <strong>3-31e</strong>; <strong><abbr title="Department of Defense Instruction">DoDI</abbr> 6130.03 Vol 2</strong> para <strong>5.26.f</strong> (gated by <strong>5.26.a</strong>).</p>
+</li>
+<li>
+<p><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=002f9748-b0e8-4b6e-a38b-56930a839491">Bkemv current FDA label</a>.</p>
+</li>
+<li>
+<p><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1fa1aa80-1c59-44d4-9841-b6c52882651b">Epysqli current FDA label</a>.</p>
+</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#note-step-1-start-treatment-and-assess-the-need-for-early-exchange">Do now</a>
+  
+    <a href="#note-step-2-if-refractory">Reassess</a>
+  
+    <a href="#monitoring-and-long-term-care">Follow-up</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-why-this-distinction-is-urgent" class="toc">Why this distinction is urgent</a><a href="#when-to-suspect-it-over-ms" class="toc">When to suspect it over MS</a><a href="#note-seronegative-nmosd" class="toc">Seronegative NMOSD</a><a href="#diagnosis-2015-international-consensus-criteria" class="toc">Diagnosis (2015 international consensus criteria)</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#acute-attack-treatment" class="toc">Acute attack treatment</a><a href="#note-step-1-start-treatment-and-assess-the-need-for-early-exchange" class="toc">Step 1 — start treatment and assess the need for early exchange</a><a href="#note-step-2-if-refractory" class="toc">Step 2 — if refractory</a><a href="#maintenance-therapy-prevent-the-next-attack" class="toc">Maintenance therapy — prevent the next attack</a><a href="#note-how-good-are-the-approved-agents-really-read-the-comparative-data-carefu" class="toc">How good are the approved agents really — read the comparative data carefully</a><a href="#note-stopping-or-switching-a-complement-inhibitor-rebound-risk" class="toc">Stopping or switching a complement inhibitor — rebound risk</a><a href="#note-seronegative-nmosd-no-approved-options" class="toc">Seronegative NMOSD — no approved options</a><a href="#note-before-any-complement-inhibitor-meningococcal-risk" class="toc">Before any complement inhibitor — meningococcal risk</a><a href="#note-do-not-use-in-nmosd" class="toc">Do not use in NMOSD</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#monitoring-and-long-term-care" class="toc">Monitoring and long-term care</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

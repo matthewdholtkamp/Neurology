@@ -1,0 +1,714 @@
+
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Movement disorders (emergencies, TD, PD, chorea, atypical parkinsonism) · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/movement-disorder/">
+  <link rel="icon" href="../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../stylesheets/scutbook.css">
+  <script defer src="../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../" >On call</a>
+      <a href="../#all-topics">All topics</a>
+      <a href="../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Movement Disorders</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#rapid-approach">First steps</a>
+      
+      <a class="red" href="#note-red-flags-dont-miss-these">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-parkinson-disease-in-hospital-the-npo-patient">Next dose</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-red-flags-dont-miss-these" class="toc">Red flags — don&#39;t miss these</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#inpatient-emergencies-act-now" class="toc">Inpatient emergencies — act now</a><a href="#note-nms-and-parkinsonism-hyperpyrexia-icu-level-care" class="toc">NMS and parkinsonism-hyperpyrexia — ICU-level care</a><a href="#note-parkinson-disease-in-hospital-the-npo-patient" class="toc">Parkinson disease in hospital — the NPO patient</a><a href="#note-serotonin-syndrome-and-acute-dystonia" class="toc">Serotonin syndrome and acute dystonia</a><a href="#tardive-dyskinesia-vmat2-inhibitors" class="toc">Tardive dyskinesia — VMAT2 inhibitors</a><a href="#note-step-1-start-a-vmat2-inhibitor-pick-one" class="toc">Step 1 — start a VMAT2 inhibitor (pick one)</a><a href="#starting-treatment-for-parkinson-disease" class="toc">Starting treatment for Parkinson disease</a><a href="#parkinson-disease-motor-fluctuations-choosing-the-adjunct" class="toc">Parkinson disease motor fluctuations — choosing the adjunct</a><a href="#note-step-1-start-the-phenotype-matched-adjunct" class="toc">Step 1 — start the phenotype-matched adjunct</a><a href="#neurogenic-orthostatic-hypotension-noh" class="toc">Neurogenic orthostatic hypotension (nOH)</a><a href="#note-step-1-start-one-pressor-choose-by-supine-bp-risk" class="toc">Step 1 — start one pressor (choose by supine-BP risk)</a><a href="#note-step-2-manage-coexistent-supine-hypertension" class="toc">Step 2 — manage coexistent supine hypertension</a><a href="#parkinson-disease-psychosis" class="toc">Parkinson disease psychosis</a><a href="#note-step-1-mild-to-moderate-bothersome-but-not-crisis-psychosis-pimavanserin" class="toc">Step 1 — mild-to-moderate, bothersome but not crisis psychosis: pimavanserin</a><a href="#note-step-2-severerefractory-psychosis-or-need-for-rapid-response" class="toc">Step 2 — severe/refractory psychosis or need for rapid response</a><a href="#huntingtons-disease-chorea-vmat2-inhibitors" class="toc">Huntington&#39;s disease chorea — VMAT2 inhibitors</a><a href="#note-step-1-start-chorea-treatment-pick-one-vmat2-inhibitor" class="toc">Step 1 — start chorea treatment (pick one VMAT2 inhibitor)</a><a href="#atypical-parkinsonism-msa-psp-cbs-the-discriminator-table" class="toc">Atypical parkinsonism — MSA, PSP, CBS: the discriminator table</a>
+  <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-nms-and-parkinsonism-hyperpyrexia-icu-level-care" class="toc">NMS and parkinsonism-hyperpyrexia — ICU-level care</a><a href="#note-parkinson-disease-in-hospital-the-npo-patient" class="toc">Parkinson disease in hospital — the NPO patient</a><a href="#note-serotonin-syndrome-and-acute-dystonia" class="toc">Serotonin syndrome and acute dystonia</a><a href="#note-step-1-start-a-vmat2-inhibitor-pick-one" class="toc">Step 1 — start a VMAT2 inhibitor (pick one)</a><a href="#note-step-1-start-the-phenotype-matched-adjunct" class="toc">Step 1 — start the phenotype-matched adjunct</a><a href="#note-step-1-start-one-pressor-choose-by-supine-bp-risk" class="toc">Step 1 — start one pressor (choose by supine-BP risk)</a><a href="#note-step-2-manage-coexistent-supine-hypertension" class="toc">Step 2 — manage coexistent supine hypertension</a><a href="#note-step-1-mild-to-moderate-bothersome-but-not-crisis-psychosis-pimavanserin" class="toc">Step 1 — mild-to-moderate, bothersome but not crisis psychosis: pimavanserin</a><a href="#note-step-2-severerefractory-psychosis-or-need-for-rapid-response" class="toc">Step 2 — severe/refractory psychosis or need for rapid response</a><a href="#note-step-1-start-chorea-treatment-pick-one-vmat2-inhibitor" class="toc">Step 1 — start chorea treatment (pick one VMAT2 inhibitor)</a>
+  <a class="row" href="../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="movement-disorders">Movement Disorders<a class="headerlink" href="#movement-disorders" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: October 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> the high-yield, prescriptive management of tardive dyskinesia (VMAT2 inhibitors),
+Parkinson disease motor fluctuations and adjuncts, neurogenic orthostatic hypotension, Parkinson
+disease psychosis, Huntington's chorea, and the atypical-parkinsonism (MSA/PSP/CBS) red flags that
+should make you reconsider a Parkinson diagnosis. For the on-call neurologist or PCP seeing these
+in clinic, on admit, or in the ED.</p>
+<div class="admonition danger" id="note-red-flags-dont-miss-these">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Red flags — don't miss these</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Pattern</th>
+<th scope="col">Worry</th>
+<th scope="col">Do now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Pattern">Parkinsonism + <strong>early severe autonomic failure</strong> (<abbr title="Neurogenic Orthostatic Hypotension">nOH</abbr>, urinary retention/incontinence, erectile dysfunction) within the first years</td>
+<td data-col="Worry"><strong>MSA</strong> — not idiopathic PD</td>
+<td data-col="Do now">Orthostatics + post-void residual; brain MRI (pons, MCP, putamen); neurology referral — do not anchor on PD</td>
+</tr>
+<tr>
+<td data-col="Pattern">Parkinsonism + <strong>early postural instability with unprovoked (often backward) falls within ~1 year</strong>, slowed vertical saccades / downgaze palsy</td>
+<td data-col="Worry"><strong>PSP</strong></td>
+<td data-col="Do now">Test vertical saccade speed/range at bedside; MRI midbrain (hummingbird sign); neurology referral</td>
+</tr>
+<tr>
+<td data-col="Pattern"><strong>Markedly asymmetric</strong> rigidity/akinesia <strong>plus a cortical sign</strong> (limb apraxia, cortical sensory loss, alien-limb phenomenon)</td>
+<td data-col="Worry"><strong>Corticobasal syndrome</strong></td>
+<td data-col="Do now">Document the cortical sign explicitly; MRI asymmetric frontoparietal atrophy; neurology referral</td>
+</tr>
+<tr>
+<td data-col="Pattern">Fever + rigidity + altered mentation after a <strong>dopamine blocker</strong> — or after a PD patient's <strong>levodopa was stopped or missed</strong></td>
+<td data-col="Worry"><strong><abbr title="Neuroleptic Malignant Syndrome">NMS</abbr> / parkinsonism-hyperpyrexia</strong></td>
+<td data-col="Do now">ICU-level care; stop the blocker or restart levodopa now — <a href="#inpatient-emergencies-act-now">emergencies</a></td>
+</tr>
+<tr>
+<td data-col="Pattern">Acute dystonic reaction, stridor, or dysphagia after starting/changing a dopamine blocker</td>
+<td data-col="Worry"><strong>Drug-induced movement emergency</strong></td>
+<td data-col="Do now"><strong>Diphenhydramine 50 mg IV</strong> or <strong>benztropine 1–2 mg IV</strong>; airway assessment — <a href="#inpatient-emergencies-act-now">emergencies</a></td>
+</tr>
+<tr>
+<td data-col="Pattern">Chorea + depression/suicidal ideation on a VMAT2 inhibitor</td>
+<td data-col="Worry"><strong>Boxed-warning neuropsychiatric risk</strong></td>
+<td data-col="Do now">Urgent safety assessment — do not simply up-titrate; see Huntington's/TD sections</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p>For shaking hands, start with the <a href="../presentation/tremor/">tremor exam and treatment trials</a>. For falls, use the <a href="../presentation/gait-ataxia/">gait assessment</a>.</p>
+<h2 id="rapid-approach">Rapid approach<a class="headerlink" href="#rapid-approach" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Is this an emergency?</strong> Fever and rigidity, stridor, or a PD patient who has missed
+   levodopa doses go to <a href="#inpatient-emergencies-act-now">Inpatient emergencies</a> first.</li>
+<li><strong>Is this drug-induced?</strong> Review antipsychotics, antiemetics (metoclopramide, prochlorperazine),
+   and recent starts/stops. Drug-induced parkinsonism and tardive syndromes are common and reversible
+   causes — don't label idiopathic PD until you've cleared the med list.</li>
+<li><strong>Is it Parkinson disease or an atypical syndrome?</strong> Apply the red-flag screen above. Atypical
+   features change prognosis, counseling, and management — and some (MSA autonomic failure) need
+   same-visit workup.</li>
+<li><strong>Match the problem to the treatment lane:</strong> TD → VMAT2 inhibitor; PD wearing-off → adjunct by
+   phenotype; <abbr title="Neurogenic Orthostatic Hypotension">nOH</abbr> → pressor strategy; <abbr title="Parkinson Disease Psychosis">PDP</abbr> psychosis → pimavanserin/clozapine/quetiapine; Huntington's
+   chorea → VMAT2 inhibitor with boxed-warning monitoring.</li>
+<li><strong>Reassess atypical parkinsonism longitudinally</strong> — early on, all three atypical syndromes can
+   closely mimic PD and each other; MRI signs are highly specific but insensitive early, so a normal
+   scan does not exclude atypical parkinsonism.</li>
+</ol>
+<hr/>
+<h2 id="the-prescriptive-flow-what-i-want-done-in-order">The prescriptive flow (what I want done, in order)<a class="headerlink" href="#the-prescriptive-flow-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Confirm the phenomenology</strong> (tremor, bradykinesia/rigidity, chorea, dystonia, myoclonus,
+   tics) and <strong>exclude drugs</strong> as the cause.</li>
+<li><strong>Screen for atypical parkinsonism</strong> (red-flag box) before settling on PD — document falls
+   chronology, urinary symptoms, orthostatics, vertical gaze, cortical signs, and levodopa response.</li>
+<li><strong>Treat the dominant problem first</strong> using the tiered order sets below (TD → PD fluctuations →
+   <abbr title="Neurogenic Orthostatic Hypotension">nOH</abbr> → psychosis → chorea).</li>
+<li><strong>If parkinsonism is atypical:</strong> work up the suspected syndrome (orthostatics + PVR for MSA;
+   targeted MRI review; autonomic testing/MIBG where ambiguous), refer to neurology, and counsel on
+   prognosis — disease-modifying therapy for MSA/PSP/CBD remains investigational (see Discover).</li>
+<li><strong>Disposition + follow-up:</strong> most management is outpatient with structured follow-up (AIMS for TD,
+   motor diaries for PD fluctuations, supine/upright BP logs for <abbr title="Neurogenic Orthostatic Hypotension">nOH</abbr>). Admit for drug-induced
+   emergencies, severe psychosis, or unsafe swallowing/falls.</li>
+</ol>
+<h2 id="diagnosis-classification">Diagnosis / classification<a class="headerlink" href="#diagnosis-classification" title="Permanent link">¶</a></h2>
+<p><strong>Parkinson disease</strong> (MDS clinical diagnostic criteria, Postuma et al. 2015): bradykinesia plus
+rest tremor and/or rigidity, with supportive criteria and absence of absolute exclusions. A
+<strong>sustained, substantial levodopa response</strong> supports PD — but an initial response does <strong>not</strong>
+exclude MSA or a PSP variant.</p>
+<p><strong>Tardive dyskinesia:</strong> involuntary choreoathetoid movements (classically orofacial) emerging during
+or after dopamine-receptor-blocking therapy. Document a <strong>baseline AIMS</strong> (items 1–7) and functional
+impact before treatment; a VMAT2 inhibitor can be used while antipsychotic treatment continues.</p>
+<p><strong>Atypical parkinsonism:</strong> MSA (α-synuclein, glial cytoplasmic inclusions), PSP and CBD (4R-tau).
+<strong>CBS names the clinical presentation; CBD names the pathology</strong> — CBS may result from CBD, PSP,
+Alzheimer disease, or another pathology, and CBD need not present as CBS. Across clinicopathologic
+series, <strong>7–35% of clinically diagnosed cases are misdiagnosed</strong>; the hardest early distinction is
+MSA-P vs PSP-P.</p>
+<hr/>
+<h2 id="inpatient-emergencies-act-now">Inpatient emergencies — act now<a class="headerlink" href="#inpatient-emergencies-act-now" title="Permanent link">¶</a></h2>
+<p>The movement-disorder calls that come from the ward or the ED. Every one is treatable if it is
+recognized early, and two of them are caused by the hospital.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Picture</th>
+<th scope="col">Think</th>
+<th scope="col">Discriminator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Picture">Fever, <strong>lead-pipe rigidity</strong>, altered mentation, autonomic instability, high <abbr title="Creatine Kinase">CK</abbr> — days after starting or raising a <strong>dopamine blocker</strong></td>
+<td data-col="Think"><strong>Neuroleptic malignant syndrome (<abbr title="Neuroleptic Malignant Syndrome">NMS</abbr>)</strong></td>
+<td data-col="Discriminator">Bradyreflexia, rigidity; evolves over days</td>
+</tr>
+<tr>
+<td data-col="Picture">The same picture in a <strong>PD patient whose levodopa was stopped, missed or cut</strong> (NPO, admission, surgery)</td>
+<td data-col="Think"><strong>Parkinsonism-hyperpyrexia syndrome</strong></td>
+<td data-col="Discriminator">Recent dopaminergic withdrawal — no blocker needed</td>
+</tr>
+<tr>
+<td data-col="Picture">Agitation, <strong>inducible/ocular clonus, hyperreflexia</strong>, diaphoresis, diarrhea — hours after a serotonergic drug</td>
+<td data-col="Think"><strong>Serotonin syndrome</strong> (Hunter criteria)</td>
+<td data-col="Discriminator">Clonus and hyperreflexia; evolves over hours</td>
+</tr>
+<tr>
+<td data-col="Picture">Oculogyric crisis, torticollis, trismus or <strong>stridor</strong> within days of a dopamine blocker or antiemetic</td>
+<td data-col="Think"><strong>Acute dystonic reaction</strong></td>
+<td data-col="Discriminator">Recent metoclopramide, prochlorperazine or haloperidol; often young</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition orderset" id="note-nms-and-parkinsonism-hyperpyrexia-icu-level-care">
+<p aria-level="3" class="admonition-title" role="heading"><abbr title="Neuroleptic Malignant Syndrome">NMS</abbr> and parkinsonism-hyperpyrexia — ICU-level care</p>
+<ul>
+<li><strong><abbr title="Neuroleptic Malignant Syndrome">NMS</abbr>:</strong> <strong>stop the dopamine blocker</strong>; ICU for rigidity, hyperthermia or autonomic
+  instability; active cooling and IV fluids; trend <abbr title="Creatine Kinase">CK</abbr> and creatinine (rhabdomyolysis/AKI);
+  DVT prophylaxis. <strong>Lorazepam 1–2 mg IV q4–6h</strong> for mild disease or catatonic features.
+  Moderate–severe: <strong>bromocriptine 2.5 mg PO/NG q8h</strong> (titrate to a maximum of 40 mg/day)
+  and/or <strong>dantrolene 1–2.5 mg/kg IV</strong>, repeated to a maximum of <strong>10 mg/kg/day</strong>, for
+  severe rigidity and hyperthermia — drug evidence is observational. No antipsychotic
+  rechallenge for <strong>≥2 weeks</strong> after resolution, and then a low-potency agent at a low dose.</li>
+<li><strong>Parkinsonism-hyperpyrexia:</strong> <strong>restart carbidopa-levodopa at the patient's usual dose
+  now</strong> — by NG tube if needed (immediate-release tablets can be crushed). No enteral route
+  → <strong>rotigotine transdermal patch</strong> (<abbr title="Levodopa Equivalent Daily Dose">LEDD</abbr> converters such as OPTIMAL count <strong>1 mg rotigotine
+  ≈ 30 mg levodopa</strong>) or <strong>apomorphine SC</strong> with specialist input. <abbr title="Neuroleptic Malignant Syndrome">NMS</abbr>-level cooling, fluids
+  and monitoring in parallel.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-parkinson-disease-in-hospital-the-npo-patient">
+<p aria-level="3" class="admonition-title" role="heading">Parkinson disease in hospital — the NPO patient</p>
+<ul>
+<li><strong>Time-critical</strong> — confirm formulation, swallow safety and exact last and next home dose times. Give within 30 minutes of schedule. If NPO, call pharmacy and neurology <strong>before the next dose</strong> to arrange a route. Missed doses risk rigidity, aspiration and hyperpyrexia.</li>
+<li><strong>NPO is not "nothing."</strong> Immediate-release carbidopa-levodopa can be crushed and given by
+  NG tube; <strong>controlled-release/extended-release forms must not be crushed</strong> — convert to the
+  IR equivalent. No enteral route → <strong>rotigotine patch</strong> (above).</li>
+<li><strong>Never give dopamine blockers:</strong> <strong>haloperidol, droperidol, metoclopramide,
+  prochlorperazine, promethazine</strong> and the typical antipsychotics. Antiemetic: <strong>ondansetron
+  4 mg IV</strong> — but <strong>never with apomorphine</strong> (contraindicated: profound hypotension and loss
+  of consciousness). Delirium: treat the cause; if a drug is unavoidable, <strong>quetiapine
+  12.5–25 mg PO</strong> (see <a href="#parkinson-disease-psychosis">psychosis</a>).</li>
+<li><strong>On an MAO-B inhibitor</strong> (rasagiline, selegiline, safinamide): no <strong>meperidine, tramadol,
+  methadone, dextromethorphan or linezolid</strong> — serotonin syndrome and hypertensive risk.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-serotonin-syndrome-and-acute-dystonia">
+<p aria-level="3" class="admonition-title" role="heading">Serotonin syndrome and acute dystonia</p>
+<ul>
+<li><strong>Serotonin syndrome:</strong> stop every serotonergic drug; supportive care; <strong>lorazepam 1–2 mg
+  IV</strong> for agitation; <strong>cyproheptadine 12 mg PO/NG</strong>, then <strong>2 mg q2h</strong> while symptoms
+  continue (maintenance <strong>8 mg q6h</strong>). <strong>Temperature &gt;41 °C → sedation, non-depolarizing
+  paralysis and intubation</strong> — antipyretics do not work because the heat is muscular. Avoid
+  physical restraints (isometric contraction drives hyperthermia).</li>
+<li><strong>Acute dystonic reaction:</strong> <strong>diphenhydramine 50 mg IV/IM</strong> or <strong>benztropine 1–2 mg
+  IV/IM</strong> — response within minutes; then <strong>benztropine 1–2 mg PO BID</strong> (or diphenhydramine
+  25–50 mg PO q6h) for <strong>2–3 days</strong> to prevent recurrence. <strong>Laryngeal dystonia (stridor) is
+  an airway emergency</strong> — treat in a monitored setting with airway backup ready.</li>
+</ul>
+</div>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p><strong>Ingrezza/Austedo require <abbr title="Prior Authorization">PA</abbr>; Nuplazid requires <abbr title="Prior Authorization">PA</abbr> and is nonformulary</strong> in the October files. Their indications and formal contraindications differ. Do not invent a tetrabenazine-failure requirement without the current form. PD infusions/injections, botulinum treatment and other services need product/site-specific review.</p>
+<p><a href="../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<hr/>
+<h2 id="tardive-dyskinesia-vmat2-inhibitors">Tardive dyskinesia — VMAT2 inhibitors<a class="headerlink" href="#tardive-dyskinesia-vmat2-inhibitors" title="Permanent link">¶</a></h2>
+<p>Both <strong>valbenazine (Ingrezza)</strong> and <strong>deutetrabenazine (Austedo/Austedo XR)</strong> are FDA-approved for
+TD with level-A evidence and similar AIMS efficacy (roughly 2–3 point placebo-adjusted reduction;
+responder rates ~33–50%). <strong>There is no head-to-head trial</strong> — choose on dosing, titration
+granularity, CYP2D6/hepatic considerations, QTc, renal function, and formulary, not on assumed
+efficacy differences. Both labels advise <strong>avoiding congenital long QT or relevant QT-associated arrhythmia</strong>;
+this is a warning, distinct from their formal contraindication lists.</p>
+<div class="admonition orderset" id="note-step-1-start-a-vmat2-inhibitor-pick-one">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — start a VMAT2 inhibitor (pick one)</p>
+<ul>
+<li><strong>Valbenazine</strong> — <strong>40 mg PO once daily × 1 week, then 80 mg PO once daily</strong>; 40 or 60 mg
+  once daily may be used per response/tolerability. With or without food. <strong>CYP2D6 poor
+  metabolizer or strong CYP2D6 inhibitor → 40 mg once daily.</strong> Strong CYP3A4 inhibitor →
+  40 mg once daily. Moderate/severe hepatic impairment → 40 mg once daily. <strong>Avoid MAOIs</strong> (including the 14-day washout); strong CYP3A4 inducers are <strong>not recommended</strong>.
+  <strong>No renal dose adjustment is required, including severe renal impairment</strong>, under the
+  current label. Formal contraindication: hypersensitivity.</li>
+<li><strong>Deutetrabenazine</strong> — <strong>Austedo XR 12 mg PO once daily</strong> (with or without food) <strong>or
+  immediate-release 6 mg PO BID with food</strong>; <strong>increase by 6 mg/day at weekly intervals</strong> to
+  lowest effective dose, <strong>max 48 mg/day</strong>. <strong>CYP2D6 poor metabolizer or strong CYP2D6
+  inhibitor → max 36 mg/day.</strong> Do not crush/chew/break. <strong>Contraindicated in hepatic
+  impairment</strong> (any degree). <strong>Renal pharmacokinetics have not been studied</strong>; do not call it renal-neutral or
+  automatically prefer it over valbenazine in CKD.</li>
+<li>Baseline and serial <strong>AIMS</strong> (same examiner/method); assess eating, speaking, social
+  interaction — not just the score. Expect response to build over weeks; symptoms recur toward
+  baseline within ~4 weeks of stopping valbenazine.</li>
+<li><strong>QTc:</strong> valbenazine — assess QT before dose increases in at-risk patients (effect grows with
+  exposure, e.g., CYP2D6 PM or interacting drugs). Deutetrabenazine — labeled QT effect not
+  clinically significant within recommended dosing, but avoid with congenital long QT, history
+  of arrhythmia, bradycardia, or uncorrected hypo-K/Mg. Review the antipsychotic and full med
+  list — neither choice is QT-neutral.</li>
+<li>→ Inadequate response or intolerable adverse effect on one agent → consider switching to the
+  other (no head-to-head data guides this; re-baseline AIMS).</li>
+</ul>
+</div>
+<hr/>
+<h2 id="starting-treatment-for-parkinson-disease">Starting treatment for Parkinson disease<a class="headerlink" href="#starting-treatment-for-parkinson-disease" title="Permanent link">¶</a></h2>
+<p>For established early PD with motor symptoms that warrant medication, <strong>immediate-release levodopa is the preferred initial dopaminergic treatment</strong> (AAN 2021, Level B). Do not make a newly diagnosed patient navigate the adjunct table first.</p>
+<ul>
+<li>A labeled starting regimen is <strong>carbidopa/levodopa IR 25/100 mg PO three times daily</strong>; individualize and titrate to the lowest effective dose. Frailty, orthostasis, nausea, and hallucinations may warrant a slower specialist-guided start.</li>
+<li>Review swallowing, falls, cognition, BP, sleepiness, and impulse-control symptoms. Arrange exercise/physiotherapy and a movement-disorders follow-up plan.</li>
+<li><strong>2026 label update:</strong> evaluate vitamin B6 before treatment and periodically; replace deficiency. Levodopa may begin/continue during supplementation. New seizures in a treated patient warrant assessment for deficiency among other causes.</li>
+<li>Dopamine agonists are an option for selected younger patients, but avoid them in patients at high risk from hallucinations, daytime sleepiness, cognitive impairment, or impulse-control disorders. Sudden sleep attacks and orthostasis matter at the wheel and on duty.</li>
+<li>In hospital, administer the patient’s established doses at their <strong>actual home times</strong>. NPO requires an urgent enteral/alternative plan, not an accidental drug holiday.</li>
+</ul>
+<h2 id="parkinson-disease-motor-fluctuations-choosing-the-adjunct">Parkinson disease motor fluctuations — choosing the adjunct<a class="headerlink" href="#parkinson-disease-motor-fluctuations-choosing-the-adjunct" title="Permanent link">¶</a></h2>
+<p>All three are <strong>once-daily add-ons to carbidopa-levodopa</strong> that reduce OFF time. None is an
+<strong>antidyskinetic</strong> — safinamide's trial endpoint of ON time <em>without troublesome dyskinesia</em> does
+not mean it treats established dyskinesia. If dyskinesia itself is the dominant problem, reassess
+levodopa dose/timing and consider <strong>amantadine</strong> — immediate-release <strong>100 mg PO BID</strong> (up to
+100 mg TID), or extended-release <strong>Gocovri 137 mg PO at bedtime × 1 week, then 274 mg at
+bedtime</strong>; reduce for renal impairment; watch hallucinations, livedo reticularis, ankle edema.
+It is the only agent that reduces both dyskinesia and OFF time.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Phenotype</th>
+<th scope="col">Preferred adjunct</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Phenotype"><strong>Troublesome dyskinesia</strong> + OFF time</td>
+<td data-col="Preferred adjunct"><strong>Istradefylline</strong> or <strong>safinamide</strong> (paired with a plan to monitor/adjust levodopa)</td>
+<td data-col="Why">Non-dopaminergic (A2A) and MAO-B/glutamate mechanisms rank more favorably for low dyskinesia risk; <strong>opicapone carries the highest dyskinesia signal</strong> (↑ levodopa Cmax 43–44%, AUC 62–94%) — use with particular caution here</td>
+</tr>
+<tr>
+<td data-col="Phenotype"><strong>Non-troublesome wearing-off</strong> (predictable end-of-dose)</td>
+<td data-col="Preferred adjunct"><strong>Opicapone</strong> reasonable first pick</td>
+<td data-col="Why">Largest OFF-time reduction (~1 hr vs placebo; ON time without troublesome dyskinesia ↑ ~1.1 hr), convenient once-daily; safinamide a reasonable alternative</td>
+</tr>
+<tr>
+<td data-col="Phenotype"><strong>On a strong CYP3A4 inducer</strong> (carbamazepine, phenytoin, rifampin)</td>
+<td data-col="Preferred adjunct"><strong>Opicapone</strong> or <strong>safinamide</strong> — <strong>avoid istradefylline</strong></td>
+<td data-col="Why">Rifampin ↓ istradefylline AUC 81%, abolishing efficacy; label advises against the combination. (St. John's wort also rules out safinamide — serotonergic contraindication — leaving opicapone.)</td>
+</tr>
+</tbody>
+</table></div>
+<div class="admonition orderset" id="note-step-1-start-the-phenotype-matched-adjunct">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — start the phenotype-matched adjunct</p>
+<ul>
+<li><strong>Istradefylline (Nourianz)</strong> — <strong>20 mg PO once daily, may increase to 40 mg once daily</strong>.
+  <strong>Max 20 mg/day</strong> with a strong CYP3A4 inhibitor or in moderate hepatic impairment; <strong>avoid</strong>
+  in severe hepatic impairment and with strong CYP3A4 inducers. No labeled contraindications,
+  but can worsen dyskinesia/hallucinations — caution in major psychotic disorder.</li>
+<li><strong>Opicapone (Ongentys)</strong> — <strong>50 mg PO at bedtime, no food 1 hour before or after</strong>.
+  <strong>25 mg/day</strong> in moderate hepatic impairment; avoid in severe hepatic impairment and in
+  end-stage renal disease. <strong>Contraindicated</strong> with nonselective MAOIs and with
+  pheochromocytoma/paraganglioma/catecholamine-secreting tumors (selective MAO-B inhibitors
+  permitted). Watch for worsened dyskinesia, hypotension/syncope, and interactions with
+  COMT-metabolized drugs (catecholamine vasopressors).</li>
+<li><strong>Safinamide (Xadago)</strong> — <strong>50 mg PO once daily, may increase to 100 mg once daily after
+  2 weeks</strong>. <strong>Max 50 mg/day</strong> in moderate hepatic impairment; <strong>contraindicated</strong> in severe
+  hepatic impairment. <strong>Contraindicated</strong> with other MAOIs/linezolid, tramadol, methadone,
+  meperidine, SNRIs, TCAs/tetracyclics, cyclobenzaprine, stimulants, methylphenidate/
+  amphetamines, St. John's wort, dextromethorphan (serotonin syndrome / hypertensive risk).
+  Taper 100 → 50 mg × 1 week before stopping. Avoid very-high-tyramine (&gt;150 mg) foods.</li>
+<li>→ OFF time persists → reassess levodopa dose/timing and adherence before stacking adjuncts;
+  refer to neurology rather than combining multiple adjuncts empirically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="neurogenic-orthostatic-hypotension-noh">Neurogenic orthostatic hypotension (<abbr title="Neurogenic Orthostatic Hypotension">nOH</abbr>)<a class="headerlink" href="#neurogenic-orthostatic-hypotension-noh" title="Permanent link">¶</a></h2>
+<p><strong>Goal:</strong> fewer symptomatic upright episodes — not normalizing every reading. <strong>Before drugs:</strong>
+medication review, volume/salt, abdominal binder/compression, avoid heat/large meals/prolonged
+standing. Then <strong>one pressor</strong>, chosen largely by <strong>supine-hypertension risk</strong>. <strong>All pressor choices require supine-BP assessment</strong>. Droxidopa may have a lower supine-HTN
+signal than midodrine but still carries a boxed warning; it is not automatically appropriate
+for severe supine hypertension. A specialist may consider off-label pyridostigmine in selected
+patients. Avoid indiscriminate fludrocortisone/midodrine when supine BP is excessive.</p>
+<div class="admonition orderset" id="note-step-1-start-one-pressor-choose-by-supine-bp-risk">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — start one pressor (choose by supine-BP risk)</p>
+<ul>
+<li><strong>Droxidopa (Northera)</strong> — <strong>100 mg PO TID</strong> (on arising, midday, late afternoon);
+  <strong>increase by 100 mg/dose every 24–48 hours</strong> to symptoms/BP, <strong>max 600 mg TID
+  (1,800 mg/day)</strong>. <strong>Last dose ≥3 hours before bedtime.</strong> Take consistently with or without
+  food. <strong>Boxed warning: supine hypertension</strong> — check supine BP before treatment and after
+  increases; if supine HTN persists despite head-of-bed elevation, <strong>reduce or discontinue</strong>.
+  <strong>Efficacy beyond 2 weeks not established</strong> — reassess continued benefit periodically.
+  Carbidopa can blunt peripheral conversion to norepinephrine — assess individual response;
+  higher doses may be needed with carbidopa/levodopa. Caution in CHF, arrhythmia, chronic renal
+  failure; no dosing recommendation if GFR &lt;30. Avoid with nonselective MAOIs/linezolid.</li>
+<li><strong>Midodrine</strong> — alternative first-line pressor: start <strong>2.5 mg PO 2–3 times daily during
+  waking hours</strong>, titrate to <strong>10 mg TID</strong>; <strong>last dose ≥4 hours before bedtime</strong> (some guidance
+  says 5 hours). Short half-life (3–4 h). <strong>Boxed warning: supine hypertension</strong> — indirect
+  meta-analysis shows a greater supine-HTN signal than droxidopa. Contraindicated in persistent
+  excessive supine HTN, urinary retention, acute renal disease, severe organic heart disease.</li>
+<li><strong>Fludrocortisone</strong> — off-label volume-expanding adjunct (no requirement to try first):
+  <strong>0.1 mg PO each morning</strong>; <strong>max 0.2 mg/day</strong> (&gt;0.2 mg/day not recommended).
+  Monitor <strong>potassium, edema, weight, supine BP</strong>. <strong>Contraindicated in heart failure</strong>; poor
+  choice with supine HTN (effect not confined to upright hours). Adrenal suppression risk above
+  0.3 mg/day.</li>
+<li>→ Inadequate on one pressor → may switch agents or cautiously combine (combination ↑ HTN
+  risk; limited comparative evidence) — involve neurology/autonomic specialist.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-manage-coexistent-supine-hypertension">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — manage coexistent supine hypertension</p>
+<p>Supine HTN coexists in a majority of autonomic-failure patients; balance orthostatic
+symptom/fall burden against long-term CV risk.</p>
+<ul>
+<li><strong>Non-pharmacologic first:</strong> avoid lying flat after daytime pressors; <strong>elevate head of bed
+  ≥10°</strong>; last pressor dose well before bedtime (droxidopa ≥3 h; panel consensus ≥5 h);
+  bedtime carbohydrate snack; home BP diary or ABPM to distinguish sustained nocturnal vs
+  post-pressor HTN.</li>
+<li><strong>If nocturnal supine HTN remains severe (≥180 mmHg systolic or ≥110 diastolic)</strong> despite
+  measures, a specialist may consider a <strong>short-acting bedtime antihypertensive</strong> (e.g.,
+  losartan or a nitroglycerin patch removed in the morning) — limited evidence; morning BP and
+  nighttime fall risk must guide. Avoid reflex prescribing.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="parkinson-disease-psychosis">Parkinson disease psychosis<a class="headerlink" href="#parkinson-disease-psychosis" title="Permanent link">¶</a></h2>
+<p><strong>First:</strong> distinguish persistent <abbr title="Parkinson Disease Psychosis">PDP</abbr> from <strong>delirium</strong> (abrupt change, infection, new meds, sleep
+disruption). If hallucinations are mild with retained insight, drug treatment may not be needed —
+review and taper expendable contributors first (anticholinergics → amantadine → dopamine agonists →
+MAO-B inhibitors → COMT inhibitors → levodopa last), but <strong>reflex dopaminergic reduction that
+sacrifices motor control has little effect on psychosis and worsens function</strong> — the
+severity-stratified approach is increasingly favored.</p>
+<div class="admonition orderset" id="note-step-1-mild-to-moderate-bothersome-but-not-crisis-psychosis-pimavanserin">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — mild-to-moderate, bothersome but not crisis psychosis: pimavanserin</p>
+<ul>
+<li><strong>Pimavanserin (Nuplazid)</strong> — <strong>34 mg PO once daily</strong>, with or without food; <strong>no titration</strong>.
+  Only FDA-approved treatment for hallucinations/delusions of <abbr title="Parkinson Disease Psychosis">PDP</abbr> (selective 5-HT2A inverse
+  agonist — no dopaminergic antagonism, so motor benefit is preserved). Steady state ~10–12
+  days; clinical effect may take <strong>4–6 weeks</strong>; if no benefit by ~8 weeks, discontinuation is
+  reasonable. <strong>With a strong CYP3A4 inhibitor → 10 mg once daily</strong>; <strong>avoid</strong> moderate/strong
+  CYP3A4 inducers. Caution if CrCl &lt;30.</li>
+<li><strong>QTc:</strong> prolongation is a <strong>Warnings/Precautions</strong> item (not boxed) — <strong>~5–8 msec at
+  34 mg</strong>, concentration-dependent. Baseline ECG; correct hypo-K/Mg; avoid with known QT
+  prolongation, congenital long QT, arrhythmia history, symptomatic bradycardia, or other
+  QT-prolonging drugs.</li>
+<li><strong>Boxed warning (class effect):</strong> increased all-cause mortality in elderly patients with
+  dementia-related psychosis — this does <strong>not</strong> prohibit the <abbr title="Parkinson Disease Psychosis">PDP</abbr> indication, including <abbr title="Parkinson Disease Psychosis">PDP</abbr>
+  with dementia. Monitor peripheral edema, confusional state, falls.</li>
+<li>→ Crisis-level, severe/refractory, or pimavanserin failure/intolerance → <strong>Step 2</strong>.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-severerefractory-psychosis-or-need-for-rapid-response">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — severe/refractory psychosis or need for rapid response</p>
+<ul>
+<li><strong>Low-dose clozapine</strong> — most robust efficacy (highest-ranked in network meta-analysis):
+  <strong>6.25–50 mg/day</strong> (do NOT use schizophrenia titration in a frail PD patient). Least motor
+  side effects. <strong>Boxed warnings:</strong> severe neutropenia, orthostatic hypotension/bradycardia/
+  syncope, seizures, myocarditis/pericarditis/cardiomyopathy, dementia-related mortality.
+  <strong>The clozapine REMS was removed in 2025 — ANC monitoring was not:</strong> weekly months 1–6,
+  every 2 weeks months 7–12, then monthly with normal counts. Off-label for <abbr title="Parkinson Disease Psychosis">PDP</abbr> in the US;
+  requires close monitoring infrastructure.</li>
+<li><strong>Quetiapine</strong> — when clozapine monitoring is impractical and rapid/sedating effect is
+  acceptable: start <strong>12.5–25 mg PO qHS</strong>, titrate cautiously. <strong>Off-label; RCT evidence has
+  not reliably established efficacy</strong> (possibly inferior to placebo in NMA). Reassess whether
+  it is actually helping — don't continue solely because it's easy to prescribe. Sedation and
+  orthostatic hypotension are especially problematic in PD.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="huntingtons-disease-chorea-vmat2-inhibitors">Huntington's disease chorea — VMAT2 inhibitors<a class="headerlink" href="#huntingtons-disease-chorea-vmat2-inhibitors" title="Permanent link">¶</a></h2>
+<p><strong>Tetrabenazine, deutetrabenazine and valbenazine</strong> (since August 2023) are all FDA-approved for
+Huntington's chorea, and all carry a <strong>boxed warning for depression and suicidality</strong> in HD
+(prompted historically by a suicide in the tetrabenazine phase III program). <strong>Screen for depression/suicidal ideation before treatment and repeatedly during
+titration</strong>; involve caregivers. <strong>Tetrabenazine/deutetrabenazine are contraindicated</strong> in
+active suicidality or untreated/inadequately treated depression in HD. <strong>Valbenazine carries
+a boxed warning</strong>, requiring careful psychiatric assessment; it has a different formal
+contraindication list. None is disease-modifying. <strong>No blinded head-to-head trial</strong> establishes
+superior efficacy — choose on dosing/adherence, tolerability, CYP2D6 simplicity, hepatic function,
+and cost.</p>
+<div class="admonition orderset" id="note-step-1-start-chorea-treatment-pick-one-vmat2-inhibitor">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — start chorea treatment (pick one VMAT2 inhibitor)</p>
+<ul>
+<li><strong>Deutetrabenazine</strong> (often the practical first pick — simpler CYP2D6 handling, BID or
+  once-daily XR): <strong>Austedo XR 12 mg PO once daily</strong> (with or without food) <strong>or
+  immediate-release 6 mg PO BID with food</strong>; <strong>+6 mg/day at weekly intervals</strong>; <strong>max
+  48 mg/day</strong>. <strong>CYP2D6 poor metabolizer or strong CYP2D6 inhibitor (fluoxetine, paroxetine,
+  quinidine, bupropion) → flat cap 36 mg/day</strong> (~3-fold active-metabolite AUC rise). No routine
+  genotyping required. <strong>Contraindicated in hepatic impairment.</strong> Do not combine with another
+  VMAT2 inhibitor, an MAOI, or reserpine.</li>
+<li><strong>Tetrabenazine</strong> (reasonable when tolerated/working, or when cost/access favors the
+  generic): <strong>12.5 mg PO each morning × 1 week → 12.5 mg PO BID week 2 → +12.5 mg/day at
+  weekly intervals</strong>; split BID, and <strong>TID once ≥37.5 mg/day</strong>. <strong>CYP2D6 genotyping required
+  before exceeding 50 mg/day:</strong> EM/IM → <strong>max 100 mg/day, 37.5 mg single dose</strong>; PM or strong
+  CYP2D6 inhibitor → <strong>max 50 mg/day, 25 mg single dose</strong>. <strong>Contraindicated in hepatic
+  impairment.</strong> Do not combine with another VMAT2 inhibitor, an MAOI, or reserpine.</li>
+<li><strong>Valbenazine</strong> (once daily, no genotyping step; the same drug as the TD lane above):
+  <strong>40 mg PO once daily → +20 mg every 2 weeks → 80 mg once daily</strong> (40 or 60 mg where
+  response/tolerability lands) — KINECT-HD. Dose reductions for CYP2D6 poor metabolizers,
+  strong CYP2D6 or CYP3A4 inhibitors, and moderate–severe hepatic impairment per label;
+  <strong>avoid MAOIs</strong>. Watch somnolence and parkinsonism.</li>
+<li><strong>Overnight conversion</strong> tetrabenazine → deutetrabenazine is supported (ARC-HD): start
+  deutetrabenazine the day after stopping tetrabenazine using the conversion table; chorea
+  control is preserved and improves with titration. No taper needed for either agent; re-titrate
+  deutetrabenazine if interrupted &gt;1 week.</li>
+<li>Monitor: depression/suicidality, sedation, akathisia/restlessness, parkinsonism/rigidity,
+  swallowing, falls — and whether reduced chorea actually improves function. Review QT risk and
+  sedating/QT-prolonging co-meds.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="atypical-parkinsonism-msa-psp-cbs-the-discriminator-table">Atypical parkinsonism — MSA, PSP, CBS: the discriminator table<a class="headerlink" href="#atypical-parkinsonism-msa-psp-cbs-the-discriminator-table" title="Permanent link">¶</a></h2>
+<p>Use this at the bedside when parkinsonism doesn't behave like PD. <strong>Early severe autonomic
+failure, recurrent unprovoked falls, or cortical signs</strong> should prompt reassessment — and a
+<strong>sustained, substantial levodopa response</strong> supports PD, though an initial response doesn't exclude
+MSA or PSP-parkinsonism.</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Feature</th>
+<th scope="col">MSA</th>
+<th scope="col">PSP</th>
+<th scope="col">CBS/CBD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Feature"><strong>Earliest distinguishing pointer</strong></td>
+<td data-col="MSA"><strong>Early severe autonomic failure</strong> — <abbr title="Neurogenic Orthostatic Hypotension">nOH</abbr>, erectile dysfunction, urinary urgency/retention (<strong>PVR &gt;100 mL within first 5 years</strong>); up to ~50% lack it at onset</td>
+<td data-col="PSP"><strong>Vertical supranuclear gaze palsy (especially downgaze)</strong> / slowed vertical saccades; <strong>early postural instability with backward falls</strong></td>
+<td data-col="CBS/CBD"><strong>Markedly asymmetric</strong> limb rigidity, dystonia, myoclonus <strong>plus a cortical sign</strong> — limb apraxia, cortical sensory loss, alien-limb phenomenon</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Levodopa response</strong></td>
+<td data-col="MSA">Poor (initial response in ~30%)</td>
+<td data-col="PSP">Poor (PSP-parkinsonism may briefly resemble PD)</td>
+<td data-col="CBS/CBD">Poor</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Autonomic involvement</strong></td>
+<td data-col="MSA"><strong>Prominent, rapidly progressive</strong> (preganglionic/central; MIBG usually normal/mildly reduced — up to 1/3 reduced, limiting specificity)</td>
+<td data-col="PSP">Absent/mild — predominant early autonomic failure points <em>away</em> from PSP</td>
+<td data-col="CBS/CBD">Absent/mild — not a defining feature</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Other bedside pointers</strong></td>
+<td data-col="MSA">Cerebellar signs, stridor, disproportionate antecollis, early marked dysarthria, jerky postural minipolymyoclonus, pyramidal signs</td>
+<td data-col="PSP">Axial rigidity, "careless"/reckless gait, rocket sign, frontal-executive/verbal-fluency impairment; <strong>RBD argues against tauopathy</strong> (toward synucleinopathy)</td>
+<td data-col="CBS/CBD">Limb dystonia + falls favor non-Alzheimer (CBD/PSP) pathology; <strong>asymmetry alone does not separate CBS from PD</strong></td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Characteristic MRI sign</strong></td>
+<td data-col="MSA"><strong>Hot cross bun</strong> (cruciform pontine T2), pontine/MCP/cerebellar atrophy; putaminal atrophy or iron-sensitive signal change (MSA-P)</td>
+<td data-col="PSP"><strong>Hummingbird/penguin</strong> (sagittal midbrain atrophy, pontine sparing), <strong>morning-glory/Mickey-Mouse</strong> (axial), SCP atrophy; <strong>MRPI</strong> highly sensitive/specific for PSP-RS</td>
+<td data-col="CBS/CBD"><strong>Asymmetric posterior frontal–parietal/perirolandic atrophy</strong>, contralateral to the more affected limb; perirolandic + temporal sparing distinguishes CBD from PSP (~91% accuracy)</td>
+</tr>
+<tr>
+<td data-col="Feature"><strong>Pathology</strong></td>
+<td data-col="MSA">α-synuclein (glial cytoplasmic inclusions)</td>
+<td data-col="PSP">4R-tau</td>
+<td data-col="CBS/CBD">4R-tau (CBS = syndrome; CBD = pathology)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Early MSA-P discriminator (Mov Disord 2019):</strong> postural instability (H&amp;Y ≥3) + orthostatic
+hypotension + overactive bladder + urinary retention at early disease — <strong>≥2 of these 4 features
+yields high MSA-P probability (AUC 0.94).</strong></p>
+<p><strong>Two diagnostic traps:</strong> (1) the <strong>hot-cross-bun sign is not specific to MSA</strong> (spinocerebellar
+ataxias and others produce it); (2) <strong>normal early MRI does not rule out</strong> an atypical syndrome —
+MRI signs are highly specific but insensitive early.</p>
+<p><strong>Workup when atypical parkinsonism is suspected:</strong> document chronology of falls, urinary symptoms,
+and levodopa response; examine vertical saccade speed/range, cerebellar function, limb
+praxis/cortical sensation; orthostatic vitals + post-void residual; MRI targeted to midbrain, pons,
+cerebellar peduncles, putamen, and asymmetric frontoparietal cortex; consider autonomic testing,
+cardiac MIBG, and planimetric MRI metrics (MRPI, pons:midbrain ratio) in ambiguous cases.</p>
+<hr/>
+<h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Outpatient</strong> for TD, PD fluctuations, <abbr title="Neurogenic Orthostatic Hypotension">nOH</abbr> titration, <abbr title="Parkinson Disease Psychosis">PDP</abbr>, and Huntington's chorea — with
+  structured follow-up (AIMS, motor diaries, BP logs, psychosis target-symptom tracking).</li>
+<li><strong>Admit or urgent referral</strong> for: drug-induced movement emergencies (dystonic reaction with
+  airway concern), severe/crisis psychosis, active suicidality on a VMAT2 inhibitor, injurious
+  falls or unsafe swallowing in atypical parkinsonism, or malignant supine hypertension.</li>
+<li><strong>Atypical parkinsonism:</strong> early neurology referral; counsel that disease-modifying therapy is
+  investigational — see Discover for the ATH434 signal.</li>
+</ul>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Document falls, freezing, bradykinesia, tremor, cognition, dyskinesia and orthostasis; assess driving and sudden sleep risk.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> Use the specific progressive-neurologic or functional standard rather than treating every tremor or drug-induced syndrome as permanent unfitness. Use the <a href="../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> CENTCOM specifically lists dopamine agonists, antipsychotics and injectable drugs. Levodopa and other treatments still require review of indication, stability, monitoring and incapacitating effects. See <a href="../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><em>Written from primary guidelines and trials; source articles are a reading list, not copied.</em></p>
+<ul>
+<li><strong>The emergencies are the hospital's own making:</strong> <abbr title="Neuroleptic Malignant Syndrome">NMS</abbr> from a dopamine blocker,
+  parkinsonism-hyperpyrexia from a missed levodopa dose, and serotonin syndrome from MAO-B
+  inhibitor interactions. On-time PD medication and a "no dopamine blockers" order prevent most
+  of them.</li>
+<li><strong>VMAT2 inhibitors are first-line for both TD and Huntington's chorea</strong> — valbenazine and
+  deutetrabenazine for TD (KINECT 3, AIM-TD/ARM-TD; 2025 network meta-analysis: both first-line,
+  valbenazine most consistent data); tetrabenazine, deutetrabenazine and — since 2023 —
+  valbenazine for Huntington's chorea.
+  No head-to-head trials exist in either indication; choice is driven by dosing, CYP2D6/hepatic
+  handling, QTc, and formulary.</li>
+<li><strong>PD adjunct selection is phenotype-driven.</strong> Istradefylline and safinamide are the more
+  dyskinesia-sparing options; opicapone gives the largest OFF-time reduction but the highest
+  dyskinesia signal; istradefylline is unusable with strong CYP3A4 inducers. None treats
+  established dyskinesia — that's amantadine's lane.</li>
+<li><strong><abbr title="Neurogenic Orthostatic Hypotension">nOH</abbr> management is supine-HTN management.</strong> Droxidopa and midodrine both carry boxed warnings
+  for supine hypertension; the Bayesian meta-analysis (Chen 2018) shows the greater supine-HTN
+  signal with midodrine. Fludrocortisone is capped at 0.2 mg/day and contraindicated in HF.</li>
+<li><strong><abbr title="Parkinson Disease Psychosis">PDP</abbr>: pimavanserin first-line when motor preservation matters</strong> (34 mg QD, no titration,
+  4–6 weeks to effect, QTc +5–8 msec, dementia-mortality boxed warning as a class effect);
+  clozapine most efficacious for severe/refractory disease (6.25–50 mg/day; <strong>REMS removed in
+  2025, ANC monitoring continues</strong>); quetiapine convenient but unproven in RCTs.</li>
+<li><strong>Atypical parkinsonism is a clinical diagnosis supported by imaging, not made by it.</strong> The MDS
+  criteria anchor each syndrome (MSA: Wenning 2022; PSP: Höglinger 2017; CBD: Armstrong 2013);
+  the ≥2-of-4 early MSA-P rule (AUC 0.94) and PVR &gt;100 mL are the most actionable bedside numbers.</li>
+<li><strong>MSA disease modification — ATH434 signal (early, unverified):</strong> additional analyses from the
+  randomized, double-blind, placebo-controlled <strong>ATH434-201 Phase 2</strong> trial in MSA, presented as a
+  poster at the <strong>2026 MDS Congress (Seoul)</strong>, were announced via company press release (Oct 5,
+  2026): ATH434 50 mg slowed functional decline by <strong>~52% versus placebo on the 11-item UMSARS at
+  Week 52</strong>, with baseline CSF neurofilament light chain as a covariate; baseline CSF NfL predicted
+  the rate of decline. <strong>This is company-reported topline from a press release, not peer-reviewed
+  data</strong> — verify against the poster/publication before citing the numbers, and treat the CEO's
+  "clinically meaningful" framing as company characterization. A Phase 3 confirmatory trial is
+  planned.</li>
+</ul>
+<p><strong>Key sources:</strong> MDS diagnostic criteria (Postuma 2015 PD; Wenning 2022 MSA; Höglinger 2017 PSP;
+Armstrong 2013 CBD); KINECT 3 / AIM-TD / ARM-TD (TD); FIRST-HD / ARC-HD (Huntington's); BIPARK /
+SETTLE / safinamide program (PD adjuncts); Gibbons 2017 <abbr title="Neurogenic Orthostatic Hypotension">nOH</abbr> consensus; Cummings 2014 pimavanserin;
+Alterity Therapeutics ATH434-201 press release 2026-10-05 (unverified topline).</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Postuma RB, et al. <em>MDS clinical diagnostic criteria for Parkinson's disease.</em>
+   Movement Disorders. 2015. doi:10.1002/mds.26424 — PD diagnostic anchor.</li>
+<li>Wenning GK, et al. <a href="https://doi.org/10.1002/mds.29005"><em>The Movement Disorder Society Criteria for the Diagnosis of Multiple
+   System Atrophy.</em> Movement Disorders. 2022;37:1131–1148</a>
+   — MSA diagnostic anchor.</li>
+<li>Höglinger GU, et al. <a href="https://doi.org/10.1002/mds.26987"><em>Clinical Diagnosis of Progressive Supranuclear Palsy: The Movement
+   Disorder Society Criteria.</em> Movement Disorders.
+   2017</a> — PSP diagnostic anchor.</li>
+<li>Armstrong MJ, et al. <a href="https://doi.org/10.1212/WNL.0b013e31827f0fd1"><em>Criteria for the diagnosis of corticobasal degeneration.</em> Neurology.
+   2013</a> — CBD/CBS criteria; syndrome vs pathology.</li>
+<li>Hauser <abbr title="Regular Army">RA</abbr>, et al. <em>KINECT 3: A phase 3 randomized, double-blind, placebo-controlled trial of
+   valbenazine for tardive dyskinesia.</em> Am J Psychiatry. 2017;174:476–484 — valbenazine 80 mg
+   AIMS −3.2, 40% ≥50% responders.</li>
+<li>Anderson KE, et al. <em>Deutetrabenazine for treatment of involuntary movements in patients with
+   tardive dyskinesia (AIM-TD).</em> Lancet Psychiatry. 2017;4:595–604 — deutetrabenazine 36 mg
+   AIMS −3.3.</li>
+<li>Furr Stimming E, et al. <em>Safety and efficacy of valbenazine for the treatment of chorea
+   associated with Huntington's disease (KINECT-HD).</em> Lancet Neurol. 2023;22:494–504 — basis of
+   the 2023 HD-chorea approval.</li>
+<li>Boyer EW, Shannon M. <a href="https://doi.org/10.1056/NEJMra041867"><em>The serotonin syndrome.</em> N Engl J Med.
+   2005;352:1112–1120</a> — Hunter criteria, cyproheptadine
+   dosing, management of hyperthermia.</li>
+<li>Huntington Study Group. <em>Effect of deutetrabenazine on chorea among patients with Huntington
+   disease: a randomized clinical trial.</em> JAMA. 2016;316:40–50. doi:10.1001/jama.2016.8655
+   (FIRST-HD) — deutetrabenazine chorea efficacy.</li>
+<li>Cummings J, et al. <em>Pimavanserin for patients with Parkinson's disease psychosis: a randomized,
+   placebo-controlled phase 3 trial.</em> Lancet. 2014;383:533–540 — pimavanserin 34 mg QD efficacy.</li>
+<li>Gibbons CH, et al. <em>The recommendations of a consensus panel for the screening, diagnosis, and
+   treatment of neurogenic orthostatic hypotension and associated supine hypertension.</em> J Neurol.
+   2017 — <abbr title="Neurogenic Orthostatic Hypotension">nOH</abbr>/supine-HTN framework.</li>
+<li>Chen JJ, et al. <em>Standing and Supine Blood Pressure Outcomes Associated With Droxidopa and
+    Midodrine in Patients With Neurogenic Orthostatic Hypotension: A Bayesian Meta-analysis.</em>
+    Ann Pharmacother. 2018 — greater supine-HTN signal with midodrine vs droxidopa.</li>
+<li>Ferreira JJ, et al. <em>Opicapone as an Adjunct to Levodopa in Patients With Parkinson's Disease
+    and End-of-Dose Motor Fluctuations.</em> Lancet Neurol. 2016 — opicapone OFF-time data.</li>
+<li>Borgohain R, et al. <em>Randomized trial of safinamide add-on to levodopa in Parkinson's disease
+    with motor fluctuations.</em> Movement Disorders. 2014 — safinamide efficacy.</li>
+<li><a href="../military/tricare/">Official TRICARE sources, retrieved forms and access limits</a>.</li>
+<li>
+<p>Alterity Therapeutics press release 2026-10-05 (GlobeNewswire) — ATH434-201 Phase 2 MSA
+    topline (~52% slowing on UMSARS-11 at Week 52; company-reported, <strong>not peer-reviewed</strong>).
+    <a href="https://www.globenewswire.com/news-release/2026/10/05/3374418/0/en/alterity-therapeutics-presents-new-analyses-of-ath434-phase-2-data-in-multiple-system-atrophy-at-the-2026-international-congress-of-parkinson-s-disease-and-movement-disorders.html">https://www.globenewswire.com/news-release/2026/10/05/3374418/0/en/alterity-therapeutics-presents-new-analyses-of-ath434-phase-2-data-in-multiple-system-atrophy-at-the-2026-international-congress-of-parkinson-s-disease-and-movement-disorders.html</a></p>
+</li>
+<li>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/pmid/34782410/">AAN early Parkinson disease motor-treatment guideline — levodopa preferred initial therapy</a>.</p>
+</li>
+<li>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8672433/">AAN 2021 early Parkinson disease dopaminergic therapy guideline</a>.</p>
+</li>
+<li>
+<p><a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017555s076lbl.pdf">FDA Sinemet label, 2026 — vitamin B6 monitoring and initial dosing</a>.</p>
+</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-parkinson-disease-in-hospital-the-npo-patient">Next dose</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-red-flags-dont-miss-these" class="toc">Red flags — don&#39;t miss these</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#inpatient-emergencies-act-now" class="toc">Inpatient emergencies — act now</a><a href="#note-nms-and-parkinsonism-hyperpyrexia-icu-level-care" class="toc">NMS and parkinsonism-hyperpyrexia — ICU-level care</a><a href="#note-parkinson-disease-in-hospital-the-npo-patient" class="toc">Parkinson disease in hospital — the NPO patient</a><a href="#note-serotonin-syndrome-and-acute-dystonia" class="toc">Serotonin syndrome and acute dystonia</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#tardive-dyskinesia-vmat2-inhibitors" class="toc">Tardive dyskinesia — VMAT2 inhibitors</a><a href="#note-step-1-start-a-vmat2-inhibitor-pick-one" class="toc">Step 1 — start a VMAT2 inhibitor (pick one)</a><a href="#starting-treatment-for-parkinson-disease" class="toc">Starting treatment for Parkinson disease</a><a href="#parkinson-disease-motor-fluctuations-choosing-the-adjunct" class="toc">Parkinson disease motor fluctuations — choosing the adjunct</a><a href="#note-step-1-start-the-phenotype-matched-adjunct" class="toc">Step 1 — start the phenotype-matched adjunct</a><a href="#neurogenic-orthostatic-hypotension-noh" class="toc">Neurogenic orthostatic hypotension (nOH)</a><a href="#note-step-1-start-one-pressor-choose-by-supine-bp-risk" class="toc">Step 1 — start one pressor (choose by supine-BP risk)</a><a href="#note-step-2-manage-coexistent-supine-hypertension" class="toc">Step 2 — manage coexistent supine hypertension</a><a href="#parkinson-disease-psychosis" class="toc">Parkinson disease psychosis</a><a href="#note-step-1-mild-to-moderate-bothersome-but-not-crisis-psychosis-pimavanserin" class="toc">Step 1 — mild-to-moderate, bothersome but not crisis psychosis: pimavanserin</a><a href="#note-step-2-severerefractory-psychosis-or-need-for-rapid-response" class="toc">Step 2 — severe/refractory psychosis or need for rapid response</a><a href="#huntingtons-disease-chorea-vmat2-inhibitors" class="toc">Huntington&#39;s disease chorea — VMAT2 inhibitors</a><a href="#note-step-1-start-chorea-treatment-pick-one-vmat2-inhibitor" class="toc">Step 1 — start chorea treatment (pick one VMAT2 inhibitor)</a><a href="#atypical-parkinsonism-msa-psp-cbs-the-discriminator-table" class="toc">Atypical parkinsonism — MSA, PSP, CBS: the discriminator table</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,622 @@
+
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bedside neurology consult reference and evidence briefs for MDs, NPs, PAs, and medics — with a military-medicine layer.">
+  <title>Hypercoagulable workup · Neuro Scutbook</title>
+  <link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/hypercoag-workup/">
+  <link rel="icon" href="../assets/images/favicon.png">
+  <script>try {document.documentElement.dataset.mode=localStorage.getItem("scutbook.mode")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")} catch {}</script>
+  <link rel="stylesheet" href="../stylesheets/scutbook.css">
+  <script defer src="../javascripts/scutbook.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="toolbar max">
+    <a href="../" class="brand" aria-label="Neuro Scutbook home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+    <span class="fill"></span>
+    <nav class="headlinks" aria-label="Main">
+      <a href="../" >On call</a>
+      <a href="../#all-topics">All topics</a>
+      <a href="../#military">Military</a>
+    </nav>
+    <button id="night" class="icon" aria-label="Toggle dark mode"><span class="moon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></span><span class="sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></span></button>
+  </header>
+</div>
+
+<header id="sticky">
+  <div class="max">
+    <div class="bar">
+      <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+      <div class="bar-title"><b>Hypercoagulable workup</b><small>Clinician review pending</small></div>
+      <span class="fill"></span>
+      <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
+    </div>
+    <nav class="pin" aria-label="Clinical shortcuts">
+      
+      <a href="#rapid-approach">First steps</a>
+      
+      <a class="red" href="#note-red-flags-dont-let-the-workup-delay-the-treatment">Red flags</a>
+      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      <button data-panel="sections" aria-haspopup="dialog">Sections</button>
+    </nav>
+  </div>
+</header>
+<dialog id="searchbox" aria-label="Search the guide"><div class="head"><h2>Search</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><div class="sbox" role="search">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg>
+  <input id="q" type="search" placeholder="Search symptoms, drugs or scales" aria-label="Search symptoms, drugs or scales" spellcheck="false" autocomplete="off" enterkeyhint="search" maxlength="120">
+  <kbd>/</kbd><button id="reset" hidden class="icon" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</div>
+<div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="list" id="hits"></div></div></dialog>
+
+<dialog id="sections" aria-label="Sections">
+  <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-step-2-send-later-functional-tests-off-interfering-anticoagulants">Retesting</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  <a class="toc" href="#main">Overview</a>
+  <a href="#note-red-flags-dont-let-the-workup-delay-the-treatment" class="toc">Red flags — don&#39;t let the workup delay the treatment</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#the-valid-panel-order-these-and-only-these" class="toc">The valid panel — order these, and only these</a><a href="#antiphospholipid-syndrome-2023-acreular-classification-criteria" class="toc">Antiphospholipid syndrome — 2023 ACR/EULAR classification criteria</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#note-step-1-send-now-valid-anytime-even-anticoagulated" class="toc">Step 1 — send now (valid anytime, even anticoagulated)</a><a href="#note-step-2-send-later-functional-tests-off-interfering-anticoagulants" class="toc">Step 2 — send later (functional tests, off interfering anticoagulants)</a><a href="#note-step-3-unusual-site-thrombosis-extras-when-cvt-or-splanchnic-thrombosis" class="toc">Step 3 — unusual-site thrombosis extras (when CVT or splanchnic thrombosis, or cytopenias/hemolysis)</a><a href="#how-each-anticoagulant-distorts-each-test" class="toc">How each anticoagulant distorts each test</a><a href="#do-not-order" class="toc">Do NOT order</a><a href="#management" class="toc">Management</a><a href="#note-step-1-thrombotic-aps-especially-triple-positive-warfarin-not-a-doac" class="toc">Step 1 — thrombotic APS, especially triple-positive: warfarin, not a DOAC</a><a href="#note-step-2-inherited-thrombophilia-positive-after-a-first-unprovoked-vte-usu" class="toc">Step 2 — inherited thrombophilia positive after a first unprovoked VTE: usually no change</a><a href="#note-step-3-provoked-vte-with-a-positive-test-or-a-known-familial-defect-exte" class="toc">Step 3 — provoked VTE with a positive test, or a known familial defect: extend or prevent</a><a href="#note-avoid" class="toc">Avoid</a>
+  <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+  <a class="row" href="../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+<dialog id="doses" aria-label="Doses and scales">
+  <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
+  
+  
+  <a href="#note-step-1-send-now-valid-anytime-even-anticoagulated" class="toc">Step 1 — send now (valid anytime, even anticoagulated)</a><a href="#note-step-2-send-later-functional-tests-off-interfering-anticoagulants" class="toc">Step 2 — send later (functional tests, off interfering anticoagulants)</a><a href="#note-step-3-unusual-site-thrombosis-extras-when-cvt-or-splanchnic-thrombosis" class="toc">Step 3 — unusual-site thrombosis extras (when CVT or splanchnic thrombosis, or cytopenias/hemolysis)</a><a href="#note-step-1-thrombotic-aps-especially-triple-positive-warfarin-not-a-doac" class="toc">Step 1 — thrombotic APS, especially triple-positive: warfarin, not a DOAC</a><a href="#note-step-2-inherited-thrombophilia-positive-after-a-first-unprovoked-vte-usu" class="toc">Step 2 — inherited thrombophilia positive after a first unprovoked VTE: usually no change</a><a href="#note-step-3-provoked-vte-with-a-positive-test-or-a-known-familial-defect-exte" class="toc">Step 3 — provoked VTE with a positive test, or a known familial defect: extend or prevent</a>
+  <a class="row" href="../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+</dialog>
+
+<main class="max" id="main">
+
+  <div class="reader">
+    <article class="md-content__inner md-typeset"><h1 id="hypercoagulable-workup">Hypercoagulable workup<a class="headerlink" href="#hypercoagulable-workup" title="Permanent link">¶</a></h1>
+<p><span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending</p>
+<p><strong>One-liner:</strong> For the on-call neuro, ED, or clinic clinician seeing a young adult with unprovoked VTE, arterial thrombosis, or unusual-site thrombosis — which thrombophilia tests to order, which to skip (MTHFR is out), when to send them, and when the result actually changes management.</p>
+<div class="admonition danger" id="note-red-flags-dont-let-the-workup-delay-the-treatment">
+<p aria-level="3" class="admonition-title" role="heading">🚩 Red flags — don't let the workup delay the treatment</p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Pattern</th>
+<th scope="col">Worry</th>
+<th scope="col">Do now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Pattern">Arterial thrombosis (stroke, MI, limb ischemia) in a patient &lt;50 y with no atherosclerotic explanation</td>
+<td data-col="Worry">Antiphospholipid syndrome</td>
+<td data-col="Do now"><strong>Use the acute stroke/arterial-ischemia pathway</strong>; send the full APS panel when indicated. <strong>Do not automatically heparinize acute ischemic stroke for suspected APS</strong>; antithrombotic choice/timing depends on the event, imaging, and specialist review</td>
+</tr>
+<tr>
+<td data-col="Pattern">Cerebral venous thrombosis or splanchnic-vein thrombosis</td>
+<td data-col="Worry">APS, JAK2-positive MPN, PNH</td>
+<td data-col="Do now">Venous imaging now (<abbr title="MR Venography">MRV</abbr>/<abbr title="CT Venography">CTV</abbr> for CVT; contrast CT for splanchnic); anticoagulate — see <a href="../stroke/cerebral-venous-thrombosis/">Cerebral venous thrombosis</a></td>
+</tr>
+<tr>
+<td data-col="Pattern">Recurrent VTE, or VTE + thrombocytopenia / livedo racemosa / valve disease</td>
+<td data-col="Worry">APS (often triple-positive)</td>
+<td data-col="Do now">Anticoagulate; send the APS panel; <strong>do not start a DOAC</strong> until APS is excluded — triple-positive APS needs warfarin</td>
+</tr>
+<tr>
+<td data-col="Pattern">Thrombosis + cytopenias, hemolysis, or unexplained erythrocytosis/thrombocytosis</td>
+<td data-col="Worry">PNH, JAK2-positive myeloproliferative neoplasm</td>
+<td data-col="Do now">CBC, LDH, haptoglobin, reticulocytes; JAK2 V617F; PNH flow cytometry — hematology</td>
+</tr>
+<tr>
+<td data-col="Pattern">Any acute thrombosis</td>
+<td data-col="Worry">The workup itself</td>
+<td data-col="Do now"><strong>Treat the event first. VTE usually needs anticoagulation; arterial stroke follows its own pathway. Do not delay indicated treatment to draw the panel</strong> — DNA and antibody tests can be sent anytime; functional tests (protein C/S, antithrombin, lupus anticoagulant) are unreliable acutely and on anticoagulation, so they wait</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<h2 id="diagnosis-classification">Diagnosis / classification<a class="headerlink" href="#diagnosis-classification" title="Permanent link">¶</a></h2>
+<p><strong>"Thrombophilia" here means two buckets — inherited and acquired.</strong> The inherited defects are factor V Leiden (FVL), prothrombin G20210A, and antithrombin, protein C, and protein S deficiency. The acquired one that matters is antiphospholipid syndrome (APS). Inherited thrombophilias are principally <strong>venous</strong> — their association with arterial stroke, MI, and peripheral arterial thrombosis is weak and inconsistent, so do not order them for arterial events.</p>
+<h3 id="the-valid-panel-order-these-and-only-these">The valid panel — order these, and only these<a class="headerlink" href="#the-valid-panel-order-these-and-only-these" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Test</th>
+<th scope="col">What it is</th>
+<th scope="col">Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Test">Antithrombin activity</td>
+<td data-col="What it is">Physiologic anticoagulant deficiency</td>
+<td data-col="Notes">Functional — send later, off anticoagulation (see timing)</td>
+</tr>
+<tr>
+<td data-col="Test">Protein C activity</td>
+<td data-col="What it is">Physiologic anticoagulant deficiency</td>
+<td data-col="Notes">Functional — send later; warfarin falsely lowers it</td>
+</tr>
+<tr>
+<td data-col="Test">Protein S (free antigen preferred)</td>
+<td data-col="What it is">Physiologic anticoagulant deficiency</td>
+<td data-col="Notes">Functional — send later; warfarin falsely lowers it; pregnancy lowers activity</td>
+</tr>
+<tr>
+<td data-col="Test">Factor V Leiden (PCR)</td>
+<td data-col="What it is">DNA test</td>
+<td data-col="Notes">Valid anytime, on or off anticoagulation</td>
+</tr>
+<tr>
+<td data-col="Test">Prothrombin G20210A (PCR)</td>
+<td data-col="What it is">DNA test</td>
+<td data-col="Notes">Valid anytime, on or off anticoagulation</td>
+</tr>
+<tr>
+<td data-col="Test">Lupus anticoagulant (LA)</td>
+<td data-col="What it is">APS — functional/clot-based</td>
+<td data-col="Notes">Most anticoagulant-sensitive test in the panel; send off anticoagulation if possible</td>
+</tr>
+<tr>
+<td data-col="Test">Anticardiolipin IgG/IgM (aCL)</td>
+<td data-col="What it is">APS — ELISA</td>
+<td data-col="Notes">Generally valid anytime</td>
+</tr>
+<tr>
+<td data-col="Test">Anti-β2-glycoprotein-I IgG/IgM (anti-β2GPI)</td>
+<td data-col="What it is">APS — ELISA</td>
+<td data-col="Notes">Generally valid anytime</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="antiphospholipid-syndrome-2023-acreular-classification-criteria">Antiphospholipid syndrome — 2023 ACR/EULAR classification criteria<a class="headerlink" href="#antiphospholipid-syndrome-2023-acreular-classification-criteria" title="Permanent link">¶</a></h3>
+<p>These are <strong>research classification criteria, not diagnostic criteria</strong> — a patient can have APS clinically without meeting the score. Validation: specificity <strong>99%</strong> vs 86% for the 2006 revised Sapporo criteria; sensitivity <strong>84%</strong> vs 99%.</p>
+<p><strong>Entry criterion:</strong> at least 1 documented APS-associated clinical criterion <strong>and</strong> at least 1 positive aPL test (LA, or moderate/high aCL, or moderate/high anti-β2GPI, IgG or IgM), with the positive laboratory test occurring <strong>within 3 years</strong> of the clinical criterion.</p>
+<p><strong>Classification requires ≥3 clinical points AND ≥3 laboratory points</strong> — you cannot compensate for an inadequate clinical score with extra laboratory points, or vice versa. Within each domain, only the <strong>highest-weighted item</strong> counts. Do not score a manifestation if an equally or more likely alternative explanation exists.</p>
+<p><strong>Clinical domains:</strong></p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Domain</th>
+<th scope="col">Criterion</th>
+<th scope="col">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Domain">1. Macrovascular VTE</td>
+<td data-col="Criterion">VTE with a high-risk VTE profile (e.g., major provoking factor)</td>
+<td data-col="Points">1</td>
+</tr>
+<tr>
+<td data-col="Domain"></td>
+<td data-col="Criterion">VTE without a high-risk VTE profile</td>
+<td data-col="Points">3</td>
+</tr>
+<tr>
+<td data-col="Domain">2. Macrovascular arterial thrombosis</td>
+<td data-col="Criterion">Arterial thrombosis with a high-risk cardiovascular profile</td>
+<td data-col="Points">2</td>
+</tr>
+<tr>
+<td data-col="Domain"></td>
+<td data-col="Criterion">Arterial thrombosis without a high-risk cardiovascular profile</td>
+<td data-col="Points">4</td>
+</tr>
+<tr>
+<td data-col="Domain">3. Microvascular</td>
+<td data-col="Criterion">Suspected: livedo racemosa, livedoid vasculopathy, aPL nephropathy, or pulmonary hemorrhage (exam/imaging)</td>
+<td data-col="Points">2</td>
+</tr>
+<tr>
+<td data-col="Domain"></td>
+<td data-col="Criterion">Established: same findings confirmed by biopsy or definitive testing, plus myocardial disease or adrenal hemorrhage</td>
+<td data-col="Points">5</td>
+</tr>
+<tr>
+<td data-col="Domain">4. Obstetric</td>
+<td data-col="Criterion">≥3 consecutive pre-fetal losses &lt;10 wk and/or early fetal deaths 10 wk–15 wk 6 d</td>
+<td data-col="Points">1</td>
+</tr>
+<tr>
+<td data-col="Domain"></td>
+<td data-col="Criterion">Fetal death 16 wk–33 wk 6 d without severe preeclampsia or placental insufficiency</td>
+<td data-col="Points">1</td>
+</tr>
+<tr>
+<td data-col="Domain"></td>
+<td data-col="Criterion">Severe preeclampsia <strong>or</strong> severe placental insufficiency &lt;34 wk, ± fetal death</td>
+<td data-col="Points">3</td>
+</tr>
+<tr>
+<td data-col="Domain"></td>
+<td data-col="Criterion">Severe preeclampsia <strong>and</strong> severe placental insufficiency &lt;34 wk, ± fetal death</td>
+<td data-col="Points">4</td>
+</tr>
+<tr>
+<td data-col="Domain">5. Cardiac valve</td>
+<td data-col="Criterion">Otherwise unexplained valve thickening</td>
+<td data-col="Points">2</td>
+</tr>
+<tr>
+<td data-col="Domain"></td>
+<td data-col="Criterion">Otherwise unexplained valve vegetation</td>
+<td data-col="Points">4</td>
+</tr>
+<tr>
+<td data-col="Domain">6. Hematologic</td>
+<td data-col="Criterion">Otherwise unexplained thrombocytopenia, lowest-ever platelet count 20–130 ×10⁹/L</td>
+<td data-col="Points">2</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Laboratory domains:</strong></p>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Laboratory finding</th>
+<th scope="col">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Laboratory finding">Lupus anticoagulant positive once</td>
+<td data-col="Points">1</td>
+</tr>
+<tr>
+<td data-col="Laboratory finding">Persistent lupus anticoagulant</td>
+<td data-col="Points">5</td>
+</tr>
+<tr>
+<td data-col="Laboratory finding">Persistent moderate/high <strong>IgM</strong> aCL and/or anti-β2GPI</td>
+<td data-col="Points">1</td>
+</tr>
+<tr>
+<td data-col="Laboratory finding">Persistent moderate <strong>IgG</strong> aCL and/or anti-β2GPI</td>
+<td data-col="Points">4</td>
+</tr>
+<tr>
+<td data-col="Laboratory finding">Persistent high <strong>IgG</strong> aCL <strong>or</strong> anti-β2GPI</td>
+<td data-col="Points">5</td>
+</tr>
+<tr>
+<td data-col="Laboratory finding">Persistent high <strong>IgG</strong> aCL <strong>and</strong> high IgG anti-β2GPI</td>
+<td data-col="Points">7</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Titer thresholds (standardized ELISA):</strong> moderate is <strong>40–79 units</strong>; high is <strong>≥80 units</strong>. The old "&gt;99th percentile" cutoff is gone for classification. Low titers, IgA, and non-criteria antibodies (anti-phosphatidylserine/prothrombin, anti-domain-I β2GPI) do not score. IgG and IgM are <strong>not</strong> added together — a patient whose only positive test is IgM aCL/anti-β2GPI can reach at most 1 laboratory point and cannot be classified. Chemiluminescence and other automated assays have no validated moderate/high equivalents yet — do not transfer the ELISA cutoffs to them (2024/2025 ISTH laboratory guidance uses the assay-specific local cutoff, usually &gt;99th percentile).</p>
+<p><strong>Persistence:</strong> <strong>two consecutive positive tests ≥12 weeks apart</strong>. If one serial result is moderate and the other high, score it moderate unless two consecutive high results are available. A single LA result can earn 1 point when repeat testing is not available.</p>
+<p><strong>Triple positivity</strong> = persistent positivity for <strong>LA + aCL + anti-β2GPI</strong> (studies applying the 2023 thresholds generally require IgG/IgM ≥40 units for both solid-phase tests). It is the strongest serologic predictor of thrombotic and obstetric events. <strong>Isotype matters:</strong> IgG-driven triple positivity carries much more risk than IgM-only — in one cohort, about half of IgM-only triple-positive patients had no clinical involvement. There is no separate "triple-positive = X points" row: persistent LA scores 5 points and high IgG on both solid-phase antibodies scores 7, in their respective domains.</p>
+<p><strong>What no longer scores:</strong> early pregnancy losses on their own, VTE in a patient with a high-risk VTE profile on its own, and isolated IgM. A "B-level" VTE combined with an obstetric item also does not reach the clinical threshold.</p>
+<h2 id="rapid-approach">Rapid approach<a class="headerlink" href="#rapid-approach" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>Treat the thrombotic event now.</strong> Anticoagulate VTE when indicated; acute arterial stroke
+   needs the stroke pathway. Never choose immediate anticoagulation solely because APS is suspected.</li>
+<li><strong>Ask the one question that decides whether to test at all: "Will a positive or negative result change something I am actually going to do?"</strong> If the answer is no, don't test.</li>
+<li><strong>Send the anytime tests now</strong> (DNA + antibody immunoassays). <strong>Defer the functional tests</strong> (protein C, protein S, antithrombin, lupus anticoagulant) until the acute phase has passed and anticoagulation is off or bridged.</li>
+<li><strong>Act on the result that matters most: APS.</strong> A positive inherited test after a first unprovoked VTE usually changes nothing; APS changes the drug.</li>
+</ol>
+<hr/>
+<h2 id="the-prescriptive-flow-what-i-want-done-in-order">The prescriptive flow (what I want done, in order)<a class="headerlink" href="#the-prescriptive-flow-what-i-want-done-in-order" title="Permanent link">¶</a></h2>
+<ol>
+<li><strong>For VTE, anticoagulate for the event itself</strong> — primary treatment is generally 3–6 months; the duration decision comes after. Do not wait for any test result.</li>
+<li><strong>Decide test vs no-test by scenario</strong> (table below). Default: <strong>do not test</strong> after a first unprovoked VTE or a surgery-provoked VTE. <strong>Test</strong> when the default is to stop anticoagulation and a positive result would extend it.</li>
+<li><strong>Send Step 1 tests now</strong> (DNA + aCL/anti-β2GPI — valid anytime, even anticoagulated).</li>
+<li><strong>Send Step 2 tests later</strong> (protein C, protein S, antithrombin, lupus anticoagulant) — ≥3 months into treatment, off interfering anticoagulants, with the washouts in the table below. Repeat any low result off confounders before labeling a hereditary deficiency.</li>
+<li><strong>Interpret and act:</strong> APS (especially triple-positive) → <strong>warfarin, INR 2–3; avoid DOACs</strong>. Positive inherited thrombophilia after a first unprovoked VTE → usually <strong>no change</strong> (indefinite anticoagulation was already favored). Provoked VTE (nonsurgical major transient / pregnancy / postpartum / COC) with a positive test → <strong>continue indefinitely</strong>. Negative panel → <strong>do not use it as reassurance to stop</strong> after an otherwise unprovoked VTE.</li>
+<li><strong>Family planning and relatives:</strong> test for a <strong>known familial high-risk defect</strong> (antithrombin, protein C, or protein S deficiency) when it would change contraception, HRT, or pregnancy prophylaxis. Do not screen the general population before COCs.</li>
+<li><strong>Disposition and follow-up:</strong> driven by the thrombotic event, not the panel. Hematology referral for APS, triple positivity, unusual-site thrombosis, or a confirmed deficiency. Confirm APS persistence at ≥12 weeks.</li>
+</ol>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Scenario</th>
+<th scope="col">Test to guide duration?</th>
+<th scope="col">ASH 2023 approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Scenario">First unprovoked DVT/PE</td>
+<td data-col="Test to guide duration?"><strong>No</strong></td>
+<td data-col="ASH 2023 approach">Do not test to determine duration (Rec 1 — conditional, very-low-certainty)</td>
+</tr>
+<tr>
+<td data-col="Scenario">Surgery-provoked VTE</td>
+<td data-col="Test to guide duration?"><strong>No</strong></td>
+<td data-col="ASH 2023 approach">Do not test to determine duration</td>
+</tr>
+<tr>
+<td data-col="Scenario">VTE with a nonsurgical major transient risk factor (e.g., ≥3 days bed rest with acute illness)</td>
+<td data-col="Test to guide duration?"><strong>Yes</strong></td>
+<td data-col="ASH 2023 approach">Test; if thrombophilia found, continue indefinitely, else stop (Recs 3–5)</td>
+</tr>
+<tr>
+<td data-col="Scenario">Pregnancy- or postpartum-associated VTE</td>
+<td data-col="Test to guide duration?"><strong>Yes</strong></td>
+<td data-col="ASH 2023 approach">Test; same approach as above</td>
+</tr>
+<tr>
+<td data-col="Scenario">Combined-oral-contraceptive-associated VTE</td>
+<td data-col="Test to guide duration?"><strong>Yes</strong></td>
+<td data-col="ASH 2023 approach">Test; same approach as above</td>
+</tr>
+<tr>
+<td data-col="Scenario">CVT or splanchnic thrombosis, and you plan to stop anticoagulation</td>
+<td data-col="Test to guide duration?"><strong>Yes</strong></td>
+<td data-col="ASH 2023 approach">Test; if thrombophilia found, continue indefinitely (Recs 7, 9)</td>
+</tr>
+<tr>
+<td data-col="Scenario">CVT or splanchnic thrombosis, already planned for indefinite anticoagulation</td>
+<td data-col="Test to guide duration?"><strong>No</strong></td>
+<td data-col="ASH 2023 approach">Do not test solely for duration (Recs 8, 10)</td>
+</tr>
+<tr>
+<td data-col="Scenario">Known familial AT/PC/PS deficiency (patient or relative)</td>
+<td data-col="Test to guide duration?"><strong>Yes, selective</strong></td>
+<td data-col="ASH 2023 approach">Test for the known defect — can change prophylaxis / contraception / HRT decisions</td>
+</tr>
+<tr>
+<td data-col="Scenario">General population before starting COCs</td>
+<td data-col="Test to guide duration?"><strong>No</strong></td>
+<td data-col="ASH 2023 approach">Do not screen</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="workup">Workup<a class="headerlink" href="#workup" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-send-now-valid-anytime-even-anticoagulated">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — send now (valid anytime, even anticoagulated)</p>
+<ul>
+<li><strong>Factor V Leiden PCR</strong> — DNA test; unaffected by acute thrombosis, heparin, warfarin, or DOACs.</li>
+<li><strong>Prothrombin G20210A PCR</strong> — DNA test; same.</li>
+<li><strong>Anticardiolipin IgG and IgM</strong> — ELISA; generally valid anytime (transient positivity possible with acute illness — confirm persistence at ≥12 weeks).</li>
+<li><strong>Anti-β2-glycoprotein-I IgG and IgM</strong> — ELISA; same.</li>
+<li><strong>Lupus anticoagulant — defer if possible.</strong> LA is the most anticoagulant-sensitive test in the panel: UFH/LMWH, warfarin, and DOACs all distort dRVVT/aPTT assays (false positives and negatives). If it must be sent on anticoagulation, the result needs review/validation by an expert laboratory.</li>
+<li>→ If Step 1 is normal and the plan is to stop anticoagulation, <strong>confirm with the treating clinician that stopping is safe and indicated before any washout/testing</strong>. Two-stage approach: DNA + aCL/anti-β2GPI on anticoagulation, then LA + protein C/S + antithrombin off it.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-send-later-functional-tests-off-interfering-anticoagulants">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — send later (functional tests, off interfering anticoagulants)</p>
+<ul>
+<li><strong>Record</strong> last anticoagulant dose, draw time, <a href="#how-each-anticoagulant-distorts-each-test">assay interference</a>, what needs repeating, when and by whom.</li>
+<li><strong>Timing:</strong> protein C, protein S, and antithrombin no sooner than <strong>≥3 months</strong> into anticoagulation for the acute thrombosis (BSH Grade 2B). An alternative is to test <strong>2–4 weeks off anticoagulation</strong>, which fits the usual timing of a D-dimer for stop/continue decisions.</li>
+<li><strong>Protein C activity</strong> — chromogenic activity assays are less DOAC-susceptible than clot-based assays; clot-based PC can be falsely increased by DOACs (masking deficiency). Warfarin falsely lowers PC.</li>
+<li><strong>Protein S, free antigen preferred</strong> — C4b-binding protein rises acutely, lowering free protein S; warfarin falsely lowers PS; activity assays are DOAC-affected (anti-Xa drugs gave falsely high PS in one study).</li>
+<li><strong>Antithrombin activity</strong> — heparin lowers AT activity/antigen; acute thrombosis consumes AT; anti-Xa drugs gave falsely low AT in one study (assay-dependent), while factor Xa inhibitors can falsely increase AT in Xa-based assays and dabigatran can falsely increase AT in thrombin/IIa-based assays.</li>
+<li><strong>Lupus anticoagulant</strong> — repeat to confirm persistence (≥12 weeks apart). For LMWH, draw ≥12 h after the last dose, as close as possible to the next dose. Do not test on therapeutic UFH unless the lab has validated heparin-neutralizing methodology.</li>
+<li><strong>Washouts before testing (Anticoagulation Forum):</strong> warfarin <strong>≥2 weeks</strong> (if PC/PS is needed while anticoagulation must continue, switch to heparin/LMWH for ≥2 weeks first); DOACs <strong>≥48 hours</strong>, longer with renal impairment (Connors: ≥5 half-lives, usually 2–3 days or more); heparin/LMWH <strong>≥24 hours</strong>; fondaparinux <strong>≥48 hours</strong>, longer with renal impairment.</li>
+<li><strong>Confirm before labeling:</strong> repeat any low protein C, protein S, or antithrombin on a separate sample off confounders. Rule out acquired causes first — liver disease, DIC, sepsis, vitamin K deficiency. <strong>Do not interrupt clinically necessary anticoagulation solely to obtain a panel.</strong></li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-unusual-site-thrombosis-extras-when-cvt-or-splanchnic-thrombosis">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — unusual-site thrombosis extras (when CVT or splanchnic thrombosis, or cytopenias/hemolysis)</p>
+<ul>
+<li><strong>JAK2 V617F</strong> — with unexplained erythrocytosis, thrombocytosis, or leukocytosis, or splanchnic thrombosis. The ASH thrombophilia panel does not cover JAK2-positive MPN — order it separately.</li>
+<li><strong>PNH flow cytometry</strong> — with cytopenias, hemolysis, or unusual-site thrombosis.</li>
+<li><strong>CBC, LDH, haptoglobin, reticulocytes</strong> — screen for the cytopenia/hemolysis pattern that points at PNH or an MPN.</li>
+<li>→ Hematology referral. BSH does not recommend heritable testing for unusual site alone — it does recommend aPL testing, JAK2 or an MPN panel, and PNH testing when cytopenias or hemolysis are present.</li>
+</ul>
+</div>
+<h3 id="how-each-anticoagulant-distorts-each-test">How each anticoagulant distorts each test<a class="headerlink" href="#how-each-anticoagulant-distorts-each-test" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Test</th>
+<th scope="col">Acute thrombosis</th>
+<th scope="col">Heparin / LMWH</th>
+<th scope="col">Warfarin</th>
+<th scope="col">DOACs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Test">FVL, prothrombin G20210A (PCR)</td>
+<td data-col="Acute thrombosis">Not affected</td>
+<td data-col="Heparin / LMWH">Not affected</td>
+<td data-col="Warfarin">Not affected</td>
+<td data-col="DOACs">Not affected</td>
+</tr>
+<tr>
+<td data-col="Test">aCL, anti-β2GPI (ELISA)</td>
+<td data-col="Acute thrombosis">Not affected</td>
+<td data-col="Heparin / LMWH">Not affected</td>
+<td data-col="Warfarin">Not affected</td>
+<td data-col="DOACs">Not affected</td>
+</tr>
+<tr>
+<td data-col="Test">Protein C activity</td>
+<td data-col="Acute thrombosis">Can be falsely low</td>
+<td data-col="Heparin / LMWH">Usually not affected</td>
+<td data-col="Warfarin"><strong>Falsely low</strong></td>
+<td data-col="DOACs">Clot-based assays affected</td>
+</tr>
+<tr>
+<td data-col="Test">Protein S (free antigen preferred)</td>
+<td data-col="Acute thrombosis">Can be falsely low</td>
+<td data-col="Heparin / LMWH">Usually not affected</td>
+<td data-col="Warfarin"><strong>Falsely low</strong></td>
+<td data-col="DOACs">Activity assays affected; anti-Xa drugs gave falsely high PS in one study</td>
+</tr>
+<tr>
+<td data-col="Test">Antithrombin activity</td>
+<td data-col="Acute thrombosis">Can be falsely low</td>
+<td data-col="Heparin / LMWH"><strong>Falsely low</strong></td>
+<td data-col="Warfarin">Usually not affected</td>
+<td data-col="DOACs">Anti-Xa drugs gave falsely low AT in one study, assay-dependent</td>
+</tr>
+<tr>
+<td data-col="Test">APC resistance (clot-based)</td>
+<td data-col="Acute thrombosis">Can be affected</td>
+<td data-col="Heparin / LMWH">Affected</td>
+<td data-col="Warfarin">Affected</td>
+<td data-col="DOACs">Falsely low ratio, mimicking FVL</td>
+</tr>
+<tr>
+<td data-col="Test">Lupus anticoagulant</td>
+<td data-col="Acute thrombosis">Not recommended</td>
+<td data-col="Heparin / LMWH">Affected (depends on assay and neutralizer)</td>
+<td data-col="Warfarin">Affected</td>
+<td data-col="DOACs">False positives</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Memory aid:</strong> DNA tests anytime; aCL/β2GPI usually anytime; protein C/S/antithrombin later and off interfering anticoagulants; lupus anticoagulant preferably later and off essentially all anticoagulants. If recurrence risk is too high to stop anticoagulation at all, the decision to continue has already been made, and testing rarely changes management.</p>
+<h3 id="do-not-order">Do NOT order<a class="headerlink" href="#do-not-order" title="Permanent link">¶</a></h3>
+<div class="tablebox"><table class="matrix">
+<thead>
+<tr>
+<th scope="col">Test / panel</th>
+<th scope="col">Why not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="Test / panel"><strong>MTHFR C677T / A1298C</strong></td>
+<td data-col="Why not"><strong>Do not order.</strong> Not associated with VTE (ASH 2023); ACMG 2025 technical standard — routine MTHFR testing not recommended for thrombophilia, recurrent pregnancy loss, or reproductive carrier screening; ISTH-affiliated 2022 consensus — not risk factors for arterial or venous thrombosis, should be removed from panels; ACOG and BSH agree. Variants are present in up to 45% of people by ethnicity and predict neither first VTE nor recurrence. Heterozygosity, homozygosity, or compound heterozygosity should <strong>not</strong> be labeled a thrombophilia and should <strong>not</strong> alter anticoagulation. (Distinct from rare severe autosomal-recessive MTHFR deficiency — homocystinuria phenotype.) Routine fasting homocysteine is also insufficient.</td>
+</tr>
+<tr>
+<td data-col="Test / panel">Factor VIII, IX, XI levels</td>
+<td data-col="Why not">Low-value extras — not part of the recommended panel</td>
+</tr>
+<tr>
+<td data-col="Test / panel">PAI-1 level; SERPINE1 / PAI-1 4G/5G polymorphism</td>
+<td data-col="Why not">Low-value extras — omit</td>
+</tr>
+<tr>
+<td data-col="Test / panel">Broad thrombophilia genetic / polygenic-risk panels</td>
+<td data-col="Why not">Omit outside a defined indication</td>
+</tr>
+<tr>
+<td data-col="Test / panel">Anti-phosphatidylserine/prothrombin (aPS/PT) or anti-domain-I β2GPI as routine first-line</td>
+<td data-col="Why not">ISTH recommends against adding them as routine first-line APS assays; they do not score in the 2023 criteria</td>
+</tr>
+<tr>
+<td data-col="Test / panel">Inherited panel (FVL, prothrombin, PC/PS/AT) for an arterial event</td>
+<td data-col="Why not">Inherited thrombophilias are principally venous — order the <strong>complete APS panel</strong> instead. ACMG: routine FVL/prothrombin testing not generally recommended for personal/family history of arterial thrombotic disorders (CAD, ischemic stroke)</td>
+</tr>
+<tr>
+<td data-col="Test / panel">Population-wide thrombophilia screening before COCs</td>
+<td data-col="Why not">ASH strongly recommends against it</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="management">Management<a class="headerlink" href="#management" title="Permanent link">¶</a></h2>
+<div class="admonition orderset" id="note-step-1-thrombotic-aps-especially-triple-positive-warfarin-not-a-doac">
+<p aria-level="3" class="admonition-title" role="heading">Step 1 — thrombotic APS, especially triple-positive: warfarin, not a DOAC</p>
+<ul>
+<li><strong>Warfarin (VKA) — target INR 2–3</strong> for a first unprovoked venous thrombotic APS event. This is the conventional standard and the only drug target verified in this run's research.</li>
+<li><strong>Avoid DOACs in triple-positive APS.</strong> BSH recommends <strong>against starting DOACs</strong> in triple-positive APS (1B); patients already on a DOAC should generally be switched to a VKA after discussion of risks and benefits (continuing the DOAC beats no anticoagulation if the patient declines). EULAR specifically recommends against rivaroxaban in triple-positive APS (excess arterial events in the high-risk TRAPS population). The 2026 ACC statement likewise reserves VKA for high-risk APS: triple positivity, arterial or small-vessel thrombosis, organ involvement, or valve disease. Across RCTs, DOACs carried about <strong>5-fold higher odds of arterial events, mainly stroke</strong>, than warfarin — and the meta-analysis found no clear interaction by triple-positive status, which suggests VKA is the better choice for most thrombotic APS.</li>
+<li><strong>Arterial APS is more individualized:</strong> VKA remains preferred, INR 2–3 versus 3–4, or in selected circumstances VKA plus low-dose aspirin, per recurrent-thrombosis and bleeding risk. <strong>Triple positivity alone is not an indication to automatically target INR 3–4.</strong></li>
+<li><strong>Duration:</strong> long-term anticoagulation is suggested even after VTE with <strong>minor provoking factors</strong> in triple-positive patients (BSH 2C).</li>
+<li><strong>Asymptomatic triple-positive carriers</strong> (no APS by criteria): thromboprophylaxis in high-risk situations such as surgery or immobility; hydroxychloroquine considered case by case; aggressive control of cardiovascular risk factors and counseling against estrogen; risk assessment for antenatal and/or postpartum prophylaxis in pregnancy. BSH does <strong>not</strong> routinely recommend low-dose aspirin for primary prevention (2B); EULAR 2019, by contrast, recommends low-dose aspirin for high-risk-profile carriers — the two disagree, so document the reasoning.</li>
+<li>→ For non-APS VTE, the DOAC is the usual agent (apixaban is the most commonly used in practice — see <a href="../stroke/cerebral-venous-thrombosis/">Cerebral venous thrombosis</a> for the house DOAC discussion). DOAC doses are <strong>not</strong> restated here — see the VTE/CVT treatment pages.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-2-inherited-thrombophilia-positive-after-a-first-unprovoked-vte-usu">
+<p aria-level="3" class="admonition-title" role="heading">Step 2 — inherited thrombophilia positive after a first unprovoked VTE: usually no change</p>
+<ul>
+<li><strong>Heterozygous FVL or prothrombin G20210A:</strong> usually <strong>does not change duration or drug choice</strong>. It may matter for counseling, pregnancy/hormonal exposures, and sometimes relatives — but the VTE itself, not the mutation, is usually driving the decision for extended therapy.</li>
+<li><strong>Protein C, protein S, or antithrombin deficiency:</strong> potentially more consequential for family counseling/testing, pregnancy, prophylaxis during transient high-risk situations, and assessment of unusual or recurrent thrombosis — but after a first conventional unprovoked proximal DVT/PE, the indication for extended anticoagulation usually already exists independent of the result.</li>
+<li><strong>Confirm the deficiency first:</strong> a reported deficiency must be biologically credible and appropriately confirmed (repeat off confounders), because acute thrombosis and anticoagulant therapy confound these assays.</li>
+<li><strong>The exception within the exception:</strong> if the patient has unprovoked VTE <strong>and high bleeding risk</strong> and is leaning toward stopping, a positive result — especially AT/PC/PS deficiency, which carries higher recurrence risk — may tip the decision toward extended therapy.</li>
+</ul>
+</div>
+<div class="admonition orderset" id="note-step-3-provoked-vte-with-a-positive-test-or-a-known-familial-defect-exte">
+<p aria-level="3" class="admonition-title" role="heading">Step 3 — provoked VTE with a positive test, or a known familial defect: extend or prevent</p>
+<ul>
+<li><strong>Provoked VTE (nonsurgical major transient risk factor, pregnancy/postpartum, COC-associated) with thrombophilia found:</strong> continue anticoagulation <strong>indefinitely</strong> rather than stopping after primary treatment. Conditional recommendation, very-low-certainty evidence — largely modeling, not direct RCTs — and the most debated part of the 2023 guideline.</li>
+<li><strong>Family planning — hormonal contraception/HRT:</strong> for a woman with a family history of VTE and a <strong>known familial antithrombin, protein C, or protein S deficiency</strong>, test for the known familial defect; if positive, <strong>avoid combined oral contraceptives</strong> and use the result when considering HRT. Do <strong>not</strong> test solely for known heterozygous FVL or prothrombin mutation in the family to decide COCs/HRT.</li>
+<li><strong>Family planning — pregnancy:</strong> testing can change antepartum/postpartum prophylaxis when there is a known <strong>high-risk familial thrombophilia</strong> — ASH specifically supports selective testing in families with antithrombin deficiency, homozygous FVL, or combined FVL + prothrombin mutation (a positive result can lead to antepartum prophylaxis); postpartum testing/prophylaxis applies to a somewhat broader set including protein C/S deficiencies. For a woman who has <strong>already had VTE</strong>, her own history already calls for avoiding estrogen and giving antepartum/postpartum prophylaxis whatever the test shows — the main value of testing is for <strong>asymptomatic female relatives</strong> considering estrogen or pregnancy.</li>
+<li><strong>Unaffected relatives:</strong> testing is most useful when the family has a <strong>specific, known, high-risk defect</strong>. If a first-degree relative has confirmed antithrombin, protein C, or protein S deficiency, selective testing can influence thromboprophylaxis during otherwise minor transient risks (immobilization, illness). A family history of heterozygous FVL or prothrombin G20210A generally does <strong>not</strong> justify testing to decide prophylaxis around minor risk factors.</li>
+</ul>
+</div>
+<div class="admonition warning" id="note-avoid">
+<p aria-level="3" class="admonition-title" role="heading">Avoid</p>
+<ul>
+<li><strong>Ordering MTHFR and acting on it</strong> — a positive MTHFR variant is not a thrombophilia and must not extend anticoagulation, trigger family screening, or change contraception decisions.</li>
+<li><strong>Using a negative panel as reassurance to stop anticoagulation</strong> after an otherwise unprovoked VTE — ASH explicitly modeled that strategy and rejected it.</li>
+<li><strong>Using a positive inherited test to extend anticoagulation after a first unprovoked VTE</strong> — the unprovoked event itself already usually justifies considering indefinite therapy.</li>
+<li><strong>Starting or continuing a DOAC in triple-positive APS</strong> — especially rivaroxaban, especially with arterial disease.</li>
+<li><strong>Testing functional assays during the acute event or on interfering anticoagulants and calling the result a hereditary deficiency</strong> — repeat off confounders first.</li>
+<li><strong>Ordering the inherited panel for arterial thrombosis</strong> — send the APS panel instead.</li>
+</ul>
+</div>
+<div class="admonition tip" id="note-tricare-verified-rules-and-the-current-form">
+<p aria-level="3" class="admonition-title" role="heading">TRICARE — verified rules and the current form</p>
+<p>Determine outpatient drug coverage separately from emergency stroke treatment. Anticoagulant, antiplatelet, lipid-drug, dose and quantity rules are product/indication specific; do not infer “no <abbr title="Prior Authorization">PA</abbr>” from generic status. Reversal agents and inpatient reperfusion use the facility pathway. Medical authorization for procedures is distinct from pharmacy coverage.</p>
+<p><a href="../military/tricare/">Current <abbr title="Prior Authorization">PA</abbr>/MN details, benefit routing and packet</a> · <a href="https://www.express-scripts.com/frontend/open-enrollment/tricare/fst">Live Formulary Search</a>. Check the exact product, beneficiary and venue on the prescribing date.</p>
+</div>
+<h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Admit vs discharge is driven by the thrombotic event, not the panel</strong> — PE with hemodynamic compromise, extensive DVT, CVT with hemorrhage or depressed consciousness, and splanchnic thrombosis with bowel ischemia admit; a stable first DVT/PE with reliable follow-up can go home on anticoagulation.</li>
+<li><strong>Follow-up:</strong> repeat/confirmatory testing at <strong>≥12 weeks</strong> for APS persistence (LA, aCL, anti-β2GPI) and at <strong>≥3 months</strong> for protein C/S/antithrombin. Hematology referral for APS, triple positivity, unusual-site thrombosis, or a confirmed deficiency. Document the provoked/unprovoked classification — it, not the panel, drives the duration decision.</li>
+<li><strong>Counseling points:</strong> a positive inherited test after unprovoked VTE does not make the patient "more clot-prone" in a way that changes their own treatment — its value is mostly for family planning and relatives. A negative test does not make them low-risk.</li>
+</ul>
+<div class="admonition military" id="note-military-medicine-duty-retention-and-deployment">
+<p aria-level="3" class="admonition-title" role="heading">Military medicine — duty, retention and deployment</p>
+<ul>
+<li><strong>Profile / function:</strong> Restrict hazardous duties while evaluating a new vascular event; document residual vision, strength, language, cognition, recurrence risk and bleeding risk.</li>
+<li><strong>Retention / <abbr title="Medical Evaluation Board">MEB</abbr>–<abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>:</strong> <abbr title="Department of Defense Instruction">DoDI</abbr> V2 <strong>5.26.b</strong> and Army <strong>3-31f</strong> guide cerebrovascular retention assessment. Workup for a clotting disorder alone does not establish a permanent disability. Use the <a href="../military/deployability/">retention framework</a>; permanent P3/4 does not by itself select <abbr title="Disability Evaluation System">DES</abbr> versus <abbr title="Military Occupational Specialty Administrative Retention Review">MAR2</abbr>.</li>
+<li><strong>Deployment / medications:</strong> Therapeutic anticoagulation is a major CENTCOM exclusion; nonaspirin antiplatelets create a separate waiver issue. Do not stop indicated treatment to make a member deployable. See <a href="../military/deployment-medications/">the disease AND drug screen</a> for the current CENTCOM rules and waiver packet.</li>
+<li><strong>Special duty:</strong> flight, diving and other special assignments have separate standards and waiver authorities; a general duty profile does not clear them.</li>
+<li><strong><abbr title="Line of Duty">LOD</abbr> / <abbr title="Existed Prior To Service">EPTS</abbr>:</strong> document onset, duty status, exposures and aggravation objectively. The designated authority determines <abbr title="Line of Duty">LOD</abbr>/<abbr title="Existed Prior To Service">EPTS</abbr>; neither in-service diagnosis nor a genetic finding settles it automatically.</li>
+</ul>
+</div>
+<hr/>
+<h2 id="discover-evidence-brief">📚 Discover — evidence brief<a class="headerlink" href="#discover-evidence-brief" title="Permanent link">¶</a></h2>
+<p><em>Written from primary guidelines and trials; source articles are a reading list, not copied.</em></p>
+<ul>
+<li><strong>ASH 2023 is the anchor, and its logic is counterintuitive on purpose.</strong> The guideline recommends <em>against</em> testing after unprovoked VTE — not because the tests are useless, but because indefinite anticoagulation is already the plan, so the result cannot change it. Testing is suggested exactly where the default is to <em>stop</em>: nonsurgical major transient risk factors, pregnancy/postpartum, COC-associated VTE, and CVT/splanchnic thrombosis where stopping is planned. <strong>Test only when the result has a plausible management consequence.</strong></li>
+<li><strong>MTHFR is out.</strong> ASH, ACMG (2025 technical standard), ISTH-affiliated consensus, ACOG, and BSH all agree: MTHFR C677T/A1298C is not associated with VTE, is present in up to 45% of people, and should be removed from panels. A positive result must not be labeled a thrombophilia or used to extend anticoagulation.</li>
+<li><strong>APS is the exception that changes the drug, not just the duration.</strong> The 2023 ACR/EULAR criteria are weighted (≥3 clinical + ≥3 laboratory points, entry criterion, 3-year window, persistence ≥12 weeks) and deliberately trade sensitivity (84%) for specificity (99%). Triple positivity — persistent LA + aCL + anti-β2GPI — is the highest-risk serologic profile, and it means <strong>warfarin (INR 2–3), not a DOAC</strong>: DOACs carried ~5-fold higher odds of arterial events, mainly stroke, than warfarin across RCTs. BSH (1B) and EULAR (against rivaroxaban) and the 2026 ACC statement all point the same way.</li>
+<li><strong>Timing is half the test.</strong> DNA tests and aCL/anti-β2GPI ELISAs can be sent anytime; protein C, protein S, antithrombin, and lupus anticoagulant cannot be trusted acutely or on anticoagulation. Warfarin falsely lowers protein C/S; heparin lowers antithrombin; DOACs cause false-positive lupus anticoagulants and can falsely raise clot-based protein C/S. The two-stage approach (DNA + antibodies now, functional tests later) is the practical fix.</li>
+<li><strong>The family-planning use is the clearest one.</strong> Testing a known familial high-risk defect (antithrombin, protein C, or protein S deficiency) changes contraception, HRT, and pregnancy prophylaxis — for the patient and for asymptomatic relatives. Heterozygous FVL/prothrombin alone does not justify testing for those decisions, and population screening before COCs is strongly discouraged.</li>
+</ul>
+<p><strong>Key sources:</strong> ASH 2023 thrombophilia testing guideline (Middeldorp et al.); 2023 ACR/EULAR APS classification criteria (Barbhaiya et al.); ACMG 2025 MTHFR technical standard; BSH APS guidance; ISTH SSC laboratory guidance.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">¶</a></h2>
+<ol>
+<li>Middeldorp S, Nieuwlaat R, Baumann Kreuziger L, et al. <a href="https://doi.org/10.1182/bloodadvances.2023010177"><em>American Society of Hematology 2023 guidelines for management of venous thromboembolism: thrombophilia testing. Blood Advances. 2023;7(22):7101-7138.</em></a> — The anchor: Recommendation 1 (do not test to guide duration after unprovoked VTE), Recs 3–5 (test for nonsurgical major transient / pregnancy / postpartum / COC-associated VTE), Recs 7–10 (CVT/splanchnic — test only if stopping is planned).</li>
+<li>Barbhaiya M, Zuily S, Naden R, et al. <em>The 2023 ACR/EULAR Antiphospholipid Syndrome Classification Criteria. Arthritis &amp; Rheumatology / Annals of the Rheumatic Diseases. 2023.</em> — Weighted criteria: entry criterion, ≥3 clinical + ≥3 laboratory points, titer thresholds 40–79 / ≥80 units, persistence ≥12 weeks, 3-year window.</li>
+<li>Knight JS, Erkan D. <em>Rethinking antiphospholipid syndrome to guide future management and research. Nature Reviews Rheumatology. 2024.</em> — Triple positivity as the highest-risk serologic phenotype; IgG vs IgM isotype risk.</li>
+<li>American College of Medical Genetics and Genomics. <em>MTHFR technical standard. 2025.</em> — Routine MTHFR testing not recommended for thrombophilia, recurrent pregnancy loss, or reproductive carrier screening.</li>
+<li>British Society for Haematology. <em>Guideline on antiphospholipid syndrome / thrombophilia testing.</em> — Against starting DOACs in triple-positive APS (1B); aPL screening after unprovoked VTE (Grade 1B); long-term anticoagulation even after VTE with minor provoking factors in triple-positive patients (2C); no routine low-dose aspirin for primary prevention (2B).</li>
+<li>ISTH Scientific and Standardization Committee. <em>Laboratory detection and interpretation of antiphospholipid antibodies (2024/2025 update).</em> — Assay-specific local cutoffs (&gt;99th percentile); LA per ISTH methodology; aPS/PT and anti-domain-I β2GPI not routine first-line assays.</li>
+<li>Connors JM. <em>Thrombophilia testing and venous thrombosis. New England Journal of Medicine. 2017.</em> — NEJM testing algorithm (Figure 1, September 21, 2017): who to test after a first VTE; washout intervals (warfarin ≥2 weeks; DOACs ≥5 half-lives).</li>
+<li><a href="../military/tricare/">Official TRICARE sources, retrieved forms and access limits</a>.</li>
+</ol>
+<p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
+    <aside aria-label="On this page">
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-step-2-send-later-functional-tests-off-interfering-anticoagulants">Retesting</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
+      <a href="#note-red-flags-dont-let-the-workup-delay-the-treatment" class="toc">Red flags — don&#39;t let the workup delay the treatment</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#the-valid-panel-order-these-and-only-these" class="toc">The valid panel — order these, and only these</a><a href="#antiphospholipid-syndrome-2023-acreular-classification-criteria" class="toc">Antiphospholipid syndrome — 2023 ACR/EULAR classification criteria</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#note-step-1-send-now-valid-anytime-even-anticoagulated" class="toc">Step 1 — send now (valid anytime, even anticoagulated)</a><a href="#note-step-2-send-later-functional-tests-off-interfering-anticoagulants" class="toc">Step 2 — send later (functional tests, off interfering anticoagulants)</a><a href="#note-step-3-unusual-site-thrombosis-extras-when-cvt-or-splanchnic-thrombosis" class="toc">Step 3 — unusual-site thrombosis extras (when CVT or splanchnic thrombosis, or cytopenias/hemolysis)</a><a href="#how-each-anticoagulant-distorts-each-test" class="toc">How each anticoagulant distorts each test</a><a href="#do-not-order" class="toc">Do NOT order</a><a href="#management" class="toc">Management</a><a href="#note-step-1-thrombotic-aps-especially-triple-positive-warfarin-not-a-doac" class="toc">Step 1 — thrombotic APS, especially triple-positive: warfarin, not a DOAC</a><a href="#note-step-2-inherited-thrombophilia-positive-after-a-first-unprovoked-vte-usu" class="toc">Step 2 — inherited thrombophilia positive after a first unprovoked VTE: usually no change</a><a href="#note-step-3-provoked-vte-with-a-positive-test-or-a-known-familial-defect-exte" class="toc">Step 3 — provoked VTE with a positive test, or a known familial defect: extend or prevent</a><a href="#note-avoid" class="toc">Avoid</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+    </aside>
+  </div>
+
+<footer class="foot">
+  <span>Educational decision support · Adult doses unless specified. Verify current guidance and local protocols.</span>
+  <a href="../evidence-review/">Review policy</a>
+</footer>
+</main>
+</body>
+</html>
