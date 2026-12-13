@@ -252,7 +252,7 @@
         "NIHSS pictures",
         "NIHSS PDF"
       ],
-      "note": "Stroke · compact scale",
+      "note": "Current cards and compact scoring guide",
       "key": "nihss"
     },
     {
@@ -667,17 +667,22 @@
       "aliases": [
         "headache",
         "headaches",
-        "head pain"
+        "head pain",
+        "headache disorder",
+        "headache disorders",
+        "general headache",
+        "HA"
       ],
       "note": "Red flags and secondary causes"
     },
     {
-      "label": "Headache after TBI",
+      "label": "TBI headache · concussion care",
       "href": "tbi/headache/",
       "aliases": [
-        "TBI headache",
-        "post traumatic headache",
-        "headache after concussion"
+        "tbi headache",
+        "headache after tbi",
+        "headache after concussion",
+        "concussion headache"
       ],
       "note": "Traumatic brain injury"
     },
@@ -824,6 +829,182 @@
         "platelets LP"
       ],
       "note": "Defer, image or proceed"
+    },
+    {
+      "label": "Post-traumatic headache",
+      "href": "headache/post-traumatic/",
+      "aliases": [
+        "post traumatic headache",
+        "posttraumatic headache",
+        "PTH"
+      ],
+      "note": "Diagnosis and treatment after injury"
+    },
+    {
+      "label": "Migraine",
+      "href": "headache/migraine/",
+      "aliases": [
+        "migraine",
+        "migraines",
+        "migraine headache"
+      ],
+      "note": "Headache disorders"
+    },
+    {
+      "label": "Movement disorders",
+      "href": "movement-disorder/",
+      "aliases": [
+        "movement",
+        "movement disorders",
+        "movement disorder"
+      ],
+      "note": "Overview and triage"
+    },
+    {
+      "label": "Dementia and cognitive impairment",
+      "href": "dementia/",
+      "aliases": [
+        "dementia",
+        "cognitive impairment",
+        "memory loss",
+        "dementias"
+      ],
+      "note": "Cognitive assessment"
+    },
+    {
+      "label": "Seizures and epilepsy",
+      "href": "seizure/",
+      "aliases": [
+        "epilepsy",
+        "seizure disorders",
+        "seizures"
+      ],
+      "note": "Seizure assessment and treatment"
+    },
+    {
+      "label": "Cholesterol after ischemic stroke",
+      "href": "stroke/prevention/#lipids",
+      "aliases": [
+        "statin",
+        "lipids",
+        "LDL",
+        "statins",
+        "PCSK9",
+        "ezetimibe",
+        "rosuvastatin",
+        "atorvastatin",
+        "cholesterol",
+        "zetia",
+        "crestor",
+        "lipitor"
+      ],
+      "note": "Statin choice, LDL goals and next steps"
+    },
+    {
+      "label": "Stroke prevention",
+      "href": "stroke/prevention/",
+      "aliases": [
+        "stroke prevention",
+        "secondary stroke prevention"
+      ],
+      "note": "Primary and secondary prevention"
+    },
+    {
+      "label": "Transient ischemic attack",
+      "href": "stroke/tia/",
+      "aliases": [
+        "TIA",
+        "transient ischemic attack"
+      ],
+      "note": "Urgent assessment"
+    },
+    {
+      "label": "Intracerebral hemorrhage",
+      "href": "stroke/intracerebral-hemorrhage/",
+      "aliases": [
+        "ICH",
+        "hemorrhagic stroke",
+        "intracerebral hemorrhage"
+      ],
+      "note": "Emergency treatment"
+    },
+    {
+      "label": "Subarachnoid hemorrhage",
+      "href": "stroke/subarachnoid-hemorrhage/",
+      "aliases": [
+        "SAH",
+        "subarachnoid hemorrhage"
+      ],
+      "note": "Emergency treatment"
+    },
+    {
+      "label": "Traumatic brain injury",
+      "href": "tbi/",
+      "aliases": [
+        "TBI",
+        "concussion",
+        "head trauma"
+      ],
+      "note": "Assessment and return to duty"
+    },
+    {
+      "label": "Multiple sclerosis",
+      "href": "ms/",
+      "aliases": [
+        "MS",
+        "multiple sclerosis"
+      ],
+      "note": "Diagnosis and treatment"
+    },
+    {
+      "label": "Parkinson disease",
+      "href": "movement-disorder/#starting-treatment-for-parkinson-disease",
+      "aliases": [
+        "parkinson",
+        "parkinsons",
+        "PD",
+        "parkinson disease",
+        "parkinsons disease"
+      ],
+      "note": "Movement disorders"
+    },
+    {
+      "label": "Movement emergencies",
+      "href": "movement-disorder/#inpatient-emergencies-act-now",
+      "aliases": [
+        "movement emergencies"
+      ],
+      "note": "Movement disorders"
+    },
+    {
+      "label": "Tardive dyskinesia",
+      "href": "movement-disorder/#tardive-dyskinesia-vmat2-inhibitors",
+      "aliases": [
+        "tardive dyskinesia",
+        "TD"
+      ],
+      "note": "Movement disorders"
+    },
+    {
+      "label": "Huntington chorea",
+      "href": "movement-disorder/#huntingtons-disease-chorea-vmat2-inhibitors",
+      "aliases": [
+        "huntingtons",
+        "huntington",
+        "chorea"
+      ],
+      "note": "Movement disorders"
+    },
+    {
+      "label": "Atypical parkinsonism",
+      "href": "movement-disorder/#atypical-parkinsonism-msa-psp-cbs-the-discriminator-table",
+      "aliases": [
+        "atypical parkinsonism",
+        "PSP",
+        "MSA",
+        "CBS"
+      ],
+      "note": "Movement disorders"
     }
   ]
 }

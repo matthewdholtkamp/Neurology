@@ -1,6 +1,6 @@
 # Transient ischemic attack (TIA)
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** a **transient** focal neurologic deficit from brain/retinal ischemia **without
 infarction** — a warning shot, not a benign event. The stroke that follows is **preventable**, and
@@ -55,7 +55,7 @@ risk → admit / urgent work-up.***
 1. **Confirm TIA vs stroke vs mimic**; get a **glucose** and a focused exam.
 2. **Risk-stratify** (ABCD², dual/crescendo pattern, known AF/carotid disease).
 3. **Complete the same-day work-up** (order set).
-4. **Start antithrombotic + statin now** (below) — before results are all back.
+4. **After hemorrhage exclusion**, choose antithrombotic therapy by mechanism and bleeding risk. Start indicated [lipid therapy](prevention.md#lipids) during the initial evaluation.
 5. **Mechanism-directed prevention:** AF → **assess anticoagulation and valve status**; symptomatic carotid → **revascularize
    within 2 weeks**; ESUS → monitoring.
 6. **Disposition:** admit high-risk; otherwise a **rapid-access TIA pathway** with prevention started.
@@ -85,7 +85,7 @@ risk → admit / urgent work-up.***
           White and ~60% of East Asian patients; benefit concentrated in the **first week** and in
           *lower*-risk carriers), if genotyping is available.
     - **Lower-risk noncardioembolic TIA** → single antiplatelet if eligible (e.g., aspirin 81 mg PO daily after the initial dose).
-    - **Atherosclerotic disease** → start a high-intensity statin if appropriate (e.g., atorvastatin 80 mg PO daily). [US LDL-C goals](https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia/top-things-to-know) are **<55 mg/dL** for very-high-risk ASCVD and **<70 mg/dL** for other clinical ASCVD. Recheck and intensify if needed.
+    - **Atherosclerotic disease** → start a high-intensity statin if appropriate (e.g., atorvastatin 80 mg PO daily). [US LDL-C goals](https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia/top-things-to-know) are **<55 mg/dL** for very-high-risk ASCVD and **<70 mg/dL** for other clinical ASCVD. Recheck in **4–12 weeks**. [Statin selection, ezetimibe and PCSK9 criteria](prevention.md#lipids).
     - **Blood pressure** control toward **<130/80** once stable.
     - **Full detail + the mechanism-by-mechanism playbook: [Stroke prevention page](prevention.md).**
 

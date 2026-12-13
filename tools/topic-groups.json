@@ -1,0 +1,115 @@
+{
+  "Headache disorders": [
+    "headache/",
+    "headache/migraine/",
+    "headache/cluster-tac/",
+    "headache/trigeminal-neuralgia/",
+    "headache/medication-overuse/",
+    "headache/new-daily-persistent/",
+    "headache/post-traumatic/"
+  ],
+  "Stroke & vascular neurology": [
+    "stroke/",
+    "stroke/tia/",
+    "stroke/intracerebral-hemorrhage/",
+    "stroke/subarachnoid-hemorrhage/",
+    "stroke/cerebral-venous-thrombosis/",
+    "stroke/cervical-artery-dissection/",
+    "stroke/carotid-disease/",
+    "stroke/cerebral-amyloid-angiopathy/",
+    "stroke/prevention/",
+    "hypercoag-workup/"
+  ],
+  "Seizures & epilepsy": [
+    "seizure/",
+    "seizure/asm/",
+    "seizure/epilepsy-syndromes/",
+    "presentation/spells/"
+  ],
+  "Movement disorders": [
+    "movement-disorder/",
+    "presentation/tremor/",
+    "presentation/gait-ataxia/"
+  ],
+  "Dementia & cognition": [
+    "dementia/",
+    "dementia/alzheimers/",
+    "dementia/lewy-body/",
+    "dementia/frontotemporal/",
+    "dementia/vascular/",
+    "dementia/rapidly-progressive/",
+    "presentation/transient-amnesia/"
+  ],
+  "Neurocritical care": [
+    "neurocritical-care/coma-workup/",
+    "neurocritical-care/ams-workup/",
+    "neurocritical-care/increased-icp/",
+    "neurocritical-care/post-cardiac-arrest/",
+    "neurocritical-care/brain-death/"
+  ],
+  "Head injury & concussion": [
+    "tbi/",
+    "tbi/headache/",
+    "tbi/seizures/",
+    "tbi/cognitive/",
+    "tbi/vestibular/",
+    "tbi/vision/",
+    "tbi/sleep/",
+    "tbi/mood-ptsd/",
+    "tbi/autonomic/",
+    "tbi/neuroendocrine/",
+    "tbi/pain-substance/"
+  ],
+  "MS & neuroimmunology": [
+    "ms/",
+    "ms/nmosd/",
+    "ms/mogad/",
+    "immunotherapy-order-sets/"
+  ],
+  "Neuromuscular disorders": [
+    "presentation/acute-weakness/",
+    "nmj/",
+    "nmj/lems/",
+    "nmj/botulism/",
+    "nmj/nerve-agent/",
+    "myopathy/",
+    "motor-neuron-disease/"
+  ],
+  "Peripheral nerves & spine": [
+    "presentation/peripheral-neuropathy/",
+    "cidp/",
+    "acute-myelopathy/",
+    "radiculopathy-plexopathy/"
+  ],
+  "Infections & neuro-oncology": [
+    "neuroinfections/",
+    "neuro-oncology/"
+  ],
+  "Dizziness, vision & sleep": [
+    "presentation/dizziness/",
+    "presentation/neuro-ophthalmology/",
+    "presentation/sleep/"
+  ],
+  "Exam, EEG & diagnostic tests": [
+    "presentation/",
+    "presentation/neuro-exam/",
+    "presentation/lumbar-puncture/",
+    "presentation/eeg/",
+    "presentation/incidental-mri/"
+  ],
+  "Pediatrics & pregnancy": [
+    "presentation/pediatric-neurology/",
+    "presentation/pregnancy-postpartum/"
+  ],
+  "Military medicine & TRICARE": [
+    "military/deployability/",
+    "military/deployment-medications/",
+    "military/deployed-neurology/",
+    "military/special-duty-reserve/",
+    "military/tricare/"
+  ],
+  "About the guide": [
+    "evidence-review/",
+    "contributing/"
+  ]
+}

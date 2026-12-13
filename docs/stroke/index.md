@@ -16,18 +16,16 @@
 ## Acute stroke checklist — what I want done, in order
 
 !!! orderset "Code stroke — the sequence"
-    1. **LKW + glucose** — the two numbers that gate everything.
-    2. **Focused exam + NIHSS** (compact scale below). Note anticoagulant/antiplatelet use.
-    3. **STAT non-contrast CT head; CTA head & neck** (skip CTA only if true contrast contraindication
-       — most kidneys tolerate it, don't wait on a creatinine in a code).
+    1. **Activate the stroke team now.** Check airway, glucose and BP. Record last known well, discovery time, baseline function and the last dose of any anticoagulant. Correct hypoglycemia and reassess immediately.
+    2. **Focused exam + [NIHSS and cards](#compact-nihss-rapid-field-version).** What can the patient no longer do? A low score can still be disabling.
+    3. **Noncontrast head CT now.** For suspected large-vessel occlusion, obtain CTA head and neck urgently and alert the thrombectomy team. Do not delay eligible IV thrombolysis for CTA, perfusion studies or transfer.
     4. **Labs** (do not delay reperfusion for routine results **unless history or examination raises
        concern for anticoagulant exposure, thrombocytopenia, or coagulopathy**): CBC/platelets, PT/INR/aPTT, BMP, troponin, type
        & screen, hCG if applicable; **ECG + telemetry**.
     5. **Two large-bore IVs.** Use the **pathway-specific BP targets** below (labetalol 10–20 mg
        IV or nicardipine gtt 5–15 mg/h).
     6. **Weigh the patient** in parallel. Confirm the dose against the stroke protocol before the bolus.
-    7. **Reperfusion decision** — thrombolysis? thrombectomy? both? (below). **Consent in parallel,
-       don't let it delay the bolus.**
+    7. **Disabling deficit within 4.5 h** → check [IV thrombolysis eligibility](#reperfusion-step-1-iv-thrombolysis) immediately. BP must be **<185/110** before IVT. For wake-up, unknown or later onset, assess imaging-based eligibility urgently. Evaluate for thrombectomy in parallel, including selected patients out to 24 h.
     8. **If LVO:** activate neuro-interventional / arrange transfer **immediately** — in parallel with
        giving lytic ("drip and ship").
 
@@ -44,17 +42,24 @@
 
 ### Compact NIHSS (rapid field version)
 
-**[Open the official NINDS NIH Stroke Scale](https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale)** · [View the updated picture and naming items in Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10832390/#F1). Use the full instrument and its instructions for formal scoring.
+**NIHSS cards · English** — open the requested page in the [2025 LERN stroke packet](https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=8). If your viewer starts at the cover, swipe to pages **8–11**.
 
-A fast, practical aid — not a substitute for the formal 15-item NIHSS you'll document.
+<div class="nihss-cards" markdown="span">
+[8 · Picture](https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=8)
+[9 · Naming](https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=9)
+[10 · Sentences](https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=10)
+[11 · Words](https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=11)
+</div>
+
+Use the [NINDS scoring instructions](https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale) for the full exam. The picture is **Precarious Painter** and the naming sheet starts with a bucket and bicycle. [Published picture and naming sheet](https://pmc.ncbi.nlm.nih.gov/articles/PMC10832390/#F1). Show one card at a time without coaching. Use this packet for stimuli only.
 
 | Domain | Quick check |
 |---|---|
-| **1a–1c LOC** | Alert / drowsy / stupor; month + age; blink eyes + squeeze hand |
+| **1a–1c LOC** | Alert / drowsy / stupor; month + age; open then close eyes, grip then release the nonparetic hand |
 | **2 Gaze** | Eyes midline, partial gaze palsy, or forced deviation |
 | **3 Visual fields** | Full / partial / complete / bilateral hemianopia |
 | **4 Facial palsy** | Symmetric / minor / partial / complete |
-| **5–6 Motor arm/leg** | Test each arm for 10 s at **90° sitting or 45° supine**. Test each leg supine for 5 s at 30°. Use the [official scoring instructions](https://cpr.heart.org/-/media/Data-Import/downloadables/5/2/3/NIH-Stroke-Scale-UCM_490144.pdf#page=2) |
+| **5–6 Motor arm/leg** | Test each arm for 10 s at **90° sitting or 45° supine**. Test each leg supine for 5 s at 30°. |
 | **7 Ataxia** | Finger-nose, heel-shin — out of proportion to weakness |
 | **8 Sensory** | Pinprick: normal / mild / severe loss |
 | **9 Language** | Aphasia: none / mild / severe / mute-global |
@@ -154,13 +159,13 @@ Two independent decisions, made in parallel — **a patient can get both:**
     - **Generally withhold antithrombotics for 24 h** and check follow-up imaging first. Any compelling exception requires stroke-team assessment.
     - **Avoid for 24 h:** central lines, arterial sticks, NG tube, urinary catheter, LP (or any
       non-compressible puncture).
-    - **A statin is fine to start** (high-intensity — see secondary prevention).
+    - For atherosclerotic stroke, [select lipid therapy](#secondary-prevention-start-it-before-discharge) during admission once swallowing or enteral access is safe.
     - **Repeat non-contrast CT at 24 h** before starting antithrombotics. **Any acute decline → STAT CT** (think symptomatic hemorrhage).
 
 !!! danger "Symptomatic ICH after thrombolysis — stop and reverse"
     Sudden decline, new headache, vomiting, or BP spike within 24 h:
 
-    1. **STOP the lytic infusion.** **STAT non-contrast CT.**
+    1. **Stop alteplase if still infusing.** Tenecteplase is a completed bolus. Alert the stroke team now. **STAT non-contrast CT.**
     2. **Labs:** CBC/platelets, PT/INR/aPTT, **fibrinogen**, type & cross; repeat q2–4 h until stable.
     3. **If symptomatic intracranial bleeding is confirmed**, activate the post-lysis hemorrhage protocol. Give **cryoprecipitate 10 units IV over 10–30 min**, recheck fibrinogen and redose to maintain **≥150 mg/dL**.
     4. **If cryoprecipitate is delayed or blood products cannot be used**, discuss **tranexamic acid 1 g IV over 10 min** immediately. This is an option under the reversal protocol, not an automatic second order. [AHA/ASA 2026, Table 5](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513)
@@ -199,10 +204,9 @@ mechanism-by-mechanism playbook lives on the [Stroke prevention page](prevention
 essentials to start in-hospital:
 
 !!! orderset "Before discharge — check indication and contraindications"
-    - **For clinical ASCVD**, consider high-intensity statin therapy such as **atorvastatin 80 mg PO daily** or **rosuvastatin 20–40 mg PO daily** if appropriate. Use the [risk-based goals](https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia/top-things-to-know) and **target LDL <55 mg/dL for very-high-risk ASCVD, otherwise <70 mg/dL**
-      (add ezetimibe ± PCSK9). Start in hospital.
-    - **Antithrombotic matched to mechanism** — single antiplatelet for most; **21-day DAPT** for
-      minor stroke/high-risk TIA (see above); **assess AF anticoagulation timing and valve status** (below);
+    - **Atherosclerotic stroke** → check lipids and start or continue high-intensity treatment during admission if tolerated. **Atorvastatin 80 mg PO daily** is a common choice. Consider **rosuvastatin 20 mg PO daily** for atorvastatin intolerance or a CYP3A4 interaction only after [checking interactions and dose limits](prevention.md#lipids). Avoid 20 mg with CrCl <30 off dialysis. The US label starts Asian patients at 5 mg.
+    - **Recheck LDL-C in 4–12 weeks** after starting or changing therapy. Aim for **<55 mg/dL** in very-high-risk ASCVD and **<70 mg/dL** in other clinical ASCVD. If above goal on a confirmed maximally tolerated statin, add **ezetimibe 10 mg PO daily** for a modest gap. For a larger gap or persistent elevation, consider a **PCSK9 monoclonal antibody**. [Risk criteria and escalation](prevention.md#lipids).
+    - **Antithrombotic matched to mechanism** — single antiplatelet for most; **21-day DAPT** only for eligible noncardioembolic minor stroke or high-risk TIA (see exclusions above); **assess AF anticoagulation timing and valve status** (below);
       never reflexively combine antiplatelet + anticoagulant.
     - **BP toward <130/80** once stable; **diabetes** (GLP-1/SGLT2i), **smoking cessation**, diet/
       exercise, weight.

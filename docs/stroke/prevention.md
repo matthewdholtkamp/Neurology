@@ -1,11 +1,11 @@
 # Stroke prevention — primary & secondary
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** two populations, one playbook run at different intensities — **primary** prevention
 (never had a stroke) and **secondary** prevention (prior ischemic stroke or TIA). Both are mostly
 relentless **risk-factor control**; **hypertension is the single highest-yield lever** in either
-column. Use the tabs below.
+column. For a recent atherosclerotic event, jump to [lipid treatment](#lipids).
 
 !!! danger "The three things that move the needle most"
     1. **Blood pressure** — the #1 modifiable risk factor for stroke, primary *and* secondary.
@@ -76,15 +76,14 @@ column. Use the tabs below.
     1. **Define the mechanism** (cardioembolic vs large-artery vs small-vessel vs ESUS) — it dictates
        the antithrombotic.
     2. **Antithrombotic:** antiplatelet **or** anticoagulant (never reflexively both).
-    3. **High-intensity statin → risk-based LDL goal:** **<55 mg/dL for very-high-risk ASCVD**; **<70 mg/dL for ASCVD not at very high risk** (2026 dyslipidemia guideline). Add ezetimibe/PCSK9 therapy as needed.
+    3. **High-intensity statin → risk-based LDL goal:** **<55 mg/dL for very-high-risk ASCVD**; **<70 mg/dL for ASCVD not at very high risk** (2026 dyslipidemia guideline). [Choose the agent by the reduction needed](#lipids).
     4. **BP <130/80.**
     5. **Diabetes / obesity** — GLP-1 RA or SGLT2i where indicated.
     6. **Mechanism-specific procedure** (carotid, PFO, LAAO).
     7. **Lifestyle + adherence** (the intervention patients most often drop).
 
     !!! orderset "Every patient (start in hospital)"
-        - **High-intensity statin — atorvastatin 80 mg** (or **rosuvastatin 20 mg**, up to 40);
-          **target LDL <55 mg/dL when very-high-risk ASCVD, otherwise <70 mg/dL**. TST supports the historical <70 target after atherosclerotic stroke; the **2026 dyslipidemia guideline** further stratifies ASCVD risk. Add **ezetimibe → PCSK9 inhibitor** when needed.
+        - **Atherosclerotic disease** → start or continue a maximally tolerated statin during admission. [Choose the statin, add-on and LDL recheck date](#lipids).
         - **BP <130/80** once stable; restart/optimize antihypertensives.
         - **Diabetes:** A1c control; **GLP-1 RA** for its **stroke** benefit. **SGLT2i is for HF/CKD
           — neutral on stroke** (use it for those indications, not as a stroke-prevention drug).
@@ -136,7 +135,7 @@ column. Use the tabs below.
         with an anticoagulant** unless there's a separate, explicit indication.
 
     !!! note "November 2026 update — asundexian (Sunharbo)"
-        **FDA-approved 9 November 2026** for adults with recent non-cardioembolic ischemic stroke (**NIHSS ≤15**) or high-risk TIA, **with antiplatelet therapy**. Dose **50 mg PO daily**. Stroke-team selection should address bleeding, liver function and interacting drugs. [FDA approval](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026).
+        **FDA-approved 9 November 2026** for adults with recent non-cardioembolic ischemic stroke (**NIHSS ≤15**) or high-risk TIA, **with antiplatelet therapy**. Dose **50 mg PO daily**. Stroke-team selection should address bleeding, liver function and interacting drugs. **Withhold for at least 24 h after thrombolysis** and review follow-up imaging before antithrombotics. [US prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f48aee87-69a8-45a6-afa5-0917807efb70).
 
         **OCEANIC-STROKE** found fewer ischemic strokes. Overall major bleeding rates were similar, with uncertainty around the estimate and higher GI-bleeding rates. A neutral major-bleeding comparison does not establish absence of bleeding risk. [Trial report](https://doi.org/10.1056/NEJMoa2513880).
 
@@ -146,6 +145,22 @@ column. Use the tabs below.
     1. Name the likely mechanism and check the post-lysis scan if applicable. Document drug, dose, contraindications and start date.
     2. If prescribing dual therapy, specify the indication, last day and which single agent continues. Give the patient and pharmacy the same dates.
     3. Assign follow-up for pending rhythm monitoring, vascular imaging, BP and lipid review.
+
+## Lipids after atherosclerotic stroke or TIA { #lipids }
+
+**During admission** — check the lipid panel, prior therapy, adherence, contraindications and interactions. For clinical ASCVD, aim for **≥50% LDL-C reduction** on high-intensity therapy if tolerated. For a purely cardioembolic event without atherosclerosis, assess lipid indications separately.
+
+| Decision | Action |
+|---|---|
+| Which statin? | **Atorvastatin 80 mg PO daily** is the stroke-trial regimen. Continue an effective tolerated regimen. Consider **rosuvastatin 20 mg PO daily** if atorvastatin is poorly tolerated or a CYP3A4 interaction limits it. Verify the specific interaction first. Both agents can interact. |
+| When is rosuvastatin 20 mg inappropriate? | For **CrCl <30 mL/min/1.73 m² off hemodialysis**, start **5 mg daily**, maximum **10 mg daily**. The US label also directs a **5 mg starting dose in Asian patients**. Check drug-specific limits before prescribing. |
+| What LDL-C goal? | **<55 mg/dL** at very high risk. Otherwise **<70 mg/dL** for clinical ASCVD. A TIA alone does not count as a major event in the very-high-risk definition. |
+| Above goal despite taking the maximum tolerated statin? | **Ezetimibe 10 mg PO daily** typically adds about **20–25%** lowering. If that will fall short or LDL-C remains elevated, discuss a **PCSK9 monoclonal antibody** such as evolocumab or alirocumab (about **60%** additional lowering). For very high risk, either or both can be added up front to the maximally tolerated statin. Check access and patient preference. |
+| When to recheck? | Order a lipid panel **4–12 weeks** after starting or changing therapy, then **every 6–12 months** once stable. Name who will act on it. If already above goal on established therapy, address intensification before discharge. |
+
+**Very high risk** means ≥2 major ASCVD events, or 1 major event plus ≥2 high-risk features. Major events include ischemic stroke, recent ACS within 12 months, prior MI distinct from that ACS and symptomatic peripheral artery disease. Features include age ≥65, prior PCI or CABG, current smoking, diabetes, hypertension, heart failure or LDL-C ≥100 mg/dL despite maximally tolerated statin plus ezetimibe.
+
+[2026 ACC/AHA dyslipidemia guideline](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001423) · [Stroke prevention](https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2021/06/02/18/08/2021-Guideline-for-the-Prevention-of-Stroke) · [ACC LDL estimates](https://tools.acc.org/LDL/) · [Statin interactions](https://www.medsafe.govt.nz/profs/PUArticles/March2014StatinsAndCYPInteractions.htm) · [Rosuvastatin label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ba31486-c9e7-4361-b658-5464dc9ebc14) · [Ezetimibe label](https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=5cbd9bce-e02d-440f-95d5-4eb958d2f4f3&type=display).
 
 ## The full acute-stroke workup and reperfusion algorithm
 

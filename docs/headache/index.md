@@ -6,6 +6,8 @@
 
 **Sudden maximal pain?** Go straight to the [thunderclap pathway](#thunderclap).
 
+[Migraine](migraine.md) · [Cluster and TACs](cluster-tac.md) · [Trigeminal neuralgia](trigeminal-neuralgia.md) · [Medication overuse](medication-overuse.md) · [New daily persistent](new-daily-persistent.md) · [Post-traumatic](post-traumatic.md)
+
 !!! danger "🚩 Red flags — the full SNNOOP10 screen (any hit changes your pathway)"
     | Flag | Worry | Do now |
     |---|---|---|

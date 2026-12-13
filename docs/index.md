@@ -152,7 +152,7 @@ For physicians, NPs, PAs and medics working within scope. Follow the bedside ste
 
 <div class="grid cards" markdown>
 
--   :material-head-flash:{ .lg .middle } **Headache**
+-   :material-head-flash:{ .lg .middle } **[Headache](headache/index.md)**
 
     ---
 

@@ -1,6 +1,6 @@
 # Acute myelopathy
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** acute spinal cord dysfunction — a syndrome, not a diagnosis. The first job is
 to exclude a compressive, vascular, or infectious cause that needs a surgeon or antibiotics
@@ -56,12 +56,11 @@ cases labeled "transverse myelitis," and an early MRI can be normal in infarctio
    voluntary anal contraction, and bladder/bowel symptoms. Re-examine serially, including
    before and after transport or intervention.
 2. **Image emergently — assume compression until proven otherwise.** [Urgent MRI of the clinically relevant spine](https://acsearch.acr.org/docs/69484/Narrative/) using noncontrast sequences, adding contrast per suspected cause and radiology protocol; image the **whole spine**
-   if cancer is suspected, because compression is often multilevel. If MRI is impossible,
-   use CT myelography. Notify neurology early and involve neurosurgery/spine surgery
+   if cancer is suspected, because compression is often multilevel. If MRI is contraindicated, discuss urgent alternatives with radiology and spine surgery. For [suspected metastatic cord compression](https://www.nice.org.uk/guidance/ng234/chapter/recommendations#imaging-investigations), obtain CT in that setting. Reserve myelography for selected unresolved cases at a specialist center. Notify neurology early and involve neurosurgery/spine surgery
    immediately when compression, hematoma, instability, or rapidly progressive deficits
    are suspected — those discussions proceed while the workup continues. If MRI or spinal
    surgery is unavailable, arrange urgent transfer.
-3. **Labs before MRI (do not let them delay it):** CBC, ESR/CRP, blood cultures if any
+3. **Draw labs in parallel. Do not delay MRI.** CBC, ESR/CRP, blood cultures if any
    infection risk, coagulation studies, glucose, electrolytes. B12/copper come later for
    subacute cases.
 4. **Treat the cause, in cause order:** compression → surgery/steroids/antibiotics per

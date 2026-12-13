@@ -22,17 +22,36 @@
     </div>
   </section>
 </div>
+{% for mode in ['all-topics', 'topics-az'] %}
+<section class="browse" id="{{ mode }}">
+  {{ cap("All topics","#home","On call") }}
+  <nav class="topic-mode" aria-label="Topic order">
+    <a href="#all-topics" {% if mode == 'all-topics' %}aria-current="page"{% endif %}>By category</a>
+    <a href="#topics-az" {% if mode == 'topics-az' %}aria-current="page"{% endif %}>A–Z</a>
+  </nav>
+  {% if mode == 'all-topics' %}
+  <div class="chapters">
+    {% for group in groups %}
+    <details class="chapter">
+      <summary>{{ group.label | e }}<span>{{ group.rows|length }}</span></summary>
+      {% for item in group.rows %}{{ row(item) }}{% endfor %}
+    </details>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="list">{% for item in topics %}{{ row(item) }}{% endfor %}</div>
+  {% endif %}
+</section>
+{% endfor %}
 {% for name,title,items in [
     ('symptoms','All symptoms',links.calls + links.symptoms),
-    ('all-topics','All topics',topics),
     ('military','Military medicine',links.military),
     ('tools','Doses & scales',links.tools)] %}
 <section class="browse" id="{{ name }}">
   {{ cap(title,"#home","On call") }}
   <div class="list">{% for item in items %}{{ row(item,name=='tools') }}{% endfor %}</div>
   {% if name == 'tools' %}
-    <a class="row" href="https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale">Official NIHSS · NINDS materials {{ icon("arr") }}</a>
-    <a class="row" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10832390/#F1">NIHSS · updated picture and naming items {{ icon("arr") }}</a>
+    <a class="row" href="https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=8">NIHSS cards · pages 8–11 {{ icon("arr") }}</a>
   {% endif %}
   {% if name == 'symptoms' %}
     <div class="cap"><h2>Tests &amp; results</h2></div>

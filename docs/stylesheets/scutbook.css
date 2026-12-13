@@ -1218,3 +1218,91 @@ dialog#searchbox .list {
 #figure-view button:disabled { opacity: .45; }
 .figure-pan { display: flex; flex: 1; overflow: auto; overscroll-behavior: contain; }
 .figure-pan img { display: block; flex: none; margin: auto; max-width: none; }
+/* Chapter directory and the optional alphabetical view share the same destinations. */
+.topic-mode {
+  display: flex;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 4px;
+  margin-bottom: 14px;
+}
+.topic-mode a {
+  display: grid;
+  place-items: center;
+  flex: 1;
+  min-height: 44px;
+  font-size: 16px;
+  font-weight: 650;
+  color: var(--dim);
+  border-radius: 8px;
+}
+.topic-mode a[aria-current] { background: var(--wash); color: var(--link); }
+.chapters {
+  display: grid;
+  align-items: start;
+  gap: 8px 14px;
+}
+@media(min-width: 760px) {
+  .chapters { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+.chapter {
+  min-width: 0;
+  margin: 0;
+  border-radius: 12px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: var(--shade);
+}
+.chapter summary {
+  display: flex;
+  gap: 12px;
+  padding: 14px 16px;
+  align-items: center;
+  list-style: none;
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.25;
+  min-height: 54px;
+  border-radius: 11px;
+}
+.chapter summary::-webkit-details-marker { display: none; }
+.chapter summary span {
+  margin-left: auto;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  color: var(--dim);
+}
+.chapter summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border: solid var(--link);
+  border-width: 0 2px 2px 0;
+  flex: none;
+  transform: translateY(-2px) rotate(45deg);
+}
+.chapter[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.chapter[open] summary { background: var(--wash); color: var(--link); }
+.chapter .row { border-top: 1px solid var(--line); font-size: 16px; }
+.chapter .row:first-of-type { color: var(--link); }
+.chapter .row:last-child { border-radius: 0 0 11px 11px; }
+.chapter summary:focus-visible { outline: 3px solid var(--link); }
+.nihss-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 12px 0;
+}
+.nihss-cards a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 650;
+  min-height: 48px;
+  padding: 8px;
+  background: var(--wash);
+  border-radius: 8px;
+}

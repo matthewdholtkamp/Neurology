@@ -11,6 +11,7 @@ from mkdocs.exceptions import PluginError
 
 ROOT = Path(__file__).resolve().parent.parent
 LINKS = json.loads((ROOT / "tools/navigation.json").read_text(encoding="utf-8"))
+GROUPS = json.loads((ROOT / "tools/topic-groups.json").read_text(encoding="utf-8"))
 ICONS = json.loads((ROOT / "tools/icons.json").read_text(encoding="utf-8"))
 TOOLS = {item["key"]: item for item in LINKS["tools"]}
 START = {item["href"].split("#")[0]: item["href"].split("#")[1] for item in LINKS["calls"]}
@@ -167,12 +168,23 @@ def topic_label(title):
 
 def on_page_context(context, page, config, nav):
     topics = []
+    groups = []
     if page.is_homepage:
         topics = [dict(label=topic_label(p.title), href=p.url) for p in nav.pages
                   if not p.is_homepage]
         # Sort en/em dashes like hyphens, but keep the spelling of the displayed label.
         topics.sort(key=lambda item: re.sub(r"[‐‑‒–—−]", "-", item["label"].casefold()))
-    context.update(guide=prepare_article(page), links=LINKS, tools=TOOLS, icons=ICONS, topics=topics)
+        by_url = {p["href"]: p for p in topics}
+        paths = [url for urls in GROUPS.values() for url in urls]
+        if sorted(paths) != sorted(by_url):
+            raise PluginError(f"Group every topic once. Check duplicates and {set(paths) ^ set(by_url)}")
+        for label, paths in GROUPS.items():
+            rows = [by_url[path] for path in paths]
+            if paths[0] == "movement-disorder/":
+                rows.extend(item for item in LINKS["lookups"] if item.get("note") == label)
+            groups.append(dict(label=label, rows=rows))
+    context.update(guide=prepare_article(page), links=LINKS, tools=TOOLS, icons=ICONS,
+                   topics=topics, groups=groups)
     return context
 
 

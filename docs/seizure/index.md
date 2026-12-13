@@ -20,8 +20,9 @@
 
 !!! orderset "Adult convulsive status — first 20 minutes"
     1. **Support airway and ventilation, monitor and check glucose now.** Correct hypoglycemia immediately. Add thiamine for deficiency risk without delaying glucose or seizure treatment.
-    2. **At 5 minutes or on recurrence without recovery**, count prior doses. Give **lorazepam 0.1 mg/kg IV (max 4 mg)**, which may be repeated once if still convulsing. **Without IV access** give **midazolam IM once** (10 mg if >40 kg, 5 mg if 13–40 kg).
-    3. **Ongoing seizures despite adequate benzodiazepine** → **levetiracetam 60 mg/kg IV (max 4,500 mg) over 10 min** or one of the alternatives in Step 2. Call neurology and ICU, arrange cEEG and treat the cause. If both lines fail, proceed to Step 3 immediately.
+    2. **Convulsing at 5 minutes or recurring without recovery** → count rescue doses already given. **Lorazepam 0.1 mg/kg IV (max 4 mg per dose, ≤2 mg/min)** or, without IV access, **midazolam IM once** (10 mg if >40 kg, 5 mg if 13–40 kg). Prepare the second-line load now.
+    3. **Reassess breathing and convulsions 5 min after dose 1.** If still seizing after IV lorazepam, repeat once at the [local protocol interval](#status-first-line) (US label 10–15 min). Count EMS doses. IM midazolam is a single dose in this algorithm.
+    4. **Ongoing seizures despite adequate benzodiazepine** → **levetiracetam 60 mg/kg IV (max 4,500 mg) over 10 min** or one of the alternatives in Step 2. Call neurology and ICU, arrange cEEG and treat the cause. If both lines fail, proceed to Step 3 immediately.
 
 **Full protocol and alternatives** — use this to expand the steps above. Count all doses already given.
 
@@ -40,12 +41,13 @@
 !!! orderset "Step 1 — First-line benzodiazepine (5–20 min) — give the FULL dose"
     **Convulsing at 5 minutes or recurring without recovery? Give one full dose now.** Count rescue
     medication already given by family or EMS. Support ventilation and prepare the next drug in parallel.
-    These are [AES](https://www.acep.org/siteassets/uploads/uploaded-files/acep/clinical-and-practice-management/clinical-policies/aesconvulsivestatusepilepticus.pdf#page=11) regimens for the adult pathway.
 
-    - **IV available — lorazepam 0.1 mg/kg IV (max 4 mg/dose)**. May repeat once for persistent convulsions.
+    - **IV available — lorazepam 0.1 mg/kg IV (max 4 mg/dose)**. Give at **≤2 mg/min**. Repeat once only if still convulsing at the protocol interval. Do not give another dose once convulsions stop.
     - **No IV — midazolam IM once**, **10 mg if >40 kg** or **5 mg if 13–40 kg**. The AES algorithm specifies a single IM dose. Obtain access for the next step.
     - **Alternative IV — diazepam 0.15–0.2 mg/kg IV (max 10 mg/dose)**. May repeat once if needed.
     - Use the [pediatric pathway](../presentation/pediatric-neurology.md) for children. Intranasal, buccal and rectal rescue products have separate dosing instructions.
+
+    **Reassess at 5 minutes after the first dose.** If still convulsing, [NICE](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures) uses a **5–10 minute** interval for a second benzodiazepine. The [US lorazepam label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=462a13da-259a-40e7-bd5b-f7f42ae025b7) specifies **10–15 minutes**. Use the local status protocol. Never wait for a repeat interval to prepare second-line therapy. After two adequate benzodiazepine doses, proceed to Step 2 immediately if still seizing. [AES algorithm](https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/).
 
 !!! orderset "Step 2 — Still seizing despite adequate benzodiazepine treatment"
     **Give one IV load now.** Prepare airway support, arrange continuous EEG and call ICU. If convulsions persist after two adequate lines, escalate immediately to Step 3.
@@ -59,7 +61,9 @@
     [ESETT](https://pmc.ncbi.nlm.nih.gov/articles/PMC7241415/) infused each study drug over 10 minutes. About half had stopped seizing clinically and were more responsive by 60 minutes without additional antiseizure therapy. **Do not wait an hour to escalate.**
 
 !!! orderset "Step 3 — Refractory status (>40 min, or 2 lines failed) — anesthetize + cEEG"
-    **Intubate**, admit to **ICU**, start **continuous cEEG**, and begin a **continuous anesthetic
+    **If seizures persist after adequate benzodiazepine and one adequate second-line load, act now. Do not wait for minute 40.** [Adult critical care guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC12062632/).
+
+    **Intubate**, admit to **ICU**, start **continuous EEG**, and begin a **continuous anesthetic
     infusion.** **Target seizure suppression, not routine burst-suppression** — induced burst
     suppression wasn't associated with better outcomes (Fisch 2023), and seizure suppression alone
     tracked with better function; reserve burst-suppression for **seizures recurring despite adequate
@@ -111,8 +115,8 @@ seizure-vs-syncope-vs-functional differentiation table and workup, see
     - **Labs:** CBC, BMP, Ca/Mg, glucose, LFTs, tox, ± ESR/CRP; **β-hCG.**
     - **Imaging:** **MRI brain (with & without contrast) is the study of choice**; CT in the ED (and
       before LP) to exclude a bleed/mass.
-    - **EEG** — best **within 48 h** (raises yield); urgent if consciousness stays altered.
-    - **LP only if infection/SAH suspected.**
+    - **EEG** — urgent if consciousness stays altered. If stable after a first suspected seizure, arrange EEG as soon as possible when indicated, ideally within **72 h**, and specialist assessment within **2 weeks**. [NICE NG217](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy).
+    - For possible CNS infection, [start indicated empiric therapy now](../neuroinfections/index.md#rapid-approach). A new adult seizure warrants imaging before LP. For suspected SAH follow the [hemorrhage pathway](../stroke/subarachnoid-hemorrhage.md).
 
 !!! tip "Start an ASM after a *first* seizure? — individualize (AAN/AES 2015)"
     Immediate ASM **reduces recurrence over the first 2 years but does NOT improve long-term remission

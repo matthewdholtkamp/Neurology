@@ -58,13 +58,13 @@ nav:
     - Incidental brain MRI findings: presentation/incidental-mri.md
   - By disorder:
     - Headache:
-      - Headache overview and triage: headache/index.md
+      - Headache — overview and triage: headache/index.md
       - Migraine: headache/migraine.md
       - Cluster & TACs: headache/cluster-tac.md
       - Trigeminal neuralgia: headache/trigeminal-neuralgia.md
       - Medication overuse headache: headache/medication-overuse.md
       - New daily persistent headache: headache/new-daily-persistent.md
-      - Post-traumatic headache: headache/post-traumatic.md
+      - Post-traumatic headache — diagnosis and treatment: headache/post-traumatic.md
     - Stroke & cerebrovascular:
       - Acute ischemic stroke: stroke/index.md
       - Transient ischemic attack (TIA): stroke/tia.md
@@ -82,7 +82,7 @@ nav:
       - Antiseizure medications: seizure/asm.md
     - Traumatic brain injury:
       - TBI — work-up & return to duty: tbi/index.md
-      - Headache after TBI: tbi/headache.md
+      - TBI headache — concussion care: tbi/headache.md
       - Sleep after TBI: tbi/sleep.md
       - Mood and PTSD after TBI: tbi/mood-ptsd.md
       - Cognitive symptoms after TBI: tbi/cognitive.md
