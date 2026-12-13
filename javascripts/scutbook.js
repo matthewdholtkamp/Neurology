@@ -40,6 +40,46 @@
     });
   }
 
+  // Figure links still open the original image without JavaScript.
+  const viewer = byId("figure-view");
+  if (viewer && viewer.showModal) {
+    const pan = viewer.querySelector(".figure-pan");
+    const picture = pan.querySelector("img");
+    let scale = 1;
+    let aspect;
+    function zoom(next) {
+      scale = Math.min(6, Math.max(1, next));
+      const width = Math.min(pan.clientWidth, pan.clientHeight * aspect) * scale;
+      picture.style.width = width + "px";
+      picture.style.height = width / aspect + "px";
+      pan.scrollTo((width - pan.clientWidth) / 2, (width / aspect - pan.clientHeight) / 2);
+      viewer.querySelector('[data-zoom="out"]').disabled = scale === 1;
+      viewer.querySelector('[data-zoom="in"]').disabled = scale === 6;
+    }
+    new ResizeObserver(() => {
+      if (viewer.open) zoom(scale);
+    }).observe(pan);
+    for (const link of document.querySelectorAll("a.expand-image")) {
+      link.addEventListener("click", e => {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        const image = document.querySelector('a.expand-image[href="' + link.getAttribute("href") + '"] img');
+        if (!image) return;
+        e.preventDefault();
+        aspect = Number(image.getAttribute("width")) / Number(image.getAttribute("height"));
+        picture.alt = image.alt;
+        picture.src = link.href;
+        showPanel(viewer);
+        zoom(1);
+      });
+    }
+    for (const button of viewer.querySelectorAll("[data-zoom]")) {
+      button.addEventListener("click", () => {
+        const dir = button.dataset.zoom;
+        zoom(dir === "fit" ? 1 : scale + (dir === "in" ? 1 : -1));
+      });
+    }
+  }
+
   // Preserve the browser's history and keyboard focus. Always reveal old home anchors.
   function reveal() {
     let id;
@@ -122,10 +162,17 @@
     link.append(label);
     hits.append(link);
   }
+  // A search for POTS must not match “spots”, or PRES “prescribe”.
+  const abbreviations = new Set(("pots pres nph inph iih sih rcvs gca tga icp csf lp " +
+    "tbi eeg iic rls rbd gpd lpd lrda nihss sah tia ich mg als ms gbs et").split(" "));
   function runSearch() {
     clearTimeout(timer);
-    const term = normalize(field.value);
+    const term = normalize(field.value).replace(/\b([lg]pd)s\b/g, "$1");
     const words = term.split(" ");
+    const exactWords = words.filter(w => abbreviations.has(w));
+    const allowed = phrase => !exactWords.length ||
+      exactWords.every(w => (" " + phrase + " ").includes(" " + w + " ") ||
+        ((w === "lpd" || w === "gpd") && (" " + phrase + " ").includes(" " + w + "s ")));
     if (home) home.hidden = !!term;
     results.hidden = !term;
     clear.hidden = !term;
@@ -137,6 +184,7 @@
     for (const row of shortcuts) {
       let score = 0;
       for (const phrase of row.terms) {
+        if (!allowed(phrase)) continue;
         const rank = phrase === term ? 100 : phrase.startsWith(term) ? 75 :
           phrase.includes(term) ? 50 : words.every(w => phrase.includes(w)) ? 25 : 0;
         score = Math.max(rank, score);
@@ -153,7 +201,7 @@
     for (const match of scores) add(match.row);
     if (term.length >= 3 && seen.size < 40) {
       for (const row of full) {
-        if (words.every(w => row.body.includes(w))) add(row);
+        if (allowed(row.body) && words.every(w => row.body.includes(w))) add(row);
         if (seen.size >= 40) break;
       }
     }

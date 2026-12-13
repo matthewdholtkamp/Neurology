@@ -31,7 +31,7 @@
   <div class="max">
     <div class="bar">
       <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-      <div class="bar-title"><b>Lumbar puncture and CSF interpretation</b><small>AI source check: December 2026</small></div>
+      <div class="bar-title"><b>Lumbar puncture and CSF interpretation</b><small>Clinician review pending</small></div>
       <span class="fill"></span>
       <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
     </div>
@@ -52,6 +52,7 @@
 </div>
 <div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
 <div class="list" id="hits"></div></div></dialog>
+
 <dialog id="sections" aria-label="Sections">
   <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
   <a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-continuity-of-care" class="toc">Military medicine — continuity of care</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
@@ -62,8 +63,10 @@
 </dialog>
 <dialog id="doses" aria-label="Doses and scales">
   <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
   
-  <a href="#note-step-1-decide-whether-to-defer-or-image-first" class="toc">Step 1 — Decide whether to defer or image first</a><a href="#note-step-2-prepare-and-measure" class="toc">Step 2 — Prepare and measure</a><a href="#note-step-3-match-the-orders-to-the-question" class="toc">Step 3 — Match the orders to the question</a>
+  
+  <a href="#anticoagulants-and-platelets" class="toc">LP · bleeding risk and platelets</a><a href="#note-step-2-prepare-and-measure" class="toc">Opening pressure · technique and IIH thresholds</a><a href="#read-the-csf" class="toc">CSF counts and glucose ratio</a>
   <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
 </dialog>
 
@@ -75,14 +78,22 @@
 <p><strong>One-liner:</strong> Decide what the <abbr title="Lumbar Puncture">LP</abbr> will change, whether it is safe now and what treatment has to start before the result. This is an adult diagnostic checklist for trained clinicians.</p>
 <div class="admonition danger" id="note-suspected-meningitis-or-encephalitis">
 <p aria-level="3" class="admonition-title" role="heading">Suspected meningitis or encephalitis</p>
-<p>Stabilize first. Obtain blood cultures promptly if feasible. <strong>Never delay indicated empiric therapy for CT, <abbr title="Lumbar Puncture">LP</abbr>, transfer or a difficult tap.</strong> If <abbr title="Lumbar Puncture">LP</abbr> will delay treatment, start the <a href="../../neuroinfections/#acute-bacterial-meningitis-adults">adult meningitis regimen</a> immediately and include <a href="../../neuroinfections/#hsv-encephalitis-adults">HSV coverage</a> when indicated. Revisit <abbr title="Lumbar Puncture">LP</abbr> as soon as safe.</p>
+<p><strong>Stabilize and treat immediately.</strong> Draw blood cultures if this costs no time. Do <abbr title="Lumbar Puncture">LP</abbr> first only if immediately safe and it will not meaningfully delay therapy. <strong>Never wait for imaging, <abbr title="Lumbar Puncture">LP</abbr> or transfer to start indicated treatment.</strong></p>
+<ul>
+<li><strong>Suspected acute bacterial meningitis</strong> → <a href="../../neuroinfections/#acute-bacterial-meningitis-adults">empiric IV antibiotics now</a>. If <abbr title="Lumbar Puncture">LP</abbr> is feasible, give IV dexamethasone just before or with the first dose unless contraindicated. If <abbr title="Lumbar Puncture">LP</abbr> cannot be performed, consider dexamethasone when suspicion is strong and there is no contraindication. Never hold antibiotics for steroids. <a href="../../neuroinfections/#acute-bacterial-meningitis-adults">Dose, missed timing and stopping rules</a>.</li>
+<li><strong>Suspected encephalitis</strong> → <a href="../../neuroinfections/#hsv-encephalitis-adults">start IV acyclovir immediately</a>. If both syndromes are plausible, <strong>cover both</strong>.</li>
+<li><strong>Image before <abbr title="Lumbar Puncture">LP</abbr></strong> for coma, GCS <strong>&lt;10</strong>, focal signs including cranial nerve deficits, papilledema, new adult seizure or severe immunocompromise (WHO). Also image for a known or suspected intracranial mass, abnormal pupils or rapidly or progressively falling consciousness. If indicated imaging is unavailable, defer <abbr title="Lumbar Puncture">LP</abbr> and escalate. Otherwise avoid routine CT for meningitis.</li>
+<li><strong>HIV with suspected first <a href="../../neuroinfections/#cryptococcal-meningitis-hiv-positive-adults">cryptococcal meningitis</a></strong> → do not delay <abbr title="Lumbar Puncture">LP</abbr> solely for immune status. Measure opening pressure and send cryptococcal antigen promptly if otherwise safe.</li>
+</ul>
+<p><strong>For everyone</strong> — check <a href="./#what-to-do-in-order">stability, herniation and bleeding risks</a>. Obtain CSF as soon as safe.</p>
+<p>Adult community-acquired disease outside epidemics. Follow stricter local imaging rules. Seek urgent ID input for immunocompromise, recent neurosurgery or CSF hardware. <a href="https://www.ncbi.nlm.nih.gov/sites/books/NBK614844/">WHO</a> · <a href="https://www.nice.org.uk/guidance/NG240/chapter/recommendations">NICE</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42854782/">Adult encephalitis guideline</a></p>
 </div>
 <h2 id="what-to-do-in-order">What to do in order<a class="headerlink" href="#what-to-do-in-order" title="Permanent link">¶</a></h2>
 <div class="admonition orderset" id="note-step-1-decide-whether-to-defer-or-image-first">
 <p aria-level="3" class="admonition-title" role="heading">Step 1 — Decide whether to defer or image first</p>
 <ul>
 <li><strong>Defer and escalate</strong> for cardiorespiratory instability, ongoing convulsions, signs of impending herniation, dangerous mass effect or obstructive hydrocephalus, infection over the puncture site or unresolved bleeding risk. A reassuring CT cannot clear an unstable patient.</li>
-<li><strong>Suspected acute meningitis</strong> — WHO recommends cranial imaging first for GCS <strong>&lt;10</strong>, focal signs, cranial nerve deficits, papilledema, new adult seizure or severe immunocompromise. If unavailable, defer <abbr title="Lumbar Puncture">LP</abbr> while these features persist, treat and arrange urgent escalation. Follow stricter local criteria. Routine CT for every otherwise eligible patient delays care.</li>
+<li><strong>Suspected acute meningitis</strong> — <a href="#note-suspected-meningitis-or-encephalitis">treat without delay and check the imaging criteria</a> and any stricter local rules. If imaging is indicated, treat before transport. Defer <abbr title="Lumbar Puncture">LP</abbr> until safe.</li>
 <li><strong>Thunderclap</strong> — use the <a href="../../stroke/subarachnoid-hemorrhage/"><abbr title="Subarachnoid Hemorrhage">SAH</abbr> diagnostic pathway</a>. <strong>Papilledema</strong> — evaluate for a mass and venous thrombosis before pressure measurement. Escalate threatened vision urgently via <a href="../neuro-ophthalmology/">neuro-ophthalmology</a>.</li>
 </ul>
 </div>
@@ -92,7 +103,7 @@
 <div class="admonition orderset" id="note-step-2-prepare-and-measure">
 <p aria-level="3" class="admonition-title" role="heading">Step 2 — Prepare and measure</p>
 <p>Confirm consent, indication, monitoring, safe positioning, sterile technique and the local procedure checklist. Prefer an atraumatic needle. Check specimen requirements with the lab before collection. Escalate difficult anatomy or failed attempts to an experienced or image-guided service.</p>
-<p>For opening pressure, use lateral decubitus with the patient relaxed, legs extended and breathing normally. Measure <strong>before fluid removal</strong> after the column settles. Document position, pressure in <strong>cm H₂O</strong>, sedation and straining. A seated reading is unsuitable for standard <abbr title="Idiopathic Intracranial Hypertension">IIH</abbr> criteria. A value <strong>&gt;25 cm H₂O</strong> supports raised pressure in the appropriate adult <abbr title="Idiopathic Intracranial Hypertension">IIH</abbr> workup. Borderline readings need the exam and imaging context.</p>
+<p>For opening pressure, use lateral decubitus with the patient relaxed, legs extended and breathing normally. Measure <strong>before fluid removal</strong> after the column settles. Document position, pressure in <strong>cm H₂O</strong>, sedation and straining. A seated reading is unsuitable for standard <abbr title="Idiopathic Intracranial Hypertension">IIH</abbr> criteria. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4916517/">Revised adult criteria</a> use <strong>≥25 cm H₂O</strong>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6166610/">UK consensus</a> specifies <strong>&gt;25 cm H₂O</strong>. At the boundary, review technique, eye findings, imaging and CSF composition. A single reading cannot establish <abbr title="Idiopathic Intracranial Hypertension">IIH</abbr>.</p>
 </div>
 <div class="admonition orderset" id="note-step-3-match-the-orders-to-the-question">
 <p aria-level="3" class="admonition-title" role="heading">Step 3 — Match the orders to the question</p>

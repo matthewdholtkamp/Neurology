@@ -31,7 +31,7 @@
   <div class="max">
     <div class="bar">
       <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-      <div class="bar-title"><b>EEG interpretation on call</b><small>AI source check: December 2026</small></div>
+      <div class="bar-title"><b>EEG interpretation on call</b><small>Clinician review pending</small></div>
       <span class="fill"></span>
       <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
     </div>
@@ -52,18 +52,31 @@
 </div>
 <div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
 <div class="list" id="hits"></div></div></dialog>
+
+<dialog id="figure-view" aria-label="Clinical teaching figure">
+  <div class="head">
+    <button type="button" data-zoom="fit">Fit</button>
+    <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+    <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+    <button type="button" class="close" autofocus>Close</button>
+  </div>
+  <div class="figure-pan" tabindex="0" role="region" aria-label="Scroll to pan the enlarged figure"><img alt=""></div>
+</dialog>
+
 <dialog id="sections" aria-label="Sections">
   <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
   <a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-episodes-and-duty" class="toc">Military medicine — episodes and duty</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
   <a class="toc" href="#main">Overview</a>
-  <a href="#note-call-now-for-ongoing-seizure-status-or-deterioration" class="toc">Call now for ongoing seizure, status or deterioration</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-call-the-bedside-and-the-reader" class="toc">Step 1 — Call the bedside and the reader</a><a href="#does-it-meet-seizure-criteria" class="toc">Does it meet seizure criteria?</a><a href="#ictal-interictal-continuum" class="toc">Ictal-interictal continuum</a><a href="#act-on-the-report" class="toc">Act on the report</a><a href="#note-step-2-match-the-pattern-to-the-next-call" class="toc">Step 2 — Match the pattern to the next call</a><a href="#note-step-3-arrange-monitoring-and-handoff" class="toc">Step 3 — Arrange monitoring and handoff</a>
+  <a href="#note-call-now-for-ongoing-seizure-status-or-deterioration" class="toc">Call now for ongoing seizure, status or deterioration</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-call-the-bedside-and-the-reader" class="toc">Step 1 — Call the bedside and the reader</a><a href="#does-it-meet-seizure-criteria" class="toc">Does it meet seizure criteria?</a><a href="#ictal-interictal-continuum" class="toc">Ictal-interictal continuum</a><a href="#act-on-the-report" class="toc">Act on the report</a><a href="#note-step-2-match-the-pattern-to-the-next-call" class="toc">Step 2 — Match the pattern to the next call</a><a href="#note-step-3-arrange-monitoring-and-handoff" class="toc">Step 3 — Arrange monitoring and handoff</a><a href="#eeg-examples" class="toc">EEG examples</a><a href="#lpds-and-an-electrographic-seizure" class="toc">LPDs and an electrographic seizure</a><a href="#generalized-periodic-discharges-and-lateralized-rhythmic-delta" class="toc">Generalized periodic discharges and lateralized rhythmic delta</a><a href="#artifact-on-a-spectrogram" class="toc">Artifact on a spectrogram</a>
   <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
   <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
 </dialog>
 <dialog id="doses" aria-label="Doses and scales">
   <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
   
-  <a href="#note-step-1-call-the-bedside-and-the-reader" class="toc">Step 1 — Call the bedside and the reader</a><a href="#note-step-2-match-the-pattern-to-the-next-call" class="toc">Step 2 — Match the pattern to the next call</a><a href="#note-step-3-arrange-monitoring-and-handoff" class="toc">Step 3 — Arrange monitoring and handoff</a>
+  
+  <a href="#does-it-meet-seizure-criteria" class="toc">Electrographic seizure and status thresholds</a><a href="#ictal-interictal-continuum" class="toc">Ictal-interictal continuum criteria</a>
   <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
 </dialog>
 
@@ -131,6 +144,19 @@
 <p aria-level="3" class="admonition-title" role="heading">Step 3 — Arrange monitoring and handoff</p>
 <p>Consider urgent cEEG if the patient fails to clearly improve within <strong>10 minutes</strong> or remains impaired <strong>more than 30 minutes</strong> after visible seizure activity ends. Start sooner when concern is high. For suspected nonconvulsive seizures, <strong>at least 24 hours</strong> is common, with longer monitoring for coma, sedation or periodic patterns. After detected seizures, generally continue through at least 24 hours of electrographic control. Individualize with the reader.</p>
 </div>
+<h2 id="eeg-examples">EEG examples<a class="headerlink" href="#eeg-examples" title="Permanent link">¶</a></h2>
+<h3 id="lpds-and-an-electrographic-seizure">LPDs and an electrographic seizure<a class="headerlink" href="#lpds-and-an-electrographic-seizure" title="Permanent link">¶</a></h3>
+<p><a class="expand-image" href="../../assets/clinical/eeg-lpds-seizure.jpg" title="Enlarge figure"><img alt="Longitudinal bipolar EEG with left posterior periodic discharges above and an electrographic seizure below" class="teaching-image" decoding="async" height="743" loading="lazy" src="../../assets/clinical/eeg-lpds-seizure.jpg" width="709"/></a></p>
+<p><strong>Top</strong> — follow the separated left temporo-occipital discharges down the left-sided chains. <strong>Bottom</strong> — compare the more continuous rhythmic activity during a seizure recorded later. Read the lead pairs at left and the two-second and voltage markers at lower right. These are separate samples. The stills cannot establish evolution, total duration or clinical correlation. Review the full record with the reader.</p>
+<p><a class="expand-image" href="../../assets/clinical/eeg-lpds-seizure.jpg">Enlarge figure</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12574491/#epd270078-fig-0001">Huynh Mabry et al. © 2025, Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Original figure, unchanged.</p>
+<h3 id="generalized-periodic-discharges-and-lateralized-rhythmic-delta">Generalized periodic discharges and lateralized rhythmic delta<a class="headerlink" href="#generalized-periodic-discharges-and-lateralized-rhythmic-delta" title="Permanent link">¶</a></h3>
+<p><a class="expand-image" href="../../assets/clinical/eeg-periodic-rhythmic.jpg" title="Enlarge figure"><img alt="Six bipolar EEG excerpts including generalized periodic discharges in A and left frontal rhythmic delta in D" class="teaching-image" decoding="async" height="819" loading="lazy" src="../../assets/clinical/eeg-periodic-rhythmic.jpg" width="783"/></a></p>
+<p><strong>A</strong> — roughly 1 Hz generalized periodic discharges recur across both sides with a gap between complexes. <strong>D</strong> — left frontal rhythmic delta activity runs in waves around 1 Hz. Check the bipolar chain labels and blue one-second calibration bars for each panel. Distribution and the intervals between waves matter. Neither snapshot by itself determines treatment.</p>
+<p><a class="expand-image" href="../../assets/clinical/eeg-periodic-rhythmic.jpg">Enlarge figure</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11251356/#Fig1">Bitar et al. © 2024, Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Original figure, unchanged.</p>
+<h3 id="artifact-on-a-spectrogram">Artifact on a spectrogram<a class="headerlink" href="#artifact-on-a-spectrogram" title="Permanent link">¶</a></h3>
+<p><a class="expand-image" href="../../assets/clinical/eeg-spectrogram-artifact.jpg" title="Enlarge figure"><img alt="Six EEG spectrograms over an hour contrasting recurring bursts of power with irregular broadband artifact" class="teaching-image" decoding="async" height="415" loading="lazy" src="../../assets/clinical/eeg-spectrogram-artifact.jpg" width="662"/></a></p>
+<p><strong>A</strong> shows recurring rises in power. Compare the irregular signal in <strong>B</strong> and broad vertical streaks in <strong>F</strong>. Time runs across, frequency runs up and color encodes power. This is a trend view. Check the underlying raw EEG, video, leads and bedside events before calling a seizure.</p>
+<p><a class="expand-image" href="../../assets/clinical/eeg-spectrogram-artifact.jpg">Enlarge figure</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11436318/#F1">Marcinski Nascimento et al. © American Academy of Neurology 2024, figure</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Original figure, unchanged.</p>
 <h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
 <p>For ongoing seizures or instability use a monitored setting with immediate treatment and airway support. If cEEG is unavailable, obtain urgent available EEG, arrange repeat review and discuss transfer for ongoing concern. Document the last seizure, burden, response and <strong>who is watching and calling overnight</strong>. A normal routine EEG cannot clear a convincing <a href="../../seizure/#first-seizure-work-up-whether-to-treat">first seizure</a>.</p>
 <div class="admonition military" id="note-military-medicine-episodes-and-duty">
@@ -148,7 +174,7 @@
 <p><em>Evidence/policy audit: 12 December 2026. Checked ACNS definitions and monitoring indications, including the strict frequency boundaries. Treatment of continuum patterns remains context dependent. This guide supports report triage and requires a qualified EEG reader.</em></p></article>
     <aside aria-label="On this page">
       <b>On this page</b><a href="#main" class="toc">Overview</a>
-      <a href="#note-call-now-for-ongoing-seizure-status-or-deterioration" class="toc">Call now for ongoing seizure, status or deterioration</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-call-the-bedside-and-the-reader" class="toc">Step 1 — Call the bedside and the reader</a><a href="#does-it-meet-seizure-criteria" class="toc">Does it meet seizure criteria?</a><a href="#ictal-interictal-continuum" class="toc">Ictal-interictal continuum</a><a href="#act-on-the-report" class="toc">Act on the report</a><a href="#note-step-2-match-the-pattern-to-the-next-call" class="toc">Step 2 — Match the pattern to the next call</a><a href="#note-step-3-arrange-monitoring-and-handoff" class="toc">Step 3 — Arrange monitoring and handoff</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-episodes-and-duty" class="toc">Military medicine — episodes and duty</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
+      <a href="#note-call-now-for-ongoing-seizure-status-or-deterioration" class="toc">Call now for ongoing seizure, status or deterioration</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-call-the-bedside-and-the-reader" class="toc">Step 1 — Call the bedside and the reader</a><a href="#does-it-meet-seizure-criteria" class="toc">Does it meet seizure criteria?</a><a href="#ictal-interictal-continuum" class="toc">Ictal-interictal continuum</a><a href="#act-on-the-report" class="toc">Act on the report</a><a href="#note-step-2-match-the-pattern-to-the-next-call" class="toc">Step 2 — Match the pattern to the next call</a><a href="#note-step-3-arrange-monitoring-and-handoff" class="toc">Step 3 — Arrange monitoring and handoff</a><a href="#eeg-examples" class="toc">EEG examples</a><a href="#lpds-and-an-electrographic-seizure" class="toc">LPDs and an electrographic seizure</a><a href="#generalized-periodic-discharges-and-lateralized-rhythmic-delta" class="toc">Generalized periodic discharges and lateralized rhythmic delta</a><a href="#artifact-on-a-spectrogram" class="toc">Artifact on a spectrogram</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-episodes-and-duty" class="toc">Military medicine — episodes and duty</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
     </aside>
   </div>
 

@@ -31,7 +31,7 @@
   <div class="max">
     <div class="bar">
       <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-      <div class="bar-title"><b>Transient global amnesia and sudden memory loss</b><small>AI source check: December 2026</small></div>
+      <div class="bar-title"><b>Transient global amnesia and sudden memory loss</b><small>Clinician review pending</small></div>
       <span class="fill"></span>
       <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
     </div>
@@ -40,7 +40,9 @@
       <a href="#what-to-do-in-order">First steps</a>
       
       <a class="red" href="#note-assess-sudden-amnesia-now">Red flags</a>
-      <button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>
+      
+      <a href="#disposition">Disposition</a>
+      
       <button data-panel="sections" aria-haspopup="dialog">Sections</button>
     </nav>
   </div>
@@ -52,18 +54,31 @@
 </div>
 <div id="results" hidden><div class="cap"><h2 role="status" id="matches">Matches</h2><a href="../../#all-topics">Browse topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
 <div class="list" id="hits"></div></div></dialog>
+
+<dialog id="figure-view" aria-label="Clinical teaching figure">
+  <div class="head">
+    <button type="button" data-zoom="fit">Fit</button>
+    <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+    <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+    <button type="button" class="close" autofocus>Close</button>
+  </div>
+  <div class="figure-pan" tabindex="0" role="region" aria-label="Scroll to pan the enlarged figure"><img alt=""></div>
+</dialog>
+
 <dialog id="sections" aria-label="Sections">
   <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
   <a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-transient-impairment" class="toc">Military medicine — transient impairment</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
   <a class="toc" href="#main">Overview</a>
-  <a href="#note-assess-sudden-amnesia-now" class="toc">Assess sudden amnesia now</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-interview-the-witness" class="toc">Step 1 — Interview the witness</a><a href="#note-step-2-test-memory-and-its-neighbors" class="toc">Step 2 — Test memory and its neighbors</a><a href="#tga-stroke-or-seizure" class="toc">TGA, stroke or seizure?</a><a href="#note-step-3-select-tests-by-urgency" class="toc">Step 3 — Select tests by urgency</a>
+  <a href="#note-assess-sudden-amnesia-now" class="toc">Assess sudden amnesia now</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-interview-the-witness" class="toc">Step 1 — Interview the witness</a><a href="#note-step-2-test-memory-and-its-neighbors" class="toc">Step 2 — Test memory and its neighbors</a><a href="#tga-stroke-or-seizure" class="toc">TGA, stroke or seizure?</a><a href="#note-step-3-select-tests-by-urgency" class="toc">Step 3 — Select tests by urgency</a><a href="#hippocampal-diffusion-example" class="toc">Hippocampal diffusion example</a>
   <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
   <a class="row" href="../../#all-topics">All topics <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
 </dialog>
 <dialog id="doses" aria-label="Doses and scales">
   <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  <p class="review-status">Clinician review pending</p>
   
-  <a href="#note-step-1-interview-the-witness" class="toc">Step 1 — Interview the witness</a><a href="#note-step-2-test-memory-and-its-neighbors" class="toc">Step 2 — Test memory and its neighbors</a><a href="#note-step-3-select-tests-by-urgency" class="toc">Step 3 — Select tests by urgency</a>
+  
+  
   <a class="row" href="../../#tools">All doses &amp; scales <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
 </dialog>
 
@@ -128,6 +143,10 @@
 <li>Reserve EEG for seizure concern and <a href="../lumbar-puncture/"><abbr title="Lumbar Puncture">LP</abbr></a> for a plausible inflammatory or infectious process after safety checks.</li>
 </ul>
 </div>
+<h2 id="hippocampal-diffusion-example">Hippocampal diffusion example<a class="headerlink" href="#hippocampal-diffusion-example" title="Permanent link">¶</a></h2>
+<p><a class="expand-image" href="../../assets/clinical/hippocampal-dwi.jpg" title="Enlarge figure"><img alt="Four postictal cases with tiny hippocampal DWI foci circled in red, paired ADC and FLAIR, and follow-up FLAIR" class="teaching-image" decoding="async" height="777" loading="lazy" src="../../assets/clinical/hippocampal-dwi.jpg" width="767"/></a></p>
+<p>The circled dots appeared <strong>after seizures</strong> in this series. Read across each row from <abbr title="Diffusion-Weighted Imaging">DWI</abbr> to ADC and FLAIR. A punctate hippocampal lesion alone cannot distinguish TGA from seizure or ischemia. Keep the witnessed course, examination and time of imaging in the decision.</p>
+<p><a class="expand-image" href="../../assets/clinical/hippocampal-dwi.jpg">Enlarge figure</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12515630/#fig1">Heckelmann et al. © 2025, Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Original figure, unchanged.</p>
 <h2 id="disposition">Disposition<a class="headerlink" href="#disposition" title="Permanent link">¶</a></h2>
 <p>Observe while new learning is impaired. Admit for abnormal findings, diagnostic doubt, unsafe supervision or incomplete recovery. <strong>Persistent impairment at 24 hours falls outside the TGA definition.</strong> Reassess sooner for any adverse change.</p>
 <p>Discharge after confirmed recovery, a reassuring repeat exam, exclusion of dangerous alternatives and a reliable escort. Provide written instructions to the patient and witness. Return immediately for recurrence, focal symptoms, altered awareness, headache or fever. Arrange follow-up for unresolved questions and routine vascular risk care. Isolated confirmed TGA alone does not justify antiseizure medication or antithrombotic therapy.</p>
@@ -145,7 +164,7 @@
 <p><em>Evidence/policy audit: 12 December 2026. Checked clinical features, recovery boundary, MRI timing and the recurrent epileptic phenotype. The S1 guidance is expert consensus. The case series describes a selected population.</em></p></article>
     <aside aria-label="On this page">
       <b>On this page</b><a href="#main" class="toc">Overview</a>
-      <a href="#note-assess-sudden-amnesia-now" class="toc">Assess sudden amnesia now</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-interview-the-witness" class="toc">Step 1 — Interview the witness</a><a href="#note-step-2-test-memory-and-its-neighbors" class="toc">Step 2 — Test memory and its neighbors</a><a href="#tga-stroke-or-seizure" class="toc">TGA, stroke or seizure?</a><a href="#note-step-3-select-tests-by-urgency" class="toc">Step 3 — Select tests by urgency</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-transient-impairment" class="toc">Military medicine — transient impairment</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
+      <a href="#note-assess-sudden-amnesia-now" class="toc">Assess sudden amnesia now</a><a href="#what-to-do-in-order" class="toc">What to do in order</a><a href="#note-step-1-interview-the-witness" class="toc">Step 1 — Interview the witness</a><a href="#note-step-2-test-memory-and-its-neighbors" class="toc">Step 2 — Test memory and its neighbors</a><a href="#tga-stroke-or-seizure" class="toc">TGA, stroke or seizure?</a><a href="#note-step-3-select-tests-by-urgency" class="toc">Step 3 — Select tests by urgency</a><a href="#hippocampal-diffusion-example" class="toc">Hippocampal diffusion example</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-transient-impairment" class="toc">Military medicine — transient impairment</a><a href="#discover" class="toc">Discover</a><a href="#references" class="toc">References</a>
     </aside>
   </div>
 
