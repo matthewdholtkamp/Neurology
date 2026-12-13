@@ -80,6 +80,21 @@
     }
   }
 
+  // Restore the open chapters when the browser rebuilds a page on Back.
+  if (home) {
+    const chapters = Array.from(document.querySelectorAll(".chapter"));
+    const state = history.state?.openChapters;
+    if (Array.isArray(state)) {
+      for (const i of state) if (chapters[i]) chapters[i].open = true;
+    }
+    for (const chapter of chapters) {
+      chapter.addEventListener("toggle", () => {
+        const openChapters = chapters.flatMap((item, i) => item.open ? [i] : []);
+        history.replaceState({...history.state, openChapters}, "");
+      });
+    }
+  }
+
   // Preserve the browser's history and keyboard focus. Always reveal old home anchors.
   function reveal() {
     let id;
@@ -89,7 +104,7 @@
       resetSearch();
       const about = target.closest("details");
       if (about) about.open = true;
-      if (target.matches(".browse,#home")) window.scrollTo(0, 0);
+      if (target.matches(".browse,#home") && !history.state?.openChapters) window.scrollTo(0, 0);
       else if (about) target.scrollIntoView();
     }
     for (const link of document.querySelectorAll(".pin a,aside a")) {
@@ -192,6 +207,9 @@
       if (score) scores.push({row, score:score + (row.aliases ? 8 : row.topic ? 3 : 0)});
     }
     scores.sort((a,b) => b.score - a.score);
+    // Broad diagnoses should not be swamped by incidental mentions in other chapters.
+    const exactHub = ({__proto__:null, headache:"headache/", headaches:"headache/", migraine:"headache/migraine/",
+      dementia:"dementia/", epilepsy:"seizure/", stroke:"stroke/", seizure:"seizure/"})[term];
     const seen = new Set();
     function add(row) {
       if (seen.has(row.href) || seen.size >= 40) return;
@@ -201,6 +219,7 @@
     for (const match of scores) add(match.row);
     if (term.length >= 3 && seen.size < 40) {
       for (const row of full) {
+        if (shortcuts.length && exactHub && !row.href.startsWith(exactHub)) continue;
         if (allowed(row.body) && words.every(w => row.body.includes(w))) add(row);
         if (seen.size >= 40) break;
       }
@@ -247,7 +266,7 @@
       if (!first || pending === 2) return;
       // An ambiguous drug lookup needs an explicit choice of clinical context.
       if (event.key === "Enter" && !pending && !failed &&
-          !["keppra","levetiracetam"].includes(normalize(field.value))) first.click();
+          !["keppra","levetiracetam","propranolol"].includes(normalize(field.value))) first.click();
       else first.focus();
     }
     if (hits.contains(event.target) && ["ArrowUp", "ArrowDown"].includes(event.key)) {
