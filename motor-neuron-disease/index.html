@@ -31,7 +31,7 @@
   <div class="max">
     <div class="bar">
       <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-      <div class="bar-title"><b>Motor Neuron Disease</b><small>Last reviewed: October 2026</small></div>
+      <div class="bar-title"><b>Motor Neuron Disease</b><small>Clinician review pending</small></div>
       <span class="fill"></span>
       <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
     </div>
@@ -55,7 +55,18 @@
 
 <dialog id="sections" aria-label="Sections">
   <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
-  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-respiratory-the-niv-and-cough-plan">Breathing</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
   <a class="toc" href="#main">Overview</a>
   <a href="#note-red-flags-dont-miss-these" class="toc">Red flags — don&#39;t miss these</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#note-als-workup-order-as-a-set" class="toc">ALS workup — order as a set</a><a href="#note-avoid" class="toc">Avoid</a><a href="#management" class="toc">Management</a><a href="#note-step-1-riluzole-start-here-for-every-als-patient" class="toc">Step 1 — riluzole (start here for every ALS patient)</a><a href="#note-step-2a-edaravone-discuss-benefit-is-modest-and-contested" class="toc">Step 2a — edaravone (discuss; benefit is modest and contested)</a><a href="#note-step-2b-tofersen-for-sod1-als-only" class="toc">Step 2b — tofersen (for SOD1-ALS only)</a><a href="#note-the-relyvrio-saga-what-to-tell-patients-who-ask" class="toc">The Relyvrio saga — what to tell patients who ask</a><a href="#spinal-muscular-atrophy-the-drug-cabinet" class="toc">Spinal muscular atrophy — the drug cabinet</a><a href="#the-survival-infrastructure-respiratory-nutrition-symptoms" class="toc">The survival infrastructure — respiratory, nutrition, symptoms</a><a href="#note-respiratory-the-niv-and-cough-plan" class="toc">Respiratory — the NIV and cough plan</a><a href="#note-nutrition-the-peg-plan" class="toc">Nutrition — the PEG plan</a><a href="#note-symptom-control-run-all-of-these" class="toc">Symptom control — run all of these</a>
   <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
@@ -63,7 +74,7 @@
 </dialog>
 <dialog id="doses" aria-label="Doses and scales">
   <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
-  
+  <p class="review-status">Clinician review pending</p>
   
   
   <a href="#note-als-workup-order-as-a-set" class="toc">ALS workup — order as a set</a><a href="#note-step-1-riluzole-start-here-for-every-als-patient" class="toc">Step 1 — riluzole (start here for every ALS patient)</a><a href="#note-step-2a-edaravone-discuss-benefit-is-modest-and-contested" class="toc">Step 2a — edaravone (discuss; benefit is modest and contested)</a><a href="#note-step-2b-tofersen-for-sod1-als-only" class="toc">Step 2b — tofersen (for SOD1-ALS only)</a><a href="#note-respiratory-the-niv-and-cough-plan" class="toc">Respiratory — the NIV and cough plan</a><a href="#note-nutrition-the-peg-plan" class="toc">Nutrition — the PEG plan</a><a href="#note-symptom-control-run-all-of-these" class="toc">Symptom control — run all of these</a>
@@ -74,7 +85,7 @@
 
   <div class="reader">
     <article class="md-content__inner md-typeset"><h1 id="motor-neuron-disease">Motor Neuron Disease<a class="headerlink" href="#motor-neuron-disease" title="Permanent link">¶</a></h1>
-<p><span class="reviewed-stamp">Last reviewed: October 2026</span></p>
+<p><span class="reviewed-stamp">Last reviewed: October 2026</span> · Selected updates December 2026 · Clinician review pending</p>
 <p><strong>One-liner:</strong> the prescriptive approach to <abbr title="Amyotrophic Lateral Sclerosis">ALS</abbr> and its motor-neuron-disease cousins —
 how to diagnose them fast, which disease-modifying drugs are actually on the table in
 2026 (riluzole, edaravone, tofersen for SOD1), the Relyvrio rise-and-fall every patient
@@ -345,6 +356,7 @@ label and serious safety/monitoring requirements; do not substitute the Zolgensm
 parallel with Steps 1–2, not after.</p>
 <div class="admonition orderset" id="note-respiratory-the-niv-and-cough-plan">
 <p aria-level="3" class="admonition-title" role="heading">Respiratory — the <abbr title="Non-Invasive Ventilation">NIV</abbr> and cough plan</p>
+<p><strong>At handoff</strong> — usual symptoms, home device and settings, cough support, escalation preferences and decision-maker. Confirm goals before a crisis.</p>
 <ul>
 <li><strong>Start <abbr title="Non-Invasive Ventilation">NIV</abbr> when:</strong> orthopnea/dyspnea or morning headache/daytime somnolence,
   <strong>or</strong> <abbr title="Forced Vital Capacity">FVC</abbr> &lt;50% predicted (consider at &lt;80% with symptoms), <strong>or</strong> MIP &lt;60 cmH₂O,
@@ -477,7 +489,17 @@ for <abbr title="Non-Invasive Ventilation">NIV</abbr> thresholds.</p>
 </ol>
 <p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
     <aside aria-label="On this page">
-      <b>On this page</b><a href="#main" class="toc">Overview</a>
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-respiratory-the-niv-and-cough-plan">Breathing</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
       <a href="#note-red-flags-dont-miss-these" class="toc">Red flags — don&#39;t miss these</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#note-als-workup-order-as-a-set" class="toc">ALS workup — order as a set</a><a href="#note-avoid" class="toc">Avoid</a><a href="#management" class="toc">Management</a><a href="#note-step-1-riluzole-start-here-for-every-als-patient" class="toc">Step 1 — riluzole (start here for every ALS patient)</a><a href="#note-step-2a-edaravone-discuss-benefit-is-modest-and-contested" class="toc">Step 2a — edaravone (discuss; benefit is modest and contested)</a><a href="#note-step-2b-tofersen-for-sod1-als-only" class="toc">Step 2b — tofersen (for SOD1-ALS only)</a><a href="#note-the-relyvrio-saga-what-to-tell-patients-who-ask" class="toc">The Relyvrio saga — what to tell patients who ask</a><a href="#spinal-muscular-atrophy-the-drug-cabinet" class="toc">Spinal muscular atrophy — the drug cabinet</a><a href="#the-survival-infrastructure-respiratory-nutrition-symptoms" class="toc">The survival infrastructure — respiratory, nutrition, symptoms</a><a href="#note-respiratory-the-niv-and-cough-plan" class="toc">Respiratory — the NIV and cough plan</a><a href="#note-nutrition-the-peg-plan" class="toc">Nutrition — the PEG plan</a><a href="#note-symptom-control-run-all-of-these" class="toc">Symptom control — run all of these</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
     </aside>
   </div>

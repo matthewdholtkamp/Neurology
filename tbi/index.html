@@ -31,7 +31,7 @@
   <div class="max">
     <div class="bar">
       <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-      <div class="bar-title"><b>Traumatic brain injury (TBI)</b><small>Last reviewed: July 2026</small></div>
+      <div class="bar-title"><b>Traumatic brain injury (TBI)</b><small>Clinician review pending</small></div>
       <span class="fill"></span>
       <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
     </div>
@@ -53,6 +53,17 @@
 
 <dialog id="sections" aria-label="Sections">
   <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#note-the-acute-head-injury-evaluation">Do now</a>
+  
+    <a href="#note-the-concussion-clinic-aid-station-work-up">Clinic review</a>
+  
+    <a href="#return-to-activity-duty">Return plan</a>
+  
+</nav>
+
   <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
   <a class="toc" href="#main">Overview</a>
   <a href="#note-acute-tbi-exclude-a-structural-emergency-first" class="toc">Acute TBI — exclude a structural emergency first</a><a href="#classify-the-severity" class="toc">Classify the severity</a><a href="#which-patient-is-in-front-of-you-pick-the-pathway" class="toc">Which patient is in front of you? — pick the pathway</a><a href="#work-up-1-acute-tbi-in-the-er" class="toc">Work-up 1 — Acute TBI in the ER</a><a href="#note-the-acute-head-injury-evaluation" class="toc">The acute head-injury evaluation</a><a href="#work-up-2-acute-phase-outpatient-mtbi-daysweeks-out-still-symptomatic" class="toc">Work-up 2 — Acute-phase outpatient mTBI (days–weeks out, still symptomatic)</a><a href="#note-the-concussion-clinic-aid-station-work-up" class="toc">The concussion-clinic / aid-station work-up</a><a href="#work-up-3-long-term-tbi-follow-up-persistent-the-common-military-clinic-visit" class="toc">Work-up 3 — Long-term TBI follow-up (persistent — the common military clinic visit)</a><a href="#note-structured-multi-domain-review-persistent-post-concussive-chronic-repeat" class="toc">Structured multi-domain review (persistent post-concussive / chronic / repeated TBI)</a><a href="#manage-the-comorbidities-by-domain" class="toc">Manage the comorbidities — by domain</a><a href="#return-to-activity-duty" class="toc">Return to activity / duty</a><a href="#note-sub-threshold-aerobic-exercise-prescription" class="toc">Sub-threshold aerobic exercise prescription</a><a href="#long-term-cte-neurodegeneration-suicide-risk" class="toc">Long-term: CTE / neurodegeneration &amp; suicide risk</a><a href="#note-traumatic-encephalopathy-syndrome-tes-counsel-carefully-dont-over-diagno" class="toc">Traumatic encephalopathy syndrome (TES) — counsel carefully, don&#39;t over-diagnose</a><a href="#note-suicide-risk-is-elevated-after-tbi-screen-and-act" class="toc">Suicide risk is elevated after TBI — screen and act</a>
@@ -61,7 +72,7 @@
 </dialog>
 <dialog id="doses" aria-label="Doses and scales">
   <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
-  
+  <p class="review-status">Clinician review pending</p>
   
   
   <a href="#note-the-acute-head-injury-evaluation" class="toc">The acute head-injury evaluation</a><a href="#note-the-concussion-clinic-aid-station-work-up" class="toc">The concussion-clinic / aid-station work-up</a><a href="#note-structured-multi-domain-review-persistent-post-concussive-chronic-repeat" class="toc">Structured multi-domain review (persistent post-concussive / chronic / repeated TBI)</a><a href="#note-sub-threshold-aerobic-exercise-prescription" class="toc">Sub-threshold aerobic exercise prescription</a>
@@ -72,7 +83,7 @@
 
   <div class="reader">
     <article class="md-content__inner md-typeset"><h1 id="traumatic-brain-injury-tbi">Traumatic brain injury (<abbr title="Traumatic Brain Injury">TBI</abbr>)<a class="headerlink" href="#traumatic-brain-injury-tbi" title="Permanent link">¶</a></h1>
-<p><span class="reviewed-stamp">Last reviewed: July 2026</span></p>
+<p><span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending</p>
 <p><strong>One-liner:</strong> brain injury from an external force — the <strong>signature injury of the post-9/11
 military</strong>, and mostly a <strong>mild <abbr title="Traumatic Brain Injury">TBI</abbr> (concussion)</strong> problem. The acute event is usually the easy part;
 the value is in <strong>managing the long tail of comorbidities</strong> — headache, sleep, mood/<abbr title="Post-Traumatic Stress Disorder">PTSD</abbr>, cognition,
@@ -185,9 +196,7 @@ need a sign, two symptoms, and an objective finding in every patient. LOC &gt;30
    (EDH/SDH/contusion) or raised <abbr title="Intracranial Pressure">ICP</abbr>. Do not import spontaneous-ICH BP-lowering targets into <abbr title="Traumatic Brain Injury">TBI</abbr>.
    In deployed moderate–severe <abbr title="Traumatic Brain Injury">TBI</abbr>, follow <strong>JTS/TCCC TXA guidance within 3 h</strong> (below).
    Moderate/severe → trauma bay + <a href="../neurocritical-care/increased-icp/"><abbr title="Intracranial Pressure">ICP</abbr> pathway</a>.</li>
-<li><strong>Disposition:</strong> admit/observe for an abnormal CT, GCS &lt;15, persistent vomiting,
-   or an unsafe home; <strong>a normal CT with a normal exam and improving symptoms can go home</strong> with a
-   reliable observer, <strong>written return precautions</strong>, and <strong>no return to play/duty the same day.</strong>
+<li><strong>Disposition</strong> — admit/observe for abnormal CT, GCS &lt;15, persistent vomiting or unsafe supervision. Home requires a reassuring evaluation, normal exam, improving symptoms and a reliable observer. Give written return precautions, including worsening headache. <strong>No same-day return to play or duty.</strong>
    ACEP does not recommend routine repeat CT or admission solely for anticoagulant/antiplatelet
    use after a negative CT and baseline exam when no other monitoring indication exists.</li>
 <li><strong>In uniform:</strong> after a potentially concussive event, <strong><abbr title="Military Acute Concussion Evaluation, 2nd version">MACE2</abbr></strong> and the mandated recovery period
@@ -491,7 +500,17 @@ guidance (British Neurotrauma Group); 2021 NINDS Traumatic Encephalopathy Syndro
 </ol>
 <p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 5 December 2026: added cross-links to the Increased <abbr title="Intracranial Pressure">ICP</abbr> page (no clinical content changed). <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
     <aside aria-label="On this page">
-      <b>On this page</b><a href="#main" class="toc">Overview</a>
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#note-the-acute-head-injury-evaluation">Do now</a>
+  
+    <a href="#note-the-concussion-clinic-aid-station-work-up">Clinic review</a>
+  
+    <a href="#return-to-activity-duty">Return plan</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
       <a href="#note-acute-tbi-exclude-a-structural-emergency-first" class="toc">Acute TBI — exclude a structural emergency first</a><a href="#classify-the-severity" class="toc">Classify the severity</a><a href="#which-patient-is-in-front-of-you-pick-the-pathway" class="toc">Which patient is in front of you? — pick the pathway</a><a href="#work-up-1-acute-tbi-in-the-er" class="toc">Work-up 1 — Acute TBI in the ER</a><a href="#note-the-acute-head-injury-evaluation" class="toc">The acute head-injury evaluation</a><a href="#work-up-2-acute-phase-outpatient-mtbi-daysweeks-out-still-symptomatic" class="toc">Work-up 2 — Acute-phase outpatient mTBI (days–weeks out, still symptomatic)</a><a href="#note-the-concussion-clinic-aid-station-work-up" class="toc">The concussion-clinic / aid-station work-up</a><a href="#work-up-3-long-term-tbi-follow-up-persistent-the-common-military-clinic-visit" class="toc">Work-up 3 — Long-term TBI follow-up (persistent — the common military clinic visit)</a><a href="#note-structured-multi-domain-review-persistent-post-concussive-chronic-repeat" class="toc">Structured multi-domain review (persistent post-concussive / chronic / repeated TBI)</a><a href="#manage-the-comorbidities-by-domain" class="toc">Manage the comorbidities — by domain</a><a href="#return-to-activity-duty" class="toc">Return to activity / duty</a><a href="#note-sub-threshold-aerobic-exercise-prescription" class="toc">Sub-threshold aerobic exercise prescription</a><a href="#long-term-cte-neurodegeneration-suicide-risk" class="toc">Long-term: CTE / neurodegeneration &amp; suicide risk</a><a href="#note-traumatic-encephalopathy-syndrome-tes-counsel-carefully-dont-over-diagno" class="toc">Traumatic encephalopathy syndrome (TES) — counsel carefully, don&#39;t over-diagnose</a><a href="#note-suicide-risk-is-elevated-after-tbi-screen-and-act" class="toc">Suicide risk is elevated after TBI — screen and act</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
     </aside>
   </div>

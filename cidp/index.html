@@ -31,7 +31,7 @@
   <div class="max">
     <div class="bar">
       <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-      <div class="bar-title"><b>CIDP &amp; IVIG Order Set</b><small>Last reviewed: November 2026</small></div>
+      <div class="bar-title"><b>CIDP &amp; IVIG Order Set</b><small>Clinician review pending</small></div>
       <span class="fill"></span>
       <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
     </div>
@@ -55,7 +55,18 @@
 
 <dialog id="sections" aria-label="Sections">
   <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
-  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#tapering-test-for-remission-dont-just-continue">Reassess</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
   <a class="toc" href="#main">Overview</a>
   <a href="#note-red-flags-reconsider-cidp-or-act-now" class="toc">Red flags — reconsider CIDP, or act now</a><a href="#diagnosis-classification-2021-eanpns" class="toc">Diagnosis / classification (2021 EAN/PNS)</a><a href="#typical-cidp-all-of-the-following-must-be-present" class="toc">Typical CIDP — all of the following must be present</a><a href="#variants" class="toc">Variants</a><a href="#electrodiagnostic-criteria-motor-conduction-strongly-supportive-of-demyelination" class="toc">Electrodiagnostic criteria — motor conduction (strongly supportive of demyelination)</a><a href="#certainty-how-the-pieces-combine" class="toc">Certainty — how the pieces combine</a><a href="#supportive-criteria-upgrade-possible-cidp-two-needed-or-one-objective-treatment-response-in-some-pathways" class="toc">Supportive criteria — upgrade &#34;possible&#34; → &#34;CIDP&#34; (two needed, or one + objective treatment response in some pathways)</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#note-required-cidp-workup-order-at-diagnosis" class="toc">Required CIDP workup — order at diagnosis</a><a href="#management" class="toc">Management</a><a href="#note-step-1-first-line-start-here-for-most" class="toc">Step 1 — first-line (start here for most)</a><a href="#note-step-2-switch-first-line-then-maintenance-alternatives" class="toc">Step 2 — switch first-line, then maintenance alternatives</a><a href="#note-step-3-refractory-cidp" class="toc">Step 3 — refractory CIDP</a><a href="#choosing-first-line-therapy" class="toc">Choosing first-line therapy</a><a href="#tapering-test-for-remission-dont-just-continue" class="toc">Tapering — test for remission, don&#39;t just continue</a><a href="#note-avoid" class="toc">Avoid</a><a href="#ivig-order-set-practical-prescribing" class="toc">IVIG order set — practical prescribing</a><a href="#note-ivig-order-set-for-cidp-adult-first-infusion" class="toc">IVIG order set for CIDP (adult, first infusion)</a><a href="#ivig-adverse-effects-prevention-and-management" class="toc">IVIG adverse effects — prevention and management</a>
   <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
@@ -63,7 +74,7 @@
 </dialog>
 <dialog id="doses" aria-label="Doses and scales">
   <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
-  
+  <p class="review-status">Clinician review pending</p>
   
   
   <a href="#note-required-cidp-workup-order-at-diagnosis" class="toc">Required CIDP workup — order at diagnosis</a><a href="#note-step-1-first-line-start-here-for-most" class="toc">Step 1 — first-line (start here for most)</a><a href="#note-step-2-switch-first-line-then-maintenance-alternatives" class="toc">Step 2 — switch first-line, then maintenance alternatives</a><a href="#note-step-3-refractory-cidp" class="toc">Step 3 — refractory CIDP</a><a href="#note-ivig-order-set-for-cidp-adult-first-infusion" class="toc">IVIG order set for CIDP (adult, first infusion)</a>
@@ -74,7 +85,7 @@
 
   <div class="reader">
     <article class="md-content__inner md-typeset"><h1 id="cidp-ivig-order-set">CIDP &amp; <abbr title="Intravenous Immunoglobulin">IVIG</abbr> Order Set<a class="headerlink" href="#cidp-ivig-order-set" title="Permanent link">¶</a></h1>
-<p><span class="reviewed-stamp">Last reviewed: November 2026</span></p>
+<p><span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending</p>
 <p><strong>One-liner:</strong> the prescriptive approach to chronic inflammatory demyelinating
 polyneuropathy (CIDP) under the 2021 EAN/PNS criteria — how to make the diagnosis
 and not miss its mimics, first-line <abbr title="Intravenous Immunoglobulin">IVIG</abbr> vs steroids vs plasma exchange with exact
@@ -374,6 +385,7 @@ time. At least one of the following, with nerve counts by phenotype:</p>
 </tbody>
 </table></div>
 <h3 id="tapering-test-for-remission-dont-just-continue">Tapering — test for remission, don't just continue<a class="headerlink" href="#tapering-test-for-remission-dont-just-continue" title="Permanent link">¶</a></h3>
+<p>Record baseline and current grip or disability score, timing relative to infusion and next dose review.</p>
 <ul>
 <li><strong><abbr title="Intravenous Immunoglobulin">IVIG</abbr>:</strong> once stable, try reducing the dose (e.g. by 25% per infusion), lengthening the interval, or stopping — <strong>every 6–12 months for the first 2–3 years, then every 1–2 years</strong>. Fix end-of-dose wearing-off first by raising the dose or shortening the interval; do not mistake wearing-off for treatment failure.</li>
 <li><strong>Steroids:</strong> taper daily prednisolone slowly over 6–8 months, guided by response and side effects; pulsed regimens run 6 months, daily prednisolone up to 15 months.</li>
@@ -506,7 +518,17 @@ time. At least one of the following, with nerve counts by phenotype:</p>
 </ol>
 <p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
     <aside aria-label="On this page">
-      <b>On this page</b><a href="#main" class="toc">Overview</a>
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#tapering-test-for-remission-dont-just-continue">Reassess</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
       <a href="#note-red-flags-reconsider-cidp-or-act-now" class="toc">Red flags — reconsider CIDP, or act now</a><a href="#diagnosis-classification-2021-eanpns" class="toc">Diagnosis / classification (2021 EAN/PNS)</a><a href="#typical-cidp-all-of-the-following-must-be-present" class="toc">Typical CIDP — all of the following must be present</a><a href="#variants" class="toc">Variants</a><a href="#electrodiagnostic-criteria-motor-conduction-strongly-supportive-of-demyelination" class="toc">Electrodiagnostic criteria — motor conduction (strongly supportive of demyelination)</a><a href="#certainty-how-the-pieces-combine" class="toc">Certainty — how the pieces combine</a><a href="#supportive-criteria-upgrade-possible-cidp-two-needed-or-one-objective-treatment-response-in-some-pathways" class="toc">Supportive criteria — upgrade &#34;possible&#34; → &#34;CIDP&#34; (two needed, or one + objective treatment response in some pathways)</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#note-required-cidp-workup-order-at-diagnosis" class="toc">Required CIDP workup — order at diagnosis</a><a href="#management" class="toc">Management</a><a href="#note-step-1-first-line-start-here-for-most" class="toc">Step 1 — first-line (start here for most)</a><a href="#note-step-2-switch-first-line-then-maintenance-alternatives" class="toc">Step 2 — switch first-line, then maintenance alternatives</a><a href="#note-step-3-refractory-cidp" class="toc">Step 3 — refractory CIDP</a><a href="#choosing-first-line-therapy" class="toc">Choosing first-line therapy</a><a href="#tapering-test-for-remission-dont-just-continue" class="toc">Tapering — test for remission, don&#39;t just continue</a><a href="#note-avoid" class="toc">Avoid</a><a href="#ivig-order-set-practical-prescribing" class="toc">IVIG order set — practical prescribing</a><a href="#note-ivig-order-set-for-cidp-adult-first-infusion" class="toc">IVIG order set for CIDP (adult, first infusion)</a><a href="#ivig-adverse-effects-prevention-and-management" class="toc">IVIG adverse effects — prevention and management</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
     </aside>
   </div>

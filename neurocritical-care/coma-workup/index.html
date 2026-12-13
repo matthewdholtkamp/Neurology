@@ -55,7 +55,18 @@
 
 <dialog id="sections" aria-label="Sections">
   <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
-  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-eeg-indications-duration-interpretation">EEG</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
   <a class="toc" href="#main">Overview</a>
   <a href="#note-red-flags-treat-now-image-as-you-go" class="toc">Red flags — treat now, image as you go</a><a href="#note-suspected-meningitis-or-encephalitis" class="toc">Suspected meningitis or encephalitis</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#score-it-gcs-and-four" class="toc">Score it — GCS and FOUR</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#the-clock" class="toc">The clock</a><a href="#imaging-ct-vs-mri-vs-cta" class="toc">Imaging — CT vs MRI vs CTA</a><a href="#note-imaging-what-when-and-why" class="toc">Imaging — what, when, and why</a><a href="#eeg-for-nonconvulsive-status-epilepticus" class="toc">EEG — for nonconvulsive status epilepticus</a><a href="#note-eeg-indications-duration-interpretation" class="toc">EEG — indications, duration, interpretation</a><a href="#lumbar-puncture" class="toc">Lumbar puncture</a><a href="#note-lp-indications-and-safety" class="toc">LP — indications and safety</a><a href="#laboratory-testing-tiered" class="toc">Laboratory testing — tiered</a><a href="#localization-the-p-e-m-b-exam" class="toc">Localization — the P-E-M-B exam</a><a href="#pupils" class="toc">Pupils</a><a href="#eye-movements" class="toc">Eye movements</a><a href="#motor-responses" class="toc">Motor responses</a><a href="#breathing-patterns" class="toc">Breathing patterns</a><a href="#herniation-rostral-to-caudal-progression" class="toc">Herniation — rostral-to-caudal progression</a><a href="#management" class="toc">Management</a><a href="#note-step-1-first-minutes-stabilize-and-reverse-every-patient-immediately" class="toc">Step 1 — First minutes: stabilize and reverse (every patient, immediately)</a><a href="#note-step-2-cause-directed-management-the-four-categories-in-parallel" class="toc">Step 2 — Cause-directed management (the four categories, in parallel)</a><a href="#note-step-3-escalate-icu-ceeg-mri-lp-and-prognostication" class="toc">Step 3 — Escalate: ICU, cEEG, MRI, LP, and prognostication</a><a href="#note-avoid" class="toc">Avoid</a>
   <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
@@ -134,7 +145,7 @@ cause declares itself.</p>
 <p><strong>Stabilize and treat immediately.</strong> Draw blood cultures if this costs no time. Do <abbr title="Lumbar Puncture">LP</abbr> first only if immediately safe and it will not meaningfully delay therapy. <strong>Never wait for imaging, <abbr title="Lumbar Puncture">LP</abbr> or transfer to start indicated treatment.</strong></p>
 <ul>
 <li><strong>Suspected acute bacterial meningitis</strong> → <a href="../../neuroinfections/#acute-bacterial-meningitis-adults">empiric IV antibiotics now</a>. If <abbr title="Lumbar Puncture">LP</abbr> is feasible, give IV dexamethasone just before or with the first dose unless contraindicated. If <abbr title="Lumbar Puncture">LP</abbr> cannot be performed, consider dexamethasone when suspicion is strong and there is no contraindication. Never hold antibiotics for steroids. <a href="../../neuroinfections/#acute-bacterial-meningitis-adults">Dose, missed timing and stopping rules</a>.</li>
-<li><strong>Suspected encephalitis</strong> → <a href="../../neuroinfections/#hsv-encephalitis-adults">start IV acyclovir immediately</a>. If both syndromes are plausible, <strong>cover both</strong>.</li>
+<li><strong>Suspected encephalitis</strong> → <a href="../../neuroinfections/#hsv-encephalitis-adults">start IV acyclovir immediately</a>. If both syndromes are plausible, <strong>cover both</strong>. <a href="../../neuroinfections/#note-step-2-tailor-by-pcr-know-when-to-re-tap">Early negative HSV PCR?</a></li>
 <li><strong>Image before <abbr title="Lumbar Puncture">LP</abbr></strong> for coma, GCS <strong>&lt;10</strong>, focal signs including cranial nerve deficits, papilledema, new adult seizure or severe immunocompromise (WHO). Also image for a known or suspected intracranial mass, abnormal pupils or rapidly or progressively falling consciousness. If indicated imaging is unavailable, defer <abbr title="Lumbar Puncture">LP</abbr> and escalate. Otherwise avoid routine CT for meningitis.</li>
 <li><strong>HIV with suspected first <a href="../../neuroinfections/#cryptococcal-meningitis-hiv-positive-adults">cryptococcal meningitis</a></strong> → do not delay <abbr title="Lumbar Puncture">LP</abbr> solely for immune status. Measure opening pressure and send cryptococcal antigen promptly if otherwise safe.</li>
 </ul>
@@ -667,10 +678,7 @@ and respiratory arrest can occur with relatively preserved pupils.</p>
   doses. Xylazine does not respond. Naloxone wears off before long-acting
   opioids — monitor for recurrent respiratory depression and consider an
   infusion at ~two-thirds of the effective reversal dose per hour.</li>
-<li><strong>Seizure (if convulsing):</strong> <strong>lorazepam 0.1 mg/kg IV</strong> (max 4 mg/dose, may
-  repeat once) <strong>or midazolam IM once</strong> (10 mg if &gt;40 kg, 5 mg if 13–40 kg) <strong>or diazepam 0.15–0.2 mg/kg IV</strong>
-  (max 10 mg). Correct hypoglycemia or severe symptomatic hyponatremia <strong>in parallel</strong>; do not delay the
-  benzodiazepine for ongoing convulsive status while awaiting laboratory confirmation. Count prior doses and proceed to the <a href="../../seizure/#status-epilepticus-the-timed-escalation-ladder-the-code">status pathway</a> if still seizing.</li>
+<li><strong>Adult convulsive status</strong> — support ventilation and count home/EMS doses. If untreated give <strong>lorazepam 0.1 mg/kg IV</strong> (max 4 mg, ≤2 mg/min) or, without access, <strong>midazolam IM once</strong> (10 mg if &gt;40 kg, 5 mg if 13–40 kg). Correct hypoglycemia or severe symptomatic hyponatremia in parallel. Reassess at 5 min. <a href="../../seizure/#status-first-line">Check repeat timing and alternatives</a> before redosing. Prepare the load now.</li>
 <li><strong>What NOT to do in Step 1:</strong> do not give <strong>flumazenil</strong> empirically (seizure
   risk in chronic benzodiazepine users and co-ingestants); do not give the
   universal "coma cocktail" to every patient; do not assume ethanol explains
@@ -692,15 +700,7 @@ and respiratory arrest can occur with relatively preserved pupils.</p>
   specialist plan — harmful in <abbr title="Traumatic Brain Injury">TBI</abbr>. Evacuate mass lesions; EVD for
   obstructive hydrocephalus. For refractory <abbr title="Intracranial Pressure">ICP</abbr>: barbiturate coma to burst
   suppression, mild hypothermia 35–36 °C, or decompressive craniectomy.</li>
-<li><strong>Status epilepticus:</strong> first-line benzodiazepine (above). Second-line at
-  ~20 min — ESETT found similar success rates without establishing a superior agent, so choose by patient factors: <strong>levetiracetam
-  60 mg/kg IV max 4,500 mg</strong>; <strong>fosphenytoin 20 mg PE/kg IV max 1,500 mg PE</strong> at
-  ≤150 mg PE/min; <strong>valproate 40 mg/kg IV max 3,000 mg</strong> (avoid in liver disease,
-  POLG, pregnancy, hyperammonemia). Refractory = intubate + <strong>midazolam, propofol,
-  or ketamine infusion</strong> (pentobarbital if those fail) to seizure or burst
-  suppression. Super-refractory ≥24 h → consider immunotherapy if autoimmune
-  etiology is suspected. <strong>When convulsions stop but consciousness doesn't return
-  as expected, obtain urgent cEEG — NCSE may be continuing.</strong></li>
+<li><strong>Status epilepticus</strong> — still seizing after adequate benzodiazepine? <a href="../../seizure/#status-second-line">Give a second-line load now</a>, e.g. levetiracetam 60 mg/kg IV over 10 min (max 4,500 mg). If both lines fail, escalate immediately to airway control, ICU, continuous EEG and anesthetic therapy. If convulsions stop without expected recovery, obtain <a href="../../presentation/eeg/">urgent EEG</a> for possible nonconvulsive status.</li>
 <li><strong>Hypoglycemia (severe, recurrent, or drug-induced):</strong> dextrose as in Step 1;
   identify the cause (sulfonylurea, insulin, sepsis, liver failure, endogenous
   hyperinsulinism). Sulfonylurea: dextrose infusion + octreotide (above),
@@ -896,7 +896,17 @@ toxic-metabolic) with EEG, MRI, and <abbr title="Lumbar Puncture">LP</abbr> by t
 </ol>
 <p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../../evidence-review/">Review scope and source limits</a>.</em></p></article>
     <aside aria-label="On this page">
-      <b>On this page</b><a href="#main" class="toc">Overview</a>
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-eeg-indications-duration-interpretation">EEG</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
       <a href="#note-red-flags-treat-now-image-as-you-go" class="toc">Red flags — treat now, image as you go</a><a href="#note-suspected-meningitis-or-encephalitis" class="toc">Suspected meningitis or encephalitis</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#score-it-gcs-and-four" class="toc">Score it — GCS and FOUR</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#the-clock" class="toc">The clock</a><a href="#imaging-ct-vs-mri-vs-cta" class="toc">Imaging — CT vs MRI vs CTA</a><a href="#note-imaging-what-when-and-why" class="toc">Imaging — what, when, and why</a><a href="#eeg-for-nonconvulsive-status-epilepticus" class="toc">EEG — for nonconvulsive status epilepticus</a><a href="#note-eeg-indications-duration-interpretation" class="toc">EEG — indications, duration, interpretation</a><a href="#lumbar-puncture" class="toc">Lumbar puncture</a><a href="#note-lp-indications-and-safety" class="toc">LP — indications and safety</a><a href="#laboratory-testing-tiered" class="toc">Laboratory testing — tiered</a><a href="#localization-the-p-e-m-b-exam" class="toc">Localization — the P-E-M-B exam</a><a href="#pupils" class="toc">Pupils</a><a href="#eye-movements" class="toc">Eye movements</a><a href="#motor-responses" class="toc">Motor responses</a><a href="#breathing-patterns" class="toc">Breathing patterns</a><a href="#herniation-rostral-to-caudal-progression" class="toc">Herniation — rostral-to-caudal progression</a><a href="#management" class="toc">Management</a><a href="#note-step-1-first-minutes-stabilize-and-reverse-every-patient-immediately" class="toc">Step 1 — First minutes: stabilize and reverse (every patient, immediately)</a><a href="#note-step-2-cause-directed-management-the-four-categories-in-parallel" class="toc">Step 2 — Cause-directed management (the four categories, in parallel)</a><a href="#note-step-3-escalate-icu-ceeg-mri-lp-and-prognostication" class="toc">Step 3 — Escalate: ICU, cEEG, MRI, LP, and prognostication</a><a href="#note-avoid" class="toc">Avoid</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
     </aside>
   </div>

@@ -31,7 +31,7 @@
   <div class="max">
     <div class="bar">
       <a href="../../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-      <div class="bar-title"><b>Cerebral amyloid angiopathy (CAA)</b><small>Last reviewed: July 2026</small></div>
+      <div class="bar-title"><b>Cerebral amyloid angiopathy (CAA)</b><small>Clinician review pending</small></div>
       <span class="fill"></span>
       <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
     </div>
@@ -55,7 +55,18 @@
 
 <dialog id="sections" aria-label="Sections">
   <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
-  <a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#the-prescriptive-flow-what-i-want-done-in-order">Do now</a>
+  
+    <a href="#note-the-aria-connection-screen-and-know-the-thresholds-before-anti-amyloid-a">ARIA risk</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
   <a class="toc" href="#main">Overview</a>
   <a href="#note-recognize-the-caa-phenotypes-and-dont-reflexively-anticoagulateantiplate" class="toc">Recognize the CAA phenotypes — and don&#39;t reflexively anticoagulate/antiplatelet</a><a href="#diagnose-mri-markers-boston-criteria-20" class="toc">Diagnose — MRI markers &amp; Boston criteria 2.0</a><a href="#note-get-an-mri-with-a-blood-sensitive-sequence-gre-or-swi" class="toc">Get an MRI with a blood-sensitive sequence (GRE or SWI)</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#management" class="toc">Management</a><a href="#note-no-caa-specific-drug-manage-the-bleeding-risk-and-dont-over-restrict" class="toc">No CAA-specific drug — manage the bleeding risk (and don&#39;t over-restrict)</a><a href="#note-thrombolysis-in-a-caa-patient-cortical-siderosis-is-the-danger-marker" class="toc">Thrombolysis in a CAA patient — cortical siderosis is the danger marker</a><a href="#note-caa-related-inflammation-caa-ri-treat-it-it-works" class="toc">CAA-related inflammation (CAA-ri) — treat it, it works</a><a href="#note-the-aria-connection-screen-and-know-the-thresholds-before-anti-amyloid-a" class="toc">The ARIA connection — screen (and know the thresholds) before anti-amyloid antibodies</a>
   <a class="row" href="../../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
@@ -63,7 +74,7 @@
 </dialog>
 <dialog id="doses" aria-label="Doses and scales">
   <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
-  
+  <p class="review-status">Clinician review pending</p>
   
   
   <a href="#note-get-an-mri-with-a-blood-sensitive-sequence-gre-or-swi" class="toc">Get an MRI with a blood-sensitive sequence (GRE or SWI)</a><a href="#note-no-caa-specific-drug-manage-the-bleeding-risk-and-dont-over-restrict" class="toc">No CAA-specific drug — manage the bleeding risk (and don&#39;t over-restrict)</a><a href="#note-caa-related-inflammation-caa-ri-treat-it-it-works" class="toc">CAA-related inflammation (CAA-ri) — treat it, it works</a>
@@ -74,7 +85,7 @@
 
   <div class="reader">
     <article class="md-content__inner md-typeset"><h1 id="cerebral-amyloid-angiopathy-caa">Cerebral amyloid angiopathy (CAA)<a class="headerlink" href="#cerebral-amyloid-angiopathy-caa" title="Permanent link">¶</a></h1>
-<p><span class="reviewed-stamp">Last reviewed: July 2026</span></p>
+<p><span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending</p>
 <p><strong>One-liner:</strong> amyloid-β deposition in cortical and leptomeningeal small vessels — the <strong>leading
 cause of <em>lobar</em> spontaneous ICH in older adults</strong>, and a driver of vascular cognitive impairment.
 The two decisions that matter: <strong>recognize it</strong> (lobar bleed, microbleeds, superficial siderosis on
@@ -183,6 +194,7 @@ face of CAA. Immunosuppression <strong>clearly helps</strong> (JAMA Neurol serie
 </div>
 <div class="admonition warning" id="note-the-aria-connection-screen-and-know-the-thresholds-before-anti-amyloid-a">
 <p aria-level="3" class="admonition-title" role="heading">The ARIA connection — screen (and know the thresholds) before anti-amyloid antibodies</p>
+<p><strong>New focal deficit on treatment</strong> → activate <a href="../">stroke evaluation</a> now. Flag possible <a href="../../dementia/alzheimers/#note-if-aria-occurs-what-to-actually-do">ARIA</a> before thrombolysis. Send drug, last dose, symptoms and latest MRI.</p>
 <p>The <strong>anti-amyloid dementia mAbs (lecanemab, donanemab) cause ARIA</strong> (edema/effusion <strong>ARIA-E</strong>,
 microhemorrhage/siderosis <strong>ARIA-H</strong>) — and underlying CAA amplifies it. Get a <strong>baseline GRE/SWI
 MRI</strong> and weigh:</p>
@@ -256,7 +268,17 @@ Boston criteria v2.0 (Charidimou et al., Lancet Neurol 2022); CAA imaging review
 </ol>
 <p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../../evidence-review/">Review scope and source limits</a>.</em></p></article>
     <aside aria-label="On this page">
-      <b>On this page</b><a href="#main" class="toc">Overview</a>
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#the-prescriptive-flow-what-i-want-done-in-order">Do now</a>
+  
+    <a href="#note-the-aria-connection-screen-and-know-the-thresholds-before-anti-amyloid-a">ARIA risk</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
       <a href="#note-recognize-the-caa-phenotypes-and-dont-reflexively-anticoagulateantiplate" class="toc">Recognize the CAA phenotypes — and don&#39;t reflexively anticoagulate/antiplatelet</a><a href="#diagnose-mri-markers-boston-criteria-20" class="toc">Diagnose — MRI markers &amp; Boston criteria 2.0</a><a href="#note-get-an-mri-with-a-blood-sensitive-sequence-gre-or-swi" class="toc">Get an MRI with a blood-sensitive sequence (GRE or SWI)</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#management" class="toc">Management</a><a href="#note-no-caa-specific-drug-manage-the-bleeding-risk-and-dont-over-restrict" class="toc">No CAA-specific drug — manage the bleeding risk (and don&#39;t over-restrict)</a><a href="#note-thrombolysis-in-a-caa-patient-cortical-siderosis-is-the-danger-marker" class="toc">Thrombolysis in a CAA patient — cortical siderosis is the danger marker</a><a href="#note-caa-related-inflammation-caa-ri-treat-it-it-works" class="toc">CAA-related inflammation (CAA-ri) — treat it, it works</a><a href="#note-the-aria-connection-screen-and-know-the-thresholds-before-anti-amyloid-a" class="toc">The ARIA connection — screen (and know the thresholds) before anti-amyloid antibodies</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
     </aside>
   </div>

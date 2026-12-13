@@ -31,7 +31,7 @@
   <div class="max">
     <div class="bar">
       <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-      <div class="bar-title"><b>Hypercoagulable workup</b><small>Last reviewed: November 2026</small></div>
+      <div class="bar-title"><b>Hypercoagulable workup</b><small>Clinician review pending</small></div>
       <span class="fill"></span>
       <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
     </div>
@@ -55,7 +55,18 @@
 
 <dialog id="sections" aria-label="Sections">
   <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
-  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-step-2-send-later-functional-tests-off-interfering-anticoagulants">Retesting</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+
+  <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
   <a class="toc" href="#main">Overview</a>
   <a href="#note-red-flags-dont-let-the-workup-delay-the-treatment" class="toc">Red flags — don&#39;t let the workup delay the treatment</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#the-valid-panel-order-these-and-only-these" class="toc">The valid panel — order these, and only these</a><a href="#antiphospholipid-syndrome-2023-acreular-classification-criteria" class="toc">Antiphospholipid syndrome — 2023 ACR/EULAR classification criteria</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#note-step-1-send-now-valid-anytime-even-anticoagulated" class="toc">Step 1 — send now (valid anytime, even anticoagulated)</a><a href="#note-step-2-send-later-functional-tests-off-interfering-anticoagulants" class="toc">Step 2 — send later (functional tests, off interfering anticoagulants)</a><a href="#note-step-3-unusual-site-thrombosis-extras-when-cvt-or-splanchnic-thrombosis" class="toc">Step 3 — unusual-site thrombosis extras (when CVT or splanchnic thrombosis, or cytopenias/hemolysis)</a><a href="#how-each-anticoagulant-distorts-each-test" class="toc">How each anticoagulant distorts each test</a><a href="#do-not-order" class="toc">Do NOT order</a><a href="#management" class="toc">Management</a><a href="#note-step-1-thrombotic-aps-especially-triple-positive-warfarin-not-a-doac" class="toc">Step 1 — thrombotic APS, especially triple-positive: warfarin, not a DOAC</a><a href="#note-step-2-inherited-thrombophilia-positive-after-a-first-unprovoked-vte-usu" class="toc">Step 2 — inherited thrombophilia positive after a first unprovoked VTE: usually no change</a><a href="#note-step-3-provoked-vte-with-a-positive-test-or-a-known-familial-defect-exte" class="toc">Step 3 — provoked VTE with a positive test, or a known familial defect: extend or prevent</a><a href="#note-avoid" class="toc">Avoid</a>
   <a class="row" href="../#military">Military medicine <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
@@ -63,7 +74,7 @@
 </dialog>
 <dialog id="doses" aria-label="Doses and scales">
   <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
-  
+  <p class="review-status">Clinician review pending</p>
   
   
   <a href="#note-step-1-send-now-valid-anytime-even-anticoagulated" class="toc">Step 1 — send now (valid anytime, even anticoagulated)</a><a href="#note-step-2-send-later-functional-tests-off-interfering-anticoagulants" class="toc">Step 2 — send later (functional tests, off interfering anticoagulants)</a><a href="#note-step-3-unusual-site-thrombosis-extras-when-cvt-or-splanchnic-thrombosis" class="toc">Step 3 — unusual-site thrombosis extras (when CVT or splanchnic thrombosis, or cytopenias/hemolysis)</a><a href="#note-step-1-thrombotic-aps-especially-triple-positive-warfarin-not-a-doac" class="toc">Step 1 — thrombotic APS, especially triple-positive: warfarin, not a DOAC</a><a href="#note-step-2-inherited-thrombophilia-positive-after-a-first-unprovoked-vte-usu" class="toc">Step 2 — inherited thrombophilia positive after a first unprovoked VTE: usually no change</a><a href="#note-step-3-provoked-vte-with-a-positive-test-or-a-known-familial-defect-exte" class="toc">Step 3 — provoked VTE with a positive test, or a known familial defect: extend or prevent</a>
@@ -74,7 +85,7 @@
 
   <div class="reader">
     <article class="md-content__inner md-typeset"><h1 id="hypercoagulable-workup">Hypercoagulable workup<a class="headerlink" href="#hypercoagulable-workup" title="Permanent link">¶</a></h1>
-<p><span class="reviewed-stamp">Last reviewed: November 2026</span></p>
+<p><span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending</p>
 <p><strong>One-liner:</strong> For the on-call neuro, ED, or clinic clinician seeing a young adult with unprovoked VTE, arterial thrombosis, or unusual-site thrombosis — which thrombophilia tests to order, which to skip (MTHFR is out), when to send them, and when the result actually changes management.</p>
 <div class="admonition danger" id="note-red-flags-dont-let-the-workup-delay-the-treatment">
 <p aria-level="3" class="admonition-title" role="heading">🚩 Red flags — don't let the workup delay the treatment</p>
@@ -379,6 +390,7 @@
 <div class="admonition orderset" id="note-step-2-send-later-functional-tests-off-interfering-anticoagulants">
 <p aria-level="3" class="admonition-title" role="heading">Step 2 — send later (functional tests, off interfering anticoagulants)</p>
 <ul>
+<li><strong>Record</strong> last anticoagulant dose, draw time, <a href="#how-each-anticoagulant-distorts-each-test">assay interference</a>, what needs repeating, when and by whom.</li>
 <li><strong>Timing:</strong> protein C, protein S, and antithrombin no sooner than <strong>≥3 months</strong> into anticoagulation for the acute thrombosis (BSH Grade 2B). An alternative is to test <strong>2–4 weeks off anticoagulation</strong>, which fits the usual timing of a D-dimer for stop/continue decisions.</li>
 <li><strong>Protein C activity</strong> — chromogenic activity assays are less DOAC-susceptible than clot-based assays; clot-based PC can be falsely increased by DOACs (masking deficiency). Warfarin falsely lowers PC.</li>
 <li><strong>Protein S, free antigen preferred</strong> — C4b-binding protein rises acutely, lowering free protein S; warfarin falsely lowers PS; activity assays are DOAC-affected (anti-Xa drugs gave falsely high PS in one study).</li>
@@ -586,7 +598,17 @@
 </ol>
 <p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
     <aside aria-label="On this page">
-      <b>On this page</b><a href="#main" class="toc">Overview</a>
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-step-2-send-later-functional-tests-off-interfering-anticoagulants">Retesting</a>
+  
+    <a href="#disposition">Disposition</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
       <a href="#note-red-flags-dont-let-the-workup-delay-the-treatment" class="toc">Red flags — don&#39;t let the workup delay the treatment</a><a href="#diagnosis-classification" class="toc">Diagnosis / classification</a><a href="#the-valid-panel-order-these-and-only-these" class="toc">The valid panel — order these, and only these</a><a href="#antiphospholipid-syndrome-2023-acreular-classification-criteria" class="toc">Antiphospholipid syndrome — 2023 ACR/EULAR classification criteria</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#workup" class="toc">Workup</a><a href="#note-step-1-send-now-valid-anytime-even-anticoagulated" class="toc">Step 1 — send now (valid anytime, even anticoagulated)</a><a href="#note-step-2-send-later-functional-tests-off-interfering-anticoagulants" class="toc">Step 2 — send later (functional tests, off interfering anticoagulants)</a><a href="#note-step-3-unusual-site-thrombosis-extras-when-cvt-or-splanchnic-thrombosis" class="toc">Step 3 — unusual-site thrombosis extras (when CVT or splanchnic thrombosis, or cytopenias/hemolysis)</a><a href="#how-each-anticoagulant-distorts-each-test" class="toc">How each anticoagulant distorts each test</a><a href="#do-not-order" class="toc">Do NOT order</a><a href="#management" class="toc">Management</a><a href="#note-step-1-thrombotic-aps-especially-triple-positive-warfarin-not-a-doac" class="toc">Step 1 — thrombotic APS, especially triple-positive: warfarin, not a DOAC</a><a href="#note-step-2-inherited-thrombophilia-positive-after-a-first-unprovoked-vte-usu" class="toc">Step 2 — inherited thrombophilia positive after a first unprovoked VTE: usually no change</a><a href="#note-step-3-provoked-vte-with-a-positive-test-or-a-known-familial-defect-exte" class="toc">Step 3 — provoked VTE with a positive test, or a known familial defect: extend or prevent</a><a href="#note-avoid" class="toc">Avoid</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#disposition" class="toc">Disposition</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
     </aside>
   </div>

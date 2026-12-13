@@ -31,7 +31,7 @@
   <div class="max">
     <div class="bar">
       <a href="../" class="icon" aria-label="On call home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-      <div class="bar-title"><b>Multiple sclerosis</b><small>Last reviewed: July 2026</small></div>
+      <div class="bar-title"><b>Multiple sclerosis</b><small>Clinician review pending</small></div>
       <span class="fill"></span>
       <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a6.9 6.9 0 1 0 13.8 0A6.9 6.9 0 1 0 4 10m12 5 5 6"/></svg></button>
     </div>
@@ -55,6 +55,17 @@
 
 <dialog id="sections" aria-label="Sections">
   <div class="head"><h2>Sections</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+  
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-step-1-high-dose-corticosteroids">Reassess</a>
+  
+    <a href="#note-step-2-plasma-exchange-for-steroid-refractory-relapse">Escalate</a>
+  
+</nav>
+
   <a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
   <a class="toc" href="#main">Overview</a>
   <a href="#note-before-you-call-it-ms" class="toc">Before you call it MS</a><a href="#note-send-aqp4-igg-and-mog-igg-before-you-start-a-dmt" class="toc">Send AQP4-IgG and MOG-IgG before you start a DMT</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#diagnosis-the-2024-mcdonald-criteria" class="toc">Diagnosis — the 2024 McDonald criteria</a><a href="#disease-course-name-it-because-it-drives-the-dmt" class="toc">Disease course — name it, because it drives the DMT</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#acute-relapse-management" class="toc">Acute relapse management</a><a href="#note-step-1-high-dose-corticosteroids" class="toc">Step 1 — high-dose corticosteroids</a><a href="#note-step-2-plasma-exchange-for-steroid-refractory-relapse" class="toc">Step 2 — plasma exchange, for steroid-refractory relapse</a><a href="#note-step-3-ivig-when-plex-is-unavailable-or-contraindicated" class="toc">Step 3 — IVIG, when PLEX is unavailable or contraindicated</a><a href="#note-do-not" class="toc">Do not</a><a href="#disease-modifying-therapy" class="toc">Disease-modifying therapy</a><a href="#the-tiers" class="toc">The tiers</a><a href="#__tabbed_1_1" class="toc">High-efficacy</a><a href="#__tabbed_1_2" class="toc">Moderate — S1P modulators</a><a href="#__tabbed_1_3" class="toc">Platform / lower-efficacy</a><a href="#__tabbed_1_4" class="toc">Progressive disease</a><a href="#choosing-the-practical-decision-table" class="toc">Choosing — the practical decision table</a><a href="#note-before-the-first-dose-of-any-dmt" class="toc">Before the first dose of any DMT</a><a href="#symptomatic-management" class="toc">Symptomatic management</a>
@@ -63,7 +74,7 @@
 </dialog>
 <dialog id="doses" aria-label="Doses and scales">
   <div class="head"><h2>Doses & scales</h2><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
-  
+  <p class="review-status">Clinician review pending</p>
   
   
   <a href="#note-step-1-high-dose-corticosteroids" class="toc">Step 1 — high-dose corticosteroids</a><a href="#note-step-2-plasma-exchange-for-steroid-refractory-relapse" class="toc">Step 2 — plasma exchange, for steroid-refractory relapse</a><a href="#note-step-3-ivig-when-plex-is-unavailable-or-contraindicated" class="toc">Step 3 — IVIG, when PLEX is unavailable or contraindicated</a><a href="#note-before-the-first-dose-of-any-dmt" class="toc">Before the first dose of any DMT</a>
@@ -74,7 +85,7 @@
 
   <div class="reader">
     <article class="md-content__inner md-typeset"><h1 id="multiple-sclerosis">Multiple sclerosis<a class="headerlink" href="#multiple-sclerosis" title="Permanent link">¶</a></h1>
-<p><span class="reviewed-stamp">Last reviewed: July 2026</span></p>
+<p><span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending</p>
 <p><strong>One-liner:</strong> immune-mediated demyelinating disease of the CNS, defined by lesions <strong>disseminated
 in space and time</strong> — typically a young adult with relapsing neurologic events that recover
 incompletely, accumulating disability over decades.</p>
@@ -266,7 +277,8 @@ same as "well controlled," and why the field is chasing agents that touch smould
 <div class="admonition orderset" id="note-step-1-high-dose-corticosteroids">
 <p aria-level="3" class="admonition-title" role="heading">Step 1 — high-dose corticosteroids</p>
 <ul>
-<li><strong>Methylprednisolone 1000 mg IV daily × 3–5 days.</strong> No taper required for most relapses.</li>
+<li><strong>Methylprednisolone 1 g IV daily × 3–5 days.</strong> Confirm product and infusion rate with pharmacy. <a href="https://www.medicines.org.uk/emc/files/pil.1550.pdf#page=10">Solu-Medrone product guidance</a> specifies <strong>at least 30 min</strong> for high doses. Follow the local formulation protocol. Most MS relapses need no taper.</li>
+<li>Check BP and glucose, record baseline deficit and repeat the same exam during treatment. Worsening function → reassess urgently for escalation.</li>
 <li><strong>Oral is equivalent</strong> at bioequivalent dose — <strong>oral methylprednisolone 1000 mg daily × 3–5
   days</strong> performs comparably to IV in randomised comparisons and is far easier logistically.
   Use it when IV access or infusion capacity is the constraint.</li>
@@ -723,7 +735,17 @@ counselling conversation yet, but both explain where the next decade of <abbr ti
 </ol>
 <p><em>Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. <a href="../evidence-review/">Review scope and source limits</a>.</em></p></article>
     <aside aria-label="On this page">
-      <b>On this page</b><a href="#main" class="toc">Overview</a>
+      <b>On this page</b>
+<nav class="decisions" aria-label="Clinical decisions">
+  
+    <a href="#rapid-approach">Do now</a>
+  
+    <a href="#note-step-1-high-dose-corticosteroids">Reassess</a>
+  
+    <a href="#note-step-2-plasma-exchange-for-steroid-refractory-relapse">Escalate</a>
+  
+</nav>
+<a href="#main" class="toc">Overview</a>
       <a href="#note-before-you-call-it-ms" class="toc">Before you call it MS</a><a href="#note-send-aqp4-igg-and-mog-igg-before-you-start-a-dmt" class="toc">Send AQP4-IgG and MOG-IgG before you start a DMT</a><a href="#rapid-approach" class="toc">Rapid approach</a><a href="#diagnosis-the-2024-mcdonald-criteria" class="toc">Diagnosis — the 2024 McDonald criteria</a><a href="#disease-course-name-it-because-it-drives-the-dmt" class="toc">Disease course — name it, because it drives the DMT</a><a href="#the-prescriptive-flow-what-i-want-done-in-order" class="toc">The prescriptive flow (what I want done, in order)</a><a href="#acute-relapse-management" class="toc">Acute relapse management</a><a href="#note-step-1-high-dose-corticosteroids" class="toc">Step 1 — high-dose corticosteroids</a><a href="#note-step-2-plasma-exchange-for-steroid-refractory-relapse" class="toc">Step 2 — plasma exchange, for steroid-refractory relapse</a><a href="#note-step-3-ivig-when-plex-is-unavailable-or-contraindicated" class="toc">Step 3 — IVIG, when PLEX is unavailable or contraindicated</a><a href="#note-do-not" class="toc">Do not</a><a href="#disease-modifying-therapy" class="toc">Disease-modifying therapy</a><a href="#the-tiers" class="toc">The tiers</a><a href="#__tabbed_1_1" class="toc">High-efficacy</a><a href="#__tabbed_1_2" class="toc">Moderate — S1P modulators</a><a href="#__tabbed_1_3" class="toc">Platform / lower-efficacy</a><a href="#__tabbed_1_4" class="toc">Progressive disease</a><a href="#choosing-the-practical-decision-table" class="toc">Choosing — the practical decision table</a><a href="#note-before-the-first-dose-of-any-dmt" class="toc">Before the first dose of any DMT</a><a href="#note-tricare-verified-rules-and-the-current-form" class="toc">TRICARE — verified rules and the current form</a><a href="#symptomatic-management" class="toc">Symptomatic management</a><a href="#note-military-medicine-duty-retention-and-deployment" class="toc">Military medicine — duty, retention and deployment</a><a href="#discover-evidence-brief" class="toc">Discover — evidence brief</a><a href="#references" class="toc">References</a>
     </aside>
   </div>
