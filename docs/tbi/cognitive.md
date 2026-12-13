@@ -1,6 +1,6 @@
 # TBI comorbidity — Cognitive
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of the [TBI work-up & comorbidities](index.md) hub.*
 
@@ -67,6 +67,8 @@ rehabilitate what remains. TRACK-TBI found **13.5% of mTBI** patients had a poor
       [TBI hub](index.md#return-to-activity-duty).
 
 !!! orderset "Step 3 — pharmacotherapy (dosed, specialist-guided)"
+    **Before prescribing** — choose a task to retest at home or work, an adverse effect to track and a review date. Continue only for a meaningful functional gain.
+
     - **Methylphenidate — best-evidenced, domain-specific (2026 ACRM guideline).** Start **5 mg BID**,
       titrate toward ~**0.3 mg/kg BID** (commonly 10–20 mg BID); monitor BP/HR. Usually well tolerated,
       **no increased seizure risk** in the evidence base.

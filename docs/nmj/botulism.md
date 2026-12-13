@@ -1,6 +1,6 @@
 # Botulism
 
-<span class="reviewed-stamp">Last reviewed: August 2026</span>
+<span class="reviewed-stamp">Last reviewed: August 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** a **presynaptic toxin** that cleaves the machinery of acetylcholine release,
 producing **symmetric, descending, flaccid paralysis** with prominent bulbar and autonomic features
@@ -27,7 +27,7 @@ fast is the entire game.
     - **Antitoxin does not reverse established paralysis — it halts progression.** **Do not wait for
       laboratory confirmation**, which takes days.
     - **Call your state health department / CDC immediately** — antitoxin is released only through
-      public health, and reporting is mandatory.
+      public health, and reporting is mandatory. Record call time, callback owner and accepting service. Continue airway assessment and transfer arrangements in parallel.
 
     !!! warning "Atypical features do NOT exclude botulism — this is the commonest way the diagnosis is missed"
         In the same 332-case series, **17% reported paresthesias**, **13% had elevated CSF

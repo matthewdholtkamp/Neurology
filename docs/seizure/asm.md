@@ -1,6 +1,6 @@
 # Antiseizure medications (ASMs)
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** a bedside formulary and prescribing guide. Two questions decide almost everything:
 **broad- or narrow-spectrum** (match the [syndrome](epilepsy-syndromes.md)), and **does the patient
@@ -73,12 +73,15 @@ and monitoring**: equal total milligrams is useful for some conversions, not a u
 | **Phenytoin** | PO (cap/susp), **IV** | **1:1**; **use *fosphenytoin* IV** (dosed in **mg PE** = phenytoin-equivalents; safer than IV phenytoin) |
 | **Lacosamide** | PO, **IV** | **1:1**; infuse ~15–30 min (watch PR interval) |
 | **Phenobarbital** | PO, **IV** (also IM) | **1:1** |
-| **Lamotrigine** | **PO only** | *(no IV — plan a bridge if NPO)* |
+| **Lamotrigine** | **PO only** | Plan a bridge if NPO. [Check before restarting](#lamotrigine-restart). |
 | **Carbamazepine / oxcarbazepine / eslicarbazepine** | **PO only** (susp available for CBZ/OXC) | *(no IV)* |
 | **Topiramate / zonisamide / perampanel** | **PO only** | *(no IV)* — perampanel/zonisamide once-daily helps |
 | **Gabapentin / pregabalin** | **PO only** | *(no IV)* |
 | **Ethosuximide** | **PO only** | *(no IV)* |
 | **Cenobamate / primidone** | **PO only** | *(no IV)* |
+
+<span id="lamotrigine-restart"></span>
+**Restarting lamotrigine?** Check last dose, why it stopped and interacting drugs. After **more than 5 half-lives**, follow the [initial titration schedule](https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4&type=display). The number of days varies with other drugs. After a rash, avoid restarting unless specialist review finds benefits clearly outweigh risks.
 
 !!! tip "Practical NPO rules"
     - **Common IV substitutions (pharmacy review required):** **levetiracetam, valproate, lacosamide, brivaracetam, phenobarbital,

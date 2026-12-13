@@ -119,6 +119,7 @@ early CSF cell count does **not** exclude it.
     - Response or complications may warrant specialist-guided extension.
 
 !!! orderset "Step 2 — tailor by PCR; know when to re-tap"
+    - Record symptom onset and specimen time. If repeating, set the date and name the clinician responsible for reviewing PCR and continuing or stopping treatment.
     - **HSV PCR negative but suspicion high:** **continue acyclovir** and repeat CSF HSV PCR in
       **3–7 days** — an early negative (first days of illness) does **not** rule out HSV
       encephalitis.

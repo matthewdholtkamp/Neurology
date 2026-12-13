@@ -1,6 +1,6 @@
 # TBI comorbidity — Autonomic
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of the [TBI work-up & comorbidities](index.md) hub.*
 
@@ -67,6 +67,8 @@ is a **severe-TBI ICU** emergency — different population, setting, and drugs. 
 ## (B) Paroxysmal sympathetic hyperactivity (PSH) — severe-TBI ICU
 
 !!! warning "PSH — recognize, standardize, and treat the storm"
+    **Event log** — trigger, HR, BP, temperature, duration, recovery and competing causes. Distinguish discrete spells from symptoms consistently triggered by standing.
+
     **Who:** **10–30% of moderate–severe TBI**; ~80% of all PSH follows TBI. **Definition:**
     simultaneous **paroxysmal, transient surges in sympathetic** activity (↑HR, ↑BP, ↑RR, hyperthermia,
     sweating) **and motor** activity (posturing) in survivors of severe acquired brain injury.

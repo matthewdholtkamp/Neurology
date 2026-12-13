@@ -1,6 +1,6 @@
 # Trigeminal neuralgia
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** paroxysmal, **electric-shock** facial pain in one or more trigeminal divisions
 (usually **V2/V3**), triggered by innocuous stimuli — light touch, chewing, talking, brushing
@@ -125,7 +125,7 @@ in patients of **Han Chinese, Thai, or other Southeast Asian ancestry** (SJS/TEN
       cardiac monitoring.
     - **IV lidocaine** — ~**5 mg/kg over 1 h**, monitored — relief up to ~24 h; buys time to
       up-titrate an oral agent or arrange surgery.
-    - Up-titrate/optimize the oral sodium-channel blocker in parallel; involve neurology/neurosurgery.
+    - Optimize the oral sodium-channel blocker with neurology/neurosurgery. **Still unable to drink or take pills?** Continue inpatient care. Confirm oral intake, next dose and follow-up before discharge.
 
 !!! orderset "Step 3 — refractory → procedural (refer early; don't over-medicate)"
     **Offer surgery when pain is not sufficiently controlled medically, or medication is poorly

@@ -1,6 +1,6 @@
 # Movement Disorders
 
-<span class="reviewed-stamp">Last reviewed: October 2026</span>
+<span class="reviewed-stamp">Last reviewed: October 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** the high-yield, prescriptive management of tardive dyskinesia (VMAT2 inhibitors),
 Parkinson disease motor fluctuations and adjuncts, neurogenic orthostatic hypotension, Parkinson
@@ -100,9 +100,7 @@ recognized early, and two of them are caused by the hospital.
       and monitoring in parallel.
 
 !!! orderset "Parkinson disease in hospital — the NPO patient"
-    - **Give PD medications on time** — within 30 minutes of the home schedule; mark the order
-      time-critical. Missed doses cause rigidity, dysphagia, aspiration, falls and
-      parkinsonism-hyperpyrexia.
+    - **Time-critical** — confirm formulation, swallow safety and exact last and next home dose times. Give within 30 minutes of schedule. If NPO, call pharmacy and neurology **before the next dose** to arrange a route. Missed doses risk rigidity, aspiration and hyperpyrexia.
     - **NPO is not "nothing."** Immediate-release carbidopa-levodopa can be crushed and given by
       NG tube; **controlled-release/extended-release forms must not be crushed** — convert to the
       IR equivalent. No enteral route → **rotigotine patch** (above).

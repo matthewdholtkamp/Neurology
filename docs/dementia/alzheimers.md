@@ -1,6 +1,6 @@
 # Alzheimer's disease
 
-<span class="reviewed-stamp">Last reviewed: August 2026</span>
+<span class="reviewed-stamp">Last reviewed: August 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of [Approach to cognitive impairment](index.md).*
 
@@ -20,7 +20,7 @@ antibody**, which is a decision about eligibility, risk tolerance and logistics 
     | **Visual hallucinations, fluctuation, parkinsonism, REM sleep behaviour disorder** | [Dementia with Lewy bodies](lewy-body.md) | **Antipsychotic sensitivity** — get this right before anyone prescribes |
     | **Behaviour or language first, memory relatively spared** | [FTD](frontotemporal.md) | Collateral history; FDG-PET can help |
     | **Age <65** | Young-onset AD, genetic, or a non-AD cause | Broader work-up; genetic counselling if familial pattern |
-    | **On an anti-amyloid antibody, now with new focal deficit or headache** | **ARIA** | **Urgent MRI. ARIA-E mimics ischaemic stroke — consider it before thrombolysis** |
+    | **Anti-amyloid antibody + new focal deficit or headache** | **ARIA** | Urgent MRI. For new deficits activate [stroke assessment](../stroke/index.md) now and consider ARIA before thrombolysis. |
 
 ## Diagnosis
 
@@ -179,6 +179,8 @@ a **corticobasal syndrome** that is sometimes AD pathology. Young onset skews at
       obtain additional MRI for suspected ARIA. Confirm amyloid pathology before starting.
 
 !!! orderset "If ARIA occurs — what to actually do"
+    **Call with** drug, last administration, symptoms, [CAA](../stroke/cerebral-amyloid-angiopathy.md) or prior ARIA, and where to find the latest MRI.
+
     Management is driven by **severity and whether the patient has symptoms.** Radiographic ARIA
     is common; most of it is asymptomatic and does not end treatment.
 

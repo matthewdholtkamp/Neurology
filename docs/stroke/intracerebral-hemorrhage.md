@@ -8,8 +8,7 @@ a **bundle of parallel actions**: reverse anticoagulation, manage blood pressure
 on the phone, and protect against expansion. Do them **together**, not in sequence.
 
 !!! danger "🚩 First 60 minutes — the ICH bundle (do these in parallel)"
-    The **INTERACT3 care bundle** — started **within 1 hour** and held for 7 days — improves survival
-    and function. Four moves, simultaneously:
+    Start these measures in parallel. When acute BP treatment is appropriate, [starting within 2 h of onset and reaching target within 1 h of starting](https://www.ahajournals.org/doi/10.1161/STR.0000000000000407) can help. Start promptly even if the patient presents later.
 
     1. **Blood pressure:** in eligible mild-to-moderate ICH with presenting SBP 150–220,
        target about **140** and maintain **130–150 mmHg**. Avoid overshoot below 130; severe/large
@@ -69,11 +68,11 @@ on the phone, and protect against expansion. Do them **together**, not in sequen
 !!! orderset "Reverse by agent — the highest-yield decision in the room"
     | On this agent | Give (dose) |
     |---|---|
-    | **Warfarin / VKA** | **[Kcentra IV](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eee1afb8-324c-42e4-8bf0-f0c9da5e6d42)** using actual weight up to 100 kg. **INR 2 to <4 → 25 units/kg (max 2,500)**, **4–6 → 35 units/kg (max 3,500)**, **>6 → 50 units/kg (max 5,000)**. For INR below 2, use the local ICH reversal pathway. Give PCC with **vitamin K 10 mg IV** (slow infusion). PCC preferred over FFP — faster, lower volume |
+    | **Warfarin / VKA** | **[Kcentra IV](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eee1afb8-324c-42e4-8bf0-f0c9da5e6d42)** using actual weight up to 100 kg. **INR 2 to <4 → 25 units/kg (max 2,500)**, **4–6 → 35 units/kg (max 3,500)**, **>6 → 50 units/kg (max 5,000)**. For INR below 2, use the local ICH reversal pathway. Give PCC with **vitamin K 10 mg IV over ≥10 min** ([≤1 mg/min](https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=e8808230-2c44-44c6-8cab-8f29b6b34051&type=display), monitor for severe hypersensitivity). Order repeat INR per local reversal protocol. PCC preferred over FFP — faster, lower volume |
     | **Dabigatran** | **Idarucizumab 5 g IV** (two 2.5 g vials) |
     | **Apixaban / rivaroxaban / edoxaban (factor Xa inhibitors)** | **4-factor PCC 50 units/kg** (fixed ~2000 units is an alternative) — **now the primary U.S. reversal agent.** *(Consider activated charcoal if last dose within ~2–4 h.)* |
-    | **Unfractionated heparin** | **Protamine 1 mg IV per 100 units of heparin given in the last ~2–3 h** (**max 50 mg/dose**; give slow — hypotension/anaphylaxis) |
-    | **LMWH (enoxaparin)** | **Protamine 1 mg IV per 1 mg enoxaparin** if within 8 h (**0.5 mg/mg** if >8 h; max 50 mg) — LMWH only ~60% reversed |
+    | **Unfractionated heparin** | **Protamine 1 mg IV per 100 units of heparin given in the last ~2–3 h** ([over 10 min, max 50 mg](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c76876da-b9a8-45d0-9278-7df3288d3a06), monitor for hypotension and anaphylaxis) |
+    | **LMWH (enoxaparin)** | **Protamine 1 mg IV per 1 mg enoxaparin** if within 8 h (**0.5 mg/mg** if >8 h, check whether still needed by timing and clearance. Infuse over 10 min, max 50 mg) — LMWH only ~60% reversed |
     | **Antiplatelet (aspirin/clopidogrel)** | Avoid routine platelet transfusion. In aspirin-associated ICH without emergency surgery it is harmful. For aspirin exposure with emergency neurosurgery, discuss possible transfusion with neurosurgery. Benefit of DDAVP is uncertain |
 
     !!! danger "Andexanet alfa (Andexxa) was WITHDRAWN from the U.S. market — 22 Dec 2025"

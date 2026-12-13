@@ -2,7 +2,7 @@
 
 <!-- lint: nonclinical -->
 
-Start with what the patient, nurse, or medic tells you. Open the relevant guide for the first bedside checks, when to escalate, and what to document before calling for help.
+Choose the closest symptom. Check urgent actions before the differential.
 
 | What are you seeing? | Start here |
 |---|---|
@@ -24,9 +24,12 @@ Start with what the patient, nurse, or medic tells you. Open the relevant guide 
 
 | Immediate concern | Open |
 |---|---|
-| Sudden focal deficit | [Acute ischemic stroke](../stroke/index.md) |
+| Sudden focal deficit | [Activate stroke care](../stroke/index.md#acute-stroke-checklist-what-i-want-done-in-order) |
 | Ongoing or recurrent convulsions without recovery | [Status epilepticus](../seizure/index.md#status-epilepticus-the-timed-escalation-ladder-the-code) |
-| Declining consciousness | [Coma workup](../neurocritical-care/coma-workup.md) |
+| Won’t wake up or declining consciousness | [Coma first steps](../neurocritical-care/coma-workup.md#rapid-approach) |
+| Suddenly can’t walk | [Gait red flags](gait-ataxia.md) |
+| New double vision | [Urgent vision assessment](neuro-ophthalmology.md) |
+| First seizure, now recovered | [Workup and follow-up](../seizure/index.md#first-seizure-work-up-whether-to-treat) |
 | Thunderclap headache | [Emergency CT and next steps](../headache/index.md#thunderclap) |
 | Possible spinal cord or cauda equina syndrome | [Acute myelopathy](../acute-myelopathy.md) |
 | Suspected meningitis or encephalitis | [Neuroinfections](../neuroinfections/index.md) |

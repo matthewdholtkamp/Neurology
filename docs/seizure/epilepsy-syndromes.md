@@ -1,6 +1,6 @@
 # Epilepsy syndromes
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** the **syndrome** — not just the seizure type — tells you which drug to use, which drug
 will make it *worse*, the prognosis, and the counseling. The single highest-yield distinction for an
@@ -25,6 +25,8 @@ buckets that matter most are the **genetic generalized epilepsies** and the **fo
 ## Genetic (idiopathic) generalized epilepsies — the big adult-relevant group
 
 !!! orderset "The four IGEs — recognize them, and treat them broad-spectrum"
+    **Before choosing a drug** — ask about jerks on waking or dropped objects at breakfast. Check the JME row if present.
+
     Normal development/exam, generalized spike-wave on EEG, often photosensitive, triggered by **sleep
     deprivation and alcohol.** **First-line = valproate (most effective) or levetiracetam/lamotrigine**
     — with **valproate avoided in childbearing potential** (→ lamotrigine/levetiracetam).

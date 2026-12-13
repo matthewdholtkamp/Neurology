@@ -15,7 +15,7 @@
       ],
       "note": "Stroke checklist",
       "icon": "pulse",
-      "hint": "Stroke"
+      "hint": "Call stroke team"
     },
     {
       "label": "Ongoing seizure",
@@ -32,7 +32,7 @@
       ],
       "note": "Status epilepticus · first 20 minutes",
       "icon": "flash",
-      "hint": "Status"
+      "hint": "Time seizure"
     },
     {
       "label": "Won’t wake up",
@@ -46,7 +46,7 @@
       ],
       "note": "Coma · rapid approach",
       "icon": "bed",
-      "hint": "Coma"
+      "hint": "Check airway"
     },
     {
       "label": "New confusion",
@@ -60,7 +60,7 @@
       ],
       "note": "Altered mental status · rapid approach",
       "icon": "mind",
-      "hint": "AMS"
+      "hint": "Check glucose"
     },
     {
       "label": "Thunderclap headache",
@@ -73,7 +73,7 @@
       ],
       "note": "Emergency headache pathway",
       "icon": "star",
-      "hint": ""
+      "hint": "Assess for SAH"
     },
     {
       "label": "Fever or stiff neck",
@@ -87,7 +87,7 @@
       ],
       "note": "Neuroinfections · rapid approach",
       "icon": "temp",
-      "hint": ""
+      "hint": "Check for meningitis"
     },
     {
       "label": "Rapidly worsening weakness",
@@ -100,7 +100,7 @@
       ],
       "note": "Acute weakness · first steps",
       "icon": "arm",
-      "hint": ""
+      "hint": "Check breathing"
     },
     {
       "label": "Back pain with new deficits",
@@ -113,7 +113,7 @@
       ],
       "note": "Acute myelopathy · rapid approach",
       "icon": "spine",
-      "hint": ""
+      "hint": "Check for compression"
     }
   ],
   "symptoms": [
@@ -135,7 +135,14 @@
     },
     {
       "label": "Vision loss, double vision, or weak face",
-      "href": "presentation/neuro-ophthalmology/"
+      "href": "presentation/neuro-ophthalmology/",
+      "aliases": [
+        "double vision",
+        "new double vision",
+        "diplopia",
+        "vision loss",
+        "monocular vision loss"
+      ]
     },
     {
       "label": "Blackout, shaking, or a recurrent spell",

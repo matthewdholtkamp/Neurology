@@ -1,6 +1,6 @@
 # Acute dizziness and vertigo
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** Ask when it started, whether it stops, and what brings on a new episode. “Spinning” alone will send you down several corridors.
 
@@ -18,6 +18,8 @@ If walking is the main problem, see [adult gait, ataxia and falls](gait-ataxia.m
     4. **Spontaneous episodes**: use the history and focal exam to assess TIA, vestibular migraine, Ménière disease or a nonvestibular cause. Examine between attacks, but remember a resolved episode can leave a normal exam.
 
 !!! orderset "Step 2 — Choose the bedside test and imaging"
+    **Document** syndrome, spontaneous nystagmus, HINTS eligibility, examiner training and observed gait if safe. Stroke concern → [activate stroke care](../stroke/index.md).
+
     - **Continuous syndrome with spontaneous nystagmus:** HINTS is for trained clinicians in this setting. A normal head impulse, direction-changing gaze-evoked nystagmus, or skew is concerning for a central cause. Check for new unilateral hearing loss as well.
     - **No spontaneous nystagmus:** do not use HINTS to clear stroke. Assess gait and truncal stability, and use the focal exam and clinical risk to guide the stroke workup.
     - **Central or equivocal HINTS, or stroke concern without a trained examiner:** involve the stroke team and pursue appropriate imaging. GRACE-3 recommends MRI/MRA for central or equivocal HINTS. In a stroke activation, follow the local acute imaging pathway without waiting for elective MRI. With persistent concern after early negative MRI, reassess with neurology.

@@ -1,6 +1,6 @@
 # Neuromyelitis optica spectrum disorder (NMOSD)
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** an antibody-mediated astrocytopathy — **not a variant of MS** — in which AQP4-IgG
 attacks aquaporin-4 water channels on astrocytes, producing severe optic neuritis and
@@ -95,10 +95,10 @@ of alternatives.
 !!! orderset "Step 1 — start treatment and assess the need for early exchange"
     - **Methylprednisolone 1,000 mg IV daily for 3–5 days** for an adult attack, with monitoring and a taper plan.
     - **Severe visual loss, dense myelitis or prior poor steroid response** → arrange apheresis consultation immediately. Consider upfront plasma exchange (PLEX), including concurrent treatment in severe attacks. If access is limited, initiate transfer discussions now.
-    - Document objective visual, motor and respiratory function. If recovery on steroids is inadequate, **start apheresis early**. A typical course uses about five treatments daily or on alternate days, individualized with the apheresis team. [NEMOS recommendations A1–A6](https://pmc.ncbi.nlm.nih.gov/articles/PMC10770020/)
+    - Record acuity, strength, respiratory function, next exam time and apheresis contact. If recovery on steroids is inadequate, **start apheresis early**. A typical course uses about five treatments daily or on alternate days, individualized with the apheresis team. [NEMOS recommendations A1–A6](https://pmc.ncbi.nlm.nih.gov/articles/PMC10770020/)
 
 !!! orderset "Step 2 — if refractory"
-    - Reassess the diagnosis and discuss repeat attack treatment with neuroimmunology. IVIG evidence comes from small case series. Lack of onsite exchange capacity should prompt urgent transfer assessment.
+    - Reassess the diagnosis and discuss repeat attack treatment with neuroimmunology. IVIG evidence comes from small case series.
     - Review adherence, treatment timing and the maintenance plan after a breakthrough attack.
     - Consider **prolonged oral steroid taper** as a bridge while maintenance therapy takes effect —
       unlike in MS, bridging matters here because the relapse risk is immediate and high.

@@ -5,7 +5,7 @@ hide:
 
 # Neuro Scutbook
 
-**What needs doing now, what can wait, and when do I call neurology?** Adult doses unless specified.
+**What do I do now, when do I reassess and what would change the plan?** Adult doses unless specified. Use Sections for reassessment and handoff shortcuts.
 
 [By presentation](presentation/index.md) · [TRICARE](military/tricare.md) · [Deployment](military/deployment-medications.md)
 

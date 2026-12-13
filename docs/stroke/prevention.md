@@ -144,7 +144,7 @@ column. For a recent atherosclerotic event, jump to [lipid treatment](#lipids).
 !!! orderset "Before discharge — finish the prescription"
     1. Name the likely mechanism and check the post-lysis scan if applicable. Document drug, dose, contraindications and start date.
     2. If prescribing dual therapy, specify the indication, last day and which single agent continues. Give the patient and pharmacy the same dates.
-    3. Assign follow-up for pending rhythm monitoring, vascular imaging, BP and lipid review.
+    3. Give dates and named reviewers for BP, [repeat lipids](#lipids), vascular imaging and rhythm monitor results. Specify who contacts the patient.
 
 ## Lipids after atherosclerotic stroke or TIA { #lipids }
 

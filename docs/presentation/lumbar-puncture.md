@@ -16,7 +16,7 @@
 
 ### Anticoagulants and platelets
 
-Check bleeding history, medications, **last actual dose**, renal function, platelet trend and relevant coagulation studies. A normal INR cannot exclude active direct oral anticoagulant effect. For anticoagulants, dual antiplatelet therapy, recent stenting, significant coagulopathy or an uncertain history, pause and obtain a drug-specific plan from the procedural team and pharmacy or hematology. Document hold, reversal if indicated, thrombosis risk and restart timing, including what changes after a traumatic tap.
+Check bleeding history, medications, **last actual dose**, renal function, platelet trend and relevant coagulation studies. A normal INR cannot exclude active direct oral anticoagulant effect. For anticoagulants, dual antiplatelet therapy, recent stenting, significant coagulopathy or an uncertain history, pause and obtain a drug-specific plan from the procedural team and pharmacy or hematology. Use the local protocol. Document hold, reversal if indicated, thrombosis risk, restart time, who clears it and what changes after a traumatic tap.
 
 The 2025 AABB/ICTMG guideline recommends platelet transfusion for LP at **<20,000/µL**. This is a **transfusion threshold**. It does **not** clear a patient for LP at or above that count. Assess the whole bleeding risk and the institution's procedural requirements.
 

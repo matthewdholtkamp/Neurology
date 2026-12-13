@@ -1,6 +1,6 @@
 # Frontotemporal dementia
 
-<span class="reviewed-stamp">Last reviewed: August 2026</span>
+<span class="reviewed-stamp">Last reviewed: August 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of [Approach to cognitive impairment](index.md).*
 
@@ -100,6 +100,7 @@ biomarkers are useful mainly to argue *against* AD** in an ambiguous case.
 valuable interventions are non-pharmacological.
 
 !!! orderset "Step 1 — non-pharmacological, and deprescribing"
+    - Ask the caregiver to count one disruptive behavior before and after the change. Sudden worsening → [evaluate for delirium](../neurocritical-care/ams-workup.md).
     - **Identify triggers and restructure the environment.** Behaviour in bvFTD is often
       stimulus-driven and routine-dependent; changing the environment works better than changing the
       neurochemistry.

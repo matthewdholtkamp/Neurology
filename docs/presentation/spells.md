@@ -1,6 +1,6 @@
 # Spells, syncope, and functional neurologic disorder
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** Reconstruct the minute before, during and after the spell. Get the witness and the ECG before the chart decides it was epilepsy.
 
@@ -16,7 +16,7 @@ If the patient is alert but cannot retain new information, see [sudden amnesia](
 !!! orderset "Step 1 — Reconstruct the event"
     1. Check vitals and bedside glucose when indicated. Obtain a 12-lead ECG after transient loss of consciousness. Consider orthostatic vitals once safe when the story suggests orthostasis. Review medicines, substances and missed doses.
     2. Get a witness account or consented video. Ask about posture, trigger, prodrome, color, movement timing, eye position, injuries, duration and the recovery clock. Clarify what the person remembers.
-    3. Determine whether loss of awareness or posture actually occurred. Ask whether recurrent event types differ. Time the event rather than relying on “it lasted forever.”
+    3. Did awareness or posture change? Compare event types. **Handoff** — trigger → witnessed movements → time awareness was lost → first normal interaction → ECG result.
 
 | Clues | Next route |
 |---|---|

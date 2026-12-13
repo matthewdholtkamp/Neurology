@@ -1,6 +1,6 @@
 # Cerebral amyloid angiopathy (CAA)
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** amyloid-β deposition in cortical and leptomeningeal small vessels — the **leading
 cause of *lobar* spontaneous ICH in older adults**, and a driver of vascular cognitive impairment.
@@ -98,6 +98,8 @@ MRI) and **keep it away from anticoagulation**, because it re-bleeds.
     - **Recurrent/refractory:** cyclophosphamide, mycophenolate, or rituximab.
 
 !!! warning "The ARIA connection — screen (and know the thresholds) before anti-amyloid antibodies"
+    **New focal deficit on treatment** → activate [stroke evaluation](index.md) now. Flag possible [ARIA](../dementia/alzheimers.md#note-if-aria-occurs-what-to-actually-do) before thrombolysis. Send drug, last dose, symptoms and latest MRI.
+
     The **anti-amyloid dementia mAbs (lecanemab, donanemab) cause ARIA** (edema/effusion **ARIA-E**,
     microhemorrhage/siderosis **ARIA-H**) — and underlying CAA amplifies it. Get a **baseline GRE/SWI
     MRI** and weigh:

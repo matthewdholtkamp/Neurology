@@ -1,6 +1,6 @@
 # TBI comorbidity — Pain & substance use
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of the [TBI work-up & comorbidities](index.md) hub.*
 
@@ -43,6 +43,8 @@ injury, and poor sleep/mood/PTSD.
       systemic/cognitive effect** — underutilized in TBI.
 
 !!! warning "Every acute analgesic is a potential MOH contributor"
+    Use one calendar for all rescue drugs, including non-headache pain. Count treatment days, reconcile sedating combinations and document functional benefit and review or stop date.
+
     Medication-overuse headache sits at the pain–headache intersection: **~27% of moderate–severe PTH
     patients have probable MOH at 2–4 months** (88% on simple analgesics, only 7% on a preventive).
     **Cap acute-medication days (<10–15/month by agent)** and **start preventive therapy early** in

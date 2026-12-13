@@ -51,7 +51,7 @@ Ask about timing, recall, injuries, stereotyped movements and medications. Disti
 
 ## Disposition
 
-Escalate unsafe sleepiness, injuries, suspected nocturnal seizures or hypoventilation promptly. At follow-up review driving, treatment adherence, adverse effects and the original functional complaint. Sleepiness that persists despite effective treatment deserves a new assessment.
+Escalate unsafe sleepiness, injuries, possible nocturnal seizures or hypoventilation promptly. Agree on driving and work safety **today**. At follow-up retest the original functional complaint and review adherence and adverse effects. Persistent sleepiness despite effective therapy needs reassessment.
 
 !!! tip "TRICARE — products and testing"
     Check the [coverage guide](../military/tricare.md) for the precise product, sleep testing and equipment benefit. No product-specific approval is assumed. Verify medications in the [TRICARE Formulary Search](https://www.express-scripts.com/frontend/open-enrollment/tricare/fst).

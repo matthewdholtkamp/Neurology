@@ -1,6 +1,6 @@
 # Acute weakness and Guillain–Barré syndrome
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** Check breathing and swallowing while you localize. A patient can still be talking while their respiratory reserve is shrinking.
 
@@ -11,7 +11,7 @@
 
 !!! orderset "Step 1 — Stabilize and localize"
     1. Assess airway protection, voice, cough and breathing effort. Check vitals and bedside glucose. Monitor ECG and blood pressure if GBS is suspected. Keep oral intake on hold if swallowing is unsafe.
-    2. Obtain baseline and serial forced vital capacity (FVC) and inspiratory/expiratory pressures where available. Record the trend, patient position, effort and quality of the mouth seal. If respiratory testing is unavailable, follow speech, cough, effort and secretion handling while arranging transfer as indicated.
+    2. Measure **forced vital capacity (FVC)** and respiratory pressures serially. In [evolving GBS](https://onlinelibrary.wiley.com/doi/full/10.1111/ene.16073), check FVC **3–6 times daily** by severity, about **every 4 h** if deteriorating with falling FVC. Record trend, position, effort and seal. **Escalate immediately** for weak cough, bulbar or respiratory decline or autonomic instability. Without testing, follow speech, effort and secretions while arranging transfer.
     3. Measure limb and neck strength and reflexes. Map sensory loss and check for ocular symptoms, a sensory level or sphincter dysfunction. Review the time course, recent infection, medication changes and exposures. Use targeted electrolytes, including potassium, magnesium and phosphate, and CK when the pattern suggests metabolic weakness or myopathy.
 
 | Pattern | Working route |

@@ -1,6 +1,6 @@
 # Approach to cognitive impairment
 
-<span class="reviewed-stamp">Last reviewed: August 2026</span>
+<span class="reviewed-stamp">Last reviewed: August 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** cognitive complaints are common and most of them are **not** neurodegenerative
 disease — so the job is to **separate the treatable from the degenerative, name the syndrome before
@@ -218,6 +218,8 @@ anti-amyloid therapy), **[DLB/PDD](lewy-body.md)**, **[FTD](frontotemporal.md)**
     - **Do not treat an amyloid biomarker.** Treat a patient with a syndrome.
 
 ## Safety, capacity and the conversation
+
+**Tonight** — who supervises medications, prevents unsafe driving and can be reached? Name the clinician reassessing capacity for the decision at hand. Acute change → [delirium assessment](../neurocritical-care/ams-workup.md).
 
 - **Driving** — ask at every visit, and ask the collateral historian separately. **A dementia
   diagnosis alone does not mandate cessation**, and the AAN parameter gives usable thresholds:

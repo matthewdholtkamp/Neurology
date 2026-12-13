@@ -7,7 +7,7 @@ Use the [migraine page](headache/migraine.md) as a style reference and `includes
 1. Title, owner-approved review date, one-liner and intended reader. Record the evidence audit separately.
 2. Red flags and immediate action; diagnosis/classification with the important exclusions.
 3. Rapid approach, workup and a numbered management flow.
-4. Dosed adult first-line options, escalation criteria, contraindications and disposition. Label pediatric or off-label regimens explicitly; do not imply that every listed alternative belongs in one combined order set.
+4. **Do now → reassess → disposition.** Include dose, route, rate, maximum, monitoring, repeats and next action. Flag pediatric and off-label use. Distinguish alternatives from combinations. Give response measures, review timing and stop or switch criteria.
 5. A short condition-specific military assessment, linked to [retention](military/deployability.md), [deployment/medications](military/deployment-medications.md) and [TRICARE](military/tricare.md).
 6. A plain-language evidence brief and matching primary references. State what is uncertain when it changes the decision.
 

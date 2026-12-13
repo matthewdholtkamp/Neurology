@@ -1,6 +1,6 @@
 # TBI comorbidity — Vision / oculomotor
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of the [TBI work-up & comorbidities](index.md) hub.*
 
@@ -48,7 +48,7 @@ concussions have **≥1** vision disorder, and **>40%** of blast-TBI veterans re
 !!! danger "Urgent eye-care referral — red flags (VA/DoD)"
     **Vision loss or decline, new diplopia, abnormal pupils, abnormal external eye exam, abnormal visual
     behavior** (unexpectedly bumping into things), **nystagmus**, or **acute ocular symptoms** (severe
-    eye pain, flashes/floaters, severe photophobia) → **urgent** neuro-ophthalmology/ophthalmology.
+    eye pain, flashes/floaters, severe photophobia) → **urgent** neuro-ophthalmology/ophthalmology. Document the [acute vision exam](../presentation/neuro-ophthalmology.md).
     Exclude a cranial-nerve or structural cause — localize the palsy (CN III, IV, VI) before
     attributing diplopia to convergence insufficiency or accommodative dysfunction.
 
@@ -68,7 +68,7 @@ concussions have **≥1** vision disorder, and **>40%** of blast-TBI veterans re
           equivalent to the studied office-based program; discuss an accessible specialist plan.
         - **Saccade and pursuit training** have **insufficient** evidence; there is **no rationale** for
           **binasal occlusion, yoked prisms, or monocular vertical prisms** (AAN/NANOS 2022).
-        - **Trial, then reassess** — VA/DoD rates the evidence low and cautions against **prolonged**
+        - **Trial, then retest a task such as reading endurance** — VA/DoD rates the evidence low and cautions against **prolonged**
           therapy that fosters a "sick role."
 
 !!! orderset "Photophobia — relieve, but don't lock in dark adaptation"

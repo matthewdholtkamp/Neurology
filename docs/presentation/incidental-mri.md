@@ -54,7 +54,7 @@ A small, asymptomatic, radiologically typical lesion can often be observed. Arra
 
 ## Disposition and documentation
 
-Before closing the consult, explain what the finding means in plain language and give a written plan. Use a concrete handoff such as **“Compared with [date]. Finding and symptom correlation [assessment]. Next study or referral [what, when and why, or why none]. [Named clinician] will track the result. Seek emergency care for [specific changes].”** Confirm receipt when urgent. An indeterminate lesion needs a plan even when the patient feels well.
+Before closing the consult, explain what the finding means in plain language and give a written plan. Use a concrete handoff such as **“Compared with [date]. Finding and symptom correlation [assessment]. Next study or referral [what, when and why, or why none]. [Named clinician] will review the result and contact you by [date]. Seek emergency care for [specific changes].”** Confirm receipt when urgent. An indeterminate lesion needs a plan even when the patient feels well.
 
 !!! military "Military medicine — surveillance"
     Document symptoms, function and prior imaging for EPTS/LOD. Record any monitoring requirement and access at destination. Base the profile on risk and specialist recommendations. Check [deployment](../military/deployment-medications.md), [retention and MEB/IDES](../military/deployability.md) and [aeromedical review](../military/special-duty-reserve.md) separately.

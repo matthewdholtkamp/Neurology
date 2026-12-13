@@ -2,6 +2,8 @@
 
 <span class="reviewed-stamp">Last reviewed: July 2026</span>
 
+**US emergency contacts** — call **911** for immediate danger. [Poison Help](https://poisonhelp.hrsa.gov/contact-us) connects to the local poison center at **1-800-222-1222**. Use the hospital emergency pathway on site.
+
 **One-liner:** poisoning of the synaptic enzyme — **acetylcholinesterase inhibition** floods every
 cholinergic synapse with acetylcholine, producing a **cholinergic crisis**: muscarinic secretions,
 nicotinic paralysis, and CNS seizures. Death is by **respiratory failure**. The antidotes are

@@ -23,6 +23,8 @@ A Soldier may need an immediate functional restriction, a separate aviation dete
 
 ## Guard and Reserve
 
+Record two decisions separately. The treating clinician documents functional restrictions and the next review. Name the office receiving the administrative question and the authority deciding it.
+
 1. **Establish duty facts.** Record the dates and type of orders or drill, onset or aggravation timeline, the contemporaneous clinical record, and any duty restrictions already in place. Ask the component to verify the actual status and whether LOD processing is needed. Treat or transfer urgent illness while administrative processing proceeds.
 2. **Route the profile through the component.** Army Reserve members should work through the unit medical readiness channel and AR-MMC. Army National Guard members should work through their unit/state medical readiness and State Surgeon channels. Confirm local submission requirements, routing and review responsibility before submitting. Civilian records should describe function, objective findings, expected recovery and what reassessment is needed.
 3. **Ask which determination is pending.** Use the applicable retention standard. A member who meets retention standards but cannot perform the MOS may need the applicable administrative review. For potentially unfitting conditions, ask the component disability office whether duty-related DES processing or a non-duty-related fitness determination applies. An LOD decision and a fitness decision serve different purposes.

@@ -1,6 +1,6 @@
 # Aneurysmal subarachnoid hemorrhage (SAH)
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** blood in the subarachnoid space, usually from a **ruptured saccular aneurysm** —
 the classic **thunderclap "worst headache of my life."** Two battles, weighted equally: **secure the
@@ -113,6 +113,8 @@ treat aggressively (benefit of securing + lumbar drainage holds across grades).
 ## Nimodipine & the delayed-cerebral-ischemia watch
 
 !!! orderset "After securing — the two-week ICU course"
+    **Handoff** — bleed date and day, aneurysm secured or not, last stable exam and next nimodipine dose. New deficit or declining alertness → call neurocritical care immediately.
+
     - **Nimodipine 60 mg PO/enteral q4h × 21 days** — **Class 1**; **never inject an oral formulation IV**; improves outcome (neuroprotective; it does
       **not** reliably reverse angiographic vasospasm). If it drops BP, split to **30 mg q2h**.
     - **DCI surveillance (days 4–14):** serial exams ± **transcranial Doppler**/CTP; **maintain

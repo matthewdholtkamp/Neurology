@@ -1,6 +1,6 @@
 # Vascular cognitive impairment
 
-<span class="reviewed-stamp">Last reviewed: August 2026</span>
+<span class="reviewed-stamp">Last reviewed: August 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of [Approach to cognitive impairment](index.md).*
 
@@ -79,10 +79,7 @@ brings [CAA](../stroke/cerebral-amyloid-angiopathy.md) into the frame.
     **Full regimens are on the [stroke prevention page](../stroke/prevention.md); this is the
     cognitive-specific framing.**
 
-    - **Blood pressure control is the single best-supported intervention** for preventing and
-      slowing vascular cognitive impairment. Target per current stroke-prevention guidance.
-      **Avoid over-treatment causing orthostatic hypotension** in a falls-prone older patient —
-      check standing pressures.
+    - **Control BP** to slow vascular cognitive impairment. Check standing pressure and ask about falls before intensifying and at follow-up. Use the prevention targets above.
     - **Lipids, diabetes, smoking cessation, atrial fibrillation detection and anticoagulation** —
       as for secondary stroke prevention.
     - **Antithrombotics per the stroke indication, not for the dementia.** There is **no indication

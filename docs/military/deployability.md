@@ -49,7 +49,7 @@ These are **starting references**, not a substitute for reading the whole applic
 - Diagnosis and diagnostic confidence; date of onset and objective findings.
 - Treatments tried: drug, dose, dates, adherence, benefit, adverse effects, and why stopped.
 - **Function:** actual lost duty days, observed task limits, attacks, recovery time, and safety risks. “Doing well” is not an operational assessment.
-- Current restrictions, expected duration, recovery trajectory, follow-up and referral plan.
+- Restrictions, expected duration, objective criteria for return, re-evaluation date, responsible authority and referral plan.
 - For deployment: destination, mission, medical support, supply/monitoring needs, and the specialist’s assessment for the waiver authority.
 - For LOD/EPTS: record facts and records supporting onset/aggravation. **Diagnosis during service does not itself establish LOD; a genetic diagnosis does not itself establish EPTS.** The designated authority makes that determination.
 

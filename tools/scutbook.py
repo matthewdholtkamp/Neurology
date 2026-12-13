@@ -12,6 +12,7 @@ from mkdocs.exceptions import PluginError
 ROOT = Path(__file__).resolve().parent.parent
 LINKS = json.loads((ROOT / "tools/navigation.json").read_text(encoding="utf-8"))
 GROUPS = json.loads((ROOT / "tools/topic-groups.json").read_text(encoding="utf-8"))
+DECISIONS = json.loads((ROOT / "tools/decision-links.json").read_text(encoding="utf-8"))
 ICONS = json.loads((ROOT / "tools/icons.json").read_text(encoding="utf-8"))
 TOOLS = {item["key"]: item for item in LINKS["tools"]}
 START = {item["href"].split("#")[0]: item["href"].split("#")[1] for item in LINKS["calls"]}
@@ -113,6 +114,9 @@ def prepare_article(page):
                 anchor = "status-first-line"
             elif name.startswith("Step 2 — Still seizing"):
                 anchor = "status-second-line"
+            elif name.startswith("Step 3 — Both treatment lines failed"):
+                # Preserve bookmarks to the old time-based heading.
+                anchor = "note-step-3-refractory-status-40-min-or-2-lines-failed-anesthetize-ceeg"
         unique = anchor
         suffix = 1
         while unique in ids:
@@ -154,7 +158,8 @@ def prepare_article(page):
     start = START.get(page.url) or next((e["id"] for e in sections
                 if e["id"] in {"rapid-approach", "the-prescriptive-flow-what-i-want-done-in-order",
                                "what-to-do-in-order", "the-bedside-flow", "start-here"}), None)
-    return dict(content=str(doc), title=TITLES.get(page.url, title),
+    decisions = DECISIONS.get(page.url, {})
+    return dict(content=str(doc), decisions=decisions, title=TITLES.get(page.url, title),
                 reviewed=text(review) if review else "", start=start,
                 disposition=next((e["id"] for e in sections if e["id"].startswith("disposition")), None),
                 alert=danger["id"] if danger else None, sections=sections, dose_sections=doses,
@@ -190,6 +195,10 @@ def on_page_context(context, page, config, nav):
 
 def on_post_build(config):
     # Fail CI if a renamed heading would send a shortcut to a different place.
+    for url, decisions in DECISIONS.items():
+        for label, key in decisions.items():
+            if key not in destinations.get(url, set()):
+                raise PluginError(f"Invalid decision link {label} on {url}#{key}")
     for row in catalog:
         key, _, fragment = row["href"].partition("#")
         if key not in destinations or (fragment and unquote(fragment) not in destinations[key]):

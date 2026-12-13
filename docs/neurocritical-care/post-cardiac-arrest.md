@@ -1,6 +1,6 @@
 # Post–cardiac arrest care and neuroprognostication
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** After adult ROSC, prevent secondary injury, find the cause and treat seizures early. Put the formal prognosis on the calendar after rewarming and confounder clearance.
 
@@ -20,6 +20,7 @@
     - Obtain EEG promptly when the patient remains unresponsive. Use serial or continuous recording when appropriate and available. Treat clinical and electrographic seizures. Myoclonus needs EEG correlation. AHA advises against suppressing myoclonus without an EEG correlate solely to stop the movement. Routine seizure prophylaxis is not recommended.
 
 !!! orderset "Step 3 — Prognostic synthesis with the ICU team"
+    - **Handoff** — time of ROSC, rewarming if applicable, sedative clearance, other confounders and earliest interpretable review. Revisit uncertainty with the family.
     - **Wait at least 72 hours** after ROSC when hypothermic temperature control was not used, or **at least 72 hours after rewarming** when it was. The 2025 AHA guideline emphasizes synthesis at least 72 hours after normothermia and discontinuation of sedatives. Wait longer if sedative effect or other confounders remain.
     - Combine serial examination with EEG, imaging and, where appropriate, somatosensory evoked potentials and biomarkers. Apply each test at its validated time and check technical quality. Use imaging patterns of diffuse injury and laboratory trends in context. Avoid universal biomarker cutoffs across assays.
     - Review discordant results or indeterminate prognosis in a multidisciplinary discussion. Continue observation when consistent with the patient's goals. Early myoclonus, poor motor response or coma at 72 hours alone cannot establish an unfavorable outcome.

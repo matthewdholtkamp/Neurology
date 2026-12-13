@@ -1,6 +1,6 @@
 # Radiculopathy & Plexopathy
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** arm or leg pain, weakness, and sensory loss that follow a nerve root (radiculopathy) or a plexus element (plexopathy) — for the on-call neuro or PCP seeing a patient with radiating pain and a focal deficit, the job is to exclude the dangerous cause, localize to root vs plexus vs nerve, and treat in a time-limited, stepped way that gets most patients better without surgery.
 
@@ -100,7 +100,7 @@ The natural history is favorable: **75–90% of patients with chronic radiculopa
     - **Keep the patient active** and educate about the generally favorable natural history. Bed rest does not help.
     - **NSAID — ibuprofen 400–600 mg PO q6–8h** (max 2,400 mg/day Rx; 1,200 mg/day OTC) **or naproxen 500 mg PO BID** (max 1,000–1,250 mg/day), for **about 1–2 weeks, then reassess**. Lowest effective dose, shortest time. Screen for GI, renal, and cardiovascular risk; add a PPI if GI risk is high. **Avoid in CKD stage 4–5, with anticoagulants, or in uncontrolled heart failure.**
     - **Physical therapy / exercise — refer early:** directional-preference exercises and activity in the acute phase; add strengthening and neurodynamic mobilization in the subacute phase. In the Fritz trial, early PT for sciatica of <90 days improved disability and pain more than usual care. Cervical PT components: cervical/scapular stabilization and strengthening, postural and ergonomic training, neural mobilization when tolerated, selective manual therapy, traction in appropriately selected patients, progressive home exercise.
-    - → No reliable improvement across **2–6 weeks**, or pain remains disabling → **Step 2**.
+    - No reliable improvement across **2–6 weeks**, or disabling pain → Step 2. **New weakness or sphincter change** → urgent reassessment for compression. Skip the routine wait.
 
 !!! orderset "Step 2 — persistent disabling radicular pain: selective steroid or ESI"
     - **Oral corticosteroid — only selectively, and know the split:** **prednisone 60 mg × 5 days, then 40 mg × 5 days, then 20 mg × 5 days** (Goldberg trial). Pain improves only ~**0.56/10 at <2 weeks**, with a small long-term function gain (7.4/100) and **no change in surgery rates**. **VA/DoD 2022 recommends against systemic steroids; NICE recommends against oral corticosteroids for sciatica.** Reserve for clear radicular findings (dermatomal pain/deficits, positive SLR) and counsel that the benefit is small and short-term and steroids do not reduce the need for surgery. Adverse effects: insomnia, nervousness, increased appetite; watch glucose in diabetes. Best dose is unknown — avoiding higher doses may reduce harm. **Do not use a Medrol Dosepak or prednisone taper routinely for lumbar radiculopathy.**

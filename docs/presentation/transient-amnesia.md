@@ -46,7 +46,7 @@ The circled dots appeared **after seizures** in this series. Read across each ro
 
 ## Disposition
 
-Observe while new learning is impaired. Admit for abnormal findings, diagnostic doubt, unsafe supervision or incomplete recovery. **Persistent impairment at 24 hours falls outside the TGA definition.** Reassess sooner for any adverse change.
+Observe while new learning is impaired. Recheck retention of a new fact after distraction and confirm baseline with a witness. Admit for abnormal findings, diagnostic doubt, unsafe supervision or incomplete recovery. **Persistent impairment at 24 hours falls outside the TGA definition.** Reassess sooner for any adverse change.
 
 Discharge after confirmed recovery, a reassuring repeat exam, exclusion of dangerous alternatives and a reliable escort. Provide written instructions to the patient and witness. Return immediately for recurrence, focal symptoms, altered awareness, headache or fever. Arrange follow-up for unresolved questions and routine vascular risk care. Isolated confirmed TGA alone does not justify antiseizure medication or antithrombotic therapy.
 

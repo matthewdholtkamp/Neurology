@@ -1,6 +1,6 @@
 # TBI comorbidity — Headache
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of the [TBI work-up & comorbidities](index.md) hub.*
 
@@ -21,7 +21,7 @@ acute-medication days** — PTH is a high-risk medication-overuse setting.
 
 !!! orderset "First visit after urgent causes are addressed"
     1. **Date the onset.** Under [ICHD-3](https://ichd-3.org/5-headache-attributed-to-trauma-or-injury-to-the-head-andor-neck/5-1-acute-headache-attributed-to-traumatic-injury-to-the-head/), look for headache within 7 days of injury, regaining consciousness or stopping medication that impaired reporting. Acute includes ongoing headache before 3 months have passed. Persistence beyond 3 months from onset changes the classification.
-    2. **Record baseline and change.** Document the phenotype, days with headache, days using acute medication, disability, neck symptoms and sleep. Compare with any preinjury headache.
+    2. **Track change at each visit.** Document the phenotype, days with headache, days using acute medication, activity tolerance, disability, neck symptoms and sleep. Compare with any preinjury headache.
     3. **Choose a phenotype-specific [acute plan and follow-up](../headache/post-traumatic.md)**. Write the medication limit and return precautions. Escalate for worsening symptoms or new neurologic findings.
 
 - **Preventive** (start at **≥8 monthly headache days** if acute therapy is optimized and headaches
@@ -47,7 +47,7 @@ military/TRICARE specifics — are on the dedicated [post-traumatic headache pag
 
 ## 📚 Discover — evidence brief
 
-In the [ED trial](https://pubmed.ncbi.nlm.nih.gov/33762421/), **160** people were randomized. **81** received metoclopramide **20 mg IV** plus diphenhydramine **25 mg IV**. At one hour pain improved 1.4 points more than with placebo, with more adverse events. The trial regimen is evidence for short-term relief, not a standing prescription.
+The [ED trial](https://pubmed.ncbi.nlm.nih.gov/33762421/) found short-term relief but more adverse events. See [refractory post-traumatic headache](../headache/post-traumatic.md#note-acute-refractory-pth-flare-migraine-phenotype) for the regimen and limits.
 
 ## References
 

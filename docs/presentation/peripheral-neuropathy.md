@@ -1,6 +1,6 @@
 # Peripheral neuropathy and entrapment
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** Draw the distribution before you order the panel. Burning feet, a numb thumb and a new foot drop are different consults.
 
@@ -23,6 +23,8 @@
 | Foot drop with weak dorsiflexion and eversion | Consider common fibular neuropathy. Weak inversion or hip abduction raises concern for L5 or a more proximal lesion. Inspect around the fibular head and see [root and plexus patterns](../radiculopathy-plexopathy.md). |
 
 !!! orderset "Step 2 — Order tests that answer the question"
+    **Rapid progression** → [acute weakness](acute-weakness.md). For stable symptoms, arrange a review of pending tests, falls and function.
+
     - **Unexplained distal symmetric polyneuropathy:** check glucose or A1c, vitamin B12 with methylmalonic acid when indicated, and serum protein immunofixation. Add CBC and metabolic testing to look for systemic contributors as appropriate. Consider glucose tolerance testing when routine glucose tests are unrevealing in a compatible sensory phenotype.
     - **EMG/NCS:** order when localization is uncertain, a new motor deficit is unexplained, or axonal versus demyelinating physiology would change the plan. Ask a specific question, such as fibular neuropathy versus L5 radiculopathy. If an early study is unrevealing after acute injury, discuss timing and repeat testing with the lab.
     - **Typical carpal tunnel:** the AAOS supports the CTS-6 as a clinical diagnostic tool in lieu of routine ultrasound or EMG/NCS. Atypical symptoms, competing localization and motor loss can change the testing or referral decision.

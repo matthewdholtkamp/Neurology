@@ -1,0 +1,390 @@
+{
+  "headache/": {
+    "Thunderclap": "thunderclap",
+    "CT result": "note-emergency-ct-and-what-to-do-with-the-result",
+    "Other causes": "dont-miss-secondary-headaches-quick-recognition"
+  },
+  "headache/migraine/": {
+    "Treat attack": "acute-abortive-treatment-the-ladder",
+    "Reassess": "preventive-treatment-the-ladder",
+    "Disposition": "disposition"
+  },
+  "headache/cluster-tac/": {
+    "Do now": "note-step-1-abort-the-attack-start-oxygen-promptly-and-check-triptan-eligibil",
+    "ECG checks": "note-step-3-verapamil-first-line-with-a-mandatory-ecg-protocol",
+    "Disposition": "disposition"
+  },
+  "headache/trigeminal-neuralgia/": {
+    "Do now": "the-prescriptive-flow-what-i-want-done-in-order",
+    "Pain crisis": "note-acute-tn-crisis-cant-eat-drink-or-keep-pills-down-admit",
+    "Disposition": "disposition"
+  },
+  "headache/medication-overuse/": {
+    "Do now": "the-prescriptive-flow-what-i-want-done-in-order",
+    "Withdrawal": "note-step-2-convert-the-acute-plan-stop-or-cap-the-culprit",
+    "Disposition": "disposition"
+  },
+  "headache/new-daily-persistent/": {
+    "Do now": "the-prescriptive-flow-what-i-want-done-in-order",
+    "Bridge plan": "note-step-1-start-a-transitional-bridge-and-a-preventive-at-the-same-visit-ea",
+    "Disposition": "disposition"
+  },
+  "headache/post-traumatic/": {
+    "Do now": "rapid-approach",
+    "Reassess": "note-step-2-dismantle-the-perpetuators-every-visit-this-is-the-real-work",
+    "Disposition": "disposition"
+  },
+  "stroke/": {
+    "Do now": "acute-stroke-checklist-what-i-want-done-in-order",
+    "Recheck BP": "blood-pressure-the-rules-change-by-pathway",
+    "Disposition": "disposition"
+  },
+  "stroke/tia/": {
+    "Do now": "rapid-approach",
+    "Workup": "same-day-work-up",
+    "Disposition": "disposition"
+  },
+  "stroke/intracerebral-hemorrhage/": {
+    "Do now": "note-first-60-minutes-the-ich-bundle-do-these-in-parallel",
+    "Recheck BP": "note-bp-aim-near-140-in-eligible-mild-to-moderate-ich",
+    "Disposition": "disposition"
+  },
+  "stroke/subarachnoid-hemorrhage/": {
+    "Do now": "rapid-approach",
+    "Reassess": "note-after-securing-the-two-week-icu-course",
+    "Disposition": "disposition"
+  },
+  "stroke/cerebral-venous-thrombosis/": {
+    "Do now": "rapid-approach",
+    "Duration": "note-oral-anticoagulation-and-how-long",
+    "Disposition": "disposition"
+  },
+  "stroke/cervical-artery-dissection/": {
+    "Do now": "the-prescriptive-flow-what-i-want-done-in-order",
+    "Therapy": "note-antithrombotic-risk-stratify-start-early-its-no-longer-a-simple-coin-fli",
+    "Disposition": "disposition"
+  },
+  "stroke/carotid-disease/": {
+    "Do now": "the-prescriptive-flow-what-i-want-done-in-order",
+    "Timing": "note-symptomatic-stenosis",
+    "Disposition": "disposition"
+  },
+  "stroke/cerebral-amyloid-angiopathy/": {
+    "Do now": "the-prescriptive-flow-what-i-want-done-in-order",
+    "ARIA risk": "note-the-aria-connection-screen-and-know-the-thresholds-before-anti-amyloid-a",
+    "Disposition": "disposition"
+  },
+  "stroke/prevention/": {
+    "Do now": "note-every-patient-start-in-hospital",
+    "LDL review": "lipids",
+    "Discharge": "note-before-discharge-finish-the-prescription"
+  },
+  "hypercoag-workup/": {
+    "Do now": "rapid-approach",
+    "Retesting": "note-step-2-send-later-functional-tests-off-interfering-anticoagulants",
+    "Disposition": "disposition"
+  },
+  "seizure/": {
+    "Do now": "status-epilepticus-the-timed-escalation-ladder-the-code",
+    "After rescue": "status-second-line",
+    "Disposition": "disposition"
+  },
+  "seizure/asm/": {
+    "Doses": "the-working-formulary",
+    "NPO plan": "note-practical-npo-rules",
+    "Follow-up": "note-start-monitor-switch-stop"
+  },
+  "seizure/epilepsy-syndromes/": {
+    "Safety": "note-the-one-mistake-to-avoid-sodium-channel-blockers-in-generalized-epilepsy",
+    "Classify": "note-the-four-iges-recognize-them-and-treat-them-broad-spectrum",
+    "Next drug": "note-when-first-line-monotherapy-fails-in-a-woman-with-ige"
+  },
+  "presentation/spells/": {
+    "Do now": "what-to-do-in-order",
+    "Next step": "give-the-diagnosis-and-the-next-step",
+    "Disposition": "disposition"
+  },
+  "movement-disorder/": {
+    "Do now": "rapid-approach",
+    "Next dose": "note-parkinson-disease-in-hospital-the-npo-patient",
+    "Disposition": "disposition"
+  },
+  "presentation/tremor/": {
+    "Do now": "what-to-do-in-order",
+    "Treatment": "note-step-3-treat-functional-impairment",
+    "Disposition": "disposition-and-follow-up"
+  },
+  "presentation/gait-ataxia/": {
+    "Do now": "what-to-do-in-order",
+    "Next step": "note-step-3-decide-how-fast-to-investigate",
+    "Disposition": "disposition-and-fall-prevention"
+  },
+  "dementia/": {
+    "Do now": "the-prescriptive-flow-what-i-want-done-in-order",
+    "More tests": "note-add-when-the-picture-demands-it",
+    "Safety": "safety-capacity-and-the-conversation"
+  },
+  "dementia/alzheimers/": {
+    "Do now": "the-prescriptive-flow-what-i-want-done-in-order",
+    "ARIA": "note-if-aria-occurs-what-to-actually-do",
+    "Behavior": "note-non-pharmacological-first-every-time"
+  },
+  "dementia/lewy-body/": {
+    "Do now": "the-prescriptive-flow-what-i-want-done-in-order",
+    "Medication": "note-step-1-deprescribe-then-treat-orthostasis",
+    "Symptoms": "__tabbed_1_1"
+  },
+  "dementia/frontotemporal/": {
+    "Do now": "the-prescriptive-flow-what-i-want-done-in-order",
+    "Behavior": "note-step-1-non-pharmacological-and-deprescribing",
+    "Medication": "note-step-2-if-medication-is-needed-for-behaviour"
+  },
+  "dementia/vascular/": {
+    "Do now": "the-prescriptive-flow-what-i-want-done-in-order",
+    "Recheck BP": "note-step-1-vascular-risk-factor-control-this-is-the-treatment",
+    "Symptoms": "note-step-2-symptomatic-and-supportive"
+  },
+  "dementia/rapidly-progressive/": {
+    "Do now": "note-step-1-the-immediate-set-in-parallel-not-in-sequence",
+    "Next tests": "note-step-2-targeted-when-the-picture-points",
+    "Treatment": "note-treat-the-treatable-and-treat-empirically-where-waiting-costs-more-than"
+  },
+  "presentation/transient-amnesia/": {
+    "Do now": "what-to-do-in-order",
+    "Next tests": "note-step-3-select-tests-by-urgency",
+    "Disposition": "disposition"
+  },
+  "neurocritical-care/coma-workup/": {
+    "Do now": "rapid-approach",
+    "EEG": "note-eeg-indications-duration-interpretation",
+    "Disposition": "disposition"
+  },
+  "neurocritical-care/ams-workup/": {
+    "Do now": "rapid-approach",
+    "Reassess": "note-tier-0-recheck-in-the-first-hours-before-you-call-it-unexplained",
+    "Disposition": "disposition"
+  },
+  "neurocritical-care/increased-icp/": {
+    "Do now": "rapid-approach",
+    "Reassess": "note-step-1-tier-1-osmotherapy-csf-drainage-deeper-sedation",
+    "Disposition": "disposition"
+  },
+  "neurocritical-care/post-cardiac-arrest/": {
+    "Do now": "note-step-1-first-hour-after-rosc",
+    "Reassess": "note-step-2-temperature-exam-and-eeg",
+    "Prognosis": "note-step-3-prognostic-synthesis-with-the-icu-team"
+  },
+  "neurocritical-care/brain-death/": {
+    "Do now": "rapid-approach",
+    "Before exam": "step-1-prerequisites-all-must-be-true-before-you-touch-the-patient",
+    "Document": "documentation"
+  },
+  "tbi/": {
+    "Do now": "note-the-acute-head-injury-evaluation",
+    "Clinic review": "note-the-concussion-clinic-aid-station-work-up",
+    "Return plan": "return-to-activity-duty"
+  },
+  "tbi/headache/": {
+    "Do now": "note-exclude-a-new-complication-first",
+    "Classify": "note-name-the-phenotype-it-drives-treatment",
+    "Follow-up": "note-first-visit-after-urgent-causes-are-addressed"
+  },
+  "tbi/seizures/": {
+    "Do now": "note-a-seizure-after-a-head-injury-needs-emergency-assessment",
+    "Stop date": "note-seizure-free-adults-after-blunt-tbi-decide-and-document-a-stop-date",
+    "Follow-up": "late-seizures-follow-up"
+  },
+  "tbi/cognitive/": {
+    "Assess": "assessment",
+    "Contributors": "note-step-1-treat-the-treatable-drivers-first",
+    "Drug trial": "note-step-3-pharmacotherapy-dosed-specialist-guided"
+  },
+  "tbi/vestibular/": {
+    "Do now": "note-acute-exclude-a-central-cause-first",
+    "Reassess": "note-bppv-post-traumatic-bppv-is-harder-than-idiopathic",
+    "Referral": "note-when-to-refer-for-formal-vestibular-lab-testing"
+  },
+  "tbi/vision/": {
+    "Do now": "note-urgent-eye-care-referral-red-flags-vadod",
+    "Check vision": "note-screening-bedside-tools-with-cutoffs",
+    "Follow-up": "note-convergence-accommodative-insufficiency-office-based-therapy-level-1"
+  },
+  "tbi/sleep/": {
+    "Screen": "note-screen-and-measure-validated-instruments",
+    "Insomnia": "insomnia",
+    "Sleepiness": "note-wake-promoting-agents-for-objective-sleepiness-not-fatigue-dosed"
+  },
+  "tbi/mood-ptsd/": {
+    "Safety": "note-screen-for-suicidal-ideation-at-every-visit",
+    "Reassess": "note-screen-and-measure-validated-tools-standard-cutoffs-2025-aapmr-strong-fo",
+    "Follow-up": "note-treat-the-domains-together-theyre-bidirectional"
+  },
+  "tbi/autonomic/": {
+    "Do now": "note-decide-whether-exercise-testing-is-safe",
+    "Standing BP": "note-assess-orthostatic-vitals-the-buffalo-concussion-treadmill-test",
+    "Spells": "note-psh-recognize-standardize-and-treat-the-storm"
+  },
+  "tbi/neuroendocrine/": {
+    "Do now": "dont-miss-emergencies",
+    "Retesting": "note-screening-timeline-what-to-test-when",
+    "Treatment": "note-treat-the-confirmed-deficiency-endocrinology"
+  },
+  "tbi/pain-substance/": {
+    "Classify": "classify-the-pain-by-mechanism-it-drives-the-drug",
+    "Med review": "note-every-acute-analgesic-is-a-potential-moh-contributor",
+    "Screening": "note-substance-use-screening-tools-timing-and-the-numbers"
+  },
+  "ms/": {
+    "Do now": "rapid-approach",
+    "Reassess": "note-step-1-high-dose-corticosteroids",
+    "Escalate": "note-step-2-plasma-exchange-for-steroid-refractory-relapse"
+  },
+  "ms/nmosd/": {
+    "Do now": "note-step-1-start-treatment-and-assess-the-need-for-early-exchange",
+    "Reassess": "note-step-2-if-refractory",
+    "Follow-up": "monitoring-and-long-term-care"
+  },
+  "ms/mogad/": {
+    "Do now": "note-step-1-steroids-then-taper-slowly",
+    "Escalate": "note-step-2-severe-or-refractory-attack",
+    "Prevention": "note-who-actually-needs-maintenance-this-has-shifted"
+  },
+  "immunotherapy-order-sets/": {
+    "Do now": "rapid-approach",
+    "Sequencing": "sequencing-rules-the-part-that-gets-people-in-trouble",
+    "Disposition": "disposition"
+  },
+  "presentation/acute-weakness/": {
+    "Do now": "what-to-do-in-order",
+    "FVC checks": "note-step-1-stabilize-and-localize",
+    "Disposition": "disposition-and-handoff"
+  },
+  "nmj/": {
+    "Do now": "rapid-approach",
+    "Reassess": "note-step-1-airway-and-monitoring",
+    "Transfer": "note-no-icu-no-spirometer-no-ivig-the-far-forward-version"
+  },
+  "nmj/lems/": {
+    "Do now": "the-prescriptive-flow-what-i-want-done-in-order",
+    "Screening": "diagnosis",
+    "Next steps": "note-step-2-treat-the-underlying-driver"
+  },
+  "nmj/botulism/": {
+    "Call now": "note-recognize-it-and-treat-before-you-confirm",
+    "Reassess": "note-step-1-airway-and-supportive-care",
+    "Recovery": "prognosis-and-what-to-tell-the-patient-afterwards"
+  },
+  "myopathy/": {
+    "Do now": "rapid-approach",
+    "Rhabdo": "note-exertional-rhabdomyolysis-the-trainee-with-dark-urine",
+    "Disposition": "disposition"
+  },
+  "motor-neuron-disease/": {
+    "Do now": "rapid-approach",
+    "Breathing": "note-respiratory-the-niv-and-cough-plan",
+    "Disposition": "disposition"
+  },
+  "presentation/peripheral-neuropathy/": {
+    "Do now": "what-to-do-in-order",
+    "Function": "note-step-3-protect-function-and-treat-the-cause",
+    "Disposition": "disposition"
+  },
+  "cidp/": {
+    "Do now": "rapid-approach",
+    "Reassess": "tapering-test-for-remission-dont-just-continue",
+    "Disposition": "disposition"
+  },
+  "acute-myelopathy/": {
+    "Do now": "rapid-approach",
+    "Escalate": "note-step-1-treat-the-surgical-infectious-or-vascular-cause-first-before-any",
+    "Disposition": "disposition"
+  },
+  "radiculopathy-plexopathy/": {
+    "Do now": "rapid-approach",
+    "Reassess": "note-step-2-persistent-disabling-radicular-pain-selective-steroid-or-esi",
+    "Disposition": "disposition"
+  },
+  "neuroinfections/": {
+    "Do now": "rapid-approach",
+    "HSV retest": "note-step-2-tailor-by-pcr-know-when-to-re-tap",
+    "Disposition": "disposition"
+  },
+  "neuro-oncology/": {
+    "Do now": "what-to-do-in-order",
+    "Edema": "note-step-2-symptomatic-brain-metastasis-with-edema",
+    "Disposition": "disposition"
+  },
+  "presentation/dizziness/": {
+    "Do now": "the-bedside-flow",
+    "Reassess": "note-step-2-choose-the-bedside-test-and-imaging",
+    "Disposition": "treatment-and-disposition"
+  },
+  "presentation/neuro-ophthalmology/": {
+    "Do now": "what-to-do-in-order",
+    "First call": "note-step-1-document-the-minimum-eye-exam",
+    "Disposition": "disposition"
+  },
+  "presentation/sleep/": {
+    "Do now": "what-to-do-in-order",
+    "Testing": "note-step-2-choose-a-test-that-can-answer-the-question",
+    "Disposition": "disposition"
+  },
+  "presentation/": {
+    "Emergencies": "time-critical-pathways",
+    "Tests": "tests-and-results"
+  },
+  "presentation/neuro-exam/": {
+    "Do now": "the-bedside-pass",
+    "Repeat exam": "note-examine-localize-repeat",
+    "Disposition": "disposition"
+  },
+  "presentation/lumbar-puncture/": {
+    "Do now": "what-to-do-in-order",
+    "Bleeding risk": "anticoagulants-and-platelets",
+    "Disposition": "disposition"
+  },
+  "presentation/eeg/": {
+    "Do now": "what-to-do-in-order",
+    "Monitoring": "note-step-3-arrange-monitoring-and-handoff",
+    "Disposition": "disposition"
+  },
+  "presentation/incidental-mri/": {
+    "Do now": "what-to-do-in-order",
+    "Image review": "note-step-1-open-the-images",
+    "Follow-up": "disposition-and-documentation"
+  },
+  "presentation/pediatric-neurology/": {
+    "Do now": "note-get-pediatric-emergency-help-early",
+    "Reassess": "note-step-2-first-unprovoked-seizure-or-suspected-infantile-epilepsy",
+    "Disposition": "disposition"
+  },
+  "presentation/pregnancy-postpartum/": {
+    "Do now": "what-to-do-in-order",
+    "Handoff": "note-step-2-treat-eclampsia-or-an-ongoing-seizure",
+    "Disposition": "disposition"
+  },
+  "military/deployability/": {
+    "Do now": "the-first-five-minutes",
+    "Routing": "army-choose-the-correct-pathway",
+    "Document": "what-to-put-in-the-note"
+  },
+  "military/deployment-medications/": {
+    "Do now": "which-decision-are-you-making",
+    "Drug review": "medication-screen-centcom",
+    "Packet": "a-waiver-packet-that-answers-the-question"
+  },
+  "military/deployed-neurology/": {
+    "Do now": "before-the-first-call",
+    "Handoff": "example-handoff",
+    "Disposition": "disposition"
+  },
+  "military/special-duty-reserve/": {
+    "Special duty": "aeromedical-and-other-special-duty",
+    "Reserve": "guard-and-reserve"
+  },
+  "military/tricare/": {
+    "Start here": "start-here",
+    "Packet": "build-a-usable-authorization-packet",
+    "Benefit": "medical-benefit-east-botulinum-and-us-family-health-plan"
+  }
+}

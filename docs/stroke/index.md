@@ -22,8 +22,7 @@
     4. **Labs** (do not delay reperfusion for routine results **unless history or examination raises
        concern for anticoagulant exposure, thrombocytopenia, or coagulopathy**): CBC/platelets, PT/INR/aPTT, BMP, troponin, type
        & screen, hCG if applicable; **ECG + telemetry**.
-    5. **Two large-bore IVs.** Use the **pathway-specific BP targets** below (labetalol 10–20 mg
-       IV or nicardipine gtt 5–15 mg/h).
+    5. **Two large-bore IVs.** Check the [BP target and titration](#blood-pressure-the-rules-change-by-pathway) for the planned intervention.
     6. **Weigh the patient** in parallel. Confirm the dose against the stroke protocol before the bolus.
     7. **Disabling deficit within 4.5 h** → check [IV thrombolysis eligibility](#reperfusion-step-1-iv-thrombolysis) immediately. BP must be **<185/110** before IVT. For wake-up, unknown or later onset, assess imaging-based eligibility urgently. Evaluate for thrombectomy in parallel, including selected patients out to 24 h.
     8. **If LVO:** activate neuro-interventional / arrange transfer **immediately** — in parallel with
@@ -112,6 +111,7 @@ Two independent decisions, made in parallel — **a patient can get both:**
         **Do not treat** if platelets <100,000/µL, INR >1.7, aPTT >40 seconds or PT >15 seconds. If anticoagulant use is possible, identify the drug, last dose and renal function. [Routine PT/aPTT can be normal with clinically important DOAC exposure](https://pmc.ncbi.nlm.nih.gov/articles/PMC12240022/).
 
     !!! warning "Get stroke neurology on the line now — keep the thrombectomy evaluation moving"
+        - **Anti-amyloid therapy?** Flag possible [ARIA](../dementia/alzheimers.md#note-if-aria-occurs-what-to-actually-do) before lysis. Give the stroke team drug, last administration, symptoms and latest MRI. Review [CAA risk](cerebral-amyloid-angiopathy.md).
         - **Check anticoagulant exposure.** For a DOAC within 48 hours, safety of lysis is uncertain. Hold the bolus for urgent assessment of timing, clearance, drug-specific testing where available, risks and alternatives. Neither a normal INR nor reversal alone establishes eligibility.
         - **Prior ischemic stroke within 3 months** — consider timing, prior infarct size and hemorrhage risk individually.
         - **Intracranial or spinal surgery or moderate-to-severe TBI** — within 14 days, generally exclude from IVT. From 14 days through 3 months, review injury details, imaging, neurosurgical advice, the drug label and local protocol before any exception.
@@ -176,18 +176,17 @@ Two independent decisions, made in parallel — **a patient can get both:**
 
 | Situation | Target | How |
 |---|---|---|
-| **Before thrombolysis** | **<185/110** | Labetalol 10–20 mg IV, or nicardipine 5–15 mg/h gtt |
+| **Before thrombolysis** | **<185/110** | Labetalol 10–20 mg IV over 2 min, may repeat once per stroke protocol. Monitor BP and HR. Avoid with asthma, severe bradycardia, advanced heart block or overt heart failure. Alternative → nicardipine below. |
 | **After thrombolysis (24 h)** | **<180/105** | Same; nicardipine/clevidipine gtt if labile |
 | **Planned EVT without IVT** | **≤185/110** is reasonable before the procedure | Coordinate with the interventional team |
-| **During EVT and for 24 h afterward** | Generally **≤180/105** | Individualize to reperfusion and perfusion needs. Avoid targeting SBP <140 after successful anterior LVO reperfusion. |
-| **No IVT or EVT** | Below **220 systolic and 120 diastolic**, avoid routine early lowering absent another emergency | If either threshold is reached, discuss cautious individualized reduction. Early benefit is uncertain. |
+| **During EVT and for 24 h afterward** | Generally **≤180/105** | Individualize for perfusion. See the 72 h caution below. |
+| **No IVT or EVT, no other BP emergency** | **First 48–72 h** — if SBP <220 and DBP <120, routine lowering does not improve death or dependency | If either threshold is reached, benefit of early treatment is uncertain. Discuss individualized, cautious lowering with the stroke team. |
 | **Concurrent emergency** | Use the condition-specific target immediately | Examples include aortic dissection, acute heart failure and severe preeclampsia. Avoid hypotension. |
 
+[Labetalol precautions](https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=1c9d496d-cace-4283-82bb-6dcd3828b73e#page=1) · **Nicardipine IV** — if selected for an adult not on oral nicardipine, start **5 mg/h**. Increase by **2.5 mg/h every 5–15 min** to target, max **15 mg/h**. Monitor BP and HR continuously. Stop for unacceptable hypotension or tachycardia. Avoid in advanced aortic stenosis. [US label](https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=372a4381-7302-4df7-81bb-a9521907f867&type=display).
+
 !!! warning "Don't over-lower after a successful thrombectomy"
-    The **2025 ACC/AHA hypertension guideline** carries a **Class 3: Harm** recommendation **against
-    lowering SBP <140 mmHg in the first 24–72 h after successful EVT reperfusion** — intensive
-    lowering worsened outcomes. Keep it controlled (≤180) but **don't chase a low number.** For an
-    *incompletely* reperfused vessel, avoid over-lowering to preserve collateral flow.
+    After successful anterior-circulation LVO reperfusion (mTICI 2b–3), **do not target SBP <140 for the first 72 h** absent another indication. This concerns intensive treatment, not raising a spontaneously lower pressure. Individualize if reperfusion is incomplete. [AHA/ASA 2026, §4.3](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513).
 
 ## Not a reperfusion candidate? Start antiplatelet therapy
 
@@ -208,7 +207,7 @@ essentials to start in-hospital:
     - **Recheck LDL-C in 4–12 weeks** after starting or changing therapy. Aim for **<55 mg/dL** in very-high-risk ASCVD and **<70 mg/dL** in other clinical ASCVD. If above goal on a confirmed maximally tolerated statin, add **ezetimibe 10 mg PO daily** for a modest gap. For a larger gap or persistent elevation, consider a **PCSK9 monoclonal antibody**. [Risk criteria and escalation](prevention.md#lipids).
     - **Antithrombotic matched to mechanism** — single antiplatelet for most; **21-day DAPT** only for eligible noncardioembolic minor stroke or high-risk TIA (see exclusions above); **assess AF anticoagulation timing and valve status** (below);
       never reflexively combine antiplatelet + anticoagulant.
-    - **BP toward <130/80** once stable; **diabetes** (GLP-1/SGLT2i), **smoking cessation**, diet/
+    - **BP <130/80 long term** for most with hypertension. Review diabetes, **smoking cessation**, diet/
       exercise, weight.
     - **Determine the mechanism** (cardioembolic / large-artery / small-vessel / ESUS) — it drives
       carotid revascularization, PFO closure evaluation in selected patients aged 18–60, and prolonged rhythm monitoring. → full detail on
@@ -228,10 +227,7 @@ identify who may safely skip urgent evaluation. Don't send a real TIA home witho
 
 !!! orderset "Stroke-unit admission bundle"
     - **Dysphagia screen before any PO** (meds, food, water) — aspiration is a top early killer.
-    - **Glucose:** avoid hypoglycemia and treat hyperglycemia — the 2026 guideline doesn't set a
-      stroke-specific number; the general inpatient **140–180** target is reasonable (and SHINE
-      showed no benefit from tight <110 control). Treat fever (worsens outcome); **normoxia**
-      (O₂ only if <94%).
+    - **Glucose** — correct hypoglycemia. For persistent hyperglycemia, **140–180 mg/dL** is reasonable with close monitoring to avoid lows. [AHA/ASA 2026, §4.5](https://www.ahajournals.org/doi/pdf/10.1161/STR.0000000000000513#page=37). Treat fever and maintain normoxia (O₂ if saturation <94%).
     - **DVT prophylaxis** — **intermittent pneumatic compression** immediately; pharmacologic
       prophylaxis once bleeding risk allows (and ≥24 h post-lytic).
     - **Early mobilization + therapy** (PT/OT/SLP); swallow eval; secondary-prevention teaching.
@@ -242,9 +238,12 @@ identify who may safely skip urgent evaluation. Don't send a real TIA home witho
 
 ## Disposition
 
-Stroke-unit or ICU (all post-lytic/post-thrombectomy). Transfer any **LVO** to a thrombectomy-capable
-center emergently. Admit TIAs or observe with an **expedited same-day work-up** — the early recurrence
-risk is real.
+- **Now** — stroke unit or ICU after IVT/EVT. Arrange urgent LVO transfer if needed. For transient symptoms use the [TIA disposition pathway](tia.md#disposition).
+- **Each day** — check exam and BP trends, perfusion, swallowing, mobility and rehab needs. When stable, review oral BP therapy and document held drugs. No fixed day to normalize BP.
+- **Before discharge** — confirm a safe destination, prevention plan, BP follow-up, pending tests and who will act on them.
+
+??? note "How long might admission last?"
+    [US ischemic stroke data, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC9613506/) — median **4 days** (middle half **2–6**). Monitoring, stability, complications and rehabilitation needs determine readiness.
 
 !!! military "Military medicine — duty, retention and deployment"
     - **Profile / function:** Restrict hazardous duties while evaluating a new vascular event; document residual vision, strength, language, cognition, recurrence risk and bleeding risk.

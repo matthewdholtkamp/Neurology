@@ -1,6 +1,6 @@
 # TBI comorbidity — Post-traumatic seizures
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of the [TBI work-up & comorbidities](index.md) hub.*
 
@@ -34,7 +34,7 @@
 
 !!! orderset "Seizure-free adults after blunt TBI — decide and document a stop date"
     - **Hospitalized moderate-to-severe TBI with acute imaging abnormalities and no clinical or electrographic seizure** → assess injury risk, adverse effects and local trauma protocol. [NCS 2024](https://pubmed.ncbi.nlm.nih.gov/38316735/) allows prophylaxis or observation. The recommendation is weak.
-    - **If prophylaxis is chosen**, NCS weakly favors levetiracetam over phenytoin/fosphenytoin and a short course **≤7 days from injury**. Use the local trauma dosing protocol, including renal adjustment. Enter the stop date when ordering.
+    - **If prophylaxis is chosen**, NCS weakly favors levetiracetam over phenytoin/fosphenytoin and a short course **≤7 days from injury**. Use the local trauma dosing protocol, including renal adjustment. Handoff — injury time, indication, last planned dose and any seizure since injury. Enter the stop date when ordering.
     - **If a seizure occurs**, treat it and ask neurology to set duration. Use the separate penetrating-injury guidance below for penetrating trauma.
     - **Mild/moderate TBI:** the benefit is small — a 2024 JAMA Neurology meta-analysis found an
       absolute risk reduction of **0.6% (NNT 167)** — weigh against ASM harms and the real risk of

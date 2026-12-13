@@ -1,6 +1,6 @@
 # Migraine
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** recurrent, disabling headache — usually lateralized, throbbing, moderate-to-severe,
 worse with activity, with photophobia/phonophobia, nausea, and sometimes aura. Diagnose the headache phenotype; a normal examination and absent red flags support a primary
@@ -16,9 +16,9 @@ headache diagnosis but do not establish migraine. Tension-type and other primary
 1. **Exclude secondary headache** (red-flag screen). Normal exam + no red flags → proceed.
 2. **Diagnose by phenotype** (ICHD-3, below). Imaging is **not** required for typical migraine
    with a normal exam.
-3. **Treat the attack** — stratified care: match drug strength to attack severity, treat early.
-4. **Decide on prevention** — if attacks are frequent or disabling, or acute meds are overused.
-5. **Screen for and unwind medication overuse.**
+3. **Treat early** to match severity. Vomiting early? Choose a nonoral route. At **2 h** record relief, function and rescue use. Ask about recurrence before declaring failure. Check dose, timing and route first. [IHS](https://journals.sagepub.com/doi/full/10.1177/03331024241252666)
+4. **Frequent or disabling attacks, or excess rescue use?** Start a [prevention plan](#preventive-treatment-the-ladder) alongside acute treatment. Record migraine days, rescue days and disability each month.
+5. **At review** compare with baseline. Address overuse and adverse effects. Optimize or switch by the trial windows below.
 6. **Disposition:** outpatient when secondary causes have been addressed, symptoms are controlled,
    oral intake is adequate, and follow-up is safe. A migraine history does not override a new red flag.
 
@@ -94,8 +94,7 @@ medication-overuse headache (MOH)** — and note the *prevention cap* is stricte
 
     - **Fast onset / vomiting / wakes with pain:** **sumatriptan 6 mg SC** (works in ~10 min —
       the most effective route) or **zolmitriptan 5 mg / sumatriptan 10–20 mg nasal**.
-    - **Wants an oral that acts fast:** **rizatriptan 10 mg ODT** or **eletriptan 40 mg** (most
-      potent oral triptan).
+    - **Oral options** — rizatriptan 10 mg ODT or eletriptan 40 mg. **Adult on propranolol?** Use [rizatriptan 5 mg only](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=007b4644-e0e7-4863-9ae3-fe09676b3f5f), max 15 mg/24 h. For recurrence, space rizatriptan doses ≥2 h apart.
     - **Long attacks / high recurrence:** **naratriptan 2.5 mg** or **frovatriptan 2.5 mg**
       (long half-life, lower recurrence — also used for menstrual mini-prophylaxis).
 
@@ -131,8 +130,8 @@ medication-overuse headache (MOH)** — and note the *prevention cap* is stricte
         PA-free**. The DoD prior-authorization criteria require: **age ≥18**, **prescribed by or in
         consultation with a neurologist**, and a **contraindication/intolerance/2-month failure of
         ≥2 triptans** (sumatriptan, rizatriptan, zolmitriptan, or eletriptan), and it **cannot be
-        combined with another gepant/Nurtec**. Practically: **document two failed triptans and loop
-        in neuro**, and the PA goes through. **Rimegepant (Nurtec) is non-preferred** (higher tier).
+        combined with another gepant/Nurtec**. Document trials or contraindications and neurology input.
+        Verify the current [coverage criteria](../military/tricare.md). **Rimegepant (Nurtec) is non-preferred** (higher tier).
 
 !!! warning "Do not use — for acute migraine"
     **Opioids and butalbital-containing combinations** (e.g., Fioricet). Poor efficacy, high
@@ -153,18 +152,11 @@ medication-overuse headache (MOH)** — and note the *prevention cap* is stricte
     - **Regardless of frequency:** hemiplegic or brainstem-aura migraine, prolonged/persistent
       aura, migrainous infarction, or status migrainosus.
 
-    **Set expectations up front (2026 AAN/AHS, Recs 14–17):** every preventive gets an **adequate
-    trial — at least 8–12 weeks at the recommended tolerated dose** before you call it a failure
-    *(Level B)*; **onabotulinumtoxinA gets 24 weeks** (two injection cycles) *(Level B)*. If
-    response is suboptimal at **8 weeks, push to the maximum tolerated dose** before switching
-    *(Level B)*; still suboptimal at **12–24 weeks** → decide together whether to switch
-    *(Level B)*. **Counsel on common and serious adverse effects before the first prescription**
-    *(Level A)*. Track with a **diary** (or the same **HIT-6/MIDAS** at every visit) and judge
-    response against the **patient's own goals** *(Level A)* — frequency, severity, associated
-    symptoms, quality of life, and acute-med use, not headache days alone. After **6 months** of
-    treatment, **discuss tapering** — and warn that stopping a preventive can **increase headache
-    days and worsen quality of life** *(Level B)*. Start low, titrate slowly, and change **one**
-    thing at a time.
+    **Set the review date** when the patient reaches a therapeutic dose they tolerate. Counsel about serious and common adverse effects up front. Start low and change one thing at a time.
+
+    - **Week 8** — little benefit? Check adherence and optimize within safe limits. Review adverse effects sooner.
+    - **8–12 weeks at target** — assess most preventives against the diary and patient goals. Allow **24 weeks** for onabotulinumtoxinA.
+    - **12–24 weeks** — still inadequate after a fair trial? Discuss switching. At **6 months** discuss whether to taper and the risk of recurrence. [AAN/AHS recommendations 14–17](https://www.neurology.org/doi/full/10.1212/WNL.0000000000214881).
 
 ### The prescriptive flow (what I want done, in order)
 
@@ -177,7 +169,7 @@ medication-overuse headache (MOH)** — and note the *prevention cap* is stricte
 3. **Match the comorbidity** (Tier 1 table) — one drug treating two conditions beats two drugs.
 4. **Inadequate after an adequate trial (12–24 weeks)?** Switch **class or mechanism** — oral ⇄
    CGRP, ligand ⇄ receptor antibody (see the box) — or move to an **oral gepant** preventive.
-   (On TRICARE the frictionless CGRP entry point is **Emgality**, see below.)
+   (On TRICARE check coverage for **Emgality**, see below.)
 5. **Chronic migraine (≥15 headache days/month):** add **onabotulinumtoxinA (PREEMPT)**; it can be
    **combined with a CGRP** therapy in refractory disease (expert practice — the 2026 guideline
    makes no graded recommendation on combining preventives).
@@ -308,12 +300,12 @@ three bind the CGRP peptide (ligand) itself.** The oral **gepants** are all smal
 | **Erenumab (Aimovig)** | **CGRP *receptor*** (the only receptor mAb) | SC **monthly** (70 or 140 mg) | Watch **constipation** and **rising BP**; no loading dose |
 | **Fremanezumab (Ajovy)** | CGRP *ligand* | SC **monthly or quarterly** | Only mAb with a **quarterly** option — good adherence |
 | **Galcanezumab (Emgality)** | CGRP *ligand* | SC monthly (**240 mg load**, then 120 mg) | Also FDA-approved for **episodic cluster** |
-| **Eptinezumab (Vyepti)** | CGRP *ligand* | **IV quarterly** | **Fastest onset**; guarantees adherence; good for chronic/refractory |
+| **Eptinezumab (Vyepti)** | CGRP *ligand* | **IV quarterly** | **Fastest onset**. Confirm infusion attendance. |
 | Atogepant (Qulipta) · Rimegepant (Nurtec) | Receptor (small molecule) | Oral | Preventive gepants; Nurtec = acute + preventive |
 
 !!! tip "How to choose and switch"
     - **Efficacy is comparable across the antibodies** — choose on **route/interval, comorbidity,
-      and formulary** (on TRICARE that means **start Emgality**, see below).
+      and formulary** (for TRICARE, see the product check below).
     - **After an adequate trial, switching antibodies may help some patients.** A receptor-to-ligand
       switch or the reverse is reasonable, as is an alternative within the ligand group. Evidence is
       largely observational; it does **not** establish that crossing targets is consistently superior.
@@ -343,8 +335,8 @@ before any additional treatment. A worsening or atypical course reopens the diag
     Offer a guideline-supported option matched to contraindications and patient preference.
     A second modality may be added after reassessment; combination treatment is individualized.
 
-    - **Prochlorperazine 10 mg IV** *(Level A — first choice)*, or **metoclopramide 10–20 mg IV**
-      *(Level B — if prochlorperazine unavailable)*. Give using the institution’s administration protocol; reassess before further dosing.
+    - **Prochlorperazine 10 mg IV over ≥2 min** (off-label for migraine, Level A). [Maximum 5 mg/min, no bolus](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e913d678-7a5d-4e74-9e9c-1b9a3affd265). Monitor BP and extrapyramidal effects. Follow slower local protocols.
+    - **Alternative** — metoclopramide 10–20 mg IV per local infusion protocol (Level B). Reassess before giving more.
         - *Akathisia/dystonia:* many co-give **diphenhydramine 25 mg IV**; note the 2025 guideline
           rates diphenhydramine "may not offer" as a *migraine treatment* and evidence that it
           prevents akathisia is mixed — use it for the reaction, not for the headache.
@@ -378,11 +370,8 @@ before any additional treatment. A worsening or atypical course reopens the diag
       Use a local protocol for dose/route and cumulative exposure. **Check ECG/QT and electrolytes**,
       consider prior dopamine-antagonist doses, and monitor hypotension, sedation, and extrapyramidal
       reactions. Do not automatically stack or redose these drugs.
-    - **Dihydroergotamine (DHE) 0.5–1 mg IV**, preceded by an **antiemetic** (e.g., metoclopramide
-      10 mg or ondansetron 4 mg IV); may repeat **0.5–1 mg q8h**. **Contraindicated** in coronary/
-      peripheral vascular disease, uncontrolled HTN, a triptan/ergot within 24 h, or pregnancy. For
-      **admitted** status migrainosus, the inpatient **Raskin protocol** (IV DHE q8h over 2–3 days,
-      with an antiemetic) can break the cycle.
+    - **Dihydroergotamine (DHE)** — in eligible adults, 0.5–1 mg IV with an antiemetic per protocol. **Count prior doses.** [US injection label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b464a64d-b150-4f6b-b3df-e486a41294d7) for 1 mg/mL limits IV use to **2 mg/24 h** and total injection use to **6 mg/week**. Avoid in pregnancy, coronary or peripheral vascular disease, uncontrolled hypertension, severe renal or hepatic impairment, with potent CYP3A4 inhibitors or within 24 h of a triptan or another ergot. Check full contraindications.
+    - **Repetitive inpatient DHE** requires a [specialist protocol](https://pmc.ncbi.nlm.nih.gov/articles/PMC12911631/), ECG before treatment and hemodynamic monitoring. Dosing outside label limits is off-label. Do not schedule routine ED repeats.
     - **Specialist/monitored infusions** (procedural-sedation monitoring where relevant):
         - **IV lidocaine** — 1 mg/kg bolus, then ~2 mg/min infusion (do not exceed 4 mg/min; keep
           level < 5 µg/mL); status-migrainosus courses may run up to ~2 days.

@@ -1,6 +1,6 @@
 # Post-traumatic headache
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** headache that develops in close temporal relation to head and/or neck trauma —
 the most common symptom after concussion/mild TBI, and a signature problem in the military
@@ -178,10 +178,7 @@ does not need routine imaging. There is no blood or imaging test that "rules in"
 
 ## Disposition
 
-Outpatient with clear **return precautions** for the red flags above. For concussion, use a
-**graded, supervised return-to-activity** progression rather than open-ended rest, and arrange
-multidisciplinary follow-up (headache + sleep + behavioral health + vestibular/PT) for persistent
-cases.
+Give red-flag return precautions. Use a graded, supervised return to activity. At [concussion follow-up](../tbi/headache.md), compare headache days, rescue days and activity tolerance. Recheck red flags before escalation. Coordinate sleep, behavioral health and vestibular therapy for persistent symptoms.
 
 !!! note "Concussion return-to-play/duty essentials (2025 NEJM review)"
     - **Return to school/cognitive work *before* return to sport/full duty** — early, graded cognitive

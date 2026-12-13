@@ -1,6 +1,6 @@
 # Motor Neuron Disease
 
-<span class="reviewed-stamp">Last reviewed: October 2026</span>
+<span class="reviewed-stamp">Last reviewed: October 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** the prescriptive approach to ALS and its motor-neuron-disease cousins —
 how to diagnose them fast, which disease-modifying drugs are actually on the table in
@@ -180,6 +180,8 @@ These orders determine survival more than any disease-modifying drug. Build them
 parallel with Steps 1–2, not after.
 
 !!! orderset "Respiratory — the NIV and cough plan"
+    **At handoff** — usual symptoms, home device and settings, cough support, escalation preferences and decision-maker. Confirm goals before a crisis.
+
     - **Start NIV when:** orthopnea/dyspnea or morning headache/daytime somnolence,
       **or** FVC <50% predicted (consider at <80% with symptoms), **or** MIP <60 cmH₂O,
       **or** sniff nasal pressure <40 cmH₂O, **or** **PaCO₂ ≥45 mm Hg**, **or** nocturnal

@@ -1,6 +1,6 @@
 # Cerebral venous sinus thrombosis (CVST)
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** thrombosis of the dural venous sinuses or cortical veins — the **great mimic and the
 great miss.** It hits **young people (often women on estrogen or peripartum)**, presents most often
@@ -96,6 +96,7 @@ anticoagulate even when there's hemorrhage.**
         - **Provoked (transient factor, e.g., estrogen):** **3–6 months.**
         - **Unprovoked:** **6–12 months.**
         - **Recurrent VTE or severe thrombophilia / antiphospholipid:** **indefinite.**
+    - **Book review before discharge** — document provoking factor, bleeding risk, duration and who will review the follow-up venogram. Reassess overall risk before stopping.
     - **Stratify by recurrence risk when choosing duration.** Overall recurrent VTE is **~5 per 100
       patient-years** (cumulative ~8% at 2 y, ~12% at 5 y). **Highest-risk → favor longer/indefinite
       anticoagulation:** **antiphospholipid antibodies (aHR ~3.9), prior VTE (aHR ~3.4), active

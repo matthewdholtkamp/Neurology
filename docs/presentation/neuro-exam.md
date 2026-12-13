@@ -1,6 +1,6 @@
 # Focused neuro exam and localization
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** Find the deficit that changes what you do next, then write it down so the next clinician can tell whether it changed.
 
@@ -30,7 +30,7 @@
 | Myotomal weakness with reflex change, or weakness crossing roots within a single named nerve | Root versus peripheral nerve. Map weak **and spared** muscles. See [radiculopathy](../radiculopathy-plexopathy.md) and [neuropathy](peripheral-neuropathy.md). |
 | Fluctuating ocular or bulbar symptoms, or symmetric proximal weakness | Consider neuromuscular junction or muscle. Check sensation, reflexes, fatigability, respiratory function and time course. |
 
-**Handoff example:** “Last known well 01:10. Awake, follows two-step commands. New right lower facial weakness, right arm drift and word-finding difficulty. Baseline walks independently. Glucose checked. Stroke team activated.” Use observed findings, laterality and times. Repeat the same exam after a clinical change or before transfer.
+**Handoff example:** “Last known well 01:10. Awake, follows two-step commands. New right lower facial weakness, right arm drift and word-finding difficulty. Baseline walks independently. Glucose checked. Stroke team activated.” Name the next exam time and callback trigger. Repeat the same exam before transfer and immediately for any change.
 
 ## Disposition
 

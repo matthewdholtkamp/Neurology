@@ -1,6 +1,6 @@
 # Myasthenia gravis
 
-<span class="reviewed-stamp">Last reviewed: August 2026</span>
+<span class="reviewed-stamp">Last reviewed: August 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** an antibody-mediated disorder of the **postsynaptic** neuromuscular junction —
 **fatigable, fluctuating weakness** that worsens with use and through the day and recovers with
@@ -191,11 +191,9 @@ Subclass **a** = limb/axial predominant; **b** = oropharyngeal/respiratory predo
 ## Myasthenic crisis — acute management
 
 !!! orderset "Step 1 — airway and monitoring"
-    - **Admit to an ICU/step-down** anyone with a crisis or impending crisis. Manifest crisis
-      warrants ICU or step-down; impending crisis warrants admission somewhere with ICU capability.
-    - **Serial FVC, NIF and single-breath count** — every few hours; **trend beats snapshot.**
-    - **Intubate** on the 20/30/40 thresholds above, on bulbar failure with secretions, on visible
-      accessory-muscle fatigue, or on a **falling trend regardless of absolute number.**
+    - **Manifest crisis → ICU.** Admit impending crisis where urgent airway intervention and ICU escalation are available.
+    - **Every few hours** trend FVC, NIF, effort, single-breath count, cough and secretions. Record next review time. Escalate sooner for deterioration.
+    - **Airway team now** for bulbar failure, poor secretion control, accessory-muscle fatigue or falling reserve. Use the 20/30/40 values as warning signs. [Base intubation on the whole picture](https://pmc.ncbi.nlm.nih.gov/articles/PMC3726100/), without waiting for a cutoff.
       **Do not wait for hypoxia.**
     - **Hold pyridostigmine in intubated crisis patients** — the marginal benefit is outweighed by
       secretions and mucus plugging, and it confounds assessment of the response to PLEX/IVIG.

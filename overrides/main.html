@@ -9,6 +9,15 @@
   {{ icon("arr") }}
 </a>
 {%- endmacro -%}
+{%- macro decisions(guide) -%}
+{% if guide.decisions %}
+<nav class="decisions" aria-label="Clinical decisions">
+  {% for label, target in guide.decisions.items() %}
+    <a href="#{{ target | e }}">{{ label | e }}</a>
+  {% endfor %}
+</nav>
+{% endif %}
+{%- endmacro -%}
 {%- macro finder() -%}
 <div class="sbox" role="search">
   {{ icon("search") }}
@@ -84,7 +93,8 @@
 {% endif %}
 <dialog id="sections" aria-label="Sections">
   {{ dialog_head('Sections') }}
-  {% for s in guide.sections if s.priority %}{{ toc(s) }}{% endfor %}
+  {{ decisions(guide) }}
+  {% for s in guide.sections if s.priority and s.id not in guide.decisions.values() %}{{ toc(s) }}{% endfor %}
   <a class="toc" href="#main">Overview</a>
   {% for s in guide.sections if not s.priority %}{{ toc(s) }}{% endfor %}
   <a class="row" href="{{ base_url }}/#military">Military medicine {{ icon("arr") }}</a>
@@ -115,7 +125,7 @@
   <div class="reader">
     <article class="md-content__inner md-typeset">{{ guide.content | safe }}</article>
     <aside aria-label="On this page">
-      <b>On this page</b><a href="#main" class="toc">Overview</a>
+      <b>On this page</b>{{ decisions(guide) }}<a href="#main" class="toc">Overview</a>
       {% for s in guide.sections %}{{ toc(s) }}{% endfor %}
     </aside>
   </div>

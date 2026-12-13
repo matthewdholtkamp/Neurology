@@ -243,8 +243,8 @@ neurological assessment.
 
     - **Hypertonic saline 3% — 250 mL IV over 15–30 min** (≈2–5 mL/kg), peripheral access
       acceptable; **or 23.4% — 30 mL over 10–20 min, central line only**. Titrate doses to ICP.
-    - **Mannitol 20% — 0.5–1 g/kg IV over 15–30 min** for a crisis (in-line filter);
-      maintenance **0.25–0.5 g/kg every 4–6 h**.
+    - **Mannitol 20% — 0.5–1 g/kg IV over 15–30 min** for a crisis (in-line filter). Reassess before any repeat.
+    - **After osmotherapy** — record agent, concentration, dose and time, pupils and ICP response. Check hemodynamics, renal function, electrolytes and next labs with neurocritical care. Escalate persistent herniation immediately.
     - **CSF drainage** if an EVD is in place (EVD details: Step 2 box). If the monitor is
       intraparenchymal only, consider placing a ventriculostomy.
     - **Deepen sedation and analgesia.**

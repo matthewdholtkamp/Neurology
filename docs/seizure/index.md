@@ -44,7 +44,7 @@
 
     - **IV available — lorazepam 0.1 mg/kg IV (max 4 mg/dose)**. Give at **≤2 mg/min**. Repeat once only if still convulsing at the protocol interval. Do not give another dose once convulsions stop.
     - **No IV — midazolam IM once**, **10 mg if >40 kg** or **5 mg if 13–40 kg**. The AES algorithm specifies a single IM dose. Obtain access for the next step.
-    - **Alternative IV — diazepam 0.15–0.2 mg/kg IV (max 10 mg/dose)**. May repeat once if needed.
+    - **Alternative IV — diazepam 0.15–0.2 mg/kg IV (max 10 mg/dose)**. [Allow at least 1 min per 5 mg](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c8e95ff5-c177-1ec3-e053-2995a90a6d78). Support ventilation. Repeat once only if still seizing at the local protocol interval.
     - Use the [pediatric pathway](../presentation/pediatric-neurology.md) for children. Intranasal, buccal and rectal rescue products have separate dosing instructions.
 
     **Reassess at 5 minutes after the first dose.** If still convulsing, [NICE](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures) uses a **5–10 minute** interval for a second benzodiazepine. The [US lorazepam label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=462a13da-259a-40e7-bd5b-f7f42ae025b7) specifies **10–15 minutes**. Use the local status protocol. Never wait for a repeat interval to prepare second-line therapy. After two adequate benzodiazepine doses, proceed to Step 2 immediately if still seizing. [AES algorithm](https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/).
@@ -56,11 +56,13 @@
     - **Fosphenytoin 20 mg PE/kg IV over at least 10 minutes** (max **1500 mg PE**). [Never exceed **150 mg PE/min** in adults](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0def32c-e693-43e5-9509-0cef9642441c). Monitor ECG, BP and breathing continuously during and after infusion. Avoid in hypotension, significant bradycardia or heart block.
     - **Valproate 40 mg/kg IV over 10 minutes** (max **3000 mg**). Avoid with hepatic disease, POLG-related mitochondrial disease or a urea cycle disorder. Prefer an alternative in pregnancy or pregnancy potential.
 
-    Continue the selected agent with an appropriate maintenance plan. If these drugs are unsuitable, get urgent neurocritical care guidance for an alternative under the local status protocol.
+    **Before handoff** — reconcile home and rescue doses. Record load completion time. Order [maintenance](asm.md#the-working-formulary) with drug, dose, route and **first dose due at ___** per agent and protocol. Check [renal](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=47cfe577-b4cb-d35e-e063-6394a90ad8c4) and hepatic adjustment. Name the EEG reviewer. If these options are unsuitable, call neurocritical care now.
+
+    **Convulsions stopped, still impaired?** Check ventilation, glucose and sedatives. [Consider urgent cEEG](../presentation/eeg.md) for no clear improvement by 10 min or impaired consciousness beyond 30 min after cessation. Escalate sooner if worried.
 
     [ESETT](https://pmc.ncbi.nlm.nih.gov/articles/PMC7241415/) infused each study drug over 10 minutes. About half had stopped seizing clinically and were more responsive by 60 minutes without additional antiseizure therapy. **Do not wait an hour to escalate.**
 
-!!! orderset "Step 3 — Refractory status (>40 min, or 2 lines failed) — anesthetize + cEEG"
+!!! orderset "Step 3 — Both treatment lines failed. Escalate immediately to ICU and cEEG"
     **If seizures persist after adequate benzodiazepine and one adequate second-line load, act now. Do not wait for minute 40.** [Adult critical care guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC12062632/).
 
     **Intubate**, admit to **ICU**, start **continuous EEG**, and begin a **continuous anesthetic
@@ -113,9 +115,8 @@ seizure-vs-syncope-vs-functional differentiation table and workup, see
 
 !!! orderset "First unprovoked seizure — the work-up (outpatient is OK if back to baseline, no deficits, low infection concern)"
     - **Labs:** CBC, BMP, Ca/Mg, glucose, LFTs, tox, ± ESR/CRP; **β-hCG.**
-    - **Imaging:** **MRI brain (with & without contrast) is the study of choice**; CT in the ED (and
-      before LP) to exclude a bleed/mass.
-    - **EEG** — urgent if consciousness stays altered. If stable after a first suspected seizure, arrange EEG as soon as possible when indicated, ideally within **72 h**, and specialist assessment within **2 weeks**. [NICE NG217](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy).
+    - **New nontraumatic seizure** — noncontrast CT for urgent hemorrhage or mass concern. Arrange epilepsy-protocol MRI as appropriate. [Noncontrast MRI is usually appropriate initially](https://acsearch.acr.org/docs/69479/Narrative/). Add contrast for a specific indication such as suspected tumor or infection.
+    - **EEG** — urgent for persistent altered consciousness. For stable patients see [follow-up timing](#disposition).
     - For possible CNS infection, [start indicated empiric therapy now](../neuroinfections/index.md#rapid-approach). A new adult seizure warrants imaging before LP. For suspected SAH follow the [hemorrhage pathway](../stroke/subarachnoid-hemorrhage.md).
 
 !!! tip "Start an ASM after a *first* seizure? — individualize (AAN/AES 2015)"
@@ -203,10 +204,12 @@ still drives ASM choice: some sodium-channel agents aggravate generalized/myoclo
 
 ## Disposition
 
-Status epilepticus → **ICU with cEEG.** A first seizure back to baseline with a reassuring work-up can
-be **discharged with urgent neurology follow-up, safety/driving counseling, and a decision on ASM.**
-Admit for a prolonged postictal state, an unremitting/nonconvulsive picture, a concerning cause, or an
-unsafe home situation.
+- **Status** → ICU with cEEG. Escalate immediately for persistent impairment or recurrent seizures without recovery. Admit for a concerning cause, prolonged postictal state or unsafe home situation.
+- **First unprovoked seizure in an adult** — [discharge may be appropriate](https://www.abem.org/wp-content/uploads/2024/07/key-advances_-adult-patients-with-seizures_clinical-policy-alert.pdf#page=2) after recovery to baseline, reassuring evaluation and reliable follow-up. Document the ASM decision, safety and driving advice, and emergency return plan.
+- **Book before discharge** — if indicated, EEG as soon as possible, ideally within **72 h of seizure**. Specialist review within **2 weeks** ([NICE benchmarks](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy)).
+
+??? note "How long might admission last?"
+    [US epilepsy-related admissions, 2013–2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC10390911/) — median **4 days** (middle half **2–5**) for commercially insured adults aged 19–64. This excludes ED-only visits and cannot predict duration for first seizure or ICU status.
 
 !!! tip "TRICARE — verified rules and the current form"
     Use the exact ASM, strength and formulation in the live formulary. This review did not establish a blanket PA requirement for newer ASMs or unrestricted coverage for every generic. Document seizure type, previous trials and the rescue plan for any requested exception. Do not delay status treatment for outpatient PA.

@@ -99,6 +99,7 @@ The October 2026 files confirm the restrictions listed above. These older commit
 - A treatment table with **drug, dose, start/stop dates, duration, adherence, response, adverse reaction**, and specific reason a contraindicated option cannot be used. “Failed everything” is not documentation.
 - Label-required safety testing, vaccines/REMS where applicable, and a monitoring plan. These clinical requirements and payer step therapy are different things.
 - Continuation evidence using the same baseline measure and actual response; approval dates and impending renewal deadline.
+- While pending, agree on a safe interim clinical plan with the prescriber. Record the next check and who will call the patient.
 - If denied, read the reason: wrong benefit/site, missing data, nonformulary MN and lack of coverage are different problems. Use the plan’s reconsideration/appeal route with the relevant records and evidence.
 
 ## Specialty pharmacy: initiation and renewal

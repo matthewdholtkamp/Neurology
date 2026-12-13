@@ -308,10 +308,7 @@ and respiratory arrest can occur with relatively preserved pupils.
       doses. Xylazine does not respond. Naloxone wears off before long-acting
       opioids — monitor for recurrent respiratory depression and consider an
       infusion at ~two-thirds of the effective reversal dose per hour.
-    - **Seizure (if convulsing):** **lorazepam 0.1 mg/kg IV** (max 4 mg/dose, may
-      repeat once) **or midazolam IM once** (10 mg if >40 kg, 5 mg if 13–40 kg) **or diazepam 0.15–0.2 mg/kg IV**
-      (max 10 mg). Correct hypoglycemia or severe symptomatic hyponatremia **in parallel**; do not delay the
-      benzodiazepine for ongoing convulsive status while awaiting laboratory confirmation. Count prior doses and proceed to the [status pathway](../seizure/index.md#status-epilepticus-the-timed-escalation-ladder-the-code) if still seizing.
+    - **Adult convulsive status** — support ventilation and count home/EMS doses. If untreated give **lorazepam 0.1 mg/kg IV** (max 4 mg, ≤2 mg/min) or, without access, **midazolam IM once** (10 mg if >40 kg, 5 mg if 13–40 kg). Correct hypoglycemia or severe symptomatic hyponatremia in parallel. Reassess at 5 min. [Check repeat timing and alternatives](../seizure/index.md#status-first-line) before redosing. Prepare the load now.
     - **What NOT to do in Step 1:** do not give **flumazenil** empirically (seizure
       risk in chronic benzodiazepine users and co-ingestants); do not give the
       universal "coma cocktail" to every patient; do not assume ethanol explains
@@ -330,15 +327,7 @@ and respiratory arrest can occur with relatively preserved pupils.
       specialist plan — harmful in TBI. Evacuate mass lesions; EVD for
       obstructive hydrocephalus. For refractory ICP: barbiturate coma to burst
       suppression, mild hypothermia 35–36 °C, or decompressive craniectomy.
-    - **Status epilepticus:** first-line benzodiazepine (above). Second-line at
-      ~20 min — ESETT found similar success rates without establishing a superior agent, so choose by patient factors: **levetiracetam
-      60 mg/kg IV max 4,500 mg**; **fosphenytoin 20 mg PE/kg IV max 1,500 mg PE** at
-      ≤150 mg PE/min; **valproate 40 mg/kg IV max 3,000 mg** (avoid in liver disease,
-      POLG, pregnancy, hyperammonemia). Refractory = intubate + **midazolam, propofol,
-      or ketamine infusion** (pentobarbital if those fail) to seizure or burst
-      suppression. Super-refractory ≥24 h → consider immunotherapy if autoimmune
-      etiology is suspected. **When convulsions stop but consciousness doesn't return
-      as expected, obtain urgent cEEG — NCSE may be continuing.**
+    - **Status epilepticus** — still seizing after adequate benzodiazepine? [Give a second-line load now](../seizure/index.md#status-second-line), e.g. levetiracetam 60 mg/kg IV over 10 min (max 4,500 mg). If both lines fail, escalate immediately to airway control, ICU, continuous EEG and anesthetic therapy. If convulsions stop without expected recovery, obtain [urgent EEG](../presentation/eeg.md) for possible nonconvulsive status.
     - **Hypoglycemia (severe, recurrent, or drug-induced):** dextrose as in Step 1;
       identify the cause (sulfonylurea, insulin, sepsis, liver failure, endogenous
       hyperinsulinism). Sulfonylurea: dextrose infusion + octreotide (above),

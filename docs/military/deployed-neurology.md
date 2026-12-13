@@ -1,6 +1,6 @@
 # Deployed neurology and evacuation
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** Stabilize what you can, track what is changing, and call the destination that can provide the next intervention. Run consultation and evacuation planning in parallel.
 
@@ -33,6 +33,8 @@
 ## Example handoff
 
 “New left arm and leg weakness at 14:05 local. Last known well 13:42. Alert and following commands with worsening left arm drift over 15 minutes. Glucose checked. No local CT. Last anticoagulant dose unknown. Request stroke-capable receiving site and advice while preparing transport.”
+
+**Before transfer** — confirm time zone, last treatment and response, next dose due, pending results, accepting clinician and callback number.
 
 ## Disposition
 

@@ -1,6 +1,6 @@
 # TBI comorbidity — Neuroendocrine (hypopituitarism)
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of the [TBI work-up & comorbidities](index.md) hub.*
 
@@ -33,6 +33,8 @@ changes disposition.** Pooled prevalence of **any** pituitary-axis dysfunction i
 ## When to screen — the timeline matters
 
 !!! orderset "Screening timeline (what to test when)"
+    **Unstable?** Check [adrenal and sodium emergencies](#dont-miss-emergencies) now. For planned screening, use the injury date to book the next test and name the reviewer.
+
     1. **Acute phase (ICU) — test *only* two things:**
         - **Adrenal insufficiency** — random cortisol; **treat empirically if hemodynamically
           unstable** (below).

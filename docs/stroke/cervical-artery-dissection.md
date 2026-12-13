@@ -1,6 +1,6 @@
 # Cervical artery dissection
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** a tear in the wall of the **carotid or vertebral artery** in the neck — the **leading
 cause of stroke in the young and middle-aged.** The tell is **pain first, ischemia later**: neck/head
@@ -44,10 +44,9 @@ where recognition prevents the stroke.
 
 1. **Suspect it** in any young/middle-aged stroke or unexplained neck pain + local sign.
 2. **Confirm** on CTA or fat-sat MRI/MRA.
-3. **Antithrombotic — risk-stratify** (radiographic risk vs. bleeding risk), start **early**, for
-   **3–6 months** (below).
-4. **Acute stroke from dissection?** Standard reperfusion still applies (thrombolysis/thrombectomy).
-5. **Re-image at ~3–6 months**; stop or step down based on healing and residual risk.
+3. **Start antithrombotic therapy early** based on imaging and bleeding risk. Book vascular imaging and stroke review at **~3–6 months** to reassess treatment against healing and residual risk.
+4. **Acute stroke from dissection?** Assess [reperfusion](index.md) immediately.
+5. **New focal symptoms** → emergency stroke reassessment, even while on treatment.
 6. **Counsel** on trauma/manipulation avoidance; control **blood pressure**; screen for
    **connective-tissue disease / FMD.**
 

@@ -54,7 +54,7 @@ Progressive short steps, trouble initiating or turning, urinary urgency and cogn
 
 ## Disposition and fall prevention
 
-Admit or observe when central disease remains plausible, the patient cannot transfer safely with available help, or the workup cannot be completed in time. Before discharge, document the observed walk, required aid, supervision and who will reassess. Arrange PT for strength and balance, OT for home hazards, medication review and vision care. Recurrent or injurious falls warrant comprehensive assessment. Return urgently for new deficits, collapse, severe headache or deterioration.
+Admit or observe when central disease remains plausible, the patient cannot transfer safely with available help, or the workup cannot be completed in time. Before discharge, compare the observed walk and transfers with baseline. Document aid, help required, available caregiver and reviewer. Arrange PT for strength and balance, OT for home hazards, medication review and vision care. Recurrent or injurious falls warrant comprehensive assessment. Return urgently for new deficits, collapse, severe headache or deterioration.
 
 !!! military "Military medicine — mobility"
     Record safe walking distance, uneven terrain, stairs, load carriage and need for assistance. Document onset and injury for EPTS/LOD. Set a functional profile and reassess before driving or climbing. Review [deployment support](../military/deployment-medications.md), [retention and MEB/IDES](../military/deployability.md) and [special duties](../military/special-duty-reserve.md).

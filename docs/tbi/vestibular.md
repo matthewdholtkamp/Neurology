@@ -1,6 +1,6 @@
 # TBI comorbidity — Vestibular / dizziness
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of the [TBI work-up & comorbidities](index.md) hub.*
 
@@ -63,8 +63,7 @@ which shifts testing and rehab.
       Lempert (barbecue) roll** for horizontal canal.
     - **Check *all* canals:** post-traumatic BPPV is **multi-canal in ~50–67%** (vs ~10% idiopathic) and
       **more often bilateral** — a Dix-Hallpike alone will miss horizontal-canal disease.
-    - Expect **higher recurrence and more maneuvers.** **Diagnose early** — median time to first
-      repositioning is ~13.5 days in polytrauma, and earlier treatment improves outcomes.
+    - Record side, canal and response. Recurrence is common. Recheck the diagnosis and [central warning signs](../presentation/dizziness.md) if symptoms change. Refer for persistent or atypical findings.
 
 !!! orderset "Vestibular rehabilitation therapy (VRT) — first-line for persistent symptoms"
     - **Refer for VRT** for persistent dizziness/imbalance/oculomotor symptoms. A 2024 meta-analysis

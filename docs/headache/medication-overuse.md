@@ -1,6 +1,6 @@
 # Medication overuse headache
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** in a patient with a **pre-existing primary headache**, frequent use of acute
 headache medication drives headaches to **≥15 days/month** — both a complication and a
@@ -95,7 +95,7 @@ review and an individualized rescue plan. Lasmiditan carries an MOH warning.
     | **Butalbital / barbiturates** | **Taper (careful)** | Abrupt stop risks **seizures** |
     | **Benzodiazepine co-use** | **Taper** | Withdrawal seizures |
 
-    - Replace with a **capped rescue plan: a non-overused acute agent limited to ≤2 days/week.**
+    - **Write the rescue plan** — non-overused agent, ≤2 days/week. Record bridge stop date and book diary review.
     - **Prefer a gepant** (ubrogepant, rimegepant, or **zavegepant nasal** — useful with nausea/
       vomiting during withdrawal) for rescue — lower observed MOH concern, **with label dose/exposure limits**. Rimegepant also doubles as a
       preventive. **Do not swap in lasmiditan as a "safe" alternative — ditans carry MOH risk.**

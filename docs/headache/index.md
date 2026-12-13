@@ -34,9 +34,9 @@
 ## Thunderclap headache { #thunderclap }
 
 !!! orderset "Emergency CT and what to do with the result"
-    1. **Emergency assessment and noncontrast head CT now.** Record onset, scan time, level of consciousness and neurologic deficits. If blood is present, activate the [SAH pathway](../stroke/subarachnoid-hemorrhage.md) immediately.
+    1. **Emergency assessment and noncontrast head CT now.** Record onset, time to peak, CT time, alertness, deficits and exam reliability. If blood is present, activate the [SAH pathway](../stroke/subarachnoid-hemorrhage.md) immediately.
     2. **Negative CT with presentation >6 hours after onset or a new neurologic deficit at any time** → LP when safe to evaluate for SAH. If unsafe, escalate immediately for specialist-directed testing.
-    3. **Within 6 hours, no new deficit, high-quality scan read by a board-certified neuroradiologist** → a negative CT can reasonably exclude aneurysmal SAH. If timing or quality is uncertain or suspicion remains high, continue evaluation.
+    3. **Within 6 hours, no new deficit, high-quality scan read by a board-certified neuroradiologist** → a negative CT can reasonably exclude aneurysmal SAH. Uncertain timing, scan quality or exam, or persistent suspicion? Follow the [SAH pathway](../stroke/subarachnoid-hemorrhage.md#rapid-approach).
     4. **Still unexplained?** Assess for RCVS, dissection, venous thrombosis and other secondary causes. Choose vascular or venous imaging to match the concern. An early negative CT does not clear every cause of thunderclap headache.
 
 !!! tip "When NOT to image (AHS Grade A) — avoid the reflex MRI"

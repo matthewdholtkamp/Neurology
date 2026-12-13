@@ -1,6 +1,6 @@
 # Multiple sclerosis
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** immune-mediated demyelinating disease of the CNS, defined by lesions **disseminated
 in space and time** — typically a young adult with relapsing neurologic events that recover
@@ -153,7 +153,8 @@ same as "well controlled," and why the field is chasing agents that touch smould
 ## Acute relapse management
 
 !!! orderset "Step 1 — high-dose corticosteroids"
-    - **Methylprednisolone 1000 mg IV daily × 3–5 days.** No taper required for most relapses.
+    - **Methylprednisolone 1 g IV daily × 3–5 days.** Confirm product and infusion rate with pharmacy. [Solu-Medrone product guidance](https://www.medicines.org.uk/emc/files/pil.1550.pdf#page=10) specifies **at least 30 min** for high doses. Follow the local formulation protocol. Most MS relapses need no taper.
+    - Check BP and glucose, record baseline deficit and repeat the same exam during treatment. Worsening function → reassess urgently for escalation.
     - **Oral is equivalent** at bioequivalent dose — **oral methylprednisolone 1000 mg daily × 3–5
       days** performs comparably to IV in randomised comparisons and is far easier logistically.
       Use it when IV access or infusion capacity is the constraint.

@@ -1,6 +1,6 @@
 # Dementia with Lewy bodies and Parkinson's disease dementia
 
-<span class="reviewed-stamp">Last reviewed: August 2026</span>
+<span class="reviewed-stamp">Last reviewed: August 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of [Approach to cognitive impairment](index.md).*
 
@@ -117,10 +117,10 @@ atonia.**
           dehydration, poor lighting, visual impairment. **Correct the glasses and turn a light on**
           before reaching for a drug.
         - **Optimise the cholinesterase inhibitor** — often sufficient.
-        - **If hallucinations are distressing or dangerous and non-drug measures fail:**
+        - **Still distressing or dangerous?** Flag neuroleptic sensitivity. If medication is essential, agree on a review date and stopping criteria with the specialist before using
           **quetiapine** at a low starting dose, or **clozapine**, which has the better evidence in
           Parkinson's disease psychosis but requires **absolute neutrophil count monitoring.**
-          **Both are off-label for DLB.** Start low, go slow, review to stop.
+          **Both are off-label for DLB.** Start low and titrate slowly.
         - **Try the cholinesterase inhibitor first.** Consensus is explicit that ChEIs should
           precede any antipsychotic for psychosis and agitation in DLB — they can substantially
           reduce hallucinations and delusions, and they carry none of the sensitivity risk.

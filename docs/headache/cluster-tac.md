@@ -1,6 +1,6 @@
 # Cluster headache & the trigeminal autonomic cephalalgias
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** the TACs are **severe, strictly unilateral** headaches with **ipsilateral cranial
 autonomic features** (tearing, conjunctival injection, ptosis/miosis, rhinorrhea, eyelid edema).
@@ -99,9 +99,8 @@ is so treatable (the "indomethacin test").*
 !!! orderset "Step 3 — verapamil first-line, with a mandatory ECG protocol"
     - **Verapamil** — start **240 mg/day**, titrate by ~80 mg every ~1–2 weeks to effect (commonly
       **360–480 mg/day**; specialists go higher). Use it for the whole bout.
-    - **ECG protocol (non-negotiable):** **baseline ECG**, then **before each dose increase** and
-      **~10–14 days after**, watching for **PR prolongation, heart block, and bradycardia**. Verapamil
-      conduction effects are **dose-dependent and can appear late**.
+    - Check **ECG** at baseline, before each increase and ~10–14 days afterward. Check PR, block and bradycardia. Conduction changes can be delayed.
+    - **Before leaving** — confirm oxygen delivery, ECG dates and who will clear the next dose increase.
     - **Constipation** is the dose-limiting nuisance — start a bowel regimen.
 
     === "If verapamil is inadequate or contraindicated"

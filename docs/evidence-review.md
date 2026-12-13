@@ -8,6 +8,10 @@ The December pass checked a selected decision or policy question in each clinica
 
 This was an AI-assisted source check. Existing owner review dates remain unchanged. A correct link or a checked recommendation does not validate the rest of a page. Where the evidence describes a study regimen, a drug under review or a regional benefit, do not convert that text directly to a medication order. Confirm the current protocol, population, product, contraindications and monitoring first.
 
+## 13 December 2026 — bedside decisions
+
+Editorial edits clarify instructions. Source checks cover individual claims. Pending updates await clinician sign-off. Prior review dates stand. Verify off-label dosing and infusions locally. Admission medians describe populations.
+
 ## What “reviewed” means here
 
 The text was read for dangerous instructions, internal contradictions, outdated guidelines, drug-label changes, unsupported comparative claims and military/coverage assumptions. Material corrections were checked against accessible primary guidelines, trials, FDA labels and official DoD/TRICARE sources. Evidence briefs distinguish trial findings, observational data and clinical interpretation where those distinctions change a decision.

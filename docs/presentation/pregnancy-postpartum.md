@@ -1,6 +1,6 @@
 # Neurology in pregnancy and postpartum
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** In pregnancy or after delivery, check blood pressure and ask what changed about the headache, seizure, or deficit. Start obstetric and neurologic evaluation in parallel.
 
@@ -21,6 +21,8 @@
     - **Potentially disabling ischemic stroke:** discuss IV thrombolysis and thrombectomy promptly with stroke and obstetrics. Consider bleeding risk, delivery timing and recent procedures. Pregnancy alone should not delay activation or exclude otherwise appropriate reperfusion.
 
 !!! orderset "Step 2 — Treat eclampsia or an ongoing seizure"
+    **Handoff** — first severe BP and time confirmed, treatment time, last known well, magnesium given and infusion rate, breathing, reflexes and urine output. Confirm the obstetric team has the next check.
+
     - Protect the airway and follow the obstetric emergency order set for suspected eclampsia. **Magnesium sulfate IV, 4–6 g over 20–30 minutes then 1–2 g/hour**, is a common ACOG regimen. Monitor respiration, reflexes and urine output. Renal dysfunction requires modified dosing and monitoring. Myasthenia gravis is a contraindication and needs an immediate alternative plan with obstetrics, anesthesia and neurology.
     - For persistent or recurrent convulsions, call for airway support and follow obstetric and [status epilepticus](../seizure/index.md) protocols with specialist input. Evaluate hemorrhage, CVST, metabolic causes and other etiologies. In a patient with established epilepsy, check adherence, vomiting and whether levels or dose requirements have changed.
 

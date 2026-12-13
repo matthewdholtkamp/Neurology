@@ -43,6 +43,8 @@ A plus modifier describes additional seizure-like features such as superimposed 
 !!! orderset "Step 3 — Arrange monitoring and handoff"
     Consider urgent cEEG if the patient fails to clearly improve within **10 minutes** or remains impaired **more than 30 minutes** after visible seizure activity ends. Start sooner when concern is high. For suspected nonconvulsive seizures, **at least 24 hours** is common, with longer monitoring for coma, sedation or periodic patterns. After detected seizures, generally continue through at least 24 hours of electrographic control. Individualize with the reader.
 
+    **No cEEG?** Obtain urgent available EEG and discuss transfer for ongoing concern. Name the overnight reader, next review time and callback trigger (new event, exam decline or recurrent electrographic seizure).
+
 ## EEG examples { #eeg-examples }
 
 ### LPDs and an electrographic seizure
@@ -71,7 +73,7 @@ A plus modifier describes additional seizure-like features such as superimposed 
 
 ## Disposition
 
-For ongoing seizures or instability use a monitored setting with immediate treatment and airway support. If cEEG is unavailable, obtain urgent available EEG, arrange repeat review and discuss transfer for ongoing concern. Document the last seizure, burden, response and **who is watching and calling overnight**. A normal routine EEG cannot clear a convincing [first seizure](../seizure/index.md#first-seizure-work-up-whether-to-treat).
+For ongoing seizures or instability use a monitored setting with immediate treatment and airway support. Hand over last seizure, burden and response. A normal routine EEG cannot clear a convincing [first seizure](../seizure/index.md#first-seizure-work-up-whether-to-treat).
 
 !!! military "Military medicine — episodes and duty"
     Document the witnessed event, baseline function, recording and medication timing for EPTS/LOD. Use clinical impairment and recurrence risk for the profile. Check [deployment access](../military/deployment-medications.md), [retention and MEB/IDES](../military/deployability.md) and [special duty requirements](../military/special-duty-reserve.md) before clearance.

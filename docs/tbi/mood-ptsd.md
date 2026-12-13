@@ -1,6 +1,6 @@
 # TBI comorbidity — Mood & PTSD
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of the [TBI work-up & comorbidities](index.md) hub.*
 
@@ -15,7 +15,7 @@ non-TBI military), **depression ~30% in the first year** (~80% of episodes begin
     TBI **independently raises suicide risk** (amplified by mood/PTSD, chronic pain, and repeated
     injury). Screen (**C-SSRS or PHQ-9 item 9**), treat the drivers aggressively, **restrict means**,
     and connect to behavioral health / the **Veterans Crisis Line (dial 988, then 1)**. (Also flagged on
-    the [TBI hub](index.md).)
+    the [TBI hub](index.md).) Document the receiving clinician, confirm the urgent handoff and set follow-up.
 
 !!! note "Screen and measure — validated tools, standard cutoffs (2025 AAPM&R, Strong for)"
     Standard primary-care cutoffs apply **without modification** in TBI. Screen **early (~1 month)** and

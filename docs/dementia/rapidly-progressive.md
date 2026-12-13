@@ -1,6 +1,6 @@
 # Rapidly progressive dementia
 
-<span class="reviewed-stamp">Last reviewed: August 2026</span>
+<span class="reviewed-stamp">Last reviewed: August 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of [Approach to cognitive impairment](index.md).*
 
@@ -57,6 +57,8 @@ a degenerative one. Work these categories deliberately rather than by associatio
 ## Workup
 
 !!! orderset "Step 1 — the immediate set, in parallel, not in sequence"
+    **Tonight** — flag tests that change urgent treatment. Before immunotherapy check infection risk and required pretreatment samples. **Send-outs** — record expected dates, reviewer and callback plan.
+
     - **MRI brain with and without contrast, including DWI and FLAIR.** DWI is essential — the
       cortical ribboning and basal ganglia restriction of prion disease live there, and it will also
       show the medial temporal changes of autoimmune limbic encephalitis.

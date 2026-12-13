@@ -1,6 +1,6 @@
 # CIDP & IVIG Order Set
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** the prescriptive approach to chronic inflammatory demyelinating
 polyneuropathy (CIDP) under the 2021 EAN/PNS criteria — how to make the diagnosis
@@ -191,6 +191,8 @@ time. At least one of the following, with nerve counts by phenotype:
 | Maintenance burden, poor venous access, IVIG intolerance, or home-therapy preference | **SCIg, or efgartigimod weekly SC** | See Step 2 doses |
 
 ### Tapering — test for remission, don't just continue
+
+Record baseline and current grip or disability score, timing relative to infusion and next dose review.
 
 - **IVIG:** once stable, try reducing the dose (e.g. by 25% per infusion), lengthening the interval, or stopping — **every 6–12 months for the first 2–3 years, then every 1–2 years**. Fix end-of-dose wearing-off first by raising the dose or shortening the interval; do not mistake wearing-off for treatment failure.
 - **Steroids:** taper daily prednisolone slowly over 6–8 months, guided by response and side effects; pulsed regimens run 6 months, daily prednisolone up to 15 months.

@@ -1,6 +1,6 @@
 # Carotid artery disease
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** atherosclerotic stenosis of the extracranial internal carotid — a fixable source of
 stroke. The whole decision turns on **two questions: is it *symptomatic*, and *how tight*?** —
@@ -56,6 +56,7 @@ asymptomatic disease is increasingly a **best-medical-therapy** call.
 ## Revascularize — who, when, and how
 
 !!! orderset "Symptomatic stenosis"
+    - **At referral** — report last ipsilateral event and date, side, stenosis grade, vascular team response and reason for any delay.
     - **70–99% → revascularize, ideally within 2 weeks** of the event (**CEA** first-line for
       standard-risk patients). Benefit falls off with delay.
     - **50–69% → revascularize in *selected* patients** — greater benefit in **men, older patients,

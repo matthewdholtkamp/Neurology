@@ -1,6 +1,6 @@
 # New daily persistent headache
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** a headache that is **daily and unremitting from the moment of onset** — the patient
 can often name the **exact day** it started — persisting **>3 months**, with a clearly remembered onset. **Prior episodic migraine or tension-type headache does not
@@ -86,8 +86,7 @@ is **treat aggressively and early**: a **transitional bridge produces the highes
 begin *before* the 3-month diagnostic threshold. So don't slow-walk it.
 
 !!! orderset "Step 1 — start a transitional bridge AND a preventive at the same visit (early)"
-    **Individualize the plan.** Preventive treatment and a bridge may be combined when justified,
-    but IV lidocaine, ketamine, and steroid courses are specialist options with limited NDPH evidence.
+    **If bridging**, set a stop date and a functional goal (e.g., hours back at work). Start [phenotype-directed prevention](migraine.md#preventive-treatment-the-ladder) when appropriate. IV lidocaine, ketamine and steroids are specialist options with limited NDPH evidence.
 
     - **Transitional bridge (highest first-use response — start it):**
         - **Greater occipital ± other nerve blocks** — fast, low-risk, repeatable.

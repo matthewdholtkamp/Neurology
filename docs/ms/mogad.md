@@ -1,6 +1,6 @@
 # MOG antibody-associated disease (MOGAD)
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** a distinct antibody-mediated demyelinating disease targeting **myelin oligodendrocyte
 glycoprotein** — neither MS nor NMOSD. It relapses less often, **recovers far better**, and is
@@ -97,7 +97,7 @@ three** of:
 
 !!! orderset "Step 1 — steroids, then taper slowly"
     - **Methylprednisolone 1000 mg IV daily × 3–5 days.**
-    - **Then an oral taper over weeks to months — not days.**
+    - **Plan the oral taper individually over weeks to months** with neuroimmunology. Give the next dose, reduction dates and prescriber in writing. New visual loss or weakness → urgent reassessment.
 
     **This is the defining management point.** MOGAD is exquisitely steroid-responsive and equally
     prone to **rebound relapse on rapid withdrawal.** A three-day pulse with no taper, which is

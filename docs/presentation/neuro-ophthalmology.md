@@ -1,6 +1,6 @@
 # Vision loss, double vision, and facial palsy
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** Check acuity, fields, pupils and eye movements before a reassuring label gets attached to a dangerous exam.
 
@@ -18,6 +18,8 @@
 ## What to do in order
 
 !!! orderset "Step 1 — Document the minimum eye exam"
+    **First call** — last normal vision, acuity by eye, pupils, pain and monocular versus binocular symptoms. For suspected acute vascular events, [activate stroke care](../stroke/index.md) immediately.
+
     1. Test acuity in each eye with correction when possible, then pinhole if reduced. Compare confrontation fields, pupils in light/dark, relative afferent pupillary defect and color perception. Record eye pain, redness, trauma and onset. A painful red eye with reduced vision needs urgent ocular assessment.
     2. Check alignment, lids and motility in all directions. Ask whether double vision clears when **either** eye is covered. Examine the fundus if able. If the disc cannot be assessed reliably, document that and arrange an appropriate exam.
     3. For facial weakness, compare forehead, eye closure and smile. Check other cranial nerves, ear canal and pinna, and assess for limb findings, hearing change or vertigo.

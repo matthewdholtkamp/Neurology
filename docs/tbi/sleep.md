@@ -1,6 +1,6 @@
 # TBI comorbidity — Sleep
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 *Part of the [TBI work-up & comorbidities](index.md) hub.*
 
@@ -81,6 +81,8 @@ For restless legs, narcolepsy testing and dream enactment, see [adult sleep diso
 ## Excessive daytime sleepiness / hypersomnia
 
 !!! orderset "Wake-promoting agents — for objective sleepiness, not fatigue (dosed)"
+    Check driving and work safety, sedatives, treatment adherence and residual sleepiness. Use the [sleep testing guide](../presentation/sleep.md) before escalating.
+
     First **exclude and treat OSA** and confirm objective sleepiness (ESS/MSLT). Then, for
     post-traumatic hypersomnia (AASM 2021 **Conditional** recommendation):
 

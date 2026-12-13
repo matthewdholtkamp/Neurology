@@ -1,6 +1,6 @@
 # Brain Death (Death by Neurologic Criteria)
 
-<span class="reviewed-stamp">Last reviewed: October 2026</span>
+<span class="reviewed-stamp">Last reviewed: October 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** how to declare death by neurologic criteria (BD/DNC) in adults at the bedside —
 the prerequisites, examination, and apnea test that make the diagnosis, per the 2023
@@ -38,6 +38,7 @@ brainstem areflexia, and apnea despite adequate hypercarbic/acidemic stimulation
 ### Step 1 — prerequisites (all must be true before you touch the patient)
 
 !!! orderset "Step 1 — prerequisites checklist"
+    - **If blocked, stop.** Record the unmet prerequisite, last check, next eligible assessment and responsible examiner on the hospital checklist. Reconfirm every prerequisite before proceeding.
     - **Identified catastrophic injury** known to cause BD/DNC (e.g., massive ICH/SAH, large
       hemispheric infarct with herniation, severe TBI, post-anoxic injury) with **neuroimaging
       consistent** with the mechanism and severity.

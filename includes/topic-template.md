@@ -5,6 +5,8 @@
   The hallmarks (don't drop them):
     • A "The prescriptive flow (what I want done, in order)" numbered block.
     • Tiered `!!! orderset` boxes — Step 1 → 2 → 3 — WITH DOSES on every drug.
+    • Keep next to each acute drug its route, administration time, ceiling, repeat criteria, response check and failure action as applicable.
+    • Write the next assessment and its owner. For clinic, define benefit, trial length and a stop or switch criterion.
     • Decision tables (comorbidity → agent, situation → target, etc.).
     • A `!!! tip "TRICARE — ..."` box wherever drugs are prescribed
       (verified product, benefit, indication, PA/MN and source date; use Formulary Search).

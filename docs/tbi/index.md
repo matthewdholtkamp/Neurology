@@ -1,6 +1,6 @@
 # Traumatic brain injury (TBI)
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** brain injury from an external force — the **signature injury of the post-9/11
 military**, and mostly a **mild TBI (concussion)** problem. The acute event is usually the easy part;
@@ -65,9 +65,7 @@ The work-up is completely different by **phase**. Sort the patient into one of t
        (EDH/SDH/contusion) or raised ICP. Do not import spontaneous-ICH BP-lowering targets into TBI.
        In deployed moderate–severe TBI, follow **JTS/TCCC TXA guidance within 3 h** (below).
        Moderate/severe → trauma bay + [ICP pathway](../neurocritical-care/increased-icp.md).
-    4. **Disposition:** admit/observe for an abnormal CT, GCS <15, persistent vomiting,
-       or an unsafe home; **a normal CT with a normal exam and improving symptoms can go home** with a
-       reliable observer, **written return precautions**, and **no return to play/duty the same day.**
+    4. **Disposition** — admit/observe for abnormal CT, GCS <15, persistent vomiting or unsafe supervision. Home requires a reassuring evaluation, normal exam, improving symptoms and a reliable observer. Give written return precautions, including worsening headache. **No same-day return to play or duty.**
        ACEP does not recommend routine repeat CT or admission solely for anticoagulant/antiplatelet
        use after a negative CT and baseline exam when no other monitoring indication exists.
     5. **In uniform:** after a potentially concussive event, **MACE2** and the mandated recovery period

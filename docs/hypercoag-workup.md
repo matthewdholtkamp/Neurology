@@ -1,6 +1,6 @@
 # Hypercoagulable workup
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** For the on-call neuro, ED, or clinic clinician seeing a young adult with unprovoked VTE, arterial thrombosis, or unusual-site thrombosis — which thrombophilia tests to order, which to skip (MTHFR is out), when to send them, and when the result actually changes management.
 
@@ -118,6 +118,7 @@ These are **research classification criteria, not diagnostic criteria** — a pa
     - → If Step 1 is normal and the plan is to stop anticoagulation, **confirm with the treating clinician that stopping is safe and indicated before any washout/testing**. Two-stage approach: DNA + aCL/anti-β2GPI on anticoagulation, then LA + protein C/S + antithrombin off it.
 
 !!! orderset "Step 2 — send later (functional tests, off interfering anticoagulants)"
+    - **Record** last anticoagulant dose, draw time, [assay interference](#how-each-anticoagulant-distorts-each-test), what needs repeating, when and by whom.
     - **Timing:** protein C, protein S, and antithrombin no sooner than **≥3 months** into anticoagulation for the acute thrombosis (BSH Grade 2B). An alternative is to test **2–4 weeks off anticoagulation**, which fits the usual timing of a D-dimer for stop/continue decisions.
     - **Protein C activity** — chromogenic activity assays are less DOAC-susceptible than clot-based assays; clot-based PC can be falsely increased by DOACs (masking deficiency). Warfarin falsely lowers PC.
     - **Protein S, free antigen preferred** — C4b-binding protein rises acutely, lowering free protein S; warfarin falsely lowers PS; activity assays are DOAC-affected (anti-Xa drugs gave falsely high PS in one study).

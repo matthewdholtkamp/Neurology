@@ -40,6 +40,8 @@ MOD 18 general criteria include stability, low likelihood of deterioration/evacu
 
 ## Medication screen — CENTCOM
 
+Document indication, last dose change, clinical stability, access to monitoring and when the applicable theater policy was checked.
+
 | Drug or class | Practical rule under MOD 18 Tab A section I |
 |---|---|
 | **Therapeutic anticoagulants** (warfarin, apixaban, rivaroxaban; also assess other agents) | The policy calls the named therapeutic anticoagulants **strictly disqualifying**. Do not promise an available waiver. Obtain the component medical authority’s disposition; do not stop indicated anticoagulation to pass screening |

@@ -1,6 +1,6 @@
 # Myopathy
 
-<span class="reviewed-stamp">Last reviewed: October 2026</span>
+<span class="reviewed-stamp">Last reviewed: October 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** the prescriptive approach to inflammatory myopathy in 2026 — which
 antibody changes the plan, the IMNM induction regimens that actually get used
@@ -499,7 +499,7 @@ is an occupational disease of initial-entry training.
     - **Admit** for AKI, hyperkalemia, CK rising on fluids, inability to take oral fluids, heat
       illness, or **compartment syndrome** (pain on passive stretch, tense compartment —
       surgical consult for pressures and fasciotomy).
-    - **CHAMP/USU 2025 high-risk screen:** **CK ≥20,000 IU/L**, possible compartment syndrome, **McMahon score ≥6**, AKI, dark urine/myoglobinuria, metabolic abnormalities, sickle cell trait, or unreliable follow-up prompt a higher level of care/inpatient consideration. Low-risk patients who can hydrate and reliably return may be managed with restricted activity and repeat assessment/labs in **24–72 hours**. Diagnostic CK ≥5,000 alone is not an automatic admission threshold.
+    - **CHAMP/USU 2025 high-risk screen:** **CK ≥20,000 IU/L**, possible compartment syndrome, **McMahon score ≥6**, AKI, dark urine/myoglobinuria, metabolic abnormalities, sickle cell trait, or unreliable follow-up prompt a higher level of care/inpatient consideration. For low-risk patients able to hydrate and return, restrict activity and book **24–72 h** review. Record intake, urine output, CK, renal and electrolyte trends and who will review repeat labs. Diagnostic CK ≥5,000 alone is not an automatic admission threshold.
     - **No NSAIDs** until renal function is known to be normal; no further exertion until
       cleared.
     - **Return to duty:** follow the DoD **CHAMP/USU clinical practice guideline for exertional

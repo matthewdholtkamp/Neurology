@@ -37,7 +37,7 @@
 
 ## Disposition and follow-up
 
-Review tolerability during titration and repeat the task in 2–4 weeks. If side effects outweigh the benefit, back down and review the alternative. Persistent disabling tremor after reasonable trials, predominant head or voice symptoms, diagnostic doubt or new neurologic signs warrant specialist review. Discuss targeted botulinum toxin or procedural options such as deep brain stimulation or focused ultrasound with a movement team.
+Review tolerability during titration and repeat the same baseline task (writing or drinking) in **2–4 weeks**. If side effects outweigh the benefit, back down and review the alternative. Persistent disabling tremor after reasonable trials, predominant head or voice symptoms, diagnostic doubt or new neurologic signs warrant specialist review. Discuss targeted botulinum toxin or procedural options such as deep brain stimulation or focused ultrasound with a movement team.
 
 !!! tip "TRICARE — prescribing"
     Check the exact formulation and indication using the [TRICARE guide](../military/tricare.md). Product coverage and procedure authorization remain unverified. Verify medications in the [TRICARE Formulary Search](https://www.express-scripts.com/frontend/open-enrollment/tricare/fst).

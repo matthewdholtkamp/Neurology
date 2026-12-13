@@ -22,7 +22,7 @@ a "come back to clinic next week."
    ABCD² is an adjunct, never the sole discharge gate.
 3. **Same-day work-up** — MRI, vessel imaging, ECG/telemetry, echo (order set).
 4. **Start secondary prevention immediately** — don't wait for the work-up to finish.
-5. **Find the mechanism** and treat it (AF → anticoagulate; carotid → revascularize).
+5. **Find the mechanism.** For AF, assess anticoagulation timing. For symptomatic carotid stenosis, assess revascularization eligibility urgently.
 
 ## Risk-stratify — ABCD² (and beyond)
 
@@ -34,9 +34,7 @@ a "come back to clinic next week."
 | **D**uration ≥60 min **2** / 10–59 min **1** | 1–2 |
 | **D**iabetes | 1 |
 
-*2-day stroke risk rises with score (~1% at 0–3, ~4% at 4–5, ~8% at 6–7). **ABCD²-I** adds carotid
-stenosis ≥50% and a positive DWI (2 points each) — a positive DWI or a high score means **higher
-risk → admit / urgent work-up.***
+Higher scores increase concern. Carotid stenosis and DWI infarction change the pathway regardless of score.
 
 !!! warning "Image everyone — don't let ABCD² gatekeep (the 2023 AHA/ASA ED statement retired it as a triage tool)"
     Clinical scores **lack the sensitivity/specificity** to safely identify who can skip urgent
@@ -110,11 +108,8 @@ risk → admit / urgent work-up.***
 
 ## Disposition
 
-- **Admit / observe** with an expedited work-up for **high-risk** features: ABCD² ≥4, **crescendo or
-  dual TIA**, known **AF or symptomatic carotid stenosis**, or a positive DWI.
-- **Lower-risk** patients can go through a **rapid-access TIA clinic/pathway** — *only* if same-day
-  imaging and prevention are actually available; otherwise observe.
-- **Either way, secondary prevention starts at first contact.**
+- **Infarct on DWI** → [stroke pathway](index.md). **Admit or observe** high-risk presentations such as recurrent attacks, symptomatic stenosis or AF. Consider ABCD² alongside imaging, mechanism and access to care.
+- **Lower risk** → use a rapid pathway only with same-day evaluation, imaging and prevention. Confirm the appointment (preferably **within 48 h**), name the reviewer for pending tests and give emergency return instructions. If this cannot be arranged, observe or admit. [AHA statement](https://www.ahajournals.org/doi/10.1161/STR.0000000000000418).
 - **Structured follow-up pays off** — a disease-management program (scheduled visits, risk-factor
   targets, support) cut major cardiovascular events at 12 months (**STROKE-CARD**: 5.4% vs 8.3%,
   HR 0.63). Book the follow-up and own the risk factors, don't just discharge on pills.

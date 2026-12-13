@@ -1,11 +1,12 @@
 # Pediatric neurology essentials
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** Start with age, weight in kilograms, developmental baseline and return to baseline. Get the caregiver’s timeline and video if one is available.
 
 !!! danger "Get pediatric emergency help early"
     - Ongoing convulsion at **five minutes**, recurrent convulsions without recovery, airway compromise, or persistent altered mental status: use the local pediatric status/PALS pathway. Check glucose and obtain an accurate weight or emergency estimate.
+    - For rescue or loading use the **pediatric order set**. Check indication, weight in kg, mg/kg, total mg, maximum and product concentration. Read back both mg and mL for liquids.
     - Fever with meningismus, toxic appearance, persistent encephalopathy, focal findings or a concerning infant presentation: assess for CNS infection urgently and treat per the pediatric protocol.
     - Repeated brief flexion or extension clusters in an infant, especially on waking or with loss of skills: suspect epileptic spasms. Contact pediatric neurology urgently, within 24 hours, for a sleep EEG and rapid treatment planning.
     - Sudden focal deficit, new inability to walk, suspected ingestion, rapidly progressive headache or papilledema: urgent pediatric assessment and targeted imaging or transfer.
@@ -22,7 +23,7 @@
     - Ask whether there was a trigger, focal onset, injury, medication/ingestion, family history, developmental regression or a prolonged postictal state. Examine for focal deficits and use targeted testing. Consider ECG for a possible blackout or arrhythmic event.
     - Discuss urgent imaging and admission with pediatric neurology when there is persistent focal deficit, failure to return to baseline, trauma, signs of raised ICP or concern for a structural/infectious cause. Very young age, prolonged or recurrent events and an atypical exam lower the threshold for specialist involvement.
     - When the child returns to baseline and no urgent finding remains, arrange expedited pediatric neurology follow-up and EEG planning. MRI and chronic antiseizure treatment depend on the syndrome and recurrence risk. For suspected spasms, use the urgent infantile epilepsy pathway. Do not wait for a routine visit.
-    - Rescue and loading drugs require the pediatric dose, maximum, indication and product concentration. Use a pediatric order set and read back the dose in both mg and mL when dispensing a liquid.
+    - Before leaving, confirm the caregiver can explain the rescue plan and when to call emergency services.
 
 !!! orderset "Step 3 — Headache or new ataxia"
     - **Headache:** check BP, developmentally appropriate neurologic exam, gait, vision and fundus if feasible. Escalate sudden severe onset, progressive symptoms with vomiting, focal findings, papilledema, infection or altered mental status. A typical primary headache with normal exam and no red flags usually does not need imaging.

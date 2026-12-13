@@ -1,6 +1,6 @@
 # Neuro-oncology emergencies
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** In a patient with cancer and a new neurologic deficit, decide which clock is running: stroke, seizure, pressure, spinal cord compression, infection, or treatment toxicity.
 
@@ -24,7 +24,7 @@
 !!! orderset "Step 2 — Symptomatic brain metastasis with edema"
     - For adults with symptoms due to metastatic mass effect, **dexamethasone 4–8 mg/day** is a guideline-supported starting range for mild symptoms. Severe symptoms consistent with increased ICP may require **16 mg/day or higher** with specialist guidance. Choose route and regimen by acuity and ability to take oral medication.
     - Impending herniation or obstructive hydrocephalus requires emergency management and neurosurgical assessment. Steroid therapy alone cannot relieve a mechanical obstruction quickly enough.
-    - Use the lowest effective dose, monitor glucose and other toxicities, and agree on a taper with oncology or neurosurgery. If primary CNS lymphoma is suspected and the patient is stable, discuss biopsy timing before steroids because they can compromise diagnostic yield. Life-threatening mass effect takes priority.
+    - Use the lowest effective dose. Monitor glucose and toxicity. Write the next dose, reduction date, taper prescriber and who to call for recurrent symptoms with oncology or neurosurgery. If primary CNS lymphoma is suspected and the patient is stable, discuss biopsy timing before steroids because they can compromise diagnostic yield. Life-threatening mass effect takes priority.
 
 !!! orderset "Step 3 — Suspected metastatic spinal cord compression"
     - Call the spine and oncology services urgently. Minimize movement when spinal instability is suspected and follow the transfer protocol. Arrange whole-spine MRI **as soon as possible and within 24 hours** for suspected compression with neurologic signs/symptoms. Transfer if timely imaging or definitive care is unavailable.

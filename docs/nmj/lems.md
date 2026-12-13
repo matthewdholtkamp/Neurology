@@ -1,6 +1,6 @@
 # Lambert-Eaton myasthenic syndrome (LEMS)
 
-<span class="reviewed-stamp">Last reviewed: August 2026</span>
+<span class="reviewed-stamp">Last reviewed: August 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** an antibody attack on **presynaptic** voltage-gated calcium channels that throttles
 acetylcholine *release* — proximal weakness, autonomic dysfunction, and hyporeflexia. Half the time
@@ -91,6 +91,7 @@ is easy to ask about.
 2. **Confirm** — VGCC antibody + EDx showing post-exercise facilitation.
 3. **Hunt for cancer — this is the priority.** CT chest, PET/CT when indicated → risk-adapted repeat imaging, often every 4–6
    months for 2 years in high-risk patients. Score DELTA-P to set the interval, not to decide whether to look.
+   Assign the next scan and reviewer even after negative initial imaging. New concerning symptoms warrant earlier review.
 4. **Treat symptoms** — amifampridine, in divided doses. Titrate to function and tolerability within the local product limits.
 5. **Treat the cause** — the tumor (paraneoplastic) or immunotherapy (autoimmune/non-tumor).
 6. **Military disposition** — and note that a paraneoplastic LEMS is a cancer diagnosis first.
