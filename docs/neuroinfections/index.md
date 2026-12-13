@@ -1,6 +1,6 @@
 # Neuroinfections
 
-<span class="reviewed-stamp">Last reviewed: October 2026</span>
+<span class="reviewed-stamp">Last reviewed: October 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** fever plus a neurologic syndrome is a CNS infection until proven otherwise —
 obtain blood/CSF specimens promptly when safe, but **never delay indicated antimicrobials for LP or imaging**, and when the picture is subacute encephalopathy, run the
@@ -9,7 +9,7 @@ infectious and autoimmune workups in parallel.
 !!! danger "🚩 Red flags — treat first, prove later"
     | Pattern | Worry | Do now |
     |---|---|---|
-    | Fever + neck stiffness + altered mentation | Acute bacterial meningitis | Blood cultures, **dexamethasone + antibiotics with the first dose** — never delay for LP or CT |
+    | Fever + neck stiffness + altered mentation | Acute bacterial meningitis | Blood cultures if no delay, **antibiotics now with dexamethasone when indicated** — never delay for LP or CT |
     | **Trainee or barracks resident** + fever + petechial/purpuric rash or meningism | **Meningococcal disease** | **Ceftriaxone 2 g IV now**, droplet precautions, **call preventive medicine** for contact prophylaxis — [below](#military-and-regional-exposures) |
     | Fever + encephalopathy or seizures **after deployment or travel to a malaria zone** | **Cerebral malaria** | Smears/rapid antigen now; **IV artesunate** — [below](#military-and-regional-exposures) |
     | Febrile encephalopathy + aphasia / focal deficit / seizures (temporal lobe) | HSV encephalitis | **IV acyclovir immediately** — do not wait for LP, MRI, or PCR |
@@ -21,6 +21,9 @@ infectious and autoimmune workups in parallel.
 For procedural safety and interpreting a bloody tap, see [LP and CSF interpretation](../presentation/lumbar-puncture.md).
 
 ## Rapid approach
+
+!!! danger "Suspected meningitis or encephalitis"
+    --8<-- "adult-infection.md"
 
 1. **Resuscitate and draw blood cultures ×2** — then start empiric antimicrobials immediately.
    If LP is immediately safe and causes no clinically significant delay, obtain it first;
@@ -37,8 +40,7 @@ For procedural safety and interpreting a bloody tap, see [LP and CSF interpretat
 ## The prescriptive flow (what I want done, in order)
 
 1. **Blood cultures → empiric antimicrobials + adjunctive steroids (where indicated) — now.**
-2. **CT head first only if indicated** (immunocompromise, focal deficit, papilledema, seizure,
-   depressed consciousness); otherwise straight to LP. **Measure opening pressure.**
+2. **Apply the [imaging and LP safety checks](../presentation/lumbar-puncture.md)** and measure opening pressure when safe.
 3. **Send the syndrome-specific tests** (CSF profile, PCR, cryptococcal antigen, Xpert Ultra,
    VDRL, antibody panels) — but do not wait for results to treat.
 4. **Control pressure and seizures** while antimicrobials work; get neurosurgery involved early
@@ -50,8 +52,7 @@ For procedural safety and interpreting a bloody tap, see [LP and CSF interpretat
 
 ## Acute bacterial meningitis (adults)
 
-Community-acquired. **Dexamethasone and antibiotics ride in on the first dose together** —
-steroids given later lose their benefit.
+Community-acquired disease outside epidemics. Apply the [adjunctive steroid criteria](#rapid-approach). For advanced HIV, benefit is unproven. Seek urgent ID guidance. Do not use adjunctive steroids for cerebral malaria. Never delay antibiotics.
 
 !!! orderset "Step 1 — empiric antibiotics + dexamethasone (before the LP if needed)"
     - **Blood cultures ×2** — draw first, but never delay antibiotics for them.
@@ -67,8 +68,7 @@ steroids given later lose their benefit.
     - Alternative cephalosporin: **cefotaxime 2 g IV q4–6h**.
     - **Any encephalitic feature** (confusion out of proportion, focal signs, seizures) → add
       **acyclovir 10 mg/kg IV q8h** until HSV PCR returns — see [HSV encephalitis](#hsv-encephalitis-adults).
-    - **CT head first** if immunocompromised, focal deficit, papilledema, seizure, or depressed
-      consciousness — then LP. **Never delay antibiotics for CT or LP.**
+    - **Image first if indicated** using the [adult safety checks](#rapid-approach). **Never delay antibiotics for CT or LP.**
 
     | Age / risk | Empiric regimen |
     |---|---|

@@ -1,6 +1,6 @@
 # Altered mental status (AMS) — workup & management
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** AMS in the adult inpatient or ED — the on-call neuro / admitting-team page: stabilize and reverse the reversible in the first hour, sort delirium from dementia from primary psychiatric illness at the bedside, image by the 2024 ACR criteria, then run the tiered workup for unexplained AMS and treat the cause, not the agitation.
 
@@ -9,10 +9,13 @@
     |---|---|---|
     | GCS ≤8, lost airway reflexes, hypoventilation | Airway loss, aspiration, herniation | Airway now; NCCT head emergently; see [Coma](coma-workup.md) |
     | Focal deficit, gaze deviation, aphasia, new seizure | Stroke, hemorrhage, NCSE | NCCT now (ACR Variant 1); EEG/cEEG early — a normal CT does **not** exclude stroke or NCSE |
-    | Fever + meningismus, immunocompromise, encephalitis phenotype | Meningitis / encephalitis | LP + empiric acyclovir ± bacterial antibiotics **now** — do not wait for MRI or EEG |
+    | Fever + meningismus, immunocompromise, encephalitis phenotype | Meningitis / encephalitis | Bacterial meningitis possible → **antibiotics now** with dexamethasone if indicated. Encephalitis possible → **IV acyclovir now**. Cover both if uncertain. Never wait for CT or LP. [Check LP safety](#note-suspected-meningitis-or-encephalitis) |
     | Severe hyponatremia with somnolence or seizures | Cerebral edema / herniation | 3% saline bolus (Step 1 below); ICU |
     | Hypoglycemia, opioid toxidrome (miosis + bradypnea) | Reversible, immediately lethal | POC glucose, D50, naloxone — before imaging |
     | AMS persisting despite treating the presumed cause | Missed structural / epileptic / infectious cause | NCCT "Usually Appropriate" (ACR Variant 4) + MRI + EEG + LP — do not re-label it "toxic-metabolic" |
+
+!!! danger "Suspected meningitis or encephalitis"
+    --8<-- "adult-infection.md"
 
 ## Diagnosis / classification
 
@@ -79,19 +82,19 @@ CAM performance: original validation ~94–100% sensitivity, 90–95% specificit
 
 ## Rapid approach
 
-1. **Stabilize and reverse the reversible in the first hour** — ABCs, POC glucose, thiamine, naloxone if the toxidrome fits. Do not wait for imaging to treat hypoglycemia or opioid toxicity.
+1. **Stabilize and reverse the reversible in the first hour** — ABCs, POC glucose, thiamine, naloxone if the toxidrome fits. Do not wait for imaging to treat hypoglycemia or opioid toxicity. For suspected CNS infection, [start indicated therapy now without waiting for CT or LP](#note-suspected-meningitis-or-encephalitis).
 2. **Classify at the bedside** — CAM or 4AT + collateral baseline + RASS. Acute, fluctuating inattention = delirium until proven otherwise.
 3. **Image by the 2024 ACR criteria** (table below) — GCS 9–14 alone is **not** an intubation indication, and there is **no validated decision rule for skipping imaging**; serial reassessment is the qualifier for deferral.
 4. **If CT and first-line labs leave the cause unexplained, run the tiered workup in parallel within ~24 h** — EEG/cEEG, MRI, LP, targeted second-line labs.
-5. **Treat the cause; manage agitation only as rescue** — nonpharmacologic bundle first, antipsychotic only for dangerous agitation, benzodiazepines only for withdrawal/seizures.
+5. **Treat the cause; manage agitation only as rescue** — nonpharmacologic bundle first, antipsychotic only for dangerous agitation, avoid routine benzodiazepines for delirium. Check for [withdrawal or catatonia](#agitation) and seizures.
 
 ---
 
 ## The prescriptive flow (what I want done, in order)
 
-1. **0–10 min:** ABCs, vitals, pulse ox, POC glucose. If glucose low → D50 (Step 1). If opioid toxidrome → naloxone (Step 1). Thiamine with dextrose, never delaying it. GCS, pupils, focal exam, meningismus, toxidrome screen.
+1. **0–10 min:** ABCs, vitals, pulse ox, POC glucose. If glucose low → D50 (Step 1). If opioid toxidrome → naloxone (Step 1). Thiamine with dextrose, never delaying it. GCS, pupils, focal exam, meningismus, toxidrome screen. [Treat suspected CNS infection immediately](#note-suspected-meningitis-or-encephalitis).
 2. **10–30 min:** CAM/4AT + collateral (baseline cognition, meds, alcohol, recent changes). First-line labs (below). Noncontrast head CT by ACR variant. Stop/avoid deliriogenic drugs (benzodiazepines, anticholinergics, opioids, sedative-hypnotics).
-3. **30–60 min:** If a cause is found → treat it (Step 1) and reassess. If CT is unrevealing and AMS persists → Tier 1 in parallel: EEG/cEEG, MRI, LP if indicated, Tier 2 labs. If encephalitis/meningitis is plausible → LP + empiric acyclovir ± antibiotics **now**.
+3. **30–60 min:** If a cause is found → treat it (Step 1) and reassess. If CT is unrevealing and AMS persists → Tier 1 in parallel: EEG/cEEG, MRI, LP if indicated, Tier 2 labs. For suspected CNS infection, confirm appropriate empiric therapy is already running. Obtain CSF as soon as safe.
 4. **Hours 6–24:** cEEG ≥24 h if comatose or fluctuating; MRI within 24–48 h once stable. Nonpharmacologic bundle running from admission. Antipsychotic only if dangerous agitation persists after de-escalation and cause treatment.
 5. **Day 1–3:** CSF autoimmune/specialty results, expanded toxicology, Tier 3 by pattern. Reassess daily with CAM/4AT; stop inpatient antipsychotics before discharge; document baseline cognition and arrange cognitive follow-up.
 
@@ -123,9 +126,9 @@ Run Tier 1 **in parallel within the first 24 hours**, ordered by danger — not 
 
 !!! orderset "Tier 1 — EEG / cEEG, MRI, LP (parallel, usually within 24 h)"
     - **EEG → cEEG:** unexplained or fluctuating AMS; still impaired **>30 min after a clinical seizure** or not clearly improving by **10 min**; periodic discharges (GPDs, LPDs, BIPDs) or LRDA on routine EEG; awake EEG; paralyzed or heavily sedated patients. **Urgent, same day; cEEG ≥24 h if comatose** (a 20–30 min routine study misses many seizures). A conventional 30–60 min EEG identifies only **45–58%** of patients who ultimately have NCSE; **80–95% are detected within 24–48 h** of cEEG. ACNS recommends ≥24 h for most indications, **≥48 h** if comatose, sedated, or with periodic discharges. NCSE occurs in **8–30% of unexplained AMS**, most with no visible clinical seizure.
-        - Finding NCSE → benzodiazepines + second-line antiseizure drug. Triphasic / diffuse slowing supports a toxic-metabolic cause. Extreme delta brush suggests anti-NMDAR encephalitis. A normal routine awake EEG does **not** establish a psychiatric cause or exclude intermittent seizures or encephalitis; integrate the examination, sampling duration, MRI and CSF findings.
+        - Finding NCSE → benzodiazepines + second-line antiseizure drug. [Triphasic morphology](../presentation/eeg.md#ictal-interictal-continuum) is nonspecific. It neither establishes a metabolic cause nor excludes seizures. Extreme delta brush suggests anti-NMDAR encephalitis. A normal routine awake EEG does **not** establish a psychiatric cause or exclude intermittent seizures or encephalitis; integrate the examination, sampling duration, MRI and CSF findings.
     - **MRI brain (DWI, FLAIR, SWI, ± gadolinium):** normal CT with persistent unexplained AMS, focal deficit, immunosuppression, cancer, endocarditis, suspected encephalitis. **Within ~24–48 h once stable** — sooner if posterior-circulation stroke (add MRA; MRV for venous thrombosis). For suspected encephalitis, ideally **within 24 h and certainly within 48 h** (EAN/ESCMID 2026). Picks up small/posterior infarcts, HSV or autoimmune encephalitis (mesial temporal FLAIR), subtle SAH, PRES, septic emboli, Wernicke, osmotic demyelination, CJD (cortical ribboning on DWI), diffuse axonal injury. In one ICU cohort MRI changed management in **76%** of patients; yield is very low in plain delirium without focal deficit or falls.
-    - **LP:** fever, meningismus, immunosuppression, suspected encephalitis or SAH, younger patients, or delirium that is persistent, unexpected, or unexplained. **Right away if infection is suspected, after imaging excludes mass effect — and do not let the LP delay acyclovir/antibiotics.** Opening pressure, cell count, protein, glucose (with paired serum glucose), Gram stain/culture, HSV/VZV PCR or meningitis-encephalitis panel, cytology, xanthochromia, oligoclonal bands. **Send paired serum/CSF autoimmune panels when the phenotype supports encephalitis**; freeze extra CSF when feasible. Contraindications to immediate LP: significant mass effect/brain shift, severe coagulopathy/anticoagulation, local infection, clinical instability; evaluate for an intracranial process first if severe depressed consciousness, new seizures, focal abnormalities, papilledema, or severe immunocompromise. **If the first LP is very early (within 3 days of symptom onset) and nondiagnostic while encephalitis remains likely, repeat in 2–3 days.**
+    - **LP** for suspected CNS infection as soon as safe. Use the [LP safety and specimen checklist](../presentation/lumbar-puncture.md). Never delay treatment for LP or imaging. Also consider LP for suspected SAH or persistent unexplained delirium when indicated. Select additional studies by phenotype, including paired serum/CSF antibodies if autoimmune encephalitis is plausible. Coordinate fresh cytology and storage of extra samples with the lab. **If the first LP is very early (within 3 days of symptom onset) and nondiagnostic while encephalitis remains likely, repeat in 2–3 days.**
 
 !!! orderset "Tier 2 — targeted second-line labs (send with Tier 1 when indicated)"
     - **Ammonia** — free-flowing sample on ice, run within 30 min. A normal level makes hepatic encephalopathy unlikely; a high level does **not** prove it in cirrhosis (levels correlate poorly with severity). Hyperammonemia without cirrhosis → valproate, urea-cycle disorders, portosystemic shunts, urease-producing UTI. The 2026 ACG guideline recommends **against** routine ammonia testing to diagnose or guide treatment of hepatic encephalopathy in cirrhosis.
@@ -144,7 +147,7 @@ Run Tier 1 **in parallel within the first 24 hours**, ordered by danger — not 
 
 | Window | Do |
 |---|---|
-| **Hours 0–6** | Stabilize; give thiamine; review medications; recheck metabolic labs; send Tier 2 labs. If encephalitis possible → **LP and start acyclovir now**. |
+| **Hours 0–6** | Stabilize; give thiamine; review medications; recheck metabolic labs; send Tier 2 labs. Suspected encephalitis → **IV acyclovir immediately**. Add empiric antibiotics for possible bacterial meningitis. LP when safe. |
 | **Hours 6–24** | EEG (→ cEEG if fluctuating, comatose, or routine study shows periodic/rhythmic patterns); obtain MRI. |
 | **Day 1–3** | CSF autoimmune and specialty results, expanded toxicology, Tier 3 tests based on pattern. |
 
@@ -159,6 +162,18 @@ Run Tier 1 **in parallel within the first 24 hours**, ordered by danger — not 
     - **Hyponatremia, severe symptoms** (somnolence, seizures) — **3% saline 100 mL IV over 10 min; repeat up to twice if severe symptoms persist (three boluses total)**, aiming for a **4–6 mEq/L rise**. Check sodium after each bolus, then every 4–6 h. **Correction limits:** low risk **≤10 mEq/L in 24 h and ≤18 mEq/L in 48 h**; high risk **≤8 mEq/L in any 24 h** (high risk = Na <105, alcohol use disorder, hypokalemia, malnutrition, liver disease). Overcorrection → re-lower with **D5W + desmopressin**. (Recent observational data link slower correction to higher mortality, but conservative limits remain the consensus standard.)
     - **Hyperammonemia / hepatic encephalopathy** — find and treat precipitants: infection, GI bleeding, dehydration, psychoactive drugs, hyponatremia. **Lactulose 60 mL PO, then 20 mL every 1–2 h until stooling begins**, then titrate to **2–3 soft stools/day** (acute overt HE: 10–20 g / 15–30 mL every 2 h until 2 soft bowel movements, then 2–4 doses/day). **Rifaximin 550 mg PO twice daily** — standard for preventing recurrence; adding it acutely may improve reversal and mortality. A high-volume **PEG-electrolyte bowel-preparation regimen** is an alternative in selected patients under the HE protocol; **do not give PEG for suspected ileus or bowel obstruction**, and protect the airway when needed. **Do not titrate to serum ammonia** — ammonia correlates poorly with severity in cirrhosis, and the 2026 ACG guideline recommends against using it to diagnose overt HE or guide inpatient treatment. **Cirrhosis vs acute liver failure differ:** in ALF or a urea-cycle disorder, marked hyperammonemia has different implications — the 2026 ACG guideline notes a possible role for **early renal replacement therapy when ammonia is >100 μmol/L in ALF**; there are insufficient data to dialyze cirrhotic patients solely to reduce ammonia. High-grade encephalopathy in ALF belongs in an ICU/transplant-capable setting.
     - → If the cause is found and treated, reassess with CAM/4AT — do not stop there if AMS persists; delirium is frequently multifactorial.
+
+### Delirium, withdrawal and catatonia { #agitation }
+
+**Check oxygenation, glucose, vitals and immediate safety first.** Look for infection, pain, retention, drug toxicity, stroke and nonconvulsive seizures. A quiet bed can hide a very sick patient.
+
+| Clue | Next action |
+|---|---|
+| Acute fluctuation with inattention, including a quiet or withdrawn patient | Screen for delirium, find the trigger, reorient and restore hearing, vision and sleep. Reserve medication for immediate danger after de-escalation fails. |
+| Reduced alcohol intake with tremor, sweating, tachycardia, hallucinations or seizures | Start monitored withdrawal care with benzodiazepines per protocol and assess for Wernicke encephalopathy. **Avoid CIWA-Ar in delirium** because it depends on patient reports. Use an appropriate monitored scale such as RASS or MINDS per protocol. Escalate severe withdrawal to critical care. |
+| Mutism, staring, posturing, negativism or echoing speech or movement | Catatonia can coexist with delirium. Obtain urgent medical and psychiatric assessment. Check for drug exposure and seizures. Avoid reflex antipsychotic escalation. Fever, rigidity or autonomic instability needs emergency evaluation for malignant catatonia or neuroleptic malignant syndrome. |
+
+[ASAM alcohol withdrawal guideline](https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf) · [BAP catatonia consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC10101189/).
 
 !!! orderset "Step 2 — systematic cause search + nonpharmacologic bundle (start on admission)"
     - **Medication review:** stop or minimize benzodiazepines, sedative-hypnotics, anticholinergics, opioids, and review dopaminergic drugs. **Do not abruptly stop levodopa or other essential Parkinson therapy**: withdrawal can cause severe rigidity/hyperpyrexia. Include alcohol and supplements.
@@ -178,7 +193,7 @@ Run Tier 1 **in parallel within the first 24 hours**, ordered by danger — not 
 
 !!! warning "Avoid"
     - **Benzodiazepines in ordinary medical/surgical delirium.** The American Geriatrics Society advises against them as first-line treatment for agitated delirium (strong recommendation, low-quality evidence). They **increase the incidence of delirium (OR ~3)**, lengthen it, and predict transition to delirium in the ICU; risk rises with dose and half-life. In one comparative trial the lorazepam arm was stopped early for adverse effects, and a Cochrane review found no adequate trials supporting benzodiazepines for delirium not related to alcohol withdrawal. They cause additional inattention/amnesia, oversedation, falls, aspiration, respiratory depression, and sometimes paradoxical disinhibition.
-    - **Benzodiazepine exceptions:** alcohol or sedative-hypnotic withdrawal, seizures/status epilepticus, and catatonia. Selected refractory agitation near the end of life may warrant benzodiazepines within a palliative-care plan; this is not a blanket first-line recommendation for all terminal delirium. [Randomized rescue-treatment evidence](https://doi.org/10.1001/jama.2017.11468). In alcohol withdrawal, benzodiazepines treat the underlying GABA/glutamate withdrawal physiology and reduce withdrawal seizures and delirium; symptom-triggered benzodiazepines are first-line, and antipsychotics alone are inadequate because they lower the seizure threshold. **Haloperidol must not replace adequate benzodiazepine therapy in delirium tremens** — if an antipsychotic is needed for refractory dangerous behavior during DT, it is an adjunct, not monotherapy.
+    - **Benzodiazepine exceptions:** alcohol or sedative-hypnotic withdrawal, seizures/status epilepticus, and catatonia. Selected refractory agitation near the end of life may warrant benzodiazepines within a palliative-care plan; this is not a blanket first-line recommendation for all terminal delirium. [Randomized rescue-treatment evidence](https://doi.org/10.1001/jama.2017.11468). In alcohol withdrawal, benzodiazepines treat the underlying GABA/glutamate withdrawal physiology and reduce withdrawal seizures and delirium; use monitored benzodiazepine protocols appropriate to the patient’s ability to participate, and antipsychotics alone are inadequate because they lower the seizure threshold. **Haloperidol must not replace adequate benzodiazepine therapy in delirium tremens** — if an antipsychotic is needed for refractory dangerous behavior during DT, it is an adjunct, not monotherapy.
     - **Do not label persistent unexplained AMS "toxic–metabolic delirium" just because the CT is normal.** CT-occult stroke, NCSE, and encephalitis are the three major treatable diagnoses that MRI, EEG, and LP respectively prevent missing.
     - **Do not use serum ammonia to diagnose or grade hepatic encephalopathy in cirrhosis**, and do not continue inpatient antipsychotics by default at discharge — they are often continued inadvertently.
     - **Do not diagnose a new dementia while the patient is delirious**, and do not divert unexplained delirium to a primary psychiatric disposition until medical/toxic/neurologic causes have been adequately addressed.
@@ -235,6 +250,8 @@ Run Tier 1 **in parallel within the first 24 hours**, ordered by danger — not 
 - See the [neuroinfection page](../neuroinfections/index.md) for empiric antimicrobial doses; adjust for organ function and local resistance.
 
 ## References
+
+[Blinded review of triphasic morphology](https://pubmed.ncbi.nlm.nih.gov/26294138/) · [CSF handling for cytology](https://pmc.ncbi.nlm.nih.gov/articles/PMC10619142/).
 
 1. Soares BP, et al. [ACR Appropriateness Criteria® Altered Mental Status, Coma, Delirium, and Psychosis: 2024 Update. *J Am Coll Radiol.* 2024.](https://doi.org/10.1016/j.jacr.2024.08.018) — the variant-based imaging framework for this page.
 2. Golden BP, Vasilevskis EE. Delirium. *Ann Intern Med.* 2026. — recent delirium review; anchors the management section.

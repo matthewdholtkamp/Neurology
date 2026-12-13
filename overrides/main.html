@@ -53,7 +53,7 @@
   <div class="max">
     <div class="bar">
       <a href="{{ base_url }}/" class="icon" aria-label="On call home">{{ icon('back') }}</a>
-      <div class="bar-title"><b>{{ guide.title | e }}</b>{% if guide.reviewed %}<small>{{ guide.reviewed | e }}</small>{% endif %}</div>
+      <div class="bar-title"><b>{{ guide.title | e }}</b>{% if 'Clinician review pending' in guide.content %}<small>Clinician review pending</small>{% elif guide.reviewed %}<small>{{ guide.reviewed | e }}</small>{% endif %}</div>
       <span class="fill"></span>
       <button class="icon" id="find" aria-label="Search" aria-haspopup="dialog">{{ icon("search") }}</button>
     </div>
@@ -63,12 +63,25 @@
       {% else %}<a href="#main">Overview</a>{% endif %}
       {% if guide.alert %}<a class="red" href="#{{ guide.alert }}">Red flags</a>{% endif %}
       {% if page.url=='military/tricare/' %}<a href="#build-a-usable-authorization-packet">Packet</a>
+      {% elif not guide.dose_sections and not guide.shortcuts and guide.disposition %}
+      <a href="#{{ guide.disposition }}">Disposition</a>
       {% else %}<button data-panel="doses" aria-haspopup="dialog">Doses &amp; scales</button>{% endif %}
       <button data-panel="sections" aria-haspopup="dialog">Sections</button>
     </nav>
   </div>
 </header>
 <dialog id="searchbox" aria-label="Search the guide">{{ dialog_head('Search') }}{{ finder() }}</dialog>
+{% if 'teaching-image' in guide.content %}
+<dialog id="figure-view" aria-label="Clinical teaching figure">
+  <div class="head">
+    <button type="button" data-zoom="fit">Fit</button>
+    <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+    <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+    <button type="button" class="close" autofocus>Close</button>
+  </div>
+  <div class="figure-pan" tabindex="0" role="region" aria-label="Scroll to pan the enlarged figure"><img alt=""></div>
+</dialog>
+{% endif %}
 <dialog id="sections" aria-label="Sections">
   {{ dialog_head('Sections') }}
   {% for s in guide.sections if s.priority %}{{ toc(s) }}{% endfor %}
@@ -79,6 +92,11 @@
 </dialog>
 <dialog id="doses" aria-label="Doses and scales">
   {{ dialog_head('Doses & scales') }}
+  {% if 'Clinician review pending' in guide.content %}<p class="review-status">Clinician review pending</p>{% endif %}
+  {% if page.url == 'stroke/' %}
+    <a class="row" href="https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale">Official NIHSS · NINDS materials {{ icon("arr") }}</a>
+    <a class="row" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10832390/#F1">NIHSS · updated picture and naming items {{ icon("arr") }}</a>
+  {% endif %}
   {% for item in guide.shortcuts %}{{ row(item,true) }}{% endfor %}
   {% for s in guide.dose_sections %}{{ toc(s) }}{% endfor %}
   <a class="row" href="{{ base_url }}/#tools">All doses &amp; scales {{ icon("arr") }}</a>

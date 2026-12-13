@@ -30,6 +30,27 @@ DIRECT = {"stroke/": ["nihss", "thrombolysis", "stroke-bp"],
           "neurocritical-care/coma-workup/": ["gcs", "eeg"],
           "headache/migraine/": ["migraine-acute", "migraine-prevention", "migraine-er"],
           "seizure/asm/": ["keppra-load", "keppra-maintenance"]}
+# Only actual doses, thresholds and scales belong in these menus. Empty
+# means the page has no local regimen. Keep all workflow steps in Sections.
+REFERENCES = {
+    "presentation/tremor/": [
+        ("essential-tremor-treatment", "Essential tremor · propranolol and primidone")],
+    "presentation/sleep/": [
+        ("restless-legs-syndrome", "RLS · iron thresholds and gabapentin enacarbil"),
+        ("dream-enactment-and-other-parasomnias", "REM sleep behavior disorder · melatonin")],
+    "presentation/gait-ataxia/": [
+        ("note-step-1-get-the-fall-story", "Orthostatic BP · timing and thresholds"),
+        ("pots", "POTS · standing heart rate thresholds")],
+    "presentation/lumbar-puncture/": [
+        ("anticoagulants-and-platelets", "LP · bleeding risk and platelets"),
+        ("note-step-2-prepare-and-measure", "Opening pressure · technique and IIH thresholds"),
+        ("read-the-csf", "CSF counts and glucose ratio")],
+    "presentation/eeg/": [
+        ("does-it-meet-seizure-criteria", "Electrographic seizure and status thresholds"),
+        ("ictal-interictal-continuum", "Ictal-interictal continuum criteria")],
+    "presentation/incidental-mri/": [],
+    "presentation/transient-amnesia/": [],
+}
 catalog = []
 destinations = {}
 
@@ -115,6 +136,12 @@ def prepare_article(page):
         if "orderset" in classes or re.search(r"\bdoses?\b|\bscales?\b|\bscor(e|ing)\b|formulary", label, re.I):
             doses.append(entry)
 
+    if page.url in REFERENCES:
+        doses = []
+        for anchor, label in REFERENCES[page.url]:
+            if anchor not in ids:
+                raise PluginError(f"Missing reference {page.url}#{anchor}")
+            doses.append({"id": anchor, "label": label})
     destinations[page.url] = ids
     title = text(doc.h1) if doc.h1 else page.title
     if not page.is_homepage:
@@ -128,6 +155,7 @@ def prepare_article(page):
                                "what-to-do-in-order", "the-bedside-flow", "start-here"}), None)
     return dict(content=str(doc), title=TITLES.get(page.url, title),
                 reviewed=text(review) if review else "", start=start,
+                disposition=next((e["id"] for e in sections if e["id"].startswith("disposition")), None),
                 alert=danger["id"] if danger else None, sections=sections, dose_sections=doses,
                 shortcuts=[TOOLS[k] for k in DIRECT.get(page.url, [])])
 

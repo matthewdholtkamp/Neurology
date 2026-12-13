@@ -25,7 +25,7 @@
 | Stamping feet, poor position sense, disproportionate worsening with eyes closed | **Sensory.** Check reflexes and plantar responses. Distinguish [large-fiber neuropathy](peripheral-neuropathy.md) from dorsal column disease. Obtain appropriate spine MRI for cord signs. |
 | Continuous vertigo, nausea, imbalance or triggered attacks | **Vestibular or central.** Follow [dizziness by timing and triggers](dizziness.md). HINTS requires the right syndrome and a trained examiner. |
 | Short steps, reduced arm swing, freezing, slow turns | Check for [parkinsonism](../movement-disorder/index.md), dopamine blockers and orthostasis. Early recurrent falls or gaze palsy raise concern for atypical disease. |
-| Hard to start, feet seem glued down, cognitive or urinary change | Consider frontal disease and normal pressure hydrocephalus. Review brain imaging for ventriculomegaly and competing causes. Refer for objective gait assessment and possible CSF drainage testing. Ventricular size alone cannot select a shunt candidate. |
+| Hard to start, feet seem glued down, cognitive or urinary change | Consider frontal disease and [normal pressure hydrocephalus](#nph). |
 | High stepping, circumduction, scissoring or pain with weight bearing | Check dorsiflexion, proximal strength, pyramidal signs and joints. Localize before ordering a scan. |
 
 ## Workup by tempo
@@ -34,6 +34,23 @@
     - **Minutes to hours** — emergency assessment as above. Consider metabolic disturbance and intoxication in parallel. For a resolved sudden episode, use the [TIA pathway](../stroke/tia.md).
     - **Days to weeks of progression** — urgent neurology assessment and brain MRI. Review drug levels where relevant, nutrition, infection, inflammation, cancer and paraneoplastic risk. Admit for acceleration, systemic illness or loss of safe mobility.
     - **Gradual progression** — check CBC, electrolytes, renal and liver function, glucose, thyroid function, B12 and folate. Consider celiac testing, vitamin E or copper by phenotype. Refer unexplained ataxia for directed imaging, acquired causes and genetic evaluation even without a family history.
+
+## Normal pressure hydrocephalus { #nph }
+
+Progressive short steps, trouble initiating or turning, urinary urgency and cognitive slowing should prompt evaluation for **NPH**. The whole triad need not arrive together. **Rapid decline, vomiting or reduced alertness** warrants [emergency evaluation for acute hydrocephalus](../neurocritical-care/increased-icp.md#shunt-malfunction).
+
+- Review MRI for ventricular enlargement, tight high-convexity sulci and enlarged Sylvian fissures. Look for mimics including atrophy, vascular disease, myelopathy and parkinsonism. Ventricular size alone cannot select a shunt candidate.
+- Record assisted gait speed, step count and a timed turn or Timed Up and Go when safe. Document cognition and bladder symptoms. Refer to an NPH or neurosurgical service for drainage testing and shunt assessment.
+- Repeat the same measures after CSF removal per specialist protocol, including delayed assessment. A negative tap test can miss responders. [Japanese iNPH guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC7905302/).
+
+## Orthostatic intolerance and POTS { #pots }
+
+**Do symptoms reliably worsen upright and improve on lying down?** First assess for syncope, acute illness, volume loss and medication effects. Exertional collapse, chest pain, sustained arrhythmia or hemodynamic instability needs urgent evaluation.
+
+1. If safe with support, record pulse, BP and symptoms after **5–10 minutes supine** and at **1, 3, 5, 8 and 10 minutes standing**. Stop for presyncope. A sustained BP fall of **≥20 systolic or ≥10 diastolic mmHg** within three minutes favors classic orthostatic hypotension.
+2. Consider postural orthostatic tachycardia syndrome with frequent upright symptoms for **≥3 months**, sustained sinus rate rise **≥30 bpm in adults aged ≥20** or **≥40 bpm at 12–19**, within 10 minutes on at least two readings ≥1 minute apart, without sustained orthostatic hypotension or another explanation.
+3. Check ECG, medications, hydration, CBC, ferritin, electrolytes, renal function, TSH and morning cortisol as indicated. Address anemia, fever, dehydration, stimulants and other causes first. A fast standing pulse alone earns no diagnosis.
+4. Individualize hydration and salt after checking cardiac, BP and renal constraints. Consider waist-high compression and gradual recumbent conditioning as tolerated. Arrange follow-up and refer for autonomic assessment if the diagnosis is uncertain or symptoms persist. [CMAJ diagnostic and management review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8920526/).
 
 ## Disposition and fall prevention
 

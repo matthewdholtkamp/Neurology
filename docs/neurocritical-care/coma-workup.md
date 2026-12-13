@@ -1,6 +1,6 @@
 # Coma — approach, workup & management
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** an adult who cannot be roused — unresponsive to voice and to noxious
 stimulation, eyes closed, no purposeful movement. For the on-call neuro / ED / ICU
@@ -13,9 +13,12 @@ cause declares itself.
     |---|---|---|
     | Blown (unilateral fixed dilated) pupil, extensor posturing, Cushing response (hypertension + bradycardia + irregular breathing), rostral–caudal decline | Uncal / transtentorial herniation, raised ICP | **Brain code:** HOB 30–45°, neck midline, hyperosmolar therapy, brief hyperventilation as bridge, neurosurgery — see Step 2 |
     | Abrupt coma + abnormal ocular motility, quadriparesis, or extensor posturing with a relatively unrevealing CT | Basilar artery occlusion | **CTA head/neck immediately** — time-critical, potentially reversible; do not wait for MRI |
-    | Fever + meningismus / seizure / immunocompromise / petechiae | Bacterial meningitis or HSV encephalitis | Blood cultures, then **empiric antibiotics + dexamethasone (+ acyclovir if encephalitis possible) before CT or LP** |
+    | Fever + meningismus / seizure / immunocompromise / petechiae | Bacterial meningitis or HSV encephalitis | **Treat before CT.** Antibiotics for suspected bacterial meningitis with dexamethasone if indicated. IV acyclovir for suspected encephalitis. Cover both if uncertain. **CT before LP**. [Safety checklist](#note-suspected-meningitis-or-encephalitis) |
     | Subtle twitching (face/eyelids/limbs), gaze deviation, nystagmus, fluctuating exam, or coma that persists after a convulsion stops | Nonconvulsive status epilepticus (NCSE) | **Urgent EEG / continuous EEG** — NCSE occurs in 8–30% of unexplained altered mental status |
     | Ataxic (Biot) breathing, loss of cough/gag, progressive loss of brainstem reflexes | Medullary failure / impending apnea | Airway now; ICU; do not leave the bedside |
+
+!!! danger "Suspected meningitis or encephalitis"
+    --8<-- "adult-infection.md"
 
 ## Diagnosis / classification
 
@@ -62,7 +65,7 @@ for every GCS 3T or deeply comatose patient):
 2. **Reverse the reversible, in parallel** — finger-stick glucose, then dextrose if
    low; thiamine if at risk; naloxone if opioid respiratory depression. Do not give
    the old universal "coma cocktail" to everyone — use each intervention per bedside
-   findings and risk factors.
+   findings and risk factors. **Suspected CNS infection** → [treat before CT](#note-suspected-meningitis-or-encephalitis). Image before LP in coma.
 3. **Localize with the P-E-M-B exam** — Pupils → Eyes → Motor → Breathing/Brainstem
    (below). Pupils and eye movements carry the strongest localizing information; GCS
    quantifies severity, not anatomy.
@@ -86,7 +89,7 @@ for every GCS 3T or deeply comatose patient):
    toxicology (below). Empiric antimicrobials immediately if infection is plausible
    — do not wait for CT or LP. Herniation signs → brain-code measures now.
 3. **Hours 1–6: localize, then LP and EEG.** Re-examine (P-E-M-B) and trend the
-   FOUR score. LP once CT excludes mass effect and coagulopathy is corrected, if
+   FOUR score. LP as soon as safe after CT and review of contraindications, if
    CNS infection/inflammation is suspected. Start EEG/cEEG if the cause is still
    unclear or there are subtle seizure signs.
 4. **Hours 24–48: MRI + second-line labs + re-examine.** MRI if still unexplained
@@ -104,7 +107,7 @@ for every GCS 3T or deeply comatose patient):
 | Window | Do |
 |---|---|
 | **0–1 hour** | Core labs + toxicology; noncontrast CT (± CTA, ± C-spine imaging); empiric antimicrobials if infection possible |
-| **1–6 hours** | LP once CT excludes mass effect and coagulopathy is corrected; start EEG if cause still unclear or subtle seizure signs |
+| **1–6 hours** | LP as soon as safe after CT and review of contraindications; start EEG if cause still unclear or subtle seizure signs |
 | **24–48 hours** | MRI if still unexplained; second-line labs; re-examine. If CT is nondiagnostic, work a checklist: poisoning, infection, NCSE, endocrinopathy, and the rest of the toxic-metabolic panel |
 
 ### Imaging — CT vs MRI vs CTA
@@ -162,7 +165,7 @@ for every GCS 3T or deeply comatose patient):
       not wake. If continuous EEG is unavailable, do daily intermittent EEGs or
       transfer.
     - **Interpretation:** sedatives and antiseizure drugs affect the reading. EEG also
-      aids diagnosis — triphasic waves suggest a metabolic cause; lateralized
+      aids diagnosis. [Triphasic morphology](../presentation/eeg.md#ictal-interictal-continuum) is nonspecific. It neither establishes a metabolic cause nor excludes seizures. Lateralized
       periodic discharges suggest a focal lesion. A 20–60-minute routine EEG can
       identify obvious NCSE, diffuse slowing, and triphasic morphology, but a
       negative routine EEG does not exclude NCSE.
@@ -178,21 +181,14 @@ See [EEG interpretation on call](../presentation/eeg.md) for seizure burden, per
       carcinomatous meningitis; unexplained coma with MRI or EEG suggestive of
       encephalitis. In immunosuppressed patients, lower the threshold and broaden
       the testing.
-    - **Image before LP:** a comatose patient meets criteria for CT first. Triggers
-      include altered consciousness (ESCMID: GCS <10; UK: GCS ≤12), focal deficits,
-      new seizure, papilledema, or abnormal posturing. Contraindications: brain shift
-      or mass effect on CT, coagulopathy/thrombocytopenia (correct first),
-      anticoagulation, skin infection at the puncture site.
-    - **Do not delay treatment for imaging:** draw blood cultures, then give empiric
-      antibiotics plus dexamethasone — and acyclovir if encephalitis is possible —
-      before CT. Waiting for imaging is linked to worse outcomes.
+    - **Coma requires imaging before LP. Treat suspected CNS infection before CT.** Give antibiotics for suspected bacterial meningitis with adjunctive dexamethasone when indicated. Start IV acyclovir immediately for possible encephalitis. Cover both if plausible.
+    - **Defer LP** for instability, ongoing seizures, herniation risk, dangerous mass effect, obstructive hydrocephalus, local infection or unresolved bleeding risk. Review [antithrombotics and procedural safety](../presentation/lumbar-puncture.md) even with a reassuring CT.
     - **CSF, at minimum:** opening pressure, WBC with differential, RBC, protein,
       CSF glucose with simultaneous serum glucose, Gram stain, bacterial culture.
       Then phenotype-directed: HSV-1/2 PCR, VZV PCR, enterovirus PCR, cryptococcal
       antigen, fungal/mycobacterial studies, meningitis/encephalitis multiplex PCR
       where appropriate, oligoclonal bands / IgG index, autoimmune encephalitis
-      antibodies, cytology / flow cytometry, xanthochromia. **Save extra fluid frozen
-      for later testing.** A very early negative HSV PCR does not completely exclude
+      antibodies, cytology / flow cytometry, xanthochromia. Send fresh cytology promptly and check extra specimen storage with the lab. A very early negative HSV PCR does not completely exclude
       HSV encephalitis — if clinical/MRI suspicion remains high, repeat CSF testing.
 
 See [LP and CSF interpretation](../presentation/lumbar-puncture.md) for bleeding risk, pressure measurement and traumatic taps.
@@ -364,9 +360,7 @@ and respiratory arrest can occur with relatively preserved pupils.
       failure with cerebral edema is a distinct neurocritical emergency.
       **Hypernatremia/hyperosmolar states:** restore circulating volume and correct
       the water deficit at a controlled rate while treating the underlying cause.
-    - **Infection (meningitis/encephalitis):** blood cultures, then empiric antibiotics
-      plus dexamethasone — and acyclovir if encephalitis is possible — **before CT or
-      LP** (see the [neuroinfection regimens](../neuroinfections/index.md) and local protocol). Never delay antimicrobials for imaging or LP.
+    - **Infection** → **treat immediately before CT**. Use the [bacterial meningitis regimen](../neuroinfections/index.md#acute-bacterial-meningitis-adults) or [encephalitis regimen](../neuroinfections/index.md#hsv-encephalitis-adults) as indicated. Cover both when plausible.
     - **Structural (hemorrhage, mass, hydrocephalus):** correct coagulopathy, reverse
       anticoagulants, neurosurgery consultation early. Suspected basilar occlusion →
       CTA immediately, stroke team, thrombectomy consideration — see the
@@ -491,6 +485,8 @@ toxic-metabolic) with EEG, MRI, and LP by the clock.
 
 
 ## References
+
+[Blinded review of triphasic morphology](https://pubmed.ncbi.nlm.nih.gov/26294138/) · [CSF handling for cytology](https://pmc.ncbi.nlm.nih.gov/articles/PMC10619142/).
 
 1. Veauthier C, et al. "Coma: A Review." *Am Fam Physician.* 2021.
 2. Wahlster S, Johnson NJ. "Coma." *Continuum (Minneap Minn).* 2024.

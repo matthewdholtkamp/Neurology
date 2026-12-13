@@ -1,6 +1,6 @@
 # Seizure & status epilepticus
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** Ongoing convulsions at 5 minutes or recurrent convulsions without recovery need immediate treatment. Go straight to the [adult status orders](#status-epilepticus-the-timed-escalation-ladder-the-code). For children, use the [pediatric emergency pathway](../presentation/pediatric-neurology.md).
 
@@ -48,23 +48,15 @@
     - Use the [pediatric pathway](../presentation/pediatric-neurology.md) for children. Intranasal, buccal and rectal rescue products have separate dosing instructions.
 
 !!! orderset "Step 2 — Still seizing despite adequate benzodiazepine treatment"
-    **Give one IV load now.** The phase times are guideposts. Do not wait for the clock to reach 20 minutes.
-    [ESETT](https://pmc.ncbi.nlm.nih.gov/articles/PMC7241415/) infused each study drug over **10 minutes**.
-    About half had no clinically apparent seizures and improved responsiveness at 60 minutes without
-    additional anticonvulsants. That was the study endpoint, not a reason to wait an hour to escalate.
+    **Give one IV load now.** Prepare airway support, arrange continuous EEG and call ICU. If convulsions persist after two adequate lines, escalate immediately to Step 3.
 
-    - **Levetiracetam 60 mg/kg IV (max 4500 mg)** — fewest interactions/contraindications; a good
-      default (esp. cardiac/hepatic disease, pregnancy).
-    - **Fosphenytoin 20 mg PE/kg IV (ESETT maximum 1500 mg PE; ≤150 mg PE/min)** — **avoid** in hypotension/arrhythmia; watch
-      BP and continuous ECG.
-    - **Valproate 40 mg/kg IV (ESETT maximum 3000 mg)** — **avoid** in hepatic disease and
-      pregnancy/childbearing potential.
-    - *(Phenobarbital 15 mg/kg IV if none of the above is available.)*
-    - **Broadening landscape:** **IV lacosamide** and **brivaracetam** are increasingly used as
-      second-line (lacosamide was **non-inferior to fosphenytoin** for nonconvulsive seizures in
-      TRENdS, with a **favorable hemodynamic profile**) — reasonable alternatives, though the formal
-      evidence base still rests on the ESETT triad.
-    - **Continue the second-line agent** as you escalate; **arrange cEEG.**
+    - **Levetiracetam 60 mg/kg IV over 10 minutes** (max **4500 mg**). Few drug interactions. Review renal function for maintenance.
+    - **Fosphenytoin 20 mg PE/kg IV over at least 10 minutes** (max **1500 mg PE**). [Never exceed **150 mg PE/min** in adults](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0def32c-e693-43e5-9509-0cef9642441c). Monitor ECG, BP and breathing continuously during and after infusion. Avoid in hypotension, significant bradycardia or heart block.
+    - **Valproate 40 mg/kg IV over 10 minutes** (max **3000 mg**). Avoid with hepatic disease, POLG-related mitochondrial disease or a urea cycle disorder. Prefer an alternative in pregnancy or pregnancy potential.
+
+    Continue the selected agent with an appropriate maintenance plan. If these drugs are unsuitable, get urgent neurocritical care guidance for an alternative under the local status protocol.
+
+    [ESETT](https://pmc.ncbi.nlm.nih.gov/articles/PMC7241415/) infused each study drug over 10 minutes. About half had stopped seizing clinically and were more responsive by 60 minutes without additional antiseizure therapy. **Do not wait an hour to escalate.**
 
 !!! orderset "Step 3 — Refractory status (>40 min, or 2 lines failed) — anesthetize + cEEG"
     **Intubate**, admit to **ICU**, start **continuous cEEG**, and begin a **continuous anesthetic

@@ -43,6 +43,32 @@ A plus modifier describes additional seizure-like features such as superimposed 
 !!! orderset "Step 3 — Arrange monitoring and handoff"
     Consider urgent cEEG if the patient fails to clearly improve within **10 minutes** or remains impaired **more than 30 minutes** after visible seizure activity ends. Start sooner when concern is high. For suspected nonconvulsive seizures, **at least 24 hours** is common, with longer monitoring for coma, sedation or periodic patterns. After detected seizures, generally continue through at least 24 hours of electrographic control. Individualize with the reader.
 
+## EEG examples { #eeg-examples }
+
+### LPDs and an electrographic seizure
+
+[![Longitudinal bipolar EEG with left posterior periodic discharges above and an electrographic seizure below](../assets/clinical/eeg-lpds-seizure.jpg){ .teaching-image loading=lazy decoding=async width=709 height=743 }](../assets/clinical/eeg-lpds-seizure.jpg){ .expand-image title="Enlarge figure" }
+
+**Top** — follow the separated left temporo-occipital discharges down the left-sided chains. **Bottom** — compare the more continuous rhythmic activity during a seizure recorded later. Read the lead pairs at left and the two-second and voltage markers at lower right. These are separate samples. The stills cannot establish evolution, total duration or clinical correlation. Review the full record with the reader.
+
+[Enlarge figure](../assets/clinical/eeg-lpds-seizure.jpg){ .expand-image } · [Huynh Mabry et al. © 2025, Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12574491/#epd270078-fig-0001) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Original figure, unchanged.
+
+### Generalized periodic discharges and lateralized rhythmic delta
+
+[![Six bipolar EEG excerpts including generalized periodic discharges in A and left frontal rhythmic delta in D](../assets/clinical/eeg-periodic-rhythmic.jpg){ .teaching-image loading=lazy decoding=async width=783 height=819 }](../assets/clinical/eeg-periodic-rhythmic.jpg){ .expand-image title="Enlarge figure" }
+
+**A** — roughly 1 Hz generalized periodic discharges recur across both sides with a gap between complexes. **D** — left frontal rhythmic delta activity runs in waves around 1 Hz. Check the bipolar chain labels and blue one-second calibration bars for each panel. Distribution and the intervals between waves matter. Neither snapshot by itself determines treatment.
+
+[Enlarge figure](../assets/clinical/eeg-periodic-rhythmic.jpg){ .expand-image } · [Bitar et al. © 2024, Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11251356/#Fig1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Original figure, unchanged.
+
+### Artifact on a spectrogram
+
+[![Six EEG spectrograms over an hour contrasting recurring bursts of power with irregular broadband artifact](../assets/clinical/eeg-spectrogram-artifact.jpg){ .teaching-image loading=lazy decoding=async width=662 height=415 }](../assets/clinical/eeg-spectrogram-artifact.jpg){ .expand-image title="Enlarge figure" }
+
+**A** shows recurring rises in power. Compare the irregular signal in **B** and broad vertical streaks in **F**. Time runs across, frequency runs up and color encodes power. This is a trend view. Check the underlying raw EEG, video, leads and bedside events before calling a seizure.
+
+[Enlarge figure](../assets/clinical/eeg-spectrogram-artifact.jpg){ .expand-image } · [Marcinski Nascimento et al. © American Academy of Neurology 2024, figure](https://pmc.ncbi.nlm.nih.gov/articles/PMC11436318/#F1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Original figure, unchanged.
+
 ## Disposition
 
 For ongoing seizures or instability use a monitored setting with immediate treatment and airway support. If cEEG is unavailable, obtain urgent available EEG, arrange repeat review and discuss transfer for ongoing concern. Document the last seizure, burden, response and **who is watching and calling overnight**. A normal routine EEG cannot clear a convincing [first seizure](../seizure/index.md#first-seizure-work-up-whether-to-treat).

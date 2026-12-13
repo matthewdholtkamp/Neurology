@@ -247,7 +247,10 @@
         "stroke scale",
         "nih stroke scale",
         "nihss",
-        "nih"
+        "nih",
+        "NIHSS cards",
+        "NIHSS pictures",
+        "NIHSS PDF"
       ],
       "note": "Stroke · compact scale",
       "key": "nihss"
@@ -425,6 +428,64 @@
       ],
       "note": "Migraine · ER order set",
       "key": "migraine-er"
+    },
+    {
+      "label": "Essential tremor · propranolol and primidone",
+      "href": "presentation/tremor/#essential-tremor-treatment",
+      "aliases": [
+        "tremor meds",
+        "essential tremor doses"
+      ],
+      "note": "Adult treatment · Clinician review pending",
+      "key": "tremor-doses"
+    },
+    {
+      "label": "RLS · iron and gabapentin enacarbil",
+      "href": "presentation/sleep/#restless-legs-syndrome",
+      "aliases": [
+        "rls iron",
+        "restless legs iron"
+      ],
+      "note": "Sleep · thresholds and dosing · Clinician review pending",
+      "key": "rls-iron"
+    },
+    {
+      "label": "REM sleep behavior disorder · melatonin",
+      "href": "presentation/sleep/#dream-enactment-and-other-parasomnias",
+      "aliases": [
+        "RBD dose"
+      ],
+      "note": "Sleep · immediate release · Clinician review pending",
+      "key": "rbd-dose"
+    },
+    {
+      "label": "EEG · seizure and status thresholds",
+      "href": "presentation/eeg/#does-it-meet-seizure-criteria",
+      "aliases": [
+        "ACNS",
+        "EEG criteria"
+      ],
+      "note": "ACNS criteria · Clinician review pending",
+      "key": "acns"
+    },
+    {
+      "label": "Lumbar puncture · platelet threshold",
+      "href": "presentation/lumbar-puncture/#anticoagulants-and-platelets",
+      "aliases": [
+        "platelets before LP"
+      ],
+      "note": "Transfusion and bleeding risk · Clinician review pending",
+      "key": "lp-platelets"
+    },
+    {
+      "label": "Standing test · pulse and BP",
+      "href": "presentation/gait-ataxia/#pots",
+      "aliases": [
+        "standing test",
+        "orthostatic vitals"
+      ],
+      "note": "POTS and orthostatic hypotension · Clinician review pending",
+      "key": "orthostatic"
     }
   ],
   "military": [
@@ -463,7 +524,6 @@
         "csf",
         "lumbar puncture",
         "spinal tap",
-        "lp safety",
         "opening pressure",
         "bloody tap",
         "traumatic tap",
@@ -488,7 +548,9 @@
         "GPDs",
         "triphasic",
         "triphasic waves",
-        "electrographic seizure"
+        "electrographic seizure",
+        "GPD",
+        "LPD"
       ],
       "note": "EEG interpretation on call"
     },
@@ -521,7 +583,10 @@
       "aliases": [
         "rls",
         "restless leg syndrome",
-        "augmentation"
+        "augmentation",
+        "gabapentin enacarbil",
+        "Horizant",
+        "RLS treatment"
       ],
       "note": "Sleep disorders"
     },
@@ -539,7 +604,10 @@
       "href": "presentation/sleep/#dream-enactment-and-other-parasomnias",
       "aliases": [
         "RBD",
-        "REM behavior disorder"
+        "REM behavior disorder",
+        "melatonin",
+        "RBD melatonin",
+        "dream enactment"
       ],
       "note": "Sleep disorders"
     },
@@ -562,6 +630,200 @@
         "sleep after concussion",
         "post concussion sleep"
       ]
+    },
+    {
+      "label": "Orthostatic intolerance and POTS",
+      "href": "presentation/gait-ataxia/#pots",
+      "aliases": [
+        "POTS",
+        "postural orthostatic tachycardia syndrome",
+        "dysautonomia",
+        "orthostatic tachycardia"
+      ],
+      "note": "Standing test and diagnostic criteria"
+    },
+    {
+      "label": "Posterior reversible encephalopathy syndrome",
+      "href": "headache/#pres",
+      "aliases": [
+        "PRES",
+        "posterior reversible encephalopathy"
+      ],
+      "note": "Emergency assessment"
+    },
+    {
+      "label": "Normal pressure hydrocephalus",
+      "href": "presentation/gait-ataxia/#nph",
+      "aliases": [
+        "NPH",
+        "iNPH",
+        "normal pressure hydrocephalus"
+      ],
+      "note": "Gait evaluation and drainage testing"
+    },
+    {
+      "label": "Headache overview and triage",
+      "href": "headache/",
+      "aliases": [
+        "headache",
+        "headaches",
+        "head pain"
+      ],
+      "note": "Red flags and secondary causes"
+    },
+    {
+      "label": "Headache after TBI",
+      "href": "tbi/headache/",
+      "aliases": [
+        "TBI headache",
+        "post traumatic headache",
+        "headache after concussion"
+      ],
+      "note": "Traumatic brain injury"
+    },
+    {
+      "label": "Shunt malfunction and acute hydrocephalus",
+      "href": "neurocritical-care/increased-icp/#shunt-malfunction",
+      "aliases": [
+        "shunt malfunction",
+        "shunt failure",
+        "hydrocephalus",
+        "VP shunt",
+        "blocked shunt",
+        "acute hydrocephalus",
+        "shunt infection"
+      ],
+      "note": "Urgent assessment and neurosurgical referral"
+    },
+    {
+      "label": "Propranolol and primidone for essential tremor",
+      "href": "presentation/tremor/#essential-tremor-treatment",
+      "aliases": [
+        "propranolol",
+        "propranolol tremor",
+        "primidone",
+        "tremor dosing"
+      ],
+      "note": "Essential tremor · dosing and precautions"
+    },
+    {
+      "label": "Propranolol for migraine prevention",
+      "href": "headache/migraine/#preventive-treatment-the-ladder",
+      "aliases": [
+        "propranolol",
+        "propranolol migraine",
+        "migraine propranolol"
+      ],
+      "note": "Migraine · preventive treatment"
+    },
+    {
+      "label": "Papilledema, IIH and low-pressure headache",
+      "href": "headache/#note-iih-vs-sih-same-positional-opposite-pressure-and-treatment",
+      "aliases": [
+        "IIH",
+        "SIH",
+        "papilledema",
+        "idiopathic intracranial hypertension",
+        "spontaneous intracranial hypotension",
+        "CSF leak",
+        "low pressure headache"
+      ],
+      "note": "Vision, imaging and opening pressure"
+    },
+    {
+      "label": "Reversible cerebral vasoconstriction syndrome",
+      "href": "headache/#note-rcvs-recurrent-thunderclaps-and-do-not-give-steroids",
+      "aliases": [
+        "RCVS",
+        "recurrent thunderclap"
+      ],
+      "note": "Headache · vascular causes"
+    },
+    {
+      "label": "Giant cell arteritis",
+      "href": "headache/#note-gca-dont-wait-for-the-biopsy",
+      "aliases": [
+        "GCA",
+        "temporal arteritis",
+        "jaw claudication"
+      ],
+      "note": "Headache · threatened vision"
+    },
+    {
+      "label": "Autoimmune encephalitis",
+      "href": "neuroinfections/#autoimmune-encephalitis-workup-and-treatment-adults",
+      "aliases": [
+        "autoimmune encephalitis",
+        "anti NMDA",
+        "paraneoplastic encephalitis"
+      ],
+      "note": "Paired testing and tumor screening"
+    },
+    {
+      "label": "Thiamine and Wernicke encephalopathy",
+      "href": "neurocritical-care/ams-workup/#note-step-1-life-threatening-reversible-causes-in-the-first-minutes",
+      "aliases": [
+        "Wernicke",
+        "Wernickes",
+        "thiamine",
+        "Wernicke encephalopathy"
+      ],
+      "note": "Altered mental status · reversible causes"
+    },
+    {
+      "label": "Delirium, withdrawal and catatonia",
+      "href": "neurocritical-care/ams-workup/#agitation",
+      "aliases": [
+        "alcohol withdrawal",
+        "DTs",
+        "delirium tremens",
+        "catatonia",
+        "agitation",
+        "delirium"
+      ],
+      "note": "Immediate assessment and cautions"
+    },
+    {
+      "label": "Pituitary incidentaloma",
+      "href": "presentation/incidental-mri/#pituitary-incidentaloma",
+      "aliases": [
+        "pituitary",
+        "sellar mass",
+        "incidental pituitary lesion"
+      ],
+      "note": "Visual and endocrine assessment"
+    },
+    {
+      "label": "Incidental meningioma",
+      "href": "presentation/incidental-mri/#incidental-meningioma",
+      "aliases": [
+        "meningioma",
+        "incidental meningioma"
+      ],
+      "note": "Referral and surveillance"
+    },
+    {
+      "label": "EEG examples",
+      "href": "presentation/eeg/#eeg-examples",
+      "aliases": [
+        "EEG images",
+        "EEG examples",
+        "EEG artifact",
+        "EEG atlas",
+        "EEG patterns"
+      ],
+      "note": "LPDs, seizure, GPDs, LRDA and artifact"
+    },
+    {
+      "label": "LP safety and imaging",
+      "href": "presentation/lumbar-puncture/#what-to-do-in-order",
+      "aliases": [
+        "LP safety",
+        "CT before LP",
+        "LP contraindications",
+        "platelets LP"
+      ],
+      "note": "Defer, image or proceed"
     }
   ]
 }

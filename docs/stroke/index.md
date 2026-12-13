@@ -1,6 +1,6 @@
 # Acute ischemic stroke
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** Sudden focal deficit → activate the stroke team. Get last known well and glucose now, move to CT and evaluate IV thrombolysis and thrombectomy in parallel. A low NIHSS can still mean a disabling stroke.
 
@@ -43,6 +43,8 @@
     **Direct arrival for EVT, 90-minute device pathway** → aim for arterial puncture by **75 minutes** and device by **90 minutes**. Track referring-hospital departure separately.
 
 ### Compact NIHSS (rapid field version)
+
+**[Open the official NINDS NIH Stroke Scale](https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale)** · [View the updated picture and naming items in Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10832390/#F1). Use the full instrument and its instructions for formal scoring.
 
 A fast, practical aid — not a substitute for the formal 15-item NIHSS you'll document.
 
@@ -248,6 +250,14 @@ risk is real.
     - **LOD / EPTS:** document onset, duty status, exposures and aggravation objectively. The designated authority determines LOD/EPTS; neither in-service diagnosis nor a genetic finding settles it automatically.
 
 ---
+
+## CT perfusion example
+
+[![CT perfusion maps showing a small estimated core in pink and a larger delayed-perfusion region in green](../assets/clinical/stroke-ct-perfusion.jpg){ .teaching-image loading=lazy decoding=async width=756 height=237 }](../assets/clinical/stroke-ct-perfusion.jpg){ .expand-image title="Enlarge figure" }
+
+In this published example, the estimated core is **15 mL** in pink and the delayed-perfusion volume is **160 mL** in green. The difference is **145 mL**. Software estimates need source-image, vascular and clinical review. Do not decide reperfusion eligibility from the colors alone.
+
+[Enlarge figure](../assets/clinical/stroke-ct-perfusion.jpg){ .expand-image } · [Mangiardi et al. © 2023, Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10378392/#diagnostics-13-02425-f001) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Original figure, unchanged.
 
 ## Major stroke trials — what changes the decision { #major-stroke-trials-20202025-cliffs }
 

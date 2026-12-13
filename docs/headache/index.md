@@ -1,6 +1,6 @@
 # Headache — overview & triage
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** Screen for secondary headache that needs urgent treatment, then identify and treat the primary phenotype. The patient may know their usual migraine better than the chart does. Ask what is different tonight.
 
@@ -16,9 +16,9 @@
     | **O** — **Onset** sudden / thunderclap (max <1 min) | SAH, RCVS, dissection, CVST, apoplexy | **Emergency noncontrast CT now**, then use the pathway below |
     | **O** — **Older** age (new/progressive >50) | GCA, mass | **ESR/CRP** (start steroids if GCA likely), MRI |
     | **P** — **Pattern change** / progressive | New secondary process | Re-work up as a new headache |
-    | **P** — **Papilledema** | ↑ICP (IIH, mass, CVST) | MRI **+ MRV**, then LP with **opening pressure** |
+    | **P** — **Papilledema** | ↑ICP (IIH, mass, CVST) | Urgent eye exam and MRI **+ MRV**, then LP if safe. **Vision declining → emergency referral** |
     | **P** — **Positional** — worse **standing** | **Low pressure (SIH — CSF leak)** | MRI (pachymeningeal enhancement/brain sag) → blood patch |
-    | **P** — **Positional** — worse **lying / on waking** | **High pressure (IIH, mass)** | MRI/MRV → LP opening pressure |
+    | **P** — **Positional** — worse **lying / on waking** | **High pressure (IIH, mass)** | MRI/MRV → LP opening pressure if safe |
     | **P** — **Precipitated** by Valsalva / exertion / sex | SAH, RCVS, posterior-fossa lesion | CT + **CTA head/neck**; MRI |
     | **P** — **Pregnancy / puerperium** | Pre-eclampsia, CVST, RCVS, PRES, apoplexy | See the pregnancy box below |
     | **P** — **Painful red eye** ± autonomic features | **Acute angle-closure glaucoma** (fixed mid-dilated pupil, nausea — vision loss in hours), cavernous sinus, Tolosa-Hunt, pituitary | **Check IOP / ophthalmology STAT**; MRI |
@@ -89,22 +89,17 @@
     headache after SAH. **Recurrent thunderclaps over days–weeks**, often triggered by **vasoactive
     drugs, sexual activity, exertion, or the postpartum state**; may cause **convexity (not basal)
     SAH**, and CTA/MRA shows **"string of beads"** vasoconstriction. **Use the RCVS² score** (≥5 →
-    ~90% sensitive/~99% specific; ≤2 excludes it). **Steroids worsen RCVS** — the key distinction
+    ~90% sensitive/~99% specific in the [study population](https://pubmed.ncbi.nlm.nih.gov/30635475/). A low score weighs against RCVS but cannot independently clear the patient). **Steroids are associated with [worsening in RCVS](https://pubmed.ncbi.nlm.nih.gov/27940651/)** — the key distinction
     from primary CNS angiitis. **Stop vasoactive triggers, involve neurology, and monitor for stroke/hemorrhage.**
     Nimodipine is often used for headache relief, but controlled evidence that it prevents stroke
     or changes the disease course is lacking. Early vascular imaging may be normal; repeat when
     clinical suspicion remains high.
 
 !!! danger "IIH vs SIH — same "positional," opposite pressure and treatment"
-    - **Idiopathic intracranial hypertension (IIH — high pressure):** young, **overweight woman**,
-      daily headache + **transient visual obscurations + pulsatile tinnitus + papilledema.** Dx: **MRI/
-      MRV** (exclude mass/CVST) → **LP opening pressure >25 cm H₂O**, measured correctly and interpreted with the full diagnostic criteria. Rx: **weight loss + acetazolamide**;
-      **surgery (ONSF, CSF shunt, venous stenting) for progressive vision loss** (untreated → permanent
-      visual loss in 15–20%). **GLP-1 receptor agonists** are an emerging option.
-    - **Spontaneous intracranial hypotension (SIH — low pressure):** **orthostatic** headache (worse
-      standing, better lying) from a CSF leak; MRI shows **pachymeningeal enhancement + brain sag.**
-      Rx: **epidural blood patch.** *(Opposite positional pattern and opposite treatment from IIH —
-      don't conflate them.)*
+    - **Papilledema or suspected IIH** → document acuity, pupils, fields, fundus and BP. Arrange urgent ophthalmology and brain imaging with venography to exclude mass and venous thrombosis. **Declining vision is an emergency.** Involve neuro-ophthalmology and neurosurgery now for possible vision-saving intervention.
+    - If safe after imaging, obtain [LP opening pressure](../presentation/lumbar-puncture.md) in relaxed lateral decubitus. [Revised adult criteria](https://pmc.ncbi.nlm.nih.gov/articles/PMC4916517/) use **≥25 cm H₂O**. [UK consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC6166610/) specifies **>25 cm H₂O**. At the boundary, review technique, eye findings, imaging and CSF composition. A single reading cannot establish IIH.
+    - For confirmed IIH, arrange visual monitoring, weight management where appropriate and specialist review for acetazolamide. Do not let an outpatient medication trial delay treatment of threatened vision.
+    - **Suspected spontaneous intracranial hypotension (SIH)** → new orthostatic headache relieved by lying down. Request contrast-enhanced brain MRI and whole-spine MRI. Normal imaging does not exclude a spinal CSF leak. Avoid LP solely to check pressure. Refer early for specialist evaluation and consideration of epidural blood patch. [SIH consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC10511987/).
 
 !!! danger "GCA — don't wait for the biopsy"
     New headache **>50** with **jaw claudication, scalp tenderness, visual symptoms, or PMR** →
@@ -122,6 +117,14 @@
     - **Imaging:** **MRI preferred** (limit gadolinium); non-contrast CT acceptable in emergencies.
     - Activate a **maternal stroke team** (vascular neurology + maternal-fetal medicine + obstetric
       anesthesiology) for stroke-like symptoms (2026 AHA/ASA).
+
+### Posterior reversible encephalopathy syndrome (PRES) { #pres }
+
+**New seizures, encephalopathy, visual loss or headache** with BP elevation, renal failure, pregnancy/postpartum or cytotoxic or immunosuppressive treatment warrants emergency assessment. Normal BP does not rule this out.
+
+1. Stabilize, check glucose and BP, treat [ongoing seizures](../seizure/index.md) and evaluate for stroke or hemorrhage in parallel. In pregnancy or postpartum, activate the [obstetric emergency pathway](../presentation/pregnancy-postpartum.md) for possible eclampsia.
+2. Get urgent brain imaging. CT can miss PRES. MRI including FLAIR, diffusion and susceptibility sequences helps identify vasogenic edema, infarction and bleeding.
+3. Admit for monitoring. Escalate to ICU for declining consciousness, status or severe hypertension. Manage hypertensive emergency with monitored, controlled lowering per protocol. Review the suspected trigger with the treating team immediately. The word “reversible” is a hope, not a discharge criterion. [PRES review](https://pubmed.ncbi.nlm.nih.gov/34696929/).
 
 ## History & exam essentials
 

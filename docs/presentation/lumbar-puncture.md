@@ -5,13 +5,13 @@
 **One-liner:** Decide what the LP will change, whether it is safe now and what treatment has to start before the result. This is an adult diagnostic checklist for trained clinicians.
 
 !!! danger "Suspected meningitis or encephalitis"
-    Stabilize first. Obtain blood cultures promptly if feasible. **Never delay indicated empiric therapy for CT, LP, transfer or a difficult tap.** If LP will delay treatment, start the [adult meningitis regimen](../neuroinfections/index.md#acute-bacterial-meningitis-adults) immediately and include [HSV coverage](../neuroinfections/index.md#hsv-encephalitis-adults) when indicated. Revisit LP as soon as safe.
+    --8<-- "adult-infection.md"
 
 ## What to do in order
 
 !!! orderset "Step 1 — Decide whether to defer or image first"
     - **Defer and escalate** for cardiorespiratory instability, ongoing convulsions, signs of impending herniation, dangerous mass effect or obstructive hydrocephalus, infection over the puncture site or unresolved bleeding risk. A reassuring CT cannot clear an unstable patient.
-    - **Suspected acute meningitis** — WHO recommends cranial imaging first for GCS **<10**, focal signs, cranial nerve deficits, papilledema, new adult seizure or severe immunocompromise. If unavailable, defer LP while these features persist, treat and arrange urgent escalation. Follow stricter local criteria. Routine CT for every otherwise eligible patient delays care.
+    - **Suspected acute meningitis** — [treat without delay and check the imaging criteria](#note-suspected-meningitis-or-encephalitis) and any stricter local rules. If imaging is indicated, treat before transport. Defer LP until safe.
     - **Thunderclap** — use the [SAH diagnostic pathway](../stroke/subarachnoid-hemorrhage.md). **Papilledema** — evaluate for a mass and venous thrombosis before pressure measurement. Escalate threatened vision urgently via [neuro-ophthalmology](neuro-ophthalmology.md).
 
 ### Anticoagulants and platelets
@@ -23,7 +23,7 @@ The 2025 AABB/ICTMG guideline recommends platelet transfusion for LP at **<20,00
 !!! orderset "Step 2 — Prepare and measure"
     Confirm consent, indication, monitoring, safe positioning, sterile technique and the local procedure checklist. Prefer an atraumatic needle. Check specimen requirements with the lab before collection. Escalate difficult anatomy or failed attempts to an experienced or image-guided service.
 
-    For opening pressure, use lateral decubitus with the patient relaxed, legs extended and breathing normally. Measure **before fluid removal** after the column settles. Document position, pressure in **cm H₂O**, sedation and straining. A seated reading is unsuitable for standard IIH criteria. A value **>25 cm H₂O** supports raised pressure in the appropriate adult IIH workup. Borderline readings need the exam and imaging context.
+    For opening pressure, use lateral decubitus with the patient relaxed, legs extended and breathing normally. Measure **before fluid removal** after the column settles. Document position, pressure in **cm H₂O**, sedation and straining. A seated reading is unsuitable for standard IIH criteria. [Revised adult criteria](https://pmc.ncbi.nlm.nih.gov/articles/PMC4916517/) use **≥25 cm H₂O**. [UK consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC6166610/) specifies **>25 cm H₂O**. At the boundary, review technique, eye findings, imaging and CSF composition. A single reading cannot establish IIH.
 
 !!! orderset "Step 3 — Match the orders to the question"
     - **Suspected infection** — cell count and differential, RBCs, protein, glucose with paired blood glucose, Gram stain and culture. Add targeted molecular tests by syndrome and immune status. A negative panel only addresses the organisms it tests.

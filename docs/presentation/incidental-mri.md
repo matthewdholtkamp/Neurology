@@ -38,6 +38,20 @@
 | Confidently characterized simple incidental pineal cyst **≤10 mm**, no obstruction or relevant signs | Generally reassure without serial MRI. For larger, incompletely characterized, changing or complex lesions, request an explicit neuroradiology recommendation using the ACR pathway. A solid component or uncertain diagnosis needs specialist review. |
 | Cyst near the foramen of Monro, possible colloid cyst | Discuss with neurosurgery even when discovered incidentally. Assess ventricular size and symptoms of intermittent obstruction. Escalate immediately if symptomatic obstruction is suspected. |
 
+## Pituitary incidentaloma
+
+**Sudden severe headache with vision change, ophthalmoplegia, hypotension or impaired consciousness** may be apoplexy. Seek emergency endocrine and neurosurgical care, including immediate assessment for adrenal crisis. Do not wait for outpatient testing.
+
+- Review prior size, suprasellar extension and proximity to the optic chiasm. Obtain dedicated pituitary MRI if incompletely characterized. Ask endocrinology to evaluate for hormone excess and deficiencies, including adrenal function.
+- Arrange formal visual fields and prompt pituitary team review for a lesion touching or compressing the optic apparatus, even if the patient reads the chart well. New visual loss needs emergency assessment.
+- Name the clinician responsible for follow-up MRI and hormone results. Set the interval with the pituitary team based on lesion type, size, proximity to the chiasm and growth. [Pituitary Society consensus](https://pubmed.ncbi.nlm.nih.gov/40555795/) · [Endocrine Society guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC5393422/).
+
+## Incidental meningioma
+
+**New seizure, focal deficit, declining alertness or significant mass effect** warrants urgent evaluation and neurosurgical input. Review location, edema, proximity to critical structures, symptoms including cognitive change and growth on prior scans.
+
+A small, asymptomatic, radiologically typical lesion can often be observed. Arrange neurosurgical or neuro-oncology review to confirm the working diagnosis, decide on surveillance MRI and name the person who will review it. Accelerate review for growth, uncertain imaging or emerging symptoms. Individualize timing to risk, health and goals. [EANO guideline](https://pubmed.ncbi.nlm.nih.gov/34181733/).
+
 ## Disposition and documentation
 
 Before closing the consult, explain what the finding means in plain language and give a written plan. Use a concrete handoff such as **“Compared with [date]. Finding and symptom correlation [assessment]. Next study or referral [what, when and why, or why none]. [Named clinician] will track the result. Seek emergency care for [specific changes].”** Confirm receipt when urgent. An indeterminate lesion needs a plan even when the patient feels well.

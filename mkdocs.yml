@@ -58,7 +58,7 @@ nav:
     - Incidental brain MRI findings: presentation/incidental-mri.md
   - By disorder:
     - Headache:
-      - Overview & triage: headache/index.md
+      - Headache overview and triage: headache/index.md
       - Migraine: headache/migraine.md
       - Cluster & TACs: headache/cluster-tac.md
       - Trigeminal neuralgia: headache/trigeminal-neuralgia.md
@@ -68,7 +68,7 @@ nav:
     - Stroke & cerebrovascular:
       - Acute ischemic stroke: stroke/index.md
       - Transient ischemic attack (TIA): stroke/tia.md
-      - Prevention (primary & secondary): stroke/prevention.md
+      - Stroke prevention (primary & secondary): stroke/prevention.md
       - Intracerebral hemorrhage: stroke/intracerebral-hemorrhage.md
       - Subarachnoid hemorrhage: stroke/subarachnoid-hemorrhage.md
       - Cerebral venous thrombosis: stroke/cerebral-venous-thrombosis.md
@@ -82,16 +82,16 @@ nav:
       - Antiseizure medications: seizure/asm.md
     - Traumatic brain injury:
       - TBI — work-up & return to duty: tbi/index.md
-      - "— Headache": tbi/headache.md
+      - Headache after TBI: tbi/headache.md
       - Sleep after TBI: tbi/sleep.md
-      - "— Mood & PTSD": tbi/mood-ptsd.md
-      - "— Cognitive": tbi/cognitive.md
-      - "— Vestibular / dizziness": tbi/vestibular.md
-      - "— Vision / oculomotor": tbi/vision.md
-      - "— Neuroendocrine": tbi/neuroendocrine.md
-      - "— Autonomic": tbi/autonomic.md
-      - "— Post-traumatic seizures": tbi/seizures.md
-      - "— Pain & substance": tbi/pain-substance.md
+      - Mood and PTSD after TBI: tbi/mood-ptsd.md
+      - Cognitive symptoms after TBI: tbi/cognitive.md
+      - Dizziness and vestibular symptoms after TBI: tbi/vestibular.md
+      - Vision and eye movement problems after TBI: tbi/vision.md
+      - Neuroendocrine disorders after TBI: tbi/neuroendocrine.md
+      - Autonomic symptoms after TBI: tbi/autonomic.md
+      - Post-traumatic seizures: tbi/seizures.md
+      - Pain and substance use after TBI: tbi/pain-substance.md
     - Demyelinating disease:
       - Multiple sclerosis: ms/index.md
       - "— NMOSD (AQP4)": ms/nmosd.md

@@ -1,0 +1,10 @@
+**Stabilize and treat immediately.** Draw blood cultures if this costs no time. Do LP first only if immediately safe and it will not meaningfully delay therapy. **Never wait for imaging, LP or transfer to start indicated treatment.**
+
+- **Suspected acute bacterial meningitis** → [empiric IV antibiotics now](../neuroinfections/index.md#acute-bacterial-meningitis-adults). If LP is feasible, give IV dexamethasone just before or with the first dose unless contraindicated. If LP cannot be performed, consider dexamethasone when suspicion is strong and there is no contraindication. Never hold antibiotics for steroids. [Dose, missed timing and stopping rules](../neuroinfections/index.md#acute-bacterial-meningitis-adults).
+- **Suspected encephalitis** → [start IV acyclovir immediately](../neuroinfections/index.md#hsv-encephalitis-adults). If both syndromes are plausible, **cover both**.
+- **Image before LP** for coma, GCS **<10**, focal signs including cranial nerve deficits, papilledema, new adult seizure or severe immunocompromise (WHO). Also image for a known or suspected intracranial mass, abnormal pupils or rapidly or progressively falling consciousness. If indicated imaging is unavailable, defer LP and escalate. Otherwise avoid routine CT for meningitis.
+- **HIV with suspected first [cryptococcal meningitis](../neuroinfections/index.md#cryptococcal-meningitis-hiv-positive-adults)** → do not delay LP solely for immune status. Measure opening pressure and send cryptococcal antigen promptly if otherwise safe.
+
+**For everyone** — check [stability, herniation and bleeding risks](../presentation/lumbar-puncture.md#what-to-do-in-order). Obtain CSF as soon as safe.
+
+Adult community-acquired disease outside epidemics. Follow stricter local imaging rules. Seek urgent ID input for immunocompromise, recent neurosurgery or CSF hardware. [WHO](https://www.ncbi.nlm.nih.gov/sites/books/NBK614844/) · [NICE](https://www.nice.org.uk/guidance/NG240/chapter/recommendations) · [Adult encephalitis guideline](https://pubmed.ncbi.nlm.nih.gov/42854782/)

@@ -1,6 +1,6 @@
 # Intracerebral hemorrhage (ICH)
 
-<span class="reviewed-stamp">Last reviewed: July 2026</span>
+<span class="reviewed-stamp">Last reviewed: July 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** spontaneous (non-traumatic) bleeding into the brain parenchyma — the **other half of
 "CT shows blood vs no blood."** Higher early mortality than ischemic stroke, and the first hours are
@@ -178,6 +178,14 @@ capability** if you don't have it. Early rehab once stable.
     - **LOD / EPTS:** document onset, duty status, exposures and aggravation objectively. The designated authority determines LOD/EPTS; neither in-service diagnosis nor a genetic finding settles it automatically.
 
 ---
+
+## CT clues to a secondary hemorrhage
+
+[![Examples of intracerebral blood with potential vascular clues, including dense sagittal sinus in A and adjacent calcification in B](../assets/clinical/ich-secondary-causes.jpg){ .teaching-image loading=lazy decoding=async width=622 height=347 }](../assets/clinical/ich-secondary-causes.jpg){ .expand-image title="Enlarge figure" }
+
+**A** — look beyond the small cortical-adjacent bleed for a dense superior sagittal sinus. Consider venous thrombosis. **B** — calcification near a parietal bleed raises the possibility of an underlying vascular malformation. These are prompts to review vascular imaging with the stroke team. Neither sign proves the cause.
+
+[Enlarge figure](../assets/clinical/ich-secondary-causes.jpg){ .expand-image } · [Pensato et al. © 2026, Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12866644/#f2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Original figure, unchanged.
 
 ## 📚 Discover — evidence brief
 

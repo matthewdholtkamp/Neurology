@@ -1,6 +1,6 @@
 # Increased intracranial pressure (ICP)
 
-<span class="reviewed-stamp">Last reviewed: November 2026</span>
+<span class="reviewed-stamp">Last reviewed: November 2026</span> · Selected updates December 2026 · Clinician review pending
 
 **One-liner:** raised ICP and — more dangerous — brain herniation, in the acutely brain-injured
 adult (TBI, ICH, SAH, large stroke, mass lesion, hydrocephalus). For the on-call provider: treat
@@ -33,6 +33,17 @@ escalation only while ICP stays above threshold.
    timing-dependent, so refer before you are sure it is needed.
 6. **Escalate by tier** only while ICP stays above ~22 mmHg or herniation signs persist
    (Steps 2–3).
+
+## Shunt malfunction and acute hydrocephalus { #shunt-malfunction }
+
+**Call neurosurgery now.** New headache, vomiting, drowsiness, diplopia, gait change or a return of prior symptoms in a shunted patient can signal failure. A falling level of consciousness or new pupil abnormality needs immediate resuscitation and the herniation pathway above.
+
+1. Monitor airway, pupils and level of consciousness. Get urgent noncontrast head CT and compare with the patient's well baseline. Identify the shunt type, last revision and usual failure pattern. Arrange transfer early if local neurosurgical support is unavailable.
+2. **Unchanged ventricles do not exclude obstruction.** Discuss persistent symptoms with neurosurgery even after reassuring imaging. Use a shunt series selectively for suspected disconnection or kinking. Do not delay transfer for plain films.
+3. Fever, tract tenderness, wound drainage or abdominal signs raise concern for infection. Obtain cultures if this will not delay treatment. Involve ID and neurosurgery for sampling and the **healthcare-associated** antimicrobial pathway. A community meningitis regimen may miss relevant pathogens.
+4. **Acute symptomatic hydrocephalus needs urgent assessment for CSF diversion.** Avoid LP when obstruction or dangerous pressure gradients are possible. Leave reservoir access and valve adjustments to the treating shunt team.
+
+[IDSA shunt infection guidance](https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/) · [Stable ventricles in shunt failure](https://pmc.ncbi.nlm.nih.gov/articles/PMC8015495/) · [Adult shunt series study](https://pubmed.ncbi.nlm.nih.gov/17216178/) · [Hydrocephalus review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7808083/).
 
 ## Recognition — signs, herniation syndromes, imaging
 
@@ -451,6 +462,14 @@ hours for:
     - **LOD / EPTS:** document onset, duty status, exposures and aggravation objectively. The designated authority determines LOD/EPTS; neither in-service diagnosis nor a genetic finding settles it automatically.
 
 ---
+
+## Obstructive hydrocephalus on CT
+
+[![Axial CT shows enlarged ventricles and periventricular low attenuation. Sagittal CT shows indentation of the third ventricular floor](../assets/clinical/hydrocephalus-ct.jpg){ .teaching-image loading=lazy decoding=async width=800 height=388 }](../assets/clinical/hydrocephalus-ct.jpg){ .expand-image title="Enlarge figure" }
+
+**A** — look for enlarged ventricles and darker periventricular tissue suggesting transependymal flow. **B** shows an unusual vascular cause of obstruction in this case. Compare with baseline imaging when available. A patient with [suspected shunt failure](#shunt-malfunction) can deteriorate without obvious ventricular enlargement.
+
+[Enlarge figure](../assets/clinical/hydrocephalus-ct.jpg){ .expand-image } · [Watson et al. © 2026, Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13198784/#f1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Original figure, unchanged.
 
 ## 📚 Discover — evidence brief
 

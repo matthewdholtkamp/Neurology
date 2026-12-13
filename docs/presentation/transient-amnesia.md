@@ -36,6 +36,14 @@
     - **Typical and recovered** — diagnosis is clinical. If confirmation would help, small hippocampal diffusion lesions are easier to detect **24–72 hours after onset**. An early negative MRI cannot exclude TGA. A tiny hippocampal lesion alone cannot settle the clinical differential.
     - Reserve EEG for seizure concern and [LP](lumbar-puncture.md) for a plausible inflammatory or infectious process after safety checks.
 
+## Hippocampal diffusion example
+
+[![Four postictal cases with tiny hippocampal DWI foci circled in red, paired ADC and FLAIR, and follow-up FLAIR](../assets/clinical/hippocampal-dwi.jpg){ .teaching-image loading=lazy decoding=async width=767 height=777 }](../assets/clinical/hippocampal-dwi.jpg){ .expand-image title="Enlarge figure" }
+
+The circled dots appeared **after seizures** in this series. Read across each row from DWI to ADC and FLAIR. A punctate hippocampal lesion alone cannot distinguish TGA from seizure or ischemia. Keep the witnessed course, examination and time of imaging in the decision.
+
+[Enlarge figure](../assets/clinical/hippocampal-dwi.jpg){ .expand-image } · [Heckelmann et al. © 2025, Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12515630/#fig1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Original figure, unchanged.
+
 ## Disposition
 
 Observe while new learning is impaired. Admit for abnormal findings, diagnostic doubt, unsafe supervision or incomplete recovery. **Persistent impairment at 24 hours falls outside the TGA definition.** Reassess sooner for any adverse change.
