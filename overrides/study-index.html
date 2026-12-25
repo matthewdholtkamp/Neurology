@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="{{ page.meta.description | e }}">
+  <title>The Long Answer · Neuro Scutbook</title>
+  <link rel="canonical" href="{{ page.canonical_url | e }}">
+  <link rel="icon" href="{{ 'assets/images/favicon.png' | url }}">
+  <link rel="stylesheet" href="{{ 'stylesheets/long-answer.css' | url }}">
+</head>
+<body class="library">
+<a class="skip" href="#chapters">Skip to chapters</a>
+{% include 'study-header.html' %}
+<main id="chapters" class="wrap">
+  <div class="shelf">
+    <article>{{ page.content | safe }}</article>
+    <figure>
+      <a href="{{ 'the-long-answer/cerebral-autoregulation/' | url }}"><img src="{{ 'assets/autoregulation/cube.jpg' | url }}" alt="Open the chapter on cerebral autoregulation. Vessels in one cubic millimeter of mouse cortex."></a>
+      <figcaption><a href="https://commons.wikimedia.org/wiki/File:Blood_vessels-3D_rendering.jpg">Mouse cortex · 1 mm³</a> · Antonino Paolo Di Giovanna · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+    </figure>
+  </div>
+  <footer class="flex end"><span>Educational use · Clinician review pending</span><a href="{{ 'evidence-review/' | url }}">Review policy →</a></footer>
+</main>
+</body>
+</html>

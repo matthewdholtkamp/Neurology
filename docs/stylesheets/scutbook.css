@@ -844,6 +844,23 @@ dialog .row {
     scroll-behavior: auto!important;
   }
 }
+/* Preserve the one-row emergency header on phones. */
+@media(max-width:850px) {
+  .toolbar .headlinks {display:flex;gap:0}
+  .toolbar .headlinks a:not(.study) {display:none}
+  .toolbar .headlinks .study {padding:0 2px;font-size:14px;white-space:nowrap}
+}
+@media(max-width:390px) {
+  .toolbar.max {gap:4px;width:calc(100% - 18px)}
+  .toolbar .brand {font-size:16px;gap:4px}
+  .toolbar .headlinks .study {font-size:13px}
+}
+@media(max-width:340px) {
+  .toolbar .brand svg {display:none}
+  .toolbar .brand {font-size:15px}
+  .sbox input::placeholder {font-size:14px}
+}
+
 /* The header stays out of the way after a jump into a long article. */
 
 html {

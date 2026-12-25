@@ -170,7 +170,7 @@ Working notes on the numbers:
   higher-risk escalation such as decompressive craniectomy. Interpret **magnitude, duration,
   recurrence, and CPP together** — a transient cough-related spike and a sustained elevation
   are different problems. Clinical herniation requires immediate action at any number.
-- **CPP is a gradient estimate, not a measurement of blood flow or oxygen delivery.** MAP 85
+- **CPP estimates a pressure gradient.** Verify the arterial reference level used in the order before comparing readings. [Work through the 15 mmHg discrepancy in The Long Answer](../the-long-answer/cerebral-autoregulation.md#level). CPP alone cannot measure flow or oxygen delivery. MAP 85
   with ICP 20 gives CPP 65 (in target); MAP 70 with ICP 20 gives CPP **50** — low despite an ICP
   below the treatment threshold; MAP 95 with ICP 30 also gives CPP 65 — in range, but the
   intracranial hypertension remains a separate problem. Neither "ICP acceptable" nor "CPP

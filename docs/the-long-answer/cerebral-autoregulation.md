@@ -1,0 +1,450 @@
+---
+title: Cerebral autoregulation
+description: "An overnight call about cerebral perfusion, from the arterial line to the original autoregulation experiments and the stroke unit."
+template: autoregulation.html
+aliases: [autoregulation, cerebral blood flow, The Long Answer cerebral autoregulation]
+study_sections:
+  - {"id": "call", "label": "The overnight call", "short": "ICU call", "group": "At the bedside"}
+  - {"id": "level", "label": "Pressure at the head", "short": "Leveling", "aliases": ["transducer leveling", "head level MAP"]}
+  - {"id": "wall", "label": "Vascular reserve", "short": "Reserve"}
+  - {"id": "curve", "label": "The textbook curve", "short": "The curve", "group": "The evidence", "aliases": ["Lassen", "Lassen curve"]}
+  - {"id": "finnerty", "label": "The 1954 experiment", "short": "1954 study", "aliases": ["Finnerty"]}
+  - {"id": "dynamics", "label": "Time and CO₂", "short": "Time and CO₂"}
+  - {"id": "hypertension", "label": "Chronic hypertension", "short": "Hypertension"}
+  - {"id": "experiment", "label": "Change the pressure", "short": "Experiment", "group": "Pressure and flow", "aliases": ["flow simulator", "pressure and flow model"]}
+  - {"id": "intensive", "label": "The ICU monitor", "short": "Monitoring", "aliases": ["PRx", "CPPopt", "pressure reactivity index"]}
+  - {"id": "stroke", "label": "After thrombectomy", "short": "After EVT"}
+  - {"id": "bedside", "label": "Clinical applications", "short": "Applications", "group": "Clinical decisions"}
+  - {"id": "callback", "label": "The callback", "short": "Callback"}
+  - {"id": "rounds", "label": "Six months from now", "short": "Takeaways"}
+  - {"id": "glossary", "label": "Glossary", "short": "Glossary", "group": "Reference", "aliases": ["autoregulation glossary", "cerebral perfusion glossary"]}
+  - {"id": "sources", "label": "Source notes", "short": "Sources"}
+---
+<!-- lint: nonclinical -->
+
+## “Can I come down on the norepinephrine?” {#call}
+
+It’s 2:14 a.m. The ICU nurse calls about bed 6. He’s 54, intubated and sedated after a severe traumatic brain injury (TBI). Here’s what she sees.
+
+{{numbers}}
+
+The order calls for a CPP of 60–70 mm Hg using head-level arterial pressure. He’s at 70. You have room, right?
+
+**“Where’s the arterial transducer?”** I’d hold off on weaning while we check the readings together. The monitor will happily subtract two numbers measured at different heights. The arithmetic is impeccable. [@13,14,29]
+
+<a href="#level" class="continueCase firstCase">Follow bed 6 through the chapter →</a>
+
+### The short answer
+
+When perfusion pressure falls, small arteries can widen. That lowers resistance and helps preserve cerebral blood flow (CBF). When pressure rises, they can narrow. This buffering is **cerebral autoregulation**. Once the vessels run out of room to adjust, a change in pressure has more effect on flow. [@9]
+
+{{map}}
+
+The blue notes follow bed 6. His pressure goal comes from his order. [Jump to the glossary](#glossary).
+
+## Where did 15 mm Hg go? {#level}
+
+The transducer is at the heart. The patient’s ear is 20 cm higher. His intracranial pressure comes from a monitor in the brain. We’ve just found the missing piece of the subtraction.
+
+For this order, **CPP ≈ MAP at head level − ICP**. In a fluid-filled line, every 10 cm of height accounts for about 7.4 mm Hg. The higher reference reads lower. [@13,14,29]
+
+{{height}}
+
+<div class="bridge care" markdown="1">
+<div class="btag">Why you care</div>
+
+At 20 cm, the estimated head-level MAP is about **70**. Subtract the ICP of 15 and the estimated CPP is **55 mm Hg**. Our original 70 was the displayed CPP. This 70 is the estimated arterial pressure. Same number. Different job.
+
+That estimate is below his ordered range. Recheck promptly at the ordered level, assess the patient and alert the treating team. If the reading is already head-referenced, applying the correction again creates a second problem. [@13,14,28,29]
+
+</div>
+
+<div id="repeat" class="bridge bed" markdown="1">
+<div class="btag">Back to bed 6</div>
+
+The nurse relevels the arterial transducer at the tragus, just in front of the ear canal. She checks the waveform and gets a MAP of **70**. ICP is still **15**. The repeat CPP is **55**. The team responds immediately under the unit’s TBI protocol. The patient didn’t lose 15 points of pressure when someone moved the transducer. We finally measured what the order asked for.
+
+<a class="continueCase" href="#reserve-case">Bed 6 · Can his vessels compensate? →</a>
+
+</div>
+
+### How can a line be zeroed and still read high?
+
+Zeroing a fluid-filled transducer establishes atmospheric pressure as zero. Leveling decides where in the patient that zero applies. You can zero a perfectly good transducer in entirely the wrong place.
+
+McNett and colleagues compared paired readings referenced to the phlebostatic axis and tragus in 136 people. Readings at the tragus were lower. You could not reliably recover the difference from the bed angle alone. A 30-degree head-of-bed order is a poor substitute for a ruler. [@13]
+
+<details class="dig" markdown="1">
+<summary>Why isn’t the downstream pressure always ICP?</summary>
+
+Blood has to leave the skull. Cerebral veins can behave as collapsible tubes. When external pressure compresses a venous segment, changes in pressure further downstream may have little effect on the upstream gradient. If venous outflow pressure rises enough, that approximation can fail. Vascular wall tension can also make flow cease at a positive arterial pressure, the basis of the critical closing pressure concept. [@9,26]
+
+This is one reason to be careful with calculated resistance. Divide pressure by flow and you get a number. You have yet to establish which combination of muscle tone, outflow pressure and vessel geometry produced it.
+
+</details>
+
+## Can flow hold steady as pressure falls? {#wall}
+
+Now the harder question. While his CPP was 55, did blood flow fall?
+
+**Flow ≈ perfusion pressure ÷ vascular resistance.** A drop in pressure can leave flow nearly unchanged if resistance falls with it. The ability to dilate further is called **vasodilator reserve**. [@9]
+
+The word *autoregulation* makes it sound as though the brain has a pressure setting. Start smaller. Isolate a short piece of artery, put some pressure inside it and watch what the wall does.
+
+In 1902, William Bayliss described a local arterial response to changes in internal pressure. In the 1930s, Mogens Fog watched pial arteries in cats dilate when pressure fell and constrict when it rose. By 1998, Knot and Nelson were measuring membrane potential, calcium and diameter together in small pressurized rat cerebral arteries. Each experiment gets you closer to the muscle. [@10,11,12]
+
+{{vessel}}
+
+Higher pressure stretches the wall. Smooth muscle responds by contracting, narrowing the lumen. When pressure falls, the muscle can relax. The easiest way to miss the response is to measure the pressurized vessel without ever seeing how wide it would have been if the muscle had done nothing. [@9,12]
+
+<details class="dig" markdown="1">
+<summary>How stretch turns into contraction, from ion channels to calcium</summary>
+
+**1. The wall feels a load.** Transmural pressure is the pressure inside the vessel minus the pressure outside it. Increase that difference and, initially, the wall stretches. For a thin-walled cylinder, circumferential tension scales roughly with pressure difference times radius. Constriction reduces that radius. [@9]
+
+**2. Smooth muscle depolarizes.** Pressure-sensitive signaling changes the balance of currents across the membrane. Voltage-dependent calcium channels open. Calcium binds calmodulin, myosin light-chain kinase is activated and cross-bridge cycling increases. Calcium sensitivity and potassium-channel feedback help determine how much tone you end up with. The identity and relative importance of the upstream pressure sensors vary by vessel and experimental preparation. [@9,12]
+
+**3. The lumen gets smaller.** In the rat preparation, increasing intravascular pressure from 10 to 100 mm Hg moved membrane potential from about −63 toward −36 mV and roughly doubled measured wall calcium. Blocking voltage-dependent calcium entry substantially disrupted the response. At 60 mm Hg, the same pressure could coexist with a 115 µm active lumen or a 196 µm fully relaxed lumen. [@12]
+
+</details>
+
+In this model, drop the pressure gradient by 30%. Guess how much wider the vessel needs to get. Then try **Restore baseline flow**.
+
+{{radius}}
+
+<div id="reserve-case" class="bridge bed" markdown="1">
+<div class="btag">Back to bed 6</div>
+
+His vessels can compensate for falling pressure by widening, but only if they have room left to dilate. That remaining capacity is his reserve. **A CPP of 55 alone can’t tell us whether flow fell or held steady.** We still act on the confirmed low pressure. We just can’t diagnose tissue ischemia from the subtraction. [@9,28]
+
+<a class="continueCase" href="#vent-case">Bed 6 · What changed on the ventilator? →</a>
+
+</div>
+
+### Which vessel gets the credit?
+
+{{atlas}}
+
+The large cerebral arteries contribute resistance. Pial arteries distribute flow over the surface. Penetrating arterioles carry blood into tissue where the available routes around an obstruction change considerably. Further downstream, endothelial communication, mural cells and local metabolic signals influence distribution. Assigning the whole job to one size of arteriole is convenient for the person drawing the diagram. [@9]
+
+Sympathetic input can modify the response, particularly during acute pressure surges. Endothelial mediators influence tone. Changes in local hydrogen ion concentration and CO₂ can change the starting diameter before anyone touches the pressure. If a vessel has already dilated to support threatened tissue, there may be very little room left for further dilation. That’s what **exhausted reserve** means at the bedside. [@9]
+
+<details class="dig" markdown="1">
+<summary>Three different ways to get a vessel to dilate</summary>
+
+**Pressure autoregulation.** Lower perfusion pressure and ask how well flow is buffered.
+
+**CO₂ reactivity.** Change arterial CO₂ and ask how flow or velocity changes. CO₂ crosses into the perivascular compartment and alters pH. Hypercapnia generally favors dilation.
+
+**Neurovascular coupling.** Activate a patch of cortex and look for a local increase in flow. The visual cortex responding to a checkerboard is a useful example.
+
+All three can recruit the same vascular anatomy. A response to one stimulus does not establish that the other two are intact. [@9,26]
+
+</details>
+
+## Where did the other end of the curve come from? {#curve}
+
+Surely the textbook curve will tell us how far the pressure can drop in bed 6. Draw it from memory. Mean arterial pressure (MAP) across the bottom. Cerebral blood flow (CBF) up the side. Go up, go across, go up again.
+
+Now open the paper we cite for that drawing.
+
+**The last part isn’t there.** [@1,2,27]
+
+I like that paper. Niels Lassen put a lot of work into it. We’ve added a fair amount of our own since then and, for the most part, left his name on it.
+
+### Eleven dots and seven studies
+
+In April 1959, on page 197 of *Physiological Reviews*, Lassen plotted 11 group means from seven studies. Each point summarized a group under a particular condition. Some people had hypertension. Some were pregnant. Some had received drugs that changed their pressure. Nobody spent the afternoon visiting all eleven dots. [@1,27]
+
+{{curve}}
+
+Take dots 5 and 6. In a small reproduction they almost merge. One represents pregnant women and the other young men. You could certainly draw a line between them. I’d have some questions about the follow-up.
+
+The horizontal part made a serious physiological argument. Across large differences in pressure, these groups had surprisingly similar average flows. If resistance were fixed, flow would have climbed along with pressure. Something was adjusting.
+
+Now ask a different question. If I lower the pressure in **one** of those people by 25 mm Hg over a minute, how far does their flow fall? How fast does it recover? Do both hemispheres behave the same way? The plot contains almost none of the information you need to answer that. [@2,9]
+
+<div class="bridge trap" markdown="1">
+<div class="btag">Where people get into trouble</div>
+
+**“He’s on the flat part.”** Which axis did you just put him on? The chart uses mean arterial pressure. Our order uses cerebral perfusion pressure. Even with the right pressure on the axis, each dot represents a group. There isn’t a dot for bed 6. [@1,2,9]
+
+</div>
+
+### What happened on the right?
+
+The upper limit has experimental support of its own. In 1973, Strandgaard and colleagues reported flow increases in some people as pressure rose. In 1976, an experiment in eight baboons used angiotensin to raise pressure. Resistance peaked around a mean pressure of 130–139 mm Hg. With further pressure elevation, flow rose in the fast component of the xenon clearance signal. That last detail tends to fall off the slide. So does the baboon. [@6,7]
+
+At high pressure, exhausted constrictor reserve and forced dilation can expose the downstream circulation to more pressure and flow. Endothelial injury, barrier leakage and vasogenic edema become concerns. Exactly where this happens depends on the preparation. An experimentally observed upper limit in one species supplies very little justification for drawing a vertical line through every human at the same number. [@5,7,9]
+
+**Was Lassen wrong?** A modern reanalysis published in 2025 found considerable support for a relatively flat region in awake humans with healthy brains. That pattern was much less evident in critical illness and traumatic brain injury. The choice of anesthetic and vasoactive drug mattered. The interesting argument is over the conditions under which the plateau appears. [@8]
+
+<details class="dig" markdown="1">
+<summary>What Lassen said about his own figure in 1980</summary>
+
+In 1980, Lassen wrote a one-page retrospective. He credited Mogens Fog, wondered whether some earlier investigators had inadvertently abolished the response they were trying to observe, and discussed the high-pressure findings that came **after** his review. He sounded rather less certain about several of these issues than most of us did the week before boards. [@5]
+
+</details>
+
+## How low was low enough to cause symptoms? {#finnerty}
+
+Here is the part of the 1954 paper I would put up at journal club before showing anybody the graph.
+
+Finnerty, Witkin and Fazekas enrolled 44 people. Their methods included hexamethonium, a ganglionic blocker, and changes in posture. They watched for clinical signs of cerebral hypoperfusion, including confusion and difficulty following commands. When those appeared, they measured flow again. During that measurement, they adjusted the tilt to keep the clinical state reasonably stable. [@3]
+
+Take a minute with that last sentence.
+
+In 37 participants they elicited signs the investigators attributed to ischemia. Table I splits them into five groups. Four were grouped by age and hypertension status in the drug-induced series. The fifth had postural hypotension. The remaining seven appear in Table II without those clinical signs. [@3]
+
+{{old}}
+
+The difference between **29 and 89 mm Hg** is worth more than another recitation of the textbook range. Those are the experimental mean pressures in the older normotensive and malignant hypertension groups, respectively. Both groups had reached a clinical endpoint. Their mean flows were much closer together than their pressures.
+
+Now go back to the familiar left limb. The 1959 caption identifies two severe-hypotension points. The 1954 paper contains far more information than two dots can carry. Notice what happens if you include the severely hypertensive group. You can have a low flow at a pressure that sits comfortably under somebody else’s plateau.
+
+There’s a second trap. **The pressure where a person becomes symptomatic is a different endpoint from the pressure where flow first begins to fall.** Compensation can continue after the curve bends. If you use symptoms to detect the bend, you’ve arrived late. [@3,6,18]
+
+<details class="dig" markdown="1">
+<summary>Read the fine print on page 1228</summary>
+
+The investigators measured femoral arterial pressure and corrected for the vertical distance to the carotid artery. The table therefore reports estimated mean pressure at carotid level. They also noted the effect of prolonged tilt. A modern ICU note saying “MAP 80” sometimes gives you less information about where that pressure was measured than this paper did in 1954. [@3]
+
+The results text and Table ID give a mean of 89 mm Hg for the malignant hypertension group. The paper’s closing summary prints 80. The seven entries are 95, 95, 106, 114, 69, 78 and 64. That’s 621 divided by seven, or 88.7. I used 89. [@3]
+
+</details>
+
+<details class="dig" markdown="1">
+<summary>How they measured blood flow in 1954</summary>
+
+Kety and Schmidt used nitrous oxide as a diffusible tracer. As the subject inhaled it, investigators sampled arterial blood going in and jugular venous blood coming out. Early on, the brain takes up tracer, so the arterial concentration is higher. As the tissue approaches equilibrium, the gap narrows. The area between the curves carries the information. [@4]
+
+{{fick}}
+
+The Fick principle gives you a way to do the bookkeeping. Over the measurement period, tracer retained in tissue equals flow multiplied by the integrated difference between arterial and venous concentrations, assuming flow is sufficiently stable. Estimate the tissue content at the end using equilibration and the tissue–blood partition coefficient. Divide by that area. You have an estimate of **average flow per mass of brain**, accumulated over minutes. [@4]
+
+There is a reason the authors went to all that trouble to hold the subjects in the same state. A circulation that changes halfway through the measurement makes the arithmetic rather optimistic.
+
+</details>
+
+### How a reassuring average can fool you
+
+Here’s the particularly useful finding. Across the 37 symptomatic subjects, mean flow fell from 51 to 31.5 mL/100 g/min. The arterial–venous oxygen content difference widened from 5.80 to 9.20 mL/dL. Multiply each pair and divide by 100 for the unit conversion. You get roughly **2.96 and 2.90 mL O₂/100 g/min**. Those are products of group means, so they’re a check on the scale of the result. The investigators found no appreciable change in overall oxygen consumption. [@3]
+
+The subjects were still symptomatic. A whole-brain average can look remarkably reassuring while a person in front of you has stopped following commands.
+
+<div class="bridge care" markdown="1">
+<div class="btag">Why you care</div>
+
+A global measurement averages the threatened tissue together with everything else. If a new focal deficit appears despite a reassuring number, the exam still demands urgent evaluation. Ask which part of the brain the measurement actually represents. [@3,9,30]
+
+</div>
+
+## Did the pressure change first, or did the ventilator? {#dynamics}
+
+A MAP that drifts down over ten minutes and the same drop over two heartbeats lead to very different experiments.
+
+**Static autoregulation** compares flow once the system has had time to settle at different pressures. **Dynamic autoregulation** asks how flow responds while pressure is changing and during recovery. You can miss an impressive transient loss of flow by measuring only after it has recovered. You can also mistake the first second of an entirely reasonable response for failure. [@9,15,17]
+
+In 1989, Rune Aaslid and colleagues inflated thigh cuffs above systolic pressure in ten healthy volunteers. After two minutes they released the cuffs, producing a pressure drop of roughly 20 mm Hg. They followed middle cerebral artery (MCA) blood velocity with transcranial Doppler and repeated the experiment under different CO₂ conditions. [@15]
+
+{{rate}}
+
+The drop in pressure was similar. The vascular starting point was different. With higher CO₂ and more baseline dilation, the measured response was slower. Under hypocapnic conditions they observed recovery as early as 4.1 seconds. It would be a considerable leap from there to recommending hyperventilation. A brisk response relative to a lower starting flow says nothing reassuring about the amount of oxygen getting to injured tissue. [@9,15]
+
+<div id="vent-case" class="bridge bed" markdown="1">
+<div class="btag">Back to bed 6</div>
+
+Looking back over the previous hour, you see that arterial CO₂ and ICP both fell after a ventilator adjustment. **Did perfusion improve?** Lower CO₂ can constrict cerebral vessels, reducing blood volume and ICP while also reducing flow. Check the blood gas and the timing of the ventilator change before crediting the pressor. [@9,28]
+
+<a class="continueCase" href="#monitor-case">Bed 6 · Can the monitor tell us? →</a>
+
+</div>
+
+### The machine is measuring velocity
+
+Volume flow equals **mean velocity × cross-sectional area**. If the insonated artery’s area stays constant, changes in velocity can track changes in flow. That assumption gets a workout when you manipulate CO₂.
+
+Verbree and colleagues put volunteers in a 7-tesla magnet. At an end-tidal CO₂ increase of 15 mm Hg above baseline they observed an average MCA diameter increase of 6.8%. That sounds small until you square 1.068. It corresponds to roughly **14% more cross-sectional area** for a circular lumen. Even at unchanged mean velocity, flow could be higher. The smaller CO₂ challenge did not show the same clear caliber change. [@16]
+
+<details class="dig" markdown="1">
+<summary>For the person who ordered the transfer function analysis</summary>
+
+Take simultaneous pressure and velocity recordings. Look at the oscillations they share at a given frequency. **Gain** describes how large the output oscillation is relative to the input. **Phase** describes their timing relationship. With pressure as input, an apparent velocity phase lead at low frequencies can emerge from a system that buffers slow changes. The brain has acquired no useful ability to predict tomorrow’s blood pressure. [@17]
+
+**Coherence** describes the strength of the linear relationship at that frequency. Low coherence can reflect weak input power, measurement noise, nonlinearity or another influence such as CO₂. It does not certify excellent autoregulation. Check the recording, frequency bands, number of windows, statistical confidence and whether gain was normalized before comparing two reports. [@17]
+
+</details>
+
+## How far does the curve shift? {#hypertension}
+
+“The curve shifts to the right” usually ends this discussion on rounds. I’d like to know how far, which part, and whether it moved back after somebody finally got the patient’s prescriptions filled.
+
+Strandgaard’s 1976 study is unusually helpful because it reports **two** pressures. One estimates where flow regulation begins to fail. The other is the lowest tolerated pressure where mild cerebral hypoperfusion symptoms appeared. The investigators used the cerebral arterial–venous oxygen difference to track changes in flow during pressure reduction, relying on sufficiently stable oxygen consumption. [@18]
+
+{{strand}}
+
+<div class="bridge trap" markdown="1">
+<div class="btag">Where people get into trouble</div>
+
+**“He’s talking to me. He’s tolerating it.”** In the untreated or poorly controlled group, the estimated lower limit averaged 113 mm Hg. Mild symptoms appeared at an average of 65. That’s a 48 mm Hg gap between two different endpoints. Those are historical group means. Neither tells you where to set an individual patient’s alarm. [@18]
+
+</div>
+
+Chronically elevated pressure can alter vascular structure and tone. A thicker wall relative to the lumen helps withstand high pressure and can limit the caliber available at lower pressures. That makes the shift physiologically plausible. Its size in an individual remains unknown. The three groups in this study were small. In the four people studied again after 8–12 months of treatment, the mean lower limit did not change. The follow-up group could have shared a cab. [@9,18]
+
+### A reasonable concern can make a lousy lifelong plan
+
+It’s a long way from “abrupt hypotension in someone with severe hypertension can compromise flow” to “lowering this person’s blood pressure over the next few months will starve the brain.”
+
+PRESERVE randomized 70 people with hypertension, symptomatic lacunar infarction and extensive white matter changes. Investigators compared standard and intensive pressure management and measured global cerebral perfusion with arterial spin labeling MRI. After three months the mean changes were −0.5 and +0.7 mL/100 g/min, respectively. They detected no significant difference between groups. [@19]
+
+That study tested a time course, population and endpoint. It did not establish that all regional flow remained normal or that abrupt pressure reductions are safe in acute stroke. Conversely, the tilt experiment from 1954 makes a poor argument for leaving hypertension untreated for the next twenty years.
+
+## Same pressure drop. Same flow? {#experiment}
+
+Start with a healthy vessel, then switch to a large-vessel occlusion without moving the slider. Watch the space between the lumen and its maximum diameter. When that space disappears, what happens to flow?
+
+<div class="bridge trap" markdown="1">
+<div class="btag">What this model leaves out</div>
+
+**A diagnosis doesn’t pick a curve.** The severe TBI button shows one pressure-passive region. Nearby tissue may still autoregulate, and the response can evolve over hours. Compare the healthy and passive examples as two possible responses in the same injured brain. The slider changes a local pressure gradient. It cannot tell you a patient’s MAP or CPP target. [@9,20,26,28]
+
+</div>
+
+{{experiment}}
+
+For the patient in bed 6, we know the pressures. We have no direct measurement of the radius or the remaining reserve. So what about that other number the ICU monitor keeps offering us?
+
+## What exactly is the monitor calling optimal? {#intensive}
+
+Suppose slow arterial pressure waves rise and fall. If the resistance vessels constrict as pressure rises, cerebral arterial blood volume may fall. In a skull with limited compensatory space, that can lower ICP. If arteries distend passively, volume and ICP may rise with pressure instead. [@20,26]
+
+That chain includes several assumptions. Pay attention to the middle one. We were talking about **flow** a minute ago. Now we’re looking at **volume** through its effect on pressure.
+
+### PRx, without the sales pitch
+
+The pressure reactivity index (PRx) is a moving correlation between slow changes in arterial pressure and ICP. In the 1998 report by Czosnyka and colleagues, the calculation used 40 consecutive pairs of five-second averages. Implementations vary. A positive correlation suggests that the pressures are moving together. A negative correlation is compatible with a compensating vascular response. Near zero may mean very little is happening or that the relationship is hard to measure. [@20,26]
+
+{{prx}}
+
+Try the third trace. The algorithm will give you a number with two decimal places. It is very accommodating that way.
+
+Before interpreting it, ask whether there was enough spontaneous variation to study. Check the arterial line and ICP signal, drainage status, ventilation, changes in sedation and recent interventions. An open drain, a decompressed skull or a change in intracranial compliance can alter the link between vascular volume and recorded ICP. A global signal can also miss a threatened region. [@9,26]
+
+### How does PRx become CPPopt?
+
+Group recent observations by CPP. Calculate typical PRx in each pressure bin. If reactivity appears worse at both extremes, a fitted curve may have a minimum. The pressure near that minimum is the estimated **CPPopt** for that window.
+
+<details class="dig" markdown="1">
+<summary>How often can we identify CPPopt, and can we target it?</summary>
+
+Before asking if you should target it, ask whether the patient ever spent enough time on both sides of it to establish a minimum. In the 2012 retrospective study by Aries and colleagues, a moving four-hour method could identify an estimate during about **55%** of recorded time, on average. The rest of the recording did not obligingly produce a usable answer. [@21]
+
+COGiTATE then randomized 60 patients with traumatic brain injury. In the individualized arm, CPP was within 5 mm Hg of the assigned target for a median of 46.5% of monitored time. The study asked whether teams could deliver this strategy. Demonstrating improved neurological recovery would require a trial designed to answer that question. [@22]
+
+</details>
+
+<div id="monitor-case" class="bridge bed" markdown="1">
+<div class="btag">Back to bed 6</div>
+
+A second monitor uses the relationship between arterial pressure and ICP to suggest an “optimal” CPP. Before changing the order, I’d ask to see the pressure range sampled, the raw signals and what changed in the room. A fitted minimum cannot establish that one region got enough blood, or that targeting the number improves recovery. [@20,21,22,26]
+
+<a class="continueCase" href="#callback">Bed 6 · What do we tell the nurse? →</a>
+
+</div>
+
+## The artery is open. How much pressure does the tissue need? {#stroke}
+
+Now leave the ICU for a moment. The ED calls about a large-vessel occlusion. Before recanalization, tissue downstream from an occlusion may rely on collateral routes. Pressure gets lost along those routes. The local resistance vessels may already be quite dilated. The arm cuff has no idea which side of the circle of Willis you are worried about. [@9,30]
+
+After recanalization, different regions can have residual obstruction, microvascular dysfunction, barrier injury and very different reserves.
+
+<details class="dig" markdown="1">
+<summary>Can an early autoregulation measurement predict recovery?</summary>
+
+A 2024 individual-patient analysis pooled 384 people from seven centers. Higher early very-low-frequency phase in the affected hemisphere was associated with better functional outcome. That is a prognostic observation. Nobody randomized a patient to a phase angle. [@23]
+
+</details>
+
+### Two apparently incompatible trials
+
+Look at what was actually assigned in these studies before looking at which bar is longer. They tested different interventions after reperfusion. Neither trial used an individual measurement of autoregulation to assign treatment. The modified Thrombolysis in Cerebral Infarction (mTICI) grade describes how much territory reperfused. Here, 2b denotes partial reperfusion, 2c near-complete and 3 complete. [@24,25]
+
+{{trials}}
+
+**OPTIMAL-BP** compared one intensive systolic goal with a conventional range for 24 hours after successful reperfusion. Functional independence was less frequent in the intensive arm. The trial stopped early for safety concerns. [@24]
+
+**HOPE** used the angiographic reperfusion grade to choose between two ranges over 72 hours. The protocol could support or lower pressure as needed. At 90 days more people in the intervention group were functionally independent. Symptomatic hemorrhage and mortality did not differ significantly. The trial ended early. Most participants had near-complete or complete reperfusion. The overall result tells us considerably less about the smaller group with a 2b result, where the two arms achieved little separation in pressure. [@25]
+
+You can’t isolate the contribution of a single pressure number by comparing these two trials. They differ in selection, comparators, exposure duration and what clinicians could do when the pressure fell. And a reperfusion grade is still an angiographic observation. It doesn’t tell you what happens to regional flow when you change MAP.
+
+<div class="bridge care" markdown="1">
+<div class="btag">What I’d do on call</div>
+
+For a successfully reperfused anterior-circulation large-vessel occlusion (mTICI 2b–3) without another indication for BP control, the 2026 AHA/ASA guideline advises against targeting systolic BP below 140 mm Hg during the first 72 hours. This warning concerns active lowering. A spontaneous reading below 140 alone does not mandate a pressor. [@32]
+
+HOPE came later. It tested a package of care by reperfusion grade, including support for low pressures. The result hasn’t established a universal new target. Check the angiogram, the patient’s course and the treating team’s order. [@25,32]
+
+[Open the stroke BP pathways](../stroke/index.md#blood-pressure-the-rules-change-by-pathway)
+
+</div>
+
+The graph has contributed everything it knows.
+
+## Six calls where the distinction matters {#bedside}
+
+Listen for the assumption behind each question. Each question links to the relevant guide online.
+
+{{uses}}
+
+## What I’d tell the nurse {#callback}
+
+Back in bed 6, here’s the answer to the [original call](#call).
+
+{{answer}}
+
+**Why act on the 55 if we can’t prove his flow fell?** We have a confirmed value below a prescribed safety threshold in someone with a severe brain injury. We can address the risk without waiting for proof of harm. The Brain Trauma Foundation recommends a CPP target between 60 and 70 mm Hg for adults with severe TBI. The optimal lower threshold may depend on autoregulation. Verify the reference convention behind the order. [@28,29]
+
+### What would change my answer?
+
+Once CPP is sustained in his ordered range, review the trend, the neurologic exam and pupils, ICP, oxygenation, CO₂, sedation and why he needs the pressor. If the patient is stable, there’s no other indication for that support and the order allows it, reassess a cautious wean with the team. Watch the response and escalate a recurrent fall or new deterioration promptly. [@28,29]
+
+{{handoff}}
+
+## What I’d like you to remember {#rounds}
+
+{{takeaways}}
+
+### Three questions before rounds
+
+{{questions}}
+
+Next time somebody draws the curve, leave it on the board. Put a dot on it. Ask whose brain it represents, where the pressure was measured, how quickly it changed and what the person who drew the dot actually measured.
+
+That ought to take care of the rest of rounds.
+
+## A few terms worth keeping straight {#glossary}
+
+**MAP · Mean arterial pressure.** Average arterial pressure over the cardiac cycle. Ask where the transducer was leveled. [@13,14]
+
+**ICP · Intracranial pressure.** Pressure within the skull. Check how it was measured and, for a ventricular drain, whether it was draining at the time. [@26,29]
+
+**CPP · Cerebral perfusion pressure.** The estimated driving pressure for brain perfusion. In bed 6 the order uses head-level MAP minus ICP. Always check the reference convention. [@28,29]
+
+**CBF · Cerebral blood flow.** Volume of blood passing through brain tissue per unit time, commonly expressed in mL/100 g/min. [@9]
+
+**Cerebrovascular resistance.** How much the vessels oppose flow. Estimated as driving pressure divided by flow. Reserve is how much further the vessels can adjust. [@9]
+
+**PaCO₂ · Arterial carbon dioxide tension.** The CO₂ value on the arterial blood gas. A fall can narrow cerebral vessels and reduce flow. [@9,15]
+
+**PRx · Pressure reactivity index.** A moving correlation of slow arterial and intracranial pressure changes. It provides indirect evidence of vascular reactivity. [@20,26]
+
+**CPPopt · Estimated optimal CPP.** The CPP near the minimum of a fitted PRx curve, when one can be identified. Its value as a treatment target is still under study. [@21,22]
+
+**mTICI · Modified Thrombolysis in Cerebral Infarction.** An angiographic reperfusion grade. In the studies discussed here, 2b means partial, 2c near-complete and 3 complete. [@24,25]
+
+## Follow the argument back to the paper {#sources}
+
+The numbered links open an annotated source note. Entries identify the experiment or review and the claim it supports. Some records link to indexed abstracts. The 1954 tables were checked against the article scan, and the 1959 coordinates against a reproduction of the original page. This educational chapter is pending clinician review. Use your local protocol for patient care. Bed 6 and the handoff are fictional teaching examples. The six pressure scenarios use assumed vessel responses, with all parameters listed below the graph.
+
+{{refs}}

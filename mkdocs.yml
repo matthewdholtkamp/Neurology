@@ -11,6 +11,7 @@ theme:
 
 hooks:
   - tools/scutbook.py
+  - tools/study.py
 
 plugins:
   - search
@@ -137,6 +138,9 @@ nav:
       - Deployed neurology and evacuation: military/deployed-neurology.md
       - Aeromedical, Guard, and Reserve pathways: military/special-duty-reserve.md
       - TRICARE — coverage and prior authorization: military/tricare.md
+  - The Long Answer:
+      - The Long Answer: the-long-answer/index.md
+      - Cerebral autoregulation: the-long-answer/cerebral-autoregulation.md
   - About:
       - How to add a topic: contributing.md
       - Evidence and update policy: evidence-review.md

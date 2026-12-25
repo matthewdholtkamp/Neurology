@@ -8,11 +8,9 @@ a **bundle of parallel actions**: reverse anticoagulation, manage blood pressure
 on the phone, and protect against expansion. Do them **together**, not in sequence.
 
 !!! danger "🚩 First 60 minutes — the ICH bundle (do these in parallel)"
-    Start these measures in parallel. When acute BP treatment is appropriate, [starting within 2 h of onset and reaching target within 1 h of starting](https://www.ahajournals.org/doi/10.1161/STR.0000000000000407) can help. Start promptly even if the patient presents later.
+    Start in parallel once imaging confirms spontaneous ICH.
 
-    1. **Blood pressure:** in eligible mild-to-moderate ICH with presenting SBP 150–220,
-       target about **140** and maintain **130–150 mmHg**. Avoid overshoot below 130; severe/large
-       ICH, threatened perfusion, or surgical cases need individualized targets.
+    1. **SBP 140–220 mmHg → target 130–140 within 30–60 min.** Start promptly, titrate smoothly and stop active lowering at 130. For SBP >220 use slower, individualized reduction. For severe hemorrhage, threatened perfusion or surgery, agree on a target with neurocritical care now. [BP details and exceptions](#blood-pressure)
     2. **Stop and reverse anticoagulation immediately** by agent. The INR target applies to warfarin.
     3. **Check glucose and temperature.** Correct hypoglycemia, manage significant hyperglycemia and treat fever per ICU protocol.
     4. **Call neurosurgery now** — cerebellar bleed, hydrocephalus, or large lobar clot may need the OR.
@@ -52,16 +50,12 @@ on the phone, and protect against expansion. Do them **together**, not in sequen
 
 ## Blood pressure
 
-!!! orderset "BP — aim near 140 in eligible mild-to-moderate ICH"
-    - In **mild-to-moderate ICH with SBP 150–220**, target about **140**, maintaining **130–150**
-      with smooth control. **Below 130 may harm.** Do not apply this target indiscriminately to
-      massive ICH, shock, elevated ICP/low CPP, or operative cases; agree targets with neurocritical
-      care. INTERACT3’s seven-day bundle is a trial protocol, not a universal fixed BP order.
-    - **BP variability is independently harmful** (INTERACT2/ATACH-2) — so **use a titratable
-      *infusion* (nicardipine or clevidipine) for smooth, sustained control, not intermittent
-      boluses.** Add labetalol only as needed. Use an arterial line for moderate/large bleeds.
-    - **Avoid venous vasodilators — nitroprusside, nitroglycerin, hydralazine** — they can **raise
-      ICP**, impair hemostasis, and give unpredictable control.
+!!! orderset "Blood pressure in spontaneous ICH"
+    - **Presenting SBP 140–220 mmHg → target 130–140 mmHg within 30–60 minutes.** Start as soon as possible. Benefit is greatest early, particularly within 6 h of onset in mild-to-moderate ICH. Titrate for smooth control, stop active lowering at 130 and reassess if BP or the exam worsens.
+    - **SBP >220 mmHg** → lower more slowly with close monitoring and neurocritical care input. For mild-to-moderate ICH, an initial reduction of **less than 30%** is an option. Avoid a precipitous fall.
+    - **Hematoma ≥30 mL, NIHSS ≥20 or surgery planned** → with presenting SBP 140–220, the same range may be reasonable. Individualize with the treating team, particularly if ICP is elevated or perfusion threatened. [2026 AHA/ASA, §4.1](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000541)
+    - **Avoid peaks and large swings.** Use a titratable infusion such as nicardipine or clevidipine when needed, with frequent BP checks. Consider an arterial line for moderate or large bleeds.
+    - **Avoid routine nitroprusside or nitroglycerin for ICH blood pressure control.** Venodilation may raise ICP and interfere with hemostasis.
 
 ## Anticoagulation & antiplatelet reversal
 
@@ -95,8 +89,7 @@ on the phone, and protect against expansion. Do them **together**, not in sequen
 ## Surgery
 
 !!! orderset "Neurosurgical decisions"
-    - **Cerebellar ICH with deterioration, brainstem compression, obstructive hydrocephalus,
-      or volume ≥15 mL → immediate surgical evaluation/evacuation** (Class 1). **Do not** temporize these with an EVD alone.
+    - **Cerebellar ICH** with neurologic deterioration, brainstem compression, obstructive hydrocephalus **or** volume **≥15 mL** → **call neurosurgery immediately for urgent hematoma evacuation** with or without an EVD to reduce mortality. An EVD alone can leave brainstem compression untreated. [2026 AHA/ASA](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000541)
     - **IVH → assess for hydrocephalus and call neurosurgery.** Drain urgently if hydrocephalus contributes to decreased consciousness.
     - **Minimally invasive evacuation — benefit is LOCATION-dependent:**
         - **Selected lobar clot, 30–80 mL, within 24 h → discuss** trans-sulcal minimally invasive
@@ -134,9 +127,7 @@ on the phone, and protect against expansion. Do them **together**, not in sequen
 
     - **Estimate volume fast with ABC/2** (A × B × C ÷ 2, in cm on CT) — the key input for the score
       *and* for surgical decisions.
-    - **Caveat:** the ICH score was derived in cohorts with **frequent early care limitation**, so it
-      **overestimates mortality when aggressive care is given.** The **Max-ICH score** was built to
-      reduce that confounding and is better for *treatment* decisions. **Communicate uncertainty and goals early, but do not use a score alone to limit treatment.**
+    - **Use scores to communicate severity.** Neither the ICH score nor Max-ICH alone can predict an individual’s outcome or justify limiting treatment. Discuss uncertainty and the patient’s goals early. [2026 AHA/ASA](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000541)
       Respect established advance directives and distinguish a DNAR order from withholding other care.
 
 ## Secondary prevention & restarting antithrombotics
@@ -191,31 +182,29 @@ capability** if you don't have it. Early rehab once stable.
 - **Care bundles beat single interventions.** **INTERACT3** (Lancet 2023) showed a goal-directed
   bundle — **early intensive BP lowering (<140), glucose and temperature control, and rapid
   anticoagulation reversal**, all within an hour and held 7 days — improved survival and function.
-- **Use a range.** In mild-to-moderate ICH presenting at SBP 150–220, aim for 140 and maintain 130–150 mmHg. Below 130 can harm. Individualize for severe bleeds or threatened perfusion. [AHA/ASA clinical update](https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Hemorrhagic--Stroke/2022-Guideline-for-the-Management-of-Patients-With-Spontaneous-ICH-Clinical-Update-Slides.pdf#page=12).
+- **Acute BP goal.** Spontaneous ICH with SBP 140–220 → 130–140 mmHg within 30–60 min. Stop active lowering at 130. For SBP >220, severe injury or threatened perfusion, see [titration and exceptions](#blood-pressure). [2026 AHA/ASA, §4.1](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000541)
 - **Reverse by agent — and note the big change: andexanet alfa was WITHDRAWN from the U.S. market
   (Dec 2025)** for excess thrombosis. **4F-PCC is now the primary factor-Xa-inhibitor reversal
   agent**; idarucizumab for dabigatran; 4F-PCC + vitamin K for VKA; protamine for heparin.
   **Avoid routine platelet transfusion** in nonsurgical antiplatelet-associated ICH. See the surgical exception above. **TXA is not
   standard** (TICH-2/STOP-AUST negative; TICH-3 ongoing).
-- **Surgery is selective and location-dependent.** Cerebellar >3 cm / brainstem compression /
-  hydrocephalus → **operate**. Minimally invasive evacuation helps **selected lobar**
+- **Surgery is selective and location-dependent.** Cerebellar ICH with neurologic deterioration, brainstem compression, obstructive hydrocephalus or volume **≥15 mL** → [urgent evacuation](#surgery). Minimally invasive evacuation helps **selected lobar**
   clots (**ENRICH**; no established benefit in its basal-ganglia subgroup) but **not deep** ICH (**MIND** negative). **SWITCH** (2024): decompressive
   craniectomy for severe deep ICH trended toward benefit but was underpowered (most survivors severely
   disabled). Open craniotomy (STICH/STICH II) and MISTIE III were not beneficial.
 - **Restarting anticoagulation is unresolved** — COCROACH/APACHE-AF/SoSTART are inconclusive;
   **PRESTIGE-AF (2025)** reduced ischemic stroke but increased recurrent ICH;
   weigh both outcomes and verify other trials individually. Lobar/CAA bleeds re-bleed more — lean away from anticoagulation.
-- **Don't call it early** — the ICH score overestimates mortality when full care is given (use
-  **Max-ICH** for treatment decisions); prognostic nihilism is self-fulfilling.
+- **Don’t call it early.** Care limitations can influence observed mortality. Never use the ICH score or Max-ICH alone to limit treatment.
 
-**Key sources:** 2022 AHA/ASA spontaneous ICH guideline; INTERACT3 (bundle); **FDA andexanet
+**Key sources:** 2026 AHA/ASA spontaneous ICH guideline for BP and cerebellar evacuation, 2022 guideline for background; INTERACT3 (bundle); **FDA andexanet
 withdrawal (Dec 2025)** + ANNEXA-I; PATCH (platelets); ENRICH (positive lobar) and MIND (negative
 deep) MIS trials; SWITCH (decompressive craniectomy); TICH-2/STOP-AUST (TXA); COCROACH/APACHE-AF/
 SoSTART (anticoagulation resumption); ICH score / Max-ICH.
 
 ## References
 
-1. Greenberg SM, et al. [*2022 Guideline for the Management of Patients With Spontaneous
+1. [AHA/ASA 2026 guideline for spontaneous ICH](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000541) · acute BP and cerebellar surgery. Prior edition — Greenberg SM, et al. [*2022 Guideline for the Management of Patients With Spontaneous
    Intracerebral Hemorrhage: AHA/ASA.* Stroke. 2022](https://www.ahajournals.org/doi/10.1161/STR.0000000000000407).
 2. Ma L, et al. [*The third Intensive Care Bundle with Blood Pressure Reduction in Acute Cerebral
    Haemorrhage (INTERACT3).* Lancet. 2023](https://www.thelancet.com/article/S0140-6736(23)00806-1/fulltext).

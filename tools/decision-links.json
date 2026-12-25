@@ -46,7 +46,7 @@
   },
   "stroke/intracerebral-hemorrhage/": {
     "Do now": "note-first-60-minutes-the-ich-bundle-do-these-in-parallel",
-    "Recheck BP": "note-bp-aim-near-140-in-eligible-mild-to-moderate-ich",
+    "Recheck BP": "blood-pressure",
     "Disposition": "disposition"
   },
   "stroke/subarachnoid-hemorrhage/": {

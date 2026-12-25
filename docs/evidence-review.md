@@ -8,6 +8,12 @@ The December pass checked a selected decision or policy question in each clinica
 
 This was an AI-assisted source check. Existing owner review dates remain unchanged. A correct link or a checked recommendation does not validate the rest of a page. Where the evidence describes a study regimen, a drug under review or a regional benefit, do not convert that text directly to a medication order. Confirm the current protocol, population, product, contraindications and monitoring first.
 
+## 25 December 2026 — blood pressure and cerebral perfusion
+
+The [ICH guide](stroke/intracerebral-hemorrhage.md#blood-pressure) uses the [2026 AHA/ASA guideline](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000541) for acute BP and cerebellar evacuation. The [ischemic stroke guide](stroke/index.md#blood-pressure-the-rules-change-by-pathway) distinguishes the 2026 AHA/ASA recommendation from the later HOPE trial. These were focused updates. Clinician review remains pending.
+
+[The Long Answer](the-long-answer/index.md) is for study. Its fictional cases and illustrative models explain physiology. Use the applicable bedside guide and local protocol for treatment. Each chapter identifies its sources and distinguishes published measurements from simulations.
+
 ## 13 December 2026 — bedside decisions
 
 Editorial edits clarify instructions. Source checks cover individual claims. Pending updates await clinician sign-off. Prior review dates stand. Verify off-label dosing and infusions locally. Admission medians describe populations.

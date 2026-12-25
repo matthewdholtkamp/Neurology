@@ -109,6 +109,9 @@ def prepare_article(page):
             continue
         name = text(title)
         anchor = "note-" + slugify(name, "-")[:72].rstrip("-")
+        if page.url == "stroke/intracerebral-hemorrhage/" and name == "Blood pressure in spontaneous ICH":
+            # Keep existing bookmarks working after the order set was retitled.
+            anchor = "note-bp-aim-near-140-in-eligible-mild-to-moderate-ich"
         if page.url == "seizure/" and "orderset" in item["class"]:
             if name.startswith("Step 1 — First-line benzodiazepine"):
                 anchor = "status-first-line"
@@ -174,9 +177,22 @@ def topic_label(title):
 def on_page_context(context, page, config, nav):
     topics = []
     groups = []
+    # Study pages are searchable but separate from clinical topic counts.
+    if page.url.startswith("the-long-answer/"):
+        doc = BeautifulSoup(page.content, "html.parser")
+        destinations[page.url] = {node["id"] for node in doc.select("[id]")}
+        catalog.append({"href": page.url, "label": page.title,
+                        "note": "The Long Answer · Study", "aliases": page.meta.get("aliases", [])})
+        for section in page.meta.get("study_sections", []):
+            entry = {"href": page.url + "#" + section["id"], "label": section["label"],
+                     "note": page.title + " · The Long Answer"}
+            if section.get("aliases"):
+                entry["aliases"] = section["aliases"]
+            catalog.append(entry)
+        return context
     if page.is_homepage:
         topics = [dict(label=topic_label(p.title), href=p.url) for p in nav.pages
-                  if not p.is_homepage]
+                  if not p.is_homepage and not p.url.startswith("the-long-answer/")]
         # Sort en/em dashes like hyphens, but keep the spelling of the displayed label.
         topics.sort(key=lambda item: re.sub(r"[‐‑‒–—−]", "-", item["label"].casefold()))
         by_url = {p["href"]: p for p in topics}

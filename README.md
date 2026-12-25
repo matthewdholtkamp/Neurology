@@ -35,6 +35,14 @@ The desktop and phone layouts share the same documents and URLs.
 - Search runs in the browser when opened. The curated index is paired with
   MkDocs full-text results. Serve over HTTP to load both JSON files.
 
+## The Long Answer
+
+Study chapters live in `docs/the-long-answer/`. Search includes their sections
+and aliases. The clinical topic count and emergency shortcuts stay separate.
+For cerebral autoregulation, `tools/study.py` renders the figures and expands
+numbered citations from `tools/study/references.tsv`. Keep the reference rows in
+order and append new ones. The interactive plots use `docs/javascripts/autoregulation.js`.
+
 ## Deploy
 
 Run `mkdocs build --strict` before publishing. After explicit authorization, a push

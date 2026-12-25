@@ -188,6 +188,8 @@ Two independent decisions, made in parallel — **a patient can get both:**
 !!! warning "Don't over-lower after a successful thrombectomy"
     After successful anterior-circulation LVO reperfusion (mTICI 2b–3), **do not target SBP <140 for the first 72 h** absent another indication. This concerns intensive treatment, not raising a spontaneously lower pressure. Individualize if reperfusion is incomplete. [AHA/ASA 2026, §4.3](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513).
 
+    **Where HOPE fits.** The later [HOPE trial](https://pubmed.ncbi.nlm.nih.gov/42258192/) tested different ranges by reperfusion grade for 72 h, including pressor support if needed. More patients were independent at 90 days, but the trial ended early and few had mTICI 2b. The result does not establish a single lower goal for every patient. Confirm the reperfusion grade and the stroke team’s post-EVT order. [Compare the trials in The Long Answer](../the-long-answer/cerebral-autoregulation.md#stroke).
+
 ## Not a reperfusion candidate? Start antiplatelet therapy
 
 !!! orderset "Antiplatelets — exclude hemorrhage, check mechanism and settle reperfusion first"
