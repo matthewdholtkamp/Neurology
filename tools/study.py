@@ -115,36 +115,57 @@ fig['fick']=figure('Method · schematic','The jugular blood catches up',
  'Illustrative tracer uptake with arbitrary concentrations and elapsed time. The shaded area represents the time integral of the arterial minus jugular concentration. No patient data.',[4])
 fig['vessel']=figure('Isolated rat cerebral artery','One pressure, two very different lumens',
  '<div class="lumens">'+''.join(f'<div><div class="cross"><span style="width:{d/196*95:.2f}%"></span></div><b>{d} µm</b><small>{t}</small></div>' for d,t in [(196,'Calcium-free, relaxed'),(115,'Active tone')])+'</div>',
- 'At 60 mm Hg, measured mean diameter fell by about 41% relative to the fully relaxed condition. Lumen diameters to scale. Walls are schematic. These numbers belong to the rat preparation.',[12])
-fig['radius']=figure('Interactive model','How much dilation would keep flow steady?',
- '''<div class="formula">Relative flow = relative pressure gradient × relative radius⁴</div>
- <div class="slider"><label for="dp">Pressure gradient</label><output for="dp" id="dpOut"></output><input id="dp" type="range" min="50" max="150" step="5" value="70"></div>
- <div class="slider"><label for="rad">Vessel radius</label><output for="rad" id="radOut"></output><input id="rad" type="range" min="75" max="125" value="100" step=".1"></div>
- <div class="pipe"><div class="water" id="flow"></div></div><div class="ticks" aria-hidden="true"><span>0</span><b>100%</b><span>400%</span></div><div class="flex formulaend"><span>Flow relative to baseline</span><strong id="flowOut" aria-live="polite"></strong></div>
+ 'At 60 mm Hg inside the isolated artery, active tone reduced mean diameter by 41% relative to full relaxation. The experiment shows how much the radius can change at one pressure. Lumens to scale, walls schematic.',[12])
+fig['radius']=figure('Hagen–Poiseuille · Model','How much dilation would keep flow steady?',
+ '''<div class="formula tubeLaw">
+ <div role="math" aria-label="Flow equals pi times radius to the fourth power times pressure drop, divided by eight times viscosity times length">Q = <span class="fraction"><span>π r⁴ ΔP</span><span>8 η L</span></span></div>
+ <div class="relative">Flow relative to baseline<b id="substitution"></b></div></div>
+ <div class="slider"><label for="dp">Driving pressure (ΔP)</label><output for="dp" id="dpOut"></output><input id="dp" type="range" min="50" max="150" step="5" value="70"></div>
+ <div class="slider"><label for="rad">Vessel radius (r)</label><output for="rad" id="radOut"></output><input id="rad" type="range" min="75" max="125" value="100" step=".1"></div>
+ <div class="pipe"><div class="water" id="flow"></div></div><div class="ticks" aria-hidden="true"><span>0</span><b>100%</b><span>400%</span></div>
+ <div class="tubeResults" aria-live="polite" aria-atomic="true"><div class="flex formulaend"><span>Flow (Q)</span><strong id="flowOut"></strong></div>
+ <div class="flex formulaend"><span>Resistance (R)</span><strong id="resistanceOut"></strong></div></div>
  <div class="act"><button class="primary" id="solve">Restore baseline flow</button><button class="ghost" id="resetflow">Reset</button></div><p id="solveOut" class="readout"></p>''',
- 'Poiseuille model of one rigid cylindrical segment at steady laminar flow. Length and viscosity are fixed. This is a sensitivity exercise, not a simulation of a cerebral vascular bed. Values are percentages of baseline.',[9,12])
+ 'Each setting represents steady, fully developed laminar flow of a Newtonian fluid through one rigid, uniform, circular tube. Length and viscosity stay fixed. All percentages compare with baseline. Cerebral vessels branch, pulsate and change tone. This model cannot predict an individual patient’s CBF.',[41,44])
 fig['atlas']=figure('Anatomy · two scales','From the circle of Willis to one millimeter of cortex',
  '<div class="atlas"><div>'+photo('gray','Human cerebral arteries viewed from beneath the brain')+'<b>Human brain · inferior view</b><p>The circle links proximal inflow routes. It tells us little about local reserve.</p></div><div>'+photo('cortex','Two-photon image of mouse cortical vessels, color coded by depth')+'<b>Mouse cortex · surface to 1 mm</b><p>Color marks depth in the projection. It does not encode flow or oxygenation.</p></div></div>',
  ext(wm+'Arteries_beneath_brain_Gray_closer.jpg','Gray’s Anatomy, plate 516')+' · Public domain. '+ext(wm+'Blood_vessels-MIP.jpg','Two-photon projection')+' · '+credit+'. Open either image to enlarge.',[9])
 fig['height']=figure('Interactive model · hydrostatics','One arterial line, two reference levels',
- '''<div id="levelpic"><svg viewBox="0 0 440 174" role="img" aria-label="Height of the tragus relative to the heart-level pressure reference">
- <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
- <path d="M12 47C7 24 43 20 42 43C42 54 32 56 30 64C28 74 15 72 16 62M19 43Q18 34 27 35C36 36 36 46 29 49Q23 51 24 56" stroke="var(--blue)"/>
- <path d="M26 151C-9 127 15 103 26 119C39 103 60 127 26 151Z" stroke="var(--warm)"/>
+ '''<div class="levelControl">
+ <label for="high">Move the MAP transducer</label><output for="high" id="hOut">0 cm up</output>
+ </div>
+ <div id="levelpic">
+ <input id="high" type="range" min="0" max="20" step="1" value="0" aria-orientation="vertical" aria-describedby="levelHelp">
+ <svg viewBox="0 0 440 200" role="img" aria-label="The tragus and ICP reference stay 20 centimeters above the heart. The MAP transducer starts at heart level.">
+ <g fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+ <path transform="translate(0 -18)" d="M12 47C7 24 43 20 42 43C42 54 32 56 30 64C28 74 15 72 16 62M19 43Q18 34 27 35C36 36 36 46 29 49Q23 51 24 56" stroke="var(--blue)"/>
+ <path transform="translate(0 36)" d="M26 151C-9 127 15 103 26 119C39 103 60 127 26 151Z" stroke="var(--warm)"/>
  </g>
- <text x="57" y="55">Tragus</text><text x="57" y="141">Heart level</text>
- <path d="M172 134H364" stroke="var(--warm)" stroke-width="2" stroke-dasharray="5 4"/>
- <path d="M327 14V134" stroke="var(--hair)" stroke-width="15" stroke-linecap="round"/>
- <path d="M344 14h16M344 54h16M344 94h16M344 134h16" stroke="var(--mut)" stroke-width="2"/>
- <g text-anchor="end"><text x="432" y="21">30 cm</text><text x="432" y="61">20</text><text x="432" y="101">10</text><text x="432" y="141">0</text></g>
- <path id="earline" d="M160 48L305 54H327" stroke="var(--blue)" fill="none" stroke-width="2" stroke-dasharray="5 4"/>
- <path id="ruler" d="M327 54V134" stroke="var(--blue)" stroke-width="9" stroke-linecap="round"/>
- <circle cx="327" cy="134" r="9" fill="var(--warm)"/>
- <circle id="earmarker" cx="327" cy="54" r="7" fill="var(--blue)" stroke="var(--panel)" stroke-width="2"/>
- </svg></div>
- <div class="slider"><label for="high">Vertical separation</label><output id="hOut" for="high"></output><input id="high" type="range" min="0" max="30" step="1" value="20"></div>
- <div class="caseReset"><button class="ghost" id="back20" type="button">Reset to bed 6 · 20 cm</button></div><div class="levels"><div>Heart MAP<b>85</b></div><div>Tragus MAP<b id="headMAP"></b></div><div>Tragus CPP<b id="headCPP"></b></div></div><p class="readout" id="lvlout" aria-live="polite"></p>''',
- 'Illustration in mm Hg. The EVD stays referenced to the tragus with ICP fixed at 15. The model varies the vertical distance at 0.74 mm Hg/cm. Moving a patient can also change ICP, venous drainage and systemic pressure.',[13,14,35])
+ <text class="landmark" x="54" y="37">Tragus (ICP)</text>
+ <text class="landmark" id="heartLabel" x="54" y="177">Heart (MAP)</text>
+ <path d="M199 30H335" stroke="var(--blue)" stroke-width="2" stroke-dasharray="5 5"/>
+ <path d="M199 170H335" stroke="var(--warm)" stroke-width="2" stroke-dasharray="5 5"/>
+ <path d="M272 30V170" stroke="var(--track)" stroke-width="13" stroke-linecap="round"/>
+ <path d="M337 30h14M337 65h8M337 100h14M337 135h8M337 170h14" stroke="var(--mut)" stroke-width="2"/>
+ <g text-anchor="end"><text x="435" y="37">20 cm</text><text x="435" y="107">10 cm</text><text x="435" y="177">0 cm</text></g>
+ <circle cx="198" cy="30" r="8" fill="var(--blue)" stroke="var(--panel)" stroke-width="2"/>
+ <circle cx="198" cy="170" r="8" fill="var(--warm)" stroke="var(--panel)" stroke-width="2"/>
+ <g id="mapMarker" transform="translate(272 170)">
+ <rect x="-53" y="-25" width="106" height="50" rx="13" fill="var(--warm)" stroke="var(--panel)" stroke-width="3"/>
+ <path d="M-33 -13v26M-40 -6l7 -7 7 7M-40 6l7 7 7 -7" fill="none" stroke="var(--paper)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="12" y="8" text-anchor="middle">MAP</text>
+ </g></svg>
+ </div>
+ <div id="levelHelp">Drag MAP along the scale or choose a level.</div>
+ <div class="options levelBtns" role="group" aria-label="MAP transducer position">
+ <button type="button" id="atHeart" aria-pressed="true">Heart level</button>
+ <button type="button" id="atTragus" aria-pressed="false">Tragus level</button>
+ </div>
+ <div class="levels" role="group" aria-label="Monitor readings in millimeters of mercury">
+ <div>MAP<b id="displayMAP">85.0</b></div><span>−</span><div>ICP<b>15</b></div><span>=</span><div>Displayed CPP<b id="displayCPP">70.0</b></div>
+ </div>
+ <p class="readout" id="lvlout" aria-live="polite" aria-atomic="true"></p>''',
+ '<b>Hydrostatics · ΔP = ρgΔh.</b> Multiply fluid density (ρ) by gravity (g) and vertical rise (Δh). Each centimeter up lowers the reading by about 0.74 mm Hg. The patient stays still. The EVD reference stays at the tragus. All pressures are in mm Hg.',[13,14,34,35,46])
 fig['rate']=figure('Human data · 1989','A pressure step at three CO₂ levels',
  '<div class="unit">Early rate of regulation, per second</div><div class="bars">'+''.join(f'<div><span>{lab}</span><div><i style="width:{v*250:.1f}%"></i></div><b>{v:.2f}</b></div>' for lab,v in [('Hypocapnia',.38),('Normocapnia',.20),('Hypercapnia',.11)])+'</div>'+
  '<div class="unit">What the first few seconds can hide</div>'+plot('step','Conceptual rapid drop in arterial pressure and transient decline then partial recovery of velocity')+'<div class="legend"><span>Pressure</span><span>MCA velocity</span></div>',
@@ -163,7 +184,7 @@ fig['trials']=figure('Clinical trials · 90 days','What was randomized?',
  ('HOPE · 2026','72 h · Systolic BP 140–160 for mTICI 2b or 100–140 for 2c/3 versus below 180 mm Hg. The experimental protocol allowed pressors.',[('Grade-guided',60),('Control',47.1)])]),
  'Trial arms, not prescribing guidance. Each track runs from 0 to 100%. Compare within trials only. Published absolute differences were −15.1 percentage points (95% CI −26.2 to −3.9) and +13.3 (4.1 to 22.6), respectively. Reported estimates can differ from subtraction of raw percentages.',[24,25])
 fig['questions']=''.join(disclosure(q,a) for q,a in [
- ('The MAP went up and ICP went down. Does that prove flow stayed constant?', 'No. Reduced arterial volume is one explanation. There is no direct flow measurement in that observation. Look for changes in drainage, ventilation, positioning and signal quality. '+cites(20,26)),
+ ('Bed 6 now has a CPP of 65. What would keep his flow unchanged?', 'His resistance would have to rise in the same proportion as his CPP, roughly 18%. The arterial line and ICP monitor can’t tell us whether it did. '+cites(9,41)),
  ('Two MAPs are 15 mm Hg apart. What should I check before blaming the brain?', 'The reference levels. A vertical difference of about 20 cm can account for nearly 15 mm Hg in a fluid-filled system. Verify leveling, waveform and timing before interpreting a change. '+cites(13,14)),
  ('A patient is talking normally. Have we proved the pressure is above the lower limit?', 'No. The pressure at the onset of symptoms was lower on average than the measured lower limit in all three groups in the 1976 study. A normal conversation does not measure reserve. '+cites(18))])
 fig['refs']='<div class="refs">'+''.join(ref(i) for i in range(1,len(refs)+1))+'</div>'
@@ -178,7 +199,7 @@ fig['numbers']='''<div class="chartline" aria-label="Initial readings in millime
 </div></div>'''
 fig['map']='''<nav class="caseMap" aria-label="Four clinical questions">
 <div class="routeTitle">Four questions for this call</div>'''+''.join(f'<a href="#{dest}"><em>{k}</em><span>{label}</span><b aria-hidden="true">↓</b></a>' for k,label,dest in [
-('Pressure','What pressure reaches the brain?','level'),('Reserve','How much can the vessels compensate?','wall'),('Flow','What happens when reserve runs out?','experiment'),('Monitoring','How would we know?','intensive')])+'''</nav>'''
+('Pressure','Is his CPP really 70?','level'),('Flow','How much flow can he have at 55?','flow-case'),('Reserve','What if his vessels can’t dilate?','experiment'),('Monitoring','Can we trust his “optimal” CPP?','intensive')])+'''</nav>'''
 fig['experiment']=figure('Illustrative model','How much flow is preserved?',
 '''<div class="scenes" role="group" aria-label="Illustrative scenarios">'''+''.join(f'<button type="button" data-scene="{i}" aria-pressed="{str(i==0).lower()}">{name}</button>' for i,name in enumerate(['Healthy adult','Chronic hypertension','Severe TBI example','Large-vessel occlusion','Hypercapnia','Hypocapnia']))+'''</div>
 <p id="setup"></p>
@@ -230,12 +251,12 @@ fig['answer']='''<div class="answer"><div class="btag">Bed 6 &nbsp; / &nbsp; Rep
 <blockquote>“No, don’t wean it. His repeat CPP is 55. His ordered minimum is 60. I’m coming to the bedside. Let’s follow his ordered titration protocol now, reassess his pressures and exam, and get the neurocritical care team involved.”</blockquote></div>'''
 fig['handoff']='''<div class="bridge bed"><div class="btag">Later in bed 6 · Example handoff</div><p>“Bed 6, CPP goal 60–70. Both transducers at the tragus. The original 70 used heart-level MAP. Repeat CPP was 55. We deferred the wean and titrated norepinephrine per order. On recheck, MAP was 81, ICP 16 and CPP 65. Pupils and exam were unchanged. We’re following the trend.”</p></div>'''+guide(icp+'#icp-monitoring-who-with-what-and-to-what-targets','Open the bedside ICP guide')
 fig['takeaways']='<ol class="takeaways">'+''.join(f'<li><a href="#{slug}">{title}</a> {v}</li>' for slug,title,v in [
- ('dogma','Give the level with the number.','In bed 6, both the A-line and EVD pressure transducers are at the tragus.'),
- ('wall','Pressure and flow differ.','Resistance is the missing variable.'),
- ('experiment','Reserve has a limit.','Once dilation is exhausted, a further pressure drop can reduce flow.'),
- ('hypertension','Symptoms can lag.','A normal conversation cannot locate the lower limit of autoregulation.'),
- ('dynamics','Check the clock and CO₂.','How fast pressure changed and what happened to ventilation both matter.'),
- ('intensive','Name the measurement.','A pressure correlation cannot prove that a threatened region is getting enough blood.')])+'</ol>'
+ ('level','Hydrostatics.','The 20 cm height difference explains the missing 15 mm Hg. Leveling at the tragus corrected his CPP reading to 55.'),
+ ('flow-case','Ohm’s law.','CBF ≈ CPP / CVR. Knowing his driving pressure still leaves us one measurement short. What determines resistance?'),
+ ('laws','Laplace’s law.','For a given radius, more pressure across the wall means more tension. The muscle can respond by narrowing the lumen.'),
+ ('poiseuille','Poiseuille’s law.','In one ideal tube, resistance varies as 1/r⁴. Small changes in radius matter. How much could his arteries still dilate?'),
+ ('fick-method','Fick’s principle.','To estimate flow independently, follow a tracer into and out of the brain. A global estimate could still miss a threatened region.'),
+ ('doppler','Continuity.','Flow equals mean speed times area. If we used Doppler after his CO₂ changed, could we count on the same area?')])+'</ol>'
 
 def study_blocks(filename, sources):
     """Each named HTML fragment is placed once by the chapter's Markdown."""

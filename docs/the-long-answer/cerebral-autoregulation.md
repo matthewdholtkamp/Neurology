@@ -6,7 +6,7 @@ aliases: [autoregulation, cerebral blood flow, The Long Answer cerebral autoregu
 study_sections:
   - {"id": "call", "label": "The overnight call", "short": "ICU call", "group": "At the bedside"}
   - {"id": "level", "label": "Pressure at the head", "short": "Leveling", "aliases": ["transducer leveling", "head level MAP", "tragus", "CPP dogma", "heart versus head"]}
-  - {"id": "wall", "label": "Vascular reserve", "short": "Reserve"}
+  - {"id": "wall", "label": "Flow laws and reserve", "short": "Flow laws", "aliases": ["Poiseuille", "Hagen-Poiseuille", "Laplace", "Ohm's law", "vascular reserve", "transmural pressure", "cerebrovascular resistance", "CBF CVR"]}
   - {"id": "curve", "label": "The textbook curve", "short": "The curve", "group": "The evidence", "aliases": ["Lassen", "Lassen curve"]}
   - {"id": "finnerty", "label": "The 1954 experiment", "short": "1954 study", "aliases": ["Finnerty"]}
   - {"id": "dynamics", "label": "Time and CO₂", "short": "Time and CO₂"}
@@ -16,7 +16,7 @@ study_sections:
   - {"id": "stroke", "label": "After thrombectomy", "short": "After EVT"}
   - {"id": "bedside", "label": "Clinical applications", "short": "Applications", "group": "Clinical decisions"}
   - {"id": "callback", "label": "The callback", "short": "Callback"}
-  - {"id": "rounds", "label": "Six months from now", "short": "Takeaways"}
+  - {"id": "rounds", "label": "Six laws, one call", "short": "Six laws", "aliases": ["bed 6 physiology", "flow equations"]}
   - {"id": "glossary", "label": "Glossary", "short": "Glossary", "group": "Reference", "aliases": ["autoregulation glossary", "cerebral perfusion glossary"]}
   - {"id": "sources", "label": "Source notes", "short": "Sources"}
 ---
@@ -40,7 +40,7 @@ When perfusion pressure falls, small arteries can widen. That lowers resistance 
 
 {{map}}
 
-The blue notes follow bed 6. His pressure goal comes from his order. [Jump to the glossary](#glossary).
+The blue notes follow bed 6. His pressure goal comes from his order. [See all six laws in this case](#rounds) · [Glossary](#glossary)
 
 ## Where did 15 mm Hg go? {#level}
 
@@ -53,7 +53,7 @@ For this case, **CPP ≈ MAP at the tragus − ICP at the tragus**. Every 10 cm 
 <div class="bridge care" markdown="1">
 <div class="btag">Why you care</div>
 
-At 20 cm, estimated MAP at the tragus is about **70**. Subtract the ICP of 15 and the estimated CPP is **55 mm Hg**. Our original 70 was the displayed CPP. This 70 is the estimated arterial pressure. Same number. Different job.
+Raise the MAP transducer 20 cm to the tragus. The MAP reading goes from **85 to about 70**. ICP stays at 15. The displayed CPP goes from **70 to about 55 mm Hg**. Our original 70 was the displayed CPP. This 70 is the arterial pressure. Same number. Different job.
 
 That’s below his ordered range. Assess him and alert the team while you verify both signals. **Once the A-line is leveled at the tragus, use that reading directly.** Subtracting the height difference again buys you a second, entirely fictitious episode of hypotension. [@13,14,28,34]
 
@@ -62,9 +62,9 @@ That’s below his ordered range. Assess him and alert the team while you verify
 <div id="repeat" class="bridge bed" markdown="1">
 <div class="btag">Back to bed 6</div>
 
-The nurse levels both transducers at the tragus and checks the waveforms. With the EVD set for pressure measurement per unit protocol, MAP is **70** and ICP is **15**. Repeat CPP is **55**. The team acts on the confirmed value under his order. Moving the transducer didn’t drop his pressure. It changed the reading. [@34,35]
+The nurse raises the arterial transducer to the tragus, leaves the EVD reference there and checks the waveforms. With the EVD set for pressure measurement per unit protocol, MAP is **70** and ICP is **15**. Repeat CPP is **55**. The team acts on the confirmed value under his order. [@34,35]
 
-<a class="continueCase" href="#reserve-case">Bed 6 · Can his vessels compensate? →</a>
+<a class="continueCase" href="#flow-case">Bed 6 · How much flow does 55 buy him? →</a>
 
 </div>
 
@@ -116,22 +116,49 @@ This is one reason to be careful with calculated resistance. Divide pressure by 
 
 ## Can flow hold steady as pressure falls? {#wall}
 
-Now the harder question. While his CPP was 55, did blood flow fall?
+We corrected a measurement in bed 6. We have no evidence that his CPP actually fell from 70 to 55. **What can we say about his flow at 55?**
 
-**Flow ≈ perfusion pressure ÷ vascular resistance.** A drop in pressure can leave flow nearly unchanged if resistance falls with it. The ability to dilate further is called **vasodilator reserve**. [@9]
+### One artery, two pressure differences {#laws}
 
-The word *autoregulation* makes it sound as though the brain has a pressure setting. Start smaller. Isolate a short piece of artery, put some pressure inside it and watch what the wall does.
+Put a short, horizontal artery in a pressure chamber. Set **both ends to 60 mm Hg** and the fluid around it to **10 mm Hg**. Wait for things to settle. How much blood is going through it?
+
+**Along the vessel · Ohm’s law for flow.** In the hydraulic analogy, **Q = ΔP / R**. Volume flow (Q) depends on the pressure drop from inlet to outlet (ΔP) and resistance (R). Here, 60 − 60 = **0 mm Hg**. Flow is zero. [@41]
+
+**Across the wall · Laplace’s law.** Inside minus outside gives a transmural pressure of 60 − 10 = **50 mm Hg**. For a thin-walled cylinder, **T ≈ Pₜₘ × r**. At a given transmural pressure, a wider vessel needs more circumferential tension (T) to hold that radius (r). The wall is having quite a busy day for a vessel delivering absolutely nothing. [@42]
+
+Now lower the outlet pressure. Blood flows. To predict how much, we need the resistance. To understand why that can change, watch what living muscle does to the radius.
+
+### What makes the muscle respond?
 
 In 1902, William Bayliss described a local arterial response to changes in internal pressure. In the 1930s, Mogens Fog watched pial arteries in cats dilate when pressure fell and constrict when it rose. By 1998, Knot and Nelson were measuring membrane potential, calcium and diameter together in small pressurized rat cerebral arteries. Each experiment gets you closer to the muscle. [@10,11,12]
 
 {{vessel}}
 
-Higher pressure stretches the wall. Smooth muscle responds by contracting, narrowing the lumen. When pressure falls, the muscle can relax. The easiest way to miss the response is to measure the pressurized vessel without ever seeing how wide it would have been if the muscle had done nothing. [@9,12]
+<div id="flow-case" class="bridge bed" markdown="1">
+<div class="btag">Bed 6 · One CPP, two possible flows</div>
+
+<p class="flowLinks"><strong>CPP ≈ CBF × CVR</strong><span>or</span><strong>CBF ≈ CPP / CVR</strong></p>
+
+His MAP of 70 minus his ICP of 15 gives us **55 mm Hg**. We haven’t measured his cerebral blood flow (CBF) or cerebrovascular resistance (CVR). Both examples fit. [@9,41]
+
+<table class="flowPairs" aria-label="Two hypothetical flow and resistance pairs at a fixed CPP">
+<thead><tr><th scope="col">CPP</th><th scope="col">CBF</th><th scope="col">CVR</th></tr></thead>
+<tbody><tr><td>55</td><td>50</td><td>1.1</td></tr><tr><td>55</td><td>25</td><td>2.2</td></tr></tbody>
+</table>
+<p class="pairUnits">Illustrative values. CPP in mm Hg, CBF in mL/100 g/min and CVR in mm Hg per unit of CBF.</p>
+
+**At the same CPP, doubling resistance halves flow.** The monitor displays 55 either way.
+
+<a class="continueCase" href="#reserve-case">Bed 6 · Can his vessels compensate? →</a>
+
+</div>
+
+In the rat, 60 mm Hg was the pressure **inside** one artery. In bed 6, 55 mm Hg is our estimate of the pressure driving blood **through** the cerebral circulation. The link is radius. A narrower lumen offers more resistance and, for the same pressure drop along the vessel, less flow. How much less? [@9,12,41]
 
 <details class="dig" markdown="1">
 <summary>How stretch turns into contraction, from ion channels to calcium</summary>
 
-**1. The wall feels a load.** Transmural pressure is the pressure inside the vessel minus the pressure outside it. Increase that difference and, initially, the wall stretches. For a thin-walled cylinder, circumferential tension scales roughly with pressure difference times radius. Constriction reduces that radius. [@9]
+**1. The wall feels a load.** Raise the pressure inside both ends of our artery equally. The wall stretches even with zero through-flow. Laplace tells you how much tension the wall must bear. The smooth muscle supplies the active response. [@9,12,42]
 
 **2. Smooth muscle depolarizes.** Pressure-sensitive signaling changes the balance of currents across the membrane. Voltage-dependent calcium channels open. Calcium binds calmodulin, myosin light-chain kinase is activated and cross-bridge cycling increases. Calcium sensitivity and potassium-channel feedback help determine how much tone you end up with. The identity and relative importance of the upstream pressure sensors vary by vessel and experimental preparation. [@9,12]
 
@@ -139,16 +166,31 @@ Higher pressure stretches the wall. Smooth muscle responds by contracting, narro
 
 </details>
 
-In this model, drop the pressure gradient by 30%. Guess how much wider the vessel needs to get. Then try **Restore baseline flow**.
+### Poiseuille’s law · Why the fourth power? {#poiseuille}
+
+Poiseuille ran water through fine glass tubes. Glass has the considerable experimental advantage of being unable to autoregulate. [@43,45]
+
+Here’s the link to [Ohm’s law](#laws). For one ideal tube, **R = 8ηL / (πr⁴)**. Length (L) and viscosity (η) raise resistance. Inside radius (r) gets the fourth power. Substitute that resistance into **Q = ΔP / R** and you get the **Hagen–Poiseuille equation** below. Hold everything else fixed and **10% more radius buys 46% more flow**. [@41,44]
+
+Now try a real pressure drop in the model. If driving pressure falls 30%, **resistance has to fall 30% to keep flow steady**. Guess how much wider the tube needs to be, then try **Restore baseline flow**.
 
 {{radius}}
+
+<details class="dig" markdown="1">
+<summary>If area goes up as r², why does flow go up as r⁴?</summary>
+
+For the same pressure drop, length and viscosity, doubling radius gives **four times the area** and **four times the mean speed**. Multiply them and you get 16 times the flow. The wider tube offers one-sixteenth the resistance. [@44]
+
+Why does speed change? The fluid touching the wall is stationary. Speed increases toward the center. For this flow profile, **mean speed = ΔP × r² / (8ηL)**. That’s the other r². The [Doppler example](#doppler) asks what you can infer when you only know the speed. [@44]
+
+</details>
 
 <div id="reserve-case" class="bridge bed" markdown="1">
 <div class="btag">Back to bed 6</div>
 
-His vessels can compensate for falling pressure by widening, but only if they have room left to dilate. That remaining capacity is his reserve. **A CPP of 55 alone can’t tell us whether flow fell or held steady.** We still act on the confirmed low pressure. We just can’t diagnose tissue ischemia from the subtraction. [@9,28]
+In the [tube model](#poiseuille), about 9.3% more radius offsets a 30% pressure drop. Does he have that much room to dilate? We don’t know. That remaining capacity is **vasodilator reserve**. His pressure is below his order, so we act now. The pressure alone can’t diagnose tissue ischemia. [@9,28,44]
 
-<a class="continueCase" href="#vent-case">Bed 6 · What changed on the ventilator? →</a>
+<a class="continueCase" href="#average-case">Bed 6 · Would a whole-brain flow measurement settle it? →</a>
 
 </div>
 
@@ -219,11 +261,9 @@ In 1980, Lassen wrote a one-page retrospective. He credited Mogens Fog, wondered
 
 ## How low was low enough to cause symptoms? {#finnerty}
 
-Here is the part of the 1954 paper I would put up at journal club before showing anybody the graph.
+Bed 6 is sedated and intubated. Our chances of getting him to report lightheadedness are poor. Would symptoms have told us when flow began to fall even if he were wide awake?
 
 Finnerty, Witkin and Fazekas enrolled 44 people. Their methods included hexamethonium, a ganglionic blocker, and changes in posture. They watched for clinical signs of cerebral hypoperfusion, including confusion and difficulty following commands. When those appeared, they measured flow again. During that measurement, they adjusted the tilt to keep the clinical state reasonably stable. [@3]
-
-Take a minute with that last sentence.
 
 In 37 participants they elicited signs the investigators attributed to ischemia. Table I splits them into five groups. Four were grouped by age and hypertension status in the drug-induced series. The fifth had postural hypotension. The remaining seven appear in Table II without those clinical signs. [@3]
 
@@ -244,6 +284,10 @@ The results text and Table ID give a mean of 89 mm Hg for the malignant hyperten
 
 </details>
 
+### How did they estimate flow? {#fick-method}
+
+[Ohm’s law](#flow-case) left us with two unknowns in bed 6. **Fick’s principle** gives us a way to estimate one independently. Measure how much tracer the brain takes up and compare what goes in through the arteries with what comes out through the jugular veins. [@4,41]
+
 <details class="dig" markdown="1">
 <summary>How they measured blood flow in 1954</summary>
 
@@ -251,28 +295,28 @@ Kety and Schmidt used nitrous oxide as a diffusible tracer. As the subject inhal
 
 {{fick}}
 
-The Fick principle gives you a way to do the bookkeeping. Over the measurement period, tracer retained in tissue equals flow multiplied by the integrated difference between arterial and venous concentrations, assuming flow is sufficiently stable. Estimate the tissue content at the end using equilibration and the tissue–blood partition coefficient. Divide by that area. You have an estimate of **average flow per mass of brain**, accumulated over minutes. [@4]
+**Fick’s principle · CBF ≈ Δq / ∫(Cₐ − Cᵥ) dt.** The numerator is the tracer gained per mass of brain during the test. The denominator is the shaded area between the arterial and jugular concentration curves over that same interval. Estimate the gain from equilibration and the tissue–blood partition coefficient. If flow stayed reasonably steady, dividing gives **average flow per mass of brain**. [@4,41]
 
 There is a reason the authors went to all that trouble to hold the subjects in the same state. A circulation that changes halfway through the measurement makes the arithmetic rather optimistic.
 
 </details>
 
-### How a reassuring average can fool you
-
-Here’s the particularly useful finding. Across the 37 symptomatic subjects, mean flow fell from 51 to 31.5 mL/100 g/min. The arterial–venous oxygen content difference widened from 5.80 to 9.20 mL/dL. Multiply each pair and divide by 100 for the unit conversion. You get roughly **2.96 and 2.90 mL O₂/100 g/min**. Those are products of group means, so they’re a check on the scale of the result. The investigators found no appreciable change in overall oxygen consumption. [@3]
+Now use the same accounting for oxygen. Across the 37 symptomatic subjects, mean flow fell from 51 to 31.5 mL/100 g/min. The arterial–venous oxygen content difference widened from 5.80 to 9.20 mL/dL. Multiply each pair and divide by 100 for the unit conversion. You get roughly **2.96 and 2.90 mL O₂/100 g/min**. Those are products of group means, so they’re a check on the scale of the result. The investigators found no appreciable change in overall oxygen consumption. [@3]
 
 The subjects were still symptomatic. A whole-brain average can look remarkably reassuring while a person in front of you has stopped following commands.
 
-<div class="bridge care" markdown="1">
-<div class="btag">Why you care</div>
+<div id="average-case" class="bridge bed" markdown="1">
+<div class="btag">Bed 6 · What a global average misses</div>
 
-A global measurement averages the threatened tissue together with everything else. If a new focal deficit appears despite a reassuring number, the exam still demands urgent evaluation. Ask which part of the brain the measurement actually represents. [@3,9,30]
+Even if we had a [whole-brain flow estimate](#fick-method), it could hide a poorly perfused region. We don’t have one. We do have serial exams. Compare his pupils and motor responses with his last reliable exam, accounting for sedation. A new focal change needs urgent evaluation. [@3,9,28]
+
+<a class="continueCase" href="#vent-case">Bed 6 · What changed on the ventilator? →</a>
 
 </div>
 
 ## Did the pressure change first, or did the ventilator? {#dynamics}
 
-A MAP that drifts down over ten minutes and the same drop over two heartbeats lead to very different experiments.
+Pull up the last hour in bed 6. Line up the arterial pressure, ICP, blood gases and ventilator changes. A MAP that drifts down over ten minutes and the same drop over two heartbeats lead to very different experiments.
 
 **Static autoregulation** compares flow once the system has had time to settle at different pressures. **Dynamic autoregulation** asks how flow responds while pressure is changing and during recovery. You can miss an impressive transient loss of flow by measuring only after it has recovered. You can also mistake the first second of an entirely reasonable response for failure. [@9,15,17]
 
@@ -285,17 +329,26 @@ The drop in pressure was similar. The vascular starting point was different. Wit
 <div id="vent-case" class="bridge bed" markdown="1">
 <div class="btag">Back to bed 6</div>
 
-Looking back over the previous hour, you see that arterial CO₂ and ICP both fell after a ventilator adjustment. **Did perfusion improve?** Lower CO₂ can constrict cerebral vessels, reducing blood volume and ICP while also reducing flow. Check the blood gas and the timing of the ventilator change before crediting the pressor. [@9,28]
+His arterial CO₂ and ICP both fell after a ventilator adjustment. **Did perfusion improve?** At a fixed MAP, lower ICP raises calculated CPP. But lower CO₂ can constrict vessels and increase CVR. If resistance rises proportionally more than CPP, [flow falls](#flow-case). Check the blood gas and timing before crediting the pressor. [@9,28,41]
 
-<a class="continueCase" href="#monitor-case">Bed 6 · Can the monitor tell us? →</a>
+<a class="continueCase" href="#doppler">Bed 6 · Could Doppler tell us which way flow went? →</a>
 
 </div>
 
-### The machine is measuring velocity
+### The machine is measuring velocity {#doppler}
 
-Volume flow equals **mean velocity × cross-sectional area**. If the insonated artery’s area stays constant, changes in velocity can track changes in flow. That assumption gets a workout when you manipulate CO₂.
+**Continuity · Q = v̄ × A.** Volume flow is the mean velocity across the lumen times its area (πr² for a circle). Transcranial Doppler measures velocity. To use a velocity trend as a flow trend, you’re counting on a stable vessel caliber and velocity profile. That assumption gets a workout when you change CO₂. [@9,41]
 
 Verbree and colleagues put volunteers in a 7-tesla magnet. At an end-tidal CO₂ increase of 15 mm Hg above baseline they observed an average MCA diameter increase of 6.8%. That sounds small until you square 1.068. It corresponds to roughly **14% more cross-sectional area** for a circular lumen. Even at unchanged mean velocity, flow could be higher. The smaller CO₂ challenge did not show the same clear caliber change. [@16]
+
+<div id="velocity-case" class="bridge bed" markdown="1">
+<div class="btag">Bed 6 · Same speed, same flow?</div>
+
+If his MCA velocity were unchanged after that ventilator adjustment, I’d still want the paired PaCO₂ values. The vessel’s area could have changed. We can’t use the volunteers’ percentage to correct his reading. [@9,16]
+
+<a class="continueCase" href="#monitor-case">Bed 6 · What about the monitor’s “optimal” CPP? →</a>
+
+</div>
 
 <details class="dig" markdown="1">
 <summary>For the person who ordered the transfer function analysis</summary>
@@ -308,7 +361,7 @@ Take simultaneous pressure and velocity recordings. Look at the oscillations the
 
 ## How far does the curve shift? {#hypertension}
 
-“The curve shifts to the right” usually ends this discussion on rounds. I’d like to know how far, which part, and whether it moved back after somebody finally got the patient’s prescriptions filled.
+Suppose his family tells you he usually runs high. “The curve shifts to the right” usually ends this discussion on rounds. I’d like to know how far, which part, and whether it moved back after somebody finally got the patient’s prescriptions filled.
 
 Strandgaard’s 1976 study is unusually helpful because it reports **two** pressures. One estimates where flow regulation begins to fail. The other is the lowest tolerated pressure where mild cerebral hypoperfusion symptoms appeared. The investigators used the cerebral arterial–venous oxygen difference to track changes in flow during pressure reduction, relying on sufficiently stable oxygen consumption. [@18]
 
@@ -333,12 +386,12 @@ That study tested a time course, population and endpoint. It did not establish t
 
 ## Same pressure drop. Same flow? {#experiment}
 
-Start with a healthy vessel, then switch to a large-vessel occlusion without moving the slider. Watch the space between the lumen and its maximum diameter. When that space disappears, what happens to flow?
+Imagine two regions in bed 6. One can still dilate. The other has lost that response. Leave the slider at −20% and switch from **Healthy adult** to **Severe TBI example**. Watch what happens to flow when the radius can’t change.
 
 <div class="bridge trap" markdown="1">
 <div class="btag">What this model leaves out</div>
 
-**A diagnosis doesn’t pick a curve.** The severe TBI button shows one pressure-passive region. Nearby tissue may still autoregulate, and the response can evolve over hours. Compare the healthy and passive examples as two possible responses in the same injured brain. The slider changes a local pressure gradient. It cannot tell you a patient’s MAP or CPP target. [@9,20,26,28]
+**A diagnosis doesn’t pick a curve.** The labels describe possible responses. They can coexist in one brain and change over hours. The slider changes a local pressure gradient. It cannot tell you a patient’s MAP or CPP target. [@9,20,26,28]
 
 </div>
 
@@ -378,7 +431,7 @@ COGiTATE then randomized 60 patients with traumatic brain injury. In the individ
 <div id="monitor-case" class="bridge bed" markdown="1">
 <div class="btag">Back to bed 6</div>
 
-A second monitor uses the relationship between arterial pressure and ICP to suggest an “optimal” CPP. Before changing the order, I’d ask to see the pressure range sampled, the raw signals and what changed in the room. A fitted minimum cannot establish that one region got enough blood, or that targeting the number improves recovery. [@20,21,22,26]
+His monitor suggests an “optimal” CPP from arterial pressure and ICP. Did its calculation span the transducer move or the ventilator change? Check the raw traces, reference levels and pressure range sampled. The display still hasn’t measured his CBF. A fitted minimum alone can’t justify changing his order. [@20,21,22,26]
 
 <a class="continueCase" href="#callback">Bed 6 · What do we tell the nurse? →</a>
 
@@ -386,7 +439,7 @@ A second monitor uses the relationship between arterial pressure and ICP to sugg
 
 ## The artery is open. How much pressure does the tissue need? {#stroke}
 
-Now leave the ICU for a moment. The ED calls about a large-vessel occlusion. Before recanalization, tissue downstream from an occlusion may rely on collateral routes. Pressure gets lost along those routes. The local resistance vessels may already be quite dilated. The arm cuff has no idea which side of the circle of Willis you are worried about. [@9,30]
+The next call is about a different patient with a large-vessel occlusion. In bed 6 we worried about a pressure difference between the heart and the head. Here we can lose pressure **inside** the head, along the collateral routes supplying tissue beyond the clot. The local resistance vessels may already be quite dilated. The arm cuff has no idea which side of the circle of Willis you are worried about. [@9,30]
 
 After recanalization, different regions can have residual obstruction, microvascular dysfunction, barrier injury and very different reserves.
 
@@ -420,11 +473,9 @@ HOPE came later. It tested a package of care by reperfusion grade, including sup
 
 </div>
 
-The graph has contributed everything it knows.
-
 ## Six calls where the distinction matters {#bedside}
 
-Listen for the assumption behind each question. Each question links to the relevant guide online.
+Take the question from bed 6 to the next call. **What did we measure, and what are we assuming about flow?** Each case links to its bedside guide.
 
 {{uses}}
 
@@ -442,7 +493,13 @@ Once CPP is sustained in his ordered range, review the trend, the neurologic exa
 
 {{handoff}}
 
-## What I’d like you to remember {#rounds}
+### Did his flow improve? {#recheck}
+
+The first change, **70 to 55**, corrected the transducer level. The second, **55 to 65**, came after treatment with both references at the tragus. That’s an **18% rise in CPP**. Go back to [CBF ≈ CPP / CVR](#flow-case). If resistance stayed fixed, flow rose about 18%. If resistance also rose 18%, flow stayed steady. [@9,41]
+
+**We met his pressure goal.** To say which way his flow went, we’d need more than the two pressures.
+
+## How the equations fit together in bed 6 {#rounds}
 
 {{takeaways}}
 
@@ -464,7 +521,7 @@ That ought to take care of the rest of rounds.
 
 **CBF · Cerebral blood flow.** Volume of blood passing through brain tissue per unit time, commonly expressed in mL/100 g/min. [@9]
 
-**Cerebrovascular resistance.** How much the vessels oppose flow. Estimated as driving pressure divided by flow. Reserve is how much further the vessels can adjust. [@9]
+**CVR · Cerebrovascular resistance.** Estimated as CPP divided by CBF in this model. At a [fixed CPP](#flow-case), higher resistance means lower flow. Reserve is how much further the vessels can adjust. [@9,41]
 
 **PaCO₂ · Arterial carbon dioxide tension.** The CO₂ value on the arterial blood gas. A fall can narrow cerebral vessels and reduce flow. [@9,15]
 
