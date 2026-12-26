@@ -1,0 +1,33 @@
+.physiology .heroimg .photo{width:100%;left:0;mix-blend-mode:normal}
+.physiology .photo span{right:0;bottom:10%}
+.physiology h1{font-size:clamp(46px,5.8vw,80px)}
+.physiology .heroimg img{padding-bottom:22px}
+.plate .photo img{border-radius:8px}
+.plan{display:block;width:100%;max-width:530px;margin:0 auto 14px;color:var(--ink);font:13px var(--sans)}
+.plan text{fill:currentColor}
+.plan .high{fill:var(--teal);font-weight:680}
+.plan .low{fill:var(--warm);font-weight:680}
+.plan .zone{fill:var(--soft);stroke:var(--teal)}
+.plan .wall{stroke:var(--mut);fill:none;stroke-width:1.6}
+.dial{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 8px}
+.dial label,.dial output,.measure{font:600 14px/1.36 var(--sans)}
+.dial output{color:var(--teal);font-size:16px;font-variant-numeric:tabular-nums}
+.dial input{width:100%;height:40px;grid-column:1/-1;margin:0 0 4px;accent-color:var(--teal);touch-action:pan-y}
+.switches{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.switches button{flex:1 1 auto;border-radius:7px;min-height:44px;font-size:14px;line-height:1.22;font-weight:600;padding:8px;background:var(--tint);border:1px solid var(--hair)}
+.switches button[aria-pressed=true]{color:var(--paper);background:var(--teal);border-color:var(--teal)}
+.measure{display:grid;grid-template-columns:minmax(96px,31%) 1fr 52px;gap:8px;align-items:center;margin:9px 0}
+.measure span,.measure i{display:block;height:13px;background:var(--track);border-radius:3px}
+.measure i,.amount i{background:var(--teal)}
+.measure.alt i,.amount i+ i{background:var(--warm)}
+.measure strong{text-align:right;font-variant-numeric:tabular-nums}
+.measure b{font-weight:540}
+.plate .result,.plate .law{padding:13px 16px;background:var(--soft);border-radius:8px;font:550 15px/1.52 var(--sans);font-variant-numeric:tabular-nums;margin:12px 0}
+.plate .law{background:var(--tint);text-align:center;font:600 17px/1.5 var(--sans)}
+.plate .subhead{font-weight:650;margin:17px 0 7px}
+.amount{height:26px;display:flex;background:var(--track);overflow:hidden;border-radius:4px;margin:7px 0}
+.amount i{display:block}
+.amount i+ i+ i{background:var(--blue)}
+.plate .fine{font-size:13px;color:var(--mut)}
+@media(max-width:700px){.physiology h1{font-size:43px}.measure{font-size:13px;grid-template-columns:minmax(80px,35%) 1fr 46px}.physiology .heroimg img{padding:3px 0 22px}}
+.amount.split i{background:var(--warm)}.amount.split i+i{background:var(--teal)}

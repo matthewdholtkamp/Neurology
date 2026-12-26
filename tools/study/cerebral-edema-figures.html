@@ -1,0 +1,77 @@
+<!-- block:reserve -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Anatomy · Axial schematic</span></div>
+  <h4>Look for the disappearing CSF</h4>
+  <svg role="img" aria-label="Earlier bilateral CSF spaces give way to narrowed right sulci, a compressed right ventricle and leftward midline shift." viewBox="0 0 350 212" class="plan"><g transform="translate(88 96)">
+<ellipse rx="72" ry="85" fill="var(--soft)" stroke="var(--mut)" stroke-width="2"/>
+<path d="M0 -81 V83" stroke="var(--mut)" stroke-dasharray="3 4"/>
+<path d="M0 -80Q0 0 0 80" class="wall"/>
+<g stroke="var(--ink)" fill="var(--ink)" stroke-width="3" stroke-linecap="round">
+<path d="M28 -19 Q9 -2 34 13L16 0Z M57 -50L44 -38 M68 -26L50 -20 M71 9L57 6 M60 44L44 38"/>
+<path d="M-28 -19 Q-9 -2 -34 13L-16 0Z M-57 -50L-44 -38 M-68 -26L-50 -20 M-71 9L-57 6 M-60 44L-44 38"/>
+</g><text y="106" text-anchor="middle">Earlier</text><text class="high" x="-48" y="6">R</text></g><g transform="translate(261 96)">
+<ellipse rx="72" ry="85" fill="var(--soft)" stroke="var(--mut)" stroke-width="2"/>
+<path d="M0 -81 V83" stroke="var(--mut)" stroke-dasharray="3 4"/>
+<path d="M0 -80Q34 0 0 80" class="wall"/>
+<g stroke="var(--ink)" fill="var(--ink)" stroke-width="3" stroke-linecap="round">
+<path d="M28 -19 Q9 -2 34 13L16 0Z M57 -50L44 -38 M68 -26L50 -20 M71 9L57 6 M60 44L44 38"/>
+<path d="M6 -16L8 9" stroke-width="1.6"/>
+</g><text y="106" text-anchor="middle">Hour 30 · Shift</text><text class="high" x="-48" y="6">R</text></g></svg>
+  <figcaption>The shapes and short lines within each hemisphere represent CSF. The dashed line marks the original midline. Drawings are schematic and cannot be used to measure shift. [@3]</figcaption>
+</figure>
+
+<!-- block:wall -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Microanatomy</span></div>
+  <h4>Between cells or through them?</h4>
+  <button type="button" class="photo" aria-label="Enlarge diagram"><img src="../../assets/physiology/cerebral-edema.svg" alt="Tight junction at the seam of two blue endothelial cells. A small vesicle crosses within the right cell."><span aria-hidden="true">⤢</span></button>
+  <figcaption>Blood above, brain below. The pale bridges mark a tight junction. The green endfeet lie outside the vascular lining. Original illustration, with pericytes omitted for clarity. [@5,6,7]</figcaption>
+</figure>
+
+<!-- block:balance -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Water only</span></div>
+  <h4>Which move adds volume?</h4>
+  <div class="dial"><label for="redistribute">Move into cells · mL</label><output for="redistribute">10</output><input type="range" id="redistribute" min="0" max="15" step="1" value="10"></div><div class="dial"><label for="influx">Enter tissue from outside · mL</label><output for="influx">0</output><input type="range" id="influx" min="0" max="20" step="1" value="0"></div>
+<div class="fine">Inside cells · Teal / Outside cells · Rust</div><div class="amount" aria-hidden="true"><i></i><i></i></div>
+<div class="result" aria-live="polite">90 mL inside + 10 mL outside = 100 mL total.</div>
+  <figcaption>Start with 80 mL inside and 20 mL outside cells. New fluid enters extracellular space here. Gray is unused chart scale up to 120 mL. This fictional water budget excludes solids, blood and ventricular CSF. [@9,10]</figcaption>
+</figure>
+
+<!-- block:types -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Mechanisms · Overlap expected</span></div>
+  <h4>Ask three different questions</h4>
+  <div class="subhead">Cytotoxic · Where is the water?</div>More of it is inside cells. The tissue can still weigh the same.
+<div class="subhead">Ionic · Did more fluid arrive?</div>Ions and water enter tissue. Large proteins can still be largely excluded.
+<div class="subhead">Vasogenic · What else crossed?</div>Plasma proteins and fluid reach extracellular tissue.
+  <figcaption>A map of mechanisms. Different regions can give different answers at the same time. [@7,8,9]</figcaption>
+</figure>
+
+<!-- block:aqp -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Experiment · Mouse models</span></div>
+  <h4>Delete aquaporin-4</h4>
+  <div class="switches" data-switch="aqp" role="group" aria-label="Choose a mouse experiment"><button type="button" aria-pressed="true">Water intoxication</button><button type="button" aria-pressed="false">Vasogenic edema</button></div><div class="result" aria-live="polite">Less swelling after acute water loading in mice lacking the channel. Water entry was a problem here.</div>
+  <figcaption>The direction reverses in models where clearance of extracellular fluid matters. The experiments differ in injury mechanism. Neither establishes a treatment for stroke. [@11,12]</figcaption>
+</figure>
+
+<!-- block:osm -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Ideal solution</span></div>
+  <h4>The barrier gets a vote</h4>
+  <div class="law">Δπ effective ≈ σ × 19.33 × ΔC</div>
+<div class="dial"><label for="delta">Blood minus tissue · mOsm/L</label><output for="delta">1</output><input type="range" id="delta" min="0" max="3" step="0.5" value="1"></div><div class="dial"><label for="sigma">Reflection coefficient σ</label><output for="sigma">1</output><input type="range" id="sigma" min="0" max="1" step="0.1" value="1"></div>
+<div class="result" aria-live="polite">19.3 mm Hg of effective osmotic pressure difference.</div>
+  <figcaption>Model at 37°C. At half reflection a 1 mOsm/L difference gives about 9.7 mm Hg. At zero reflection this solute contributes none. This is neither an ICP prediction nor a sodium prescription. [@13,14]</figcaption>
+</figure>
+
+<!-- block:survival -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Three trials · One year</span></div>
+  <h4>Who is included in “better”?</h4>
+  <div class="subhead">Alive</div><div class="measure "><b>Surgery</b><span><i style="width:78%"></i></span><strong>78%</strong></div><div class="measure alt"><b>Medical</b><span><i style="width:29%"></i></span><strong>29%</strong></div>
+<div class="subhead">Alive with mRS 0–4</div><div class="measure "><b>Surgery</b><span><i style="width:75%"></i></span><strong>75%</strong></div><div class="measure alt"><b>Medical</b><span><i style="width:24%"></i></span><strong>24%</strong></div>
+<div class="subhead">Alive with mRS 0–3</div><div class="measure "><b>Surgery</b><span><i style="width:43%"></i></span><strong>43%</strong></div><div class="measure alt"><b>Medical</b><span><i style="width:21%"></i></span><strong>21%</strong></div>
+  <figcaption>Pooled trials, 93 patients aged 18–60 treated within 48 hours. Bars run from 0 to 100%. Each successive endpoint is contained in the one above. Never add these rows. The bottom row still includes some people needing help. [@16]</figcaption>
+</figure>

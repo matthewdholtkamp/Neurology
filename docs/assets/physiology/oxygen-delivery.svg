@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 460" width="990" height="690" role="img">
+<title>Oxygen leaves hemoglobin, crosses a capillary and enters tissue</title>
+<defs>
+  <radialGradient id="tissue"><stop stop-color="#183b54"/><stop offset="1" stop-color="#050b15"/></radialGradient>
+  <linearGradient id="blood" x2="0" y2="1"><stop stop-color="#722d40"/><stop offset=".48" stop-color="#481f32"/><stop offset="1" stop-color="#312334"/></linearGradient>
+  <radialGradient id="rbc"><stop stop-color="#97303d"/><stop offset=".76" stop-color="#ff725c"/><stop offset="1" stop-color="#c04647"/></radialGradient>
+  <g id="red"><ellipse rx="43" ry="24" fill="url(#rbc)" stroke="#ff9683" stroke-width="2"/><ellipse rx="24" ry="10" fill="#942b3b" opacity=".46"/></g>
+  <marker id="arr" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5 0 5Z" fill="#fee59f"/></marker>
+</defs>
+<style>text{fill:#e1eef6;font:500 21px Helvetica,Arial,sans-serif}.a{fill:#78e2d1}.b{fill:#ffaf93}.line{fill:none;stroke:#a7bfcf;stroke-width:1.5}.dir{fill:none;stroke:#fee59f;stroke-width:3;marker-end:url(#arr)}</style>
+<rect width="660" height="460" fill="url(#tissue)"/>
+
+<rect x="18" y="80" width="624" height="154" rx="68" fill="url(#blood)" stroke="#b5565b" stroke-width="5"/>
+<use href="#red" transform="translate(117 162) rotate(30)"/><use href="#red" transform="translate(238 133) rotate(-12)"/><use href="#red" transform="translate(339 189) rotate(-16)"/><use href="#red" transform="translate(464 131) rotate(23)"/><use href="#red" transform="translate(557 168) rotate(-28)"/>
+<path class="dir" d="M263 47H403"/>
+<path class="dir" d="M126 197Q133 278 265 310"/>
+<path class="dir" d="M306 219L309 293"/>
+<path class="dir" d="M477 183Q465 270 371 300"/>
+<text x="35" y="55" class="b">Arterial side</text><text x="495" y="55">Venous side</text>
+<circle r="5" fill="#ffe7a2" cx="63" cy="107"/><circle r="5" fill="#ffe7a2" cx="110" cy="160"/><circle r="5" fill="#ffe7a2" cx="157" cy="108"/><circle r="5" fill="#ffe7a2" cx="120" cy="161"/><circle r="5" fill="#ffe7a2" cx="167" cy="109"/><circle r="5" fill="#ffe7a2" cx="214" cy="162"/><circle r="5" fill="#ffe7a2" cx="177" cy="110"/><circle r="5" fill="#ffe7a2" cx="224" cy="163"/><circle r="5" fill="#ffe7a2" cx="271" cy="111"/><circle r="5" fill="#ffe7a2" cx="234" cy="164"/><circle r="5" fill="#ffe7a2" cx="281" cy="112"/><circle r="5" fill="#ffe7a2" cx="328" cy="165"/><circle r="5" fill="#ffe7a2" cx="291" cy="113"/><circle r="5" fill="#ffe7a2" cx="338" cy="166"/><circle r="5" fill="#ffe7a2" cx="385" cy="114"/><circle r="5" fill="#ffe7a2" cx="348" cy="167"/><circle r="5" fill="#ffe7a2" cx="395" cy="115"/><circle r="5" fill="#ffe7a2" cx="442" cy="168"/><circle r="5" fill="#ffe7a2" cx="405" cy="116"/>
+<g transform="translate(330 352) rotate(-9)">
+<rect x="-125" y="-40" rx="40" width="250" height="80" stroke="#6ce2cf" stroke-width="4" fill="#124a57"/>
+<path d="M-99 14Q-77 49 -73 -7T-44 -5T-11 2T26 0T56 6T87 -2L96 10" fill="none" stroke="#7edec9" stroke-width="5"/>
+</g>
+<text x="41" y="313" fill="#fee59f">O₂</text><text x="360" y="434" class="a">Mitochondrion</text>
+<path class="line" d="M411 411L399 381"/>
+
+</svg>

@@ -2,6 +2,7 @@
 title: Intracranial pressure and the Monro–Kellie doctrine
 description: "A new fixed pupil with an ICP of 18. The history and mechanics of compensation, the limits of a single probe and three different questions about taking off the bone flap."
 template: intracranial-pressure.html
+updated: 26 December 2026
 aliases: [Monro Kellie, Monro-Kellie doctrine, Monro Kellie hypothesis, pressure volume curve, intracranial compliance]
 study_sections:
   - {id: call, label: The overnight call, short: ICU call, group: At the bedside}
@@ -23,7 +24,7 @@ study_sections:
 
 ## “His ICP is 18. Do you still want neurosurgery?” {#call}
 
-At 1:40 a.m. the nurse calls about a 43-year-old man with a severe traumatic brain injury. He’s intubated. The first CT showed a small **left acute subdural hematoma**. A probe in his right frontal lobe has been reading 16 to 18 all night.
+At 1:40 a.m. the nurse calls about a 43-year-old man with a severe traumatic brain injury (TBI). He’s intubated. The first CT showed a small **left acute subdural hematoma**. The right frontal probe has reported an intracranial pressure (ICP) of 16 to 18 mm Hg all night.
 
 {{vitals}}
 
@@ -62,7 +63,7 @@ Neurosurgery is moving him to the OR. The right frontal reading is still 18. The
 
 Start in Edinburgh in 1783. Alexander Monro *secundus* had a rigid case of bone, a brain that was very difficult to compress, and a problem. If arterial blood kept entering this space, what made room for it? He argued that the amount of blood in the head must stay nearly constant. Blood entering on one side of the circulation required blood to leave on the other. [@6,7]
 
-That sounds familiar until you look at the noun. **Blood.** The part of the modern lecture where we confidently displace cerebrospinal fluid comes later. Monro knew the ventricles very well. Getting an anatomical structure named after you apparently does not guarantee it a seat in your mathematical model. [@7,10]
+That sounds familiar until you look at the noun. **Blood.** The part of the modern lecture where we confidently displace cerebrospinal fluid (CSF) comes later. Monro knew the ventricles very well. Getting an anatomical structure named after you apparently does not guarantee it a seat in your mathematical model. [@7,10]
 
 ### November 1821, near Leith
 
@@ -96,11 +97,13 @@ For the next few minutes, assume a closed adult skull. Count the new subdural se
 
 The equation is bookkeeping. It contains no term for pressure. To get pressure out of it, we need to know how difficult it is to displace the next bit of fluid.
 
+Bed 4 has a new clot. What could leave the skull to make room for it? Try displacing CSF and venous blood below. The 20 mL collection is a teaching example. We have no volume measurement for his clot.
+
 {{budget}}
 
 ### The part of the container below the neck
 
-Cerebrospinal fluid (CSF) can move through the foramen magnum into the spinal subarachnoid space. That buys room in the skull before the body has absorbed a drop. Venous blood can also leave, provided the pressure gradient and outflow path permit it. Both processes have limits. [@11,12]
+CSF can move through the foramen magnum into the spinal subarachnoid space. That buys room in the skull before the body has absorbed a drop. Venous blood can also leave, provided the pressure gradient and outflow path permit it. Both processes have limits. [@11,12]
 
 In 1975 Marmarou, Shulman and LaMorgese separated the cranial and spinal contributions experimentally in ventilated cats. They asked two questions that are easy to accidentally merge. Where could they accommodate extra volume? Where was fluid being absorbed?
 
@@ -122,7 +125,7 @@ Marmarou’s group modeled the pressure response to changing CSF volume. One use
 
 {{pvi}}
 
-Try a PVI of 25 mL. Add 5 mL starting at 10 mm Hg, then at 25. You get about **16** and **40** respectively. Same relative increase. The second patient pays an extra 15 mm Hg for a change that cost the first patient about six.
+With a PVI of 25 mL, the same 5 mL takes the first pressure from **10 to 15.8** and the second from **25 to 39.6 mm Hg**. The rises are **5.8 and 14.6 mm Hg**. The percentage change is the same. How much room does bed 4 have left? His reading of 18 alone can’t tell us.
 
 That’s how a single flat-looking trend can be misleading. Pressure can stay modest while compensatory space disappears. By the time the trace turns up sharply, the process consuming space may have been going on for hours.
 
@@ -140,9 +143,11 @@ Early in systole, blood is entering faster than it leaves. Intracranial blood vo
 
 *For the same volume excursion* is doing most of the work in that sentence. Someone just changed the norepinephrine. You no longer know whether the input stayed the same.
 
+Read one heartbeat from left to right. **P1** is the early percussion peak, **P2** the tidal peak and **P3** the later dicrotic peak. Which one is tallest? Switch to the merged waveform and try again. [@17]
+
 {{pulse}}
 
-The familiar labels are P1, the early percussion peak, P2, the tidal peak, and P3, the later dicrotic peak. A rising P2 relative to P1 can accompany reduced compensatory reserve. The peaks can merge. The arterial pulse, vascular tone and recording system all influence the shape. There’s no conversion factor from “P2 looks enormous” to milliliters of remaining reserve. [@16,17]
+A rising P2 relative to P1 can accompany reduced compensatory reserve. The peaks can merge. The arterial pulse, vascular tone and recording system all influence the shape. There’s no conversion factor from “P2 looks enormous” to milliliters of remaining reserve. [@16,17]
 
 **At the bedside**, pull up the arterial waveform alongside the ICP trace. Compare with an earlier segment at similar blood pressure and ventilation. Check the signal and drainage state. A changing waveform warrants another look at the patient. It cannot select an osmotic agent or an operation. [@17,20,28]
 
@@ -185,9 +190,9 @@ The fourth-edition Brain Trauma Foundation guideline recommends treating pressur
 Güiza and colleagues plotted intensity against duration. In their adult data, episodes above 20 lasting longer than 37 minutes were associated with worse outcomes. Higher pressures carried unfavorable associations at shorter durations. That 37-minute observation has occasionally tempting implications for the person holding the pager. Resist them. The study did not test a 36-minute grace period. [@19]
 
 <details class="dig" markdown="1">
-<summary>What if CPP is 65 the whole time?</summary>
+<summary>What if cerebral perfusion pressure (CPP) stays at 65?</summary>
 
-At a MAP of 83 and ICP of 18, the calculated CPP is 65. At a MAP of 95 and ICP of 30, it is also 65. Both calculations assume the same cranial reference. The second patient still has substantial intracranial hypertension. And a global gradient tells you little about tissue being displaced at the edge of a mass. [@3,4,27]
+At a mean arterial pressure (MAP) of 83 and ICP of 18, the calculated CPP is 65. At a MAP of 95 and ICP of 30, it is also 65. Both calculations assume the same cranial reference. The second patient still has substantial intracranial hypertension. And a global gradient tells you little about tissue being displaced at the edge of a mass. [@3,4,27]
 
 [Revisit the transducer argument in Chapter 1](cerebral-autoregulation.md#dogma)
 
@@ -201,7 +206,7 @@ Second, find the stopcocks. A conventional open, fluid-coupled drain allows flow
 
 {{drain}}
 
-**Give the reference with the reading.** In our supine, head-up examples, the EVD reference and the arterial transducer used for CPP are at the tragus. The prescribed drainage height sits relative to that reference. A parenchymal probe such as the one in bed 4 measures at its tip. There is no external fluid column to relevel on that probe. [@20,27,31]
+**Give the reference with the reading.** In our supine, head-up examples, the EVD reference and the arterial transducer used to calculate cerebral perfusion pressure are at the tragus. The prescribed drainage height sits relative to that reference. A parenchymal probe such as the one in bed 4 measures at its tip. There is no external fluid column to relevel on that probe. [@20,27,31]
 
 If the drain abruptly goes quiet and the patient is harder to wake, assess the patient and call neurosurgery immediately. Check the prescribed setup, leveling, kinks, stopcocks, output trend and waveform with the bedside team. A quiet chamber could mean low driving pressure or an obstructed catheter. Don’t improvise a flush or a height change to find out. [@1,20]
 

@@ -3,6 +3,22 @@
 'use strict';
 const $ = id => document.getElementById(id);
 const all = selector => [...document.querySelectorAll(selector)];
+// Return a model to the worked example without losing the reader's place.
+all('figure.plate').forEach(fig=>{
+  if (!fig.querySelector('.dial, #csf, #volume-step, #drain-height')) return;
+  const inputs=[...fig.querySelectorAll('input[type=range]')];
+  const reset=document.createElement('button');
+  reset.type='button';
+  reset.className='reset-model';
+  reset.textContent='Reset example';
+  reset.setAttribute('aria-label','Reset example · '+fig.querySelector('h4').textContent);
+  reset.onclick=()=>{
+    inputs.forEach(el=>{el.value=el.defaultValue});
+    fig.querySelector('[data-mode] button')?.click();
+    inputs[0].dispatchEvent(new Event('input',{bubbles:true}));
+  };
+  fig.querySelector('figcaption').before(reset);
+});
 const els=all('article > section'),navlinks=all('.toc a');
 let mark=-1;
 function highlight(){

@@ -1,0 +1,75 @@
+<!-- block:docket -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Fictional case · 6 a.m.</span></div>
+  <h4>Ten hours since last known well</h4>
+  <div class="law">Left M1 occlusion · ASPECTS 5<br>Prestroke disability score 0</div>
+<div class="subhead">Automated CT perfusion report</div>
+Estimated core <b>78 mL</b><br>Delayed perfusion <b>150 mL</b>
+  <figcaption>These are two measurements of overlapping territory. Adding them would give a very large, entirely fictional third measurement. [@1,10]</figcaption>
+</figure>
+
+<!-- block:pial -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Anatomy · Surface vessels</span></div>
+  <h4>Enter the threatened territory from above</h4>
+  <button type="button" class="photo" aria-label="Enlarge diagram"><img src="../../assets/physiology/ischemic-penumbra.svg" alt="Flow from a neighboring artery enters a distal branch above the clot through a pial connection."><span aria-hidden="true">⤢</span></button>
+  <figcaption>Gold arrows show directions of flow. A surface connection can supply distal branches without reopening the main artery. Simplified illustration, with the deep perforating circulation omitted. [@6]</figcaption>
+</figure>
+
+<!-- block:circuit -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · One connection</span></div>
+  <h4>How much pressure is left across the detour?</h4>
+  <div class="dial"><label for="donor">Donor pressure · mm Hg</label><output for="donor">55</output><input type="range" id="donor" min="25" max="65" step="5" value="55"></div><div class="dial"><label for="resist">Resistance · relative units</label><output for="resist">2</output><input type="range" id="resist" min="1" max="5" step="0.5" value="2"></div>
+<div class="amount" aria-hidden="true"><i></i></div><div class="result" aria-live="polite">55 − 25 = 30 mm Hg. Flow index 15.</div>
+  <figcaption>Recipient pressure stays at 25 mm Hg. Index scale 0–40 arbitrary flow units. Double the resistance at the same gradient and flow halves. No pressure target or estimate of patient flow. [@6]</figcaption>
+</figure>
+
+<!-- block:phases -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · CTA timing</span></div>
+  <h4>A branch can be late to the picture</h4>
+  <div class="switches" data-switch="phase" role="group" aria-label="Select CTA phase"><button type="button" aria-pressed="true">Arterial</button><button type="button" aria-pressed="false">Later</button><button type="button" aria-pressed="false">Latest</button></div>
+<svg role="img" aria-label="Schematic vessel filling on successive CTA images. Left distal branches become visible late despite persistent M1 blockage." viewBox="0 0 350 203" class="plan"><g transform="translate(92 91)"><circle r="74" fill="var(--tint)" stroke="var(--hair)"/><path stroke="var(--teal)" fill="none" stroke-width="5" d="M0 55V28l-28 -25l-16 -43M-26 6L-55 -7M-36 -13L-25 -44M0 28L31 2L49 -24M30 3L53 4M0 28V-21l12 -29" /><text text-anchor="middle" y="98">Right · Reference</text></g>
+<g transform="translate(257 91)"><circle r="74" fill="var(--tint)" stroke="var(--hair)"/><path stroke="var(--teal)" fill="none" stroke-width="5" d="M0 55V28l-28 -25l-16 -43M-26 6L-55 -7M-36 -13L-25 -44M0 28L31 2L49 -24M30 3L53 4M0 28V-21l12 -29" id="late" opacity=".14"/><path d="M0 55V37" stroke="var(--teal)" stroke-width="5"/><path d="M-7 36H7" stroke="var(--warm)" stroke-width="8"/><text text-anchor="middle" y="98">Left · M1 clot</text></g></svg>
+<div class="result" aria-live="polite">Early. Few left-sided branches are visible. Timing and poor filling are hard to separate.</div>
+  <figcaption>More visible vessels indicate greater contrast opacification. This two-territory cartoon shows the timing problem. It does not assign a collateral grade. The orange mark stays in place. [@7]</figcaption>
+</figure>
+
+<!-- block:scan -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Published CT perfusion · Separate patient</span></div>
+  <h4>Two masks on one set of slices</h4>
+  <button type="button" class="photo" aria-label="Enlarge published CT perfusion"><img src="../../assets/clinical/stroke-ct-perfusion.jpg" alt="Matched CT slices with small pink low-flow regions on the left panel and larger green delayed regions on the right panel."><span aria-hidden="true">⤢</span></button>
+  <figcaption><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10378392/#diagnostics-13-02425-f001">Mangiardi et al. © 2023, Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Unchanged. Pink 15 mL, green 160 mL. The volume difference is 145 mL. This is a different scan from the transfer case. [@13]</figcaption>
+</figure>
+
+<!-- block:bolus -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Quality check</span></div>
+  <h4>Did we capture the whole bolus?</h4>
+  <div class="switches" data-switch="bolus" role="group" aria-label="Select scan duration"><button type="button" aria-pressed="true">Complete</button><button type="button" aria-pressed="false">Stopped early</button></div>
+<svg role="img" aria-label="Illustrative attenuation curve. Ending acquisition before contrast has washed out loses the descending limb." viewBox="0 0 350 163" class="plan"><path d="M29 21V131H332" class="wall"/><text x="34" y="16">Tissue enhancement</text><text x="235" y="151">Time →</text><path d="M30 125H53Q77 125 96 60T160 74" stroke="var(--teal)" fill="none" stroke-width="4"/><path id="tail" d="M160 74Q202 130 327 125" stroke="var(--teal)" fill="none" stroke-width="4"/><path id="stop" d="M0 28V131" transform="translate(327)" stroke="var(--warm)" stroke-width="2" stroke-dasharray="5 4"/></svg>
+<div class="result" aria-live="polite">Complete acquisition. The signal is back near its starting value.</div>
+  <figcaption>The vertical dashed line marks the end of acquisition. Axes are illustrative. This shows a raw tissue curve, not a Tmax calculation. In practice review arterial and venous curves and the source images too. [@9,10]</figcaption>
+</figure>
+
+<!-- block:mismatch -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Historical trial criteria</span></div>
+  <h4>Change one volume. Keep the time fixed.</h4>
+  <div class="dial"><label for="core">Estimated core · mL</label><output for="core">78</output><input type="range" id="core" min="0" max="160" step="1" value="78"></div><div class="dial"><label for="delay">Delayed volume · mL</label><output for="delay">150</output><input type="range" id="delay" min="0" max="220" step="1" value="150"></div>
+<div class="fine">Core · Rust / Remaining delayed volume · Teal</div><div class="amount split" aria-hidden="true"><i></i><i></i></div>
+<div class="result" aria-live="polite">72 mL mismatch. Ratio 1.92. Core exceeds the trial limit.</div>
+  <figcaption>Assume nested masks, fixed scale 0–220 mL. DEFUSE 3 required core below 70 mL, difference at least 15 mL and ratio at least 1.8 plus additional eligibility criteria. Compare unrounded values. This historical exercise never determines transfer eligibility. [@1,15]</figcaption>
+</figure>
+
+<!-- block:outcomes -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Randomized trials · Independence at 90 days</span></div>
+  <h4>Similar endpoint, different people</h4>
+  <div class="subhead">DAWN · Clinical deficit and core</div><div class="measure "><b>EVT group</b><span><i style="width:49%"></i></span><strong>49%</strong></div><div class="measure alt"><b>Control</b><span><i style="width:13%"></i></span><strong>13%</strong></div>
+<div class="subhead">DEFUSE 3 · Perfusion mismatch</div><div class="measure "><b>EVT group</b><span><i style="width:45%"></i></span><strong>45%</strong></div><div class="measure alt"><b>Control</b><span><i style="width:17%"></i></span><strong>17%</strong></div>
+<div class="subhead">SELECT2 · Large ischemic injury</div><div class="measure "><b>EVT group</b><span><i style="width:20%"></i></span><strong>20%</strong></div><div class="measure alt"><b>Control</b><span><i style="width:7%"></i></span><strong>7%</strong></div>
+  <figcaption>Modified Rankin Scale 0–2. Each bar spans 0–100%. Intervention included medical management. Compare the two arms of each trial separately. These percentages cannot tell us how the same patient would fare under a different entry rule. [@14,15,17]</figcaption>
+</figure>

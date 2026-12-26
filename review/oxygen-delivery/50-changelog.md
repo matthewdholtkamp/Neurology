@@ -1,0 +1,23 @@
+# Chapter 04 · Cerebral oxygen delivery · Editorial changelog
+
+26 December 2026 · Local draft. No website publication or clinical verification.
+
+Wrote the bed 12 case. Placed the deficit and reassessment before the oxygen calculation. Separated measured saturation from assumed arterial gases and regional flow. Added the PET comparison, two distinct animal endpoints, the differing trial definitions and the 2026 synthesis.
+
+## Case review
+
+Secured aneurysm, day seven → normal conversation at 02:00, aphasia and drift at 02:15 with Hb 8.3 → parallel evaluation shows left-sided narrowing → ongoing treatment, naming improves but drift persists → reassess urgently without defaulting to a standing Hb goal.
+
+If blood loss and shock emerge, activate hemorrhage resuscitation. If a deficit resolves before an hour, still investigate it.
+
+## Verification
+
+Strict MkDocs build passed. All 88 pages passed the bedside linter, which skips the study narrative. The chapter checker found no structural issues in either the build or the local package. The rendered site had 6,794 internal link occurrences, no invalid targets and no duplicate IDs. Search returned identical leaders for 25 queries at both tested widths.
+
+Browser walkthrough of the full text and 4 disclosures plus the separate case path.
+
+**Patient path**  call → change → scan-case → blood-case → trials → callback.
+
+All 18 source dialogs and 1 zoomable images opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
+
+**Clinician review still needed.** AHA/ASA aneurysmal SAH monitoring and treatment recommendations. The subsequent transfusion trials address a different question. Verify hemodynamic escalation, blood bank protocol and treatment of a persisting deficit with the local neurovascular team.

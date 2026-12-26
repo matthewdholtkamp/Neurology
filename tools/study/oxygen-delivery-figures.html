@@ -1,0 +1,62 @@
+<!-- block:timeline -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Case clock · Day seven</span></div>
+  <h4>When did language change?</h4>
+  <svg role="img" aria-label="Normal language at 2 a.m. Deficit detected at 2:15. Evaluate immediately." viewBox="0 0 350 112" class="plan"><path d="M20 55H329" class="wall"/><circle cx="30" cy="55" r="6" fill="var(--teal)"/><circle cx="168" cy="55" r="6" fill="var(--warm)"/><text x="20" y="19">2 a.m.</text><text x="20" y="38">Naming intact</text><text x="157" y="19">2:15</text><text x="157" y="38">Aphasia and drift</text><path class="wall" d="M168 55v19h143"/><text x="159" y="96" class="low">Evaluate immediately</text></svg>
+  <figcaption>The last normal conversation anchors the emergency timeline. An hour-long research criterion is for classifying the episode later. [@1,2,3]</figcaption>
+</figure>
+
+<!-- block:content -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Content</span></div>
+  <h4>Saturation stays at 100%</h4>
+  <div class="dial"><label for="hb">Hemoglobin · g/dL</label><output for="hb">8.3</output><input type="range" id="hb" min="6" max="16" step="0.1" value="8.3"></div><div class="dial"><label for="po">PaO₂ · mm Hg</label><output for="po">100</output><input type="range" id="po" min="100" max="400" step="10" value="100"></div>
+<div class="fine">Hemoglobin-bound · Teal / Dissolved · Rust</div><div class="amount" aria-hidden="true"><i></i><i></i></div><div class="result" aria-live="polite">11.12 bound + 0.30 dissolved = 11.42 mL O₂/dL.</div>
+  <figcaption>At Hb 8.3, tripling PaO₂ from 100 to 300 adds just 0.60 mL O₂/dL in this model. The full scale is 24 mL/dL. Illustrative inputs only. No change to ventilation is implied. [@4]</figcaption>
+</figure>
+
+<!-- block:delivery -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Extraction</span></div>
+  <h4>Can delivery cover demand?</h4>
+  <div class="dial"><label for="cbf">Flow · mL/100 g/min</label><output for="cbf">50</output><input type="range" id="cbf" min="10" max="70" step="1" value="50"></div><div class="dial"><label for="met">Assumed use · mL O₂/100 g/min</label><output for="met">3</output><input type="range" id="met" min="1" max="5" step="0.1" value="3"></div>
+<div class="amount" aria-hidden="true"><i></i><i></i></div><div class="result" aria-live="polite">Delivery 5.71. Required extraction 53%.</div>
+  <figcaption>Separate model with fixed content 11.42 mL/dL. Below 100%, teal is the required share of delivery. Above 100%, the bar shows total demand and rust marks the unmet share. A mathematically possible fraction can still be physiologically unattainable. [@4,5,7]</figcaption>
+</figure>
+
+<!-- block:venous -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Fick principle</span></div>
+  <h4>What left in the vein?</h4>
+  <div class="switches" data-switch="venous" role="group" aria-label="Venous oxygen content"><button type="button" aria-pressed="true">Vein · 8 mL/dL</button><button type="button" aria-pressed="false">Vein · 6 mL/dL</button></div><div class="law">Artery · 12 mL/dL<br>Flow · 50 mL/100 g/min</div><div class="result" aria-live="polite">4 mL/dL removed. OEF 33%. CMRO₂ 2 mL O₂/100 g/min.</div>
+  <figcaption>Hold delivery at 6 mL O₂/100 g/min. At a venous content of 6 mL/dL, half the oxygen was extracted and use rises to 3. Assume steady state and a vein draining just this region. [@5,7]</figcaption>
+</figure>
+
+<!-- block:thresholds -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Animal studies</span></div>
+  <h4>Which endpoint, after how long?</h4>
+  <div class="switches" data-switch="thresholds" role="group" aria-label="Animal model and duration"><button type="button" aria-pressed="true">Baboon cortex</button><button type="button" aria-pressed="false">Monkeys · 2–3 h</button><button type="button" aria-pressed="false">Monkeys · Permanent</button></div>
+<svg role="img" aria-label="Flow estimates for different endpoints. The study, duration and endpoint are also listed below." viewBox="0 0 350 103" class="plan"><path d="M18 70H330" class="wall"/><text text-anchor="middle" x="18" y="91">0</text><text text-anchor="middle" x="122" y="91">10</text><text text-anchor="middle" x="226" y="91">20</text><text text-anchor="middle" x="330" y="91">30</text><g id="marker"><rect y="42" height="24" x="170" width="7" fill="var(--teal)"/><text x="174" text-anchor="middle" y="30" class="high">Response lost ≈15</text></g></svg>
+<div class="result" aria-live="polite">Baboon cortex. Evoked response failed around 15. A major potassium rise occurred at lower flows, median near 6.</div>
+  <figcaption>Local flow in mL/100 g/min. Awake monkeys showed reversible paralysis below about 23. Damage occurred below roughly 10–12 with 2–3 hours of occlusion and 17–18 with permanent occlusion. The shaded marks are reported estimates, not confidence bands or bedside thresholds. [@9,10]</figcaption>
+</figure>
+
+<!-- block:pet -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Oxygen-15 PET · Eight patients</span></div>
+  <h4>An average hides the narrowed artery</h4>
+  <svg role="img" aria-label="Global delivery rose from 4.8 to 5.7 mL oxygen per 100 grams per minute after one unit." viewBox="0 0 350 105" class="plan"><text x="4" y="27">Before</text><rect width="115.19999999999999" x="113" y="15" height="14" fill="var(--warm)" rx="3"/><text x="235.2" y="27">4.8</text><text x="4" y="60">After</text><rect width="136.8" x="113" y="48" height="14" fill="var(--teal)" rx="3"/><text x="256.8" y="60">5.7</text><text x="113" y="91">mL O₂/100 g/min</text></svg>
+<div class="subhead">Reported change in delivery</div><div class="measure "><b>Whole brain</b><span><i style="width:18%"></i></span><strong>18%</strong></div><div class="measure alt"><b>Vasospasm regions</b><span><i style="width:10%"></i></span><strong>10%</strong></div>
+  <figcaption>Bar lengths in the upper plot begin at zero. Percentage bars span 0–100%. The authors reported an 18% mean increase globally and 10% in vasospasm territories. Regional flow fell 7% there. Rounded means cannot reconstruct a paired analysis. [@11]</figcaption>
+</figure>
+
+<!-- block:trials -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Randomized trials · Within-study comparisons</span></div>
+  <h4>Three definitions of unfavorable</h4>
+  <div class="subhead">SAHARA · Aneurysmal SAH · 12 months</div><div class="measure "><b>≤10</b><span><i style="width:33.5%"></i></span><strong>33.5%</strong></div><div class="measure alt"><b>≤8 optional</b><span><i style="width:37.7%"></i></span><strong>37.7%</strong></div><div class="fine">Modified Rankin Scale 4–6.</div>
+<div class="subhead">TRAIN · Mixed brain injury · 180 days</div><div class="measure "><b>&lt;9</b><span><i style="width:62.6%"></i></span><strong>62.6%</strong></div><div class="measure alt"><b>&lt;7</b><span><i style="width:72.6%"></i></span><strong>72.6%</strong></div><div class="fine">Glasgow Outcome Scale–Extended 1–5.</div>
+<div class="subhead">HEMOTION · Traumatic brain injury · Six months</div><div class="measure "><b>≤10</b><span><i style="width:68.4%"></i></span><strong>68.4%</strong></div><div class="measure alt"><b>≤7</b><span><i style="width:73.5%"></i></span><strong>73.5%</strong></div><div class="fine">Glasgow Outcome Scale–Extended classification adjusted for baseline prognosis.</div>
+  <figcaption>Hemoglobin triggers in g/dL. Teal denotes the liberal strategy. Each scale spans 0–100%. Only TRAIN showed a statistically significant primary benefit. The different outcome scales and follow-up times prevent ranking these populations against each other. [@12,13,15]</figcaption>
+</figure>

@@ -28,6 +28,15 @@
       <figcaption><a href="https://commons.wikimedia.org/wiki/File:Trauma_subdural_arrows.jpg">Traumatic subdural hematoma</a> · Glitzy queen00 and Cestoda · Public domain</figcaption>
     </figure>
   </div>
+  {% for slug, label in [('cerebral-edema', 'Endothelium and astrocyte endfeet'), ('oxygen-delivery', 'Hemoglobin and tissue oxygen exchange'), ('ischemic-penumbra', 'Pial collaterals downstream of an occlusion')] %}
+  <div class="shelf nextChapter">
+    <article>{{ chapters[loop.index0+2] | safe }}</article>
+    <figure>
+      <a href="{{ ('the-long-answer/' ~ slug ~ '/') | url }}"><img src="{{ ('assets/physiology/' ~ slug ~ '.svg') | url }}" alt="Open chapter {{ loop.index + 2 }} · {{ label }}" loading="lazy"></a>
+      <figcaption>{{ label }} · Schematic</figcaption>
+    </figure>
+  </div>
+  {% endfor %}
   <footer class="flex end"><span>Educational use · Clinician review pending</span><a href="{{ 'evidence-review/' | url }}">Review policy →</a></footer>
 </main>
 </body>

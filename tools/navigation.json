@@ -715,10 +715,32 @@
         "high ICP",
         "herniation",
         "brain herniation",
+        "edema",
+        "cerebral edema",
+        "brain edema",
+        "brain swelling",
         "intracranial hypertension",
         "blown pupil"
       ],
       "note": "Emergency assessment and treatment"
+    },
+    {
+      "label": "Endovascular thrombectomy",
+      "href": "stroke/#reperfusion-step-2-endovascular-thrombectomy-lvo",
+      "aliases": ["thrombectomy", "EVT", "LVO", "large vessel occlusion", "M1 occlusion", "large core stroke", "ASPECTS"],
+      "note": "Acute stroke · Reperfusion pathway"
+    },
+    {
+      "label": "Vasospasm and delayed cerebral ischemia",
+      "href": "stroke/subarachnoid-hemorrhage/#nimodipine-the-delayed-cerebral-ischemia-watch",
+      "aliases": ["vasospasm", "DCI", "delayed cerebral ischemia", "symptomatic vasospasm"],
+      "note": "Subarachnoid hemorrhage · New deficit"
+    },
+    {
+      "label": "AQP4 antibody and NMOSD",
+      "href": "ms/nmosd/",
+      "aliases": ["AQP4", "AQP4 IgG", "aquaporin 4 antibody"],
+      "note": "Neuromyelitis optica spectrum disorder"
     },
     {
       "label": "Acute subdural hematoma · When to call neurosurgery",

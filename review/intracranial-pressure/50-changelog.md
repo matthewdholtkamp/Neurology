@@ -1,0 +1,23 @@
+# Chapter 02 · Intracranial pressure · Editorial changelog
+
+26 December 2026 · Local draft. No website publication or clinical verification.
+
+Defined CSF on first use and put bed 4’s new clot in front of the volume controls. Distinguished modeled 20 mL from the actual scan. Showed the two final pressures and increases and moved P1, P2 and P3 before the waveform exercise. Clarified the first use of additional pressure abbreviations and added figure resets.
+
+## Case review
+
+01:40, new fixed left pupil and motor deterioration at right frontal ICP 18 → herniation response and surgical call → CT 8 mm clot with 6 mm shift → evacuation with unsafe flap replacement → reassess the persistent pupil finding at ICP 12.
+
+If shift were smaller the deteriorating exam would still be an emergency. A case where a flap could safely be replaced is a different trial population.
+
+## Verification
+
+Strict MkDocs build passed. All 88 pages passed the bedside linter, which skips the study narrative. The chapter checker found no structural issues in either the build or the local package. The rendered site had 6,794 internal link occurrences, no invalid targets and no duplicate IDs. Search returned identical leaders for 25 queries at both tested widths.
+
+Browser walkthrough of the full text and 8 disclosures plus the separate case path.
+
+**Patient path**  call → scan → gradient → surgery → callback.
+
+All 31 source dialogs and 3 zoomable images opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
+
+**Clinician review still needed.** Brain Trauma Foundation acute subdural indications and timing, severe TBI §16, secondary decompression update and ENLS 6.0 herniation algorithm. Check platelet and anticoagulation issues, rescue orders and surgical timing against local policy. No universal drain order or osmotherapy dose is supplied.

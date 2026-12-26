@@ -280,6 +280,10 @@ def on_page_content(html, page, config, files):
     elif template == "intracranial-pressure.html":
         sources = bibliography("pressure.tsv")
         blocks = study_blocks("pressure-figures.html", sources)
+    elif template == "physiology.html":
+        stem = Path(page.file.src_path).stem
+        sources = bibliography(stem + ".tsv")
+        blocks = study_blocks(stem + "-figures.html", sources)
     else:
         return html
     page.meta["source_count"] = len(sources)

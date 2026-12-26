@@ -39,7 +39,7 @@
    </aside>
    <article>{{ page.content | safe }}
 {% block credit %}{% endblock %}
-    <div class="end flex"><a href="#top">↑ Back to the top</a><span>25 December 2026 · <a href="{{ 'evidence-review/' | url }}">Review policy</a></span></div>
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>{{ page.meta.updated | default("25 December 2026") }} · <a href="{{ 'evidence-review/' | url }}">Review policy</a></span></div>
    </article>
  </div>
 </main>

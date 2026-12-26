@@ -1,0 +1,35 @@
+{% extends "study-chapter.html" %}
+{% block styles %}
+<link rel="stylesheet" href="{{ 'stylesheets/physiology.css' | url }}">
+{% endblock %}
+{% block cover %}
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>{{ page.meta.number }}</div>
+      <h1>{{ page.meta.headline | e }}</h1>
+      <p>{{ page.meta.description | e }}</p>
+      <div class="meta">Neurophysiology <span>·</span> ~{{ page.meta.minutes }} min read <span>·</span> {{ page.meta.source_count }} sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="{{ ('assets/physiology/' ~ page.meta.diagram ~ '.svg') | url }}" alt="{{ page.meta.alt | e }}">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">{{ page.meta.caption | e }} · Schematic</div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block routes %}
+<div class="routes">
+{% for name, path in page.meta.guides.items() %}
+  <a href="{{ path | url }}">{{ name | e }} →</a>
+{% endfor %}
+{% endblock %}
+{% block credit %}
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ 'javascripts/physiology.js' | url }}"></script>
+{% endblock %}
