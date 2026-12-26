@@ -1,0 +1,23 @@
+# Chapter 08 · The moving scotoma · Editorial changelog
+
+26 December 2026 · Local draft. No website publication or clinical verification.
+
+Kept the treatment assessment running while the reader studies visual symptoms. Added three separately documented times and a new language deficit that the usual aura cannot explain away.
+
+## Case review
+
+Bed 2 was well at 9:05. Visual symptoms begin at 9:10 and new aphasia at 9:32. Treat as possible stroke immediately. CT excludes visible hemorrhage and CTA shows no proximal occlusion. Language normalizes at 9:48. Continue urgent vascular assessment.
+
+The short route returns to the exam after imaging. The full route defines cortical magnification before converting distance into degrees. Compare perfusion, BOLD and implanted contacts separately.
+
+## Verification
+
+Strict MkDocs build passed. All 93 pages passed the bedside linter, which skips the study narrative. The chapter checker found no structural issues in either the build or the local package. The rendered site had 7,089 internal link occurrences, no invalid targets and no duplicate IDs. Search returned identical leaders for 60 queries at both tested widths.
+
+Browser walkthrough of the full text and 6 disclosures plus the separate case path.
+
+**Patient path**  call → field → scan → repeat → callback.
+
+All 16 source dialogs and 1 zoomable images opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
+
+**Clinician review still needed.** Review with stroke and headache clinicians. Reassess a new disabling symptom even in a person with stereotyped visual attacks. Check the current stroke treatment workflow.

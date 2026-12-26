@@ -141,7 +141,20 @@
         "new double vision",
         "diplopia",
         "vision loss",
-        "monocular vision loss"
+        "monocular vision loss",
+        "visual loss",
+        "acute visual loss",
+        "sudden vision loss",
+        "transient vision loss",
+        "transient visual loss",
+        "transient monocular vision loss",
+        "transient monocular visual loss",
+        "amaurosis fugax",
+        "acute vision loss",
+        "sudden visual loss",
+        "optic neuritis",
+        "monocular visual loss",
+        "scintillating scotoma"
       ]
     },
     {
@@ -585,6 +598,29 @@
   ],
   "lookups": [
     {
+      "label": "Suspected focal seizure",
+      "href": "seizure/#first-seizure-work-up-whether-to-treat",
+      "aliases": [
+        "temporal lobe seizure",
+        "focal seizure",
+        "focal impaired awareness seizure",
+        "temporal lobe epilepsy"
+      ],
+      "note": "Seizure evaluation"
+    },
+    {
+      "label": "Suspected MS relapse",
+      "href": "ms/#acute-relapse-management",
+      "aliases": [
+        "MS relapse",
+        "multiple sclerosis relapse",
+        "MS flare",
+        "pseudo relapse",
+        "MS exacerbation"
+      ],
+      "note": "Acute relapse assessment"
+    },
+    {
       "label": "Restless legs syndrome",
       "href": "presentation/sleep/#restless-legs-syndrome",
       "aliases": [
@@ -913,7 +949,9 @@
       "aliases": [
         "migraine",
         "migraines",
-        "migraine headache"
+        "migraine headache",
+        "migraine with aura",
+        "migraine aura"
       ],
       "note": "Headache disorders"
     },

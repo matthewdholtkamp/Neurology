@@ -1,0 +1,23 @@
+# Chapter 07 · Why seizures stop · Editorial changelog
+
+26 December 2026 · Local draft. No website publication or clinical verification.
+
+Made the witness repeat the account before the reader decides whether this is a first seizure. Separated electrical spread, motor cessation, recovery and recurrence estimates.
+
+## Case review
+
+Bed 9 has about 90 seconds of bilateral jerking with incomplete initial recovery. Check physiology, glucose, injuries and for continuing seizures. At 30 minutes he is back to baseline. Two prior stereotyped episodes three weeks apart change the diagnostic question and disposition discussion.
+
+The patient route stops for a second witness account. The full route separates field potential from unit activity and shunting from depolarization. Distinguish a known seizure from a second-hand impression.
+
+## Verification
+
+Strict MkDocs build passed. All 93 pages passed the bedside linter, which skips the study narrative. The chapter checker found no structural issues in either the build or the local package. The rendered site had 7,089 internal link occurrences, no invalid targets and no duplicate IDs. Search returned identical leaders for 60 queries at both tested widths.
+
+Browser walkthrough of the full text and 5 disclosures plus the separate case path.
+
+**Patient path**  call → witness → awake → risk → callback.
+
+All 18 source dialogs and 1 zoomable images opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
+
+**Clinician review still needed.** Compare the first-seizure, status and ICU EEG paths. Verify local driving restrictions, access to expedited workup and criteria for safe discharge.

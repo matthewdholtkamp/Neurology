@@ -1,0 +1,63 @@
+<!-- block:montage -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Voltage</span></div>
+  <h4>What does the amplifier display?</h4>
+  <div class="dial"><label for="lead">Second electrode · µV</label><output for="lead">40</output><input type="range" min="-40" max="40" step="5" value="40" id="lead"></div><div class="result" aria-live="polite">40 − 40 = 0 µV.</div>
+  <figcaption>First electrode fixed at +40 microvolts relative to a common reference. A second electrode at −40 gives +80 µV. This single sample omits filtering and display polarity. [@4]</figcaption>
+</figure>
+
+<!-- block:real -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Published EEG · Separate cases</span></div>
+  <h4>Count complexes, not individual points</h4>
+  <button type="button" class="photo" aria-label="Enlarge figure"><img src="../../assets/clinical/eeg-periodic-rhythmic.jpg" alt="Six labeled EEG excerpts. Panel A shows generalized periodic discharges and D shows left frontal rhythmic delta."><span aria-hidden="true">⤢</span></button><div class="fine">Tap to enlarge · A and D are different examples</div>
+  <figcaption>Bitar et al. © 2024, Fig. 1 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11251356/#Fig1">Published figure</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Unchanged. A shows roughly 1 Hz generalized periodic discharges with gaps. D shows roughly 1 Hz left frontal rhythmic delta activity. Same approximate rate, different patterns. [@5]</figcaption>
+</figure>
+
+<!-- block:count -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Ten seconds</span></div>
+  <h4>Count the discharges</h4>
+  <div class="dial"><label for="counted">Complexes in ten seconds</label><output for="counted">15</output><input type="range" min="5" max="30" step="1" value="15" id="counted"></div><svg class="plan" viewBox="0 0 350 70" role="img" aria-label="The ten-second strip contains the selected number of evenly spaced schematic complexes."><path fill="none" stroke="var(--teal)" stroke-width="2.4" d="M12 35H338" id="teeth"/><text x="12" y="63" class="">0</text><text x="154" y="63" class="">5 s</text><text x="300" y="63" class="">10 s</text></svg><div class="result" aria-live="polite">15 / 10 = 1.5 Hz. On the continuum.</div>
+  <figcaption>Static generalized epileptiform discharges only. No plus feature, fluctuation or clinical sign. Exactly 1 Hz falls outside this IIC route. Exactly 2.5 Hz meets it. Above 2.5 Hz the seizure criterion is met. [@2]</figcaption>
+</figure>
+
+<!-- block:local -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Published EEG · Separate patient</span></div>
+  <h4>Two excerpts, two different descriptions</h4>
+  <button type="button" class="photo" aria-label="Enlarge figure"><img src="../../assets/clinical/eeg-lpds-seizure.jpg" alt="Left posterior periodic discharges above and an electrographic seizure below in a bipolar montage."><span aria-hidden="true">⤢</span></button>
+  <figcaption>Huynh Mabry et al. © 2025, Fig. 1 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12574491/#epd270078-fig-0001">Published figure</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Unchanged. Top, separated left posterior complexes. Bottom, a later seizure. These samples alone cannot establish the transition, its duration or a clinical correlate. [@6]</figcaption>
+</figure>
+
+<!-- block:iic -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>ACNS · Apply after checking seizures</span></div>
+  <h4>Which patterns qualify for the continuum?</h4>
+  <div class="subhead">Periodic discharges or spike-and-wave</div>Average above 1 through 2.5 Hz over ten seconds. At 0.5 through 1 Hz, require fluctuation or a plus modifier.<div class="subhead">Lateralized rhythmic delta</div>Above 1 Hz for at least ten seconds with fluctuation or a plus modifier.<div class="subhead">Generalized rhythmic delta alone</div>Outside these criteria.
+  <figcaption>Check for an electroclinical event first. These descriptive labels require expert confirmation. [@2]</figcaption>
+</figure>
+
+<!-- block:burden -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · One hour</span></div>
+  <h4>Which recording meets status criteria?</h4>
+  <div class="switches" data-switch="hour" role="group" aria-label="Seizure distribution"><button type="button" aria-pressed="true">One run</button><button type="button" aria-pressed="false">Three runs</button><button type="button" aria-pressed="false">Periodic only</button></div><svg class="plan" viewBox="0 0 350 85" role="img" aria-label="One-hour strip distinguishes continuous seizures, several shorter seizures and periodic activity alone."><path fill="none" stroke="var(--mut)" stroke-width="2.4" d="M18 31H330" /><g id="bursts"></g><text x="14" y="66" class="">0</text><text x="154" y="66" class="">30</text><text x="280" y="66" class="">60 min</text></svg><div class="result" aria-live="polite">One continuous ten-minute seizure meets status criteria.</div>
+  <figcaption>Teal marks qualifying seizures and rust marks isolated IIC activity. Three four-minute seizures total twelve minutes. Eighteen minutes of periodic activity alone contributes zero electrographic seizure minutes. [@2,7]</figcaption>
+</figure>
+
+<!-- block:oxygen -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Observational · Subarachnoid hemorrhage</span></div>
+  <h4>Median local brain tissue oxygen</h4>
+  <svg class="plan" viewBox="0 0 350 157" role="img" aria-label="Median brain tissue oxygen 23 millimeters of mercury without discharges, 16 at two hertz and 14 at 2.5 hertz."><text x="8" y="20" class="">No PDs</text><path fill="none" stroke="var(--teal)" stroke-width="2.4" d="M91 15h207" /><text x="306" y="20" class="">23</text><text x="8" y="64" class="">2.0 Hz</text><path fill="none" stroke="var(--warm)" stroke-width="2.4" d="M91 59h144" /><text x="243" y="64" class="">16</text><text x="8" y="108" class="">2.5 Hz</text><path fill="none" stroke="var(--warm)" stroke-width="2.4" d="M91 103h126" /><text x="225" y="108" class="">14</text><text x="87" y="147" class="">0</text><text x="225" y="147" class="">25 mm Hg</text></svg>
+  <figcaption>PDs are periodic discharges. Bar lengths start at zero. The comparison without PDs versus 2.5 Hz was significant in the reported bootstrap analysis. It cannot establish the benefit of suppression. [@9]</figcaption>
+</figure>
+
+<!-- block:telstar -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Randomized strategy · Cardiac arrest</span></div>
+  <h4>Two ways of judging success</h4>
+  <div class="subhead">Pattern suppressed for 48 consecutive hours</div><div class="measure "><b>Intervention</b><span><i style="width:56%"></i></span><strong>56%</strong></div><div class="measure alt"><b>Control</b><span><i style="width:2%"></i></span><strong>2%</strong></div><div class="subhead">Poor neurologic outcome at three months</div><div class="measure "><b>Intervention</b><span><i style="width:90%"></i></span><strong>90%</strong></div><div class="measure alt"><b>Control</b><span><i style="width:92%"></i></span><strong>92%</strong></div>
+  <figcaption>0–100% scales. Suppression 49/88 versus 2/83. Poor outcome 79/88 versus 77/84. Different denominators in the control arm reflect outcome availability. Poor outcome included severe disability, coma or death. [@11]</figcaption>
+</figure>

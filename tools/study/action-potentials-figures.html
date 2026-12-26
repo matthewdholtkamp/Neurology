@@ -1,0 +1,55 @@
+<!-- block:field -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Bedside · Localization</span></div>
+  <h4>Which view loses the print?</h4>
+  <svg class="plan" viewBox="0 0 350 147" role="img" aria-label="Schematic central gray region only with the left eye viewing."><circle cx="85" cy="66" r="51" class="zone"/><text x="51" y="70" class="">The page</text><ellipse cx="85" cy="66" rx="25" ry="17" fill="var(--mut)" opacity=".9"/><text x="43" y="139" class="">Left eye</text><circle cx="265" cy="66" r="51" class="zone"/><text x="231" y="70" class="">The page</text><text x="223" y="139" class="">Right eye</text></svg>
+  <figcaption>Fictional patient’s description, separate views. A central defect in one eye localizes before the chiasm. It does not distinguish retinal from optic nerve disease. [@3,4]</figcaption>
+</figure>
+
+<!-- block:nernst -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Potassium</span></div>
+  <h4>Move one concentration</h4>
+  <div class="dial"><label for="ko">Outside K⁺ · mmol/L</label><output for="ko">4</output><input type="range" min="2" max="12" step="0.5" value="4" id="ko"></div><svg class="plan" viewBox="0 0 350 83" role="img" aria-label="Calculated equilibrium voltage on a scale of minus 120 to minus 60 millivolts."><path fill="none" stroke="var(--mut)" stroke-width="2.4" d="M24 40H324" /><text x="10" y="64" class="">-120</text><text x="110" y="64" class="">-100</text><text x="210" y="64" class="">-80</text><text x="310" y="64" class="">-60</text><circle id="ek" cy="40" cx="149" r="7" fill="var(--warm)"/><text x="160" y="20" class="">mV</text></svg><div class="result" aria-live="polite">−95.0 mV</div>
+  <figcaption>37°C, intracellular K⁺ 140 mmol/L. The dot marks equilibrium for potassium alone. No clinical electrolyte recommendation. [@5,6]</figcaption>
+</figure>
+
+<!-- block:spike -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Schematic · Membrane voltage</span></div>
+  <h4>The part above zero</h4>
+  <svg class="plan" viewBox="0 0 350 191" role="img" aria-label="Membrane voltage rises from minus 70 past zero, peaks below plus 60, dips and recovers."><path fill="none" stroke="var(--mut)" stroke-width="2.4" d="M42 13V161H337M42 69H337" /><path fill="none" stroke="var(--teal)" stroke-width="2.4" d="M42 131H90C113 131 110 38 135 38S167 146 218 146S265 131 330 131" /><text x="5" y="20" class="">+60</text><text x="20" y="73" class="">0</text><text x="4" y="135" class="">−70</text><text x="151" y="32" class="low">Overshoot</text><text x="48" y="18" class="">mV</text><text x="258" y="182" class="">Time →</text></svg>
+  <figcaption>A hypothetical spike, with inside voltage referenced to outside. The curve shows sequence only. Compare with the intracellular measurements and calculations. [@7,8,9]</figcaption>
+</figure>
+
+<!-- block:drive -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Driving force</span></div>
+  <h4>One voltage, different currents</h4>
+  <div class="switches" data-switch="ion" role="group" aria-label="Channel conductance"><button type="button" aria-pressed="true">Na⁺ open</button><button type="button" aria-pressed="false">K⁺ open</button><button type="button" aria-pressed="false">Na⁺ closed</button></div><div class="result" aria-live="polite">−120 pA, inward.</div>
+  <figcaption>Model conductance 1 nanosiemens when open and zero when closed. At −60 mV the two open currents are −120 and +35 picoamps. A closed channel carries zero despite its driving force. [@6,9]</figcaption>
+</figure>
+
+<!-- block:nodes -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Axon · Longitudinal view</span></div>
+  <h4>An intact segment beside a damaged one</h4>
+  <button type="button" class="photo" aria-label="Enlarge figure"><img src="../../assets/physiology/action-potentials.svg" alt="Current leaks at a demyelinated segment between two nodes."><span aria-hidden="true">⤢</span></button>
+  <figcaption>The exposed gaps are nodes. Yellow paths indicate the local circuit schematically. The arrows leaving the damaged segment illustrate extra current loss. [@11,12,13]</figcaption>
+</figure>
+
+<!-- block:margin -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Safety factor</span></div>
+  <h4>Can the next node fire?</h4>
+  <div class="dial"><label for="charge">Available charge · arbitrary units</label><output for="charge">12</output><input type="range" min="4" max="16" step="1" value="12" id="charge"></div><div class="result" aria-live="polite">Ratio 1.20. Above threshold.</div>
+  <figcaption>Requirement fixed at 10 units. Exactly 10 leaves no reserve in the model. A single threshold compresses spatial and kinetic effects into one number. [@11,12,15]</figcaption>
+</figure>
+
+<!-- block:heat -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Three experiments</span></div>
+  <h4>What actually got warmer?</h4>
+  <div class="switches" data-switch="heat" role="group" aria-label="Experiment"><button type="button" aria-pressed="true">Single fiber</button><button type="button" aria-pressed="false">Reading chart</button><button type="button" aria-pressed="false">Scalp response</button></div><div class="result" aria-live="polite">Single-fiber recordings can show conduction failure across a damaged segment.</div>
+  <figcaption>An animal fiber, a three-patient warming experiment and a human visual evoked response answer different questions. The human studies do not supply a safe temperature threshold. [@15,16,17]</figcaption>
+</figure>

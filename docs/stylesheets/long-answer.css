@@ -1,6 +1,8 @@
 *{box-sizing:border-box}
 :root{color-scheme:light;--paper:#fdfcf9;--ink:#15283f;--mut:#53647a;--blue:#225ab0;--teal:#006c70;--soft:#e7f3f1;--hair:#d4dedf;--warm:#b34726;--tint:#f2f5f8;--panel:white;--track:#e4eaed;--serif:Georgia,"Times New Roman",serif;--navy:#142c54;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;scroll-padding-top:78px}
+@media screen {
 :root[data-night=yes]{color-scheme:dark;--paper:#0f1825;--ink:#e8edf6;--mut:#adbed4;--blue:#a1c1ff;--teal:#82dbd1;--soft:#173339;--hair:#344658;--warm:#ffa585;--tint:#1e2e41;--panel:#172335;--track:#314454;--navy:#0f203c}
+}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans);text-rendering:optimizeLegibility}
 button,select,input{font:inherit;color:inherit;cursor:pointer}
 button{border:0;background:none;padding:0}

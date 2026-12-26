@@ -125,4 +125,78 @@ model('donor', fig => {
       (fails.length ? 'Missed historical criteria — ' + fails.join(', ') + '.' :
         'All three numerical DEFUSE 3 criteria met. Other criteria still apply.');
   });
+
+  model('ko', fig => {
+    const v = 61.5 * Math.log10(num('ko') / 140);
+    fig.querySelector('#ek').setAttribute('cx', 24 + (120 + v) * 5);
+    return 'Potassium equilibrium voltage ' + n(v) + ' mV. Resting membrane voltage remains unknown.';
+  });
+  choose('ion', ['Na⁺ · 1 × (−60 − 60) = −120 pA. Inward.', 'K⁺ · 1 × (−60 + 95) = +35 pA. Outward.', 'Na⁺ · 0 × (−60 − 60) = 0 pA. No current.']);
+  model('charge', () => {
+    const q = num('charge');
+    return 'Safety factor ' + n(q / 10, 2) + '. ' + (q < 10 ? 'Next node fails.' : q === 10 ? 'Exactly at threshold.' : 'Above threshold.');
+  });
+  choose('heat', ['Animal preparation. Warming can block conduction in a single damaged fiber.', 'Three patients with MS. The rate of warming mattered as well as the temperature rise.', 'The scalp response can shrink while some impulses arrive earlier. Latency and amplitude answer different questions.']);
+
+  choose('array', ['Both sites have a prominent field response.', 'The adjacent site has few local spikes despite its large field.'], (fig, i) => {
+    ['rowA','rowB'].forEach((id,j) => {
+      const y = 28 + 59 * j;
+      let d = 'M100 ' + y;
+      for (let k=1;k<236;k++) {
+        const dy = i ? (k % (j ? 99 : 13) === 6 ? -20 : 0) : Math.sin(k/6) * 14;
+        d += 'L' + (100+k) + ' ' + n(y+dy);
+      }
+      byId(id).setAttribute('d',d);
+    });
+  });
+  model('cl', () => {
+    const v = 61.5 * Math.log10(num('cl') / 130);
+    return 'ECl = ' + n(v) + ' mV. ' + (v < -65 ? 'Pulls voltage down.' : 'Pulls voltage up. Shunting can still limit firing.');
+  });
+  choose('inter',['Early stimulation restrained seizures.','The same intervention could prolong seizure activity after a delay.','Increasing chloride extrusion prevented the delayed pro-seizure effect.']);
+  choose('brake',['Four patients. A rise during seizures establishes an association.','Disrupting an acid sensor in mice altered termination. The manipulation supports a mechanism in that preparation.']);
+
+  choose('aura',['A small positive edge appears near fixation.','A dim patch trails the advancing edge.','The disturbance reaches farther into the right field.'],(fig,i)=>{
+    let d = '';
+    for(let j=0;j<35;j++){
+      const a=(j-17)*0.066,r=[32,58,86][i]*(j%2?0.82:1);
+      d+=(j?'L':'M')+n(175+r*Math.cos(a))+' '+n(96+r*Math.sin(a));
+    }
+    byId('zig').setAttribute('d',d);
+  });
+  model('zoomfactor',()=> '6 mm divided by '+num('zoomfactor')+' mm/degree = '+n(6/num('zoomfactor'),2)+' degrees.');
+  choose('instrument',['Regional flow. A moving area of reduced flow followed early increased flow.', 'Blood oxygenation signal. Three people, about 3.5 mm/min across visual cortex.', 'Implanted contacts. One attack with spreading suppression around 3 mm/min.']);
+  choose('pain',['Headache overlaps aura.','Headache begins after the visual symptoms resolve.','No headache during this attack.'],(fig,i)=>byId('painline').setAttribute('d',['M145 61H336','M230 61H336',''][i]));
+
+  model('elapsed', fig => {
+    const a = 0.76*Math.exp(-num('elapsed')/3.6);
+    const b = 0.24*Math.exp(-num('elapsed')/31);
+    stack(fig,[a,b],a+b);
+    return n(100*(a+b))+'% of modeled events are ongoing. Of those, '+n(100*b/(a+b))+'% belong to the longer component.';
+  });
+  choose('blocked',['Motor activity cannot be assessed reliably under neuromuscular blockade.','Obtain urgent EEG. An electrical seizure may still be present.']);
+  choose('receptors',['Surface receptors face the cleft.','Some receptors have moved inside the cell.'],(fig,i)=>{
+    fig.querySelectorAll('.channel').forEach((ch,j)=>ch.setAttribute('transform','translate(0 '+(i&&j%2?46:0)+')'));
+  });
+  choose('cap',['60 × 60 = 3,600 mg in the study regimen.','75 × 60 = 4,500 mg. Exactly at the cap.','80 × 60 = 4,800 mg before applying the cap. Study dose 4,500 mg.']);
+  choose('recover',['IV load starts. He is still convulsing.','Last visible jerk. Begin tracking recovery now.','Load complete. Six minutes after the last jerk. He remains unresponsive and EEG is being arranged.']);
+
+  model('lead', () => '40 − (' + num('lead') + ') = ' + (40-num('lead')) + ' µV.');
+  model('counted', () => {
+    const count = num('counted');
+    let d = 'M12 35';
+    const dx = 326/count;
+    for(let i=0;i<count;i++) d+='l'+[dx*0.25,0, dx*0.15,-20, dx*0.15,28, dx*0.2,-8, dx*0.25,0].join(' ');
+    byId('teeth').setAttribute('d', d);
+    return count + ' / 10 = '+ n(count/10) + ' Hz. ' + (count>25?'Electrographic seizure by frequency.':count>10?'Ictal–interictal continuum.':'Outside the IIC under these assumptions.');
+  });
+  choose('hour',['One continuous 10-minute seizure meets status criteria. Only 16.7% of the hour is involved.','Three four-minute seizures total 12 minutes, or 20%. Status by cumulative burden.','18 minutes of IIC alone. Zero electrographic seizure minutes. No electrographic status.'],(fig,i)=>{
+    const g=byId('bursts');
+    g.replaceChildren();
+    for (const [start,duration] of [[[9,10]],[[3,4],[24,4],[50,4]],[[20,18]]][i]) {
+      const rect=document.createElementNS('http://www.w3.org/2000/svg','rect');
+      for (const [attr,v] of Object.entries({x:18+start*5.2,y:18,width:duration*5.2,height:26,fill:i===2?'var(--warm)':'var(--teal)'})) rect.setAttribute(attr,v);
+      g.append(rect);
+    }
+  });
 })();

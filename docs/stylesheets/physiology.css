@@ -31,3 +31,7 @@
 .plate .fine{font-size:13px;color:var(--mut)}
 @media(max-width:700px){.physiology h1{font-size:43px}.measure{font-size:13px;grid-template-columns:minmax(80px,35%) 1fr 46px}.physiology .heroimg img{padding:3px 0 22px}}
 .amount.split i{background:var(--warm)}.amount.split i+i{background:var(--teal)}
+.figtop span:first-child{white-space:nowrap}
+.questions{margin:0;padding:0 0 0 1.3em}
+.questions li{margin:.55em 0}
+.questions li::marker{font-weight:bold;color:var(--teal)}

@@ -85,3 +85,78 @@ The call is over. Now there’s time to find out why the answer made sense.
 - [Reading the perfusion maps](ischemic-penumbra.md#maps)
 - [Do the mismatch math](ischemic-penumbra.md#mismatch)
 - [Which trial answered which question?](ischemic-penumbra.md#trial)
+
+---
+
+### [How neurons generate action potentials](action-potentials.md)
+
+“Her vision went gray in the shower. Does she need steroids?” A hot bathroom, an old optic neuritis and a nerve impulse that didn’t make the trip.
+
+[Read chapter 06 →](action-potentials.md)
+
+- [The shower call](action-potentials.md#call)
+- [Which eye?](action-potentials.md#eye)
+- [Inside a squid axon](action-potentials.md#overshoot)
+- [Getting to the next node](action-potentials.md#myelin)
+- [Is this a relapse?](action-potentials.md#decision)
+- [The callback](action-potentials.md#callback)
+
+---
+
+### [Why seizures start and why they stop](seizure-dynamics.md)
+
+“First seizure. He’s awake now. Can I send him home?” His wife has seen the first fifteen seconds of this seizure before.
+
+[Read chapter 07 →](seizure-dynamics.md)
+
+- [The first seizure?](seizure-dynamics.md#call)
+- [Replay the first seconds](seizure-dynamics.md#witness)
+- [When inhibition changes](seizure-dynamics.md#chloride)
+- [Why the last jerks slow](seizure-dynamics.md#rhythm)
+- [Who needs treatment?](seizure-dynamics.md#plan)
+- [The callback](seizure-dynamics.md#callback)
+
+---
+
+### [Cortical spreading depolarization and migraine aura](migraine-aura.md)
+
+“The zigzag is gone. Now she can’t find her words.” Follow a visual aura across the cortex and find out what the clock can’t diagnose.
+
+[Read chapter 08 →](migraine-aura.md)
+
+- [The new symptom](migraine-aura.md#call)
+- [One eye or one field?](migraine-aura.md#field)
+- [Two kinds of silence](migraine-aura.md#wave)
+- [Why the headache follows](migraine-aura.md#pain)
+- [What else looks like this?](migraine-aura.md#compare)
+- [The callback](migraine-aura.md#callback)
+
+---
+
+### [Who decided five minutes is status epilepticus?](status-epilepticus.md)
+
+“Do we have to wait for the IV?” Why an injection in the thigh can beat an IV drug that works faster, and which clock to watch once the jerking stops.
+
+[Read chapter 09 →](status-epilepticus.md)
+
+- [The emergency call](status-epilepticus.md#call)
+- [Whose clock is running?](status-epilepticus.md#clock)
+- [Why thirty minutes?](status-epilepticus.md#injury)
+- [Which route is faster?](status-epilepticus.md#route)
+- [Did the seizure stop?](status-epilepticus.md#after)
+- [The callback](status-epilepticus.md#callback)
+
+---
+
+### [Reading the ICU EEG and the ictal–interictal continuum](icu-eeg.md)
+
+“The report says 1.5 Hz. Do you want propofol?” The difference between changing the tracing and treating a seizure.
+
+[Read chapter 10 →](icu-eeg.md)
+
+- [The overnight page](icu-eeg.md#call)
+- [What is the electrode seeing?](icu-eeg.md#signal)
+- [Is it a seizure?](icu-eeg.md#boundary)
+- [Does the pattern matter?](icu-eeg.md#risk)
+- [What can we tell the family?](icu-eeg.md#future)
+- [The callback](icu-eeg.md#callback)
