@@ -6,7 +6,7 @@ aliases: [autoregulation, cerebral blood flow, The Long Answer cerebral autoregu
 study_sections:
   - {"id": "call", "label": "The overnight call", "short": "ICU call", "group": "At the bedside"}
   - {"id": "level", "label": "Pressure at the head", "short": "Leveling", "aliases": ["transducer leveling", "head level MAP", "tragus", "CPP dogma", "heart versus head"]}
-  - {"id": "wall", "label": "Vascular reserve", "short": "Reserve"}
+  - {"id": "wall", "label": "Flow laws and reserve", "short": "Flow laws", "aliases": ["Poiseuille", "Hagen-Poiseuille", "Laplace", "Ohm's law", "vascular reserve", "transmural pressure"]}
   - {"id": "curve", "label": "The textbook curve", "short": "The curve", "group": "The evidence", "aliases": ["Lassen", "Lassen curve"]}
   - {"id": "finnerty", "label": "The 1954 experiment", "short": "1954 study", "aliases": ["Finnerty"]}
   - {"id": "dynamics", "label": "Time and CO₂", "short": "Time and CO₂"}
@@ -118,9 +118,17 @@ This is one reason to be careful with calculated resistance. Divide pressure by 
 
 Now the harder question. While his CPP was 55, did blood flow fall?
 
-**Flow ≈ perfusion pressure ÷ vascular resistance.** A drop in pressure can leave flow nearly unchanged if resistance falls with it. The ability to dilate further is called **vasodilator reserve**. [@9]
+### One artery, two pressure differences {#laws}
 
-The word *autoregulation* makes it sound as though the brain has a pressure setting. Start smaller. Isolate a short piece of artery, put some pressure inside it and watch what the wall does.
+Put a short, horizontal artery in a pressure chamber. Set **both ends to 60 mm Hg** and the fluid around it to **10 mm Hg**. Wait for things to settle. How much blood is going through it?
+
+**Along the vessel · Ohm’s law for flow.** In the hydraulic analogy, **Q = ΔP / R**. Volume flow (Q) depends on the pressure drop from inlet to outlet (ΔP) and resistance (R). Here, 60 − 60 = **0 mm Hg**. Flow is zero. [@41]
+
+**Across the wall · Laplace’s law.** Inside minus outside gives a transmural pressure of 60 − 10 = **50 mm Hg**. For a thin-walled cylinder, **T ≈ Pₜₘ × r**. At a given transmural pressure, a wider vessel needs more circumferential tension (T) to hold that radius (r). The wall is having quite a busy day for a vessel delivering absolutely nothing. [@42]
+
+Now lower the outlet pressure. Blood flows. Across the cerebral circulation we use **CBF ≈ CPP / cerebrovascular resistance** as a working estimate. If CPP falls 30% and resistance falls 30%, flow holds steady. The ability to dilate further is **vasodilator reserve**. [@9,41]
+
+### What makes the muscle respond?
 
 In 1902, William Bayliss described a local arterial response to changes in internal pressure. In the 1930s, Mogens Fog watched pial arteries in cats dilate when pressure fell and constrict when it rose. By 1998, Knot and Nelson were measuring membrane potential, calcium and diameter together in small pressurized rat cerebral arteries. Each experiment gets you closer to the muscle. [@10,11,12]
 
@@ -131,7 +139,7 @@ Higher pressure stretches the wall. Smooth muscle responds by contracting, narro
 <details class="dig" markdown="1">
 <summary>How stretch turns into contraction, from ion channels to calcium</summary>
 
-**1. The wall feels a load.** Transmural pressure is the pressure inside the vessel minus the pressure outside it. Increase that difference and, initially, the wall stretches. For a thin-walled cylinder, circumferential tension scales roughly with pressure difference times radius. Constriction reduces that radius. [@9]
+**1. The wall feels a load.** Raise the pressure inside both ends of our artery equally. The wall stretches even with zero through-flow. Laplace tells you how much tension the wall must bear. The smooth muscle supplies the active response. [@9,12,42]
 
 **2. Smooth muscle depolarizes.** Pressure-sensitive signaling changes the balance of currents across the membrane. Voltage-dependent calcium channels open. Calcium binds calmodulin, myosin light-chain kinase is activated and cross-bridge cycling increases. Calcium sensitivity and potassium-channel feedback help determine how much tone you end up with. The identity and relative importance of the upstream pressure sensors vary by vessel and experimental preparation. [@9,12]
 
@@ -139,9 +147,24 @@ Higher pressure stretches the wall. Smooth muscle responds by contracting, narro
 
 </details>
 
-In this model, drop the pressure gradient by 30%. Guess how much wider the vessel needs to get. Then try **Restore baseline flow**.
+### Poiseuille’s law · Why the fourth power? {#poiseuille}
+
+Poiseuille ran water through fine glass tubes. Glass has the considerable experimental advantage of being unable to autoregulate. [@43,45]
+
+The **Hagen–Poiseuille equation** below uses the pressure drop **along** the tube. A longer tube (L) or a more viscous fluid (η) slows flow. The inside radius (r) gets the fourth power. Hold everything else fixed and **10% more radius buys 46% more flow**. [@41,44]
+
+The slider starts at **70% of the original driving pressure**. How much wider does the tube have to be to compensate for that 30% drop? Try **Restore baseline flow**.
 
 {{radius}}
+
+<details class="dig" markdown="1">
+<summary>If area goes up as r², why does flow go up as r⁴?</summary>
+
+For the same pressure drop, length and viscosity, doubling radius gives **four times the area** and **four times the mean speed**. Multiply them and you get 16 times the flow. Written as resistance, **R = 8ηL / (πr⁴)**. The wider tube offers one-sixteenth the resistance. [@44]
+
+Why does speed change? The fluid touching the wall is stationary. Speed increases toward the center. For this flow profile, **mean speed = ΔP × r² / (8ηL)**. That’s the other r². The [Doppler example](#doppler) asks what you can infer when you only know the speed. [@44]
+
+</details>
 
 <div id="reserve-case" class="bridge bed" markdown="1">
 <div class="btag">Back to bed 6</div>
@@ -251,7 +274,7 @@ Kety and Schmidt used nitrous oxide as a diffusible tracer. As the subject inhal
 
 {{fick}}
 
-The Fick principle gives you a way to do the bookkeeping. Over the measurement period, tracer retained in tissue equals flow multiplied by the integrated difference between arterial and venous concentrations, assuming flow is sufficiently stable. Estimate the tissue content at the end using equilibration and the tissue–blood partition coefficient. Divide by that area. You have an estimate of **average flow per mass of brain**, accumulated over minutes. [@4]
+**Fick’s principle · CBF ≈ Δq / ∫(Cₐ − Cᵥ) dt.** The numerator is the tracer gained per mass of brain during the test. The denominator is the shaded area between the arterial and jugular concentration curves over that same interval. Estimate the gain from equilibration and the tissue–blood partition coefficient. If flow stayed reasonably steady, dividing gives **average flow per mass of brain**. [@4,41]
 
 There is a reason the authors went to all that trouble to hold the subjects in the same state. A circulation that changes halfway through the measurement makes the arithmetic rather optimistic.
 
@@ -291,9 +314,9 @@ Looking back over the previous hour, you see that arterial CO₂ and ICP both fe
 
 </div>
 
-### The machine is measuring velocity
+### The machine is measuring velocity {#doppler}
 
-Volume flow equals **mean velocity × cross-sectional area**. If the insonated artery’s area stays constant, changes in velocity can track changes in flow. That assumption gets a workout when you manipulate CO₂.
+**Continuity · Q = v̄ × A.** Volume flow is the mean velocity across the lumen times its area (πr² for a circle). Transcranial Doppler measures velocity. To use a velocity trend as a flow trend, you’re counting on a stable vessel caliber and velocity profile. That assumption gets a workout when you change CO₂. [@9,41]
 
 Verbree and colleagues put volunteers in a 7-tesla magnet. At an end-tidal CO₂ increase of 15 mm Hg above baseline they observed an average MCA diameter increase of 6.8%. That sounds small until you square 1.068. It corresponds to roughly **14% more cross-sectional area** for a circular lumen. Even at unchanged mean velocity, flow could be higher. The smaller CO₂ challenge did not show the same clear caliber change. [@16]
 

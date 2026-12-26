@@ -139,9 +139,15 @@ $('dots').onclick=e=>{let p=e.target.closest('[data-pt]');if(p)inspect(Number(p.
 function flow(){
  const p=+$('dp').value/100,r=+$('rad').value/100,ratio=p*r**4;
  $('dpOut').textContent=Math.round(p*100)+'%';$('radOut').textContent=(r*100).toFixed(1)+'%';
+ $('substitution').textContent=p.toFixed(2)+' × '+r.toFixed(3)+'⁴ ≈ '+ratio.toFixed(3);
  $('flowOut').textContent=(100*ratio).toFixed(1)+'%';
+ $('resistanceOut').textContent=(100/r**4).toFixed(1)+'%';
  $('flow').style.width=100*ratio/4+'%';
- $('solveOut').textContent='At this gradient, a radius of '+(100*p**(-.25)).toFixed(1)+'% of baseline would restore flow in this model. '+(Math.abs(1-ratio)<.004?'You’re within rounding distance.':'The fourth power does most of the work.');
+ const target=Math.round(100*p)+'% of baseline';
+ const change=(100*Math.abs(r-1)).toFixed(1);
+ const result=r===1?'Both sliders are at baseline.':'A '+change+'% '+(r>1?'increase':'decrease')+' in radius brings flow back to baseline, within rounding.';
+ $('solveOut').textContent=Math.abs(r-p**(-.25))<0.00051?result:
+  'To restore flow, resistance needs to reach '+target+'. Try '+(ratio<1?'widening':'narrowing')+' the tube.';
 }
 $('solve').onclick=()=>{$('rad').value=(100*(+$('dp').value/100)**(-.25)).toFixed(1);flow()};
 $('resetflow').onclick=()=>{$('dp').value=70;$('rad').value=100;flow()};

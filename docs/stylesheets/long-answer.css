@@ -116,6 +116,14 @@ th{font-weight:610;color:var(--mut)}
 .lumens b,.levels b{display:block;font-size:21px;letter-spacing:-.4px;color:var(--ink)}
 .lumens small{color:var(--mut);font-size:14px}
 .formula{font:19px/1.36 var(--serif);padding:13px 16px;background:var(--tint);border-radius:7px;text-align:center}
+.tubeLaw,.tubeResults{display:flex;align-items:center;justify-content:space-evenly;flex-wrap:wrap;gap:10px 20px}
+.tubeLaw [role=math]{font-size:22px;white-space:nowrap}
+.tubeLaw .fraction{display:inline-grid;vertical-align:middle;line-height:1.25}
+.tubeLaw .fraction span:first-child{padding:0 6px 3px;border-bottom:1px solid currentColor}
+.tubeLaw .fraction span+span{padding-top:3px}
+.tubeLaw .relative{font:13px/1.5 var(--sans);color:var(--mut)}
+.tubeLaw .relative b{display:block;font-size:16px;font-variant-numeric:tabular-nums;color:var(--teal)}
+.tubeResults .formulaend{flex:1;flex-direction:column;gap:0;margin:0}
 .slider{display:grid;grid-template-columns:1fr auto;gap:6px;margin:20px 0 14px}
 .slider label{font-weight:610}
 .slider output{font-weight:700;color:var(--teal);font-variant-numeric:tabular-nums}
