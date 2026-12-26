@@ -1,0 +1,138 @@
+<!-- block:vitals -->
+<div class="chartline" aria-label="Fictional case, new neurological deterioration">
+  <div class="chartstrap"><span>Bed 4 &nbsp; / &nbsp; Fictional case</span><span>01:40</span></div>
+  <div class="changes">
+    <div><span>Right frontal ICP</span><b>18 mm Hg</b></div>
+    <div><span>Left pupil</span><b>3 mm reactive → 6 mm fixed</b></div>
+    <div><span>Best motor response</span><b>Localizes → extends</b></div>
+  </div>
+</div>
+
+<!-- block:subdural -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Teaching CT · Separate case</span></div>
+  <h4>Follow the ventricle away from the clot</h4>
+  <div class="ct-pair">
+    <button type="button" class="photo" aria-label="Enlarge the axial CT of a subdural hematoma">
+      <img loading="lazy" src="../../assets/monro-kellie/subdural.jpg" width="1159" height="1415" alt="Subdural blood on the viewer’s right compresses the adjacent lateral ventricle and displaces midline structures toward the viewer’s left.">
+      <span aria-hidden="true">⤢</span>
+    </button>
+    <div>
+      <p><b>Single arrows</b> Trace the inner edge of the collection along the convexity on the right side of the image.</p>
+      <p><b>Double-line arrows</b> Follow the displaced midline. Compare the two lateral ventricles. One is nearly effaced.</p>
+      <p>Open the scan to inspect it. The measurements in bed 4 belong to the fictional case.</p>
+    </div>
+  </div>
+  <figcaption><a href="https://commons.wikimedia.org/wiki/File:Trauma_subdural_arrows.jpg">Original annotated CT</a> · Glitzy queen00 and Cestoda · Public domain. [@2]</figcaption>
+</figure>
+
+<!-- block:budget -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Volume balance</span></div>
+  <h4>Make room for a 20 mL collection</h4>
+  <div class="budget-label"><b>Added volume</b><span>20 mL</span></div>
+  <div class="budget-bar added"></div>
+  <div class="budget-label"><b>Volume displaced</b><span id="paid"></span></div>
+  <div class="budget-bar" aria-hidden="true"><i id="csf-bar"></i><i id="venous-bar"></i></div>
+  <div class="slider"><label for="csf">CSF moved into the spine</label><output id="csf-value" for="csf"></output><input type="range" min="0" max="20" step="1" value="10" id="csf"></div>
+  <div class="slider"><label for="venous">Net venous volume lost</label><output id="venous-value" for="venous"></output><input type="range" min="0" max="20" step="1" value="5" id="venous"></div>
+  <p class="readout" id="debt" aria-live="polite"></p>
+  <figcaption>Hypothetical changes. An imbalance means the proposed accounting is incomplete. The skull cannot store an unmatched volume. The model cannot infer the pressure required to move fluid. [@10,11]</figcaption>
+</figure>
+
+<!-- block:cats -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Animal data · 1975</span></div>
+  <h4>The spinal share depends on what you measure</h4>
+  <div class="budget-label"><b>Compliance</b></div>
+  <div class="catbar"><span style="width:68%">68%</span><span style="width:32%">32%</span></div>
+  <div class="budget-label"><b>CSF absorption</b></div>
+  <div class="catbar"><span style="width:84%">84%</span><span style="width:16%">16%</span></div>
+  <div class="color-key"><span>Cranial</span><span>Spinal</span></div>
+  <figcaption>Share of each total in anesthetized, ventilated cats. Spinal absorption is the remaining 16% after the reported 84% cranial share. Transferring those percentages to the patient in bed 4 would require considerably more evidence. [@12]</figcaption>
+</figure>
+
+<!-- block:pvi -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Simplified model</span></div>
+  <h4>Same volume. Different starting pressure.</h4>
+  <div class="options" data-mode="pvi" role="group" aria-label="Starting ICP in millimeters of mercury">
+    <button type="button" aria-pressed="true">Start at 10</button><button type="button" aria-pressed="false">Start at 25</button>
+  </div>
+  <div class="plot"><svg id="pvi-chart" role="img" aria-label="Model ICP after an increase in volume"></svg></div>
+  <div class="slider"><label for="volume-step">Extra volume</label><output id="volume-out" for="volume-step"></output><input type="range" id="volume-step" min="0" max="10" value="5" step="1"></div>
+  <div class="slider"><label for="index-step">Pressure–volume index</label><output id="index-out" for="index-step"></output><input type="range" id="index-step" min="20" max="40" step="1" value="25"></div>
+  <div class="readout" id="pvi-out" aria-live="polite"></div>
+  <details class="raw"><summary>How the model works</summary>
+    <p>Final pressure = initial pressure × 10<sup>ΔV / PVI</sup>. The axes use mL and mm Hg. This simple version assumes a zero pressure offset, a fixed PVI and a rapid step before appreciable ongoing fluid clearance. The inputs are illustrative. Never inject fluid to reproduce this demonstration.</p>
+  </details>
+  <figcaption>Adapted from the pressure–volume relationship. A volume increment here is a mathematical disturbance, with no direct conversion to CT clot volume or an individual’s ICP. [@13,14]</figcaption>
+</figure>
+
+<!-- block:pulse -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Illustrative waveforms</span></div>
+  <h4>Which peak is taller?</h4>
+  <div class="options" data-mode="pulse" role="group" aria-label="Pulse shapes">
+    <button type="button" aria-pressed="true">P1 dominant</button><button type="button" aria-pressed="false">P2 dominant</button><button type="button" aria-pressed="false">Merged peaks</button>
+  </div>
+  <div class="plot"><svg id="pulse-chart" role="img" aria-label="Schematic of an intracranial pressure pulse"></svg></div>
+  <div class="readout" id="pulse-out" aria-live="polite"></div>
+  <figcaption>Synthetic contours over one cardiac cycle. Relative height only. Identifying a peak gets difficult just when its height seems most interesting. [@16,17]</figcaption>
+</figure>
+
+<!-- block:burden -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Synthetic traces</span></div>
+  <h4>Two one-hour traces with the same mean ICP</h4>
+  <div class="options" data-mode="dose" role="group" aria-label="Select an illustrative hour">
+    <button type="button" aria-pressed="true">Hour A · Steady</button><button type="button" aria-pressed="false">Hour B · One rise</button>
+  </div>
+  <div class="plot"><svg id="dose-chart" role="img" aria-label="One hour of simulated ICP with a reference line at 22 mm Hg"></svg></div>
+  <div class="readout" id="dose-out" aria-live="polite"></div>
+  <figcaption>Each fictional hour averages 18 mm Hg. Shading shows the area above 22 in mm Hg·min. This arithmetic example uses the adult severe TBI threshold. The study below looked at many intensity and duration combinations. [@3,19]</figcaption>
+</figure>
+
+<!-- block:drain -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Hydrostatics</span></div>
+  <h4>Read the ruler on the drain</h4>
+  <div class="plot"><svg id="evd-chart" role="img" aria-label="Vertical distance between an EVD reference and the drainage threshold"></svg></div>
+  <div class="slider"><label for="drain-height">Height above reference</label><output id="height-out" for="drain-height"></output><input type="range" min="0" max="25" step="1" value="10" id="drain-height"></div>
+  <div class="readout" id="evd-out" aria-live="polite"></div>
+  <figcaption>Ideal water column. Multiply cm H₂O by 0.736 for approximate mm Hg. This converts units only. Actual CSF flow depends on the pressure gradient, patency and resistance. Use the prescribed height and local drain protocol. [@20]</figcaption>
+</figure>
+
+<!-- block:hydro -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>Clinical imaging · 2026</span></div>
+  <h4>Look below the third ventricle</h4>
+  <button type="button" class="photo" aria-label="Enlarge CT views of obstructive hydrocephalus">
+    <img loading="lazy" src="../../assets/clinical/hydrocephalus-ct.jpg" width="800" height="388" alt="A shows enlarged ventricles with periventricular low attenuation. In B, the white arrow marks an ectatic basilar artery indenting the floor of the third ventricle.">
+    <span aria-hidden="true">⤢</span>
+  </button>
+  <p class="readout"><b>A</b> · Ventriculomegaly with periventricular low attenuation suggesting transependymal CSF movement. <b>B</b> · In this particular case the elongated basilar artery indents the third ventricular floor.</p>
+  <figcaption><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13198784/#f1">Watson et al. © 2026, Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Unchanged. [@21]</figcaption>
+</figure>
+
+<!-- block:asdh -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>RESCUE-ASDH · 2023</span></div>
+  <h4>What happened after evacuation?</h4>
+  <div class="color-key"><span>Flap replaced</span><span>Flap left off</span></div>
+  <div id="asdh-results"></div>
+  <figcaption>Percent of patients in each arm. Craniotomy, n = 228. Decompressive craniectomy, n = 222. Both comparisons use a 0–20% scale. These are separate complications and cannot be added together. [@22]</figcaption>
+</figure>
+
+<!-- block:rescue -->
+<figure class="plate" id="figNUMBER">
+  <div class="figtop"><span>Fig. NUMBER</span><span>RESCUEicp · 2016</span></div>
+  <h4>Where did the survival difference go?</h4>
+  <div class="options" data-mode="trial" role="group" aria-label="Follow-up visit">
+    <button type="button" aria-pressed="true">6 months</button><button type="button" aria-pressed="false">12 months</button>
+  </div>
+  <div class="color-key"><span>Decompression</span><span>Medical care</span></div>
+  <div id="trial-results"></div>
+  <div class="readout" id="trial-out" aria-live="polite"></div>
+  <figcaption>Percentages by treatment assignment. All bars use a 0–60% scale. Moderate disability and good recovery each combine two GOSE categories. Totals can differ from 100% because of rounding. The comparison is between groups at each visit. [@24]</figcaption>
+</figure>

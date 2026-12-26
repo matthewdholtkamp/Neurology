@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{ page.meta.description | e }}">
+<link rel="canonical" href="{{ page.canonical_url | e }}">
+<link rel="icon" href="{{ 'assets/images/favicon.png' | url }}">
+<meta name="referrer" content="no-referrer">
+<title>{{ page.meta.title | e }} · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="{{ 'stylesheets/long-answer.css' | url }}">
+{% block styles %}{% endblock %}
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+{% include 'study-header.html' %}
+<main>
+{% block cover %}{% endblock %} <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section">{% for s in page.meta.study_sections %}<option value="{{ s.id }}">{{ '%02d' | format(loop.index) }} · {{ s.short | e }}</option>{% endfor %}</select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      {% for s in page.meta.study_sections %}
+        {% if s.group %}<div class="navGroup">{{ s.group | e }}</div>{% endif %}
+        <a href="#{{ s.id }}"><span>{{ '%02d' | format(loop.index) }}</span>{{ s.label | e }}</a>
+      {% endfor %}
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+{% block routes %}{% endblock %}
+    </div>
+   </aside>
+   <article>{{ page.content | safe }}
+{% block credit %}{% endblock %}
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>25 December 2026 · <a href="{{ 'evidence-review/' | url }}">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+{% block scripts %}{% endblock %}
+<script src="{{ 'javascripts/study-reader.js' | url }}"></script>
+</body></html>

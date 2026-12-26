@@ -694,6 +694,44 @@
       "note": "Traumatic brain injury"
     },
     {
+      "label": "ICP monitoring and pressure targets",
+      "href": "neurocritical-care/increased-icp/#icp-monitoring-who-with-what-and-to-what-targets",
+      "aliases": [
+        "ICP",
+        "EVD",
+        "CPP",
+        "intracranial pressure",
+        "external ventricular drain",
+        "ICP targets"
+      ],
+      "note": "Elevated ICP · Devices, leveling and treatment targets"
+    },
+    {
+      "label": "Raised ICP and suspected herniation",
+      "href": "neurocritical-care/increased-icp/#rapid-approach",
+      "aliases": [
+        "raised ICP",
+        "elevated ICP",
+        "high ICP",
+        "herniation",
+        "brain herniation",
+        "intracranial hypertension",
+        "blown pupil"
+      ],
+      "note": "Emergency assessment and treatment"
+    },
+    {
+      "label": "Acute subdural hematoma · When to call neurosurgery",
+      "href": "neurocritical-care/increased-icp/#when-to-refer-to-neurosurgery-early-before-you-are-sure",
+      "aliases": [
+        "acute subdural",
+        "subdural",
+        "subdural hematoma",
+        "SDH"
+      ],
+      "note": "Traumatic brain injury · Surgical referral"
+    },
+    {
       "label": "Shunt malfunction and acute hydrocephalus",
       "href": "neurocritical-care/increased-icp/#shunt-malfunction",
       "aliases": [

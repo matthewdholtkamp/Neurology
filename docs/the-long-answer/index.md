@@ -25,3 +25,18 @@ The call is over. Now there’s time to find out why the answer made sense.
 - [Six clinical applications](cerebral-autoregulation.md#bedside)
 - [Glossary](cerebral-autoregulation.md#glossary)
 - [Annotated sources](cerebral-autoregulation.md#sources)
+
+---
+
+### [Intracranial pressure and the Monro–Kellie doctrine](intracranial-pressure.md)
+
+“His ICP is 18. Do you still want neurosurgery?” Start with a new fixed pupil. Follow the clot, the pressure probe and the argument about what to do with the bone flap.
+
+[Read chapter 02 →](intracranial-pressure.md)
+
+- [The overnight call](intracranial-pressure.md#call)
+- [The original doctrine](intracranial-pressure.md#leith)
+- [The next five milliliters](intracranial-pressure.md#curve)
+- [Why 22 mm Hg?](intracranial-pressure.md#threshold)
+- [The drain and the ruler](intracranial-pressure.md#drain)
+- [Three surgical questions](intracranial-pressure.md#surgery)

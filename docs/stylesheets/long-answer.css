@@ -383,3 +383,6 @@ abbr[title] {text-decoration:underline dotted var(--mut);text-underline-offset:3
  .toolbar .status i {display:none}
 }
 @media(max-width:355px){.shelf ul{grid-template-columns:1fr}}
+.library .nextChapter {border-top:1px solid var(--hair);margin-top:35px;padding-top:35px}
+.library .nextChapter img {object-fit:contain;aspect-ratio:1.1;background:#090d14}
+.library .nextChapter+footer {margin-top:36px}

@@ -43,6 +43,13 @@ For cerebral autoregulation, `tools/study.py` renders the figures and expands
 numbered citations from `tools/study/references.tsv`. Keep the reference rows in
 order and append new ones. The interactive plots use `docs/javascripts/autoregulation.js`.
 
+Chapter 2 uses `tools/study/pressure.tsv`, named blocks from
+`tools/study/pressure-figures.html` and `docs/javascripts/pressure.js`.
+The chapter templates share `overrides/study-chapter.html` and
+`docs/javascripts/study-reader.js`. The study index separates entries with
+a Markdown horizontal rule. Check both the chapter links and the index
+when adding an entry. The build checks for missing figures and source notes.
+
 ## Deploy
 
 Run `mkdocs build --strict` before publishing. After explicit authorization, a push

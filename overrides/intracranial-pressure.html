@@ -1,0 +1,36 @@
+{% extends "study-chapter.html" %}
+{% block styles %}
+<link rel="stylesheet" href="{{ 'stylesheets/pressure.css' | url }}">
+{% endblock %}
+{% block cover %}
+<div class="cover pressure-cover">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>02</div>
+      <h1>Intracranial<br>pressure</h1>
+      <p>The Monro–Kellie doctrine, a newly fixed pupil and a monitor that insists everything is fine.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~18 min read <span>·</span> {{ page.meta.source_count }} sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge the subdural hematoma CT">
+        <img src="{{ 'assets/monro-kellie/subdural.jpg' | url }}" alt="Axial CT with an acute subdural collection, a compressed lateral ventricle and midline shift">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Subdural hematoma · Axial CT</div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block routes %}
+<div class="routes">
+  <a href="{{ 'neurocritical-care/increased-icp/' | url }}#rapid-approach">Elevated ICP →</a>
+  <a href="{{ 'neurocritical-care/increased-icp/' | url }}#shunt-malfunction">Shunt malfunction →</a>
+  <a href="{{ 'the-long-answer/cerebral-autoregulation/' | url }}#dogma">Chapter 1 · CPP →</a>
+</div>
+{% endblock %}
+{% block credit %}
+<div class="sourcefoot">Cover and Fig. 1 · <a href="https://commons.wikimedia.org/wiki/File:Trauma_subdural_arrows.jpg">Trauma subdural arrows</a> · Glitzy queen00 and Cestoda, public domain. Both CT examples are reproduced unchanged. The clinical scenario is fictional. Educational use only.</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ 'javascripts/pressure.js' | url }}"></script>
+{% endblock %}

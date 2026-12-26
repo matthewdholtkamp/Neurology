@@ -20,27 +20,31 @@ def ext(url, label):
 
 
 # The row number is the citation number. A sixth column adds a library link.
-refs = [line.split("\t") for line in
-        (SOURCES / "references.tsv").read_text(encoding="utf-8").splitlines()]
-for n, row in enumerate(refs, 1):
-    if len(row) not in (5, 6) or not all(url.startswith("https://") for url in row[4:]):
-        raise PluginError(f"Invalid study reference at row {n}")
+def bibliography(name):
+    rows = [line.split("\t") for line in (SOURCES / name).read_text(encoding="utf-8").splitlines()]
+    for n, row in enumerate(rows, 1):
+        if len(row) not in (5, 6) or not all(url.startswith("https://") for url in row[4:]):
+            raise PluginError(f"Invalid study reference in {name} at row {n}")
+    return rows
 
 
-def cite(n):
-    if not 1 <= n <= len(refs):
+refs = bibliography("references.tsv")
+
+
+def cite(n, sources=refs):
+    if not 1 <= n <= len(sources):
         raise PluginError(f"Missing study reference {n}")
-    year, author = refs[n - 1][:2]
+    year, author = sources[n - 1][:2]
     return (f'<button class="cite" type="button" data-ref="{n}" '
             f'aria-label="Source {n}, {esc(author)}, {esc(year)}">{n}</button>')
 
 
-def cites(*numbers):
-    return '<sup>' + ''.join(cite(n) for n in numbers) + '</sup>'
+def cites(*numbers, sources=refs):
+    return '<sup>' + ''.join(cite(n, sources) for n in numbers) + '</sup>'
 
 
-def ref(i):
-    year, author, title, body, url, *library = refs[i - 1]
+def ref(i, sources=refs):
+    year, author, title, body, url, *library = sources[i - 1]
     alternate = ""
     if library:
         label = "Full text at PMC" if "pmc.ncbi.nlm.nih.gov" in library[0] else "PubMed record"
@@ -233,24 +237,41 @@ fig['takeaways']='<ol class="takeaways">'+''.join(f'<li><a href="#{slug}">{title
  ('dynamics','Check the clock and CO₂.','How fast pressure changed and what happened to ventilation both matter.'),
  ('intensive','Name the measurement.','A pressure correlation cannot prove that a threatened region is getting enough blood.')])+'</ol>'
 
+def study_blocks(filename, sources):
+    """Each named HTML fragment is placed once by the chapter's Markdown."""
+    content = (SOURCES / filename).read_text(encoding="utf-8")
+    parts = re.split(r"<!-- block:(\w+) -->", content)
+    names = parts[1::2]
+    if parts[0].strip() or len(names) != len(set(names)) or "refs" in names:
+        raise PluginError(f"Invalid or duplicate chapter block in {filename}")
+    blocks = {key: value.strip() for key, value in zip(names, parts[2::2])}
+    notes = ''.join(ref(i, sources) for i in range(1, len(sources) + 1))
+    blocks["refs"] = f'<div class="refs">{notes}</div>'
+    return blocks
+
+
 def on_page_content(html, page, config, files):
     """Expand chapter-only blocks after native Markdown renders, before search indexing."""
-    if page.meta.get("template") != "autoregulation.html":
+    template = page.meta.get("template")
+    if template == "autoregulation.html":
+        page.meta["plot_data"] = dict(dots=dots, old=b54, limits=st)
+        sources, blocks = refs, fig
+    elif template == "intracranial-pressure.html":
+        sources = bibliography("pressure.tsv")
+        blocks = study_blocks("pressure-figures.html", sources)
+    else:
         return html
-
-    page.meta["plot_data"] = dict(dots=dots, old=b54, limits=st)
-    page.meta["source_count"] = len(refs)
-    html = re.sub(r"\[@([0-9,]+)\]", lambda m: cites(*map(int, m[1].split(","))), html)
+    page.meta["source_count"] = len(sources)
     used = set()
     number = 0
 
     def block(match):
         nonlocal number
         name = match[1]
-        if name in used or name not in fig:
+        if name in used or name not in blocks:
             raise PluginError(f"Duplicate or missing study block: {name}")
         used.add(name)
-        markup = fig[name]
+        markup = blocks[name]
         if markup.startswith("<figure"):
             number += 1
             markup = markup.replace("figNUMBER", f"fig{number}", 1)
@@ -258,8 +279,12 @@ def on_page_content(html, page, config, files):
         return markup
 
     html = re.sub(r"<p>\{\{(\w+)\}\}</p>", block, html)
-    if used != set(fig) or "{{" in html or "[@" in html:
-        raise PluginError(f"Unresolved chapter blocks: {used ^ set(fig)}")
+    html = re.sub(r"\[@([0-9,]+)\]", lambda m: cites(*map(int, m[1].split(",")), sources=sources), html)
+    if used != set(blocks) or "{{" in html or "[@" in html:
+        raise PluginError(f"Unresolved chapter blocks: {used ^ set(blocks)}")
+    cited = {int(n) for n in re.findall(r'data-ref="(\d+)"', html)}
+    if cited != set(range(1, len(sources) + 1)):
+        raise PluginError(f"Unused or missing references in {page.url}")
 
     # Align the rail, mobile selector and native heading links with the same anchors.
     parts = re.split(r'<h2 id="([^"]+)">', html)

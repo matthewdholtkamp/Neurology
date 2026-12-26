@@ -1,0 +1,41 @@
+.pressure-cover .heroimg {margin-block:14px}
+.pressure-cover .image-caption {padding:4px 8px;background:#061323dc;border-radius:5px}
+.changes div {display:flex;gap:8px 14px;justify-content:space-between;align-items:baseline;font:14px/1.4 var(--sans);padding:8px 0}
+.changes div+div {border-top:1px solid #ffffff20}
+.changes b {color:#a0e9df;font-size:17px;text-align:right}
+.ct-pair {display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.ct-pair b {display:block;color:var(--teal)}
+.plate .photo img {border-radius:7px}
+.plate .plot svg {min-height:180px}
+.plate .plot text {font:13px var(--sans);font-variant-numeric:tabular-nums}
+.budget-label {display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin:16px 0 6px}
+.budget-label span {font-variant-numeric:tabular-nums}
+.budget-bar,.catbar {display:flex;height:30px;border-radius:4px;background:var(--track);overflow:hidden}
+.budget-bar.added {background:var(--warm)}
+.catbar span {display:grid;place-items:center;color:var(--panel);font-size:14px;font-weight:710}
+.catbar span:first-child,#csf-bar,.color-key span:first-child:before,.result-row:first-child i {background:var(--teal)}
+.catbar span:last-child,#venous-bar,.color-key span+span:before,.result-row:last-child i {background:var(--blue)}
+.color-key {display:flex;align-items:center;flex-wrap:wrap;gap:5px 18px;font:600 14px/1.4 var(--sans);margin:15px 0}
+.color-key span {display:inline-flex;align-items:center;gap:7px}
+.color-key span:before {content:"";height:11px;width:11px;border-radius:3px}
+label[for=csf] {color:var(--teal)}
+label[for=venous] {color:var(--blue)}
+.result-pair {margin:9px 0 12px;padding:8px 0 0;border-top:1px solid var(--hair)}
+.result-pair strong {font-size:14px;font-weight:600}
+.result-row {display:flex;align-items:center;gap:11px;line-height:1.4;font-variant-numeric:tabular-nums;font-size:14px}
+.result-row span {background:var(--soft);border-radius:2px;flex:1}
+.result-row i {height:10px;display:block;border-radius:2px}
+.result-row b {width:48px;text-align:right;font-weight:550}
+.readout {overflow-wrap:anywhere}
+.raw sup {vertical-align:super}
+@media(max-width:710px){
+ .ct-pair {grid-template-columns:1fr;gap:14px}
+ .ct-pair .photo {max-width:330px;margin:auto}
+ .changes div {font-size:13px}
+ .changes b {font-size:14px;max-width:62%}
+ .pressure-cover .heroimg {height:235px}
+ .pressure-cover .image-caption {right:36px;bottom:7px}
+ .color-key {gap:5px 12px;font-size:13px}
+ .plate .plot text {font-size:12px}
+}
+@media print{.slider input{display:none}.result-pair,.catbar,.budget-bar{print-color-adjust:exact}}

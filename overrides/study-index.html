@@ -13,11 +13,19 @@
 <a class="skip" href="#chapters">Skip to chapters</a>
 {% include 'study-header.html' %}
 <main id="chapters" class="wrap">
+  {% set chapters = page.content.split('<hr />') %}
   <div class="shelf">
-    <article>{{ page.content | safe }}</article>
+    <article>{{ chapters[0] | safe }}</article>
     <figure>
       <a href="{{ 'the-long-answer/cerebral-autoregulation/' | url }}"><img src="{{ 'assets/autoregulation/cube.jpg' | url }}" alt="Open the chapter on cerebral autoregulation. Vessels in one cubic millimeter of mouse cortex."></a>
       <figcaption><a href="https://commons.wikimedia.org/wiki/File:Blood_vessels-3D_rendering.jpg">Mouse cortex · 1 mm³</a> · Antonino Paolo Di Giovanna · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+    </figure>
+  </div>
+  <div class="shelf nextChapter">
+    <article>{{ chapters[1] | safe }}</article>
+    <figure>
+      <a href="{{ 'the-long-answer/intracranial-pressure/' | url }}"><img src="{{ 'assets/monro-kellie/subdural.jpg' | url }}" alt="Open the chapter on intracranial pressure. Axial CT of a subdural hematoma."></a>
+      <figcaption><a href="https://commons.wikimedia.org/wiki/File:Trauma_subdural_arrows.jpg">Traumatic subdural hematoma</a> · Glitzy queen00 and Cestoda · Public domain</figcaption>
     </figure>
   </div>
   <footer class="flex end"><span>Educational use · Clinician review pending</span><a href="{{ 'evidence-review/' | url }}">Review policy →</a></footer>
