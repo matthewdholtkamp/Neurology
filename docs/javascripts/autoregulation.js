@@ -149,7 +149,7 @@ $('dp').oninput=$('rad').oninput=flow;
 function hydro(){
  const cm=+$('high').value,dy=cm*.74,yy=134-cm*4;
  $('hOut').textContent=cm+' cm';$('headMAP').textContent=(85-dy).toFixed(1);$('headCPP').textContent=(70-dy).toFixed(1);
- $('lvlout').textContent='85 − '+dy.toFixed(1)+' = '+(85-dy).toFixed(1)+' mm Hg at the head. Subtract 15 for ICP and the estimated CPP is '+(70-dy).toFixed(1)+' mm Hg.'+(cm===20?' These are the heights in bed 6.':' This is a comparison with bed 6.');
+ $('lvlout').textContent='Using heart-level MAP gives a CPP of 70 mm Hg. With both references at the tragus, CPP is about '+(85-dy).toFixed(1)+' − 15 = '+(70-dy).toFixed(1)+' mm Hg.'+(cm===20?' These are the heights in bed 6.':cm===0?' The two levels coincide.':' Only the height difference has changed.');
  $('earmarker').setAttribute('cy',yy);
  $('earline').setAttribute('d','M160 48L305 '+yy+'H327');
  $('ruler').setAttribute('d','M327 '+yy+'V134');

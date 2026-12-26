@@ -123,12 +123,12 @@ fig['atlas']=figure('Anatomy · two scales','From the circle of Willis to one mi
  '<div class="atlas"><div>'+photo('gray','Human cerebral arteries viewed from beneath the brain')+'<b>Human brain · inferior view</b><p>The circle links proximal inflow routes. It tells us little about local reserve.</p></div><div>'+photo('cortex','Two-photon image of mouse cortical vessels, color coded by depth')+'<b>Mouse cortex · surface to 1 mm</b><p>Color marks depth in the projection. It does not encode flow or oxygenation.</p></div></div>',
  ext(wm+'Arteries_beneath_brain_Gray_closer.jpg','Gray’s Anatomy, plate 516')+' · Public domain. '+ext(wm+'Blood_vessels-MIP.jpg','Two-photon projection')+' · '+credit+'. Open either image to enlarge.',[9])
 fig['height']=figure('Interactive model · hydrostatics','One arterial line, two reference levels',
- '''<div id="levelpic"><svg viewBox="0 0 440 174" role="img" aria-label="Height of the ear relative to the heart-level pressure reference">
+ '''<div id="levelpic"><svg viewBox="0 0 440 174" role="img" aria-label="Height of the tragus relative to the heart-level pressure reference">
  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
  <path d="M12 47C7 24 43 20 42 43C42 54 32 56 30 64C28 74 15 72 16 62M19 43Q18 34 27 35C36 36 36 46 29 49Q23 51 24 56" stroke="var(--blue)"/>
  <path d="M26 151C-9 127 15 103 26 119C39 103 60 127 26 151Z" stroke="var(--warm)"/>
  </g>
- <text x="57" y="55">Ear level</text><text x="57" y="141">Heart level</text>
+ <text x="57" y="55">Tragus</text><text x="57" y="141">Heart level</text>
  <path d="M172 134H364" stroke="var(--warm)" stroke-width="2" stroke-dasharray="5 4"/>
  <path d="M327 14V134" stroke="var(--hair)" stroke-width="15" stroke-linecap="round"/>
  <path d="M344 14h16M344 54h16M344 94h16M344 134h16" stroke="var(--mut)" stroke-width="2"/>
@@ -139,8 +139,8 @@ fig['height']=figure('Interactive model · hydrostatics','One arterial line, two
  <circle id="earmarker" cx="327" cy="54" r="7" fill="var(--blue)" stroke="var(--panel)" stroke-width="2"/>
  </svg></div>
  <div class="slider"><label for="high">Vertical separation</label><output id="hOut" for="high"></output><input id="high" type="range" min="0" max="30" step="1" value="20"></div>
- <div class="caseReset"><button class="ghost" id="back20" type="button">Reset to bed 6 · 20 cm</button></div><div class="levels"><div>Heart-level MAP<b>85</b></div><div>Head-level MAP<b id="headMAP"></b></div><div>Estimated CPP<b id="headCPP"></b></div></div><p class="readout" id="lvlout" aria-live="polite"></p>''',
- 'Illustrative fluid-column difference of about 0.74 mm Hg/cm. Pressure in mm Hg. ICP is held at 15 with a cranial reference. Only the reference distance changes. Actual repositioning can also alter ICP, venous drainage and systemic hemodynamics.',[13,14])
+ <div class="caseReset"><button class="ghost" id="back20" type="button">Reset to bed 6 · 20 cm</button></div><div class="levels"><div>Heart MAP<b>85</b></div><div>Tragus MAP<b id="headMAP"></b></div><div>Tragus CPP<b id="headCPP"></b></div></div><p class="readout" id="lvlout" aria-live="polite"></p>''',
+ 'Illustration in mm Hg. The EVD stays referenced to the tragus with ICP fixed at 15. The model varies the vertical distance at 0.74 mm Hg/cm. Moving a patient can also change ICP, venous drainage and systemic pressure.',[13,14,35])
 fig['rate']=figure('Human data · 1989','A pressure step at three CO₂ levels',
  '<div class="unit">Early rate of regulation, per second</div><div class="bars">'+''.join(f'<div><span>{lab}</span><div><i style="width:{v*250:.1f}%"></i></div><b>{v:.2f}</b></div>' for lab,v in [('Hypocapnia',.38),('Normocapnia',.20),('Hypercapnia',.11)])+'</div>'+
  '<div class="unit">What the first few seconds can hide</div>'+plot('step','Conceptual rapid drop in arterial pressure and transient decline then partial recovery of velocity')+'<div class="legend"><span>Pressure</span><span>MCA velocity</span></div>',
@@ -222,11 +222,11 @@ guide(icp+'#management','Elevated ICP management'),[9,28]),
 guide(bp,'Blood pressure after thrombectomy'),[23,24,25,32])]
 fig['uses']='<div class="practice">'+''.join(f'<div class="application"><div class="applabel">{title}</div><h3>{q}</h3><p>{explain} {cites(*nums)}</p><div class="applinks">{link}</div></div>' for title,q,explain,link,nums in scenarios)+'</div>'
 fig['answer']='''<div class="answer"><div class="btag">Bed 6 &nbsp; / &nbsp; Repeat readings in mm Hg</div>
-<div class="repeat"><span>Head MAP <b>70</b></span> − <span>ICP <b>15</b></span> = <span>CPP <b>55</b></span></div>
+<div class="repeat"><span>Tragus MAP <b>70</b></span> − <span>ICP <b>15</b></span> = <span>CPP <b>55</b></span></div>
 <blockquote>“No, don’t wean it. His repeat CPP is 55. His ordered minimum is 60. I’m coming to the bedside. Let’s follow his ordered titration protocol now, reassess his pressures and exam, and get the neurocritical care team involved.”</blockquote></div>'''
-fig['handoff']='''<div class="bridge bed"><div class="btag">Later in bed 6 · Example handoff</div><p>“Bed 6 has a head-referenced CPP goal of 60–70. The first CPP of 70 used heart-level MAP. After releveling, CPP was 55. We deferred the wean and titrated norepinephrine per order. On recheck, head-level MAP was 81, ICP 16 and CPP 65. Pupils and exam were unchanged. We’re following the trend.”</p></div>'''+guide(icp+'#icp-monitoring-who-with-what-and-to-what-targets','Open the bedside ICP guide')
+fig['handoff']='''<div class="bridge bed"><div class="btag">Later in bed 6 · Example handoff</div><p>“Bed 6, CPP goal 60–70. Both transducers at the tragus. The original 70 used heart-level MAP. Repeat CPP was 55. We deferred the wean and titrated norepinephrine per order. On recheck, MAP was 81, ICP 16 and CPP 65. Pupils and exam were unchanged. We’re following the trend.”</p></div>'''+guide(icp+'#icp-monitoring-who-with-what-and-to-what-targets','Open the bedside ICP guide')
 fig['takeaways']='<ol class="takeaways">'+''.join(f'<li><a href="#{slug}">{title}</a> {v}</li>' for slug,title,v in [
- ('level','Find the transducer.','Check the reference level before comparing pressures. Correct once.'),
+ ('dogma','Give the level with the number.','In bed 6, both the A-line and EVD pressure transducers are at the tragus.'),
  ('wall','Pressure and flow differ.','Resistance is the missing variable.'),
  ('experiment','Reserve has a limit.','Once dilation is exhausted, a further pressure drop can reduce flow.'),
  ('hypertension','Symptoms can lag.','A normal conversation cannot locate the lower limit of autoregulation.'),

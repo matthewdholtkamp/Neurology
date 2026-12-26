@@ -19,6 +19,7 @@ The call is over. Now there’s time to find out why the answer made sense.
 [Read chapter 01 →](cerebral-autoregulation.md)
 
 - [The overnight call](cerebral-autoregulation.md#call)
+- [The CPP dogma · 65 measured where?](cerebral-autoregulation.md#dogma)
 - [Lassen’s original curve](cerebral-autoregulation.md#curve)
 - [Change the pressure](cerebral-autoregulation.md#experiment)
 - [Six clinical applications](cerebral-autoregulation.md#bedside)

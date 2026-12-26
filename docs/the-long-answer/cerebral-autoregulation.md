@@ -5,7 +5,7 @@ template: autoregulation.html
 aliases: [autoregulation, cerebral blood flow, The Long Answer cerebral autoregulation]
 study_sections:
   - {"id": "call", "label": "The overnight call", "short": "ICU call", "group": "At the bedside"}
-  - {"id": "level", "label": "Pressure at the head", "short": "Leveling", "aliases": ["transducer leveling", "head level MAP"]}
+  - {"id": "level", "label": "Pressure at the head", "short": "Leveling", "aliases": ["transducer leveling", "head level MAP", "tragus", "CPP dogma", "heart versus head"]}
   - {"id": "wall", "label": "Vascular reserve", "short": "Reserve"}
   - {"id": "curve", "label": "The textbook curve", "short": "The curve", "group": "The evidence", "aliases": ["Lassen", "Lassen curve"]}
   - {"id": "finnerty", "label": "The 1954 experiment", "short": "1954 study", "aliases": ["Finnerty"]}
@@ -28,9 +28,9 @@ It’s 2:14 a.m. The ICU nurse calls about bed 6. He’s 54, intubated and sedat
 
 {{numbers}}
 
-The order calls for a CPP of 60–70 mm Hg using head-level arterial pressure. He’s at 70. You have room, right?
+His order reads **“CPP 60–70 mm Hg. Level the arterial and ventricular pressure transducers at the tragus.”** The monitor says 70. You have room, right?
 
-**“Where’s the arterial transducer?”** I’d hold off on weaning while we check the readings together. The monitor will happily subtract two numbers measured at different heights. The arithmetic is impeccable. [@13,14,29]
+**“Where are the two transducers?”** I’d hold off on weaning while we check the readings together. The monitor will happily subtract two numbers measured at different heights. The arithmetic is impeccable. [@13,14,29]
 
 <a href="#level" class="continueCase firstCase">Follow bed 6 through the chapter →</a>
 
@@ -44,35 +44,66 @@ The blue notes follow bed 6. His pressure goal comes from his order. [Jump to th
 
 ## Where did 15 mm Hg go? {#level}
 
-The transducer is at the heart. The patient’s ear is 20 cm higher. His intracranial pressure comes from a monitor in the brain. We’ve just found the missing piece of the subtraction.
+The arterial transducer is at the heart. The external ventricular drain (EVD) transducer is at the tragus, just in front of the ear canal, **20 cm higher**. That’s a measured vertical distance. You can’t get it from the bed angle alone. [@13,35]
 
-For this order, **CPP ≈ MAP at head level − ICP**. In a fluid-filled line, every 10 cm of height accounts for about 7.4 mm Hg. The higher reference reads lower. [@13,14,29]
+For this case, **CPP ≈ MAP at the tragus − ICP at the tragus**. Every 10 cm up a fluid-filled line costs about 7.4 mm Hg. A heart-level MAP still answers the systemic pressure question. [@14,29,34]
 
 {{height}}
 
 <div class="bridge care" markdown="1">
 <div class="btag">Why you care</div>
 
-At 20 cm, the estimated head-level MAP is about **70**. Subtract the ICP of 15 and the estimated CPP is **55 mm Hg**. Our original 70 was the displayed CPP. This 70 is the estimated arterial pressure. Same number. Different job.
+At 20 cm, estimated MAP at the tragus is about **70**. Subtract the ICP of 15 and the estimated CPP is **55 mm Hg**. Our original 70 was the displayed CPP. This 70 is the estimated arterial pressure. Same number. Different job.
 
-That estimate is below his ordered range. Recheck promptly at the ordered level, assess the patient and alert the treating team. If the reading is already head-referenced, applying the correction again creates a second problem. [@13,14,28,29]
+That’s below his ordered range. Assess him and alert the team while you verify both signals. **Once the A-line is leveled at the tragus, use that reading directly.** Subtracting the height difference again buys you a second, entirely fictitious episode of hypotension. [@13,14,28,34]
 
 </div>
 
 <div id="repeat" class="bridge bed" markdown="1">
 <div class="btag">Back to bed 6</div>
 
-The nurse relevels the arterial transducer at the tragus, just in front of the ear canal. She checks the waveform and gets a MAP of **70**. ICP is still **15**. The repeat CPP is **55**. The team responds immediately under the unit’s TBI protocol. The patient didn’t lose 15 points of pressure when someone moved the transducer. We finally measured what the order asked for.
+The nurse levels both transducers at the tragus and checks the waveforms. With the EVD set for pressure measurement per unit protocol, MAP is **70** and ICP is **15**. Repeat CPP is **55**. The team acts on the confirmed value under his order. Moving the transducer didn’t drop his pressure. It changed the reading. [@34,35]
 
 <a class="continueCase" href="#reserve-case">Bed 6 · Can his vessels compensate? →</a>
 
 </div>
 
-### How can a line be zeroed and still read high?
+### The dogma · “Keep the CPP at 65.” Measured where? {#dogma}
 
-Zeroing a fluid-filled transducer establishes atmospheric pressure as zero. Leveling decides where in the patient that zero applies. You can zero a perfectly good transducer in entirely the wrong place.
+Depreitere and colleagues went back through the **11 studies behind the 2007 Brain Trauma Foundation CPP recommendations**. When the methods were vague, they emailed the investigators. Five studies used the heart, three used the ear, and three remain a mystery. We got the pressure down to the millimeter. We misplaced the ruler. [@33]
 
-McNett and colleagues compared paired readings referenced to the phlebostatic axis and tragus in 136 people. Readings at the tragus were lower. You could not reliably recover the difference from the bed angle alone. A 30-degree head-of-bed order is a poor substitute for a ruler. [@13]
+The fourth edition describes heart-level MAP as conventional on page 145. On page 181 it recommends a CPP of **60–70 mm Hg** for adults with severe TBI. The evidence doesn’t establish that targeting 65 at the ear gives better outcomes than targeting 65 at the heart. [@28,36,37]
+
+**In this chapter, we level both the A-line and the EVD pressure transducers at the tragus.** That gives us a common reference near the brain. With the ear 20 cm above the heart and ICP unchanged, targeting a CPP of 65 at the tragus requires about **15 mm Hg more systemic pressure** than targeting 65 with heart-level MAP. If the sending ICU used the heart, clarify the goal before changing the pressor. [@14,29,34]
+
+<details class="dig" markdown="1">
+<summary>Which studies gave us 60–70, and where did they measure it?</summary>
+
+**Allen, 2014.** Among 1,757 adults in a New York registry, survival was better above 60 than with any recorded CPP below 50. The 50–60 group didn’t differ significantly from the group above 60. The paper doesn’t specify a uniform transducer height across centers. [@28,36]
+
+**Sorrentino, 2012.** In 459 Cambridge patients, 70 best separated outcomes statistically. Later reports from the same center describe right atrial leveling during those years. Heart level is a reasonable inference. Nobody randomized those patients to a particular transducer height. [@28,37,38]
+
+**COGiTATE, 2021.** The investigators explicitly used the tragus for arterial pressure and a parenchymal sensor for ICP. Their control arm targeted 60–70. The trial tested whether individualized CPP targets were feasible. Both groups used the same reference. [@22]
+
+</details>
+
+<details class="dig" markdown="1">
+<summary>Does anyone actually give more norepinephrine over this?</summary>
+
+McNett’s group made 324 paired observations in 136 patients. Mean CPP was **80.8 at the heart and 70.6 at the tragus**. In nearly one in five pairs, a reading that met the study’s adequacy threshold at the heart fell short at the ear. [@39]
+
+In Lund, the unit changed both pressure references to the ear canal. Norepinephrine use rose from **42% to 98%**. Mortality and functional outcomes didn’t differ significantly. The team also changed its treatment protocol, including when it used norepinephrine. A before-and-after study can’t tell us how much of that increase was the transducer’s doing. [@40]
+
+</details>
+
+<details class="dig" markdown="1">
+<summary>What exactly gets leveled at the tragus?</summary>
+
+For this supine, head-up patient, level the A-line transducer used for CPP and the EVD’s pressure reference at the tragus. Recheck after repositioning. **Keep the drainage chamber at its prescribed height in cm H₂O above the reference** if the order calls for a positive drainage height. [@34,35]
+
+Zeroing establishes atmospheric pressure as zero. Leveling sets the height. A parenchymal probe senses pressure at its tip, so there’s no external fluid column to relevel at the ear. [@14,22,28]
+
+</details>
 
 <details class="dig" markdown="1">
 <summary>Why isn’t the downstream pressure always ICP?</summary>
@@ -403,7 +434,7 @@ Back in bed 6, here’s the answer to the [original call](#call).
 
 {{answer}}
 
-**Why act on the 55 if we can’t prove his flow fell?** We have a confirmed value below a prescribed safety threshold in someone with a severe brain injury. We can address the risk without waiting for proof of harm. The Brain Trauma Foundation recommends a CPP target between 60 and 70 mm Hg for adults with severe TBI. The optimal lower threshold may depend on autoregulation. Verify the reference convention behind the order. [@28,29]
+**Why act on the 55 if we can’t prove his flow fell?** Both transducers are at the tragus, and his repeat CPP is below the ordered minimum. The optimal lower threshold may depend on autoregulation. [Would 65 mean the same thing at another hospital?](#dogma) [@28,29]
 
 ### What would change my answer?
 
@@ -429,7 +460,7 @@ That ought to take care of the rest of rounds.
 
 **ICP · Intracranial pressure.** Pressure within the skull. Check how it was measured and, for a ventricular drain, whether it was draining at the time. [@26,29]
 
-**CPP · Cerebral perfusion pressure.** The estimated driving pressure for brain perfusion. In bed 6 the order uses head-level MAP minus ICP. Always check the reference convention. [@28,29]
+**CPP · Cerebral perfusion pressure.** The estimated driving pressure for brain perfusion. In bed 6, subtract ICP from MAP with both transducers leveled at the tragus. [@28,34,35]
 
 **CBF · Cerebral blood flow.** Volume of blood passing through brain tissue per unit time, commonly expressed in mL/100 g/min. [@9]
 
