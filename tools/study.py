@@ -111,7 +111,7 @@ fig['fick']=figure('Method · schematic','The jugular blood catches up',
  'Illustrative tracer uptake with arbitrary concentrations and elapsed time. The shaded area represents the time integral of the arterial minus jugular concentration. No patient data.',[4])
 fig['vessel']=figure('Isolated rat cerebral artery','One pressure, two very different lumens',
  '<div class="lumens">'+''.join(f'<div><div class="cross"><span style="width:{d/196*95:.2f}%"></span></div><b>{d} µm</b><small>{t}</small></div>' for d,t in [(196,'Calcium-free, relaxed'),(115,'Active tone')])+'</div>',
- 'At 60 mm Hg, measured mean diameter fell by about 41% relative to the fully relaxed condition. Lumen diameters to scale. Walls are schematic. These numbers belong to the rat preparation.',[12])
+ 'At 60 mm Hg inside the isolated artery, active tone reduced mean diameter by 41% relative to full relaxation. The experiment shows how much the radius can change at one pressure. Lumens to scale, walls schematic.',[12])
 fig['radius']=figure('Hagen–Poiseuille · Model','How much dilation would keep flow steady?',
  '''<div class="formula tubeLaw">
  <div role="math" aria-label="Flow equals pi times radius to the fourth power times pressure drop, divided by eight times viscosity times length">Q = <span class="fraction"><span>π r⁴ ΔP</span><span>8 η L</span></span></div>
@@ -163,7 +163,7 @@ fig['trials']=figure('Clinical trials · 90 days','What was randomized?',
  ('HOPE · 2026','72 h · Systolic BP 140–160 for mTICI 2b or 100–140 for 2c/3 versus below 180 mm Hg. The experimental protocol allowed pressors.',[('Grade-guided',60),('Control',47.1)])]),
  'Trial arms, not prescribing guidance. Each track runs from 0 to 100%. Compare within trials only. Published absolute differences were −15.1 percentage points (95% CI −26.2 to −3.9) and +13.3 (4.1 to 22.6), respectively. Reported estimates can differ from subtraction of raw percentages.',[24,25])
 fig['questions']=''.join(disclosure(q,a) for q,a in [
- ('The MAP went up and ICP went down. Does that prove flow stayed constant?', 'No. Reduced arterial volume is one explanation. There is no direct flow measurement in that observation. Look for changes in drainage, ventilation, positioning and signal quality. '+cites(20,26)),
+ ('Bed 6 now has a CPP of 65. What would keep his flow unchanged?', 'His resistance would have to rise in the same proportion as his CPP, roughly 18%. The arterial line and ICP monitor can’t tell us whether it did. '+cites(9,41)),
  ('Two MAPs are 15 mm Hg apart. What should I check before blaming the brain?', 'The reference levels. A vertical difference of about 20 cm can account for nearly 15 mm Hg in a fluid-filled system. Verify leveling, waveform and timing before interpreting a change. '+cites(13,14)),
  ('A patient is talking normally. Have we proved the pressure is above the lower limit?', 'No. The pressure at the onset of symptoms was lower on average than the measured lower limit in all three groups in the 1976 study. A normal conversation does not measure reserve. '+cites(18))])
 fig['refs']='<div class="refs">'+''.join(ref(i) for i in range(1,len(refs)+1))+'</div>'
@@ -178,7 +178,7 @@ fig['numbers']='''<div class="chartline" aria-label="Initial readings in millime
 </div></div>'''
 fig['map']='''<nav class="caseMap" aria-label="Four clinical questions">
 <div class="routeTitle">Four questions for this call</div>'''+''.join(f'<a href="#{dest}"><em>{k}</em><span>{label}</span><b aria-hidden="true">↓</b></a>' for k,label,dest in [
-('Pressure','What pressure reaches the brain?','level'),('Reserve','How much can the vessels compensate?','wall'),('Flow','What happens when reserve runs out?','experiment'),('Monitoring','How would we know?','intensive')])+'''</nav>'''
+('Pressure','Is his CPP really 70?','level'),('Flow','How much flow can he have at 55?','flow-case'),('Reserve','What if his vessels can’t dilate?','experiment'),('Monitoring','Can we trust his “optimal” CPP?','intensive')])+'''</nav>'''
 fig['experiment']=figure('Illustrative model','How much flow is preserved?',
 '''<div class="scenes" role="group" aria-label="Illustrative scenarios">'''+''.join(f'<button type="button" data-scene="{i}" aria-pressed="{str(i==0).lower()}">{name}</button>' for i,name in enumerate(['Healthy adult','Chronic hypertension','Severe TBI example','Large-vessel occlusion','Hypercapnia','Hypocapnia']))+'''</div>
 <p id="setup"></p>
@@ -230,12 +230,12 @@ fig['answer']='''<div class="answer"><div class="btag">Bed 6 &nbsp; / &nbsp; Rep
 <blockquote>“No, don’t wean it. His repeat CPP is 55. His ordered minimum is 60. I’m coming to the bedside. Let’s follow his ordered titration protocol now, reassess his pressures and exam, and get the neurocritical care team involved.”</blockquote></div>'''
 fig['handoff']='''<div class="bridge bed"><div class="btag">Later in bed 6 · Example handoff</div><p>“Bed 6, CPP goal 60–70. Both transducers at the tragus. The original 70 used heart-level MAP. Repeat CPP was 55. We deferred the wean and titrated norepinephrine per order. On recheck, MAP was 81, ICP 16 and CPP 65. Pupils and exam were unchanged. We’re following the trend.”</p></div>'''+guide(icp+'#icp-monitoring-who-with-what-and-to-what-targets','Open the bedside ICP guide')
 fig['takeaways']='<ol class="takeaways">'+''.join(f'<li><a href="#{slug}">{title}</a> {v}</li>' for slug,title,v in [
- ('dogma','Give the level with the number.','In bed 6, both the A-line and EVD pressure transducers are at the tragus.'),
- ('wall','Pressure and flow differ.','Resistance is the missing variable.'),
- ('experiment','Reserve has a limit.','Once dilation is exhausted, a further pressure drop can reduce flow.'),
- ('hypertension','Symptoms can lag.','A normal conversation cannot locate the lower limit of autoregulation.'),
- ('dynamics','Check the clock and CO₂.','How fast pressure changed and what happened to ventilation both matter.'),
- ('intensive','Name the measurement.','A pressure correlation cannot prove that a threatened region is getting enough blood.')])+'</ol>'
+ ('level','Hydrostatics.','The 20 cm height difference explains the missing 15 mm Hg. Leveling at the tragus corrected his CPP reading to 55.'),
+ ('flow-case','Ohm’s law.','CBF ≈ CPP / CVR. Knowing his driving pressure still leaves us one measurement short. What determines resistance?'),
+ ('laws','Laplace’s law.','For a given radius, more pressure across the wall means more tension. The muscle can respond by narrowing the lumen.'),
+ ('poiseuille','Poiseuille’s law.','In one ideal tube, resistance varies as 1/r⁴. Small changes in radius matter. How much could his arteries still dilate?'),
+ ('fick-method','Fick’s principle.','To estimate flow independently, follow a tracer into and out of the brain. A global estimate could still miss a threatened region.'),
+ ('doppler','Continuity.','Flow equals mean speed times area. If we used Doppler after his CO₂ changed, could we count on the same area?')])+'</ol>'
 
 def on_page_content(html, page, config, files):
     """Expand chapter-only blocks after native Markdown renders, before search indexing."""
