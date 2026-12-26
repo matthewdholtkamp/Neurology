@@ -109,7 +109,7 @@ th{font-weight:610;color:var(--mut)}
 .legend span{display:inline-flex;align-items:center;gap:6px}
 .legend span:before{content:"";width:14px;height:3px;background:var(--teal)}
 .legend span+span:before{background:var(--warm)}
-.lumens,.levels,.atlas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.lumens,.atlas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .lumens>div{text-align:center}
 .cross{margin:4px auto 14px;width:min(155px,96%);aspect-ratio:1;display:grid;place-items:center;border-radius:100%;background:repeating-radial-gradient(circle,#b45f4c 0 3px,#a74838 4px 5px,#d58369 6px 8px);box-shadow:0 0 0 3px #e0ad90}
 .cross span{display:block;border-radius:100%;aspect-ratio:1;background:var(--panel);box-shadow:0 0 0 2px #91342f}
@@ -139,10 +139,26 @@ input[type=range]{accent-color:var(--teal);width:100%;height:26px;margin:0;grid-
 .atlas img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:6px}
 .atlas .cortex img{background:#100e15}
 .atlas p{font-size:14px;color:var(--mut);margin:5px 0}
-#levelpic text{font-size:18px;fill:var(--ink)}
-.levels{grid-template-columns:repeat(3,1fr);gap:14px;font-size:13px;color:var(--mut);margin:13px 0}
-.levels div+div{padding-left:15px;border-left:1px solid var(--hair)}
-.levels b{font-variant-numeric:tabular-nums;font-size:24px}
+.levelControl{display:flex;align-items:baseline;justify-content:space-between;gap:7px;font-weight:620}
+.levelControl output{white-space:nowrap;color:var(--warm);font-variant-numeric:tabular-nums}
+#levelpic{max-width:475px;margin:14px auto 10px;position:relative}
+#levelpic text{font-size:20px}
+#levelpic .landmark{font-size:21px;fill:var(--ink);font-weight:610}
+#levelpic #mapMarker text{fill:var(--paper);font-size:22px;font-weight:700}
+@media(prefers-reduced-motion:no-preference){#mapMarker.snap{transition:transform .25s ease-out}}
+/* Put a vertical native slider over the SVG rail. Its thumb runs from y=170 to y=30. */
+#high{position:absolute;left:48.818%;top:calc(15% - 22px);width:26%;height:calc(70% + 44px);margin:0;padding:0;border:0;opacity:0;writing-mode:vertical-lr;direction:rtl;appearance:none;touch-action:none;cursor:ns-resize}
+#high::-webkit-slider-thumb{appearance:none;width:100%;height:44px;cursor:grab}
+#high::-moz-range-thumb{width:100%;height:44px;border:0;cursor:grab}
+#high:focus-visible+svg #mapMarker rect{stroke:var(--ink);stroke-width:4}
+#levelHelp{text-align:center;color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.levelBtns button{min-height:42px;flex:1}
+.levels{display:grid;grid-template-columns:1fr auto 1fr auto 1.25fr;align-items:end;gap:4px;text-align:center;font-size:14px;color:var(--mut);margin:14px 0}
+.levels b{font-variant-numeric:tabular-nums;font-size:25px}
+.levels span{font-size:22px}
+#displayMAP{color:var(--warm)}
+#lvlout[data-aligned=no]{background:color-mix(in srgb,var(--warm) 8%,var(--panel))}
+#lvlout[data-aligned=no] b{color:var(--warm)}
 .unit{font-size:14px;color:var(--mut);margin:13px 0 8px}
 .bars{margin:15px 0 24px}
 .bars>div{display:grid;align-items:center;grid-template-columns:110px 1fr 53px;gap:12px;margin:12px 0;font-size:14px}
@@ -211,20 +227,18 @@ dialog::backdrop{background:#051326ac}
  .atlas .photo{max-width:380px;margin:0 auto 10px}
  .legend{gap:12px;font-size:12px}
  .bars>div{grid-template-columns:93px 1fr 45px;gap:6px;font-size:13px}
- .levels{gap:8px;font-size:12px}.levels b{font-size:20px}.levels div+div{padding-left:10px}
+ .levels{font-size:12px}.levels b{font-size:22px}
  table{font-size:12px}td,th{padding:7px 3px}
  .end{font-size:12px;flex-wrap:wrap;gap:16px}
  dialog{padding:16px}
  .plot text{font-size:12px}
- #levelpic text{font-size:21px}
+ .levelControl{font-size:14px}
 }
 @media(max-width:365px){.global{font-size:12px;gap:5px}.status{font-size:10.5px;min-width:114px}.options button{font-size:12px;padding-inline:4px}}
 .pipe{position:relative;overflow:visible}.water{border-radius:6px}
 .pipe:after{position:absolute;content:"";height:21px;top:-5px;left:25%;border-left:2px solid var(--ink)}
 .ticks{position:relative;display:flex;justify-content:space-between;margin:9px 0 16px;font-size:12px;color:var(--mut)}
 .ticks b{position:absolute;left:25%;transform:translateX(-50%);color:var(--ink)}
-#levelpic{max-width:495px;margin:0 auto}
-#levelpic text{font-size:20px}
 #fick+.legend span+span:before,#step+.legend span+span:before{background:none;border-top:3px dashed var(--warm);height:0}
 @media print{
  header,.toolbar,aside,.options,.keys,.act,.photo span,.end{display:none}
@@ -276,8 +290,7 @@ article h2{max-width:33ch}
 @media(max-width:560px){.flowLinks{flex-direction:column;align-items:center}.flowLinks span{font-size:14px}}
 .trap{background:color-mix(in srgb,var(--warm) 8%,var(--panel));border-color:var(--warm)}
 .trap .btag{color:var(--warm)}
-#back20,.neutral{border-radius:5px;min-height:39px;background:var(--tint);font:620 14px/1.4 var(--sans);color:var(--teal);padding:7px 13px}
-.caseReset{display:flex;justify-content:flex-end}
+.neutral{border-radius:5px;min-height:39px;background:var(--tint);font:620 14px/1.4 var(--sans);color:var(--teal);padding:7px 13px}
 #experiment .plate{margin-top:20px}
 .scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:0 0 14px}
 .scenes button{font:620 14px/1.21 var(--sans);color:var(--ink);background:var(--tint);padding:10px 5px;min-height:46px;border-radius:6px}
@@ -365,7 +378,7 @@ details .plate{max-width:100%;margin:19px auto}
  .vitals small{font-size:12px}
 }
 @media(prefers-reduced-motion:no-preference){.scenes button{transition:background-color .14s}.vkey span{transition:color .14s}}
-@media print{.chartline{print-color-adjust:exact}.bridge,.answer,.application{break-inside:avoid}.scenes button[aria-pressed=false],.neutral,.caseReset{display:none}}
+@media print{.chartline{print-color-adjust:exact}.bridge,.answer,.application{break-inside:avoid}.scenes button[aria-pressed=false],.neutral,.levelBtns,#levelHelp{display:none}}
 /* Shared study navigation, glossary and chapter index. */
 .headerlink {display:none}
 abbr[title] {text-decoration:underline dotted var(--mut);text-underline-offset:3px;cursor:help}

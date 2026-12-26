@@ -152,13 +152,26 @@ function flow(){
 $('solve').onclick=()=>{$('rad').value=(100*(+$('dp').value/100)**(-.25)).toFixed(1);flow()};
 $('resetflow').onclick=()=>{$('dp').value=70;$('rad').value=100;flow()};
 $('dp').oninput=$('rad').oninput=flow;
-function hydro(){
- const cm=+$('high').value,dy=cm*.74,yy=134-cm*4;
- $('hOut').textContent=cm+' cm';$('headMAP').textContent=(85-dy).toFixed(1);$('headCPP').textContent=(70-dy).toFixed(1);
- $('lvlout').textContent='Using heart-level MAP gives a CPP of 70 mm Hg. With both references at the tragus, CPP is about '+(85-dy).toFixed(1)+' − 15 = '+(70-dy).toFixed(1)+' mm Hg.'+(cm===20?' These are the heights in bed 6.':cm===0?' The two levels coincide.':' Only the height difference has changed.');
- $('earmarker').setAttribute('cy',yy);
- $('earline').setAttribute('d','M160 48L305 '+yy+'H327');
- $('ruler').setAttribute('d','M327 '+yy+'V134');
+$('atHeart').onclick=$('atTragus').onclick=hydro;
+function hydro(event){
+ const slider=$('high'),preset=event?.type==='click';
+ if(preset)slider.value=event.currentTarget===$('atHeart')?slider.min:slider.max;
+ const cm=Number(slider.value),gap=Number(slider.max)-cm;
+ const map=85-.74*cm,cpp=map-15;
+ const location=cm===0?'At the heart':gap===0?'At the tragus':cm+' cm above the heart';
+ $('mapMarker').classList.toggle('snap',preset);
+ $('mapMarker').setAttribute('transform','translate(272 '+(170-7*cm)+')');
+ $('heartLabel').textContent=cm===0?'Heart (MAP)':'Heart';
+ $('hOut').textContent=cm+' cm up';
+ slider.setAttribute('aria-valuetext',location+', MAP '+map.toFixed(1)+' mm Hg');
+ $('atHeart').setAttribute('aria-pressed',cm===0);
+ $('atTragus').setAttribute('aria-pressed',gap===0);
+ $('displayMAP').textContent=map.toFixed(1);
+ $('displayCPP').textContent=cpp.toFixed(1);
+ $('lvlout').dataset.aligned=gap===0?'yes':'no';
+ $('lvlout').innerHTML=gap===0?
+   '<b>Both at the tragus.</b> CPP reads '+cpp.toFixed(1)+' mm Hg. Moving the transducer corrected the reading. His pressure stayed the same.':
+   '<b>Mixed levels.</b> MAP is measured '+gap+' cm below the tragus. The displayed CPP is '+(.74*gap).toFixed(1)+' mm Hg above the tragus-level estimate.';
 }
 $('high').oninput=hydro;
 const els=all('article > section'),navlinks=all('.toc a');
@@ -240,7 +253,6 @@ hydro();flow();redraw();highlight();
  options.forEach((btn,i)=>btn.addEventListener('click',()=>{active=i;options.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));renderModel()}));
  $('change').oninput=renderModel;
  $('neutral').onclick=()=>{$('change').value=0;renderModel()};
- $('back20').onclick=()=>{$('high').value=20;hydro()};
  new ResizeObserver(()=>{if($('response').clientWidth>0)renderModel()}).observe($('response'));
  renderModel();
  const rail=document.querySelector('.contents');

@@ -53,7 +53,7 @@ For this case, **CPP ≈ MAP at the tragus − ICP at the tragus**. Every 10 cm 
 <div class="bridge care" markdown="1">
 <div class="btag">Why you care</div>
 
-At 20 cm, estimated MAP at the tragus is about **70**. Subtract the ICP of 15 and the estimated CPP is **55 mm Hg**. Our original 70 was the displayed CPP. This 70 is the estimated arterial pressure. Same number. Different job.
+Raise the MAP transducer 20 cm to the tragus. The MAP reading goes from **85 to about 70**. ICP stays at 15. The displayed CPP goes from **70 to about 55 mm Hg**. Our original 70 was the displayed CPP. This 70 is the arterial pressure. Same number. Different job.
 
 That’s below his ordered range. Assess him and alert the team while you verify both signals. **Once the A-line is leveled at the tragus, use that reading directly.** Subtracting the height difference again buys you a second, entirely fictitious episode of hypotension. [@13,14,28,34]
 
@@ -62,7 +62,7 @@ That’s below his ordered range. Assess him and alert the team while you verify
 <div id="repeat" class="bridge bed" markdown="1">
 <div class="btag">Back to bed 6</div>
 
-The nurse levels both transducers at the tragus and checks the waveforms. With the EVD set for pressure measurement per unit protocol, MAP is **70** and ICP is **15**. Repeat CPP is **55**. The team acts on the confirmed value under his order. Moving the transducer didn’t drop his pressure. It changed the reading. [@34,35]
+The nurse raises the arterial transducer to the tragus, leaves the EVD reference there and checks the waveforms. With the EVD set for pressure measurement per unit protocol, MAP is **70** and ICP is **15**. Repeat CPP is **55**. The team acts on the confirmed value under his order. [@34,35]
 
 <a class="continueCase" href="#flow-case">Bed 6 · How much flow does 55 buy him? →</a>
 

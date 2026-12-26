@@ -127,24 +127,41 @@ fig['atlas']=figure('Anatomy · two scales','From the circle of Willis to one mi
  '<div class="atlas"><div>'+photo('gray','Human cerebral arteries viewed from beneath the brain')+'<b>Human brain · inferior view</b><p>The circle links proximal inflow routes. It tells us little about local reserve.</p></div><div>'+photo('cortex','Two-photon image of mouse cortical vessels, color coded by depth')+'<b>Mouse cortex · surface to 1 mm</b><p>Color marks depth in the projection. It does not encode flow or oxygenation.</p></div></div>',
  ext(wm+'Arteries_beneath_brain_Gray_closer.jpg','Gray’s Anatomy, plate 516')+' · Public domain. '+ext(wm+'Blood_vessels-MIP.jpg','Two-photon projection')+' · '+credit+'. Open either image to enlarge.',[9])
 fig['height']=figure('Interactive model · hydrostatics','One arterial line, two reference levels',
- '''<div id="levelpic"><svg viewBox="0 0 440 174" role="img" aria-label="Height of the tragus relative to the heart-level pressure reference">
- <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
- <path d="M12 47C7 24 43 20 42 43C42 54 32 56 30 64C28 74 15 72 16 62M19 43Q18 34 27 35C36 36 36 46 29 49Q23 51 24 56" stroke="var(--blue)"/>
- <path d="M26 151C-9 127 15 103 26 119C39 103 60 127 26 151Z" stroke="var(--warm)"/>
+ '''<div class="levelControl">
+ <label for="high">Move the MAP transducer</label><output for="high" id="hOut">0 cm up</output>
+ </div>
+ <div id="levelpic">
+ <input id="high" type="range" min="0" max="20" step="1" value="0" aria-orientation="vertical" aria-describedby="levelHelp">
+ <svg viewBox="0 0 440 200" role="img" aria-label="The tragus and ICP reference stay 20 centimeters above the heart. The MAP transducer starts at heart level.">
+ <g fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+ <path transform="translate(0 -18)" d="M12 47C7 24 43 20 42 43C42 54 32 56 30 64C28 74 15 72 16 62M19 43Q18 34 27 35C36 36 36 46 29 49Q23 51 24 56" stroke="var(--blue)"/>
+ <path transform="translate(0 36)" d="M26 151C-9 127 15 103 26 119C39 103 60 127 26 151Z" stroke="var(--warm)"/>
  </g>
- <text x="57" y="55">Tragus</text><text x="57" y="141">Heart level</text>
- <path d="M172 134H364" stroke="var(--warm)" stroke-width="2" stroke-dasharray="5 4"/>
- <path d="M327 14V134" stroke="var(--hair)" stroke-width="15" stroke-linecap="round"/>
- <path d="M344 14h16M344 54h16M344 94h16M344 134h16" stroke="var(--mut)" stroke-width="2"/>
- <g text-anchor="end"><text x="432" y="21">30 cm</text><text x="432" y="61">20</text><text x="432" y="101">10</text><text x="432" y="141">0</text></g>
- <path id="earline" d="M160 48L305 54H327" stroke="var(--blue)" fill="none" stroke-width="2" stroke-dasharray="5 4"/>
- <path id="ruler" d="M327 54V134" stroke="var(--blue)" stroke-width="9" stroke-linecap="round"/>
- <circle cx="327" cy="134" r="9" fill="var(--warm)"/>
- <circle id="earmarker" cx="327" cy="54" r="7" fill="var(--blue)" stroke="var(--panel)" stroke-width="2"/>
- </svg></div>
- <div class="slider"><label for="high">Vertical separation</label><output id="hOut" for="high"></output><input id="high" type="range" min="0" max="30" step="1" value="20"></div>
- <div class="caseReset"><button class="ghost" id="back20" type="button">Reset to bed 6 · 20 cm</button></div><div class="levels"><div>Heart MAP<b>85</b></div><div>Tragus MAP<b id="headMAP"></b></div><div>Tragus CPP<b id="headCPP"></b></div></div><p class="readout" id="lvlout" aria-live="polite"></p>''',
- '<b>Hydrostatics · ΔP = ρgΔh.</b> The pressure lost going up the line equals fluid density (ρ) × gravity (g) × vertical rise (Δh). Here that’s 0.74 mm Hg/cm. The EVD pressure reference stays at the tragus with ICP fixed at 15 mm Hg. Moving the patient can also change ICP, venous drainage and systemic pressure.',[13,14,35,46])
+ <text class="landmark" x="54" y="37">Tragus (ICP)</text>
+ <text class="landmark" id="heartLabel" x="54" y="177">Heart (MAP)</text>
+ <path d="M199 30H335" stroke="var(--blue)" stroke-width="2" stroke-dasharray="5 5"/>
+ <path d="M199 170H335" stroke="var(--warm)" stroke-width="2" stroke-dasharray="5 5"/>
+ <path d="M272 30V170" stroke="var(--track)" stroke-width="13" stroke-linecap="round"/>
+ <path d="M337 30h14M337 65h8M337 100h14M337 135h8M337 170h14" stroke="var(--mut)" stroke-width="2"/>
+ <g text-anchor="end"><text x="435" y="37">20 cm</text><text x="435" y="107">10 cm</text><text x="435" y="177">0 cm</text></g>
+ <circle cx="198" cy="30" r="8" fill="var(--blue)" stroke="var(--panel)" stroke-width="2"/>
+ <circle cx="198" cy="170" r="8" fill="var(--warm)" stroke="var(--panel)" stroke-width="2"/>
+ <g id="mapMarker" transform="translate(272 170)">
+ <rect x="-53" y="-25" width="106" height="50" rx="13" fill="var(--warm)" stroke="var(--panel)" stroke-width="3"/>
+ <path d="M-33 -13v26M-40 -6l7 -7 7 7M-40 6l7 7 7 -7" fill="none" stroke="var(--paper)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="12" y="8" text-anchor="middle">MAP</text>
+ </g></svg>
+ </div>
+ <div id="levelHelp">Drag MAP along the scale or choose a level.</div>
+ <div class="options levelBtns" role="group" aria-label="MAP transducer position">
+ <button type="button" id="atHeart" aria-pressed="true">Heart level</button>
+ <button type="button" id="atTragus" aria-pressed="false">Tragus level</button>
+ </div>
+ <div class="levels" role="group" aria-label="Monitor readings in millimeters of mercury">
+ <div>MAP<b id="displayMAP">85.0</b></div><span>−</span><div>ICP<b>15</b></div><span>=</span><div>Displayed CPP<b id="displayCPP">70.0</b></div>
+ </div>
+ <p class="readout" id="lvlout" aria-live="polite" aria-atomic="true"></p>''',
+ '<b>Hydrostatics · ΔP = ρgΔh.</b> Multiply fluid density (ρ) by gravity (g) and vertical rise (Δh). Each centimeter up lowers the reading by about 0.74 mm Hg. The patient stays still. The EVD reference stays at the tragus. All pressures are in mm Hg.',[13,14,34,35,46])
 fig['rate']=figure('Human data · 1989','A pressure step at three CO₂ levels',
  '<div class="unit">Early rate of regulation, per second</div><div class="bars">'+''.join(f'<div><span>{lab}</span><div><i style="width:{v*250:.1f}%"></i></div><b>{v:.2f}</b></div>' for lab,v in [('Hypocapnia',.38),('Normocapnia',.20),('Hypercapnia',.11)])+'</div>'+
  '<div class="unit">What the first few seconds can hide</div>'+plot('step','Conceptual rapid drop in arterial pressure and transient decline then partial recovery of velocity')+'<div class="legend"><span>Pressure</span><span>MCA velocity</span></div>',
