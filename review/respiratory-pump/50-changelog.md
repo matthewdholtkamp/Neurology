@@ -1,10 +1,10 @@
 # Chapter 20 · Neuromuscular respiratory failure · Changes
 
-27 December 2026 · Local revision of draft 5b6026c, based on 0be0dd8. Claude and Gemini reviewed the earlier copy. Clinical review of this revision is pending.
+27 December 2026 · Supplemental Chapter 20 review after a26e448. This version has not received clinical sign-off.
 
 ## Changes after review
 
-Rieder Methods tested VC below 20 and 13 mL/kg across ten episodes in five people. Thieben reports 55 admissions in 42 patients. The decline was in maximal inspiratory pressure strength and the associated endpoint included noninvasive support. Only the abstract was available. A 30% fall from 50 to 35 cm H₂O in magnitude and from 2.0 to 1.4 L in volume illustrates the distinction. The small mask series cannot set an intubation cutoff. Fu’s anesthetic exposures differed in duration. The early GBS intervention allowed a mask when swallowing was intact.
+Rieder studied ten episodes in five people. Thieben reviewed 55 ICU admissions in 42 people. Thieben’s abstract links a fall of at least 30% in inspiratory pressure magnitude to a combined support endpoint. No independent validation of that exact threshold was identified. The 2025 ABN guidance uses a different measurement and decision, recommending ICU referral for FVC below 20 mL/kg or a fall greater than 30% from baseline. An apparent 38% fall in this patient has technique limitations. Seneviratne replaces Rabinstein for the mask question. The Results report 24 initial BiPAP trials among 60 episodes in 52 people. Fourteen avoided intubation and ten required it. A starting PaCO₂ above 45 mm Hg predicted failure in this selected group (P = .04). The fictional 58 was drawn on nasal oxygen. Clinical loss of airway protection drove escalation. Secondary reviews cannot supply independent confirmation of a six-hour FVC rule.
 
 ## Resident route
 

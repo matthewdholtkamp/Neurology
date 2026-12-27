@@ -91,15 +91,19 @@ This was a perioperative experiment. It illustrates why the oximeter can miss in
 
 ## What did the myasthenia studies actually measure? {#limit}
 
-Our patient has myasthenia. Rieder’s 1995 study predates the GBS paper. **Five people contributed ten episodes**. Neither repeated vital capacity nor cutoffs below 20 or 13 mL/kg distinguished the four episodes requiring ventilation from the other six. Ten episodes are a small sample. Five people are an even smaller one. [@6]
+**The evidence in myasthenia is mixed.** In 1995 Rieder’s group tested serial vital capacity and two cutoffs, below 20 and below 13 mL/kg. None distinguished the four episodes that required ventilation from the six that didn’t. Those ten episodes belonged to just five people. [@6]
 
-Thieben and colleagues reviewed **55 ICU admissions in 42 people** with severe myasthenia. Mechanical ventilation was less likely with vital capacity above 20 mL/kg, maximal expiratory pressure above 40 cm H₂O or maximal inspiratory pressure more negative than −40 cm H₂O. They also found higher risk of needing invasive or noninvasive support when inspiratory pressure strength fell by at least 30%. [@12]
+Thieben and colleagues reviewed **55 ICU admissions in 42 people** with severe myasthenia. Mechanical ventilation was less likely with vital capacity above 20 mL/kg, maximal expiratory pressure above 40 cm H₂O or maximal inspiratory pressure more negative than −40 cm H₂O. A fall of **at least 30% in the magnitude of maximal inspiratory pressure** marked higher risk of needing invasive or noninvasive support. [@12]
 
 {{decline}}
 
-Use the trend to summon help and reassess. Never let a good value cancel a failing cough, and never use a single number to decide intubation or transfer out of intensive care. Age, facial weakness and technique can all move the reading. [@1,11,12,14]
+Which number should get the ICU on the phone? The 2025 Association of British Neurologists guidance recommends referral for a drop in **forced vital capacity (FVC) greater than 30% from baseline** or FVC **below 20 mL/kg**. That answers a referral question. Use the whole examination to decide whether to intubate. [@15]
 
-Selected alert patients who can protect the airway and manage secretions may be candidates for closely monitored noninvasive support with immediate access to intubation. Worsening hypercapnia, exhaustion, impaired consciousness or inability to clear secretions makes delay dangerous. A mask cannot perform a swallow. In a small series of 11 myasthenic episodes in nine people, PaCO₂ above 50 mm Hg at the start predicted mask failure. Treat that as a warning, never a reason to wait for 51. [@13] Early rapidly progressive GBS poses additional risk, so avoid assuming a strategy used in selected myasthenic patients will transfer safely. [@1,9,11]
+Our patient’s vital capacity appears to have fallen 38%. We have a questionable lip seal and no confirmation that both measurements were forced maneuvers. Age and technique matter. Repeat reliable measurements if safe. The failing cough already warrants help. [@1,11,14]
+
+An alert patient who protects the airway and clears secretions may tolerate a monitored trial of bilevel positive airway pressure (BiPAP) with immediate access to intubation. Reassess promptly for exhaustion, rising CO₂ or impaired alertness. A mask cannot perform a swallow. Rapidly progressive GBS carries additional risk. [@1,9,11]
+
+Seneviratne and colleagues reviewed **60 crises in 52 patients**. Only 24 episodes started with BiPAP. Fourteen avoided intubation and ten required it. Among the factors studied, the only predictor of failure was **PaCO₂ above 45 mm Hg when BiPAP began**. That is a warning from a small, selected group. [@13]
 
 ## The monitor is still green {#return}
 
@@ -107,7 +111,7 @@ At 7:05 he is quieter. His respiratory rate has fallen to 20. The nurse has to s
 
 {{recheck}}
 
-His declining alertness and inability to clear secretions made a mask unsafe even before the blood gas arrived. Flag altered sensitivity to neuromuscular blockers in MG for the airway team. [@1,11]
+His PaCO₂ of 58 was measured on nasal oxygen. He never started BiPAP. The drowsiness and retained secretions already made a mask unsafe. Flag altered sensitivity to neuromuscular blockers in MG for the airway team. [@1,11,13]
 
 After airway control the ICU confirms ventilation and reassesses gases, while neurology treats the crisis and looks for a precipitant. See [the neuromuscular junction](neuromuscular-junction.md) for why strength can change over a conversation. [@1,2]
 

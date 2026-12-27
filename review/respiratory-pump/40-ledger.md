@@ -22,7 +22,7 @@ Checked the listed records against Europe PMC core publication types and notice 
 
 ## Review of the first copy
 
-Rieder Methods tested VC below 20 and 13 mL/kg across ten episodes in five people. Thieben reports 55 admissions in 42 patients. The decline was in maximal inspiratory pressure strength and the associated endpoint included noninvasive support. Only the abstract was available. A 30% fall from 50 to 35 cm H₂O in magnitude and from 2.0 to 1.4 L in volume illustrates the distinction. The small mask series cannot set an intubation cutoff. Fu’s anesthetic exposures differed in duration. The early GBS intervention allowed a mask when swallowing was intact.
+Rieder studied ten episodes in five people. Thieben reviewed 55 ICU admissions in 42 people. Thieben’s abstract links a fall of at least 30% in inspiratory pressure magnitude to a combined support endpoint. No independent validation of that exact threshold was identified. The 2025 ABN guidance uses a different measurement and decision, recommending ICU referral for FVC below 20 mL/kg or a fall greater than 30% from baseline. An apparent 38% fall in this patient has technique limitations. Seneviratne replaces Rabinstein for the mask question. The Results report 24 initial BiPAP trials among 60 episodes in 52 people. Fourteen avoided intubation and ten required it. A starting PaCO₂ above 45 mm Hg predicted failure in this selected group (P = .04). The fictional 58 was drawn on nasal oxygen. Clinical loss of airway protection drove escalation. Secondary reviews cannot supply independent confirmation of a six-hour FVC rule.
 
 | No. | Source and locator | Evidence scope | Access used |
 |---|---|---|---|
@@ -37,9 +37,10 @@ Rieder Methods tested VC below 20 and 13 mL/kg across ten episodes in five peopl
 | 9 | [Lagina et al. · 2024 · Diagnosis and Management of Acute Respiratory Failure](https://pubmed.ncbi.nlm.nih.gov/38432694/) · PMID 38432694 · DOI 10.1016/j.ccc.2024.01.002 | Acute respiratory failure review. Evaluation and support of patients with hypercapnia and hypoxemia. | Indexed abstract |
 | 10 | [Leonhard et al. · 2019 · Diagnosis and management of Guillain-Barré syndrome in ten steps](https://pubmed.ncbi.nlm.nih.gov/31541214/) · PMID 31541214 · DOI 10.1038/s41582-019-0250-9 | Guillain-Barré management review. Respiratory monitoring, bedside risk features and ICU admission. | Clinical review excerpts |
 | 11 | [McKenzie et al. · 2024 · Risk Stratification and Management of Acute Respiratory Failure in Patients With Neuromuscular Disease](https://pubmed.ncbi.nlm.nih.gov/39297721/) · PMID 39297721 · DOI 10.1097/ccm.0000000000006417 | Neurocritical care review of GBS and MG. See differences in early noninvasive support and trajectory assessment. | Indexed abstract |
-| 12 | [Thieben et al. · 2005 · Pulmonary function tests and blood gases in worsening myasthenia gravis](https://pubmed.ncbi.nlm.nih.gov/16025526/) · PMID 16025526 · DOI 10.1002/mus.20403 | Retrospective MG cohort. The abstract distinguishes mechanical ventilation from the combined support outcome for falling inspiratory pressure. Full article unavailable in this review. | Abstract only. Full text remains unread |
-| 13 | [Rabinstein et al. · 2002 · BiPAP in acute respiratory failure due to myasthenic crisis may prevent intubation](https://pubmed.ncbi.nlm.nih.gov/12451217/) · PMID 12451217 · DOI 10.1212/01.wnl.0000033797.79530.16 | Small retrospective BiPAP series. Hypercapnia at initiation and later intubation. No universal threshold established. | Indexed abstract |
+| 12 | [Thieben et al. · 2005 · Pulmonary function tests and blood gases in worsening myasthenia gravis](https://pubmed.ncbi.nlm.nih.gov/16025526/) · PMID 16025526 · DOI 10.1002/mus.20403 | Abstract reviewed. The authors reported a fall in maximal inspiratory pressure strength and a combined outcome of invasive or noninvasive support. Full text unavailable for this review. | Abstract reviewed. Full article unavailable |
+| 13 | [Seneviratne et al. · 2008 · Noninvasive ventilation in myasthenic crisis](https://pubmed.ncbi.nlm.nih.gov/18195139/) · PMID 18195139 · DOI 10.1001/archneurol.2007.1 | Retrospective cohort. See Results for the 24 initial BiPAP trials and the definition of failure. The relevant gas was measured at BiPAP initiation. No prospective decision rule was tested. | Publisher Results and PubMed abstract |
 | 14 | [van Gaal et al. · 2019 · Pulmonary Function Testing in Elderly Patients Treated for a Myasthenia Gravis Exacerbation](https://pubmed.ncbi.nlm.nih.gov/30915185/) · PMID 30915185 · DOI 10.1177/1941874418811249 | Observational cohort of MG exacerbations. Older patients often had lower respiratory measurements. See the results by age. | Indexed abstract |
+| 15 | [Jacob et al. · 2025 · Association of British Neurologists (ABN) autoimmune myasthenia gravis management guidelines (2025 update)](https://pubmed.ncbi.nlm.nih.gov/40940171/) · PMID 40940171 · DOI 10.1136/pn-2025-004655 | UK guidance, 2025 update. See inpatient monitoring and escalation for deteriorating MG. The FVC criteria prompt ICU referral. The authors do not set an automatic intubation threshold. | 2025 guideline text, FVC monitoring and ICU referral |
 
 
 
@@ -56,8 +57,8 @@ Citations below follow the rendered paragraphs and figure captions. Follow each 
 | [mechanism](../../docs/the-long-answer/respiratory-pump.md#mechanism) | 3, 9, 4, 8 |
 | [pressure](../../docs/the-long-answer/respiratory-pump.md#pressure) | 1, 3, 9, 11 |
 | [evidence](../../docs/the-long-answer/respiratory-pump.md#evidence) | 5, 1, 10, 7, 4 |
-| [limit](../../docs/the-long-answer/respiratory-pump.md#limit) | 6, 12, 5, 1, 11, 14, 13, 9 |
-| [return](../../docs/the-long-answer/respiratory-pump.md#return) | 1, 9, 11, 2 |
+| [limit](../../docs/the-long-answer/respiratory-pump.md#limit) | 6, 12, 15, 1, 11, 14, 9, 13 |
+| [return](../../docs/the-long-answer/respiratory-pump.md#return) | 1, 9, 11, 13, 2 |
 | [callback](../../docs/the-long-answer/respiratory-pump.md#callback) | 1, 2, 9 |
 | [rounds](../../docs/the-long-answer/respiratory-pump.md#rounds) | 8, 9, 3 |
 | [glossary](../../docs/the-long-answer/respiratory-pump.md#glossary) | Definitions in context |
@@ -76,6 +77,6 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 
 **fig4 · Pneumonia by assigned strategy.** 40% versus 36%. The small trial did not demonstrate prevention of pneumonia with the early strategy. It did not test delaying airway support in a patient who already needs it. (source 7)
 
-**fig5 · Which number just fell by 30%?.** Invented arithmetic. The MG study reported a decline in inspiratory pressure strength. It did not establish a six-hour vital capacity rule for intubation. (sources 5, 12)
+**fig5 · Which number just fell by 30%?.** Invented arithmetic. Only the pressure example matches Thieben’s predictor. The study did not establish a six-hour vital capacity rule for intubation. (source 12)
 
 **fig6 · A falling respiratory rate.** Fictional data. The airway team was mobilized before the arterial result. No particular blood gas value is required to recognize failure. (sources 1, 9)
