@@ -1,6 +1,20 @@
 # Chapter 04 · Cerebral oxygen delivery · Evidence ledger
 
-26 December 2026 · Editorial check only. Clinician review pending.
+27 December 2026 · Editorial review of the revised teaching. Clinician review pending.
+
+## Five teaching checks
+
+1. **Experiment.** [Dhar’s Figure 3B](https://pmc.ncbi.nlm.nih.gov/articles/PMC2742367/#F3). Eight patients, one unit each, Figure 3B. 1.15 × 0.93 = 1.069 in a hypothetical region.
+2. **Mechanism.** Did the extra hemoglobin reach the territory we’re worried about? Compare “Whole brain” with “Territories with vasospasm”.
+3. **Rule under examination.** Hemoglobin predicts the gain in every region.
+4. **Where the inference fails.** A flow decrease can blunt the gain. Aphasia still calls for regional assessment.
+5. **Author’s position.** Each region is part of one patient.
+
+Patient path with disclosures closed · call → change → scan-case → blood-case → trials → callback.
+
+[All reference records](../long-answer-evidence-2026-12-27/40-ledger.md) · [Corrections and remaining questions](../long-answer-evidence-2026-12-27/50-changelog.md)
+
+### Earlier search and clinical review scope
 
 AHA/ASA aneurysmal SAH monitoring and treatment recommendations. The subsequent transfusion trials address a different question. Verify hemodynamic escalation, blood bank protocol and treatment of a persisting deficit with the local neurovascular team.
 
@@ -11,21 +25,22 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 **Search scope**  aneurysmal SAH delayed ischemia definition, competing causes, oxygen content, arteriovenous oxygen difference, Fick, Kety Schmidt, Baron PET, cerebral ATP budget, Astrup Jones thresholds, Dhar transfusion, SAHARA, TRAIN, HEMOTION, 2026 SAH synthesis.
 
 ## Sources and limitations
-| Note | Version and source | Where to look and how far to take it |
+
+| Note | Source | Scope and additional links |
 |---|---|---|
-| 1 | [AHA/ASA · 2023 · Management of aneurysmal subarachnoid hemorrhage](https://www.ahajournals.org/doi/10.1161/STR.0000000000000436) | Guideline · Sections on monitoring and treating vasospasm and delayed cerebral ischemia. Separate symptom-directed escalation from prophylactic pressure augmentation. Predates the newer transfusion trials. |
+| 1 | [AHA/ASA · 2023 · Management of aneurysmal subarachnoid hemorrhage](https://www.ahajournals.org/doi/10.1161/STR.0000000000000436) | §8.3, recommendation 1 and supporting text · Consistent enteral nimodipine, management of hypotension and temporary interruption for significant BP variability. Distinguish treatment of symptomatic decline from prophylactic BP augmentation. See the corrected guideline. · [Published correction ↗](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000449) |
 | 2 | [Vergouwen and colleagues · 2010 · Definition of delayed cerebral ischemia after aneurysmal SAH](https://pubmed.ncbi.nlm.nih.gov/20798370/) | Consensus · Proposed outcome definitions for clinical trials and observational studies. Exclude other causes and distinguish clinical deterioration from a new infarct on imaging. |
 | 3 | [Abdulazim and colleagues · 2023 · Diagnosis of delayed cerebral ischemia after subarachnoid hemorrhage](https://pmc.ncbi.nlm.nih.gov/articles/PMC10542310/) | Definitions, mechanisms and monitoring · Compare clinical change, vessel narrowing, perfusion and EEG. Large artery narrowing explains only part of the syndrome. |
 | 4 | [Zhong and colleagues · 2021 · Monitoring methods for cerebral blood oxygen saturation](https://pmc.ncbi.nlm.nih.gov/articles/PMC8466732/) | Methods · Oxygen content equation with saturation as a fraction, hemoglobin capacity and dissolved oxygen. Keep dL and mL distinct. |
 | 5 | [Kety and Schmidt · 1948 · The nitrous oxide method for quantitative determination of cerebral blood flow in man](https://www.jci.org/articles/view/101994) | Human methods paper · Derivation and cerebral oxygen consumption calculations. Arterial and jugular sampling describe global exchange. |
 | 6 | [Attwell and Laughlin · 2001 · An energy budget for signaling in gray matter](https://pubmed.ncbi.nlm.nih.gov/11598490/) | Model · Abstract and allocation of energy to neuronal signaling. Estimates derived for rodent gray matter. Individual energy fractions depend on the model. |
-| 7 | [Calibrated imaging study · 2021 · CMRO₂ and its relationship with cerebral blood flow in hypoxia](https://pmc.ncbi.nlm.nih.gov/articles/PMC7786846/) | Methods and modeling · Compare blood oxygen content, flow and extraction. Estimating oxygen use requires assumptions beyond measuring arterial saturation. |
+| 7 | [Zhang, Yin, Li and Gao · 2020 · Measurement of CMRO₂ and its relationship with CBF in hypoxia with an extended calibrated BOLD method](https://pmc.ncbi.nlm.nih.gov/articles/PMC7786846/) | Methods and modeling · Compare blood oxygen content, flow and extraction. Estimating oxygen use requires assumptions beyond measuring arterial saturation. |
 | 8 | [Baron and colleagues · 1981 · Reversal of focal misery perfusion by extracranial–intracranial bypass](https://pubmed.ncbi.nlm.nih.gov/6976022/) | Human PET case · Abstract. Regional low flow relative to oxygen metabolism motivated the term. A physiologic observation cannot establish a surgical indication. |
-| 9 | [Astrup and colleagues · 1977 · Cortical evoked potential and extracellular potassium and hydrogen ions during graded ischemia](https://pubmed.ncbi.nlm.nih.gov/13521/) | Baboon cortex · Abstract, simultaneous microelectrode measurements. The evoked response and massive potassium release had distinct flow thresholds. The potassium estimate was particularly variable. |
+| 9 | [Astrup and colleagues · 1977 · Cortical evoked potential and extracellular K+ and H+ at critical levels of brain ischemia](https://pubmed.ncbi.nlm.nih.gov/13521/) | Baboon cortex · Abstract, simultaneous microelectrode measurements. The evoked response and massive potassium release had distinct flow thresholds. The potassium estimate was particularly variable. |
 | 10 | [Jones and colleagues · 1981 · Thresholds of focal cerebral ischemia in awake monkeys](https://pubmed.ncbi.nlm.nih.gov/7241187/) | Reversible arterial occlusion · Abstract, durations and local flow results. Motor deficit and irreversible histological damage were different endpoints. |
 | 11 | [Dhar and colleagues · 2009 · Red cell transfusion increases cerebral oxygen delivery in anemic patients with SAH](https://pubmed.ncbi.nlm.nih.gov/19628806/) | Before-and-after oxygen-15 PET in eight patients · Abstract, global and regional results after one unit. Metabolism stayed stable. No control group or functional efficacy endpoint. |
 | 12 | [English and colleagues · SAHARA · 2025 · Liberal or restrictive transfusion in aneurysmal subarachnoid hemorrhage](https://pubmed.ncbi.nlm.nih.gov/39655786/) | Randomized trial · Methods and primary result. Mandatory versus optional transfusion, 725 evaluable at 12 months. The confidence interval includes benefit and harm. |
-| 13 | [Taccone and colleagues · TRAIN · 2024 · Restrictive vs liberal transfusion strategy in acute brain injury](https://pubmed.ncbi.nlm.nih.gov/39382241/) | Randomized trial · Interventions and primary results. Mixed diagnoses, 806 evaluable at 180 days. The higher trigger was below 9, not 10. |
+| 13 | [Taccone and colleagues · TRAIN · 2024 · Restrictive vs liberal transfusion strategy in acute brain injury](https://pubmed.ncbi.nlm.nih.gov/39382241/) | Randomized trial · Interventions and primary results. Mixed diagnoses, 806 evaluable at 180 days. The higher trigger was below 9, not 10. The correction fixes an author name. · [Published correction ↗](https://doi.org/10.1001/jama.2025.1719) |
 | 14 | [TRAIN investigators · 2025 · Transfusion in the subarachnoid hemorrhage subgroup](https://pubmed.ncbi.nlm.nih.gov/39920710/) | Secondary analysis · Results for 188 evaluable patients. Compare the unadjusted estimate, adjusted model and cerebral ischemia outcome. These patients are also in TRAIN. |
 | 15 | [Turgeon and colleagues · HEMOTION · 2024 · Transfusion strategy in traumatic brain injury](https://www.nejm.org/doi/10.1056/NEJMoa2404360) | Randomized trial · Methods and results. Traumatic injury, six-month prognosis-adjusted outcome. The adjusted difference is reported as restrictive minus liberal. |
 | 16 | [Pinedo-Avila and colleagues · 2026 · Approaches to guide red blood cell transfusion in subarachnoid hemorrhage](https://pubmed.ncbi.nlm.nih.gov/42159368/) | Systematic review and meta-analysis · Results for neurological outcomes and new cerebral ischemia. Different protocols and outcomes were pooled. The interval for neurological outcome includes no effect. |
@@ -33,7 +48,9 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 | 18 | [PET imaging review · 2020 · PET imaging for oxidative stress and mitochondrial dysfunction](https://pmc.ncbi.nlm.nih.gov/articles/PMC7554831/) | Figure 5 · Compare the oxygen-15 flow and extraction images in major arterial occlusive disease. The image is a physiologic illustration from a different disease setting. |
 
 ## Claims in reading order
-Numbers refer to the evidence rows above. Text is the author’s chapter wording. The case, manipulations and dialogue are teaching examples. Any resulting medical decision still requires clinician review.
+
+These are the chapter’s statements, not quotations from the papers. Model and case details are illustrative. A matched identifier does not establish support for every statement.
+
 | Section | Claim or illustration | Source numbers |
 |---|---|---|
 | call | Activate the acute neurologic change pathway now. Get neurocritical care and the stroke and neurovascular teams involved. Document last known well, check airway, oxygenation, ventilation, perfusion and glucose, repeat the exam and arrange emergency brain and vascular imaging. Don’t wait for blood to arrive. | 1, 2, 3 |
@@ -61,6 +78,8 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 | pet | Dhar and colleagues studied eight anemic patients with SAH using oxygen-15 PET before and after one unit of red cells. This is a much better way to challenge our equation than plugging a higher hemoglobin into it and congratulating ourselves. | 11 |
 | pet | Bar lengths in the upper plot begin at zero. Percentage bars span 0–100%. The authors reported an 18% mean increase globally and 10% in vasospasm territories. Regional flow fell 7% there. Rounded means cannot reconstruct a paired analysis. | 11 |
 | pet | Global oxygen delivery increased. Measured oxygen metabolism stayed stable. In territories with vasospasm the delivery gain was smaller because flow fell. We changed the amount carried in the blood. Flow was free to have its own opinion. | 11 |
+| pet | In Dhar’s Figure 3B , find flow first, then delivery. The eight patients each received one unit. The investigators sorted brain regions by angiographic vasospasm. A region is a piece of a patient, which makes counting every region as an independent transfusion trial rather ambitious. | 11 |
+| pet | Now go back to the flow slider. At unchanged oxygen content a 7% flow loss costs 7% of delivery. If content also changes, multiply the two ratios . A 15% content gain and a 7% flow loss give 1.15 × 0.93 ≈ 1.07 in a hypothetical region. That calculation cannot recover the mean of individual PET responses. His new aphasia still needs a regional explanation. | 4, 11 |
 | pet | His hemoglobin has been stable near 8.3. There’s no obvious active bleeding. A small study found higher average oxygen delivery after one unit, with a smaller gain in narrowed territories. The team is maintaining normal circulating volume, reviewing pressure tolerance and treating suspected symptomatic vasospasm. The question from the resident is narrower now. “Should we also transfuse everybody like him to 10?” | 1, 11 |
 | trials | SAHARA comes closest. Adults with aneurysmal SAH and anemia were assigned to mandatory transfusion at Hb ≤10 or optional transfusion at ≤8 g/dL. At 8.3 our patient would have crossed the liberal trigger. A trigger tells you when to intervene under a trial protocol. A maintenance target is a different instruction. | 12 |
 | trials | Hemoglobin triggers in g/dL. Teal denotes the liberal strategy. Each scale spans 0–100%. Only TRAIN showed a statistically significant primary benefit. The different outcome scales and follow-up times prevent ranking these populations against each other. | 12, 13, 15 |
@@ -69,7 +88,7 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 | trials | HEMOTION studied traumatic brain injury. Its primary outcome difference was uncertain. Quoting it to settle an aneurysmal hemorrhage question requires a considerable amount of diagnostic flexibility. | 15 |
 | trials | A 2026 SAH synthesis estimated about five fewer unfavorable outcomes per 100 with more liberal strategies, with a confidence interval from ten fewer to one more. There is a plausible benefit. There is no precise individual trigger hiding in that interval. None of these estimates isolates a rescue transfusion at the moment this man loses language. | 16 |
 | callback | Who sets the pressure? His aneurysm is secured. For suspected symptomatic vasospasm, neurocritical care may trial a monitored rise in systolic pressure. Agree on a patient-specific ceiling and stop for cardiac ischemia or pulmonary edema. Recheck naming and drift with each step. Maintain euvolemia and avoid prophylactic augmentation. | 1 |
-| callback | Check the last enteral nimodipine dose against the pressure trace. Continue if hypotension is manageable. Significant pressure swings may require a temporary hold with the ICU team. Persistent deficits warrant immediate reassessment for other causes and, with severe vasospasm, neurointerventional evaluation for rescue. | 1, 3 |
+| callback | Check the last enteral nimodipine dose against the pressure trace. Continue enteral dosing if standard measures can manage the hypotension. Significant pressure swings may require a temporary hold with the ICU team. Persistent deficits warrant immediate reassessment for other causes and, with severe vasospasm, neurointerventional evaluation for rescue. | 1, 3 |
 | rounds | No. Large-vessel narrowing is only one contributor. Reassess for alternative causes, consider perfusion studies and EEG as appropriate and escalate the ongoing deficit. | 1, 3 |
 | rounds | Document onset, duration, treatment and recovery. A transient focal deficit still needs urgent investigation even if it fails a study duration criterion. | 1, 2 |
 

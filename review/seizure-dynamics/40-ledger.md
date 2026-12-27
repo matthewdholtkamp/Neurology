@@ -1,6 +1,20 @@
 # Chapter 07 · Why seizures stop · Evidence ledger
 
-26 December 2026 · Editorial check only. Clinician review pending.
+27 December 2026 · Editorial review of the revised teaching. Clinician review pending.
+
+## Five teaching checks
+
+1. **Experiment.** [Figure 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC6672644/#F5). Huberfeld Figure 5. Paired recordings and stains in selected surgical specimens between seizures.
+2. **Mechanism.** Did anyone check the chloride transporter in the very cell they recorded? Compare “Cells that hyperpolarized” with “Cells that depolarized”.
+3. **Rule under examination.** Every depolarizing GABA response causes a spike.
+4. **Where the inference fails.** A stain cannot tell us firing threshold. Reassess the witness history.
+5. **Author’s position.** A coffee cup cannot measure chloride.
+
+Patient path with disclosures closed · call → witness → awake → risk → callback.
+
+[All reference records](../long-answer-evidence-2026-12-27/40-ledger.md) · [Corrections and remaining questions](../long-answer-evidence-2026-12-27/50-changelog.md)
+
+### Earlier search and clinical review scope
 
 Compare the first-seizure, status and ICU EEG paths. Verify local driving restrictions, access to expedited workup and criteria for safe discharge.
 
@@ -11,7 +25,8 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 **Search scope**  ILAE 2014 recurrence criterion, NICE NG217 first suspected seizure, sleep deprivation provoked seizure, ILAE IFCN 2025 interictal discharges, human ictal penumbra, chloride reversal, adenosine, ASIC1a and seizure termination.
 
 ## Sources and limitations
-| Note | Version and source | Where to look and how far to take it |
+
+| Note | Source | Scope and additional links |
 |---|---|---|
 | 1 | [NICE · NG217 · Diagnosis and assessment of epilepsy](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy) | Sections 1.1 and 1.2 · First suspected seizure, witness and video, ECG, metabolic causes, imaging and early EEG. A negative EEG does not rule epilepsy out. |
 | 2 | [Rowland and Lambert · 2022 · Evaluation after a first seizure in adults](https://www.aafp.org/pubs/afp/issues/2022/0500/p507.html) | Clinical review · Provoking factors, examination, imaging, admission, safety counseling and follow-up. Match testing to presentation. |
@@ -30,12 +45,14 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 | 15 | [Krumholz and colleagues · AAN/AES · 2015 · Managing an unprovoked first seizure in adults](https://pubmed.ncbi.nlm.nih.gov/25901057/) | Recommendations · Two-year recurrence, predictors, adverse effects and long-term remission. Only for an actual first unprovoked event. |
 | 16 | [IFCN and ILAE task force · 2025 · Interictal epileptiform discharges and recurrence after a first seizure](https://pmc.ncbi.nlm.nih.gov/articles/PMC12464601/) | Meta-analysis · Results and age subgroups. Different follow-up durations, treatment exposures and baseline risks. All-age proportions cannot give an individual ten-year prognosis. |
 | 17 | [American Epilepsy Society · 2016 · Treatment of convulsive status epilepticus](https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/) | Evidence-based guideline · Algorithm and initial therapy. Escalate ongoing convulsions or repeated seizures without recovery. |
-| 18 | [ILAE · Clinical reference · Temporal lobe seizure features](https://www.epilepsydiagnosis.org/seizure/temporal-overview) | Clinical overview · Autonomic sensations, behavioral arrest and automatisms. Semiology guides investigation and does not determine the precise anatomical onset. |
+| 18 | [ILAE · Clinical reference · Temporal lobe seizure · Clinical overview](https://www.epilepsydiagnosis.org/seizure/temporal-overview) | Clinical overview · Autonomic sensations, behavioral arrest and automatisms. Semiology guides investigation and does not determine the precise anatomical onset. |
 | 19 | [Jagoda and Gupta · 2011 · Emergency department evaluation of a first-time seizure in adults](https://pubmed.ncbi.nlm.nih.gov/21109101/) | Laboratory evaluation · Pregnancy testing when applicable. For targeted toxicology see the more recent clinical review in note 2. |
 | 20 | [CDC · First aid · First aid for seizures](https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html) | Actions during a seizure, when to call 911 and what to avoid. Apply the individual rescue plan when one exists. |
 
 ## Claims in reading order
-Numbers refer to the evidence rows above. Text is the author’s chapter wording. The case, manipulations and dialogue are teaching examples. Any resulting medical decision still requires clinician review.
+
+These are the chapter’s statements, not quotations from the papers. Model and case details are illustrative. A matched identifier does not establish support for every statement.
+
 | Section | Claim or illustration | Source numbers |
 |---|---|---|
 | call | Stay with him and reassess. Check airway, breathing, circulation, glucose, injury and the neurologic exam. Find the actual stop time. Treat ongoing convulsions at five minutes or recurrence without recovery as an emergency. Persistent confusion, subtle twitching or failure to improve should prompt urgent evaluation for continuing seizures and other causes, including EEG. Activate the stroke pathway for a new focal deficit. | 1, 2, 3, 17 |
@@ -49,7 +66,9 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 | chloride | A receptor for gamma-aminobutyric acid, GABA-A , opens a channel that passes mostly chloride and some bicarbonate. Opening it tends to pull the membrane toward the channel’s reversal voltage. Chloride carries a negative charge, so its concentration ratio enters the Nernst equation with the opposite sign from potassium. | 9, 10, 11 |
 | chloride | External chloride 130 mmol/L, initial voltage −65 mV, 37°C. This pure chloride model leaves out bicarbonate. It cannot decide whether a real cell will fire. | 9, 10, 11 |
 | chloride | The pull changes direction. At 5 the equilibrium voltage is about −87 mV. At 20 it’s about −50. A depolarizing response can still inhibit firing. Opening channels lowers membrane resistance, so another excitatory input may produce less voltage change. This is shunting inhibition . To predict a spike you also need threshold, timing and the other currents. | 9, 10, 11 |
-| chloride | Huberfeld’s group studied slices of tissue removed during surgery for temporal lobe epilepsy with hippocampal sclerosis. A minority of pyramidal cells in the subiculum showed depolarizing GABA responses. Expression of KCC2, a transporter that normally helps move chloride out with potassium, differed across cells. These were selected specimens exhibiting activity between seizures. We don’t know the chloride concentration in bed 9. | 9 |
+| chloride | Yes. Huberfeld’s group recorded from pyramidal neurons in slices of human subiculum removed during surgery for temporal lobe epilepsy with hippocampal sclerosis. They filled the recorded cell with a marker, then stained for KCC2 , the transporter that normally takes chloride out with potassium. | 9 |
+| chloride | Read Figure 5 left to right. Match the voltage deflection to the labeled cell in the same row. Yellow in the merged image means the cell marker and KCC2 signal overlap. | 9 |
+| chloride | Less chloride export can shift the reversal voltage upward. Return to the slider and ask whether that shift gets the cell to threshold. The recordings captured events between seizures in selected surgical tissue. Bed 9’s coffee cup is an excellent witness and a remarkably poor chloride electrode. | 9, 11 |
 | chloride | In this model the delayed pro-seizure effect was prevented by increasing KCC2 in principal cells. The intervention selectively targeted one interneuron population. | 10 |
 | chloride | That experiment is an argument for specifying the preparation and timing. It gives no reason to withhold a benzodiazepine during convulsive status. Chapter 9 follows that treatment decision in real time. | 10, 17 |
 | brakes | There are several candidates. Sustained firing changes the ionic environment. Synapses may become less effective. Cells recruit slower outward currents. Metabolites accumulate and influence excitability. Several processes can be active by the time the last visible jerk occurs. | 11 |

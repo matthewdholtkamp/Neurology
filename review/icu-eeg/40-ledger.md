@@ -1,6 +1,20 @@
 # Chapter 10 · The ICU EEG · Evidence ledger
 
-26 December 2026 · Editorial check only. Clinician review pending.
+27 December 2026 · Editorial review of the revised teaching. Clinician review pending.
+
+## Five teaching checks
+
+1. **Experiment.** [Witsch’s Figure 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC5548418/#F3). Witsch Figure 3. 27 episodes in eight people. A normalized 25% fall differs from 25 mm Hg.
+2. **Mechanism.** When did the oxygen fall, and how many patients supplied the curve? Compare “At the probe” with “Across frequency groups”.
+3. **Rule under examination.** A frequency dictates anesthetic escalation.
+4. **Where the inference fails.** A local oxygen study in SAH cannot dictate propofol after arrest.
+5. **Author’s position.** The graph did not recruit 27 patients.
+
+Patient path with disclosures closed · call → signal → classification → response → telstar → future → callback.
+
+[All reference records](../long-answer-evidence-2026-12-27/40-ledger.md) · [Corrections and remaining questions](../long-answer-evidence-2026-12-27/50-changelog.md)
+
+### Earlier search and clinical review scope
 
 Check the EEG glossary, post-arrest protocol, terminology and treatment trial with the interpreting neurophysiologist. Confirm local continuous EEG access and prognostication practice.
 
@@ -11,7 +25,8 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 **Search scope**  ACNS 2021 terminology ESz ESE possible ECSE, AHA 2025 after ROSC, TELSTAR proportions, generalized periodic discharges tissue hypoxia, metabolic triphasic waves, EEG prognostication, original EEG images.
 
 ## Sources and limitations
-| Note | Version and source | Where to look and how far to take it |
+
+| Note | Source | Scope and additional links |
 |---|---|---|
 | 1 | [American Heart Association · 2025 · Part 11 · Post–cardiac arrest care](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/) | Adult seizure diagnosis and treatment, myoclonus and prognostication recommendations. Separate definite seizure treatment from a monitored trial for continuum patterns and movement suppression. |
 | 2 | [Hirsch and colleagues · ACNS · 2021 · Standardized critical care EEG terminology](https://pmc.ncbi.nlm.nih.gov/articles/PMC8135051/) | Definitions of electrographic and electroclinical seizure, status, possible electroclinical status and the ictal–interictal continuum. See the evolution and plus-modifier definitions. |
@@ -24,14 +39,16 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 | 9 | [Witsch and colleagues · 2017 · Periodic discharges and frequency-dependent brain tissue hypoxia](https://pubmed.ncbi.nlm.nih.gov/28097330/) | Subarachnoid hemorrhage cohort · Local oxygen results by frequency. Limited tissue sampling in a different injury. No randomized treatment comparison. |
 | 10 | [Fountain and Waldman · 2001 · Benzodiazepines and triphasic waves](https://pubmed.ncbi.nlm.nih.gov/11673700/) | Retrospective metabolic encephalopathy series · EEG suppression without clinical improvement. Pharmacologic response alone can mislead. |
 | 11 | [Ruijter and colleagues · TELSTAR · 2022 · Treating rhythmic and periodic EEG patterns after cardiac arrest](https://pubmed.ncbi.nlm.nih.gov/35196426/) | Randomized trial · Abstract, methods and outcomes. Distinguish the suppression endpoint at 48 hours from neurologic function at three months. |
-| 12 | [Pooled postanoxic status analysis · 2025 · Features, outcome and treatment of postanoxic status epilepticus](https://pubmed.ncbi.nlm.nih.gov/40720710/) | Results · Restricted subgroup and preceding EEG background. Includes TELSTAR participants. Treatment associations are not a new randomized comparison. |
+| 12 | [Pooled postanoxic status analysis · 2025 · Features, outcome and treatment of postanoxic status epilepticus](https://pubmed.ncbi.nlm.nih.gov/40720710/) | Results · Restricted subgroup and preceding EEG background. Includes TELSTAR participants. Treatment associations are not a new randomized comparison. The correction changes cessation counts in Tables 2 and 4. The 94-patient subgroup is from the results text. · [Published correction ↗](https://doi.org/10.1212/wnl.0000000000214282) |
 | 13 | [Neurocritical Care Society · 2023 · Neuroprognostication in adults after cardiac arrest](https://pubmed.ncbi.nlm.nih.gov/36949360/) | Good practice recommendations · Timing after return of circulation or rewarming, confounding, multimodal assessment and extended observation for indeterminate prognosis. |
 | 14 | [External diagnostic study · 2024 · Sensitivity and specificity of the Salzburg criteria](https://pubmed.ncbi.nlm.nih.gov/39186316/) | Results on false positives and alternative diagnoses. A separate diagnostic framework from ACNS descriptive terminology. |
 | 15 | [Historical review · 2013 · Early history of electroencephalography](https://pubmed.ncbi.nlm.nih.gov/23377440/) | Historical background on scalp recording. The modern frequency boundaries came from later clinical terminology efforts. |
 | 16 | [Leitinger and colleagues · 2023 · Diagnosing nonconvulsive status epilepticus](https://doi.org/10.1111/epi.17694) | Delphi consensus · Table 2, starting doses, administration times and EEG response criteria. A diagnostic trial under EEG with serial exams. No postarrest outcomes trial or mandated administration schedule. |
 
 ## Claims in reading order
-Numbers refer to the evidence rows above. Text is the author’s chapter wording. The case, manipulations and dialogue are teaching examples. Any resulting medical decision still requires clinician review.
+
+These are the chapter’s statements, not quotations from the papers. Model and case details are illustrative. A matched identifier does not establish support for every statement.
+
 | Section | Claim or illustration | Source numbers |
 |---|---|---|
 | call | Get the current tracing and video reviewed with the EEG reader now. Assess the patient, oxygenation, ventilation, circulation, temperature, glucose, electrolytes and drugs. Keep continuous EEG running. Treat definite seizures promptly. If he’s actively convulsing, use the emergency pathway immediately. I wouldn’t induce anesthetic coma on that frequency alone. | 1, 2, 3 |
@@ -58,6 +75,8 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 | risk | In 4,772 critically ill adults, the association between later or accompanying seizures and periodic or rhythmic patterns depended on the type, frequency and added features. Lateralized periodic discharges carried substantial seizure risk. Generalized rhythmic delta activity behaved differently. | 8 |
 | risk | PDs are periodic discharges. Bar lengths start at zero. The comparison without PDs versus 2.5 Hz was significant in the reported bootstrap analysis. It cannot establish the benefit of suppression. | 9 |
 | risk | The oxygen values were lower with faster periodic activity. The team measured a small region in a particular disease. Our patient had cardiac arrest. Applying the observed association as an automatic anesthetic threshold would require several assumptions and a different trial. | 9 |
+| risk | In Witsch’s Figure 3 , zero is the onset of discharges at 2 Hz or faster . Find the five to ten minutes before zero before you look to the right. The authors aligned 27 episodes from eight patients with subarachnoid hemorrhage. The graph did not recruit 27 patients. | 9 |
+| risk | One explanation is increased metabolic demand. Another is tissue already failing to compensate. A local oxygen electrode can’t settle causality. Our patient has a 1.5 Hz pattern after arrest. Look for evolution, a time-locked clinical sign and a changing background before borrowing anyone’s oxygen curve to order propofol. | 1, 2, 9 |
 | trial | Write down the exam before giving anything. Choose a reproducible task or response. Record the background and pattern burden, recent sedatives, testing time and the specific change you would accept. Ask who will reassess at the bedside and who will read the matching EEG segment. | 1, 2 |
 | trial | For an adult with an IIC pattern who remains unable to follow commands after return of circulation, the 2025 AHA guidance says a therapeutic trial of a nonsedating antiseizure medicine may be reasonable. Routine seizure prophylaxis is a different intervention. Avoid treating myoclonus without an EEG correlate solely to suppress the movements. Continue evaluating events and managing problems such as interference with ventilation separately. | 1 |
 | trial | A useful caution predates the current terminology. Fountain and Waldman reviewed patients with metabolic encephalopathy whose triphasic waves disappeared after benzodiazepines. Mental status failed to improve. Silencing a waveform and making someone easier to examine can be competing projects. | 10 |

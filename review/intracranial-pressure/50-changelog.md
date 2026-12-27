@@ -1,5 +1,15 @@
 # Chapter 02 · Intracranial pressure · Editorial changelog
 
+## 27 December 2026 · Evidence edition
+
+Can we work backward from one ICP to the room left in the skull? Kosteljanetz, 16 patients. 5 / log10(15.85/10) ≈ 25 mL. Reversing both signs preserves the quotient. Fluid exchange breaks the reversible model. A fixed pupil with this clot still requires escalation.
+
+2-23 Discussion fixes the name of the Extended Glasgow Outcome Scale. The unfavorable-outcome odds ratio is the binary comparison.
+
+Structural, browser and PDF checks are recorded in the [edition review](../long-answer-evidence-2026-12-27/50-changelog.md). Clinical review remains pending.
+
+## Earlier review
+
 26 December 2026 · Local draft. No website publication or clinical verification.
 
 Defined CSF on first use and put bed 4’s new clot in front of the volume controls. Distinguished modeled 20 mL from the actual scan. Showed the two final pressures and increases and moved P1, P2 and P3 before the waveform exercise. Clarified the first use of additional pressure abbreviations and added figure resets.

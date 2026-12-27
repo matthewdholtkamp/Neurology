@@ -2,7 +2,7 @@
 title: "Who decided five minutes is status epilepticus?"
 description: "“Do we have to wait for the IV?” Why an injection in the thigh can beat an IV drug that works faster, and which clock to watch once the jerking stops."
 template: "physiology.html"
-updated: "26 December 2026"
+updated: "27 December 2026"
 number: "09"
 headline: "The five-minute rule"
 minutes: 13
@@ -106,6 +106,17 @@ Switch between the two schematic synapses. Count the receptors facing the cleft.
 {{receptors}}
 
 This helps explain why an intervention can become less effective over time. The experimental clock is not a receptor census for bed 11. Before declaring drug resistance, establish **drug, route, dose, actual time and response**. Underdosing was common among patients reaching ESETT, a trial that selected for persistent seizures. Selection matters. [@9,10]
+
+<details class="dig evidence" markdown="1">
+<summary>Did all GABA currents get smaller?</summary>
+
+Naylor’s group induced status in rats and recorded from dentate granule cells. Read the small, discrete inhibitory currents in [Figure 3A](https://pmc.ncbi.nlm.nih.gov/articles/PMC6725248/#FIG3) before looking at the baseline shift with a receptor antagonist in [Figure 5A](https://pmc.ncbi.nlm.nih.gov/articles/PMC6725248/#FIG5). One measures a brief synaptic event. The other reveals an ongoing current. [@9]
+
+<div class="paired"><div><b>Brief synaptic current</b>Individual miniature inhibitory currents got smaller. Receptor staining shifted away from synaptic sites toward the cell interior.</div><div><b>Persistent background current</b>The tonic current grew. The authors modeled how more ambient GABA could produce this change.</div></div>
+
+A larger background current can coexist with weaker precisely timed inhibition. “All the receptors disappeared” would make for a shorter lecture and a rather difficult Figure 5. These rat recordings give no minute at which to abandon first-line treatment. For bed 11, confirm what actually went in and have the next load ready. [@1,9,10]
+
+</details>
 
 ## How can the slower route win? {#route}
 

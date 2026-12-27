@@ -1,6 +1,20 @@
 # Chapter 08 · The moving scotoma · Evidence ledger
 
-26 December 2026 · Editorial check only. Clinician review pending.
+27 December 2026 · Editorial review of the revised teaching. Clinician review pending.
+
+## Five teaching checks
+
+1. **Experiment.** [Figure 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC31895/#F3). Hadjikhani Figure 3 and stimulus-off observation. 12 mm / 3 mm per minute = 4 minutes between contacts.
+2. **Mechanism.** Could the flashing checkerboard have supplied the traveling wave? Compare “With the visual stimulus” with “Without the visual stimulus”.
+3. **Rule under examination.** A traveling symptom clinches migraine.
+4. **Where the inference fails.** A visual map cannot explain new aphasia. Stroke activation stays immediate.
+5. **Author’s position.** The external stimulus was easier to switch off than the aura.
+
+Patient path with disclosures closed · call → field → scan → repeat → callback.
+
+[All reference records](../long-answer-evidence-2026-12-27/40-ledger.md) · [Corrections and remaining questions](../long-answer-evidence-2026-12-27/50-changelog.md)
+
+### Earlier search and clinical review scope
 
 Review with stroke and headache clinicians. Reassess a new disabling symptom even in a person with stereotyped visual attacks. Check the current stroke treatment workflow.
 
@@ -11,12 +25,13 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 **Search scope**  ICHD-3 migraine with aura, AHA/ASA acute stroke and TIA, Lashley scotoma, Leão depression, spreading oligemia, fMRI aura wave, 2025 intracranial migraine, visual seizure duration.
 
 ## Sources and limitations
-| Note | Version and source | Where to look and how far to take it |
+
+| Note | Source | Scope and additional links |
 |---|---|---|
-| 1 | [AHA/ASA · 2026 · Early management of acute ischemic stroke](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513) | Emergency evaluation, imaging and reperfusion sections. A new disabling language deficit requires immediate stroke evaluation. Consult the current corrected recommendations. |
+| 1 | [AHA/ASA · 2026 · Early management of acute ischemic stroke](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513) | Emergency evaluation, imaging and reperfusion sections. A new disabling language deficit requires immediate stroke evaluation. Consult the current corrected recommendations. Read with the July 2026 correction. · [Published correction ↗](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000530) |
 | 2 | [AHA scientific statement · 2023 · Transient ischemic attack in the emergency department](https://www.ahajournals.org/doi/10.1161/STR.0000000000000418) | Symptom assessment, mimics and imaging · Evaluate suspected transient ischemia urgently even with a reassuring current exam. |
 | 3 | [International Headache Society · ICHD-3 · Migraine with aura](https://ichd-3.org/1-migraine/1-2-migraine-with-aura/) | Diagnostic criteria B–D and notes · Separate attack count, fully reversible symptoms, three of six characteristics, duration of each and exclusions. |
-| 4 | [International Headache Society · ICHD-3 · Retinal migraine](https://ichd-3.org/1-migraine/1-2-migraine-with-aura/1-2-4-retinal-migraine/) | Criteria and comments · Monocular symptoms require confirmation and exclusion of transient retinal ischemia. The disorder is rare. |
+| 4 | [International Headache Society · ICHD-3 · 1.2.4 Retinal migraine](https://ichd-3.org/1-migraine/1-2-migraine-with-aura/1-2-4-retinal-migraine/) | Criteria and comments · Monocular symptoms require confirmation and exclusion of transient retinal ischemia. The disorder is rare. |
 | 5 | [Biousse and colleagues · 2018 · Management of acute retinal ischemia](https://pubmed.ncbi.nlm.nih.gov/29716787/) | Emergency referral and imaging · Treat suspected retinal arterial ischemia as an emergency, even after recovery. |
 | 6 | [Karl Lashley · 1941 · Patterns of cerebral integration indicated by the scotomas of migraine](https://doi.org/10.1001/archneurpsyc.1941.02280200137007) | Historical paper, pages 331–339 · The perceived visual disturbance was a tool for inferring cortical organization. It was not an electrode recording. |
 | 7 | [Human visual mapping study · 2006 · Estimating linear cortical magnification in humans](https://pubmed.ncbi.nlm.nih.gov/16469509/) | Retinotopic measurements · Visual field eccentricity and cortical distance are different coordinates. The illustrative conversion is invented. |
@@ -25,13 +40,15 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 | 10 | [Olesen and colleagues · 1981 · Focal hyperemia followed by spreading oligemia in migraine](https://pubmed.ncbi.nlm.nih.gov/6784664/) | Regional blood flow study · Timing and spatial spread. Vascular measurements do not directly record cell membrane voltage. |
 | 11 | [Hadjikhani and colleagues · 2001 · Mechanisms of migraine aura revealed by functional MRI](https://pubmed.ncbi.nlm.nih.gov/11287655/) | Three participants · Abstract and results. A blood oxygenation signal moved with visual symptoms at about 3.5 ± 1.1 mm/min. |
 | 12 | [McLeod and colleagues · 2025 · Mapping the migraine with intracranial recording](https://pubmed.ncbi.nlm.nih.gov/40055980/) | Case report · Stereotactic EEG during one visual aura in a person undergoing epilepsy evaluation. Suppression moved anteriorly around 3 mm/min. Limited spatial sampling. |
-| 13 | [Zhang and colleagues · 2010 · Activation of meningeal nociceptors by cortical spreading depression](https://pubmed.ncbi.nlm.nih.gov/20592202/) | Rat experiment · Trigeminal afferent responses after induction of a cortical event. This tests a plausible link, without explaining every human headache. |
+| 13 | [Zhang and colleagues · 2010 · Activation of meningeal nociceptors by cortical spreading depression](https://pubmed.ncbi.nlm.nih.gov/20592202/) | Rat experiment · Trigeminal afferent responses after induction of a cortical event. This tests a plausible link, without explaining every human headache. The correction changes the shading of the second bar in Figure 6A. · [Published correction ↗](https://pmc.ncbi.nlm.nih.gov/articles/PMC6633368/) |
 | 14 | [Viana and colleagues · 2013 · Typical duration of migraine aura](https://pubmed.ncbi.nlm.nih.gov/23475294/) | Systematic review · Whole-aura duration versus individual symptoms. Available studies used differing instruments and populations. |
 | 15 | [Scutelnic and colleagues · 2023 · Symptom propagation in ischemic stroke and migraine aura](https://pubmed.ncbi.nlm.nih.gov/36741781/) | Clinical interviews · Overlapping symptom quality and sequence in two cohorts. Retrospective descriptions cannot classify every new attack. |
-| 16 | [Hartl and colleagues · 2017 · Visual auras in epilepsy and migraine](https://pubmed.ncbi.nlm.nih.gov/28488762/) | Comparative study · Medians and selected samples. A duration cutoff from this cohort cannot rule out ischemia or epilepsy at the bedside. |
+| 16 | [Hartl and colleagues · 2017 · Visual auras in epilepsy and migraine](https://pubmed.ncbi.nlm.nih.gov/28488762/) | Comparative study · Medians and selected samples. A duration cutoff from this cohort cannot rule out ischemia or epilepsy at the bedside. A published correction is linked for review. · [Published correction ↗](https://doi.org/10.1111/head.13151) |
 
 ## Claims in reading order
-Numbers refer to the evidence rows above. Text is the author’s chapter wording. The case, manipulations and dialogue are teaching examples. Any resulting medical decision still requires clinician review.
+
+These are the chapter’s statements, not quotations from the papers. Model and case details are illustrative. A matched identifier does not establish support for every statement.
+
 | Section | Claim or illustration | Source numbers |
 |---|---|---|
 | call | Activate the stroke pathway now. Verify last known well before the first symptom. Check glucose and the neurologic exam, obtain emergency imaging and assess reperfusion eligibility with the stroke team. A familiar visual event doesn’t settle a new disabling deficit. If she recovers, continue the urgent evaluation for transient ischemia. | 1, 2 |
@@ -51,6 +68,8 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 | wave | In metabolically compromised tissue, restoration of ion gradients can fail. Oxygen delivery matters. A wave in injured cortex and a typical reversible visual aura have different clinical implications. | 9 |
 | evidence | The imaging series had three participants. The intracranial recording captured one patient. Neither was a population estimate. | 10, 11, 12 |
 | evidence | Olesen and colleagues reported changes in regional flow including spreading oligemia, a region of reduced blood flow. In 2001 Hadjikhani’s team studied three people during visual aura using functional MRI. The blood oxygen level–dependent signal, BOLD , changed in a pattern aligned with the visual map. An early increase appeared in extrastriate visual cortex and progressed at about 3.5 ± 1.1 mm/min. A vascular signal can follow a neural event without being its cause. | 10, 11 |
+| evidence | Hadjikhani’s team used a visual stimulus to identify which part of cortex represented each part of the visual field. In Figure 3 , start with the patient’s drawing in A. Follow the sequence of field positions, then compare it with the order of changes in the cortex. | 11 |
+| evidence | The screen could be turned off. The patient’s zigzag proved less cooperative. That comparison weakens an explanation based on the external stimulus alone. BOLD still depends on blood oxygenation. Even a tidy visual map in three volunteers cannot explain away a new language deficit in this woman. | 1, 11 |
 | evidence | In 2025 an unusual patient provided a different recording. She was undergoing invasive monitoring for epilepsy when she developed her typical migraine aura. With 94 intracranial contacts in place, investigators saw low-voltage suppression spread forward from the left mesial occipital region at about 3 mm/min. She described a right superior shimmering blind spot. | 12 |
 | evidence | Noncontrast CT shows no hemorrhage. CT angiography shows no proximal occlusion. Neither finding excludes a smaller ischemic stroke. She still can’t reliably communicate. Glucose and blood pressure are acceptable, last known well was 9:05 and the team finds no contraindication to IV thrombolysis. The aphasia is disabling. The team proceeds immediately to prepare the bolus. Possible aura and an open proximal artery don’t justify waiting for recovery or MRI. | 1, 2 |
 | pain | Sensory fibers of the trigeminal system supply the meninges. In experiments in rats, Zhang and colleagues recorded meningeal pain-sensing afferents after inducing cortical spreading depression. Some developed sustained activity, sometimes after a delay. This supplies a possible connection between the cortical event and head pain. | 13 |

@@ -1,5 +1,15 @@
 # Chapter 07 · Why seizures stop · Editorial changelog
 
+## 27 December 2026 · Evidence edition
+
+Did anyone check the chloride transporter in the very cell they recorded? Huberfeld Figure 5. Paired recordings and stains in selected surgical specimens between seizures. A stain cannot tell us firing threshold. Reassess the witness history.
+
+
+
+Structural, browser and PDF checks are recorded in the [edition review](../long-answer-evidence-2026-12-27/50-changelog.md). Clinical review remains pending.
+
+## Earlier review
+
 26 December 2026 · Local draft. No website publication or clinical verification.
 
 Made the witness repeat the account before the reader decides whether this is a first seizure. Separated electrical spread, motor cessation, recovery and recurrence estimates.

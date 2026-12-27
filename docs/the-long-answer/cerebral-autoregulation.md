@@ -2,6 +2,7 @@
 title: Cerebral autoregulation
 description: "An overnight call about cerebral perfusion, from the arterial line to the original autoregulation experiments and the stroke unit."
 template: autoregulation.html
+updated: "27 December 2026"
 aliases: [autoregulation, cerebral blood flow, The Long Answer cerebral autoregulation]
 study_sections:
   - {"id": "call", "label": "The overnight call", "short": "ICU call", "group": "At the bedside"}
@@ -155,14 +156,18 @@ His MAP of 70 minus his ICP of 15 gives us **55 mm Hg**. We haven’t measured h
 
 In the rat, 60 mm Hg was the pressure **inside** one artery. In bed 6, 55 mm Hg is our estimate of the pressure driving blood **through** the cerebral circulation. The link is radius. A narrower lumen offers more resistance and, for the same pressure drop along the vessel, less flow. How much less? [@9,12,41]
 
-<details class="dig" markdown="1">
-<summary>How stretch turns into contraction, from ion channels to calcium</summary>
+<details class="dig evidence" markdown="1">
+<summary>Does the muscle know the CPP target?</summary>
 
 **1. The wall feels a load.** Raise the pressure inside both ends of our artery equally. The wall stretches even with zero through-flow. Laplace tells you how much tension the wall must bear. The smooth muscle supplies the active response. [@9,12,42]
 
 **2. Smooth muscle depolarizes.** Pressure-sensitive signaling changes the balance of currents across the membrane. Voltage-dependent calcium channels open. Calcium binds calmodulin, myosin light-chain kinase is activated and cross-bridge cycling increases. Calcium sensitivity and potassium-channel feedback help determine how much tone you end up with. The identity and relative importance of the upstream pressure sensors vary by vessel and experimental preparation. [@9,12]
 
-**3. The lumen gets smaller.** In the rat preparation, increasing intravascular pressure from 10 to 100 mm Hg moved membrane potential from about −63 toward −36 mV and roughly doubled measured wall calcium. Blocking voltage-dependent calcium entry substantially disrupted the response. At 60 mm Hg, the same pressure could coexist with a 115 µm active lumen or a 196 µm fully relaxed lumen. [@12]
+Knot and Nelson put a microelectrode into the wall of a pressurized rat cerebral artery and followed calcium and diameter with fluorescence imaging. In [Figure 9](https://pmc.ncbi.nlm.nih.gov/articles/PMC2230857/), read the same voltage on both panels. As the voltage becomes less negative, which measurement falls? [@12]
+
+<div class="paired"><div><b>Pressure rises from 10 to 100 mm Hg</b>Membrane voltage shifts from −63 to −36 mV. Wall calcium rises from 119 to 245 nM.</div><div><b>Block L-type calcium entry</b>The same pressure challenge loses its usual calcium rise and constriction.</div></div>
+
+Those are experimental averages and a drug intervention. The active and relaxed lumens above are a separate comparison at **60 mm Hg**. Neither experiment finds a universal lower limit. A vessel already fully dilated can’t give bed 6 another increment of radius when pressure falls. The arterial line has yet to acquire a diameter channel. [@9,12]
 
 </details>
 

@@ -2,7 +2,7 @@
 title: "Cerebral edema and the blood–brain barrier"
 description: "“Should we get her sodium to 155 first?” A hemisphere is running out of room. Follow the water from a swollen cell to the operating room."
 template: "physiology.html"
-updated: "26 December 2026"
+updated: "27 December 2026"
 number: "03"
 headline: "Cerebral edema"
 minutes: 14
@@ -75,10 +75,16 @@ Trace the two ways a large molecule could cross the capillary lining. Then compa
 
 The **endothelium** is the lining in contact with blood. Tight junctions restrict passage *between* cells. Tiny packets called vesicles can carry material *through* a cell, a process called transcytosis. Healthy brain endothelium keeps that traffic remarkably low. Astrocyte endfeet and other neighbors help maintain this specialized lining. The endfeet are on the tissue side. A tracer stopping at one seam tells us little about transport through the rest of the wall. [@5,6,14]
 
-<details markdown="1">
+<details class="dig evidence" markdown="1">
 <summary>Can the barrier leak with the junctions still in place?</summary>
 
-Yes. In mice, altering the lipid transporter MFSD2A changes the membrane environment that normally suppresses vesicle formation. A junction can look quite respectable while the neighboring cell is running a delivery service. [@6]
+Suppose the endothelium is ferrying material across in tiny membrane pockets called **caveolae**. Knocking out a protein and finding a leak tells us surprisingly little about the route. What happens if we also remove the ferry? [@6]
+
+In [Andreone’s Figure 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC5474951/#F6), compare the mouse capillary micrographs in C–D and G–H. Look for vesicles first, then check the tracer outside the vessel. [@6]
+
+<div class="paired"><div><b>Lose MFSD2A</b>Loss of lipid transport changes the endothelial membrane. More caveolae form and tracer escapes.</div><div><b>Also lose caveolin-1</b>Disabling caveola formation brings vesicle density and tracer leakage back toward control despite the missing transporter.</div></div>
+
+That second intervention implicates a route through the cell. A junction can look quite respectable while the neighboring cell is running a delivery service. [@6]
 
 Knowland’s group temporarily occluded the MCA in mice. They saw more vesicle transport by six hours and much later structural disruption of junctions. The timing belongs to their preparation. We wouldn’t use hour 30 to declare which route is open in bed 8. [@7]
 

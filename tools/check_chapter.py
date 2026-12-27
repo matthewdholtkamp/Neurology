@@ -54,6 +54,18 @@ def inspect_chapter(doc):
     if route[-1] != "callback":
         errors.append("Patient route should end at #callback.")
 
+    # Check only the shape of the optional comparison. Scientific review stays manual.
+    experiments = article.select("details.evidence")
+    if not experiments:
+        errors.append("Missing the optional original experiment comparison.")
+    for block in experiments:
+        if not block.find("summary") or len(block.select(".paired > div")) != 2:
+            errors.append("Give the experiment a question and two labeled observations.")
+        if not block.select_one(".cite") or not block.select_one('a[href^="https://"]'):
+            errors.append("Link the experiment to its source and numbered note.")
+        if block.select_one("a.continueCase") or block.find_parent(id="call"):
+            errors.append("Keep the patient route and immediate answer outside the experiment.")
+
     notes = {ref.get("id") for ref in article.select("#sources .ref")}
     cited = {"r" + cite.get("data-ref", "") for cite in article.select(".cite")}
     if not notes or cited != notes:

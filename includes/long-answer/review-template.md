@@ -29,6 +29,24 @@ Repeat this row for each major question. Reorder or cut a section if the case ne
 |---|---|---|---|---|
 | | | | | |
 
+## Five questions before sign-off
+
+| Test | What I actually found, with a link or section | Revision or unresolved issue |
+|---|---|---|
+| Original experiment | What was changed, in whom, with which instrument? Which panel or result should I inspect? What is measured versus illustrated? | |
+| Deeper mechanism | What two observations test the next physiological step? Does the main call still work with the explanation closed? | |
+| Dogma | Earliest documented observation, later teaching and the unwarranted inference | |
+| Failure case | Which changed fact breaks the rule? What changes in this patient’s care? | |
+| Author’s judgment | Which line states a justified opinion and returns to the patient? Read it aloud. | |
+
+## Reference identity and corrections
+
+| Note and exact title | DOI, PMID or edition and chapter ID | Correction or retraction check and date | Affected text, table or decision across chapters | Fixed or still open |
+|---|---|---|---|---|
+| | | | | |
+
+Check the primary endpoint, absolute denominator, direction of effect, confidence interval and any adjusted analysis. Recheck the latest recommendation, relevant subgroup, treatment window and drug route against the issuing body. Preserve unknowns. Confirm that the PDF links to the same evidence as the reader.
+
 ## Check the evidence
 
 Log search terms, sources consulted, date, contrary findings, corrections and access limits. Give each material claim its own row. Record a primary source and current guidance separately when they answer different questions.

@@ -2,7 +2,7 @@
 title: "The ischemic penumbra and collateral circulation"
 description: "“The core is 78 mL. Should I cancel the transfer?” An M1 occlusion, some very late contrast and a trial criterion still answering the phone years after enrollment closed."
 template: "physiology.html"
-updated: "26 December 2026"
+updated: "27 December 2026"
 number: "05"
 headline: "The ischemic penumbra"
 minutes: 15
@@ -41,7 +41,7 @@ Read the two volumes separately. Which one did the caller compare with 70?
 
 {{docket}}
 
-**At 6:04 a.m.** the stroke team documents no IV thrombolytic. Her estimated core of 78 mL falls outside the EXTEND perfusion criteria (core under 70 mL). No other qualifying imaging pathway is established here. That answers the IV question for this patient. What about the catheter? [@1]
+**At 6:04 a.m.** the stroke team documents no IV thrombolytic. The corrected perfusion pathway for wake-up stroke within nine hours of the midpoint of sleep, or 4.5–9 hours from last known well, requires **salvageable tissue and ineligibility for thrombectomy**. She’s a thrombectomy candidate. Her 78 mL estimate also exceeds EXTEND’s core criterion (under 70 mL). No other IV pathway is established here. This restriction is specific to that extended window. Neither finding cancels the transfer. [@1]
 
 This patient fits the major features of a selected group for whom the 2026 US stroke guideline recommends endovascular thrombectomy (EVT). The decision still requires patient and image review. The referring physician remembers a real cutoff. So why are we accepting her? [@1,15]
 
@@ -53,7 +53,18 @@ A completely silent patch of cortex poses an inconvenient question. Is nothing h
 
 **Ischemic penumbra** is tissue threatened by inadequate blood flow that may still recover if perfusion improves in time. **Infarct core** refers to irreversibly injured tissue. An imaging estimate of core is a prediction about that biology. **Benign oligemia** means reduced flow in tissue likely to survive even without immediate reperfusion. All three can live downstream of one clot. [@3,4,5,10]
 
-In [Chapter 4](oxygen-delivery.md#threshold) the electrical response in baboon cortex disappeared before a major rise in extracellular potassium. By 1981 Astrup, Siesjö and Symon had a name for the region between functional failure and more profound membrane failure. The first penumbra had no color palette. [@3,4]
+In [Chapter 4](oxygen-delivery.md#threshold) the electrical response in baboon cortex disappeared before a major rise in extracellular potassium. Astrup and colleagues already called this interval an *ischemic penumbra* in their 1977 abstract. The 1981 paper developed the idea. The first penumbra had no color palette. [@3,4]
+
+<details class="dig evidence" markdown="1">
+<summary>What would the electrodes have called dead?</summary>
+
+The [1977 experiment](https://pubmed.ncbi.nlm.nih.gov/13521/) asked whether the loss of an evoked cortical response coincided with a large potassium release. Astrup’s group occluded the middle cerebral artery in baboons, lowered systemic pressure and measured local flow, evoked responses and extracellular ions. Read the order of failure before looking at any cutoff. [@4]
+
+<div class="paired"><div><b>First · evoked response disappears</b>The cortex stops answering the stimulus. The large extracellular potassium rise has yet to occur.</div><div><b>At still lower flow · potassium rises</b>The potassium gradient across the membrane is failing. A silent recording alone couldn’t distinguish these states.</div></div>
+
+An important part of the experiment was turning flow back up. Under some conditions the response returned. Silence was a lousy death certificate. This is the inference behind the word *penumbra*. The scanner in our transfer case tracks contrast. It never measured either of those electrical events. [@3,4,10]
+
+</details>
 
 <details markdown="1">
 <summary>How do you prove that human tissue was alive before it died?</summary>
@@ -106,7 +117,7 @@ On later images, some left-sided surface branches fill beyond the occlusion. Tha
 
 One approach uses the proportion of markedly delayed tissue inside the broader delayed region. The hypoperfusion intensity ratio divides volume with Tmax above 10 seconds by volume above 6 seconds. Tmax is the time to peak of a processed contrast response. We’ll derive it in the next section. With 45 mL above 10 seconds out of 150 mL above 6, the ratio is 0.30. [@8]
 
-In the DEFUSE 2 cohort a higher ratio was associated with poorer collateral flow and faster infarct growth. Our patient’s report supplies only the second volume. A ratio calculated with an invented numerator has excellent reproducibility and a few other problems.
+DEFUSE 2 used **MR perfusion**. Higher ratios tracked with poorer collaterals and faster infarct growth. [Look at the MR example in Figure 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC4047639/#F3). Our patient’s **CT** report supplies only the denominator. A ratio calculated with an invented numerator has excellent reproducibility and a few other problems. [@8]
 
 </details>
 
@@ -156,7 +167,7 @@ Switch between two acquisitions of a hypothetical bolus. Look at the right edge 
 
 {{bolus}}
 
-A scan ending too early can distort the estimated volumes. Another trap is the **ghost core**, an early low-flow estimate larger than the infarct seen later, particularly after prompt reperfusion. The follow-up lesion is itself influenced by treatment. A discrepancy can reflect physiology, postprocessing or both. A generous discount applied to every large estimate would be equally unhelpful. [@10,12]
+Ending the acquisition before the contrast passes can distort both volumes. A different problem is **ghost core**. The initial CT estimate exceeds the infarct seen later. Overestimation was more common with early imaging and poor collaterals. Prompt reperfusion can also change the final lesion. Check the acquisition, timing and vessels before trusting the number. There’s no standard discount on a large core. [@10,12]
 
 <div id="map-case" class="bridge bed" markdown="1">
 <div class="btag">Transfer · Perfusion review</div>
@@ -194,6 +205,12 @@ In SELECT2 the primary analysis asked whether the **whole distribution of disabi
 <details markdown="1">
 <summary>Where is the evidence still thin?</summary>
 
+**Who is less well represented?** The guideline flags limits to applying starred recommendations in underrepresented groups, including patients with renal failure, refractory hypertension, a confounded exam or very short life expectancy. A limit on confidence does not create a new automatic exclusion. Check the population for the particular recommendation. [@1]
+
+**What if the referring hospital has no perfusion scanner?** Review the noncontrast CT and CTA with the receiving team now. Advanced imaging can help if immediately available. Observational comparisons found similar rates of independence and a mortality signal favoring perfusion selection. Differences between centers could explain some of that signal. Don’t make a repeat map the price of admission. [@1]
+
+**How much should we trust the volume?** In 48 of 352 SELECT2 participants, the core lab used a measurement of hypodensity on noncontrast CT to estimate core volume. See the corrected methods description in the results. For IV lysis, extensive clear hypodensity explaining the deficit excludes treatment. That judgment requires looking at the scan. A perfusion volume alone cannot make it. [@1,17]
+
 Very few participants in an exploratory SELECT2 analysis had minimal penumbra. The 2026 ATLAS individual patient analysis supports treatment across many large-core profiles but leaves meaningful uncertainty for estimated cores of at least 150 mL, particularly later. The 150 on our report is **delayed volume**. Her estimated core is 78. [@18,19]
 
 </details>
@@ -207,6 +224,8 @@ Very few participants in an exploratory SELECT2 analysis had minimal penumbra. T
 > “Yes. Send her now. She was independent, last known well at 8 p.m., left M1 occlusion, NIHSS 17, ASPECTS 5 without significant mass effect. No IV lytic after stroke review at 6:04. Send the source images and treatment record. Please call us immediately for deterioration or a change in the exam.”
 
 **During transfer**, relay the agreed BP plan. For planned EVT without IV thrombolysis, maintaining BP at or below 185/110 mm Hg before the procedure is reasonable. Avoid hypotension and abrupt drops. Reassess any change in the exam immediately. [@1]
+
+**Different clock.** During thrombectomy and for 24 hours afterward, the guideline considers BP at or below 180/105 mm Hg reasonable. After IV thrombolysis, the limit is **below** 180/105 for at least 24 hours. A ceiling is not a target to chase. [@1]
 
 **Receiving handoff.** Confirm timing again on arrival. Repeat the exam, review images and hemodynamics and go directly through the receiving team’s EVT pathway. In this case the team proceeds with thrombectomy. After reperfusion document the angiographic result, new exam and ordered pressure range. New decline warrants immediate assessment for hemorrhage, reocclusion and [swelling](cerebral-edema.md#call). An open artery is one outcome. Whether she can speak is another. [@1]
 

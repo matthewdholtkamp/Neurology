@@ -1,5 +1,15 @@
 # Chapter 09 · The five-minute rule · Editorial changelog
 
+## 27 December 2026 · Evidence edition
+
+Did all GABA currents get smaller? Naylor Figures 3A and 5A. Check administration and dose against the AES pathway. Tonic and synaptic currents diverge. No animal clock justifies skipping indicated treatment.
+
+9-11 Correction addresses lorazepam restocking in ambulances, separate from efficacy and IM midazolam. 9-14 OPEN · ESETT age subgroup correction. Check its text before sign-off. The primary trial is a separate source. 9-17 Author and collaborator credits changed.
+
+Structural, browser and PDF checks are recorded in the [edition review](../long-answer-evidence-2026-12-27/50-changelog.md). Clinical review remains pending.
+
+## Earlier review
+
 26 December 2026 · Local draft. No website publication or clinical verification.
 
 Separated the onset, medication, movement and EEG clocks. Made the observed five-minute reassessment a case event and distinguished it from the ESETT entry window.

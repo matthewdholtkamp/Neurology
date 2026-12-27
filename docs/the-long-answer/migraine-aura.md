@@ -2,7 +2,7 @@
 title: "Cortical spreading depolarization and migraine aura"
 description: "“The zigzag is gone. Now she can’t find her words.” Follow a visual aura across the cortex and find out what the clock can’t diagnose."
 template: "physiology.html"
-updated: "26 December 2026"
+updated: "27 December 2026"
 number: "08"
 headline: "The moving scotoma"
 minutes: 13
@@ -85,7 +85,7 @@ In 1944 Aristides Leão described a wave of depressed electrical activity moving
 
 The underlying **spreading depolarization** is a large, sustained disturbance of ion gradients in neurons and glia. Extracellular potassium rises, cells depolarize and ordinary signaling becomes difficult. Pumps have considerable work to do to restore those gradients. The associated **spreading depression** is the reduction of ongoing electrical activity. Name the event and the consequence separately. [@9]
 
-Place two recording contacts 12 mm apart along the path. Predict which signal appears first at each.
+Place two recording contacts 12 mm apart along the path. Which contact changes first? At each contact, watch what happens to the fast activity as the slow voltage shifts.
 
 {{wave}}
 
@@ -107,6 +107,17 @@ Start with the instrument. Blood flow, a magnetic resonance signal influenced by
 {{instruments}}
 
 Olesen and colleagues reported changes in regional flow including spreading oligemia, a region of reduced blood flow. In 2001 Hadjikhani’s team studied three people during visual aura using functional MRI. The blood oxygen level–dependent signal, **BOLD**, changed in a pattern aligned with the visual map. An early increase appeared in extrastriate visual cortex and progressed at about 3.5 ± 1.1 mm/min. A vascular signal can follow a neural event without being its cause. [@10,11]
+
+<details class="dig evidence" markdown="1">
+<summary>Could the flashing checkerboard have supplied the traveling wave?</summary>
+
+Hadjikhani’s team used a visual stimulus to identify which part of cortex represented each part of the visual field. In [Figure 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC31895/#F3), start with the patient’s drawing in A. Follow the sequence of field positions, then compare it with the order of changes in the cortex. [@11]
+
+<div class="paired"><div><b>With the visual stimulus</b>The response to visual stimulation weakened in a sequence that tracked the moving aura.</div><div><b>Without the visual stimulus</b>While the subject still saw scintillations, the BOLD signal continued to change in visual-field order.</div></div>
+
+The screen could be turned off. The patient’s zigzag proved less cooperative. That comparison weakens an explanation based on the external stimulus alone. BOLD still depends on blood oxygenation. Even a tidy visual map in three volunteers cannot explain away a new language deficit in this woman. [@1,11]
+
+</details>
 
 In 2025 an unusual patient provided a different recording. She was undergoing invasive monitoring for epilepsy when she developed her typical migraine aura. With 94 intracranial contacts in place, investigators saw low-voltage suppression spread forward from the left mesial occipital region at about 3 mm/min. She described a right superior shimmering blind spot. [@12]
 

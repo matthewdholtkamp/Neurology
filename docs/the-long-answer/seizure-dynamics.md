@@ -2,7 +2,7 @@
 title: "Why seizures start and why they stop"
 description: "“First seizure. He’s awake now. Can I send him home?” His wife has seen the first fifteen seconds of this seizure before."
 template: "physiology.html"
-updated: "26 December 2026"
+updated: "27 December 2026"
 number: "07"
 headline: "Why seizures stop"
 minutes: 13
@@ -86,10 +86,16 @@ For chloride alone at 37°C, **ECl ≈ 61.5 × log₁₀(inside / outside)** in 
 
 The pull changes direction. At 5 the equilibrium voltage is about −87 mV. At 20 it’s about −50. A depolarizing response can still inhibit firing. Opening channels lowers membrane resistance, so another excitatory input may produce less voltage change. This is **shunting inhibition**. To predict a spike you also need threshold, timing and the other currents. [@9,10,11]
 
-<details markdown="1">
-<summary>Did anyone actually see that in human tissue?</summary>
+<details class="dig evidence" markdown="1">
+<summary>Did anyone check the chloride transporter in the very cell they recorded?</summary>
 
-Huberfeld’s group studied slices of tissue removed during surgery for temporal lobe epilepsy with hippocampal sclerosis. A minority of pyramidal cells in the subiculum showed depolarizing GABA responses. Expression of KCC2, a transporter that normally helps move chloride out with potassium, differed across cells. These were selected specimens exhibiting activity between seizures. We don’t know the chloride concentration in bed 9. [@9]
+Yes. Huberfeld’s group recorded from pyramidal neurons in slices of human subiculum removed during surgery for temporal lobe epilepsy with hippocampal sclerosis. They filled the recorded cell with a marker, then stained for **KCC2**, the transporter that normally takes chloride out with potassium. [@9]
+
+Read [Figure 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC6672644/#F5) left to right. Match the voltage deflection to the labeled cell in the same row. Yellow in the merged image means the cell marker and KCC2 signal overlap. [@9]
+
+<div class="paired"><div><b>Cells that hyperpolarized</b>All the cells tested in this group stained for KCC2.</div><div><b>Cells that depolarized</b>Most lacked detectable staining. “Most” is worth keeping. A positive stain alone can’t tell you the chloride gradient.</div></div>
+
+Less chloride export can shift the reversal voltage upward. Return to the slider and ask whether that shift gets the cell to threshold. The recordings captured events between seizures in selected surgical tissue. Bed 9’s coffee cup is an excellent witness and a remarkably poor chloride electrode. [@9,11]
 
 </details>
 

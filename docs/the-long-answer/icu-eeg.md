@@ -2,7 +2,7 @@
 title: "Reading the ICU EEG and the ictal–interictal continuum"
 description: "“The report says 1.5 Hz. Do you want propofol?” The difference between changing the tracing and treating a seizure."
 template: "physiology.html"
-updated: "26 December 2026"
+updated: "27 December 2026"
 number: "10"
 headline: "The ICU EEG"
 minutes: 13
@@ -128,6 +128,17 @@ There is also a physiology question. What if repetitive discharges consume energ
 {{oxygen}}
 
 The oxygen values were lower with faster periodic activity. The team measured a small region in a particular disease. Our patient had cardiac arrest. Applying the observed association as an automatic anesthetic threshold would require several assumptions and a different trial. [@9]
+
+<details class="dig evidence" markdown="1">
+<summary>When did the oxygen fall, and how many patients supplied the curve?</summary>
+
+In [Witsch’s Figure 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC5548418/#F3), zero is the onset of discharges at **2 Hz or faster**. Find the five to ten minutes before zero before you look to the right. The authors aligned 27 episodes from eight patients with subarachnoid hemorrhage. The graph did not recruit 27 patients. [@9]
+
+<div class="paired"><div><b>At the probe</b>Median normalized tissue oxygen fell about 25% five to ten minutes after onset. That is a relative change, not a fall of 25 mm Hg.</div><div><b>Across frequency groups</b>Regional flow was higher with faster discharges. Extra flow can still leave demand unmet. This is a different comparison from following one episode over time.</div></div>
+
+One explanation is increased metabolic demand. Another is tissue already failing to compensate. A local oxygen electrode can’t settle causality. Our patient has a 1.5 Hz pattern after arrest. Look for evolution, a time-locked clinical sign and a changing background before borrowing anyone’s oxygen curve to order propofol. [@1,2,9]
+
+</details>
 
 ## How do we keep a drug trial from proving itself right? {#trial}
 

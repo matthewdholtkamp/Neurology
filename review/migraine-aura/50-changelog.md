@@ -1,5 +1,15 @@
 # Chapter 08 · The moving scotoma · Editorial changelog
 
+## 27 December 2026 · Evidence edition
+
+Could the flashing checkerboard have supplied the traveling wave? Hadjikhani Figure 3 and stimulus-off observation. 12 mm / 3 mm per minute = 4 minutes between contacts. A visual map cannot explain new aphasia. Stroke activation stays immediate.
+
+8-13 The shading of the second bar in Figure 6A was corrected. No bar comparison copied. 8-16 OPEN · Visual aura comparison. Confirm correction before relying on the duration statistic. 8-01 All 34 items reviewed. See the separate July 2026 correction assessment.
+
+Structural, browser and PDF checks are recorded in the [edition review](../long-answer-evidence-2026-12-27/50-changelog.md). Clinical review remains pending.
+
+## Earlier review
+
 26 December 2026 · Local draft. No website publication or clinical verification.
 
 Kept the treatment assessment running while the reader studies visual symptoms. Added three separately documented times and a new language deficit that the usual aura cannot explain away.

@@ -1,5 +1,15 @@
 # Chapter 06 · The action potential · Editorial changelog
 
+## 27 December 2026 · Evidence edition
+
+Can the same axon be too excitable and too slow? Hamada and Kole, Figures 6 and 9. Mouse cortex, separate from rat roots and human optic nerve symptoms. Ectopic initiation and impaired conduction coexist. Neither proves why vision recovered.
+
+6-14 OPEN · J Neuroophthalmol 1995 Dec 15(4), p. 264. Erratum indexed. Cross-check the historical count.
+
+Structural, browser and PDF checks are recorded in the [edition review](../long-answer-evidence-2026-12-27/50-changelog.md). Clinical review remains pending.
+
+## Earlier review
+
 26 December 2026 · Local draft. No website publication or clinical verification.
 
 Connected an old optic nerve lesion to the next node’s ability to fire. Separated single-fiber observations from the human scalp measurement and added a monocular emergency exception before the physics.

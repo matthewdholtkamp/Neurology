@@ -1,6 +1,20 @@
 # Chapter 03 · Cerebral edema · Evidence ledger
 
-26 December 2026 · Editorial check only. Clinician review pending.
+27 December 2026 · Editorial review of the revised teaching. Clinician review pending.
+
+## Five teaching checks
+
+1. **Experiment.** [Andreone’s Figure 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC5474951/#F6). Andreone Figure 6, C–D versus G–H, vesicles and tracer.
+2. **Mechanism.** Can the barrier leak with the junctions still in place? Compare “Lose MFSD2A” with “Also lose caveolin-1”.
+3. **Rule under examination.** Every leak requires an open junction.
+4. **Where the inference fails.** Mouse genetic rescue implicates transcytosis. It cannot identify the route in bed 8.
+5. **Author’s position.** A respectable junction can coexist with a delivery service.
+
+Patient path with disclosures closed · call → scan → bridge → operation → callback.
+
+[All reference records](../long-answer-evidence-2026-12-27/40-ledger.md) · [Corrections and remaining questions](../long-answer-evidence-2026-12-27/50-changelog.md)
+
+### Earlier search and clinical review scope
 
 AHA/ASA ischemic stroke guidance on neurologic decline attributable to swelling, medical management and supratentorial decompression. NCS guidance on osmotherapy, acute ischemic stroke and safety. Confirm local emergency rescue policies and the operative discussion.
 
@@ -11,9 +25,10 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 **Search scope**  MCA swelling, CSF volumetry, timing of decompression, Goldmann dye history, Reese Karnovsky peroxidase, MFSD2A, Klatzo, transcytosis, AQP4 knockout and clearance, CSF influx, van ’t Hoff, sodium target, CHARM, HAMLET and DESTINY II.
 
 ## Sources and limitations
-| Note | Version and source | Where to look and how far to take it |
+
+| Note | Source | Scope and additional links |
 |---|---|---|
-| 1 | [AHA/ASA · 2026 · Early management of acute ischemic stroke](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513) | Guideline · Brain swelling, medical management and supratentorial infarction recommendations. Early consultation, osmotherapy as a bridge during decline, steroid harm and age-specific surgical evidence. |
+| 1 | [AHA/ASA · 2026 · Early management of acute ischemic stroke](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513) | Guideline · Brain swelling, medical management and supratentorial infarction recommendations. Early consultation, osmotherapy as a bridge during decline, steroid harm and age-specific surgical evidence. Read with the July 2026 correction. · [Published correction ↗](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000530) |
 | 2 | [Cook and colleagues · NCS · 2020 · Acute treatment of cerebral edema](https://pmc.ncbi.nlm.nih.gov/articles/PMC7272487/) | Guideline · Acute ischemic stroke questions 1–2 and safety section. Low-quality comparisons, no consistent benefit from targeting a sodium concentration and a caution against scheduled preventive mannitol. |
 | 3 | [Dhar and colleagues · 2020 · CSF volume as an early quantitative biomarker of edema](https://pmc.ncbi.nlm.nih.gov/articles/PMC6991889/) | Stroke cohort · Abstract, methods and results. Serial CT segmentation measures loss of intracranial CSF space. This is a proxy for swelling with no individual operative threshold. |
 | 4 | [Saunders and colleagues · 2014 · The rights and wrongs of blood–brain barrier permeability studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC4267212/) | History · Opening discussion of dye experiments and priority. Tracer binding, route and what Ehrlich himself thought make the usual discovery story precarious. |
@@ -25,17 +40,19 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 | 10 | [Mestre and colleagues · 2020 · Cerebrospinal fluid influx drives acute ischemic tissue swelling](https://pubmed.ncbi.nlm.nih.gov/32001524/) | Experimental ischemia · Abstract and tracer results in mice. Perivascular entry during spreading depolarization complicates a blood-only model. Human fractions are unknown. |
 | 11 | [Manley and colleagues · 2000 · Aquaporin-4 deletion, acute water intoxication and ischemic stroke](https://pubmed.ncbi.nlm.nih.gov/10655103/) | Mouse deletion models · Abstract, water and stroke results. Reduced edema here does not establish a universal treatment. |
 | 12 | [Papadopoulos and colleagues · 2004 · Aquaporin-4 facilitates reabsorption in vasogenic edema](https://pubmed.ncbi.nlm.nih.gov/15208268/) | Mouse models · Results on fluid accumulation and pressure. Changing where the excess fluid starts changes the effect of deleting a channel. |
-| 13 | [Freeman and Welbourne · 2018 · Osmotherapy, science and evidence-based practice](https://pmc.ncbi.nlm.nih.gov/articles/PMC7808089/) | Mechanisms and reflection coefficients · A concentration difference can have different effects across different barriers. The example uses ideal dilute solutions. |
+| 13 | [Freeman and Welbourne · 2018 · Osmotherapy, science and evidence-based practice](https://pmc.ncbi.nlm.nih.gov/articles/PMC7808089/) | Mechanisms and reflection coefficients · A concentration difference can have different effects across different barriers. The example uses ideal dilute solutions. The correction replaces erroneous osmotherapy doses and volumes in Table 1. Use a current clinical protocol for dosing. · [Published correction ↗](https://doi.org/10.1016/j.bjae.2018.10.002) |
 | 14 | [Hladky and Barrand · 2014 · Mechanisms of fluid movement into, through and out of the brain](https://pmc.ncbi.nlm.nih.gov/articles/PMC4326185/) | Physiology review · Sections on water flux and osmotic forces. Local solutes, hydraulic conductance, pressure and routes of fluid movement matter. |
 | 15 | [Congress of Neurological Surgeons · 2019 · Role of steroids in adults with metastatic brain tumors](https://pubmed.ncbi.nlm.nih.gov/30629207/) | Guideline · Recommendations for symptomatic mass effect. The indication concerns temporary symptom relief in brain metastases. |
 | 16 | [Vahedi and colleagues · 2007 · Early surgery in malignant middle cerebral artery infarction](https://pubmed.ncbi.nlm.nih.gov/17303527/) | Prospectively planned pooled analysis · Methods and findings. DECIMAL, DESTINY and HAMLET, ages 18–60, treated within 48 hours. Separate the nested one-year outcomes. |
 | 17 | [Hofmeijer and colleagues · HAMLET · 2009 · Surgical decompression for space-occupying cerebral infarction](https://pubmed.ncbi.nlm.nih.gov/19269254/) | Randomized trial · Findings and interpretation. The full trial included treatment up to 96 hours. A subset also contributed to the earlier pooled analysis. |
 | 18 | [Jüttler and colleagues · DESTINY II · 2014 · Hemicraniectomy in older patients with extensive MCA stroke](https://pubmed.ncbi.nlm.nih.gov/24645942/) | Randomized trial · Results at six months for 112 participants aged 61 or older. Read the disability distribution alongside the primary endpoint. |
-| 19 | [Sheth and colleagues · CHARM · 2024 · Intravenous glibenclamide for cerebral edema after large hemispheric stroke](https://pubmed.ncbi.nlm.nih.gov/39577921/) | Phase 3 trial · Methods and interpretation. Primary efficacy population aged 18–70, trial stopped early and no demonstrated improvement on the 90-day disability scale. |
+| 19 | [Sheth and colleagues · CHARM · 2024 · Intravenous glibenclamide for cerebral edema after large hemispheric stroke](https://pubmed.ncbi.nlm.nih.gov/39577921/) | Phase 3 trial · Methods and interpretation. Primary efficacy population aged 18–70, trial stopped early and no demonstrated improvement on the 90-day disability scale. A published correction is linked for review. · [Published correction ↗](https://doi.org/10.1016/s1474-4422(24)00495-2) |
 | 20 | [BMJ Case Reports · 2017 · Malignant middle cerebral artery infarction](https://pmc.ncbi.nlm.nih.gov/articles/PMC5534693/) | Teaching image · Figure 1 is a different patient two days after a right hemispheric stroke. Look for the frontal horn across midline. This case illustrates anatomy only. |
 
 ## Claims in reading order
-Numbers refer to the evidence rows above. Text is the author’s chapter wording. The case, manipulations and dialogue are teaching examples. Any resulting medical decision still requires clinician review.
+
+These are the chapter’s statements, not quotations from the papers. Model and case details are illustrative. A matched identifier does not establish support for every statement.
+
 | Section | Claim or illustration | Source numbers |
 |---|---|---|
 | call | Call neurosurgery and neurocritical care now. Go to the bedside. Assess airway, breathing and circulation, check glucose, pupils and the change in exam. Arrange an emergency head CT and prepare for definitive care in parallel. If she’s herniating, start rescue treatment immediately while arranging imaging and surgery. A sodium result has no place in the phone tree. | 1, 2 |
@@ -48,7 +65,9 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 | wall | Even a beautifully blue brain won’t tell you where along the route the dye stopped . In 1967 Reese and Karnovsky injected mice intravenously with horseradish peroxidase, an enzyme they could localize by an electron-dense reaction product. Find the product in the lumen. Follow it into the cleft between adjacent cells. See where it stops. | 5 |
 | wall | Blood above, brain below. The pale bridges mark a tight junction. The green endfeet lie outside the vascular lining. Original illustration, with pericytes omitted for clarity. | 5, 6, 7 |
 | wall | The endothelium is the lining in contact with blood. Tight junctions restrict passage between cells. Tiny packets called vesicles can carry material through a cell, a process called transcytosis. Healthy brain endothelium keeps that traffic remarkably low. Astrocyte endfeet and other neighbors help maintain this specialized lining. The endfeet are on the tissue side. A tracer stopping at one seam tells us little about transport through the rest of the wall. | 5, 6, 14 |
-| wall | Yes. In mice, altering the lipid transporter MFSD2A changes the membrane environment that normally suppresses vesicle formation. A junction can look quite respectable while the neighboring cell is running a delivery service. | 6 |
+| wall | Suppose the endothelium is ferrying material across in tiny membrane pockets called caveolae . Knocking out a protein and finding a leak tells us surprisingly little about the route. What happens if we also remove the ferry? | 6 |
+| wall | In Andreone’s Figure 6 , compare the mouse capillary micrographs in C–D and G–H. Look for vesicles first, then check the tracer outside the vessel. | 6 |
+| wall | That second intervention implicates a route through the cell. A junction can look quite respectable while the neighboring cell is running a delivery service. | 6 |
 | wall | Knowland’s group temporarily occluded the MCA in mice. They saw more vesicle transport by six hours and much later structural disruption of junctions. The timing belongs to their preparation. We wouldn’t use hour 30 to declare which route is open in bed 8. | 7 |
 | water | Yes. Deprive tissue of oxygen and fuel, and pumps that use adenosine triphosphate (ATP) lose ground. Sodium accumulates inside cells, other ions redistribute and water follows the effective osmotic gradient. The extracellular space shrinks. For a moment imagine the entire process taking place in a sealed jar. The cells have gained water. The jar has gained nothing. | 8, 9 |
 | water | Start with 80 mL inside and 20 mL outside cells. New fluid enters extracellular space here. Gray is unused chart scale up to 120 mL. This fictional water budget excludes solids, blood and ventricular CSF. | 9, 10 |

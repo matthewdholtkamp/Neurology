@@ -1,6 +1,20 @@
 # Chapter 09 · The five-minute rule · Evidence ledger
 
-26 December 2026 · Editorial check only. Clinician review pending.
+27 December 2026 · Editorial review of the revised teaching. Clinician review pending.
+
+## Five teaching checks
+
+1. **Experiment.** [Figure 3A](https://pmc.ncbi.nlm.nih.gov/articles/PMC6725248/#FIG3) and [Figure 5A](https://pmc.ncbi.nlm.nih.gov/articles/PMC6725248/#FIG5). Naylor Figures 3A and 5A. Check administration and dose against the AES pathway.
+2. **Mechanism.** Did all GABA currents get smaller? Compare “Brief synaptic current” with “Persistent background current”.
+3. **Rule under examination.** All GABA currents fade together.
+4. **Where the inference fails.** Tonic and synaptic currents diverge. No animal clock justifies skipping indicated treatment.
+5. **Author’s position.** If all receptors disappeared, Figure 5 would be hard to explain.
+
+Patient path with disclosures closed · call → clock → iv → load → after → callback.
+
+[All reference records](../long-answer-evidence-2026-12-27/40-ledger.md) · [Corrections and remaining questions](../long-answer-evidence-2026-12-27/50-changelog.md)
+
+### Earlier search and clinical review scope
 
 Verify the adult seizure ladder, IM dosing, IV preparation, second-line timing and escalation with the responding clinician and pharmacist. Confirm local EEG coverage.
 
@@ -11,7 +25,8 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 **Search scope**  ILAE t1 t2, ENLS 6 status, AES convulsive status algorithm, Shinnar durations, GABA trafficking, RAMPART timing, ESETT enrollment dose and denominators, ACEP adult status and ACNS monitoring.
 
 ## Sources and limitations
-| Note | Version and source | Where to look and how far to take it |
+
+| Note | Source | Scope and additional links |
 |---|---|---|
 | 1 | [Glauser and colleagues · AES · 2016 · Evidence-based treatment of convulsive status epilepticus](https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/) | Figure 1 algorithm and initial therapy. For this adult example without IV access, IM midazolam is a single dose. The guideline predates ESETT. |
 | 2 | [Trinka and colleagues · ILAE · 2015 · Definition and classification of status epilepticus](https://pubmed.ncbi.nlm.nih.gov/26336950/) | Definition and operational dimensions · Best estimates for bilateral tonic–clonic status are five and thirty minutes. Other presentations have different estimates and uncertainty. |
@@ -23,17 +38,19 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 | 8 | [Historical review · 2002 · Activity-induced cell death in epilepsy](https://pubmed.ncbi.nlm.nih.gov/12143350/) | Review of experimental pathology · Susceptibility depends on preparation and biological context. Use for interpretation of the older experiments. |
 | 9 | [Naylor and colleagues · 2005 · GABA-A receptor trafficking and loss of inhibition in status](https://pmc.ncbi.nlm.nih.gov/articles/PMC6725248/) | Experimental status · Receptor localization and inhibitory current measurements. The preparation cannot predict receptor availability minute by minute in a person. |
 | 10 | [ESETT investigators · 2021 · Patterns of benzodiazepine underdosing](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075113/) | Analysis of benzodiazepine treatment before trial enrollment · A selected refractory population, unsuitable for estimating rates in all patients with convulsions. |
-| 11 | [Alldredge and colleagues · 2001 · Prehospital lorazepam, diazepam and placebo](https://pubmed.ncbi.nlm.nih.gov/11547716/) | Randomized adult trial · Status termination by emergency department arrival and cardiorespiratory complications. Compare clinical endpoints with later trials. |
+| 11 | [Alldredge and colleagues · 2001 · Prehospital lorazepam, diazepam and placebo](https://pubmed.ncbi.nlm.nih.gov/11547716/) | Randomized adult trial · Status termination by emergency department arrival and cardiorespiratory complications. Compare clinical endpoints with later trials. The correction concerns ambulance lorazepam stock rotation. · [Published correction ↗](https://doi.org/10.1056/NEJM200112203452521) |
 | 12 | [Silbergleit and colleagues · RAMPART · 2012 · Intramuscular versus intravenous therapy for prehospital status](https://pubmed.ncbi.nlm.nih.gov/22335736/) | Randomized trial · Primary outcome at emergency department arrival and two median times for participants whose seizures ceased before arrival. Not a comparison after both drugs are in hand. |
 | 13 | [Kapur and colleagues · ESETT · 2019 · Randomized trial of three anticonvulsants for status epilepticus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7098487/) | Methods and primary outcomes · Blinded adaptive trial. Distinguish the first randomized episode, clinical success and electrographic seizure control. |
-| 14 | [Chamberlain and colleagues · ESETT · 2020 · Efficacy by age group in established status epilepticus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7241415/) | Methods, study drugs and procedures · 60 mg/kg levetiracetam, maximum 4,500 mg, plus fosphenytoin and valproate dosing. Each over ten minutes. Same trial family as the primary report. |
+| 14 | [Chamberlain and colleagues · ESETT · 2020 · Efficacy by age group in established status epilepticus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7241415/) | Methods, study drugs and procedures · 60 mg/kg levetiracetam, maximum 4,500 mg, plus fosphenytoin and valproate dosing. Each over ten minutes. Same trial family as the primary report. A published correction is linked for review. · [Published correction ↗](https://doi.org/10.1016/s0140-6736(23)00865-6) |
 | 15 | [American College of Emergency Physicians · 2024 · Critical issues in adults presenting with seizures](https://pubmed.ncbi.nlm.nih.gov/38906639/) | Clinical policy · Second-line treatment after an adequate benzodiazepine. Similar efficacy among the three specified agents. Patient-specific contraindications remain relevant. |
 | 16 | [Herman and colleagues · ACNS · 2015 · Indications for continuous EEG](https://pmc.ncbi.nlm.nih.gov/articles/PMC4435533/) | Section on persistent abnormal mental status after clinically evident seizures. The ten- and thirty-minute prompts do not restrict earlier assessment. |
-| 17 | [Adult critical care guidance · 2025 · Acute management of adult status epilepticus](https://pmc.ncbi.nlm.nih.gov/articles/PMC12062632/) | Refractory status, critical care admission and EEG sections · Escalation after adequate first and second lines. Drug and ICU implementation varies by center. |
+| 17 | [Adult critical care guidance · 2025 · Acute management of adult status epilepticus](https://pmc.ncbi.nlm.nih.gov/articles/PMC12062632/) | Refractory status, critical care admission and EEG sections · Escalation after adequate first and second lines. Drug and ICU implementation varies by center. The correction updates authorship. · [Published correction ↗](https://doi.org/10.1177/17511437251347396) |
 | 18 | [American Society of Addiction Medicine · 2020 · Alcohol withdrawal management](https://downloads.asam.org/sitefinity-production-blobs/docs/default-source/guidelines/awg-3-20-20.pdf#page=88) | Recommendation V.7 · Thiamine for patients in alcohol withdrawal. Glucose may be given in either order or concurrently. This is separate from seizure rescue. |
 
 ## Claims in reading order
-Numbers refer to the evidence rows above. Text is the author’s chapter wording. The case, manipulations and dialogue are teaching examples. Any resulting medical decision still requires clinician review.
+
+These are the chapter’s statements, not quotations from the papers. Model and case details are illustrative. A matched identifier does not establish support for every statement.
+
 | Section | Claim or illustration | Source numbers |
 |---|---|---|
 | call | Yes. Give midazolam 10 mg IM once now. He weighs over 40 kg. The American Epilepsy Society’s single IM dose for 13–40 kg is 5 mg. | 1 |
@@ -56,6 +73,8 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 | receptor | In experimental status, Naylor and colleagues found changes in receptor location and inhibitory currents consistent with loss of synaptic inhibition. Some receptors normally available at the surface were being internalized. A receptor inside a cell is poorly situated to respond to transmitter released across a synaptic cleft. | 9 |
 | receptor | Counts are invented to show location only. The diagram cannot estimate a drug response or time a receptor change in a patient. | 9 |
 | receptor | This helps explain why an intervention can become less effective over time. The experimental clock is not a receptor census for bed 11. Before declaring drug resistance, establish drug, route, dose, actual time and response . Underdosing was common among patients reaching ESETT, a trial that selected for persistent seizures. Selection matters. | 9, 10 |
+| receptor | Naylor’s group induced status in rats and recorded from dentate granule cells. Read the small, discrete inhibitory currents in Figure 3A before looking at the baseline shift with a receptor antagonist in Figure 5A . One measures a brief synaptic event. The other reveals an ongoing current. | 9 |
+| receptor | A larger background current can coexist with weaker precisely timed inhibition. “All the receptors disappeared” would make for a shorter lecture and a rather difficult Figure 5. These rat recordings give no minute at which to abandon first-line treatment. For bed 11, confirm what actually went in and have the next load ready. | 1, 9, 10 |
 | route | A placebo-controlled paramedic trial reported termination by emergency department arrival in 59.1% with IV lorazepam versus 21.1% with placebo. The placebo group still had cardiorespiratory complications. Untreated convulsive status is itself a threat to ventilation. Treat promptly and have someone prepared to support breathing. | 11 |
 | route | Teal IM and rust IV. Upper time bars are medians among those stopping before arrival. Lower bars, 0–100%, show cessation at ED arrival without rescue in the randomized comparison. | 12 |
 | route | In a subset whose seizures stopped before arrival, the median time to active drug was shorter by the IM strategy. Once active medication was given, cessation was faster by the IV strategy. Time spent obtaining access is very much a pharmacologically inactive ingredient. | 12 |

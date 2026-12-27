@@ -2,7 +2,7 @@
 title: Intracranial pressure and the Monro–Kellie doctrine
 description: "A new fixed pupil with an ICP of 18. The history and mechanics of compensation, the limits of a single probe and three different questions about taking off the bone flap."
 template: intracranial-pressure.html
-updated: 26 December 2026
+updated: "27 December 2026"
 aliases: [Monro Kellie, Monro-Kellie doctrine, Monro Kellie hypothesis, pressure volume curve, intracranial compliance]
 study_sections:
   - {id: call, label: The overnight call, short: ICU call, group: At the bedside}
@@ -131,12 +131,16 @@ With a PVI of 25 mL, the same 5 mL takes the first pressure from **10 to 15.8** 
 
 That’s how a single flat-looking trend can be misleading. Pressure can stay modest while compensatory space disappears. By the time the trace turns up sharply, the process consuming space may have been going on for hours.
 
-<details class="dig" markdown="1">
-<summary>If the curve is so useful, why don’t we report a PVI on rounds?</summary>
+<details class="dig evidence" markdown="1">
+<summary>Can we work backward from one ICP to the room left in the skull?</summary>
 
-In 1987 Maset and colleagues followed 34 patients with severe head injury. Early PVI related to subsequent pressure elevation. A year earlier, Kosteljanetz had studied 16 head-injured patients and found that PVI varied independently of clinical course, outcome and ICP. Even the direction of the measurement mattered. Injection gave higher PVI estimates than withdrawal. [@15,16]
+In the simple model, **PVI = volume change / log₁₀(final pressure / initial pressure)**. Reverse the trip and both signs flip. The calculated PVI should stay the same. That is a testable prediction. [@13,14]
 
-A real patient has ongoing CSF production and outflow, a vascular bed that changes tone, a changing venous pressure and possibly a drain. The full model deals with more of this than our slider. The slider is a thought experiment. Leave the patient’s ventricular catheter out of it. [@13,16]
+Kosteljanetz monitored ventricular pressure in 16 head-injured patients. Read the [original results](https://pubmed.ncbi.nlm.nih.gov/3945374/) for the direction of the difference. [@16]
+
+<div class="paired"><div><b>Model · retrace the curve</b>From 10 to about 15.85 mm Hg with 5 mL added, then back with 5 mL removed. Both directions give about 25 mL.</div><div><b>Patients · change the direction</b>Estimates from injection were significantly higher than estimates from withdrawal. A larger pressure pulse didn’t reliably identify a low PVI.</div></div>
+
+CSF outflow continues and vascular volume can change during the measurement. The curve has no clock. The patient does. Maset’s 34-patient series linked early PVI to later pressure elevation. Neither study lets us clear bed 4’s new fixed pupil on an ICP of 18. Leave the ventricular catheter out of this exercise. [@13,15,16]
 
 </details>
 ## The heart runs a small experiment with every beat {#beat}
@@ -236,7 +240,9 @@ Read the exception on page 10 of the trial protocol. If swelling prevented safe 
 
 Now we’re discussing *secondary* decompression. The apparently contradictory trials enrolled different patients at different points in treatment. [@23,24,26]
 
-**DECRA** studied diffuse injury and relatively early pressure elevation, above 20 for more than 15 minutes in an hour despite first-tier treatment, within 72 hours. Early bifrontal decompression reduced ICP and ICU time. The six-month functional results did not support routinely operating at that point. [@23,26]
+**DECRA** enrolled patients with diffuse injury and ICP above 20 mm Hg for more than 15 minutes in an hour despite first-tier care, within 72 hours. Early bifrontal decompression lowered ICP and shortened ICU stays. **Six-month function was worse with surgery.** The unadjusted odds ratio for an unfavorable outcome was **2.21** (95% CI 1.14–4.26). That’s the binary outcome. The full Extended Glasgow Outcome Scale was analyzed separately. [@23,26]
+
+More surgical patients had two unreactive pupils at baseline. After a post hoc adjustment for pupil reactivity, the difference was no longer statistically significant. Neither analysis answers whether to evacuate the clot in bed 4. [@23]
 
 **RESCUEicp** studied more refractory pressure, above 25 for 1–12 hours despite two tiers of therapy, within ten days. Decompression reduced mortality. More patients also survived with severe disability. These were enrollment criteria. A patient actively herniating should never spend an hour accumulating eligibility for a paper published in 2016. [@1,24,26]
 

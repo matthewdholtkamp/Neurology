@@ -1,5 +1,15 @@
 # Chapter 04 · Cerebral oxygen delivery · Editorial changelog
 
+## 27 December 2026 · Evidence edition
+
+Did the extra hemoglobin reach the territory we’re worried about? Eight patients, one unit each, Figure 3B. 1.15 × 0.93 = 1.069 in a hypothetical region. A flow decrease can blunt the gain. Aphasia still calls for regional assessment.
+
+4-01 2023 subarachnoid hemorrhage notice and current §8.3 checked for nimodipine. Cite the section independently of old reference numbers. 4-13 TRAIN author name corrected.
+
+Structural, browser and PDF checks are recorded in the [edition review](../long-answer-evidence-2026-12-27/50-changelog.md). Clinical review remains pending.
+
+## Earlier review
+
 26 December 2026 · Local draft. No website publication or clinical verification.
 
 Wrote the bed 12 case. Placed the deficit and reassessment before the oxygen calculation. Separated measured saturation from assumed arterial gases and regional flow. Added the PET comparison, two distinct animal endpoints, the differing trial definitions and the 2026 synthesis.

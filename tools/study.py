@@ -48,6 +48,10 @@ def ref(i, sources=refs):
     alternate = ""
     if library:
         label = "Full text at PMC" if "pmc.ncbi.nlm.nih.gov" in library[0] else "PubMed record"
+        if library[0].startswith(("https://doi.org/", "https://www.ahajournals.org/")) or "/PMC6633368/" in library[0]:
+            label = "Published correction"
+        elif library[0].endswith(".pdf"):
+            label = "Guideline PDF"
         alternate = " " + ext(library[0], label)
     return (f'<div class="ref" id="r{i}"><span class="refn">{i:02}</span><div>'
             f'<b>{esc(author)} · {esc(year)}</b><h4>{ext(url, esc(title))}</h4>'

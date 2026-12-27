@@ -1,5 +1,15 @@
 # Chapter 05 · The ischemic penumbra · Editorial changelog
 
+## 27 December 2026 · Evidence edition
+
+What would the electrodes have called dead? Astrup 1977, evoked responses and extracellular ions. DEFUSE 2 MR and this CT differ. 45 / 150 = 0.30 is invented. Recovery of evoked responses challenges this. The scan and patient support urgent transfer.
+
+5-08 Corrected Methods. Divide volume over 10 seconds by volume over 6 seconds. Both use Tmax. 5-17 Core volume reporting corrected. The chapter describes the 48 of 352 participants with CT planimetry. 5-01 All 34 items reviewed. See the separate July 2026 correction assessment.
+
+Structural, browser and PDF checks are recorded in the [edition review](../long-answer-evidence-2026-12-27/50-changelog.md). Clinical review remains pending.
+
+## Earlier review
+
 26 December 2026 · Local draft. No website publication or clinical verification.
 
 Wrote the late transfer call. Connected surface vessels to local pressure, contrasted an early and late acquisition and separated mean transit from Tmax. Added the credited CTP, invalid-input checks, old trial rules and the contemporary large-core pathway. Labeled the real scan separately.

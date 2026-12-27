@@ -1,6 +1,20 @@
 # Chapter 06 · The action potential · Evidence ledger
 
-26 December 2026 · Editorial check only. Clinician review pending.
+27 December 2026 · Editorial review of the revised teaching. Clinician review pending.
+
+## Five teaching checks
+
+1. **Experiment.** [Figure 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC4420788/#F6) and [Figure 9](https://pmc.ncbi.nlm.nih.gov/articles/PMC4420788/#F9). Hamada and Kole, Figures 6 and 9. Mouse cortex, separate from rat roots and human optic nerve symptoms.
+2. **Mechanism.** Can the same axon be too excitable and too slow? Compare “Send a spike down the axon” with “Wait for a spontaneous spike”.
+3. **Rule under examination.** Slower axons must be less excitable.
+4. **Where the inference fails.** Ectopic initiation and impaired conduction coexist. Neither proves why vision recovered.
+5. **Author’s position.** Unscheduled traffic can still miss a delivery.
+
+Patient path with disclosures closed · call → eye → cool → decision → callback.
+
+[All reference records](../long-answer-evidence-2026-12-27/40-ledger.md) · [Corrections and remaining questions](../long-answer-evidence-2026-12-27/50-changelog.md)
+
+### Earlier search and clinical review scope
 
 Compare acute monocular vision loss with the eye emergencies guide and MS relapse section. Clinician to confirm escalation for transient retinal symptoms and locally available eye evaluation.
 
@@ -11,22 +25,23 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 **Search scope**  NICE NG220 MS relapse 1.7, transient retinal ischemia, Uhthoff optic neuropathy warming visual evoked potentials, Rasminsky single fibers, Hodgkin Katz overshoot and Nernst.
 
 ## Sources and limitations
-| Note | Version and source | Where to look and how far to take it |
+
+| Note | Source | Scope and additional links |
 |---|---|---|
 | 1 | [NICE NG220 · 2022–26 · Multiple sclerosis in adults](https://www.nice.org.uk/guidance/ng220/chapter/Recommendations) | Recommendations 1.7.1–1.7.5 on relapse recognition, competing causes and treatment decisions. A duration criterion cannot triage acute visual loss. |
 | 2 | [Ramo-Tello and colleagues · 2022 · Diagnosis and treatment of multiple sclerosis relapses](https://pmc.ncbi.nlm.nih.gov/articles/PMC8780774/) | Review · Pseudo-relapses and triggers. Compare the residual deficit after the systemic trigger resolves with the prior baseline. |
 | 3 | [Biousse and colleagues · 2018 · Management of acute retinal ischemia](https://pubmed.ncbi.nlm.nih.gov/29716787/) | Clinical guidance · Abstract and emergency referral discussion. Transient monocular retinal ischemia also warrants immediate evaluation. |
-| 4 | [Acute optic neuritis review · 2023 · Clinical approach to acute optic neuritis](https://pmc.ncbi.nlm.nih.gov/articles/PMC10794797/) | History and examination · Pain, acuity, color, visual fields, pupils and differential. A normal disc cannot exclude retrobulbar disease. |
-| 5 | [Purves and colleagues · 2001 · Forces that create membrane potentials](https://www.ncbi.nlm.nih.gov/books/NBK11102/) | Neuroscience, second edition · Chemical and electrical gradients and the single-ion equilibrium argument. |
-| 6 | [Basic Neurochemistry · Text · Ionic hypothesis and rules of ionic electricity](https://www.ncbi.nlm.nih.gov/books/NBK28117/) | Nernst equation and electrochemical driving force. The worked example substitutes concentrations for activities at 37°C. |
+| 4 | [Jamali Dogahe, Pakravan and Pakravan · 2023 · Acute Optic Neuritis: An Update on Approach and Management](https://pmc.ncbi.nlm.nih.gov/articles/PMC10794797/) | History and examination · Pain, acuity, color, visual fields, pupils and differential. A normal disc cannot exclude retrobulbar disease. |
+| 5 | [Purves and colleagues · 2001 · The Forces that Create Membrane Potentials](https://www.ncbi.nlm.nih.gov/books/NBK11102/) | NBK11102 · Neuroscience, second edition · Chemical and electrical gradients and the single-ion equilibrium argument. |
+| 6 | [Basic Neurochemistry, sixth edition · 1999 · The Ionic Hypothesis and Rules of Ionic Electricity](https://www.ncbi.nlm.nih.gov/books/NBK28117/) | NBK28117 · Nernst equation and electrochemical driving force. The worked example substitutes concentrations for activities at 37°C. |
 | 7 | [Andrew Huxley · 2002 · From overshoot to voltage clamp](https://pubmed.ncbi.nlm.nih.gov/12392929/) | Participant’s historical account · Intracellular observations in 1939 and subsequent clamp experiments. A retrospective account, distinct from the primary sodium study. |
 | 8 | [Hodgkin and Katz · 1949 · Sodium ions and the electrical activity of the giant axon](https://pubmed.ncbi.nlm.nih.gov/18128147/) | Squid preparation · Extracellular sodium substitution and spike amplitude. Changing a bath in a preparation differs from changing a patient’s sodium. |
 | 9 | [Hodgkin and Huxley · 1952 · A quantitative description of membrane current](https://pubmed.ncbi.nlm.nih.gov/12991237/) | Original model · Conductance equations and calculated action potentials, especially the powers of m, h and n. Parameters describe squid axon under specific experimental conditions. |
-| 10 | [Purves and colleagues · 2001 · The refractory period](https://www.ncbi.nlm.nih.gov/books/NBK11146/) | Cellular physiology · Distinguish sodium channel availability and persistent potassium conductance from exhaustion of bulk ions. |
-| 11 | [Purves and colleagues · 2001 · Increased conduction velocity as a result of myelination](https://www.ncbi.nlm.nih.gov/books/NBK10921/) | Cable properties and saltatory conduction · Resistive and capacitive effects of an insulating sheath. |
+| 10 | [Purves and colleagues · 2001 · The Refractory Period](https://www.ncbi.nlm.nih.gov/books/NBK11146/) | NBK11146 · Cellular physiology · Distinguish sodium channel availability and persistent potassium conductance from exhaustion of bulk ions. |
+| 11 | [Purves and colleagues · 2001 · Increased Conduction Velocity as a Result of Myelination](https://www.ncbi.nlm.nih.gov/books/NBK10921/) | NBK10921 · Cable properties and saltatory conduction · Resistive and capacitive effects of an insulating sheath. |
 | 12 | [Rasminsky and Sears · 1972 · Internodal conduction in undissected demyelinated nerve fibers](https://pmc.ncbi.nlm.nih.gov/articles/PMC1331198/) | Rat ventral roots · Methods and normal versus demyelinated internodes. These recordings cannot yield a human optic nerve velocity from symptoms. |
-| 13 | [Axonal physiology review · 2015 · Myelin loss and axonal ion channel adaptations](https://pmc.ncbi.nlm.nih.gov/articles/PMC4420788/) | Demyelination and redistribution of ion channels · Compensatory conduction can carry an energetic cost. |
-| 14 | [Historical account · 1995 · Uhthoff and his symptom](https://pubmed.ncbi.nlm.nih.gov/7550931/) | History of optic symptoms with exercise. The historical observation alone does not isolate temperature. |
+| 13 | [Hamada and Kole · 2015 · Myelin loss and axonal ion channel adaptations associated with gray matter neuronal hyperexcitability](https://pmc.ncbi.nlm.nih.gov/articles/PMC4420788/) | Mouse cortex · Compare Figures 6 and 9. Slower conduction and ectopic spikes can coexist. These recordings cannot establish recovery of conduction in a human optic nerve. |
+| 14 | [Historical account · 1995 · Uhthoff and his symptom](https://pubmed.ncbi.nlm.nih.gov/7550931/) | History of optic symptoms with exercise. The historical observation alone does not isolate temperature. An erratum is indexed in the December 1995 issue, page 264. Its text remains unverified. |
 | 15 | [Rasminsky · 1973 · Temperature and conduction in demyelinated single nerve fibers](https://pubmed.ncbi.nlm.nih.gov/4696011/) | Experimental nerve recordings · Temperature-dependent failure in injured fibers. No universal human temperature cutoff can be inferred. |
 | 16 | [Hyperthermia study · 1978 · Hyperthermia in optic neuropathy](https://pubmed.ncbi.nlm.nih.gov/697619/) | Three patients · Abstract. Rate of warming as well as temperature change related to visual loss in this selected group. |
 | 17 | [Saul, Hayat and Selhorst · 1995 · Visual evoked potentials during hyperthermia](https://pubmed.ncbi.nlm.nih.gov/7550932/) | Human physiological study · Results for controls and multiple sclerosis. Amplitude and latency reflect a population response. The sample was small. |
@@ -35,7 +50,9 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 | 20 | [Cleveland Clinic · Mellen Center · Clinical review · Relapse management in multiple sclerosis](https://my.clevelandclinic.org/departments/neurological/depts/multiple-sclerosis/ms-approaches/relapse-management-ms) | Definition and pseudorelapse discussion · Separate transient reappearance of a deficit from an inflammatory attack. This definition does not determine emergency triage. |
 
 ## Claims in reading order
-Numbers refer to the evidence rows above. Text is the author’s chapter wording. The case, manipulations and dialogue are teaching examples. Any resulting medical decision still requires clinician review.
+
+These are the chapter’s statements, not quotations from the papers. Model and case details are illustrative. A matched identifier does not establish support for every statement.
+
 | Section | Claim or illustration | Source numbers |
 |---|---|---|
 | call | Go examine her now. Establish onset and last normal vision. Sudden or unexplained monocular loss, even if it clears, can be retinal ischemia. Activate the emergency eye and stroke pathway for suspected ischemia or a new focal deficit. Don’t wait for cooling to decide that. Hold off on reflex steroids while you establish what happened. | 1, 2, 3, 4 |
@@ -57,7 +74,9 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 | gates | In the 1952 model, available sodium conductance is its maximum multiplied by m³h. The activation variable m rises rapidly and the availability variable h falls. Potassium conductance scales with n⁴, where n activates more slowly. Hold m at 0.8 and cut h from 1 to 0.5. Available sodium conductance falls from 51.2% to 25.6% of maximum. Those powers fitted the squid data. Counting gates on a modern channel drawing is a different enterprise. | 9 |
 | myelin | Current spreads through the axon to the next exposed patch, the node of Ranvier , where concentrated sodium channels regenerate the spike. Myelin raises the resistance to leakage across the insulated segment and lowers its effective capacitance. Less charge leaks away and less is needed to change the voltage across that segment. | 11, 12, 13 |
 | myelin | The short gaps between intact myelin segments are nodes. The wide bare segment represents myelin loss. Yellow paths indicate the local circuit schematically. The arrows leaving the damaged segment illustrate extra current loss. | 11, 12, 13 |
-| myelin | Strip away insulation and more current is diverted into charging and crossing newly exposed membrane. A perfectly good impulse at one node may deliver too little charge to recruit the next. Redistribution of channels can restore some conduction. The repaired arrangement may have little reserve. | 12, 13 |
+| myelin | Strip away insulation and more current goes into charging and crossing exposed membrane. A perfectly good impulse at one node may deliver too little charge to recruit the next. In demyelinated rat nerve roots, investigators could measure the delay across individual internodes. | 12 |
+| myelin | Compare Figure 6 with Figure 9 in Hamada and Kole. They recorded from layer V cortical neurons in a mouse model of demyelination and stained their axons for channel proteins. Start with the timing of the spike, then look at where it began. | 13 |
+| myelin | Initiating an impulse and getting it to the far end are separate jobs. A nerve can produce plenty of unscheduled traffic and still miss a delivery. This mouse experiment cannot tell us why her vision returned. Test the narrower question below. Could an unchanged first spike fail at the next node? | 12, 13 |
 | myelin | Requirement fixed at 10 units. Exactly 10 leaves no reserve in the model. A single threshold compresses spatial and kinetic effects into one number. | 11, 12, 15 |
 | heat | Exercise. More precisely, the historical reports describe visual worsening with exertion in four of a series of 100 patients. That observation from 1890 is still repeated as if the ophthalmologist had installed a thermistor in the optic nerve. Exercise changes several variables at once. | 14, 18 |
 | heat | Rasminsky studied temperature and conduction in individual demyelinated fibers. Warming changes how rapidly channels open, inactivate and recover. Shortening the useful inward current can matter much more for a fiber already close to conduction failure. In a healthy pathway warming may actually shorten transit time. | 15, 17 |

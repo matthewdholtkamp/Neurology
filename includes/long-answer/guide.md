@@ -20,6 +20,25 @@ Write the case timeline before drafting. For each event list what changed, what 
 
 A citation belongs beside the sentence it supports. A historical study can explain where a number came from. Check current guidance separately before turning it into an instruction.
 
+#### Five tests for a Long Answer
+
+Apply these to **one load-bearing idea** before expanding the chapter. Record the answers and links in the evidence ledger. A resident should be able to follow the call with every optional section closed.
+
+1. **Show the experiment.** Tell me who or what was studied, what the investigators changed, what the instrument could measure and what happened. Put a prediction next to the illustration. Point the reader to a specific panel or result and say where to look. Link to original work. Reproduce it only with documented rights and attribution. Label independent reconstructions and invented numbers. A published group mean, a cartoon and a bedside reading must be distinguishable even in print.
+2. **Go one level deeper.** Follow the mechanism one more step to a channel, a compartment, an equation with units or a measurement assumption. Pair two observations that test it. Explain the control or the denominator. Use one optional disclosure at the point of curiosity. Keep the explanation needed for safe action visible.
+3. **Trace the dogma.** Find the first observation you can document and the paper that made it familiar. Distinguish first use of a name from later popularization. Write down the precise leap from the measured endpoint to the rule people repeat. Resist inventing a historical first or a convenient opponent.
+4. **Break the model.** Change one fact or find a counterexample in the original data. Say what the model would predict, where it fails and how that changes the call. Name the subgroup, alternative mechanism or measurement that could reverse the inference.
+5. **Let the author take a position.** Give a short, defensible interpretation in plain American English. Aim the dry aside at our assumptions, the equipment or the literature. Protect the patient and caller. Read the line aloud. Cut it if the joke delays treatment or substitutes for evidence. Return to the same patient.
+
+For example, the two voltage traces in a schematic may start together. Ask which **contact** changed first if that is the comparison the figure actually shows. The reader should be able to answer every prompt from the material on screen.
+
+#### Source and correction check for every edition
+
+- Keep the exact indexed title, authors, publication year, DOI or PMID and stable link with each numbered source. A shortened reader label needs a matching full citation in the review record. Use the same identity wherever a paper recurs. For books record edition and chapter ID. For web criteria record the issuing body, section and access date.
+- Inspect corrections, expressions of concern, retractions and current guideline text before transcribing a result. For each notice note what changed, each affected chapter and whether the decision changes. Record unread notices as open. Never infer that an unread correction was cosmetic.
+- Compare the claim with the study design, species, modality, timing and endpoint. Separate prespecified and post hoc analyses, binary odds and ordinal shifts, and episodes and patients. Show the direction of harm and uncertainty. Verify thresholds in the correct treatment branch. For drugs check route, dose, units, timing and exceptions against an applicable current source.
+- Rebuild both reader and PDF from the same text. Follow the citation from the paragraph to the source, check the numbered notes and live external link targets in the PDF, then rerun the patient path. Preserve earlier reviews with their dates. Document the scope of any outstanding human review.
+
 ### 3. Put each explanation where someone needs it
 
 | Reader’s next question | Where the answer belongs |

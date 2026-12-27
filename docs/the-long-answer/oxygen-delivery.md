@@ -2,7 +2,7 @@
 title: "Cerebral metabolism, oxygen delivery and ischemic thresholds"
 description: "“His sat is 100%. Why can’t he name a pen?” A delayed deficit after aneurysm repair and a request to transfuse to 10."
 template: "physiology.html"
-updated: "26 December 2026"
+updated: "27 December 2026"
 number: "04"
 headline: "Cerebral oxygen delivery"
 minutes: 14
@@ -144,6 +144,17 @@ Compare the whole brain with the territory that had angiographic narrowing.
 
 Global oxygen delivery increased. Measured oxygen metabolism stayed stable. In territories with vasospasm the delivery gain was smaller because flow fell. We changed the amount carried in the blood. Flow was free to have its own opinion. [@11]
 
+<details class="dig evidence" markdown="1">
+<summary>Did the extra hemoglobin reach the territory we’re worried about?</summary>
+
+In [Dhar’s Figure 3B](https://pmc.ncbi.nlm.nih.gov/articles/PMC2742367/#F3), find flow first, then delivery. The eight patients each received one unit. The investigators sorted brain regions by angiographic vasospasm. A region is a piece of a patient, which makes counting every region as an independent transfusion trial rather ambitious. [@11]
+
+<div class="paired"><div><b>Whole brain</b>Mean oxygen delivery rose 18%. The global flow measurement did not show a significant fall.</div><div><b>Territories with vasospasm</b>Regional flow fell 7%. Delivery still rose, but by only 10%. These are reported group changes.</div></div>
+
+Now go back to the flow slider. At unchanged oxygen content a 7% flow loss costs 7% of delivery. If content also changes, multiply the two **ratios**. A 15% content gain and a 7% flow loss give 1.15 × 0.93 ≈ 1.07 in a hypothetical region. That calculation cannot recover the mean of individual PET responses. His new aphasia still needs a regional explanation. [@4,11]
+
+</details>
+
 <div id="blood-case" class="bridge bed" markdown="1">
 <div class="btag">Bed 12 · Still aphasic</div>
 
@@ -177,7 +188,7 @@ A 2026 SAH synthesis estimated about five fewer unfavorable outcomes per 100 wit
 
 **Who sets the pressure?** His aneurysm is secured. For suspected symptomatic vasospasm, neurocritical care may trial a monitored rise in systolic pressure. Agree on a patient-specific ceiling and stop for cardiac ischemia or pulmonary edema. Recheck naming and drift with each step. Maintain euvolemia and avoid prophylactic augmentation. [@1]
 
-Check the last enteral nimodipine dose against the pressure trace. Continue if hypotension is manageable. Significant pressure swings may require a temporary hold with the ICU team. Persistent deficits warrant immediate reassessment for other causes and, with severe vasospasm, neurointerventional evaluation for rescue. [@1,3]
+Check the last enteral nimodipine dose against the pressure trace. Continue enteral dosing if standard measures can manage the hypotension. Significant pressure swings may require a temporary hold with the ICU team. Persistent deficits warrant immediate reassessment for other causes and, with severe vasospasm, neurointerventional evaluation for rescue. [@1,3]
 
 **Handoff.** Last well 2 a.m. Left-sided narrowing without new hemorrhage. Naming improves with monitored pressure support, drift persists. Neurovascular reassessment is underway. Document the tolerated range, exam and next transfusion review. Improvement alone cannot prove the cause.
 

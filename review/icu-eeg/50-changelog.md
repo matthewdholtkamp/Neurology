@@ -1,5 +1,15 @@
 # Chapter 10 · The ICU EEG · Editorial changelog
 
+## 27 December 2026 · Evidence edition
+
+When did the oxygen fall, and how many patients supplied the curve? Witsch Figure 3. 27 episodes in eight people. A normalized 25% fall differs from 25 mm Hg. A local oxygen study in SAH cannot dictate propofol after arrest.
+
+10-12 Cessation counts corrected in Tables 2 and 4. The 94-person subgroup result is from the Results text.
+
+Structural, browser and PDF checks are recorded in the [edition review](../long-answer-evidence-2026-12-27/50-changelog.md). Clinical review remains pending.
+
+## Earlier review
+
 26 December 2026 · Local draft. No website publication or clinical verification.
 
 Added a time-aligned bedside examination, an interactive threshold comparison and the distinction between EEG suppression and clinical recovery. Clarified the symmetry and timing in the definition of generalized.

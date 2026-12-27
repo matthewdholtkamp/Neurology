@@ -2,7 +2,7 @@
 title: "How neurons generate action potentials"
 description: "“Her vision went gray in the shower. Does she need steroids?” A hot bathroom, an old optic neuritis and a nerve impulse that didn’t make the trip."
 template: "physiology.html"
-updated: "26 December 2026"
+updated: "27 December 2026"
 number: "06"
 headline: "The action potential"
 minutes: 13
@@ -121,7 +121,18 @@ Trace the yellow path. Which part needs a fresh action potential?
 
 {{nodes}}
 
-Strip away insulation and more current is diverted into charging and crossing newly exposed membrane. A perfectly good impulse at one node may deliver too little charge to recruit the next. Redistribution of channels can restore some conduction. The repaired arrangement may have little reserve. [@12,13]
+Strip away insulation and more current goes into charging and crossing exposed membrane. A perfectly good impulse at one node may deliver too little charge to recruit the next. In demyelinated rat nerve roots, investigators could measure the delay across individual internodes. [@12]
+
+<details class="dig evidence" markdown="1">
+<summary>Can the same axon be too excitable and too slow?</summary>
+
+Compare [Figure 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC4420788/#F6) with [Figure 9](https://pmc.ncbi.nlm.nih.gov/articles/PMC4420788/#F9) in Hamada and Kole. They recorded from layer V cortical neurons in a mouse model of demyelination and stained their axons for channel proteins. Start with the timing of the spike, then look at where it began. [@13]
+
+<div class="paired"><div><b>Send a spike down the axon</b>Propagation slowed. At some nodes, sodium and potassium channel clusters were disrupted or spread into the adjacent membrane.</div><div><b>Wait for a spontaneous spike</b>Some began farther down the axon and ran backward toward the cell body. These neurons were more excitable.</div></div>
+
+Initiating an impulse and getting it to the far end are separate jobs. A nerve can produce plenty of unscheduled traffic and still miss a delivery. This mouse experiment cannot tell us why her vision returned. Test the narrower question below. Could an unchanged first spike fail at the next node? [@12,13]
+
+</details>
 
 Call the ratio of available depolarizing charge to the amount needed for propagation the **safety factor** in this simplified model. Lower what arrives without changing the first spike.
 

@@ -417,3 +417,12 @@ abbr[title] {text-decoration:underline dotted var(--mut);text-underline-offset:3
 .library .nextChapter img {object-fit:contain;aspect-ratio:1.1;background:#090d14}
 .library .nextChapter+footer {margin-top:36px}
 .reset-model{display:block;min-height:44px;margin:0 0 -9px;color:var(--blue);font:620 14px/1.3 var(--sans);text-decoration:underline;text-underline-offset:3px}
+
+/* A source comparison stays readable with scripting disabled and in print. */
+details.evidence {border-left:3px solid var(--teal);padding-inline:clamp(12px,3vw,22px);background:var(--paper);margin-block:24px}
+details.evidence > summary {color:var(--teal);padding-block:15px}
+.evidence .paired {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;margin:16px 0;break-inside:avoid}
+.evidence .paired > div {background:var(--tint);padding:14px;line-height:1.48;overflow-wrap:anywhere}
+.evidence .paired b {display:block;color:var(--teal);margin-bottom:6px}
+@media screen and (max-width:600px){.evidence .paired{grid-template-columns:1fr}}
+@media print{details.evidence{break-inside:avoid;margin-block:10px}details.evidence > summary{break-after:avoid}details.evidence .paired{display:grid!important}}
