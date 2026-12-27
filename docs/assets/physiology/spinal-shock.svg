@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>The stretch reflex</title><desc>A muscle spindle sends a signal into the cord. The motor neuron also receives descending input and returns an axon to the muscle.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<path d="M287 121C178 54 103 187 143 283S244 389 295 345Q304 333 313 345C363 389 424 371 464 283S429 54 322 121L306 143Z" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#142d42" />
+<path d="M299 200C252 198 225 121 193 147S246 201 229 232Q216 255 192 284C181 326 238 342 266 279Q279 255 301 259Q326 255 339 279C367 342 424 326 413 284Q389 255 376 232C359 201 444 173 412 147S353 198 306 200Z" stroke="#52718c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#29506a" />
+<circle cx="303" cy="230" r="6" fill="#0c1c2b" stroke="none" stroke-width="2"/>
+<path d="M50 368C29 246 18 107 143 141Q209 150 232 218" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<circle cx="90" cy="144" r="16" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="1"/>
+<circle cx="90" cy="144" r="9" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<path d="M285 61Q311 137 240 283" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
+<path d="M232 214L226 276" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<text x="300" y="35" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Descending drive</text>
+<text x="385" y="225" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Ia input</text>
+<path d="M340 216L239 204" stroke="#7ce1d1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="223" cy="293" r="17" fill="#0c1c2b" stroke="#ff9e80" stroke-width="1"/>
+<circle cx="223" cy="293" r="10" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<path d="M213 303Q184 328 153 330Q97 333 112 376" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
+<path d="M37 377Q117 359 156 409Q173 440 75 420Q22 410 37 377Z" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#142d42" />
+<path d="M42 388q18-20 40 0t42 0" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="83" y="460" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Muscle</text>
+<text x="422" y="409" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Motor output</text>
+<path d="M181 329L262 403H335" stroke="#ff9e80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="89" y="94" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Sensory</text>
+</svg>

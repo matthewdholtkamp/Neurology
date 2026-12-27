@@ -1,0 +1,29 @@
+# Chapter 17 · Reflexes, muscle tone and spinal shock · Changes
+
+27 December 2026 · First local draft, based on d36947b. No publication or clinical sign-off.
+
+## Resident route
+
+“His legs are flaccid and areflexic. How can this be a spinal cord injury?”
+
+Treat the new deficit as a spinal emergency. Protect the spine, stabilize breathing and circulation, look for hemorrhage, avoid hypotension and call trauma and spine surgery now. In an adult with traumatic neurologic findings attributable to the cord, obtain urgent MRI after CT even if CT fails to explain the deficit. Don’t wait for a reflex to return. (sources 1, 2, 9, 11)
+
+“The injury interrupted input the lumbar cord normally gets from above. His reflexes can go quiet before they become brisk. The scan shows compression. Spine surgery is already here.”
+
+Preserved deep anal pressure changes completeness assessment without restoring a knee jerk. Hemorrhage and neurogenic shock need separate evaluation.
+
+## Evidence challenge
+
+Serial observations challenge a uniform order of reflex return. Distal stimulation changes M and H latencies in opposite directions.
+
+−56 + 8 = −48, −64 + 8 = −56 and −57 + 8 = −49 mV. Against −50 mV this gives yes, no, yes. 50 minus 35 leaves 15.
+
+## Reader and technical checks
+
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+
+## Next clinical read
+
+Verify trauma and spine escalation, classification and availability of early operative review. The 24 h recommendation is conditional on clinical feasibility.
+
+Reopen on a new guideline, changed evidence, revised case or bedside pathway change.

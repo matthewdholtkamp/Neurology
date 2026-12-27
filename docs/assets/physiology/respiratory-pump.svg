@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>Dead space and tidal volume</title><desc>Two different tidal volumes contain the same dead space. Only the remaining volume contributes to alveolar ventilation.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<rect x="101" y="65" width="152" height="290" rx="8" fill="#7ce1d1"/>
+<rect x="101" y="268" width="152" height="87" rx="3" fill="#ff9e80"/>
+<text x="177" y="49" text-anchor="middle" fill="#c8dfed" font-size="24" font-weight="600" font-family="Helvetica,Arial,sans-serif">500 mL</text>
+<text x="177" y="174.5" text-anchor="middle" fill="#0c1c2b" font-size="24" font-weight="600" font-family="Helvetica,Arial,sans-serif">350 mL</text>
+<text x="177" y="318" text-anchor="middle" fill="#0c1c2b" font-size="24" font-weight="600" font-family="Helvetica,Arial,sans-serif">150 mL</text>
+<text x="177" y="393" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">12 / min</text>
+<rect x="349" y="210" width="152" height="145" rx="8" fill="#7ce1d1"/>
+<rect x="349" y="268" width="152" height="87" rx="3" fill="#ff9e80"/>
+<text x="425" y="194" text-anchor="middle" fill="#c8dfed" font-size="24" font-weight="600" font-family="Helvetica,Arial,sans-serif">250 mL</text>
+<text x="425" y="247.0" text-anchor="middle" fill="#0c1c2b" font-size="24" font-weight="600" font-family="Helvetica,Arial,sans-serif">100 mL</text>
+<text x="425" y="318" text-anchor="middle" fill="#0c1c2b" font-size="24" font-weight="600" font-family="Helvetica,Arial,sans-serif">150 mL</text>
+<text x="425" y="393" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">24 / min</text>
+<rect x="89" y="434" width="15" height="15" rx="2" fill="#7ce1d1"/>
+<text x="118" y="449" text-anchor="start" fill="#7ce1d1" font-size="20" font-weight="600" font-family="Helvetica,Arial,sans-serif">Effective volume</text>
+<rect x="333" y="434" width="15" height="15" rx="2" fill="#ff9e80"/>
+<text x="361" y="449" text-anchor="start" fill="#ff9e80" font-size="20" font-weight="600" font-family="Helvetica,Arial,sans-serif">Dead space</text>
+</svg>

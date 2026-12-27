@@ -1,0 +1,29 @@
+# Chapter 15 · How do we know the brain is dead? · Changes
+
+27 December 2026 · First local draft, based on d36947b. No publication or clinical sign-off.
+
+## Resident route
+
+“He just moved his arm. Are you sure?”
+
+Pause the determination. Maintain support and call the qualified examiner to the bedside immediately. Describe the movement and what preceded it. If there is evidence of brain-mediated activity, the patient does not meet criteria. If its origin is uncertain, do not declare death. No ancillary study can overrule evidence of brain function. (source 1)
+
+“You saw his arm move. Sometimes the spinal cord can produce that movement. We haven’t established where his came from. We have stopped the determination, and we’ll explain the next assessment before we go ahead.”
+
+Uncertain origin remains unresolved. Complete the fullest safe assessment and use an indicated accepted ancillary test only after prerequisites. No declaration in the case.
+
+## Evidence challenge
+
+Movement after prior determination and the cause of a new movement are inverse questions. Distinguish spinal circuitry from ventilator auto-triggering.
+
+15/38 rounds to 39%, 74/436 to 17%. Within the latter group 45 + 18 + 11 = 74. Check temperature history separately.
+
+## Reader and technical checks
+
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+
+## Next clinical read
+
+Check governing US law and hospital policy, qualified examiner, medication clearance, observation time and accepted ancillary studies. No pediatric or ECMO protocol here.
+
+Reopen on a new guideline, changed evidence, revised case or bedside pathway change.

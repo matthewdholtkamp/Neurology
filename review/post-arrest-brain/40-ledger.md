@@ -1,0 +1,71 @@
+# Chapter 14 · The injured brain after cardiac arrest
+
+27 December 2026 · Fictional adult teaching case · **Clinician review pending**
+
+[Chapter](../../docs/the-long-answer/post-arrest-brain.md) · [On-call pathway](../../docs/neurocritical-care/post-cardiac-arrest.md#what-to-do-in-order)
+
+## Teaching decision
+
+Do not start the synthesis clock at ROSC in this cooled patient.
+
+Test timing and the family meeting have different purposes. Cross-check wrist, peripheral and cortical signals. A noisy recording cannot establish absence.
+
+Thu noon is 72 h from ROSC, 36 h from rewarming, 30 h from sedation cessation. Sat 06:00 is 72 h after cessation. 56/326 and 56/194 have different denominators.
+
+Repeat N20s show transmission but cannot promise independence. Persistent confounding defers synthesis. Family updates continue.
+
+**Open for clinical review.** Confirm local prognostication policy, medication clearance and access to technical SSEP review. Rejected a retracted background citation before packaging.
+
+## Evidence and access
+
+Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
+
+Rejected and removed [the retracted 2016 review](https://pubmed.ncbi.nlm.nih.gov/27672440/). Replaced it with [Sandroni et al.](https://pubmed.ncbi.nlm.nih.gov/34705079/). Prognostication timing comes from the AHA and Neurocritical Care Society guidance.
+
+| No. | Source and locator | Evidence scope | Access used |
+|---|---|---|---|
+| 1 | [Hirsch et al. · 2025 · Part 11: Post-Cardiac Arrest Care: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/) · PMID 41122894 · DOI 10.1161/cir.0000000000001375 | AHA 2025 Part 11. See General Considerations for Neuroprognostication and the electrophysiology recommendations. Note the reference point for consolidation. | Issuer recommendation text |
+| 2 | [Rajajee et al. · 2023 · Guidelines for Neuroprognostication in Comatose Adult Survivors of Cardiac Arrest](https://pubmed.ncbi.nlm.nih.gov/36949360/) · PMID 36949360 · DOI 10.1007/s12028-023-01688-3 | Neurocritical Care Society guideline. Good practice statements and predictor table. Note timing, peripheral controls and noise for N20. | Recommendation excerpts and predictor table |
+| 3 | [Paul et al. · 2016 · Delayed awakening after cardiac arrest: prevalence and risk factors in the Parisian registry](https://pubmed.ncbi.nlm.nih.gov/27098348/) · PMID 27098348 · DOI 10.1007/s00134-016-4349-9 | Paris registry study. Methods define delayed awakening relative to sedative cessation. Results give both denominators. | Indexed abstract |
+| 4 | [Cruccu et al. · 2008 · Recommendations for the clinical use of somatosensory-evoked potentials](https://pubmed.ncbi.nlm.nih.gov/18486546/) · PMID 18486546 · DOI 10.1016/j.clinph.2008.03.016 | Clinical neurophysiology recommendations on somatosensory evoked potentials. Recording sites and technical interpretation. | Indexed abstract |
+| 5 | [Zandbergen et al. · 2006 · Interobserver variation in the interpretation of SSEPs in anoxic-ischaemic coma](https://pubmed.ncbi.nlm.nih.gov/16697253/) · PMID 16697253 · DOI 10.1016/j.clinph.2006.03.018 | Interobserver study. Results separate recordings by residual noise and report agreement on cortical and cervical responses. | Indexed abstract |
+| 6 | [Amorim et al. · 2018 · Estimating the False Positive Rate of Absent Somatosensory Evoked Potentials in Cardiac Arrest Prognostication](https://pubmed.ncbi.nlm.nih.gov/30247243/) · PMID 30247243 · DOI 10.1097/ccm.0000000000003436 | Systematic review and sensitivity analysis of withdrawal bias. Modeled estimates depend on assumptions about unobserved survival. | Indexed abstract |
+| 7 | [Faiver et al. · 2025 · Timing of neuroprognostication in the ICU](https://pubmed.ncbi.nlm.nih.gov/39808443/) · PMID 39808443 · DOI 10.1097/mcc.0000000000001241 | Review of timing in neuroprognostication. The clinical decision, the test and resolution of confounders have different timelines. | Indexed abstract |
+| 8 | [Sandroni et al. · 2021 · Brain injury after cardiac arrest: pathophysiology, treatment, and prognosis](https://pubmed.ncbi.nlm.nih.gov/34705079/) · PMID 34705079 · DOI 10.1007/s00134-021-06548-2 | Review of primary ischemic injury and subsequent reperfusion injury after arrest. Mechanistic background. | Indexed abstract |
+
+
+
+## Claim map
+
+Citations below follow the rendered paragraphs and figure captions. Follow each section to see the exact text, conditional language and surrounding explanation.
+
+
+
+| Section | Notes in reading order |
+|---|---|
+| [call](../../docs/the-long-answer/post-arrest-brain.md#call) | 1, 2 |
+| [signal](../../docs/the-long-answer/post-arrest-brain.md#signal) | 1, 2 |
+| [mechanism](../../docs/the-long-answer/post-arrest-brain.md#mechanism) | 1, 2, 8, 4, 5 |
+| [trace](../../docs/the-long-answer/post-arrest-brain.md#trace) | 4, 5, 2, 1 |
+| [evidence](../../docs/the-long-answer/post-arrest-brain.md#evidence) | 3, 5, 2 |
+| [limit](../../docs/the-long-answer/post-arrest-brain.md#limit) | 2, 6, 1, 7 |
+| [return](../../docs/the-long-answer/post-arrest-brain.md#return) | 2, 5 |
+| [callback](../../docs/the-long-answer/post-arrest-brain.md#callback) | 1, 2 |
+| [rounds](../../docs/the-long-answer/post-arrest-brain.md#rounds) | 2, 4, 1 |
+| [glossary](../../docs/the-long-answer/post-arrest-brain.md#glossary) | Definitions in context |
+
+
+
+## Figures and provenance
+
+The cover is an original vector schematic. Fictional cases, illustrative models and aggregate plots are distinct. External teaching images are independent of the patient.
+
+**fig1 · Thursday at noon.** Fictional times. The biological effect of a drug can outlast its administration. (sources 1, 2)
+
+**fig2 · Find the same N20 twice.** Reference recording after right median nerve stimulation. Time and voltage scales at right. This is a separate teaching example. (sources 4, 5) Medicus of Borg · CC BY-SA 4.0 · Unmodified. [Medicus of Borg](https://commons.wikimedia.org/wiki/File:SEPmedR.gif) [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+**fig3 · Read from the wrist toward the brain.** Conceptual median nerve studies. The bilateral finding requires adequate stimulation and recordings on each side. (sources 1, 2, 4)
+
+**fig4 · The same 56 people twice.** 56 ÷ 326 and 56 ÷ 194, rounded. The second question is about timing among those who eventually awoke. (source 3)
+
+**fig5 · What goes in the family update?.** Fictional recheck. A usable response on repeat cannot tell us whether it was present under yesterday’s artifact. (sources 2, 5)

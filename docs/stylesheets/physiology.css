@@ -35,3 +35,19 @@
 .questions{margin:0;padding:0 0 0 1.3em}
 .questions li{margin:.55em 0}
 .questions li::marker{font-weight:bold;color:var(--teal)}
+
+.plate .photo.atlasPrint{width:100%;max-width:520px;margin:18px auto 8px}
+.plate .photo.atlasPrint img{background:white;max-height:520px;object-fit:contain}
+.plate .switches[hidden],.plate .variant[hidden]{display:none}
+.plate .variant{margin:14px 0;break-inside:avoid}
+.plate .variant>b{display:block;font:650 14px/1.4 var(--sans);color:var(--teal);margin-bottom:6px}
+.plate .variant .law{overflow-wrap:anywhere;margin-bottom:10px}
+.plate .variant .result{margin-top:10px}
+.plate .evidence .paired b{display:block}
+@media screen and (max-width:380px){.physiology h1{font-size:36px;overflow-wrap:anywhere}}
+@media print{
+  .plate .switches:has(button[aria-controls]){display:none!important}
+  .plate .variant[hidden]{display:block!important}
+  .plate .variant{margin:6px 0}
+  .plate .variant .law,.plate .variant .result{padding:4px;margin:2px 0}
+}

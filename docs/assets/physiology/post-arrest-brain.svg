@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>From wrist to cortex</title><desc>A stimulus at the wrist passes recording sites at the shoulder and neck before a cortical response.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<text x="290" y="42" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Median nerve stimulation</text>
+<path d="M121 412V111" stroke="#80a3be" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M121 392V79" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<circle cx="121" cy="355" r="16" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="1"/>
+<circle cx="121" cy="355" r="9" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<text x="100" y="362" text-anchor="end" fill="#c8dfed" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Wrist</text>
+<text x="150" y="362" text-anchor="start" fill="#c8dfed" font-size="20" font-weight="600" font-family="Helvetica,Arial,sans-serif">Stimulus</text>
+<path d="M302 355h245" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<path d="M302 355h12q8 2 14 -29t18 10t20 19H550" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="121" cy="266" r="16" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="1"/>
+<circle cx="121" cy="266" r="9" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<text x="100" y="273" text-anchor="end" fill="#c8dfed" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Shoulder</text>
+<text x="150" y="273" text-anchor="start" fill="#c8dfed" font-size="20" font-weight="600" font-family="Helvetica,Arial,sans-serif">Erb’s point</text>
+<path d="M302 266h245" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<path d="M302 266h66q8 2 14 -29t18 10t20 19H550" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="121" cy="177" r="16" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="1"/>
+<circle cx="121" cy="177" r="9" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<text x="100" y="184" text-anchor="end" fill="#c8dfed" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Neck</text>
+<text x="150" y="184" text-anchor="start" fill="#c8dfed" font-size="20" font-weight="600" font-family="Helvetica,Arial,sans-serif">Cervical</text>
+<path d="M302 177h245" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<path d="M302 177h100q8 2 14 -29t18 10t20 19H550" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="121" cy="88" r="16" fill="#0c1c2b" stroke="#ff9e80" stroke-width="1"/>
+<circle cx="121" cy="88" r="9" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<text x="100" y="95" text-anchor="end" fill="#c8dfed" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Cortex</text>
+<text x="150" y="95" text-anchor="start" fill="#c8dfed" font-size="20" font-weight="600" font-family="Helvetica,Arial,sans-serif">N20</text>
+<path d="M302 88h245" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<path d="M302 88h156q8 2 14 -29t18 10t20 19H550" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="422" y="425" text-anchor="middle" fill="#80a3be" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Time after pulse →</text>
+<text x="300" y="465" text-anchor="middle" fill="#c8dfed" font-size="17" font-weight="600" font-family="Helvetica,Arial,sans-serif">Idealized traces · negative up</text>
+</svg>

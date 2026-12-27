@@ -1,0 +1,29 @@
+# Chapter 16 · The corticospinal tract and the upper motor neuron · Changes
+
+27 December 2026 · First local draft, based on d36947b. No publication or clinical sign-off.
+
+## Resident route
+
+“His entire right side is weak. Where’s the lesion?”
+
+Activate the stroke pathway now. Establish last known well, check glucose and vital functions, quantify disabling deficits and get emergency brain and vascular imaging per protocol. Assess reperfusion eligibility in parallel. Nobody should still be looking for a Babinski response when CT is ready. (sources 1, 2)
+
+“You had the side and the pathway right. The scan puts it in the left pons, above the crossing. Check his speech, swallowing and individual fingers again. Call immediately if any deficit worsens.”
+
+Left ventral pontine disease can spare gaze and involve right limbs. Acute treatment evaluation is simultaneous with localization.
+
+## Evidence challenge
+
+Primate lesion work separates fractionation from gross grip. The MRI cohorts challenge reflex localization of pure motor syndromes to the capsule.
+
+12/118 ≈ 10.2%, 12/50 = 24%. Same numerator in a selected subset. No individual likelihood assigned.
+
+## Reader and technical checks
+
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+
+## Next clinical read
+
+Check emergency routing and imaging practice. DWI location alone cannot establish small vessel mechanism.
+
+Reopen on a new guideline, changed evidence, revised case or bedside pathway change.

@@ -10,6 +10,9 @@ aliases: [study guide, pathophysiology, long answer, neurophysiology]
 
 The call is over. Now there’s time to find out why the answer made sense.
 
+[Chapters 11–15 · Consciousness and the brainstem](#part-iii) ·
+[Chapters 16–20 · Why patients get weak](#part-iv)
+
 ## Neurophysiology
 
 ### [Cerebral autoregulation](cerebral-autoregulation.md)
@@ -160,3 +163,157 @@ The call is over. Now there’s time to find out why the answer made sense.
 - [Does the pattern matter?](icu-eeg.md#risk)
 - [What can we tell the family?](icu-eeg.md#future)
 - [The callback](icu-eeg.md#callback)
+
+---
+
+## Part III — Consciousness and the brainstem {#part-iii}
+
+### [What actually makes you conscious?](consciousness.md)
+
+“His EEG looks better. Why won’t he wake up?” A reactive tracing, a silent hand and a way to ask the question again.
+
+[Read chapter 11 →](consciousness.md)
+
+- [The unreturned command](consciousness.md#call)
+- [Reactivity](consciousness.md#signal)
+- [From arousal to action](consciousness.md#mechanism)
+- [Command tasks](consciousness.md#evidence)
+- [Detection limits](consciousness.md#limit)
+- [What I’d tell the night nurse](consciousness.md#callback)
+
+---
+
+### [The pupils and the machinery behind them](pupils.md)
+
+“One pupil is bigger. Which one is abnormal?” Turn the lights down and watch which eye falls behind.
+
+[Read chapter 12 →](pupils.md)
+
+- [An uneven pair](pupils.md#call)
+- [Pupils in the dark](pupils.md#signal)
+- [Sympathetic anatomy](pupils.md#mechanism)
+- [Dilation lag](pupils.md#evidence)
+- [Third nerve palsy](pupils.md#limit)
+- [Which eye should worry us?](pupils.md#callback)
+
+---
+
+### [The vestibulo-ocular reflex and the dizzy patient](vestibulo-ocular-reflex.md)
+
+“The MRI is negative. Can I send him home?” What the eyes do while the scanner is still catching up.
+
+[Read chapter 13 →](vestibulo-ocular-reflex.md)
+
+- [A normal scan at hour six](vestibulo-ocular-reflex.md#call)
+- [Timing and triggers](vestibulo-ocular-reflex.md#signal)
+- [Reflex gain](vestibulo-ocular-reflex.md#mechanism)
+- [The 2009 cohort](vestibulo-ocular-reflex.md#evidence)
+- [AICA stroke](vestibulo-ocular-reflex.md#limit)
+- [Can he leave?](vestibulo-ocular-reflex.md#callback)
+
+---
+
+### [The injured brain after cardiac arrest](post-arrest-brain.md)
+
+“It’s been 72 hours. What can I tell the family?” Three clocks and a cortical signal small enough to disappear into the noise.
+
+[Read chapter 14 →](post-arrest-brain.md)
+
+- [A meeting at hour 72](post-arrest-brain.md#call)
+- [Timing](post-arrest-brain.md#signal)
+- [Cortical responses](post-arrest-brain.md#mechanism)
+- [Delayed awakening](post-arrest-brain.md#evidence)
+- [Withdrawal bias](post-arrest-brain.md#limit)
+- [A promise we can keep](post-arrest-brain.md#callback)
+
+---
+
+### [How do we know the brain is dead?](neurologic-death.md)
+
+“He just moved his arm. Are you sure?” Where a movement can start and when a determination must stop.
+
+[Read chapter 15 →](neurologic-death.md)
+
+- [A movement during evaluation](neurologic-death.md#call)
+- [Witness account](neurologic-death.md#signal)
+- [Segmental circuits](neurologic-death.md#mechanism)
+- [Movement cohorts](neurologic-death.md#evidence)
+- [US adult criteria](neurologic-death.md#limit)
+- [Are you sure?](neurologic-death.md#callback)
+
+---
+
+## Part IV — Why patients get weak {#part-iv}
+
+### [The corticospinal tract and the upper motor neuron](corticospinal-tract.md)
+
+“His entire right side is weak. Where’s the lesion?” Follow one thumb from the motor strip through the pyramids. Bring the face along only as far as it goes.
+
+[Read chapter 16 →](corticospinal-tract.md)
+
+- [Sudden right hemiparesis](corticospinal-tract.md#call)
+- [Distribution](corticospinal-tract.md#signal)
+- [The crossing](corticospinal-tract.md#mechanism)
+- [Precision grip](corticospinal-tract.md#evidence)
+- [Hand weakness](corticospinal-tract.md#limit)
+- [How close did we get?](corticospinal-tract.md#callback)
+
+---
+
+### [Reflexes, muscle tone and spinal shock](spinal-shock.md)
+
+“His legs are flaccid and areflexic. How can this be a spinal cord injury?” Why a knee jerk can disappear with its entire circuit still in place.
+
+[Read chapter 17 →](spinal-shock.md)
+
+- [Flaccid after a fall](spinal-shock.md#call)
+- [The sensory level](spinal-shock.md#signal)
+- [The reflex arc](spinal-shock.md#mechanism)
+- [Recovery order](spinal-shock.md#evidence)
+- [Sacral function](spinal-shock.md#limit)
+- [Why are his legs limp?](spinal-shock.md#callback)
+
+---
+
+### [How peripheral nerves fail — Guillain-Barré syndrome](guillain-barre.md)
+
+“His lumbar puncture is normal. Can we rule it out?” What a protein assay misses at a failing node of Ranvier.
+
+[Read chapter 18 →](guillain-barre.md)
+
+- [A normal result on day two](guillain-barre.md#call)
+- [Weakness onset](guillain-barre.md#signal)
+- [Nodal failure](guillain-barre.md#mechanism)
+- [The IGOS cohort](guillain-barre.md#evidence)
+- [Reversible block](guillain-barre.md#limit)
+- [Can we rule it out?](guillain-barre.md#callback)
+
+---
+
+### [The neuromuscular junction and its remarkably small margin for error](neuromuscular-junction.md)
+
+“She was fine this morning. Now she can barely swallow.” A single muscle fiber either fires or it doesn’t. How does a whole swallow fade?
+
+[Read chapter 19 →](neuromuscular-junction.md)
+
+- [Dinner is still on the tray](neuromuscular-junction.md#call)
+- [Bulbar function](neuromuscular-junction.md#signal)
+- [Safety factor](neuromuscular-junction.md#mechanism)
+- [Receptor binding](neuromuscular-junction.md#evidence)
+- [Lambert–Eaton syndrome](neuromuscular-junction.md#limit)
+- [Why breakfast went better](neuromuscular-junction.md#callback)
+
+---
+
+### [Neuromuscular respiratory failure](respiratory-pump.md)
+
+“His oxygen saturation is 98%. Why are you talking about intubating him?” Count the part of each breath that reaches functioning alveoli. Then listen to the cough.
+
+[Read chapter 20 →](respiratory-pump.md)
+
+- [A green number on the monitor](respiratory-pump.md#call)
+- [Airway clearance](respiratory-pump.md#signal)
+- [Alveolar ventilation](respiratory-pump.md#mechanism)
+- [The GBS cohort](respiratory-pump.md#evidence)
+- [Transfer to myasthenia](respiratory-pump.md#limit)
+- [Why intubate at 98%?](respiratory-pump.md#callback)

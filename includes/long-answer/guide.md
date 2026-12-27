@@ -3,6 +3,16 @@
 
 **Write the callback first.** If the resident can explain what to do, why, what could change the answer and what remains unknown, the chapter has done its job. Use the [worksheet](review-template.md) as a working document. Keep the published chapter in the existing reader.
 
+### Before the first paragraph
+
+Copy [the chapter starter](chapter-template.md) into `docs/the-long-answer/SLUG.md`. Replace every prompt. Match the section IDs in the front matter, the headings and the patient links. Adapt titles and order to the reasoning. Use the [review worksheet](review-template.md) alongside it. Preserve one continuous chapter with a short route through the same patient.
+
+For each chapter prepare its diagram in `docs/assets/physiology`, labeled figures in `tools/study/SLUG-figures.html` and a tab-separated source list in `tools/study/SLUG.tsv`. Include a case observation, a mechanism the reader can change, an original result and a reassessment. State which values are fictional. Label the instrument and denominator on published results. Show the default, changed state and interpretation without requiring a pointer. Add the chapter to its part in the library and the navigation. Check bedside search terms still lead to urgent care.
+
+For each new study chapter, add the Markdown path to the Long Answer list in `mkdocs.yml` and the matching shelf in `docs/the-long-answer/index.md` in the same order. The library takes its art and caption from the chapter metadata. Verify that the title, thumbnail and section links on the rendered shelf all open the same chapter. Use the image's true license and distinguish historical illustrations from patient observations.
+
+Make an evidence decision before the first draft. If a correction is inaccessible, record exactly what remains unknown, independently support any decision that survives and remove any unsupported detail. Track a corrected abstract, an outside review and a directly read notice separately. Keep the unresolved limitation in the reader when it could change interpretation. Keep review artifacts and publication approval separate.
+
 ### 1. Start with a decision
 
 Choose one fictional patient, one question a nurse or resident might actually ask and one tempting mistake. Give the safe first response before the history lesson. Link to the matching section of the on-call guide. Keep the full protocol there. Repeat a safety condition in the chapter if omitting it would make the answer unsafe.
@@ -36,6 +46,7 @@ For example, the two voltage traces in a schematic may start together. Ask which
 
 - Keep the exact indexed title, authors, publication year, DOI or PMID and stable link with each numbered source. A shortened reader label needs a matching full citation in the review record. Use the same identity wherever a paper recurs. For books record edition and chapter ID. For web criteria record the issuing body, section and access date.
 - Inspect corrections, expressions of concern, retractions and current guideline text before transcribing a result. For each notice note what changed, each affected chapter and whether the decision changes. Record unread notices as open. Never infer that an unread correction was cosmetic.
+- Run a final identity check on the **actual source list** after any additions. With Europe PMC core records, inspect both publication types and linked related-record types. “Retraction in” can appear where you expected an erratum. Exclude retracted support, document the rejected source in the ledger and check its replacement independently. The offline helper `python3 tools/check_study_records.py RECORDS.json tools/study/SLUG.tsv` checks PMIDs against a saved Europe PMC core search response or a mapping of PMIDs to records. It flags missing coverage and retractions. Review every notice and separately check sources without a PMID. Keep downloaded records outside the repository.
 - Compare the claim with the study design, species, modality, timing and endpoint. Separate prespecified and post hoc analyses, binary odds and ordinal shifts, and episodes and patients. Show the direction of harm and uncertainty. Verify thresholds in the correct treatment branch. For drugs check route, dose, units, timing and exceptions against an applicable current source.
 - Rebuild both reader and PDF from the same text. Follow the citation from the paragraph to the source, check the numbered notes and live external link targets in the PDF, then rerun the patient path. Preserve earlier reviews with their dates. Document the scope of any outstanding human review.
 

@@ -1,0 +1,29 @@
+# Chapter 12 · The pupils and the machinery behind them · Changes
+
+27 December 2026 · First local draft, based on d36947b. No publication or clinical sign-off.
+
+## Resident route
+
+“One pupil is bigger. Which one is abnormal?”
+
+Check consciousness, eye movements, lids and light reactions immediately. New anisocoria with declining arousal or a new focal deficit is an emergency. Escalate now for intracranial compression or stroke. A new third nerve palsy needs urgent aneurysm evaluation even if the pupil reacts. Acute painful Horner syndrome needs urgent vascular imaging of the head and neck. (sources 1, 2, 6, 8)
+
+“It’s the smaller left one. It fell behind when we turned off the lights. The scan shows a tear in the artery on that side. Keep checking his exam with the stroke team. Call immediately for any new vision, speech or limb change.”
+
+Repeat observation can miss lag. The pain and ptosis still merit urgent head and neck imaging. A new third nerve deficit takes the aneurysm branch.
+
+## Evidence challenge
+
+Watch changes in diameter across time. Four recordings in already affected people test repeatability. The alternating light test instead varies afferent input.
+
+Right minus left in millimeters gives 0.5, 3 and 1. Early minus late gap = 2 mm. Detection 8/15 and 13/15 are nested.
+
+## Reader and technical checks
+
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+
+## Next clinical read
+
+Confirm the local emergency imaging pathway for contrast contraindications. The author assumes an adult without a contraindication.
+
+Reopen on a new guideline, changed evidence, revised case or bedside pathway change.

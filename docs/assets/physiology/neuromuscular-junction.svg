@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>The endplate safety factor</title><desc>Vesicles release acetylcholine across a gap toward receptors on the crests of the folded muscle membrane.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<path d="M233 0V51Q58 123 117 196Q157 238 300 230Q475 240 500 180Q519 117 365 51V0" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#142d42" />
+<text x="297" y="83" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Nerve terminal</text>
+<circle cx="198" cy="143" r="25" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="2"/>
+<circle cx="190" cy="138" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="207" cy="137" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="199" cy="153" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="264" cy="117" r="25" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="2"/>
+<circle cx="256" cy="112" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="273" cy="111" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="265" cy="127" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="369" cy="127" r="25" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="2"/>
+<circle cx="361" cy="122" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="378" cy="121" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="370" cy="137" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="435" cy="169" r="25" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="2"/>
+<circle cx="427" cy="164" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="444" cy="163" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="436" cy="179" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="312" cy="185" r="25" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="2"/>
+<circle cx="304" cy="180" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="321" cy="179" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="313" cy="195" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="193" cy="249" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="234" cy="265" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="310" cy="256" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="366" cy="242" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="377" cy="264" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="423" cy="252" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="209" cy="271" r="5" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<path d="M51 308H130q12 0 12 12v63q0 20 20 20t20 -20v-63q0 -12 12 -12h30q12 0 12 12v63q0 20 20 20t20 -20v-63q0 -12 12 -12h30q12 0 12 12v63q0 20 20 20t20 -20v-63q0 -12 12 -12h30q12 0 12 12v63q0 20 20 20t20 -20v-63q0 -12 12 -12h30H550" stroke="#ff9e80" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M111 282l9 13l9 -13M120 295v24" stroke="#7ce1d1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M205 282l9 13l9 -13M214 295v24" stroke="#7ce1d1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M299 282l9 13l9 -13M308 295v24" stroke="#7ce1d1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M393 282l9 13l9 -13M402 295v24" stroke="#7ce1d1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M487 282l9 13l9 -13M496 295v24" stroke="#7ce1d1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="134" y="361" width="16" height="11" rx="8" fill="#c8dfed"/>
+<rect x="228" y="361" width="16" height="11" rx="8" fill="#c8dfed"/>
+<rect x="322" y="361" width="16" height="11" rx="8" fill="#c8dfed"/>
+<rect x="416" y="361" width="16" height="11" rx="8" fill="#c8dfed"/>
+<text x="76" y="258" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">ACh</text>
+<path d="M108 251H175" stroke="#7ce1d1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="301" y="452" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Muscle endplate</text>
+<text x="513" y="375" text-anchor="middle" fill="#c8dfed" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Na⁺</text>
+</svg>

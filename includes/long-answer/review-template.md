@@ -13,6 +13,16 @@ Copy this worksheet into the local review folder as `20-findings.md`. Use the ex
 5. My callback — [what I know, what I cannot infer, what I will recheck and when to escalate]
 6. If one fact changed — [what would change my answer and why]
 
+## Decision and source limits
+
+| Before writing | After rendering |
+|---|---|
+| One inference the finding permits and one it cannot support | Point to the two sentences that teach the difference |
+| Most dangerous alternative and action that cannot wait | Find both on the short patient route with every disclosure closed |
+| Original observed result, population, units and measurement | Recompute with a second method and compare with diagram and print |
+| Notice read, corrected abstract only, external review or unavailable | Document the affected claim, independent support, omission or explicit hold |
+| Fictional recheck and escalation owner | Change one fact and give the revised callback |
+
 ## Build the story before the prose
 
 | Moment | Observation and units | What changed or stayed fixed | What would I do next? |
@@ -40,6 +50,8 @@ Repeat this row for each major question. Reorder or cut a section if the case ne
 | Author’s judgment | Which line states a justified opinion and returns to the patient? Read it aloud. | |
 
 ## Reference identity and corrections
+
+Reconcile the final bibliography after all additions. List counts for unique records, non-indexed items and missing records. Check publication types and related notices separately. Record exclusions, replacement evidence and the result of the repeat check.
 
 | Note and exact title | DOI, PMID or edition and chapter ID | Correction or retraction check and date | Affected text, table or decision across chapters | Fixed or still open |
 |---|---|---|---|---|
