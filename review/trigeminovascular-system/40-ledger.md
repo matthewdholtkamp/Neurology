@@ -1,0 +1,73 @@
+# Chapter 24 · Migraine and the trigeminovascular system
+
+27 December 2026 · Fictional adult teaching case · **Clinician review pending**
+
+[Chapter](../../docs/the-long-answer/trigeminovascular-system.md) · [On-call pathway](../../docs/headache/migraine.md#rapid-approach)
+
+## Teaching decision
+
+A typical recurrent attack can make ordinary contact painful. New headache and visual loss require another pathway.
+
+Compare Goadsby external jugular sampling with Tvedskov paired controls. Read provocation before treatment response. Neither requires a diagnostic peripheral peptide assay.
+
+Lassen abstract gives 12−2−1 = 9, then 9 versus 1 delayed headaches and 3 versus 0 qualifying attacks. Olesen Results separate 66% versus 27% response from pain freedom.
+
+New persistent symptoms with jaw claudication or visual loss require urgent giant cell arteritis evaluation. Repeated vomiting changes the rescue route.
+
+**Open for clinical review.** Verify acute choices against the bedside page. AHS 2024 updates prior prevention guidance. PMID 34160823 is the older position, not a correction.
+
+## Evidence and access
+
+Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
+
+| No. | Source and locator | Evidence scope | Access used |
+|---|---|---|---|
+| 1 | [International Headache Society · 2018 · ICHD-3 · Migraine without aura](https://ichd-3.org/1-migraine/1-1-migraine-without-aura/) | International classification. Migraine without aura, associated symptoms and exclusion of a better explanation. | IHS diagnostic criteria |
+| 2 | [Do et al. · 2019 · Red and orange flags for secondary headaches in clinical practice: SNNOOP10 list](https://pubmed.ncbi.nlm.nih.gov/30587518/) · PMID 30587518 · DOI 10.1212/wnl.0000000000006697 | SNNOOP10 review. Secondary headache warning features and the limits of a screening list. | Indexed abstract |
+| 3 | [Levy et al. · 2023 · Meningeal Mechanisms and the Migraine Connection](https://pubmed.ncbi.nlm.nih.gov/36913712/) · PMID 36913712 · DOI 10.1146/annurev-neuro-080422-105509 | Meningeal afferents, surrounding tissues and neuropeptide signaling. Review of proposed mechanisms. | Indexed abstract |
+| 4 | [Burstein et al. · 2000 · An association between migraine and cutaneous allodynia](https://pubmed.ncbi.nlm.nih.gov/10805332/) · PMID 10805332 · DOI 10.1002/1531-8249(200005)47:5<614::aid-ana9>3.0.co;2-n | Human sensory threshold testing between and during attacks. See which skin regions were tested. | Indexed abstract |
+| 5 | [Woolf CJ · 2011 · Central sensitization: implications for the diagnosis and treatment of pain](https://pubmed.ncbi.nlm.nih.gov/20961685/) · PMID 20961685 · DOI 10.1016/j.pain.2010.09.030 | Mechanistic review. Central sensitization can change the response to an otherwise ordinary input. | Indexed abstract |
+| 6 | [Goadsby et al. · 1990 · Vasoactive peptide release in the extracerebral circulation of humans during migraine headache](https://pubmed.ncbi.nlm.nih.gov/1699472/) · PMID 1699472 · DOI 10.1002/ana.410280213 | Original spontaneous migraine study comparing external jugular and arm samples against controls. | Indexed abstract |
+| 7 | [Tvedskov et al. · 2005 · No increase of calcitonin gene-related peptide in jugular blood during migraine](https://pubmed.ncbi.nlm.nih.gov/16178016/) · PMID 16178016 · DOI 10.1002/ana.20605 | Paired attack and interictal sampling. Two assays and a different comparator from the 1990 study. | Indexed abstract |
+| 8 | [Lassen et al. · 2002 · CGRP may play a causative role in migraine](https://pubmed.ncbi.nlm.nih.gov/11993614/) · PMID 11993614 · DOI 10.1046/j.1468-2982.2002.00310.x | Double-blind crossover challenge. Read exclusions and separate any delayed headache from a qualifying migraine. | Indexed abstract |
+| 9 | [Olesen et al. · 2004 · Calcitonin gene-related peptide receptor antagonist BIBN 4096 BS for the acute treatment of migraine](https://pubmed.ncbi.nlm.nih.gov/15014183/) · PMID 15014183 · DOI 10.1056/nejmoa030505 | Adaptive randomized trial of an intravenous CGRP receptor antagonist. Primary response and pain freedom were separate outcomes. | Indexed abstract |
+| 10 | [Charles et al. · 2024 · Calcitonin gene-related peptide-targeting therapies are a first-line option for the prevention of migraine: An American Headache Society position statement update](https://pubmed.ncbi.nlm.nih.gov/38466028/) · PMID 38466028 · DOI 10.1111/head.14692 | American Headache Society position statement on prevention. Prior failure of other classes is not required by this statement. | Indexed abstract |
+| 11 | [Wiley et al. · 2025 · Acute Migraine Headache: Treatment Strategies](https://pubmed.ncbi.nlm.nih.gov/40238974/) · PMID 40238974 | Acute migraine treatment review. Match treatment to severity, safety and previous response. | Indexed abstract |
+| 12 | [Ness et al. · 2024 · Giant Cell Arteritis](https://pubmed.ncbi.nlm.nih.gov/38593832/) · PMID 38593832 · DOI 10.1055/a-2252-3371 | Ophthalmology review of giant cell arteritis. Urgency of transient visual symptoms and jaw claudication. | Ophthalmology abstract |
+
+
+
+## Claim map
+
+Citations below follow the rendered paragraphs and figure captions. Follow each section to see the exact text, conditional language and surrounding explanation.
+
+
+
+| Section | Notes in reading order |
+|---|---|
+| [call](../../docs/the-long-answer/trigeminovascular-system.md#call) | 1, 2 |
+| [signal](../../docs/the-long-answer/trigeminovascular-system.md#signal) | 4, 5 |
+| [mechanism](../../docs/the-long-answer/trigeminovascular-system.md#mechanism) | 3, 4, 5 |
+| [samples](../../docs/the-long-answer/trigeminovascular-system.md#samples) | 6, 7 |
+| [evidence](../../docs/the-long-answer/trigeminovascular-system.md#evidence) | 8, 9 |
+| [limit](../../docs/the-long-answer/trigeminovascular-system.md#limit) | 2, 12, 1, 3 |
+| [return](../../docs/the-long-answer/trigeminovascular-system.md#return) | 4, 11, 10 |
+| [callback](../../docs/the-long-answer/trigeminovascular-system.md#callback) | 2, 11 |
+| [rounds](../../docs/the-long-answer/trigeminovascular-system.md#rounds) | 1, 6, 7, 8 |
+| [glossary](../../docs/the-long-answer/trigeminovascular-system.md#glossary) | Definitions in context |
+
+
+
+## Figures and provenance
+
+The cover is an original vector schematic. Fictional cases, illustrative models and aggregate plots are distinct. External teaching images are independent of the patient.
+
+**fig1 · Put the symptom on her clock.** Fictional sequence. The clock is personal. There is no universal hour at which the scalp becomes sensitive. (sources 4, 5)
+
+**fig2 · Follow the same pair of glasses.** A convergence model. The clinical history cannot locate the sensitized synapse or identify one responsible molecule. (sources 3, 4, 5)
+
+**fig3 · Change the comparator.** Individual baselines, sampling time, vascular drainage and assay performance matter. A peripheral concentration cannot reliably adjudicate this attack. (sources 6, 7)
+
+**fig4 · During the eleven hours after hour one.** The migraine endpoint uses the study’s IHS criteria. The last two rows are subsets of the first two. The same people received both conditions. (source 8)
+
+**fig5 · Two jobs at follow-up.** The American Headache Society includes CGRP-targeting therapies among first-line preventive choices. Coverage and individual suitability vary. (sources 10, 11)

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>Touch in sensitized skin</title><desc>An illustrative touch signal evokes more output from a relay after a change in excitability or inhibition.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<text x="49" y="61" text-anchor="start" fill="#7ce1d1" font-size="23" font-weight="600" font-family="Helvetica,Arial,sans-serif">Ordinary contact</text>
+<path d="M50 134H545" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<path d="M67 134l6 -29l7 39l5 -10" stroke="#c8dfed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M103 134l6 -29l7 39l5 -10" stroke="#c8dfed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M139 134l6 -29l7 39l5 -10" stroke="#c8dfed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M169 134H248" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<circle cx="275" cy="134" r="22" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="1"/>
+<circle cx="275" cy="134" r="15" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<path d="M275 79v25m-10 0h20" stroke="#7ce1d1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M305 134H365" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<path d="M384 134l6 -38l7 50l5 -12" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M404 134l6 -38l7 50l5 -12" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="120" y="183" text-anchor="middle" fill="#c8dfed" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Same input</text>
+<text x="274" y="183" text-anchor="middle" fill="#c8dfed" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Relay</text>
+<text x="458" y="183" text-anchor="middle" fill="#7ce1d1" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Touch</text>
+<text x="49" y="268" text-anchor="start" fill="#ff9e80" font-size="23" font-weight="600" font-family="Helvetica,Arial,sans-serif">Sensitized circuit</text>
+<path d="M50 341H545" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<path d="M67 341l6 -29l7 39l5 -10" stroke="#c8dfed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M103 341l6 -29l7 39l5 -10" stroke="#c8dfed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M139 341l6 -29l7 39l5 -10" stroke="#c8dfed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M169 341H248" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<circle cx="275" cy="341" r="22" fill="#0c1c2b" stroke="#ff9e80" stroke-width="1"/>
+<circle cx="275" cy="341" r="15" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<path d="M275 286v25m-10 0h20" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M305 341H365" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
+<path d="M384 341l6 -38l7 50l5 -12" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M404 341l6 -38l7 50l5 -12" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M424 341l6 -38l7 50l5 -12" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M444 341l6 -38l7 50l5 -12" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M464 341l6 -38l7 50l5 -12" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M484 341l6 -38l7 50l5 -12" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M504 341l6 -38l7 50l5 -12" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M524 341l6 -38l7 50l5 -12" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="120" y="390" text-anchor="middle" fill="#c8dfed" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Same input</text>
+<text x="274" y="390" text-anchor="middle" fill="#c8dfed" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Relay</text>
+<text x="458" y="390" text-anchor="middle" fill="#ff9e80" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Touch + pain</text>
+<text x="300" y="452" text-anchor="middle" fill="#80a3be" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Illustrative activity</text>
+</svg>

@@ -1,0 +1,70 @@
+# Chapter 23 · Why neuropathic pain persists
+
+27 December 2026 · Fictional adult teaching case · **Clinician review pending**
+
+[Chapter](../../docs/the-long-answer/neuropathic-pain.md) · [On-call pathway](../../docs/presentation/peripheral-neuropathy.md#what-to-do-in-order)
+
+## Teaching decision
+
+A painful seam and diminished pin are compatible. Check for another process if the map changes.
+
+Compression versus intraneural stimulation in Torebjörk observations 1–4 bypasses a skin-only explanation. A temporary experimental response cannot prove a chronic mechanism.
+
+CDC clinical features use more than 90 days from onset. Rowbotham Results give 6.3−4.2 = 2.1 versus 6.5−6.0 = 0.5. Dworkin Results report responder proportions, a different endpoint.
+
+New symmetrical distal symptoms reopen localization. Near falls warrant prompt reassessment even with functional benefit.
+
+**Open for clinical review.** Review the non-specialist options against individual renal, interaction and fall risks. NICE CG173 recommendations 1.1.8–11 concern medication selection.
+
+## Evidence and access
+
+Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
+
+| No. | Source and locator | Evidence scope | Access used |
+|---|---|---|---|
+| 1 | [CDC · 2024 · Clinical features of shingles](https://www.cdc.gov/shingles/hcp/clinical-signs/index.html) | Clinical features and timing of postherpetic neuralgia. The clock starts at rash onset. | Issuer clinical features |
+| 2 | [Finnerup et al. · 2016 · Neuropathic pain: an updated grading system for research and clinical practice](https://pubmed.ncbi.nlm.nih.gov/27115670/) · PMID 27115670 · DOI 10.1097/j.pain.0000000000000492 | NeuPSIG grading system. See the flowchart and the authors’ caution about causal attribution. | Indexed abstract |
+| 3 | [Fong et al. · 2014 · Pathophysiology of pain: a practical primer](https://pubmed.ncbi.nlm.nih.gov/25255013/) · PMID 25255013 · DOI 10.1097/prs.0000000000000682 | Mechanisms review. Ectopic activity, peripheral sensitization and changes in spinal transmission. | Indexed abstract |
+| 4 | [Woolf CJ · 1983 · Evidence for a central component of post-injury pain hypersensitivity](https://pubmed.ncbi.nlm.nih.gov/6656869/) · PMID 6656869 · DOI 10.1038/306686a0 | Original animal study of flexion reflex excitability after injury. A physiologic endpoint. | Indexed abstract |
+| 5 | [Torebjörk et al. · 1992 · Central changes in processing of mechanoreceptive input in capsaicin-induced secondary hyperalgesia in humans](https://pubmed.ncbi.nlm.nih.gov/1593489/) · PMID 1593489 · DOI 10.1113/jphysiol.1992.sp019069 | Human capsaicin, selective block and intraneural stimulation experiments. Read observations 1–4 in order. | Indexed abstract |
+| 6 | [Woolf CJ · 2011 · Central sensitization: implications for the diagnosis and treatment of pain](https://pubmed.ncbi.nlm.nih.gov/20961685/) · PMID 20961685 · DOI 10.1016/j.pain.2010.09.030 | Review of central sensitization. Experimental findings and clinical inference are different levels of evidence. | Indexed abstract |
+| 7 | [Rowbotham et al. · 1998 · Gabapentin for the treatment of postherpetic neuralgia: a randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/9846778/) · PMID 9846778 · DOI 10.1001/jama.280.21.1837 | Randomized eight-week gabapentin trial in postherpetic neuralgia. Intention-to-treat mean scores and completion rates. | Indexed abstract |
+| 8 | [Dworkin et al. · 2003 · Pregabalin for the treatment of postherpetic neuralgia: a randomized, placebo-controlled trial](https://pubmed.ncbi.nlm.nih.gov/12707429/) · PMID 12707429 · DOI 10.1212/01.wnl.0000055433.55136.55 | Placebo-controlled pregabalin study in postherpetic neuralgia. Responder thresholds and sleep outcomes. | Indexed abstract |
+| 9 | [NICE · 2020 · Neuropathic pain in adults (CG173)](https://www.nice.org.uk/guidance/cg173/chapter/Recommendations) | NICE CG173. See initial choices, early review after changing treatment, switching and tapering in nonspecialist care. | NICE CG173 recommendations |
+
+
+
+## Claim map
+
+Citations below follow the rendered paragraphs and figure captions. Follow each section to see the exact text, conditional language and surrounding explanation.
+
+
+
+| Section | Notes in reading order |
+|---|---|
+| [call](../../docs/the-long-answer/neuropathic-pain.md#call) | 1, 2 |
+| [signal](../../docs/the-long-answer/neuropathic-pain.md#signal) | 2, 1, 3 |
+| [mechanism](../../docs/the-long-answer/neuropathic-pain.md#mechanism) | 3, 6, 5 |
+| [experiment](../../docs/the-long-answer/neuropathic-pain.md#experiment) | 4, 5, 6 |
+| [evidence](../../docs/the-long-answer/neuropathic-pain.md#evidence) | 7, 8 |
+| [limit](../../docs/the-long-answer/neuropathic-pain.md#limit) | 9 |
+| [return](../../docs/the-long-answer/neuropathic-pain.md#return) | 9 |
+| [callback](../../docs/the-long-answer/neuropathic-pain.md#callback) | 9 |
+| [rounds](../../docs/the-long-answer/neuropathic-pain.md#rounds) | 6, 2 |
+| [glossary](../../docs/the-long-answer/neuropathic-pain.md#glossary) | Definitions in context |
+
+
+
+## Figures and provenance
+
+The cover is an original vector schematic. Fictional cases, illustrative models and aggregate plots are distinct. External teaching images are independent of the patient.
+
+**fig1 · Three findings along one rib.** Sensory loss, evoked pain and spontaneous pain can coexist. The borders need not match exactly. (sources 1, 2, 3)
+
+**fig2 · Keep the shirt identical.** Candidate mechanisms, which may coexist. The exam alone cannot establish a particular receptor change. (sources 3, 5, 6)
+
+**fig3 · One experiment further.** Stimulation bypassed the cutaneous endings. A change confined to those endings has difficulty accounting for the result. (source 5)
+
+**fig4 · Mean pain on a 0–10 scale.** Published intention-to-treat means. The crude declines are 2.1 and 0.5 points. Subtracting rounded means is descriptive arithmetic. (source 7)
+
+**fig5 · Two outcomes worth recording.** A useful activity and a safety outcome can move in opposite directions. (source 9)

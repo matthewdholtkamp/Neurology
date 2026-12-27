@@ -13,6 +13,8 @@ The call is over. Now there’s time to find out why the answer made sense.
 [Chapters 11–15 · Consciousness and the brainstem](#part-iii) ·
 [Chapters 16–20 · Why patients get weak](#part-iv)
 
+[Chapters 21–25 · Sensation, pain and headache](#part-v) · [Chapters 26–30 · Movement and coordination](#part-vi)
+
 ## Neurophysiology
 
 ### [Cerebral autoregulation](cerebral-autoregulation.md)
@@ -317,3 +319,157 @@ The call is over. Now there’s time to find out why the answer made sense.
 - [The GBS cohort](respiratory-pump.md#evidence)
 - [Transfer to myasthenia](respiratory-pump.md#limit)
 - [Why intubate at 98%?](respiratory-pump.md#callback)
+
+---
+
+## Part V — Sensation, pain and headache {#part-v}
+
+### [How the brain constructs sensation](sensory-coding.md)
+
+“He feels me touching his hand. Why does he keep dropping the keys?” Detection, position and object recognition can part company in a single hand.
+
+[Read chapter 21 →](sensory-coding.md)
+
+- [The keys](sensory-coding.md#call)
+- [Three tasks](sensory-coding.md#signal)
+- [Position sense](sensory-coding.md#mechanism)
+- [Sensory stroke](sensory-coding.md#evidence)
+- [False precision](sensory-coding.md#limit)
+- [What survived?](sensory-coding.md#callback)
+
+---
+
+### [The physiology of pain](pain-physiology.md)
+
+“His foot has a pulse. Why does his leg hurt this much?” The pulse answers a question about a large vessel. The muscle has a smaller problem.
+
+[Read chapter 22 →](pain-physiology.md)
+
+- [The pulse](pain-physiology.md#call)
+- [Stretch pain](pain-physiology.md#signal)
+- [Perfusion](pain-physiology.md#mechanism)
+- [Thresholds](pain-physiology.md#evidence)
+- [Expectation](pain-physiology.md#limit)
+- [The answer](pain-physiology.md#callback)
+
+---
+
+### [Why neuropathic pain persists](neuropathic-pain.md)
+
+“The shingles cleared months ago. Why does a shirt still hurt?” A cotton seam, a patch of numb skin and an experiment that changed what touch meant.
+
+[Read chapter 23 →](neuropathic-pain.md)
+
+- [The shirt](neuropathic-pain.md#call)
+- [A sensory map](neuropathic-pain.md#signal)
+- [Changed input](neuropathic-pain.md#mechanism)
+- [Treatment effect](neuropathic-pain.md#evidence)
+- [Treatment choice](neuropathic-pain.md#limit)
+- [Why the shirt hurts](neuropathic-pain.md#callback)
+
+---
+
+### [Migraine and the trigeminovascular system](trigeminovascular-system.md)
+
+“If it’s a migraine, why does her hair hurt?” Trace the pain from a meningeal afferent to a perfectly innocent ponytail.
+
+[Read chapter 24 →](trigeminovascular-system.md)
+
+- [The ponytail](trigeminovascular-system.md#call)
+- [Attack clock](trigeminovascular-system.md#signal)
+- [Convergence](trigeminovascular-system.md#mechanism)
+- [Provocation](trigeminovascular-system.md#evidence)
+- [The wrong headache](trigeminovascular-system.md#limit)
+- [The answer](trigeminovascular-system.md#callback)
+
+---
+
+### [Why intracranial hypotension causes headaches](intracranial-hypotension.md)
+
+“Her opening pressure was normal. Can she still have a CSF leak?” Ask what happens between getting out of bed and finishing breakfast.
+
+[Read chapter 25 →](intracranial-hypotension.md)
+
+- [Normal pressure](intracranial-hypotension.md#call)
+- [Breakfast](intracranial-hypotension.md#signal)
+- [Volume and gravity](intracranial-hypotension.md#mechanism)
+- [Pressure series](intracranial-hypotension.md#evidence)
+- [The missing puddle](intracranial-hypotension.md#limit)
+- [The answer](intracranial-hypotension.md#callback)
+
+---
+
+## Part VI — Movement and coordination {#part-vi}
+
+### [The basal ganglia](basal-ganglia.md)
+
+“He moves the most when his Parkinson medicine is working. How does that make sense?” Follow the medication clock, then try to explain what happens when a surgeon interrupts an output nucleus.
+
+[Read chapter 26 →](basal-ganglia.md)
+
+- [Too much movement](basal-ganglia.md#call)
+- [Dose timing](basal-ganglia.md#signal)
+- [Two inhibitions](basal-ganglia.md#mechanism)
+- [The operation](basal-ganglia.md#evidence)
+- [The paradox](basal-ganglia.md#limit)
+- [The answer](basal-ganglia.md#callback)
+
+---
+
+### [Why Parkinson’s disease causes bradykinesia](bradykinesia.md)
+
+“She can tap fast when I ask. Why does she take ten minutes to button a shirt?” Watch the space between her fingers and check the time of her last dose.
+
+[Read chapter 27 →](bradykinesia.md)
+
+- [The shirt](bradykinesia.md#call)
+- [Ten taps](bradykinesia.md#signal)
+- [Scaling force](bradykinesia.md#mechanism)
+- [The extra trials](bradykinesia.md#evidence)
+- [The observer](bradykinesia.md#limit)
+- [The answer](bradykinesia.md#callback)
+
+---
+
+### [Tremor and pathological oscillations](tremor-oscillations.md)
+
+“It stops when he holds his arms out. Why does it come back?” Keep watching after the arm reaches horizontal. The quiet interval is part of the exam.
+
+[Read chapter 28 →](tremor-oscillations.md)
+
+- [The pause](tremor-oscillations.md#call)
+- [Rest to posture](tremor-oscillations.md#signal)
+- [Frequency](tremor-oscillations.md#mechanism)
+- [The photocell](tremor-oscillations.md#evidence)
+- [Other patterns](tremor-oscillations.md#limit)
+- [The answer](tremor-oscillations.md#callback)
+
+---
+
+### [The cerebellum and motor learning](cerebellar-learning.md)
+
+“She hits my finger. Why can’t she sit up?” A stroke scale, a handful of clay and the difference between correcting a reach and learning from one.
+
+[Read chapter 29 →](cerebellar-learning.md)
+
+- [The edge of the bed](cerebellar-learning.md#call)
+- [Which task?](cerebellar-learning.md#signal)
+- [Prediction](cerebellar-learning.md#mechanism)
+- [The zero score](cerebellar-learning.md#evidence)
+- [Posterior fossa](cerebellar-learning.md#limit)
+- [The answer](cerebellar-learning.md#callback)
+
+---
+
+### [Dystonia, chorea and other unwanted movements](unwanted-movements.md)
+
+“His arm keeps flying out. Is this a seizure?” Describe three seconds of movement before you name the disease that caused it.
+
+[Read chapter 30 →](unwanted-movements.md)
+
+- [The flying arm](unwanted-movements.md#call)
+- [Three seconds](unwanted-movements.md#signal)
+- [Competing actions](unwanted-movements.md#mechanism)
+- [Lesion networks](unwanted-movements.md#evidence)
+- [The glucose](unwanted-movements.md#limit)
+- [The answer](unwanted-movements.md#callback)

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>Converging trigeminal inputs</title><desc>Afferents from the dura and scalp converge on a second-order neuron. A peptide can alter signaling at multiple sites.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<rect x="35" y="34" width="230" height="46" rx="12" fill="#142d42"/>
+<text x="150.0" y="65" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Scalp</text>
+<rect x="335" y="34" width="230" height="46" rx="12" fill="#142d42"/>
+<text x="450.0" y="65" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Dura</text>
+<path d="M48 147H248M48 174H248" stroke="#80a3be" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M71 161 q12 -36 1 -60" stroke="#c8dfed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M108 161 q12 -36 1 -60" stroke="#c8dfed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M145 161 q12 -36 1 -60" stroke="#c8dfed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M182 161 q12 -36 1 -60" stroke="#c8dfed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M219 161 q12 -36 1 -60" stroke="#c8dfed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M342 134Q385 116 454 144T559 134M342 160Q385 142 454 170T559 160" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M101 169H149V226Q150 260 272 311" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<path d="M517 182L470 173Q443 171 443 207V220Q445 260 326 311" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
+<circle cx="469" cy="202" r="5" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<circle cx="493" cy="199" r="5" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<circle cx="475" cy="222" r="5" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<circle cx="510" cy="219" r="5" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<text x="510" y="262" text-anchor="middle" fill="#ff9e80" font-size="19" font-weight="600" font-family="Helvetica,Arial,sans-serif">CGRP</text>
+<circle cx="300" cy="320" r="25" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="1"/>
+<circle cx="300" cy="320" r="18" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<text x="256" y="335" text-anchor="end" fill="#c8dfed" font-size="20" font-weight="600" font-family="Helvetica,Arial,sans-serif">Shared relay</text>
+<path d="M300 350V398" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<text x="300" y="443" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Ascending pain pathways</text>
+</svg>

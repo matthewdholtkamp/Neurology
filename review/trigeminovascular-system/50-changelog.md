@@ -1,0 +1,29 @@
+# Chapter 24 · Migraine and the trigeminovascular system · Changes
+
+27 December 2026 · First local draft, based on 537f751. No publication or clinical sign-off.
+
+## Resident route
+
+“If it’s a migraine, why does her hair hurt?”
+
+Establish that this is her usual attack. Ask how quickly it peaked, what is different, whether symptoms persist between attacks and whether there are new neurologic or systemic signs. A thunderclap, new focal deficit, fever with meningismus or acute vision loss requires emergency evaluation. A familiar migraine diagnosis offers no immunity. (sources 1, 2)
+
+“The nerves carrying headache signals share some of their wiring with the ones carrying touch. During an attack that can make your glasses and ponytail hurt. Let’s plan what you can take while you can still keep it down.”
+
+New persistent symptoms with jaw claudication or visual loss require urgent giant cell arteritis evaluation. Repeated vomiting changes the rescue route.
+
+## Evidence challenge
+
+Compare Goadsby external jugular sampling with Tvedskov paired controls. Read provocation before treatment response. Neither requires a diagnostic peripheral peptide assay.
+
+Lassen abstract gives 12−2−1 = 9, then 9 versus 1 delayed headaches and 3 versus 0 qualifying attacks. Olesen Results separate 66% versus 27% response from pain freedom.
+
+## Reader and technical checks
+
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+
+## Next clinical read
+
+Verify acute choices against the bedside page. AHS 2024 updates prior prevention guidance. PMID 34160823 is the older position, not a correction.
+
+Reopen on a new guideline, changed evidence, revised case or bedside pathway change.

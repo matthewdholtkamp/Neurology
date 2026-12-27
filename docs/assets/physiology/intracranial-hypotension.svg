@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>Two exits for spinal fluid</title><desc>One arrow enters an extradural collection and another drains through a fistula into a vein.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<rect x="25" y="33" width="250" height="46" rx="12" fill="#142d42"/>
+<text x="150.0" y="64" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Dural tear</text>
+<rect x="79" y="114" width="105" height="260" rx="45" fill="#142d42"/>
+<path d="M101 140V343M161 140V215M161 266V343" stroke="#c8dfed" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="131" y="189" text-anchor="middle" fill="#7ce1d1" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">CSF</text>
+<path d="M199 125Q280 200 225 363Q206 368 199 335Z" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#1b575a" />
+<path d="M128 245H221" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<text x="150" y="422" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Extradural fluid</text>
+<rect x="325" y="33" width="250" height="46" rx="12" fill="#142d42"/>
+<text x="450.0" y="64" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Fistula</text>
+<rect x="379" y="114" width="105" height="260" rx="45" fill="#142d42"/>
+<path d="M401 140V343M461 140V215M461 266V343" stroke="#c8dfed" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="431" y="189" text-anchor="middle" fill="#7ce1d1" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">CSF</text>
+<path d="M525 135Q509 178 508 227M508 256Q510 319 517 360M549 136Q514 207 541 360M463 227H508M463 256H508" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M430 241H520L523 304" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
+<text x="450" y="422" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Venous drainage</text>
+<path d="M300 103V380" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+</svg>

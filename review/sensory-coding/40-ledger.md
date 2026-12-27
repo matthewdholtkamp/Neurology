@@ -1,0 +1,72 @@
+# Chapter 21 · How the brain constructs sensation
+
+27 December 2026 · Fictional adult teaching case · **Clinician review pending**
+
+[Chapter](../../docs/the-long-answer/sensory-coding.md) · [On-call pathway](../../docs/stroke/index.md#acute-stroke-checklist-what-i-want-done-in-order)
+
+## Teaching decision
+
+A sudden functionally disabling sensory change merits emergency stroke evaluation despite preserved light touch.
+
+Goodwin changed the tendon stimulus. Kim selected stroke cases by lesion and Koh began with hemisensory complaints. Do not infer the probability of stroke in an isolated hand from either series.
+
+100 Hz and up to 40° came from the 1972 abstract. Koh Results give 18/79 = 22.8%, leaving 61. Kim described 11 thalamic lesions among 21 cases.
+
+If unilateral reports are intact but double stimulation fails, check extinction. Object recognition needs adequate sensation and exploration.
+
+**Open for clinical review.** Review disability wording and ensure emergency pathway eligibility is assessed case by case.
+
+## Evidence and access
+
+Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
+
+Used the [prior 34-item assessment](../long-answer-evidence-2026-12-27/50-changelog.md) of the [2026 correction](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000530). These chapters invoke emergency evaluation and carry no new treatment dose, blood pressure target or imaging eligibility cutoff.
+
+| No. | Source and locator | Evidence scope | Access used |
+|---|---|---|---|
+| 1 | [Prabhakaran et al. · 2026 · 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000513) · PMID 41582814 · DOI 10.1161/str.0000000000000513 | AHA/ASA guideline. Read the recommendations on initial assessment and disabling versus nondisabling deficits together. | Guideline and prior correction review |
+| 2 | [Prabhakaran et al. · correction · 2026 · Correction to: 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000530) · PMID 42507797 · DOI 10.1161/str.0000000000000530 | Published correction to the 2026 guideline. Use the amended document for treatment decisions. | Prior 34-item assessment |
+| 3 | [Al-Chalabi et al. · 2023 · Neuroanatomy, Posterior Column (Dorsal Column)](https://pubmed.ncbi.nlm.nih.gov/29939665/) · PMID 29939665 | Anatomy review. Trace upper limb afferents to the cuneate nucleus before drawing the crossing. | Indexed abstract |
+| 4 | [Macefield et al. · 2018 · Functional properties of human muscle spindles](https://pubmed.ncbi.nlm.nih.gov/29668385/) · PMID 29668385 · DOI 10.1152/jn.00071.2018 | Muscle spindle physiology. Distinguish length signals from the estimate of limb position. | Indexed abstract |
+| 5 | [Goodwin et al. · 1972 · Proprioceptive illusions induced by muscle vibration: contribution by muscle spindles to perception?](https://pubmed.ncbi.nlm.nih.gov/4258209/) · PMID 4258209 · DOI 10.1126/science.175.4028.1382 | Original human tendon vibration experiment. The large angle error was an extreme during contraction. | Indexed abstract |
+| 6 | [Brozzoli et al. · 2006 · Neglect and extinction: within and between sensory modalities](https://pubmed.ncbi.nlm.nih.gov/17119300/) · PMID 17119300 · DOI 10.3233/rnn-2006-00352 | Review of extinction across modalities. The single stimulus trials are essential controls. | Indexed abstract |
+| 7 | [Tong et al. · 2013 · Two-point orientation discrimination versus the traditional two-point test for tactile spatial acuity assessment](https://pubmed.ncbi.nlm.nih.gov/24062677/) · PMID 24062677 · DOI 10.3389/fnhum.2013.00579 | Psychophysics experiment. Compare the conventional two-point test with two-point orientation discrimination. | Indexed abstract |
+| 8 | [Koh et al. · 2021 · Hemisensory syndrome: Hyperacute symptom onset and age differentiates ischemic stroke from other aetiologies](https://pubmed.ncbi.nlm.nih.gov/33906637/) · PMID 33906637 · DOI 10.1186/s12883-021-02206-8 | Hospital cohort with hemisensory symptoms. Read the inclusion criteria and MRI definition of stroke. | Indexed abstract |
+| 9 | [Kim JS · 1992 · Pure sensory stroke. Clinical-radiological correlates of 21 cases](https://pubmed.ncbi.nlm.nih.gov/1615549/) · PMID 1615549 · DOI 10.1161/01.str.23.7.983 | Imaging series of 21 pure sensory strokes. Several lesion sites produced a similar complaint. | Indexed abstract |
+
+
+
+## Claim map
+
+Citations below follow the rendered paragraphs and figure captions. Follow each section to see the exact text, conditional language and surrounding explanation.
+
+
+
+| Section | Notes in reading order |
+|---|---|
+| [call](../../docs/the-long-answer/sensory-coding.md#call) | 1, 2 |
+| [signal](../../docs/the-long-answer/sensory-coding.md#signal) | 3, 4 |
+| [mechanism](../../docs/the-long-answer/sensory-coding.md#mechanism) | 4, 5, 3, 6 |
+| [route](../../docs/the-long-answer/sensory-coding.md#route) | 3, 9, 6 |
+| [evidence](../../docs/the-long-answer/sensory-coding.md#evidence) | 8, 9 |
+| [limit](../../docs/the-long-answer/sensory-coding.md#limit) | 7 |
+| [return](../../docs/the-long-answer/sensory-coding.md#return) | 1, 2, 9 |
+| [callback](../../docs/the-long-answer/sensory-coding.md#callback) | 1, 2 |
+| [rounds](../../docs/the-long-answer/sensory-coding.md#rounds) | 6 |
+| [glossary](../../docs/the-long-answer/sensory-coding.md#glossary) | Definitions in context |
+
+
+
+## Figures and provenance
+
+The cover is an original vector schematic. Fictional cases, illustrative models and aggregate plots are distinct. External teaching images are independent of the patient.
+
+**fig1 · One hand, two answers.** Check comprehension and consistency before interpreting errors. These are observations from Bed 21. (sources 3, 4)
+
+**fig2 · Change the information available.** A thought experiment. Familiarity, language and ability to manipulate the object also matter. (sources 3, 4, 5, 6)
+
+**fig3 · Keep the stimuli identical.** Test attention before assigning a primary sensory deficit. (source 6)
+
+**fig4 · What the scan showed in 79 admissions.** Share of a selected inpatient cohort. The second count is the complement. This is not an emergency department discharge rule. (source 8)
+
+**fig5 · Rebuild the localization.** One fictional outcome among several possible lesion sites. (sources 1, 2, 9)

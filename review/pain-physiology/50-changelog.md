@@ -1,0 +1,29 @@
+# Chapter 22 · The physiology of pain · Changes
+
+27 December 2026 · First local draft, based on 537f751. No publication or clinical sign-off.
+
+## Resident route
+
+“His foot has a pulse. Why does his leg hurt this much?”
+
+Call orthopedic surgery immediately for suspected acute compartment syndrome. Go to the bedside, document the time and examine both legs. Have the trauma team release circumferential dressings down to skin, maintain systemic perfusion and reassess urgently. A convincing clinical diagnosis needs emergency decompression. Waiting for a missing pulse, a pressure kit or this chapter can cost muscle. (sources 1, 2)
+
+“The pulse tells us blood is getting down the artery. His muscle may still be ischemic. The pain persisted after release and he has new tingling. Orthopedics is here and he’s going for decompression.”
+
+An unreliable exam loses pain as a signal. Seek urgent senior review and pressure monitoring as indicated. No wait for a threshold in a clinical emergency.
+
+## Evidence challenge
+
+Lor selected fractures without clinical suspicion, using preinduction pressure. Compare the Methods with continuous surveillance. The BOA standard addresses action.
+
+BOA standards on dressings and reassessment plus differential pressure footnote. 80−25 = 55, 80−55 = 25, 50−25 = 25 mmHg. Lor Results report 62% and 23% in 13 patients. Criteria can overlap.
+
+## Reader and technical checks
+
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+
+## Next clinical read
+
+Confirm the local orthopedic emergency policy. The link leads to a UK standard. The general acute weakness protocol does not cover this emergency.
+
+Reopen on a new guideline, changed evidence, revised case or bedside pathway change.

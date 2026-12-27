@@ -1,0 +1,29 @@
+# Chapter 29 · The cerebellum and motor learning · Changes
+
+27 December 2026 · First local draft, based on 537f751. No publication or clinical sign-off.
+
+## Resident route
+
+“She hits my finger. Why can’t she sit up?”
+
+Activate the stroke pathway now. Keep her supported. Sudden inability to sit upright can be profoundly disabling with a perfectly respectable finger-to-nose exam. Establish last known well, check glucose, arrange emergency brain and vascular imaging per protocol and assess reperfusion eligibility with the stroke team. Do not make her walk to demonstrate the point. (sources 1, 2, 3)
+
+“Her hand can reach the target when the bed holds her steady. She can’t hold herself steady. She has a cerebellar stroke. Call immediately if she gets sleepier, her eyes change or the vomiting worsens.”
+
+No spontaneous nystagmus in this case. Avoid unsupported mobility testing or misapplied HINTS. Decline with swelling requires urgent neurosurgical access.
+
+## Evidence challenge
+
+Compare the clay experiment with Tseng’s correction manipulation and Taylor’s aiming strategy. The clinical series begins with confirmed infarcts.
+
+Martin-Schild Table 2 gives 9/20 = 45% and 2/20 = 10% in different rows. Prism model signs are +10, 0, −10 degrees. No probabilities of infarction inferred.
+
+## Reader and technical checks
+
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+
+## Next clinical read
+
+Check posterior fossa escalation plans and local access to trained vestibular examiners. Review GRACE-3 acute vestibular syndrome recommendations.
+
+Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
