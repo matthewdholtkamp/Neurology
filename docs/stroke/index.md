@@ -76,7 +76,7 @@ Use the [NINDS scoring instructions](https://www.ninds.nih.gov/health-informatio
   current pathways; contact the receiving stroke team and do not delay transfer to obtain a study
   they do not need.
 
-Two independent decisions, made in parallel — **a patient can get both:**
+Assess IV thrombolysis (IVT) and endovascular thrombectomy (EVT) in parallel. **In the standard window, give IVT promptly if eligible while arranging EVT.**
 
 ## Reperfusion — Step 1: IV thrombolysis
 
@@ -106,7 +106,9 @@ Two independent decisions, made in parallel — **a patient can get both:**
     should delay eligible reperfusion.**
 
     !!! danger "Stop before the bolus — use the complete stroke checklist"
-        **Do not give IV thrombolysis** with intracranial hemorrhage, suspected SAH, active internal bleeding, persistent BP ≥185 systolic or ≥110 diastolic despite treatment, suspected aortic dissection or infective endocarditis. Extensive established hypodensity responsible for the deficit, intra-axial tumor and recent serious CNS injury need immediate stroke-team review. Check the selected drug’s contraindications.
+        **Do not give IV thrombolysis** with intracranial hemorrhage, suspected SAH, active internal bleeding, persistent BP ≥185 systolic or ≥110 diastolic despite treatment, suspected aortic dissection or infective endocarditis.
+
+        **Extensive clear hypodensity explaining the deficit on CT also excludes IVT.** A perfusion core estimate alone cannot establish this. Continue the EVT evaluation. Get immediate stroke-team review for intra-axial tumor or recent serious CNS injury. Check the selected drug’s contraindications.
 
         **Do not treat** if platelets <100,000/µL, INR >1.7, aPTT >40 seconds or PT >15 seconds. If anticoagulant use is possible, identify the drug, last dose and renal function. [Routine PT/aPTT can be normal with clinically important DOAC exposure](https://pmc.ncbi.nlm.nih.gov/articles/PMC12240022/).
 
@@ -115,6 +117,7 @@ Two independent decisions, made in parallel — **a patient can get both:**
         - **Check anticoagulant exposure.** For a DOAC within 48 hours, safety of lysis is uncertain. Hold the bolus for urgent assessment of timing, clearance, drug-specific testing where available, risks and alternatives. Neither a normal INR nor reversal alone establishes eligibility.
         - **Prior ischemic stroke within 3 months** — consider timing, prior infarct size and hemorrhage risk individually.
         - **Intracranial or spinal surgery or moderate-to-severe TBI** — within 14 days, generally exclude from IVT. From 14 days through 3 months, review injury details, imaging, neurosurgical advice, the drug label and local protocol before any exception.
+        - **Major non-CNS trauma within 14 days** — weigh systemic bleeding risk against IVT benefit with the stroke team.
         - Review recent major surgery or bleeding, vascular lesions, pregnancy/postpartum status and other special circumstances against [AHA/ASA 2026, Table 8](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513). A seizure at onset can coexist with acute stroke. Determine what accounts for the persistent deficit.
 
     **Call the stroke team with** onset or last known well, discovery time, disabling features, NIHSS, glucose, BP, weight, last anticoagulant dose, relevant labs, CT/CTA findings and unresolved eligibility questions. Say which results are pending.
@@ -125,9 +128,10 @@ Two independent decisions, made in parallel — **a patient can get both:**
         In [pooled alteplase trials](https://pubmed.ncbi.nlm.nih.gov/25106063/), the average absolute gain in disability-free survival was about 10 percentage points within 3 hours and 5 points at 3–4.5 hours. Explain individual risks and uncertainty.
 
 !!! orderset "Extended-window thrombolysis — call stroke neurology"
-    Advanced imaging can identify patients eligible beyond the standard window. The time anchor, vessel, imaging criteria and access to thrombectomy determine the protocol.
+    **Check the clock and the imaging together.** Send the images and involve the receiving team now.
 
-    - **Unknown onset/wake-up:** MRI DWI–FLAIR mismatch supports treatment in selected patients within **4.5 h of symptom recognition**. Perfusion selection is a separate pathway for **4.5–9 h from last known well**, or **within 9 h of the midpoint of sleep** for wake-up stroke, under local protocol.
+    - **MRI pathway for unknown onset** — assess IVT within **4.5 h of symptom recognition** if the DWI lesion involves less than one-third of the MCA territory and there is no marked corresponding FLAIR change.
+    - **Automated perfusion pathway** — if **ineligible for EVT** and imaging shows salvageable tissue, assess IVT **4.5–9 h from last known well** or, for wake-up stroke, **within 9 h of the midpoint of sleep**. Follow [corrected §4.6.3, recommendation 2](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000530) and the local protocol.
     - **4.5–24 h with LVO and unavailable EVT:** TRACE-III supports tenecteplase in a selected population with salvageable tissue. Continue to pursue transfer and use an approved stroke-team pathway.
     - **4.5–24 h without LVO:** OPTION found greater excellent outcome (44% vs 34%) but more symptomatic ICH (2.8% vs 0%) in perfusion-selected patients. This 2026 trial is not a blanket indication for late TNK. Discuss eligibility and hemorrhage risk with the stroke team. [OPTION trial](https://doi.org/10.1001/jama.2026.0210)
     - **4.5–24 h with immediately available EVT:** avoid routine late bridging lysis. TNK-PLUS in selected anterior LVO did not improve functional independence, and ATTENTION LATE in basilar occlusion did not improve its primary functional outcome. Neither trial changes early-window lysis for otherwise eligible patients. [TNK-PLUS](https://doi.org/10.1001/jama.2026.4292) · [ATTENTION LATE](https://doi.org/10.1001/jama.2026.15496)
@@ -137,9 +141,8 @@ Two independent decisions, made in parallel — **a patient can get both:**
 
 ## Reperfusion — Step 2: endovascular thrombectomy (LVO)
 
-!!! orderset "Mechanical thrombectomy — for large-vessel occlusion; give lytic too if eligible"
-    Thrombolysis and thrombectomy are **not either/or** — a lytic-eligible LVO patient gets **both**
-    (don't wait to see if the lytic works). Activate neuro-IR / transfer the moment CTA shows an LVO.
+!!! orderset "Mechanical thrombectomy — activate the team for large-vessel occlusion"
+    **Activate neuro-IR and arrange transfer as soon as CTA shows an LVO.** If eligible for both treatments within 4.5 h, start IVT without waiting for transfer. Proceed to EVT without waiting for improvement. For later or unknown onset, check the imaging pathways above.
 
     **Current 2026 AHA/ASA selection anchors:**
 
@@ -214,7 +217,7 @@ essentials to start in-hospital:
     - **Determine the mechanism** (cardioembolic / large-artery / small-vessel / ESUS) — it drives
       carotid revascularization, PFO closure evaluation in selected patients aged 18–60, and prolonged rhythm monitoring. → full detail on
       the [prevention page](prevention.md).
-    - Inpatient basics: **dysphagia screen before anything PO**, DVT prophylaxis, early mobilization.
+    - Confirm a safe swallowing plan, DVT prophylaxis and mobilization with the stroke unit.
 
 ## TIA — a treated emergency, not "a pass"
 
@@ -228,7 +231,7 @@ identify who may safely skip urgent evaluation. Don't send a real TIA home witho
 ## Supportive care & admission
 
 !!! orderset "Stroke-unit admission bundle"
-    - **Dysphagia screen before any PO** (meds, food, water) — aspiration is a top early killer.
+    - **Screen swallowing before any oral medication, food or water.** If the screen fails or neurologic deficits prevent testing, keep NPO, request swallowing assessment and consider endoscopic evaluation (FEES) or a videofluoroscopic swallow study. Use appropriate nonoral routes in the meantime.
     - **Glucose** — correct hypoglycemia. For persistent hyperglycemia, **140–180 mg/dL** is reasonable with close monitoring to avoid lows. [AHA/ASA 2026, §4.5](https://www.ahajournals.org/doi/pdf/10.1161/STR.0000000000000513#page=37). Treat fever and maintain normoxia (O₂ if saturation <94%).
     - **DVT prophylaxis** — **intermittent pneumatic compression** immediately; pharmacologic
       prophylaxis once bleeding risk allows (and ≥24 h post-lytic).
@@ -284,9 +287,7 @@ The comparisons below use the reported trial endpoints. Hemorrhage definitions d
 
 ## 📚 Discover — evidence brief
 
-- **The whole field is time + vessel.** Two parallel decisions: **thrombolysis** (drug, ≤4.5 h or
-  perfusion-selected later) and **thrombectomy** (large-vessel occlusion, out to 24 h). Eligible
-  patients get **both.**
+- **Assess both treatments immediately.** Within 4.5 h give IVT if eligible while arranging thrombectomy. Beyond that window, check the specific imaging and EVT criteria. Selected patients can benefit from thrombectomy out to 24 h.
 - **Tenecteplase has arrived** (with a label caveat). The **2026 AHA/ASA guideline** makes **TNK
   0.25 mg/kg** and **alteplase 0.9 mg/kg** co-equal Class 1 within 4.5 h; TNK's single bolus is
   operationally simpler. Note the **FDA label approves TNK only to 3 h** — 3–4.5 h is guideline-based
@@ -307,7 +308,7 @@ POINT; THALES; ELAN; OPTIMAS; TIMING; CATALYST; 2025 ACC/AHA hypertension guidel
 ## References
 
 1. [*2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: AHA/ASA.*
-   Stroke. 2026](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513).
+   Stroke. 2026](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513). See the [published correction](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000530), especially §4.6.3, Table 8 and §5.2.
 2. Nogueira RG, et al. [*Thrombectomy 6–24 h after stroke with mismatch (DAWN).* NEJM. 2018](https://www.nejm.org/doi/full/10.1056/NEJMoa1706442);
    Albers GW, et al. *DEFUSE-3.* NEJM. 2018.
 3. **Large-core thrombectomy:** trials used different imaging and time criteria; TESLA did not meet its primary efficacy threshold. The [ATLAS individual-patient meta-analysis](https://www.sciencedirect.com/science/article/pii/S0140673626008767) (Lancet 2026) supports pooled functional benefit. **Basilar:** [ATTENTION](https://doi.org/10.1056/NEJMoa2206317) and [BAOCHE](https://doi.org/10.1056/NEJMoa2207576) were both published in **2022**. Use the current guideline’s selection criteria above.
@@ -335,4 +336,4 @@ POINT; THALES; ELAN; OPTIMAS; TIMING; CATALYST; 2025 ACC/AHA hypertension guidel
 13. **Large-core update:** LASTE (2024) — ASPECTS ≤5 with no lower limit; ATLAS individual-patient
     meta-analysis (Lancet 2026).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Focused update 27 December 2026 covering IVT selection, trauma and swallowing assessment. AI-assisted review. Clinician review pending. [Review scope and source limits](../evidence-review.md).*

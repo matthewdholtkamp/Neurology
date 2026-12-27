@@ -4,7 +4,7 @@
 
 Could the flashing checkerboard have supplied the traveling wave? Hadjikhani Figure 3 and stimulus-off observation. 12 mm / 3 mm per minute = 4 minutes between contacts. A visual map cannot explain new aphasia. Stroke activation stays immediate.
 
-8-13 The shading of the second bar in Figure 6A was corrected. No bar comparison copied. 8-16 OPEN · Visual aura comparison. Confirm correction before relying on the duration statistic. 8-01 All 34 items reviewed. See the separate July 2026 correction assessment.
+8-13 The shading of the second bar in Figure 6A was corrected. No bar comparison copied. 8-16 ATTRIBUTION · The supplied review identifies an author-name correction. The current PubMed record independently confirms Gonzalez-Victores and the two plotted medians. The notice itself was not independently read. 8-01 All 34 items reviewed. See the separate July 2026 correction assessment.
 
 Structural, browser and PDF checks are recorded in the [edition review](../long-answer-evidence-2026-12-27/50-changelog.md). Clinical review remains pending.
 

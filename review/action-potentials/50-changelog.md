@@ -4,7 +4,7 @@
 
 Can the same axon be too excitable and too slow? Hamada and Kole, Figures 6 and 9. Mouse cortex, separate from rat roots and human optic nerve symptoms. Ectopic initiation and impaired conduction coexist. Neither proves why vision recovered.
 
-6-14 OPEN · J Neuroophthalmol 1995 Dec 15(4), p. 264. Erratum indexed. Cross-check the historical count.
+6-14 HISTORICAL USE · PubMed flags the concluding physiological statement as corrected. Standalone 1995 erratum, p. 264, unavailable. This citation is used for the exercise history.
 
 Structural, browser and PDF checks are recorded in the [edition review](../long-answer-evidence-2026-12-27/50-changelog.md). Clinical review remains pending.
 

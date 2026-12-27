@@ -4,7 +4,7 @@
 
 Did all GABA currents get smaller? Naylor Figures 3A and 5A. Check administration and dose against the AES pathway. Tonic and synaptic currents diverge. No animal clock justifies skipping indicated treatment.
 
-9-11 Correction addresses lorazepam restocking in ambulances, separate from efficacy and IM midazolam. 9-14 OPEN · ESETT age subgroup correction. Check its text before sign-off. The primary trial is a separate source. 9-17 Author and collaborator credits changed.
+9-11 Correction addresses lorazepam restocking in ambulances, separate from efficacy and IM midazolam. 9-14 UNREAD · ESETT age analysis notice. The 2019 primary report independently confirms the three doses, ceilings and ten-minute infusion. No subgroup percentages used. 9-17 Author and collaborator credits changed.
 
 Structural, browser and PDF checks are recorded in the [edition review](../long-answer-evidence-2026-12-27/50-changelog.md). Clinical review remains pending.
 

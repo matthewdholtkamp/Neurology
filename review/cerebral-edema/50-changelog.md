@@ -4,7 +4,7 @@
 
 Can the barrier leak with the junctions still in place? Andreone Figure 6, C–D versus G–H, vesicles and tracer. Mouse genetic rescue implicates transcytosis. It cannot identify the route in bed 8.
 
-3-13 Table 1 drug doses and volumes and an illustration required correction. Only the general physiology is used. 3-19 OPEN · CHARM correction located. Verify notice against the trial endpoints before sign-off. 3-01 All 34 items reviewed. See the separate July 2026 correction assessment.
+3-13 Table 1 drug doses and volumes and an illustration required correction. Only the general physiology is used. 3-19 UNREAD · CHARM notice. Current PubMed abstract supports the early stop and primary functional result. No efficacy percentages used. 3-01 All 34 items reviewed. See the separate July 2026 correction assessment.
 
 Structural, browser and PDF checks are recorded in the [edition review](../long-answer-evidence-2026-12-27/50-changelog.md). Clinical review remains pending.
 
