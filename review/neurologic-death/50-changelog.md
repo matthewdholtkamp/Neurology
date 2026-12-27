@@ -1,6 +1,10 @@
 # Chapter 15 · How do we know the brain is dead? · Changes
 
-27 December 2026 · First local draft, based on d36947b. No publication or clinical sign-off.
+27 December 2026 · Local revision of draft 5b6026c, based on 0be0dd8. Claude and Gemini reviewed the earlier copy. Clinical review of this revision is pending.
+
+## Changes after review
+
+The corrected US checklist specifies the pentobarbital threshold and clearance of other depressants. See guideline recommendations 8, 12 and 22–25 for hemodynamics, drugs, baseline CO₂, apnea interpretation and stopping. Added chronic CO₂ retention and unknown baseline exceptions. Ropper’s ventilator removal and apnea-test observations occurred under different circumstances. Formal determination remains subject to local law, qualified examiners and the full institutional checklist.
 
 ## Resident route
 
@@ -20,7 +24,7 @@ Movement after prior determination and the cause of a new movement are inverse q
 
 ## Reader and technical checks
 
-Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. Print and figure checks are separate from clinician review.
 
 ## Next clinical read
 

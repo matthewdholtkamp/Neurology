@@ -20,12 +20,16 @@ Left ventral pontine disease can spare gaze and involve right limbs. Acute treat
 
 Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
 
+## Review of the first copy
+
+Gray’s figure 764 credits Poirier and 688 credits Testut. The anterior surface on the latter is at the bottom. Eyelid closure findings from the cortical-territory study cannot be quantified for a pontine stroke. The 2026 correction to §5.2 recommendation 3 allows FEES or videofluoroscopy after unsuccessful or infeasible screening. The initial screen remains appropriate.
+
 Used the [prior 34-item assessment](../long-answer-evidence-2026-12-27/50-changelog.md) of the [2026 correction](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000530). These chapters invoke emergency evaluation and carry no new treatment dose, blood pressure target or imaging eligibility cutoff.
 
 | No. | Source and locator | Evidence scope | Access used |
 |---|---|---|---|
 | 1 | [Prabhakaran et al. · 2026 · 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000513) · PMID 41582814 · DOI 10.1161/str.0000000000000513 | AHA/ASA acute ischemic stroke guideline. Initial evaluation, emergency brain imaging and treatment eligibility. | Guideline record and prior assessment |
-| 2 | [Prabhakaran et al. · correction · 2026 · Correction to: 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000530) · PMID 42507797 · DOI 10.1161/str.0000000000000530 | Published correction to the 2026 guideline. No treatment cutoff is inferred from the anatomic studies. | Prior itemized assessment |
+| 2 | [Prabhakaran et al. · correction · 2026 · Correction to: 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000530) · PMID 42507797 · DOI 10.1161/str.0000000000000530 | Correction, p. e74, §5.2 recommendation 3. After failed or infeasible screening, instrumental evaluation includes FEES or videofluoroscopy. The initial screening step remains. | Supplied correction text and prior 34-item assessment |
 | 3 | [Van Wittenberghe et al. · 2023 · Corticospinal Tract Lesion](https://pubmed.ncbi.nlm.nih.gov/31194358/) · PMID 31194358 | Clinical anatomy of the lateral corticospinal tract. Follow the crossing and deficits below a cord lesion. | Indexed abstract |
 | 4 | [Margetis et al. · 2026 · Neuroanatomy, Upper Motor Neuron Signs](https://pubmed.ncbi.nlm.nih.gov/31082126/) · PMID 31082126 | Upper motor neuron examination. Compare corticobulbar and corticospinal findings. | Indexed abstract |
 | 5 | [Lawrence et al. · 1968 · The functional organization of the motor system in the monkey. I. The effects of bilateral pyramidal lesions](https://pubmed.ncbi.nlm.nih.gov/4966862/) · PMID 4966862 · DOI 10.1093/brain/91.1.1 | Original primate lesion study. Bibliographic pointer to Part I. Use the accompanying retrospective for interpretation. | Historical record plus 2012 retrospective |
@@ -64,9 +68,9 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 
 **fig1 · Map the deficit before naming the structure.** Illustrative acute examination. Severe weakness can make ataxia impossible to assess. Revisit uncertain findings. (sources 4, 8)
 
-**fig2 · From the fan to the pyramid.** Follow the dominant lateral pathway past the crossing. The smaller anterior component is drawn separately. Historical terminology. (source 3) Henry Vandyke Carter · Gray’s Anatomy, plate 764 · Public domain · Unmodified. [Henry Vandyke Carter · Gray’s Anatomy, plate 764](https://commons.wikimedia.org/wiki/File:Gray764.png)
+**fig2 · From the fan to the pyramid.** Follow the dominant lateral pathway past the crossing. The smaller anterior component is drawn separately. Historical terminology. (source 3) Gray’s Anatomy (1918), Fig. 764, modified from Poirier · Public domain · Unmodified. [Gray’s Anatomy (1918), Fig. 764, modified from Poirier](https://commons.wikimedia.org/wiki/File:Gray764.png)
 
-**fig3 · A slice through the crossing.** Look for the oblique bundles marked 6. This plane cuts through the crossing itself. (source 3) Henry Vandyke Carter · Gray’s Anatomy, plate 688 · Public domain · Unmodified. [Henry Vandyke Carter · Gray’s Anatomy, plate 688](https://commons.wikimedia.org/wiki/File:Gray688.png)
+**fig3 · A slice through the crossing.** Anterior is at the bottom (1). Look for the oblique bundles marked 6. This plane cuts through the crossing itself. (source 3) Gray’s Anatomy (1918), Fig. 688, after Testut · Public domain · Unmodified. [Gray’s Anatomy (1918), Fig. 688, after Testut](https://commons.wikimedia.org/wiki/File:Gray688.png)
 
 **fig4 · Keep the right hand weak. Move the lesion..** Selected single-lesion predictions for the dominant lateral pathway. The cord example assumes a lesion above the relevant hand motor pool. (sources 3, 4, 7, 8)
 

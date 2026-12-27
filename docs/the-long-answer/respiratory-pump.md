@@ -5,7 +5,7 @@ template: "physiology.html"
 number: "20"
 updated: "27 December 2026"
 headline: "Neuromuscular respiratory failure"
-minutes: 11
+minutes: 12
 diagram: "respiratory-pump"
 alt: "Two different tidal volumes contain the same dead space. Only the remaining volume contributes to alveolar ventilation."
 caption: "Dead space and tidal volume"
@@ -68,13 +68,13 @@ What changed first in Bed 20? A weak pump can compensate for smaller breaths by 
 
 This is why I ask what the nurse has been doing. “Saturation stable” and “saturation stable because I just suctioned him for the fourth time” are very different progress notes. The second one tells you who has taken over part of the patient’s job.
 
-## Where 20, 30 and 40 came from {#evidence}
+## What the GBS cohort tells us about 20, 30 and 40 {#evidence}
 
 Lawn and colleagues examined 114 patients with **severe Guillain-Barré syndrome** retrospectively. Warning findings included vital capacity below **20 mL/kg**, maximal inspiratory pressure magnitude below **30 cm H₂O**, maximal expiratory pressure below **40 cm H₂O**, or a fall exceeding 30% in any of those measures. Rapid progression, bulbar or facial weakness and dysautonomia mattered too. [@5]
 
 With a signed negative inspiratory force, −18 cm H₂O is **weaker** than −35. State the convention. Use comparable position, interface, coaching, effort and weight convention. Document the raw volume as well. A poor lip seal can make an already sick patient look weaker on paper. Clinical distress remains real. [@1,5,10]
 
-To see why risk and treatment are different questions, look at a randomized trial of early ventilation in high-risk GBS. Each group had 25 patients. [@7]
+To see why risk and treatment are different questions, look at a randomized trial of early ventilation in high-risk GBS. Each group had 25 patients. Early support used a mask when swallowing was intact and a tube when swallowing was impaired. [@7]
 
 {{study}}
 
@@ -83,23 +83,31 @@ To see why risk and treatment are different questions, look at a randomized tria
 
 [Read the two phases separately in Fu and colleagues’ abstract.](https://pubmed.ncbi.nlm.nih.gov/15539726/) [@4]
 
-<div class="paired"><div><b>Operating room</b>In 45 patients exposed to controlled hypoventilation, saturation fell on room air but did not decline at inspired oxygen fractions of 0.25 and 0.30.</div><div><b>Recovery room</b>A separate randomized phase followed 288 recovering patients and tested how supplemental oxygen affected the detection of desaturation.</div></div>
+<div class="paired"><div><b>Operating room</b>In 45 anesthetized patients, controlled hypoventilation lasted up to five minutes on room air and ten minutes at inspired oxygen fractions of 0.25 or 0.30. Saturation fell only on room air.</div><div><b>Recovery room</b>A separate randomized phase followed 288 recovering patients and tested how supplemental oxygen affected the detection of desaturation.</div></div>
 
 This was a perioperative experiment. It illustrates why the oximeter can miss inadequate ventilation. It provides no intubation cutoff for myasthenia. [@4]
 
 </details>
 
-## Why the rule travels badly {#limit}
+## What did the myasthenia studies actually measure? {#limit}
 
-Our patient has myasthenia. In a small retrospective series of ten myasthenic episodes, repeated vital capacity measures did not reliably distinguish the four episodes that required ventilation from the six that did not. The small sample limits confidence. Continue trending good measurements. Never let an isolated reassuring value overrule a failing cough or increasing work. [@1,6]
+Our patient has myasthenia. Rieder’s 1995 study predates the GBS paper. **Five people contributed ten episodes**. Neither repeated vital capacity nor cutoffs below 20 or 13 mL/kg distinguished the four episodes requiring ventilation from the other six. Ten episodes are a small sample. Five people are an even smaller one. [@6]
 
-Selected alert patients who can protect the airway and manage secretions may be candidates for closely monitored noninvasive support with immediate access to intubation. Worsening hypercapnia, exhaustion, impaired consciousness or inability to clear secretions makes delay dangerous. A mask cannot perform a swallow. Early rapidly progressive GBS poses additional risk, so avoid assuming a strategy used in selected myasthenic patients will transfer safely. [@1,9,11]
+Thieben and colleagues reviewed **55 ICU admissions in 42 people** with severe myasthenia. Mechanical ventilation was less likely with vital capacity above 20 mL/kg, maximal expiratory pressure above 40 cm H₂O or maximal inspiratory pressure more negative than −40 cm H₂O. They also found higher risk of needing invasive or noninvasive support when inspiratory pressure strength fell by at least 30%. [@12]
+
+{{decline}}
+
+Use the trend to summon help and reassess. Never let a good value cancel a failing cough, and never use a single number to decide intubation or transfer out of intensive care. Age, facial weakness and technique can all move the reading. [@1,11,12,14]
+
+Selected alert patients who can protect the airway and manage secretions may be candidates for closely monitored noninvasive support with immediate access to intubation. Worsening hypercapnia, exhaustion, impaired consciousness or inability to clear secretions makes delay dangerous. A mask cannot perform a swallow. In a small series of 11 myasthenic episodes in nine people, PaCO₂ above 50 mm Hg at the start predicted mask failure. Treat that as a warning, never a reason to wait for 51. [@13] Early rapidly progressive GBS poses additional risk, so avoid assuming a strategy used in selected myasthenic patients will transfer safely. [@1,9,11]
 
 ## The monitor is still green {#return}
 
 At 7:05 he is quieter. His respiratory rate has fallen to 20. The nurse has to suction him again. He is drowsier. An arterial sample drawn while help was arriving shows pH 7.28 and PaCO₂ 58 mm Hg. Saturation is still 98%.
 
 {{recheck}}
+
+His declining alertness and inability to clear secretions made a mask unsafe even before the blood gas arrived. Flag altered sensitivity to neuromuscular blockers in MG for the airway team. [@1,11]
 
 After airway control the ICU confirms ventilation and reassesses gases, while neurology treats the crisis and looks for a precipitant. See [the neuromuscular junction](neuromuscular-junction.md) for why strength can change over a conversation. [@1,2]
 

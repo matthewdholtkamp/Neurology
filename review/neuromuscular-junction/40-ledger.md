@@ -20,12 +20,16 @@ Her eyes recover while secretions still pool. Airway support precedes diagnostic
 
 Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
 
+## Review of the first copy
+
+Distinguished expert preference for exchange speed from trial comparisons. Anesthesia and crisis references support the blocker, secretion and steroid precautions. Elective anesthetic doses were not extrapolated to crisis. The proposed facial cutoffs differ from the historical 10% shown. Two of three donors impaired transmission. The 2020 update accompanies the 2016 crisis guidance. The stroke notice does not change this referral decision.
+
 Used the [prior 34-item assessment](../long-answer-evidence-2026-12-27/50-changelog.md) of the [2026 correction](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000530). These chapters invoke emergency evaluation and carry no new treatment dose, blood pressure target or imaging eligibility cutoff.
 
 | No. | Source and locator | Evidence scope | Access used |
 |---|---|---|---|
-| 1 | [Sanders et al. · 2016 · International consensus guidance for management of myasthenia gravis: Executive summary](https://pubmed.ncbi.nlm.nih.gov/27358333/) · PMID 27358333 · DOI 10.1212/wnl.0000000000002790 | International consensus, sections on IVIG, plasma exchange and impending or manifest crisis. Escalation and short-term rescue. | Indexed abstract |
-| 2 | [Wendell et al. · 2011 · Myasthenic crisis](https://pubmed.ncbi.nlm.nih.gov/23983833/) · PMID 23983833 · DOI 10.1177/1941875210382918 | Clinical review of myasthenic crisis. Bulbar signs, cough, airway management and the limitations of respiratory measurements. | Indexed abstract |
+| 1 | [Sanders et al. · 2016 · International consensus guidance for management of myasthenia gravis: Executive summary](https://pubmed.ncbi.nlm.nih.gov/27358333/) · PMID 27358333 · DOI 10.1212/wnl.0000000000002790 | International consensus, sections on IVIG, plasma exchange and impending or manifest crisis. Escalation and short-term rescue. | Consensus section on crisis |
+| 2 | [Wendell et al. · 2011 · Myasthenic crisis](https://pubmed.ncbi.nlm.nih.gov/23983833/) · PMID 23983833 · DOI 10.1177/1941875210382918 | Clinical review of myasthenic crisis. Bulbar signs, cough, airway management and the limitations of respiratory measurements. | Crisis review, ventilation and acetylcholinesterase drugs |
 | 3 | [Ruff RL · 2011 · Endplate contributions to the safety factor for neuromuscular transmission](https://pubmed.ncbi.nlm.nih.gov/22102453/) · PMID 22102453 · DOI 10.1002/mus.22177 | Endplate physiology. Defines safety factor in terms of depolarization relative to that needed for a muscle action potential. | Indexed abstract |
 | 4 | [Fambrough et al. · 1973 · Neuromuscular junction in myasthenia gravis: decreased acetylcholine receptors](https://pubmed.ncbi.nlm.nih.gov/4742736/) · PMID 4742736 · DOI 10.1126/science.182.4109.293 | Original human receptor-binding study. Eight patients and five controls. Binding estimates receptor availability. | Indexed abstract |
 | 5 | [Abraham et al. · 2017 · Repetitive nerve stimulation cutoff values for the diagnosis of myasthenia gravis](https://pubmed.ncbi.nlm.nih.gov/27287989/) · PMID 27287989 · DOI 10.1002/mus.25214 | Facial repetitive nerve stimulation study. Results separate muscle, cutoff and disease distribution. | Indexed abstract |
@@ -34,8 +38,10 @@ Used the [prior 34-item assessment](../long-answer-evidence-2026-12-27/50-change
 | 8 | [Hatanaka et al. · 2008 · Ten-second exercise is superior to 30-second exercise for post-exercise facilitation in diagnosing Lambert-Eaton myasthenic syndrome](https://pubmed.ncbi.nlm.nih.gov/18288711/) · PMID 18288711 · DOI 10.1002/mus.20979 | Twenty-four exercise studies in nine patients with Lambert–Eaton syndrome. Increment depends on exercise duration. | Indexed abstract |
 | 9 | [Rousseff RT · 2021 · Diagnosis of Myasthenia Gravis](https://pubmed.ncbi.nlm.nih.gov/33923771/) · PMID 33923771 · DOI 10.3390/jcm10081736 | Diagnostic review. Antibody testing, repetitive stimulation, muscle selection and single-fiber methods. | Indexed abstract |
 | 10 | [Prabhakaran et al. · 2026 · 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000513) · PMID 41582814 · DOI 10.1161/str.0000000000000513 | Acute stroke evaluation for abrupt focal bulbar deficits. See the linked correction as well. | Guideline record and prior assessment |
-| 11 | [Prabhakaran et al. · correction · 2026 · Correction to: 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000530) · PMID 42507797 · DOI 10.1161/str.0000000000000530 | Correction to the stroke guideline. No reperfusion threshold is quoted here. | Prior itemized assessment |
+| 11 | [Prabhakaran et al. · correction · 2026 · Correction to: 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000530) · PMID 42507797 · DOI 10.1161/str.0000000000000530 | Correction, §5.2 p. e74. Clarifies instrumental swallowing assessment after a failed or infeasible screen. Abrupt focal deficits still warrant emergency stroke evaluation. | Supplied correction text and prior 34-item assessment |
 | 12 | [McKenzie et al. · 2024 · Risk Stratification and Management of Acute Respiratory Failure in Patients With Neuromuscular Disease](https://pubmed.ncbi.nlm.nih.gov/39297721/) · PMID 39297721 · DOI 10.1097/ccm.0000000000006417 | Neurocritical care review. Combined bulbar, ventilatory and trajectory assessment in MG and GBS. | Indexed abstract |
+| 13 | [Narayanaswami et al. · 2021 · International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update](https://pubmed.ncbi.nlm.nih.gov/33144515/) · PMID 33144515 · DOI 10.1212/wnl.0000000000011124 | 2020 international consensus update. Read alongside the 2016 crisis recommendations, which supply the rescue comparison here. | Indexed abstract |
+| 14 | [Daum et al. · 2021 · Perioperative management of myasthenia gravis](https://pubmed.ncbi.nlm.nih.gov/34707886/) · PMID 34707886 · DOI 10.1016/j.bjae.2021.07.001 | Anesthesia review. See neuromuscular blockade and interactions with anticholinesterases. Elective dosing instructions are not transferred to emergency induction. | Anesthesia review, drug interactions and monitoring section |
 
 
 
@@ -52,7 +58,7 @@ Citations below follow the rendered paragraphs and figure captions. Follow each 
 | [mechanism](../../docs/the-long-answer/neuromuscular-junction.md#mechanism) | 3, 4, 6, 9 |
 | [evidence](../../docs/the-long-answer/neuromuscular-junction.md#evidence) | 4, 5, 9, 1, 8, 6 |
 | [limit](../../docs/the-long-answer/neuromuscular-junction.md#limit) | 6, 8, 7 |
-| [return](../../docs/the-long-answer/neuromuscular-junction.md#return) | 1, 2 |
+| [return](../../docs/the-long-answer/neuromuscular-junction.md#return) | 2, 14, 1, 13 |
 | [callback](../../docs/the-long-answer/neuromuscular-junction.md#callback) | 1, 2 |
 | [rounds](../../docs/the-long-answer/neuromuscular-junction.md#rounds) | 3, 6, 8 |
 | [glossary](../../docs/the-long-answer/neuromuscular-junction.md#glossary) | Definitions in context |

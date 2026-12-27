@@ -1,6 +1,10 @@
 # Chapter 13 · The vestibulo-ocular reflex and the dizzy patient · Changes
 
-27 December 2026 · First local draft, based on d36947b. No publication or clinical sign-off.
+27 December 2026 · Local revision of draft 5b6026c, based on 0be0dd8. Claude and Gemini reviewed the earlier copy. Clinical review of this revision is pending.
+
+## Changes after review
+
+Time last well is 05:45, onset 06:00, MRI by noon. Kattah Results identify 8 false-negative MRIs among 69 ischemic strokes, 8–48 hours after onset. GRACE-3 recommendations 2–7 limit bedside use by syndrome and training. A normal CT cannot clear this exam. Added the hearing comparison and a new original figure of the excitatory route to left VI and right III. This avoids a misleading reticular formation label in the older artwork. Corrected stroke imaging discussion checked against pp. e53 and e55.
 
 ## Resident route
 
@@ -20,7 +24,7 @@ The 1988 experiment measured compensation after nerve section. The 2009 cohort t
 
 ## Reader and technical checks
 
-Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. Print and figure checks are separate from clinician review.
 
 ## Next clinical read
 

@@ -40,11 +40,11 @@ The infusion has a stop time. The brain never got a copy of the order.
 
 ## What changed on the tracing? {#signal}
 
-The [ICU EEG](icu-eeg.md) fellow opens the video and the raw tracing together. Mark the moment the nurse speaks. There is a brief change in background frequency across multiple leads. It happens again. A frontopolar blink or a mouthful of muscle artifact would make a terrible substitute. Reactivity has to survive that distinction. [@3]
+The [ICU EEG](icu-eeg.md) fellow opens the video and the raw tracing together. Mark the moment the nurse speaks. There is a brief change in background frequency across multiple leads. The same change follows each of three trials. We borrowed the three trials from a postarrest EEG consensus. A frontopolar blink or a mouthful of muscle artifact would make a terrible substitute. Reactivity has to survive that distinction. [@3]
 
 {{observation}}
 
-If I say “squeeze” ten times, I’ve made ten attempts at the same exit. What if the exit is the problem? Check for residual paralysis, hearing and language barriers, pain and limb injury. Examine spontaneous movements first. Look for fixation, visual pursuit and reproducible changes on different commands. [@1,2,8]
+If I say “squeeze” ten times, I’ve made ten attempts at the same exit. What if the exit is the problem? Check for residual paralysis, hearing and language barriers, pain and limb injury. Examine spontaneous movements first. Use a mirror to test visual pursuit. Look for fixation and reproducible changes on different commands. [@1,2,8]
 
 <a class="continueCase" href="#return">Try another response channel →</a>
 
@@ -103,7 +103,7 @@ At 7:20, with no new sedative given, the nurse notices brief upward glances. An 
 
 {{recheck}}
 
-He can follow commands now. The team immediately reassesses the unexplained limb deficit and its time course, including the possibility of a brainstem or cervical injury. We have learned when communication was demonstrated. We still don’t know when awareness returned. [@2,8]
+He can follow commands with his eyes. The unexplained loss of limb movement after trauma demands a parallel emergency evaluation. Maintain cervical precautions, alert stroke and trauma teams, and obtain urgent head and neck vascular imaging for a possible basilar occlusion or arterial injury. Assess the brainstem and cervical cord with appropriate imaging as soon as safe. [@8,12] We have learned when communication was demonstrated. We still don’t know when awareness returned. [@2,8]
 
 <a class="continueCase" href="#callback">Call the nurse back →</a>
 
@@ -111,7 +111,7 @@ He can follow commands now. The team immediately reassesses the unexplained limb
 
 > “The EEG changed when you spoke. The reason I think he understands you is that he looked the right way when you changed the instruction. Keep using his eyes. We need to explain the weakness now.”
 
-**Handoff.** Neurology and trauma are evaluating motor pathways now. Record the exact eye commands at the next neuro check and call immediately for lost responses, gaze or pupil change, or any decline. [@1,2]
+**Handoff.** Stroke and trauma teams review the vessels now and coordinate brainstem and cervical imaging. Record the exact eye commands at the next neuro check and call immediately for lost responses, gaze or pupil change, or any decline. [@1,2]
 
 [Return to the call](#call) · [Coma assessment](../neurocritical-care/coma-workup.md#rapid-approach)
 

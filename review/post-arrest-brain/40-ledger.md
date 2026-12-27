@@ -20,11 +20,15 @@ Repeat N20s show transmission but cannot promise independence. Persistent confou
 
 Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
 
+## Review of the first copy
+
+AHA 2025 electrophysiology recommendation 5 is Class 2b, B-NR. NCS designates technically valid bilateral N20 absence a reliable predictor with a weak recommendation. The figure requires corroboration. Muscle artifact makes a recording indeterminate. The repeat study can use brief blockade under ICU safeguards. Paul Results report 93 hours (IQR 70–117) among 56 delayed awakeners and an association with renal insufficiency at admission. This patient has uncertain clearance. The 7.7% estimate is a withdrawal-bias sensitivity analysis. Preserved pupil responses cannot predict good recovery.
+
 Rejected and removed [the retracted 2016 review](https://pubmed.ncbi.nlm.nih.gov/27672440/). Replaced it with [Sandroni et al.](https://pubmed.ncbi.nlm.nih.gov/34705079/). Prognostication timing comes from the AHA and Neurocritical Care Society guidance.
 
 | No. | Source and locator | Evidence scope | Access used |
 |---|---|---|---|
-| 1 | [Hirsch et al. · 2025 · Part 11: Post-Cardiac Arrest Care: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/) · PMID 41122894 · DOI 10.1161/cir.0000000000001375 | AHA 2025 Part 11. See General Considerations for Neuroprognostication and the electrophysiology recommendations. Note the reference point for consolidation. | Issuer recommendation text |
+| 1 | [Hirsch et al. · 2025 · Part 11: Post-Cardiac Arrest Care: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/) · PMID 41122894 · DOI 10.1161/cir.0000000000001375 | AHA 2025 Part 11. See General Considerations for Neuroprognostication and the electrophysiology recommendations. Note the reference point for consolidation. | AHA recommendation tables, General Considerations, Exam, Electrophysiology |
 | 2 | [Rajajee et al. · 2023 · Guidelines for Neuroprognostication in Comatose Adult Survivors of Cardiac Arrest](https://pubmed.ncbi.nlm.nih.gov/36949360/) · PMID 36949360 · DOI 10.1007/s12028-023-01688-3 | Neurocritical Care Society guideline. Good practice statements and predictor table. Note timing, peripheral controls and noise for N20. | Recommendation excerpts and predictor table |
 | 3 | [Paul et al. · 2016 · Delayed awakening after cardiac arrest: prevalence and risk factors in the Parisian registry](https://pubmed.ncbi.nlm.nih.gov/27098348/) · PMID 27098348 · DOI 10.1007/s00134-016-4349-9 | Paris registry study. Methods define delayed awakening relative to sedative cessation. Results give both denominators. | Indexed abstract |
 | 4 | [Cruccu et al. · 2008 · Recommendations for the clinical use of somatosensory-evoked potentials](https://pubmed.ncbi.nlm.nih.gov/18486546/) · PMID 18486546 · DOI 10.1016/j.clinph.2008.03.016 | Clinical neurophysiology recommendations on somatosensory evoked potentials. Recording sites and technical interpretation. | Indexed abstract |
@@ -49,7 +53,7 @@ Citations below follow the rendered paragraphs and figure captions. Follow each 
 | [trace](../../docs/the-long-answer/post-arrest-brain.md#trace) | 4, 5, 2, 1 |
 | [evidence](../../docs/the-long-answer/post-arrest-brain.md#evidence) | 3, 5, 2 |
 | [limit](../../docs/the-long-answer/post-arrest-brain.md#limit) | 2, 6, 1, 7 |
-| [return](../../docs/the-long-answer/post-arrest-brain.md#return) | 2, 5 |
+| [return](../../docs/the-long-answer/post-arrest-brain.md#return) | 1, 2, 4, 5 |
 | [callback](../../docs/the-long-answer/post-arrest-brain.md#callback) | 1, 2 |
 | [rounds](../../docs/the-long-answer/post-arrest-brain.md#rounds) | 2, 4, 1 |
 | [glossary](../../docs/the-long-answer/post-arrest-brain.md#glossary) | Definitions in context |

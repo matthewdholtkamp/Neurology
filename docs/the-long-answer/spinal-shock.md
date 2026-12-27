@@ -5,7 +5,7 @@ template: "physiology.html"
 number: "17"
 updated: "27 December 2026"
 headline: "Reflexes, muscle tone and spinal shock"
-minutes: 10
+minutes: 11
 diagram: "spinal-shock"
 alt: "A muscle spindle sends a signal into the cord. The motor neuron also receives descending input and returns an axon to the muscle."
 caption: "The stretch reflex"
@@ -42,7 +42,9 @@ Localize from the whole examination. Check key muscle groups, pin and light touc
 
 {{observation}}
 
-A pair of fibular nerves would have considerable difficulty arranging a bilateral sensory boundary across the chest. The cord moves up the list. **Spinal shock** describes depressed neurologic activity below an acute lesion. **Neurogenic shock** describes circulatory failure from loss of sympathetic control, often with relative bradycardia. They can coexist. A trauma patient can also be bleeding. Never assign low pressure to the cord until other causes have been sought and treated. [@7,9]
+A pair of fibular nerves would have considerable difficulty arranging a bilateral sensory boundary across the chest. The cord moves up the list. **Spinal shock** describes depressed neurologic activity below an acute lesion. **Neurogenic shock** describes circulatory failure from loss of sympathetic control, often with relative bradycardia. They can coexist. The working level is mid-thoracic. Neurogenic shock was less common below T6 in one trauma cohort and still occurred. Keep looking for hemorrhage. Never assign low pressure to the cord until other causes have been sought and treated. [@7,9]
+
+**After initial resuscitation**, agree on a perfusion plan with trauma and spine teams. For adults with acute traumatic cord injury the 2024 guideline suggests augmenting mean arterial pressure (MAP) to a lower limit of **75–80 mm Hg**, avoiding active augmentation beyond **90–95 mm Hg**, for **3–7 days**. Both recommendations are weak, with very low quality evidence. The upper limit tells us when to stop pushing with pressors. It gives no instruction to lower a naturally higher MAP. [@11]
 
 <a class="continueCase" href="#return">Check the imaging and sacral exam →</a>
 

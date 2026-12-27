@@ -5,7 +5,7 @@ template: "physiology.html"
 number: "15"
 updated: "27 December 2026"
 headline: "How do we know the brain is dead?"
-minutes: 11
+minutes: 12
 diagram: "neurologic-death"
 alt: "Sensory input enters the cord. A local interneuron can recruit a motor axon without an intact route to the brain."
 caption: "A segmental motor circuit"
@@ -72,7 +72,7 @@ If high cervical injury makes the respiratory motor pathway uninterpretable, the
 
 ## What the historical cases establish {#evidence}
 
-The 1968 Harvard report framed the problem around irreversible coma. Clinical practice has since acquired much more exact requirements. In 1984 Ropper described five patients with dramatic arm flexion toward the chest. The report documents how persuasive those movements can look. It supplies no bedside shortcut for identifying the next one. [@1,3,7]
+The 1968 Harvard report framed the problem around irreversible coma. Clinical practice has since acquired much more exact requirements. In 1984 Ropper described five patients with dramatic arm flexion toward the chest. Those movements followed ventilator removal or occurred during apnea testing. Our patient was being turned. It supplies no bedside shortcut for identifying the next one. [@1,3,7]
 
 Later investigators started with people who met criteria and asked how many showed movements. Read the direction of that question carefully.
 
@@ -95,9 +95,13 @@ The unit is a patient. A person can have several patterns. No pattern in this co
 
 First establish the known mechanism, permanence and compatible imaging of a catastrophic injury. Allow the required observation period. Verify temperature and hemodynamic prerequisites, exclude drug effects and paralysis, and address major metabolic confounders. For prior core temperature **≤35.5°C**, wait at least **24 hours after rewarming to ≥36°C** before evaluation. Apply any additional required intervals. Hypothermia also delays drug clearance. [@1,2]
 
-The corrected checklist specifically addresses pentobarbital and clearance of other depressants. A normal dosing interval is inadequate evidence of clearance after hypothermia, organ failure or overdose. Seek toxicology expertise when needed. Ancillary testing cannot bypass hypothermia or high sedative levels. [@1,2]
+In adults maintain **SBP ≥100 and MAP ≥75 mm Hg**, adjusted for the patient’s usual pressure when appropriate. The corrected checklist requires pentobarbital **below 5 µg/mL** if given. Check other CNS depressant levels when available and exclude an effect on the exam. Allow at least five half-lives for those agents, longer with kidney or liver dysfunction, obesity or prior hypothermia. Suspected overdose needs toxicology input. A stopwatch cannot exclude intoxication. Ancillary testing cannot bypass hypothermia or high sedative levels. [@1,2]
 
 A valid clinical determination requires coma without brain-mediated responses, absent required brainstem reflexes and demonstration of apnea under prescribed conditions. Qualified clinicians perform all components possible, including formal apnea testing when safe. A ventilator display alone cannot demonstrate the absence of respiratory drive. [@1]
+
+**Read the adult apnea result as a conjunction.** With no chronic CO₂ retention, require no respiratory effort, arterial pH <7.30, PaCO₂ ≥60 mm Hg **and** a rise ≥20 mm Hg from the pretest baseline. With known chronic retention, use the known elevated premorbid baseline for the rise. If chronic retention is suspected and that baseline is unknown, use the pretest value and also obtain required ancillary testing if the apnea findings otherwise qualify. [@1]
+
+Stop for any spontaneous breath. Abort for pressure below either required minimum despite support, progressive desaturation below 85% or an arrhythmia with hemodynamic instability. An incomplete test cannot count as proof of apnea. Follow the full protocol for prerequisites, repeat testing, ancillary indications and ECMO. [@1,2]
 
 When an indicated ancillary test is necessary, US options include conventional four-vessel catheter angiography, appropriate radionuclide perfusion studies and, in adults, transcranial Doppler. EEG samples cortical electrical activity and cannot evaluate all brainstem function. EEG, CTA and MRI/MRA are unacceptable substitutes under this guideline. An equivocal ancillary result cannot support declaration. [@1]
 

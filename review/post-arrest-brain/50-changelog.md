@@ -1,6 +1,10 @@
 # Chapter 14 · The injured brain after cardiac arrest · Changes
 
-27 December 2026 · First local draft, based on d36947b. No publication or clinical sign-off.
+27 December 2026 · Local revision of draft 5b6026c, based on 0be0dd8. Claude and Gemini reviewed the earlier copy. Clinical review of this revision is pending.
+
+## Changes after review
+
+AHA 2025 electrophysiology recommendation 5 is Class 2b, B-NR. NCS designates technically valid bilateral N20 absence a reliable predictor with a weak recommendation. The figure requires corroboration. Muscle artifact makes a recording indeterminate. The repeat study can use brief blockade under ICU safeguards. Paul Results report 93 hours (IQR 70–117) among 56 delayed awakeners and an association with renal insufficiency at admission. This patient has uncertain clearance. The 7.7% estimate is a withdrawal-bias sensitivity analysis. Preserved pupil responses cannot predict good recovery.
 
 ## Resident route
 
@@ -20,7 +24,7 @@ Thu noon is 72 h from ROSC, 36 h from rewarming, 30 h from sedation cessation. S
 
 ## Reader and technical checks
 
-Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. Print and figure checks are separate from clinician review.
 
 ## Next clinical read
 

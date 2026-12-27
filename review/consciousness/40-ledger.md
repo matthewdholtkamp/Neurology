@@ -20,11 +20,15 @@ Reproducible gaze communication despite failed hand commands. Check hearing, eye
 
 Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
 
+## Review of the first copy
+
+Eye commands after trauma now prompt explicit cervical precautions, emergency vascular evaluation and brainstem and cervical assessment. The CTA rationale comes from expanded Denver criteria, including a focal deficit or exam unexplained by head CT. The three EEG trials borrow a postarrest method, with the population named. Mirror pursuit follows the EAN recommendations.
+
 | No. | Source and locator | Evidence scope | Access used |
 |---|---|---|---|
 | 1 | [Kondziella et al. · 2020 · European Academy of Neurology guideline on the diagnosis of coma and other disorders of consciousness](https://pubmed.ncbi.nlm.nih.gov/32090418/) · PMID 32090418 · DOI 10.1111/ene.14151 | Acute examination and complementary methods. Separate recommendations for later serial assessments from the initial ICU exam. | Indexed abstract |
 | 2 | [Karpenko et al. · 2021 · Diagnosis of Coma](https://pubmed.ncbi.nlm.nih.gov/33218655/) · PMID 33218655 · DOI 10.1016/j.emc.2020.09.009 | Clinical review of coma. Initial stabilization, examination and the reversible differential. | Indexed abstract |
-| 3 | [Admiraal et al. · 2018 · International consensus on EEG reactivity testing after cardiac arrest: Towards standardization](https://pubmed.ncbi.nlm.nih.gov/30056156/) · PMID 30056156 · DOI 10.1016/j.resuscitation.2018.07.025 | Postarrest expert consensus on EEG reactivity. Definition and artifacts only. No prognosis extrapolated here. | Indexed abstract |
+| 3 | [Admiraal et al. · 2018 · International consensus on EEG reactivity testing after cardiac arrest: Towards standardization](https://pubmed.ncbi.nlm.nih.gov/30056156/) · PMID 30056156 · DOI 10.1016/j.resuscitation.2018.07.025 | Postarrest expert consensus on EEG reactivity. Repetition, definition and artifacts. No prognosis extrapolated here. | Indexed abstract |
 | 4 | [Moruzzi et al. · 1949 · Brain stem reticular formation and activation of the EEG](https://pubmed.ncbi.nlm.nih.gov/18421835/) · PMID 18421835 · DOI 10.1016/0013-4694(49)90219-9 | Original stimulation experiment. Read the numbered observations and the more tentative final hypothesis separately. | Indexed abstract |
 | 5 | [Parvizi et al. · 2003 · Neuroanatomical correlates of brainstem coma](https://pubmed.ncbi.nlm.nih.gov/12805123/) · PMID 12805123 · DOI 10.1093/brain/awg166 | Human lesion overlap in brainstem coma. Anatomic association cannot identify a single necessary nucleus. | Indexed abstract |
 | 6 | [Claassen et al. · 2019 · Detection of Brain Activation in Unresponsive Patients with Acute Brain Injury](https://pubmed.ncbi.nlm.nih.gov/31242361/) · PMID 31242361 · DOI 10.1056/nejmoa1812757 | Prospective acute brain injury cohort. Methods and Results report command-related activation and subsequent behavioral responses. | Indexed abstract |
@@ -33,6 +37,7 @@ Checked the listed records against Europe PMC core publication types and notice 
 | 9 | [Taran et al. · 2023 · The reticular activating system: a narrative review of discovery, evolving understanding, and relevance to current formulations of brain death](https://pubmed.ncbi.nlm.nih.gov/37155119/) · PMID 37155119 · DOI 10.1007/s12630-023-02421-6 | Historical review of the ascending system and its distributed projections. Anatomy only here. | Indexed abstract |
 | 10 | [Bodien et al. · 2024 · Cognitive Motor Dissociation in Disorders of Consciousness](https://pubmed.ncbi.nlm.nih.gov/39141852/) · PMID 39141852 · DOI 10.1056/nejmoa2400645 | Bodien multicenter study. Compare task results in participants with and without observable command responses. See timing relative to injury. | Indexed abstract |
 | 11 | [Massimini et al. · 2005 · Breakdown of cortical effective connectivity during sleep](https://pubmed.ncbi.nlm.nih.gov/16195466/) · PMID 16195466 · DOI 10.1126/science.1117256 | Human stimulation study. Compare the initial local premotor response with its spread during wakefulness and non-REM sleep. | Indexed abstract |
+| 12 | [Brommeland et al. · 2018 · Best practice guidelines for blunt cerebrovascular injury (BCVI)](https://pubmed.ncbi.nlm.nih.gov/30373641/) · PMID 30373641 · DOI 10.1186/s13049-018-0559-1 | Blunt cerebrovascular injury guideline, expanded Denver criteria and CT angiography. Focal deficits or an examination unexplained by head CT trigger investigation. | Guideline, expanded Denver table and imaging recommendations |
 
 
 
@@ -50,7 +55,7 @@ Citations below follow the rendered paragraphs and figure captions. Follow each 
 | [travel](../../docs/the-long-answer/consciousness.md#travel) | 11 |
 | [evidence](../../docs/the-long-answer/consciousness.md#evidence) | 4, 7, 6 |
 | [limit](../../docs/the-long-answer/consciousness.md#limit) | 6, 10, 1 |
-| [return](../../docs/the-long-answer/consciousness.md#return) | 1, 8, 2 |
+| [return](../../docs/the-long-answer/consciousness.md#return) | 1, 8, 12, 2 |
 | [callback](../../docs/the-long-answer/consciousness.md#callback) | 1, 2 |
 | [rounds](../../docs/the-long-answer/consciousness.md#rounds) | 1, 8, 3 |
 | [glossary](../../docs/the-long-answer/consciousness.md#glossary) | Definitions in context |

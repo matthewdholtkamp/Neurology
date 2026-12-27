@@ -1,6 +1,10 @@
 # Chapter 20 · Neuromuscular respiratory failure · Changes
 
-27 December 2026 · First local draft, based on d36947b. No publication or clinical sign-off.
+27 December 2026 · Local revision of draft 5b6026c, based on 0be0dd8. Claude and Gemini reviewed the earlier copy. Clinical review of this revision is pending.
+
+## Changes after review
+
+Rieder Methods tested VC below 20 and 13 mL/kg across ten episodes in five people. Thieben reports 55 admissions in 42 patients. The decline was in maximal inspiratory pressure strength and the associated endpoint included noninvasive support. Only the abstract was available. A 30% fall from 50 to 35 cm H₂O in magnitude and from 2.0 to 1.4 L in volume illustrates the distinction. The small mask series cannot set an intubation cutoff. Fu’s anesthetic exposures differed in duration. The early GBS intervention allowed a mask when swallowing was intact.
 
 ## Resident route
 
@@ -14,13 +18,13 @@ Drowsiness, secretion retention and worsening ventilation justify immediate airw
 
 ## Evidence challenge
 
-Oxygen masking was studied perioperatively. The 20/30/40 associations were reported in severe GBS. The small MG series did not validate a standalone threshold.
+Oxygen masking was studied perioperatively. The 20/30/40 associations were reported in severe GBS. The larger MG cohort used a different predictor and endpoint. See the comparison in the change record.
 
 At fixed 6 L/min total, effective ventilation is 4.2, 3.0 or 2.4 L/min. 40 × 4.2/2.4 = 70 mm Hg. VC fell by 0.8/2.1 ≈ 38% with a possible leak.
 
 ## Reader and technical checks
 
-Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. Print and figure checks are separate from clinician review.
 
 ## Next clinical read
 

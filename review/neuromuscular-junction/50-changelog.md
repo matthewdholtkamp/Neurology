@@ -1,6 +1,10 @@
 # Chapter 19 · The neuromuscular junction and its remarkably small margin for error · Changes
 
-27 December 2026 · First local draft, based on d36947b. No publication or clinical sign-off.
+27 December 2026 · Local revision of draft 5b6026c, based on 0be0dd8. Claude and Gemini reviewed the earlier copy. Clinical review of this revision is pending.
+
+## Changes after review
+
+Distinguished expert preference for exchange speed from trial comparisons. Anesthesia and crisis references support the blocker, secretion and steroid precautions. Elective anesthetic doses were not extrapolated to crisis. The proposed facial cutoffs differ from the historical 10% shown. Two of three donors impaired transmission. The 2020 update accompanies the 2016 crisis guidance. The stroke notice does not change this referral decision.
 
 ## Resident route
 
@@ -20,7 +24,7 @@ The receptor assay measures binding. The decrement measures summed firing. The p
 
 ## Reader and technical checks
 
-Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. Print and figure checks are separate from clinician review.
 
 ## Next clinical read
 

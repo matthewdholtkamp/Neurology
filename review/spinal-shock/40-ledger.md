@@ -20,6 +20,10 @@ Preserved deep anal pressure changes completeness assessment without restoring a
 
 Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
 
+## Review of the first copy
+
+Hiersemenzel reported serial human recordings. Taylor’s cohort found less frequent neurogenic shock below T6, with cases still present. The 2024 guideline recommendations for pressure and duration are both weak and rest on very low quality evidence. The upper limit applies to active augmentation. Trauma resuscitation and hemorrhage evaluation come first.
+
 | No. | Source and locator | Evidence scope | Access used |
 |---|---|---|---|
 | 1 | [NICE · 2016 · Spinal injury. Assessment and initial management (NG41)](https://www.nice.org.uk/guidance/ng41/chapter/Recommendations#diagnostic-imaging) | NG41 recommendations 1.5.6–1.5.7. Adult imaging after trauma and neurologic abnormality attributable to the cord. | Issuer recommendations 1.5.6–7 |
@@ -31,8 +35,8 @@ Checked the listed records against Europe PMC core publication types and notice 
 | 7 | [Ditunno et al. · 2004 · Spinal shock revisited: a four-phase model](https://pubmed.ncbi.nlm.nih.gov/15037862/) · PMID 15037862 · DOI 10.1038/sj.sc.3101603 | Historical review and proposed four-phase model. A framework for mechanisms rather than a clinical calendar. | Indexed abstract |
 | 8 | [Previnaire JG · 2018 · The importance of the bulbocavernosus reflex](https://pubmed.ncbi.nlm.nih.gov/29423307/) · PMID 29423307 · DOI 10.1038/s41394-017-0012-0 | Commentary on the bulbocavernosus reflex and its distinction from voluntary sacral motor function. | Indexed abstract |
 | 9 | [Taylor et al. · 2017 · Presentation of neurogenic shock within the emergency department](https://pubmed.ncbi.nlm.nih.gov/27697845/) · PMID 27697845 · DOI 10.1136/emermed-2016-205780 | Emergency department cohort. Neurogenic shock could develop after initially normal hemodynamics. | Indexed abstract |
-| 10 | [Hiersemenzel et al. · 2000 · From spinal shock to spasticity: neuronal adaptations to a spinal cord injury](https://pubmed.ncbi.nlm.nih.gov/10762496/) · PMID 10762496 · DOI 10.1212/wnl.54.8.1574 | Mechanistic review of neuronal adaptations between spinal shock and later spasticity. | Indexed abstract |
-| 11 | [Kwon et al. · 2024 · A Clinical Practice Guideline for the Management of Patients With Acute Spinal Cord Injury: Recommendations on Hemodynamic Management](https://pubmed.ncbi.nlm.nih.gov/38526923/) · PMID 38526923 · DOI 10.1177/21925682231202348 | Hemodynamic management guideline. Avoid secondary hypoperfusion after acute traumatic injury. Use specialist protocols for support. | Indexed abstract |
+| 10 | [Hiersemenzel et al. · 2000 · From spinal shock to spasticity: neuronal adaptations to a spinal cord injury](https://pubmed.ncbi.nlm.nih.gov/10762496/) · PMID 10762496 · DOI 10.1212/wnl.54.8.1574 | Original serial human electrophysiology study. Compare early F-waves, H-reflexes and flexor reflexes during recovery. | Indexed abstract |
+| 11 | [Kwon et al. · 2024 · A Clinical Practice Guideline for the Management of Patients With Acute Spinal Cord Injury: Recommendations on Hemodynamic Management](https://pubmed.ncbi.nlm.nih.gov/38526923/) · PMID 38526923 · DOI 10.1177/21925682231202348 | Hemodynamic management guideline. Avoid secondary hypoperfusion after acute traumatic injury. Use specialist protocols for support. | Recommendations on MAP and duration |
 | 12 | [Ellrich et al. · 1998 · The Hoffmann reflex of human plantar foot muscles](https://pubmed.ncbi.nlm.nih.gov/9585326/) · PMID 9585326 · DOI 10.1002/(sici)1097-4598(199806)21:6<732::aid-mus4>3.0.co;2-8 | Human plantar muscle recordings. Moving the stimulus distally changed the latency of the M-wave and H-reflex in opposite directions. | Indexed abstract |
 
 
@@ -46,7 +50,7 @@ Citations below follow the rendered paragraphs and figure captions. Follow each 
 | Section | Notes in reading order |
 |---|---|
 | [call](../../docs/the-long-answer/spinal-shock.md#call) | 1, 2, 9, 11 |
-| [signal](../../docs/the-long-answer/spinal-shock.md#signal) | 3, 7, 9 |
+| [signal](../../docs/the-long-answer/spinal-shock.md#signal) | 3, 7, 9, 11 |
 | [mechanism](../../docs/the-long-answer/spinal-shock.md#mechanism) | 4, 5, 7, 10 |
 | [evidence](../../docs/the-long-answer/spinal-shock.md#evidence) | 7, 6, 5 |
 | [entry](../../docs/the-long-answer/spinal-shock.md#entry) | 4, 5, 12, 3, 6 |

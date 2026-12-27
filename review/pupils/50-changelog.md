@@ -1,12 +1,16 @@
 # Chapter 12 · The pupils and the machinery behind them · Changes
 
-27 December 2026 · First local draft, based on d36947b. No publication or clinical sign-off.
+27 December 2026 · Local revision of draft 5b6026c, based on 0be0dd8. Claude and Gemini reviewed the earlier copy. Clinical review of this revision is pending.
+
+## Changes after review
+
+The link now opens the ACR Horner narrative, Variant 1. It explains extending the CTA field through the carina. The dilation-lag series involved stable disease. The decision to image an isolated new third nerve palsy at presentation is attributed to Patel and Burdon’s concluding recommendation. This is an explicit clinical stance where expert approaches differ.
 
 ## Resident route
 
 “One pupil is bigger. Which one is abnormal?”
 
-Check consciousness, eye movements, lids and light reactions immediately. New anisocoria with declining arousal or a new focal deficit is an emergency. Escalate now for intracranial compression or stroke. A new third nerve palsy needs urgent aneurysm evaluation even if the pupil reacts. Acute painful Horner syndrome needs urgent vascular imaging of the head and neck. (sources 1, 2, 6, 8)
+Check consciousness, eye movements, lids and light reactions immediately. New anisocoria with declining arousal or a new focal deficit is an emergency. Escalate now for intracranial compression or stroke. A new third nerve palsy needs urgent aneurysm evaluation even if the pupil reacts. Acute painful Horner syndrome needs urgent vascular imaging of the head and neck. (sources 1, 2, 6, 8, 10)
 
 “It’s the smaller left one. It fell behind when we turned off the lights. The scan shows a tear in the artery on that side. Keep checking his exam with the stroke team. Call immediately for any new vision, speech or limb change.”
 
@@ -20,7 +24,7 @@ Right minus left in millimeters gives 0.5, 3 and 1. Early minus late gap = 2 mm.
 
 ## Reader and technical checks
 
-Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. Print and figure checks are separate from clinician review.
 
 ## Next clinical read
 

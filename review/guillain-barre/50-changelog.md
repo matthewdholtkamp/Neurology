@@ -1,6 +1,10 @@
 # Chapter 18 · How peripheral nerves fail — Guillain-Barré syndrome · Changes
 
-27 December 2026 · First local draft, based on d36947b. No publication or clinical sign-off.
+27 December 2026 · Local revision of draft 5b6026c, based on 0be0dd8. Claude and Gemini reviewed the earlier copy. Clinical review of this revision is pending.
+
+## Changes after review
+
+First-week electrodiagnostic criteria were rarely satisfied before day five in Gordon’s series. Reconsider a nadir within 24 hours. EAN/PNS supports mEGRIS for risk assessment and grades oral and IV steroid recommendations differently. The airway warning is supported by cases of cardiac arrest after succinylcholine. Case reports cannot define a risk-free interval after recovery.
 
 ## Resident route
 
@@ -20,7 +24,7 @@ Human CSF timing, rat internodal currents and serial human motor recordings answ
 
 ## Reader and technical checks
 
-Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. Print and figure checks are separate from clinician review.
 
 ## Next clinical read
 

@@ -28,7 +28,7 @@ study_sections:
 
 ## “One pupil is bigger. Which one is abnormal?” {#call}
 
-**Check consciousness, eye movements, lids and light reactions immediately.** New anisocoria with declining arousal or a new focal deficit is an emergency. Escalate now for intracranial compression or stroke. A new third nerve palsy needs urgent aneurysm evaluation even if the pupil reacts. Acute painful Horner syndrome needs urgent vascular imaging of the head and neck. [@1,2,6,8]
+**Check consciousness, eye movements, lids and light reactions immediately.** New anisocoria with declining arousal or a new focal deficit is an emergency. Escalate now for intracranial compression or stroke. A new third nerve palsy needs urgent aneurysm evaluation even if the pupil reacts. Acute painful Horner syndrome needs urgent vascular imaging of the head and neck. [@1,2,6,8,10]
 
 At 9:10 a man in the ED points to a new ache behind his left eye that extends down his neck. His wife noticed something odd about his eyes over breakfast. The nurse is worried about the **big right pupil**. He is alert, speech is clear and both eyes move fully. The left upper lid sits a little low.
 
@@ -42,7 +42,7 @@ In the bright room both pupils constrict. Ask him to look at a distant target so
 
 {{observation}}
 
-The right pupil had an assignment. It did it. The left pupil barely dilated. Coupled with subtle left ptosis and new ipsilateral pain, that’s enough to act. The ED orders urgent CTA head and neck and alerts the stroke team. No one waits for drops, photographs or another trial in the dark. [@1,2]
+The right pupil had an assignment. It did it. The left pupil barely dilated. Coupled with subtle left ptosis and new ipsilateral pain, that’s enough to act. The ED alerts the stroke team and orders urgent CTA head and neck. Tell radiology this is Horner syndrome so coverage extends down to the carina. No one waits for drops, photographs or another trial in the dark. [@1,2]
 
 <a class="continueCase" href="#return">See what happens while imaging is arranged →</a>
 
@@ -70,11 +70,11 @@ Imagine a neutral-density filter over the good eye. It cuts the stronger input a
 
 Descriptions of this syndrome accumulated across several observers long before anyone could obtain an infrared recording at the bedside. Our eponym outperformed our memory of who described what. The modern question is whether the same observer can find the sign twice. [@7]
 
-Crippa and colleagues compared 15 patients with unilateral Horner syndrome and 16 with physiologic anisocoria. Each had four recordings in darkness. Read both bars as counts from the **same 15 affected patients**. [@4]
+Crippa and colleagues compared 15 patients with stable unilateral Horner syndrome and 16 with physiologic anisocoria. Each had four recordings in darkness. Read both bars as counts from the **same 15 affected patients**. [@4]
 
 {{study}}
 
-Two patients never met the study definition. A single negative check has even less authority to cancel our scan.
+Two never met the lag threshold. The study cannot establish sensitivity in the first hours of an acute dissection. Keep the scan. [@4]
 
 <details class="dig evidence" markdown="1">
 <summary>What exactly counted as lag?</summary>
@@ -89,7 +89,7 @@ The study used at least 0.4 mm change in anisocoria between those times. This is
 
 ## When the large pupil is the problem {#limit}
 
-If the asymmetry increases in **bright** light, scrutinize the larger pupil’s constriction. Look for ptosis, impaired adduction or vertical movement, prior eye surgery, iris injury and topical exposures. A painful partial third nerve palsy can precede a fully dilated pupil. Do not use pupil sparing to defer emergency evaluation. [@6]
+If the asymmetry increases in **bright** light, scrutinize the larger pupil’s constriction. Look for ptosis, impaired adduction or vertical movement, prior eye surgery, iris injury and topical exposures. A painful partial third nerve palsy can precede a fully dilated pupil. Imaging practices vary in selected complete, pupil-sparing cases with vascular risk factors. Here we favor imaging a new third nerve palsy at presentation, even with a reactive pupil. A missed aneurysm is too expensive a way to test the rule. [@6,10]
 
 Apraclonidine may dilate a denervated pupil through increased adrenergic responsiveness. Sensitivity changes take time. An early negative test cannot clear a newly symptomatic carotid, and a positive test cannot specify where along the pathway the trouble lies. [@3,5]
 

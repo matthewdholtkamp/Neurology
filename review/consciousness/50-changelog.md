@@ -1,6 +1,10 @@
 # Chapter 11 · What actually makes you conscious? · Changes
 
-27 December 2026 · First local draft, based on d36947b. No publication or clinical sign-off.
+27 December 2026 · Local revision of draft 5b6026c, based on 0be0dd8. Claude and Gemini reviewed the earlier copy. Clinical review of this revision is pending.
+
+## Changes after review
+
+Eye commands after trauma now prompt explicit cervical precautions, emergency vascular evaluation and brainstem and cervical assessment. The CTA rationale comes from expanded Denver criteria, including a focal deficit or exam unexplained by head CT. The three EEG trials borrow a postarrest method, with the population named. Mirror pursuit follows the EAN recommendations.
 
 ## Resident route
 
@@ -20,7 +24,7 @@ Acute EEG 16 + 88 = 104. Multicenter sample 60/241 versus 43/112. Different time
 
 ## Reader and technical checks
 
-Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. Print and figure checks are separate from clinician review.
 
 ## Next clinical read
 

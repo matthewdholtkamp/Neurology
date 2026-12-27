@@ -20,17 +20,22 @@ Repeat observation can miss lag. The pain and ptosis still merit urgent head and
 
 Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
 
+## Review of the first copy
+
+The link now opens the ACR Horner narrative, Variant 1. It explains extending the CTA field through the carina. The dilation-lag series involved stable disease. The decision to image an isolated new third nerve palsy at presentation is attributed to Patel and Burdon’s concluding recommendation. This is an explicit clinical stance where expert approaches differ.
+
 | No. | Source and locator | Evidence scope | Access used |
 |---|---|---|---|
-| 1 | [ACR · 2025 · Horner syndrome](https://acsearch.acr.org/docs/3195156/Narrative/) | Variant 1. Adult acute painful or traumatic Horner syndrome. Check which imaging includes the neck. | Issuer criteria, variant 1 |
+| 1 | [ACR · 2025 · Horner syndrome](https://gravitas.acr.org/ACPortal/TopicNarrativePdf?topicId=337) | Variant 1. Adult acute painful or traumatic Horner syndrome. See CTA head and neck and the inferior coverage recommendation. | Issuer narrative PDF, Variant 1 and scan coverage |
 | 2 | [Yaghi et al. · 2024 · Treatment and Outcomes of Cervical Artery Dissection in Adults: A Scientific Statement From the American Heart Association](https://pubmed.ncbi.nlm.nih.gov/38299330/) · PMID 38299330 · DOI 10.1161/str.0000000000000457 | AHA scientific statement on cervical artery dissection in adults. Vascular consequences and diagnostic uncertainty. | Indexed abstract |
 | 3 | [Kanagalingam et al. · 2015 · Horner syndrome: clinical perspectives](https://pubmed.ncbi.nlm.nih.gov/28539793/) · PMID 28539793 · DOI 10.2147/eb.s63633 | Clinical review. Anatomy of the three sympathetic neurons, examination in darkness and pharmacology. | Clinical review excerpts |
 | 4 | [Crippa et al. · 2007 · Pupillary dilation lag is intermittently present in patients with a stable oculosympathetic defect (Horner syndrome)](https://pubmed.ncbi.nlm.nih.gov/17386292/) · PMID 17386292 · DOI 10.1016/j.ajo.2006.10.049 | Methods and Results. Four dark recordings per subject. Lag varied even in established unilateral Horner syndrome. | Indexed abstract |
 | 5 | [Bremner F · 2019 · Apraclonidine Is Better Than Cocaine for Detection of Horner Syndrome](https://pubmed.ncbi.nlm.nih.gov/30804875/) · PMID 30804875 · DOI 10.3389/fneur.2019.00055 | Retrospective pharmacologic testing series. See caveats about testing soon after onset and differences in lighting. | Indexed abstract |
-| 6 | [Alhamami MA · 2026 · Modern management of third nerve palsy: neuroimaging triage and surgical rehabilitation](https://pubmed.ncbi.nlm.nih.gov/43022733/) · PMID 43022733 · DOI 10.3389/fneur.2026.1971851 | Review of acute third nerve palsy. Vascular imaging and the limits of relying on pupil involvement. | Indexed abstract |
+| 6 | [Alhamami MA · 2026 · Modern management of third nerve palsy: neuroimaging triage and surgical rehabilitation](https://pubmed.ncbi.nlm.nih.gov/43022733/) · PMID 43022733 · DOI 10.3389/fneur.2026.1971851 | Review of acute third nerve palsy. Vascular imaging and the limits of relying on pupil involvement. | Narrative review and triage summary |
 | 7 | [Abbas et al. · 2015 · Johann Friedrich Horner and the Repeated Discovery of Oculosympathoparesis: Whose Syndrome Is It?](https://pubmed.ncbi.nlm.nih.gov/26280826/) · PMID 26280826 · DOI 10.1227/neu.0000000000000832 | Historical account of repeated descriptions of the constellation now bearing Horner’s name. | Indexed abstract |
 | 8 | [Karpenko et al. · 2021 · Diagnosis of Coma](https://pubmed.ncbi.nlm.nih.gov/33218655/) · PMID 33218655 · DOI 10.1016/j.emc.2020.09.009 | Emergency assessment of impaired consciousness. A change in arousal changes the urgency and differential. | Indexed abstract |
 | 9 | [Cox TA · 1986 · Pupillography of a relative afferent pupillary defect](https://pubmed.ncbi.nlm.nih.gov/3953726/) · PMID 3953726 · DOI 10.1016/0002-9394(86)90827-5 | Pupillography during alternating light. See the comparison of initial direct and consensual constriction in the same eye. | Indexed abstract |
+| 10 | [Patel et al. · 2022 · Isolated third cranial nerve palsies-modern management principles](https://pubmed.ncbi.nlm.nih.gov/33323979/) · PMID 33323979 · DOI 10.1038/s41433-020-01349-1 | Patel and Burdon. Their recommendation for all isolated third nerve palsies at presentation is an expert position. See the final paragraph. | Concluding recommendations in article |
 
 
 
@@ -42,12 +47,12 @@ Citations below follow the rendered paragraphs and figure captions. Follow each 
 
 | Section | Notes in reading order |
 |---|---|
-| [call](../../docs/the-long-answer/pupils.md#call) | 1, 2, 6, 8 |
+| [call](../../docs/the-long-answer/pupils.md#call) | 1, 2, 6, 8, 10 |
 | [signal](../../docs/the-long-answer/pupils.md#signal) | 3, 4, 1, 2 |
 | [mechanism](../../docs/the-long-answer/pupils.md#mechanism) | 3, 6, 2, 4 |
 | [swing](../../docs/the-long-answer/pupils.md#swing) | 9 |
 | [evidence](../../docs/the-long-answer/pupils.md#evidence) | 7, 4 |
-| [limit](../../docs/the-long-answer/pupils.md#limit) | 6, 3, 5 |
+| [limit](../../docs/the-long-answer/pupils.md#limit) | 6, 10, 3, 5 |
 | [return](../../docs/the-long-answer/pupils.md#return) | 1, 2, 4 |
 | [callback](../../docs/the-long-answer/pupils.md#callback) | 1, 2 |
 | [rounds](../../docs/the-long-answer/pupils.md#rounds) | 3, 6, 9 |

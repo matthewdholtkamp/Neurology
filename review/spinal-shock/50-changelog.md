@@ -1,6 +1,10 @@
 # Chapter 17 · Reflexes, muscle tone and spinal shock · Changes
 
-27 December 2026 · First local draft, based on d36947b. No publication or clinical sign-off.
+27 December 2026 · Local revision of draft 5b6026c, based on 0be0dd8. Claude and Gemini reviewed the earlier copy. Clinical review of this revision is pending.
+
+## Changes after review
+
+Hiersemenzel reported serial human recordings. Taylor’s cohort found less frequent neurogenic shock below T6, with cases still present. The 2024 guideline recommendations for pressure and duration are both weak and rest on very low quality evidence. The upper limit applies to active augmentation. Trauma resuscitation and hemorrhage evaluation come first.
 
 ## Resident route
 
@@ -20,7 +24,7 @@ Serial observations challenge a uniform order of reflex return. Distal stimulati
 
 ## Reader and technical checks
 
-Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. These checks are not independent clinical review.
+Separate section labels from the teaching questions. Each route goes from call to first observation to recheck to callback. The evidence disclosure can stay closed. The local browser pass exercised a 320 px phone, a 390 px phone in dark mode and a 1360 px desktop, source dialogs, illustration enlargement and three model states. Print retains all three. Print and figure checks are separate from clinician review.
 
 ## Next clinical read
 

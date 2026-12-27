@@ -37,7 +37,7 @@ A man who walked into urgent care yesterday now needs two people to stand. Tingl
 
 ## The clock starts with weakness {#signal}
 
-Record three dates separately. The gastrointestinal illness, the first abnormal sensation and the first objective motor difficulty need not coincide. For the study we’re about to use, count from **weakness onset**. Ask whether he can walk independently today, how far he got yesterday and what he could do at breakfast. [@1,3]
+Record three dates separately. The gastrointestinal illness, the first abnormal sensation and the first objective motor difficulty need not coincide. For the study we’re about to use, count from **weakness onset**. If he reaches maximum disability within 24 hours, revisit alternatives urgently, including cord disease. Ask whether he can walk independently today, how far he got yesterday and what he could do at breakfast. [@1,2,3]
 
 {{observation}}
 
@@ -80,7 +80,7 @@ A research cell-count boundary is especially hazardous when copied into a clinic
 
 [Read the first-week series and compare the single sign with the full classification.](https://pubmed.ncbi.nlm.nih.gov/11405806/) [@5]
 
-<div class="paired"><div><b>One abnormality</b>The H-reflex was absent in 30 of 31 patients.</div><div><b>Definite classification</b>Only 17 of 31 met definite electrodiagnostic criteria on that early evaluation.</div></div>
+<div class="paired"><div><b>One abnormality</b>The H-reflex was absent in 30 of 31 patients.</div><div><b>Definite classification</b>Only 17 of 31 met definite criteria. That classification was uncommon before day five. He is on day two.</div></div>
 
 The electrically evoked reflex samples a long sensory and motor circuit. Its absence is sensitive in this selected series and nonspecific in an unselected patient. Repeat electrodiagnostic testing if the first study is equivocal and suspicion persists. [@2,5]
 
@@ -90,11 +90,13 @@ The electrically evoked reflex samples a long sensory and motor circuit. Its abs
 
 Kokubun and colleagues followed motor responses in 18 patients with acute motor axonal neuropathy. Some blocks reversed and others accompanied axonal degeneration. Rapid resolution without the expected evolution of demyelinating changes suggests reversible nodal failure. The first tracing is a particularly ambitious place to predict the duration of rehabilitation. [@6]
 
-For patients unable to walk unaided, the EAN/PNS guideline recommends IV immunoglobulin within two weeks of weakness onset or plasma exchange within four weeks. See the guideline for later presentations and ambulatory patients with severe progression. Choose with neurology based on risks and availability. Routine immediate sequential exchange and IVIG has no demonstrated advantage. Corticosteroids are ineffective for typical GBS. [@1,2,7]
+For patients unable to walk unaided, the EAN/PNS guideline recommends IV immunoglobulin within two weeks of weakness onset or plasma exchange within four weeks. See the guideline for later presentations and ambulatory patients with severe progression. Choose with neurology based on risks and availability. Routine immediate sequential exchange and IVIG has no demonstrated advantage. The guideline recommends against oral corticosteroids and gives a weaker recommendation against IV corticosteroids. [@1,2,7]
 
 ## The voice changes before the protein {#return}
 
-The ICU team evaluates him at noon. An hour later his cough is weaker and he pauses mid-sentence. The team escalates airway assessment immediately. His blood pressure is fluctuating. Serial respiratory mechanics and rhythm monitoring continue while treatment starts. [@1,2,8]
+The ICU team evaluates him at noon. An hour later his cough is weaker and he pauses mid-sentence. The team escalates airway assessment immediately. His blood pressure is fluctuating. Tell the airway team **suspected GBS, avoid succinylcholine**. Denervation can produce life-threatening hyperkalemia, and dysautonomia can destabilize pressure and rhythm. [@2,10,11]
+
+Use the modified Erasmus GBS Respiratory Insufficiency Score (mEGRIS) to estimate the risk of needing ventilation. A low estimate cannot clear a weakening cough. Serial respiratory mechanics and rhythm monitoring continue while treatment starts. [@1,2,8]
 
 {{recheck}}
 

@@ -42,7 +42,7 @@ The family’s arithmetic is impeccable. The trouble is that the ICU has started
 
 {{observation}}
 
-The Neurocritical Care Society advises waiting at least 72 hours after return of spontaneous circulation when hypothermia wasn’t used, or 72 hours after rewarming when it was. The 2025 AHA guidance places consolidation at least 72 hours after normothermia and discontinuation of sedatives. In this case **Saturday at 6 a.m.** is the earliest planned synthesis under that latter approach. Residual drug effect or other confounders can push it later. Schedule updates in the meantime. [@1,2]
+The Neurocritical Care Society advises waiting at least 72 hours after return of spontaneous circulation without therapeutic hypothermia, or 72 hours after rewarming if the treatment goal was below 36.5°C. The 2025 AHA guidance places consolidation at least 72 hours after normothermia and discontinuation of sedatives. In this case **Saturday at 6 a.m.** is the earliest planned synthesis under that latter approach. Residual drug effect or other confounders can push it later. Schedule updates in the meantime. [@1,2]
 
 Investigate seizures, new deficits and clinical instability as they occur. A waiting interval for prognosis is a terrible timetable for treating a seizure. [@1]
 
@@ -66,7 +66,7 @@ The repeated peaks occur at similar times in the two runs. That agreement is mor
 
 {{model}}
 
-The Neurocritical Care Society guideline considers bilateral absence of N20 at least **48 hours after return of spontaneous circulation (ROSC)** a reliable poor-outcome predictor under the stated technical and clinical conditions. That timestamp belongs to the predictor. It does not move the family meeting clock forward. A present N20 proves even less in the other direction. Transmission through this pathway alone cannot demonstrate awareness. [@1,2]
+The Neurocritical Care Society guideline considers bilateral absence of N20 at least **48 hours after return of spontaneous circulation (ROSC)** a reliable poor-outcome predictor when peripheral and cervical responses are preserved and the recording is interpretable. The recommendation is weak, with moderate-quality evidence. AHA 2025 gives this finding Class 2b when combined with other tests. That timestamp belongs to the predictor. It does not move the family meeting clock forward. A present N20 proves even less in the other direction. Transmission through this pathway alone cannot demonstrate awareness. [@1,2]
 
 ## Where do the late awakeners go? {#evidence}
 
@@ -74,7 +74,7 @@ Paul and colleagues studied 326 temperature-managed patients in a Paris registry
 
 {{study}}
 
-Neither fraction estimates the probability that a specific patient still unconscious today will wake tomorrow. This cohort had a particular sedation strategy. Bed 14 had a different stop time and uncertain clearance.
+Neither fraction estimates the probability that a specific patient still unconscious today will wake tomorrow. Among the 56 late awakeners the median was **93 hours after sedation stopped** (IQR 70–117). Renal insufficiency at admission was associated with delayed awakening. Our patient’s kidney function makes drug clearance a live question. Saturday is our earliest review. It is no deadline for waking. [@3]
 
 <details class="dig evidence" markdown="1">
 <summary>How much does noise change expert agreement?</summary>
@@ -89,13 +89,15 @@ Kappa describes agreement beyond chance. It is neither a survival probability no
 
 ## The outcome our prediction can cause {#limit}
 
-If a test prompts withdrawal of life support, that patient may never have the opportunity to demonstrate that the test was wrong. A sensitivity analysis can vary assumptions about those unobserved outcomes. It cannot supply the missing recoveries. This is one reason to ask whether independent, technically sound findings point the same way. [@2,6]
+If a test prompts withdrawal of life support, that patient may never have the opportunity to demonstrate that the test was wrong. Assuming 80% withdrawal among patients with absent responses, one analysis estimated a 7.7% false-positive rate (95% CI 4–13%). That number depends on an assumption about unobserved outcomes. It cannot give this man’s probability. This is one reason to ask whether independent, technically sound findings point the same way. [@2,6]
 
 Consider the serial examination including pupillary responses, EEG background in its medication context, appropriately timed imaging and evoked potentials. If results conflict, recheck technique, timing and alternative explanations. If uncertainty remains, discuss extended observation consistent with the patient’s goals. Distinguish the chance of awakening from the chance of regaining a life he would value. [@1,2,7]
 
 ## The report says “no definite N20” {#return}
 
-The technologist confirms that peripheral and cervical responses were recorded. Both cortical channels had persistent muscle artifact. His pupils react. There is no reliable response to commands.
+The technologist confirms that peripheral and cervical responses were recorded. Both cortical channels had persistent muscle artifact. Record the result as **indeterminate**. His pupils react, which by itself cannot predict good recovery. He still does not reliably follow commands. [@1,2]
+
+Troubleshoot the recording and repeat it. If muscle activity still obscures the response, the ICU and neurophysiology teams can consider brief neuromuscular blockade with adequate sedation, ventilation and monitoring. Document the drugs and confirm recovery from block before interpreting a motor exam. [@2,4]
 
 {{recheck}}
 

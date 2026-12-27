@@ -5,7 +5,7 @@ template: "physiology.html"
 number: "16"
 updated: "27 December 2026"
 headline: "The corticospinal tract and the upper motor neuron"
-minutes: 10
+minutes: 11
 diagram: "corticospinal-tract"
 alt: "Two descending limb pathways converge and cross in the lower medulla before continuing down opposite sides of the cord."
 caption: "The pyramidal crossing"
@@ -49,7 +49,7 @@ This fits a predominantly motor syndrome above the major limb crossing on the le
 
 Start on the left motor strip. Descending fibers also arise outside primary motor cortex. In the corona radiata they fan in toward the internal capsule, descend through the cerebral peduncle, separate into bundles among transverse pontine fibers and collect again in the medullary pyramid. Most fibers destined for the lateral corticospinal tract cross low in the medulla. Their next address is the **right** side of the cord. [@3,4]
 
-Use the old plate as a route map. Cover the labels, put a finger on a red line at the top and follow it down to the neck. Then trace the second plate from front to back.
+Use the old plate as a route map. Cover the labels, put a finger on a red line at the top and follow it down to the neck. On the second plate, start at label 1 at the bottom, the anterior surface, and follow the crossing upward.
 
 {{tract}}
 
@@ -59,7 +59,7 @@ The long drawing compresses considerable anatomy into a few red pencil strokes. 
 
 At the cervical enlargement a cortical signal can reach interneurons and, particularly for skilled hand movements in primates, make direct connections to motor neurons. The motor axon still has to leave through a root, find its peripheral nerve and activate a muscle. A right index finger is thus quite capable of informing you about a problem several feet away. [@3,6]
 
-The face leaves the itinerary early. Corticobulbar projections reach brainstem motor nuclei. Lower facial movement often has stronger contralateral control. Upper facial sparing is useful when present, but central lesions can weaken eyelid closure. A cervical cord lesion alone cannot explain a new central facial deficit. [@4,10]
+The face leaves the itinerary early. Corticobulbar projections reach brainstem motor nuclei. Lower facial movement often has stronger contralateral control. Upper facial sparing is useful when present. A cortical stroke study also documented weak eyelid closure, particularly with anterior cerebral artery infarcts. It excluded subcortical strokes and gives no estimate for this pontine case. A cervical cord lesion alone cannot explain a new central facial deficit. [@4,10]
 
 {{model}}
 
@@ -106,7 +106,7 @@ At handoff the examiner adds rapid finger movements and functional hand use to t
 
 > “You had the side and the pathway right. The scan puts it in the left pons, above the crossing. Check his speech, swallowing and individual fingers again. Call immediately if any deficit worsens.”
 
-**Handoff.** Stroke team continues acute monitoring and etiologic assessment. Complete the swallow screen before oral intake and document dexterity for therapy. [@1,2]
+**Handoff.** Stroke team continues acute monitoring and etiologic assessment. Keep oral intake on hold until swallowing safety is established. Screen before oral intake. If he fails or cannot participate, arrange specialist evaluation and consider endoscopic or videofluoroscopic assessment. Document dexterity for therapy. [@1,2]
 
 [Return to the call](#call) · [Acute stroke checklist](../stroke/index.md#acute-stroke-checklist-what-i-want-done-in-order)
 

@@ -5,7 +5,7 @@ template: "physiology.html"
 number: "19"
 updated: "27 December 2026"
 headline: "The neuromuscular junction and its remarkably small margin for error"
-minutes: 10
+minutes: 11
 diagram: "neuromuscular-junction"
 alt: "Vesicles release acetylcholine across a gap toward receptors on the crests of the folded muscle membrane."
 caption: "The endplate safety factor"
@@ -75,7 +75,7 @@ Repetitive stimulation asks a different question. If fewer muscle fibers fire on
 
 For example, a first compound muscle action potential (CMAP) of 8 mV and a later one of 7 mV give (8 − 7) ÷ 8 = 12.5% decrement. That is an amplitude change in one illustrative recording. The 46% bar asks how many patients in the study crossed the chosen cutoff. Mixing the two percentages produces a very confident and completely unusable EMG report. [@5]
 
-A negative frontalis test is entirely compatible with disease, particularly with isolated ocular symptoms. Choose appropriate symptomatic muscles and pursue expert testing if suspicion persists. Never delay crisis management for electrophysiology. [@1,5,9]
+The investigators proposed 7% for frontalis and 8% for nasalis. The plot deliberately uses the traditional 10% threshold. Apply your laboratory’s validated method. A negative frontalis test is entirely compatible with disease, particularly with isolated ocular symptoms. Choose appropriate symptomatic muscles and pursue expert testing if suspicion persists. Never delay crisis management for electrophysiology. [@1,5,9]
 
 <details class="dig evidence" markdown="1">
 <summary>What happens if the problem is on the nerve side?</summary>
@@ -92,15 +92,19 @@ These are changes from baseline amplitude, not proportions of patients. Brief ac
 
 In Lambert–Eaton myasthenic syndrome, impaired presynaptic calcium entry reduces quantal release. Residual calcium during brief activity can improve release enough to recruit previously silent fibers. A small resting response can grow dramatically after exercise. Look for proximal leg weakness, autonomic symptoms and depressed reflexes that may facilitate. Consider the associated cancer risk. [@6,8]
 
-Investigators transferred patient immunoglobulin into mice and found selective changes in presynaptic active zones. That is evidence linking antibody exposure to structural injury on the release side. It tells us considerably more about mechanism than about the safety of asking our patient to eat. [@7]
+Immunoglobulin from two of three patients impaired transmission in mice. Investigators also found selective changes in presynaptic active zones. That is evidence linking antibody exposure to structural injury on the release side. It tells us considerably more about mechanism than about the safety of asking our patient to eat. [@7]
 
 ## Her eyelids recover first {#return}
 
-After a few minutes of rest she opens both eyes. She still needs suction, has a weak cough and is using accessory muscles. The airway team is already present. They proceed with controlled airway management. Neurology initiates rapid immunotherapy and investigates the precipitant. [@1,2]
+After a few minutes of rest she opens both eyes. She still needs suction, has a weak cough and is using accessory muscles. The airway team is already present. Flag **myasthenia and the last pyridostigmine dose** before induction. Patients can be unusually sensitive to nondepolarizing blockers and relatively resistant to succinylcholine. Anticholinesterases can prolong the latter. Have anesthesia individualize dosing and monitor blockade quantitatively. [@2,14]
+
+They secure her airway and support ventilation. Neurology initiates rapid immunotherapy and investigates the precipitant. [@1,2]
 
 {{recheck}}
 
-Intravenous immunoglobulin (IVIG) or plasma exchange can provide short-term rescue. Selection depends on comorbidities, hemodynamics, access and availability. Neither can clear the next mouthful of saliva. [@1]
+Trials suggest comparable short-term benefit from IV immunoglobulin (IVIG) and plasma exchange in severe disease. Expert consensus often favors exchange for speed in crisis when feasible. Hemodynamics, comorbidities, access and availability matter. Neither can clear the next mouthful of saliva. [@1,13]
+
+Once intubated, the team generally holds pyridostigmine to limit secretions and plans its return as strength improves near extubation. Coordinate steroid initiation with neurology because early worsening can occur. [@1,2]
 
 <a class="continueCase" href="#callback">Update the resident →</a>
 

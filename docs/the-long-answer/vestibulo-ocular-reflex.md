@@ -29,7 +29,7 @@ study_sections:
 
 **Keep him here and activate the stroke pathway now.** He has ongoing spontaneous vertigo, direction-changing gaze-evoked nystagmus and severe gait instability. Get last known well, urgent stroke assessment and appropriate vascular imaging. Discuss repeat posterior fossa MRI with the stroke team if the first diffusion study is negative. Don’t wait for a second scan to assess treatment eligibility. [@1,5,7,8,9]
 
-At noon a man who was walking normally at breakfast still needs two people to keep him upright. The spinning started abruptly at six and has never stopped. The radiologist sees no restricted diffusion. Turning his head makes everything worse. The intern has written “positional.”
+He was walking normally at 5:45 a.m. The spinning began abruptly at 6 a.m. At noon he still needs two people to keep him upright. The radiologist sees no restricted diffusion. Turning his head makes everything worse. The intern has written “positional.”
 
 [Acute dizziness](../presentation/dizziness.md#the-bedside-flow) · [Jump to the callback](#callback)
 
@@ -39,7 +39,7 @@ At noon a man who was walking normally at breakfast still needs two people to ke
 
 A person who is comfortable until rolling over and a person who has been vomiting for six hours both hate the idea of turning their head. Ask what happens **between** movements. Persistent symptoms at rest with spontaneous nystagmus put this patient in the acute vestibular syndrome pathway. [@1,7]
 
-HINTS combines a head impulse, examination of nystagmus and a test of skew. Use it only in an appropriate continuously symptomatic patient with nystagmus and a trained examiner. Without nystagmus, assess gait severity and the neurologic exam. Brief triggered episodes need a positional assessment when safe. If the examination is unsafe, unavailable or unreliable, escalate diagnostic evaluation. Never force a head impulse through a potentially injured neck. [@1]
+HINTS combines a head impulse, examination of nystagmus and a test of skew. Use it only in an appropriate continuously symptomatic patient with nystagmus and a trained examiner. Without nystagmus, assess gait severity and the neurologic exam. Brief triggered episodes need a positional assessment when safe. Untrained use is unreliable. If expertise is unavailable or the exam is unsafe or equivocal, escalate. A benign-looking HINTS from an untrained examiner or a normal noncontrast CT cannot clear the posterior fossa. Never force a head impulse through a potentially injured neck. [@1]
 
 {{observation}}
 
@@ -73,7 +73,7 @@ In 2009 Kattah and colleagues asked a different question in 101 high-risk patien
 
 {{study}}
 
-Initial diffusion imaging missed 12% of ischemic strokes in that series, all scanned within 48 hours. An early small brainstem lesion can be hard to resolve. The study supplies a reason to investigate discordance. It cannot tell us that this patient has a 12% chance of stroke. [@5,7]
+Initial diffusion MRI missed 8 of 69 ischemic strokes (12%). Those eight negative scans were obtained 8–48 hours after onset. His scan at about six hours is earlier still. An early small brainstem lesion can be hard to resolve. The study supplies a reason to investigate discordance. It cannot tell us that this patient has a 12% chance of stroke. [@5,7]
 
 <details class="dig evidence" markdown="1">
 <summary>Can a stroke cause a corrective saccade?</summary>
@@ -90,7 +90,7 @@ A single damaged pathway may sit inside a larger lesion. Include gaze testing, a
 
 In the acute vestibular syndrome with nystagmus, a normal horizontal impulse, direction-changing gaze-evoked nystagmus **or** skew makes the battery concerning. A central or equivocal result warrants stroke evaluation and confirmatory MRI/MRA. Check for new unilateral hearing loss as well. An anterior inferior cerebellar artery territory event can compromise labyrinthine perfusion and produce a very convincing peripheral deficit. [@1,6,7]
 
-A meta-analysis found lower sensitivity of HINTS for AICA than PICA strokes. Adding hearing assessment helped. This is why a newly deaf ear changes the interpretation of an apparently peripheral examination. A longstanding hearing aid deserves a baseline history. [@6]
+A meta-analysis found lower sensitivity of HINTS for AICA than PICA strokes. Adding a bedside hearing check (HINTS Plus) helped. Compare ears and establish whether any asymmetry is new. This is why a newly deaf ear changes the interpretation of an apparently peripheral examination. A longstanding hearing aid deserves a baseline history. [@6]
 
 ## The impulse looks peripheral {#return}
 
@@ -98,7 +98,7 @@ At 12:12 the examiner reports a catch-up saccade on rightward impulses, no clear
 
 {{recheck}}
 
-He stays under stroke care for urgent vessel assessment, serial exams and follow-up imaging. His precise lesion is still an open question.
+At hour six, urgent vascular imaging and stroke-team review for possible basilar occlusion take priority over waiting for another diffusion sequence. Continue serial exams and arrange follow-up imaging. [@1,7,8,9] His precise lesion is still an open question.
 
 <a class="continueCase" href="#callback">Return the discharge call →</a>
 
