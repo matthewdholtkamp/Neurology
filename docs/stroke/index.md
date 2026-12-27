@@ -175,6 +175,18 @@ Assess IV thrombolysis (IVT) and endovascular thrombectomy (EVT) in parallel. **
     5. **Correct additional coagulopathy** with hematology/transfusion medicine.
     6. **Neurosurgery** for possible decompression/EVD; treat elevated ICP; frequent neuro checks.
 
+!!! danger "Angioedema after thrombolysis — protect the airway first"
+    Swelling of the tongue, lips, face or throat during or after the lytic:
+
+    1. **Call anesthesia/airway help now.** Swelling limited to the anterior tongue and lips may not need intubation. Larynx, palate, floor of mouth or oropharynx involvement with progression within 30 min carries a higher risk.
+    2. **Stop alteplase if still infusing.** Tenecteplase is a completed bolus. **Hold ACE inhibitors.**
+    3. **Give methylprednisolone 125 mg IV + diphenhydramine 50 mg IV + famotidine 20 mg IV.**
+    4. **Swelling still increasing → epinephrine 0.3 mg IM** (0.3 mL of **1 mg/mL**).
+    5. **If intubation is needed**, awake fiberoptic is optimal. After a lytic, the nasal route risks epistaxis and cricothyroidotomy is problematic.
+    6. **Further options with specialist input:** icatibant 30 mg SC in the abdomen, may repeat every 6 h, max 3 doses in 24 h. Plasma-derived C1 esterase inhibitor 20 IU/kg. Both have been used in hereditary and ACE inhibitor-related angioedema.
+
+    [AHA/ASA 2026, Table 6](https://www.ahajournals.org/doi/10.1161/STR.0000000000000513), with the [July 2026 correction](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000530) changing epinephrine from subcutaneous to IM.
+
 ## Blood pressure — the rules change by pathway
 
 | Situation | Target | How |
@@ -336,4 +348,4 @@ POINT; THALES; ELAN; OPTIMAS; TIMING; CATALYST; 2025 ACC/AHA hypertension guidel
 13. **Large-core update:** LASTE (2024) — ASPECTS ≤5 with no lower limit; ATLAS individual-patient
     meta-analysis (Lancet 2026).
 
-*Evidence/policy audit: 21 November 2026. Focused update 27 December 2026 covering IVT selection, trauma and swallowing assessment. AI-assisted review. Clinician review pending. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Focused update 27 December 2026 covering IVT selection, post-lysis angioedema, trauma and swallowing assessment. AI-assisted review. Clinician review pending. [Review scope and source limits](../evidence-review.md).*

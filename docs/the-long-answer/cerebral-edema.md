@@ -80,7 +80,7 @@ The **endothelium** is the lining in contact with blood. Tight junctions restric
 
 Suppose the endothelium is ferrying material across in tiny membrane pockets called **caveolae**. Knocking out a protein and finding a leak tells us surprisingly little about the route. What happens if we also remove the ferry? [@6]
 
-In [Andreone’s Figure 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC5474951/#F6), compare the mouse capillary micrographs in C–D and G–H. Look for vesicles first, then check the tracer outside the vessel. [@6]
+In [Andreone’s Figure 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC5474951/#F6), compare the mouse capillary micrographs in C–D and G–H and look for vesicles. Then check for tracer outside the vessel in L and N. [@6]
 
 <div class="paired"><div><b>Lose MFSD2A</b>Loss of lipid transport changes the endothelial membrane. More caveolae form and tracer escapes.</div><div><b>Also lose caveolin-1</b>Disabling caveola formation brings vesicle density and tracer leakage back toward control despite the missing transporter.</div></div>
 

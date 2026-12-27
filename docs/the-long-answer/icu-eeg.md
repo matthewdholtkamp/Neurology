@@ -134,9 +134,9 @@ The oxygen values were lower with faster periodic activity. The team measured a 
 
 In [Witsch’s Figure 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC5548418/#F3), zero is the onset of discharges at **2 Hz or faster**. Find the five to ten minutes before zero before you look to the right. The authors aligned 27 episodes from eight patients with subarachnoid hemorrhage. The graph did not recruit 27 patients. [@9]
 
-<div class="paired"><div><b>At the probe</b>Median normalized tissue oxygen fell about 25% five to ten minutes after onset. That is a relative change, not a fall of 25 mm Hg.</div><div><b>Across frequency groups</b>Regional flow was higher with faster discharges. Extra flow can still leave demand unmet. This is a different comparison from following one episode over time.</div></div>
+<div class="paired"><div><b>At the probe</b>Median normalized tissue oxygen fell about 25% five to ten minutes after onset. That is a relative change, not a fall of 25 mm Hg. Oxygen had begun to drift down about five minutes before onset, though that early dip was not statistically significant.</div><div><b>Across frequency groups</b>Regional flow was numerically higher with faster discharges, but the difference was not statistically significant. No patient had flow recorded above 2 Hz. This is a different comparison from following one episode over time.</div></div>
 
-One explanation is increased metabolic demand. Another is tissue already failing to compensate. A local oxygen electrode can’t settle causality. Our patient has a 1.5 Hz pattern after arrest. Look for evolution, a time-locked clinical sign and a changing background before borrowing anyone’s oxygen curve to order propofol. [@1,2,9]
+One explanation is increased metabolic demand. Another is tissue already failing to compensate. The early dip raises the possibility that the discharges reflect metabolic failure rather than cause it. A local oxygen electrode can’t settle causality. Our patient has a 1.5 Hz pattern after arrest. Look for evolution, a time-locked clinical sign and a changing background before borrowing anyone’s oxygen curve to order propofol. [@1,2,9]
 
 </details>
 

@@ -227,7 +227,7 @@ Very few participants in an exploratory SELECT2 analysis had minimal penumbra. T
 
 **Different clock.** During thrombectomy and for 24 hours afterward, the guideline considers BP at or below 180/105 mm Hg reasonable. After IV thrombolysis, the limit is **below** 180/105 for at least 24 hours. A ceiling is not a target to chase. [@1]
 
-**Receiving handoff.** Confirm timing again on arrival. Repeat the exam, review images and hemodynamics and go directly through the receiving team’s EVT pathway. In this case the team proceeds with thrombectomy. After reperfusion document the angiographic result, new exam and ordered pressure range. New decline warrants immediate assessment for hemorrhage, reocclusion and [swelling](cerebral-edema.md#call). An open artery is one outcome. Whether she can speak is another. [@1]
+**Receiving handoff.** Confirm timing again on arrival. Repeat the exam, review images and hemodynamics and go directly through the receiving team’s EVT pathway. In this case the team proceeds with thrombectomy. After reperfusion document the angiographic result, new exam and ordered pressure range. If reperfusion succeeds (mTICI 2b–3), **do not target systolic BP below 140 mm Hg for the first 72 hours** absent another indication. This warning concerns active lowering. A spontaneously lower pressure does not need to be raised on this basis. New decline warrants immediate assessment for hemorrhage, reocclusion and [swelling](cerebral-edema.md#call). An open artery is one outcome. Whether she can speak is another. [@1]
 
 [Return to the original call](#call) · [Open the stroke pathway](../stroke/index.md#reperfusion-step-2-endovascular-thrombectomy-lvo)
 
