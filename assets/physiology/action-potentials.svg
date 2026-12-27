@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="960" height="660" role="img">
+<title>Regeneration along a myelinated axon</title>
+<defs><radialGradient id="glow"><stop stop-color="#173953"/><stop offset="1" stop-color="#050b15"/></radialGradient>
+<linearGradient id="wrap" x2="0" y2="1"><stop stop-color="#aae7d9"/><stop offset=".36" stop-color="#2f9b9c"/><stop offset="1" stop-color="#14586f"/></linearGradient>
+<marker id="tip" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5 0 5Z" fill="#ffe19b"/></marker></defs>
+<style>text{fill:#f0f4ff;font:500 22px Helvetica,Arial,sans-serif}.a{fill:#76e3d1}.b{fill:#ffa283}.c{fill:#ffe19b}.guide{fill:none;stroke:#a2b2c8;stroke-width:1.5}.blue{fill:none;stroke:#66dace;stroke-width:4}.red{fill:none;stroke:#ff966f;stroke-width:4}.arrow{fill:none;stroke:#ffe19b;stroke-width:3;marker-end:url(#tip)}</style>
+<rect width="640" height="440" fill="url(#glow)"/>
+<path d="M25 219H614" stroke="#ff9673" stroke-width="42"/>
+<g transform="translate(35 0)"><rect x="0" width="158" y="158" height="122" rx="24" fill="url(#wrap)"/></g><g transform="translate(228 0)"><rect x="0" width="53" y="158" height="122" rx="24" fill="url(#wrap)"/><rect x="119" width="39" y="158" height="122" rx="18" fill="url(#wrap)"/></g><g transform="translate(421 0)"><rect x="0" width="158" y="158" height="122" rx="24" fill="url(#wrap)"/></g>
+<path class="arrow" d="M52 147Q124 62 207 184"/><path class="arrow" d="M219 184Q306 80 398 184" stroke-dasharray="9 8"/>
+<path class="arrow" d="M307 242L301 305"/><path class="arrow" d="M322 241L339 298"/>
+<text x="55" y="53" class="a">Insulated segment</text><text x="359" y="53" class="b">Myelin loss</text><path d="M422 66L320 185M150 65L127 153M168 342L208 248" class="guide"/>
+<text x="97" y="371">Node</text><text x="247" y="343" class="c">More current</text><text x="248" y="371" class="c">crosses here</text>
+</svg>

@@ -139,47 +139,42 @@ $('dots').onclick=e=>{let p=e.target.closest('[data-pt]');if(p)inspect(Number(p.
 function flow(){
  const p=+$('dp').value/100,r=+$('rad').value/100,ratio=p*r**4;
  $('dpOut').textContent=Math.round(p*100)+'%';$('radOut').textContent=(r*100).toFixed(1)+'%';
+ $('substitution').textContent=p.toFixed(2)+' × '+r.toFixed(3)+'⁴ ≈ '+ratio.toFixed(3);
  $('flowOut').textContent=(100*ratio).toFixed(1)+'%';
+ $('resistanceOut').textContent=(100/r**4).toFixed(1)+'%';
  $('flow').style.width=100*ratio/4+'%';
- $('solveOut').textContent='At this gradient, a radius of '+(100*p**(-.25)).toFixed(1)+'% of baseline would restore flow in this model. '+(Math.abs(1-ratio)<.004?'You’re within rounding distance.':'The fourth power does most of the work.');
+ const target=Math.round(100*p)+'% of baseline';
+ const change=(100*Math.abs(r-1)).toFixed(1);
+ const result=r===1?'Both sliders are at baseline.':'A '+change+'% '+(r>1?'increase':'decrease')+' in radius brings flow back to baseline, within rounding.';
+ $('solveOut').textContent=Math.abs(r-p**(-.25))<0.00051?result:
+  'To restore flow, resistance needs to reach '+target+'. Try '+(ratio<1?'widening':'narrowing')+' the tube.';
 }
 $('solve').onclick=()=>{$('rad').value=(100*(+$('dp').value/100)**(-.25)).toFixed(1);flow()};
 $('resetflow').onclick=()=>{$('dp').value=70;$('rad').value=100;flow()};
 $('dp').oninput=$('rad').oninput=flow;
-function hydro(){
- const cm=+$('high').value,dy=cm*.74,yy=134-cm*4;
- $('hOut').textContent=cm+' cm';$('headMAP').textContent=(85-dy).toFixed(1);$('headCPP').textContent=(70-dy).toFixed(1);
- $('lvlout').textContent='Using heart-level MAP gives a CPP of 70 mm Hg. With both references at the tragus, CPP is about '+(85-dy).toFixed(1)+' − 15 = '+(70-dy).toFixed(1)+' mm Hg.'+(cm===20?' These are the heights in bed 6.':cm===0?' The two levels coincide.':' Only the height difference has changed.');
- $('earmarker').setAttribute('cy',yy);
- $('earline').setAttribute('d','M160 48L305 '+yy+'H327');
- $('ruler').setAttribute('d','M327 '+yy+'V134');
+$('atHeart').onclick=$('atTragus').onclick=hydro;
+function hydro(event){
+ const slider=$('high'),preset=event?.type==='click';
+ if(preset)slider.value=event.currentTarget===$('atHeart')?slider.min:slider.max;
+ const cm=Number(slider.value),gap=Number(slider.max)-cm;
+ const map=85-.74*cm,cpp=map-15;
+ const location=cm===0?'At the heart':gap===0?'At the tragus':cm+' cm above the heart';
+ $('mapMarker').classList.toggle('snap',preset);
+ $('mapMarker').setAttribute('transform','translate(272 '+(170-7*cm)+')');
+ $('heartLabel').textContent=cm===0?'Heart (MAP)':'Heart';
+ $('hOut').textContent=cm+' cm up';
+ slider.setAttribute('aria-valuetext',location+', MAP '+map.toFixed(1)+' mm Hg');
+ $('atHeart').setAttribute('aria-pressed',cm===0);
+ $('atTragus').setAttribute('aria-pressed',gap===0);
+ $('displayMAP').textContent=map.toFixed(1);
+ $('displayCPP').textContent=cpp.toFixed(1);
+ $('lvlout').dataset.aligned=gap===0?'yes':'no';
+ $('lvlout').innerHTML=gap===0?
+   '<b>Both at the tragus.</b> CPP reads '+cpp.toFixed(1)+' mm Hg. Moving the transducer corrected the reading. His pressure stayed the same.':
+   '<b>Mixed levels.</b> MAP is measured '+gap+' cm below the tragus. The displayed CPP is '+(.74*gap).toFixed(1)+' mm Hg above the tragus-level estimate.';
 }
 $('high').oninput=hydro;
-const els=all('article > section'),navlinks=all('.toc a');
-let mark=-1;
-function highlight(){
- const y=document.documentElement.scrollTop;let ix=0;
- els.forEach((s,j)=>{if(s.getBoundingClientRect().top<126)ix=j});
- if(mark!==ix){navlinks.forEach((a,j)=>{a.classList.toggle('mark',ix===j);if(ix===j)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});$('jump').selectedIndex=ix;mark=ix}
- $('prog').style.width=Math.min(100,y/Math.max(1,document.documentElement.scrollHeight-innerHeight)*100)+'%';
-}
-$('jump').onchange=e=>{location.hash=e.target.value;e.target.blur()};
-addEventListener('scroll',highlight,{passive:true});
-addEventListener('resize',highlight);
-all('dialog').forEach(d=>{d.querySelector('.close').onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()}});
-all('[data-ref]').forEach(e=>e.onclick=()=>{
- const id='r'+e.dataset.ref,copy=$(id).cloneNode(true);copy.removeAttribute('id');
- $('note').replaceChildren(copy);$('see').href='#'+id;$('source').showModal();
-});
-$('see').onclick=()=>$('source').close();
-all('.photo').forEach(btn=>btn.onclick=()=>{
- const im=btn.querySelector('img'),big=$('bigimg').firstElementChild;
- big.src=im.src;big.alt=im.alt;$('imgname').textContent=im.alt;
- $('piccredit').innerHTML=btn.classList.contains('cube')?document.querySelector('.sourcefoot').innerHTML:btn.closest('figure').querySelector('figcaption').innerHTML.split('<sup>')[0];
- $('zoom').showModal();
-});
-$('bigimg').onclick=()=>$('zoom').close();
-hydro();flow();redraw();highlight();
+hydro();flow();redraw();
 
 (() => {
  const options=all('[data-scene]');
@@ -234,20 +229,6 @@ hydro();flow();redraw();highlight();
  options.forEach((btn,i)=>btn.addEventListener('click',()=>{active=i;options.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));renderModel()}));
  $('change').oninput=renderModel;
  $('neutral').onclick=()=>{$('change').value=0;renderModel()};
- $('back20').onclick=()=>{$('high').value=20;hydro()};
  new ResizeObserver(()=>{if($('response').clientWidth>0)renderModel()}).observe($('response'));
  renderModel();
- const rail=document.querySelector('.contents');
- let last=-1;
- function follow(){
-   if(!rail.clientHeight||last===mark||mark<0)return;
-   last=mark;
-   const callback=document.querySelector('.to-bed'),later=mark>=11;
-   callback.href=later?'#call':'#callback';callback.textContent=later?'Return to the call ↑':'Jump to the callback ↓';
-   const a=navlinks[mark],r=rail.getBoundingClientRect(),s=a.getBoundingClientRect();
-   if(s.bottom>r.bottom-6||s.top<r.top+6)rail.scrollTop+=s.top-r.top-rail.clientHeight*.38;
- }
- addEventListener('scroll',follow,{passive:true});
- addEventListener('resize',follow);
- follow();
 })();

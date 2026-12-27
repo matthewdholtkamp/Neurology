@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A new fixed pupil with an ICP of 18. The history and mechanics of compensation, the limits of a single probe and three different questions about taking off the bone flap.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/intracranial-pressure/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>Intracranial pressure and the Monro–Kellie doctrine · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/pressure.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover pressure-cover">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>02</div>
+      <h1>Intracranial<br>pressure</h1>
+      <p>The Monro–Kellie doctrine, a newly fixed pupil and a monitor that insists everything is fine.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~18 min read <span>·</span> 32 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge the subdural hematoma CT">
+        <img src="../../assets/monro-kellie/subdural.jpg" alt="Axial CT with an acute subdural collection, a compressed lateral ventricle and midline shift">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Subdural hematoma · Axial CT</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · ICU call</option><option value="scan">02 · The CT</option><option value="leith">03 · The dogma</option><option value="volume">04 · Volume</option><option value="curve">05 · Compliance</option><option value="beat">06 · Pulse</option><option value="gradient">07 · Gradients</option><option value="threshold">08 · Threshold</option><option value="drain">09 · EVD</option><option value="surgery">10 · Surgery</option><option value="callback">11 · Callback</option><option value="rounds">12 · Rounds</option><option value="glossary">13 · Glossary</option><option value="sources">14 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>The overnight call</a>
+      
+        
+        <a href="#scan"><span>02</span>Read the shift</a>
+      
+        <div class="navGroup">The evidence</div>
+        <a href="#leith"><span>03</span>The original doctrine</a>
+      
+        
+        <a href="#volume"><span>04</span>Where the volume goes</a>
+      
+        
+        <a href="#curve"><span>05</span>The next five milliliters</a>
+      
+        
+        <a href="#beat"><span>06</span>One arterial pulse</a>
+      
+        <div class="navGroup">What the monitor misses</div>
+        <a href="#gradient"><span>07</span>Where the probe sits</a>
+      
+        
+        <a href="#threshold"><span>08</span>Why 22 mm Hg?</a>
+      
+        
+        <a href="#drain"><span>09</span>The drain and the ruler</a>
+      
+        <div class="navGroup">Clinical decisions</div>
+        <a href="#surgery"><span>10</span>Three surgical questions</a>
+      
+        
+        <a href="#callback"><span>11</span>The callback</a>
+      
+        
+        <a href="#rounds"><span>12</span>Four calls on rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>13</span>Glossary</a>
+      
+        
+        <a href="#sources"><span>14</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+  <a href="../../neurocritical-care/increased-icp/#rapid-approach">Elevated ICP →</a>
+  <a href="../../neurocritical-care/increased-icp/#shunt-malfunction">Shunt malfunction →</a>
+  <a href="../cerebral-autoregulation/#dogma">Chapter 1 · CPP →</a>
+</div>
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; The overnight call</div><h2 id="call-title">“His <abbr title="Intracranial Pressure">ICP</abbr> is 18. Do you still want neurosurgery?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p>At 1:40 a.m. the nurse calls about a 43-year-old man with a severe traumatic brain injury (<abbr title="Traumatic Brain Injury">TBI</abbr>). He’s intubated. The first CT showed a small <strong>left acute subdural hematoma</strong>. The right frontal probe has reported an intracranial pressure (<abbr title="Intracranial Pressure">ICP</abbr>) of 16 to 18 mm Hg all night.</p>
+<div class="chartline" aria-label="Fictional case, new neurological deterioration">
+  <div class="chartstrap"><span>Bed 4 &nbsp; / &nbsp; Fictional case</span><span>01:40</span></div>
+  <div class="changes">
+    <div><span>Right frontal ICP</span><b>18 mm Hg</b></div>
+    <div><span>Left pupil</span><b>3 mm reactive → 6 mm fixed</b></div>
+    <div><span>Best motor response</span><b>Localizes → extends</b></div>
+  </div>
+</div>
+<p><strong>Yes. Call now.</strong> A new fixed pupil and a deteriorating motor exam in this setting are an emergency. Treat suspected herniation while verifying the findings. Get neurosurgery and neurocritical care involved immediately. Support oxygenation and perfusion. Elevate the head about 30° if tolerated, keep the neck midline with spinal precautions and give rescue osmotherapy per protocol. Reserve brief controlled hyperventilation for herniation as a bridge to definitive care. Coordinate emergency imaging and surgery now. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Neurocritical Care Society, v6.0">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Brain Trauma Foundation, 2006">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Brain Trauma Foundation, 2017">3</button><button class="cite" type="button" data-ref="28" aria-label="Source 28, Cook and colleagues · Neurocritical Care Society, 2020">28</button></sup></p>
+<p><strong>In parallel</strong>, check anticoagulants, last dose and coagulation studies. Start indicated reversal urgently with the trauma team. Don’t wait for the monitor to reach 22. <sup><button class="cite" type="button" data-ref="32" aria-label="Source 32, American College of Surgeons, 2024">32</button></sup></p>
+<p><a href="../../neurocritical-care/increased-icp/#rapid-approach">Open the emergency <abbr title="Intracranial Pressure">ICP</abbr> guide</a> · <a href="#callback">Jump to the callback</a></p>
+<p>The nurse has supplied two perfectly useful pieces of information. A small patch of right frontal tissue is under 18 mm Hg of pressure. Meanwhile, the left pupil has stopped reacting and the motor exam has worsened. Why did we expect the first observation to settle the second?</p>
+<p><a class="continueCase firstCase" href="#scan">Follow bed 4 to the repeat scan →</a></p>
+</section><section id="scan"><div class="topic">02 &nbsp; / &nbsp; Read the shift</div><h2 id="scan-title">Which measurement gets him to the OR?<a class="headerlink" href="#scan" title="Permanent link">&para;</a></h2>
+<p>The team is already treating him. On the repeat CT, the left subdural is <strong>8 mm thick</strong>, the midline has shifted <strong>6 mm</strong> to the right, and the left basal cisterns are crowded.</p>
+<p>A resident gives you the first measurement and says, “At least it’s under a centimeter.”</p>
+<p>This is an excellent time to read the word <em>or</em>.</p>
+<figure class="plate" id="fig1">
+  <div class="figtop"><span>Fig. 01</span><span>Teaching CT · Separate case</span></div>
+  <h4>Follow the ventricle away from the clot</h4>
+  <div class="ct-pair">
+    <button type="button" class="photo" aria-label="Enlarge the axial CT of a subdural hematoma">
+      <img loading="lazy" src="../../assets/monro-kellie/subdural.jpg" width="1159" height="1415" alt="Subdural blood on the viewer’s right compresses the adjacent lateral ventricle and displaces midline structures toward the viewer’s left.">
+      <span aria-hidden="true">⤢</span>
+    </button>
+    <div>
+      <p><b>Four arrows along the outer curve</b> Trace the inner edge of the collection along the convexity on the right side of the image.</p>
+      <p><b>Two double-line arrows near the center</b> Follow the displaced midline. Compare the two lateral ventricles. One is nearly effaced.</p>
+      <p>Open the scan to inspect it. The measurements in bed 4 belong to the fictional case.</p>
+    </div>
+  </div>
+  <figcaption><a href="https://commons.wikimedia.org/wiki/File:Trauma_subdural_arrows.jpg">Original annotated CT</a> · Glitzy queen00 and Cestoda · Public domain. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Brain Trauma Foundation, 2006">2</button></sup></figcaption>
+</figure>
+<p>The Brain Trauma Foundation surgical guideline calls for evacuation of an acute traumatic subdural hematoma <strong>over 10 mm thick or with more than 5 mm of midline shift</strong>, regardless of Glasgow Coma Scale score. Our patient qualifies on shift alone. The guideline also addresses smaller lesions in patients in coma with pupil abnormalities or other concerning findings. When indicated, evacuation should happen as soon as possible. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Brain Trauma Foundation, 2006">2</button></sup></p>
+<p><strong>A crescent has a thickness. The hemisphere has a problem.</strong> Read the sulci, lateral ventricles, midline and basal cisterns. A swollen hemisphere and the clot beside it compete for the same space. The ruler across the clot measures only one of them.</p>
+<div class="bridge bed" id="scan-case">
+<div class="btag">Back to bed 4</div>
+<p>Neurosurgery is moving him to the OR. The right frontal reading is still 18. The left pupil is still fixed. Could the probe be working?</p>
+<p><a class="continueCase" href="#gradient">Find out what the probe can see →</a></p>
+</div>
+</section><section id="leith"><div class="topic">03 &nbsp; / &nbsp; The original doctrine</div><h2 id="leith-title">Three bodies, two dissections and a missing compartment<a class="headerlink" href="#leith" title="Permanent link">&para;</a></h2>
+<p>Start in Edinburgh in 1783. Alexander Monro <em>secundus</em> had a rigid case of bone, a brain that was very difficult to compress, and a problem. If arterial blood kept entering this space, what made room for it? He argued that the amount of blood in the head must stay nearly constant. Blood entering on one side of the circulation required blood to leave on the other. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Alexander Monro secundus, 1783">6</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Nelson A. Picard, 2025">7</button></sup></p>
+<p>That sounds familiar until you look at the noun. <strong>Blood.</strong> The part of the modern lecture where we confidently displace cerebrospinal fluid (CSF) comes later. Monro knew the ventricles very well. Getting an anatomical structure named after you apparently does not guarantee it a seat in your mathematical model. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Nelson A. Picard, 2025">7</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Benson and colleagues, 2023">10</button></sup></p>
+<h3 id="november-1821-near-leith">November 1821, near Leith<a class="headerlink" href="#november-1821-near-leith" title="Permanent link">&para;</a></h3>
+<p>Three people were found dead after a storm. George Kellie examined two. His paper appeared in 1824. The title supplies the weather, the dates, the location, the number of available subjects and the number actually enrolled. Several present-day abstracts could use the space as efficiently. <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, George Kellie, 1824">8</button></sup></p>
+<p>Kellie used postmortem observations and experiments to ask how much the blood content of the brain could change inside an intact skull. Pause over the method. Opening the skull to inspect its contents changes the very condition under investigation. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Nelson A. Picard, 2025">7</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, George Kellie, 1824">8</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Benson and colleagues, 2023">10</button></sup></p>
+<div class="bridge trap">
+<div class="btag">The dogma · Read one more page</div>
+<p>Part I ends on page 122. On <strong>page 123</strong>, Kellie considers what might replace red blood lost in profound hemorrhage. His words are “increased circulation or effusion of serum.” <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, George Kellie, 1824">8</button><button class="cite" type="button" data-ref="29" aria-label="Source 29, George Kellie, 1824">29</button></sup></p>
+<p>Calling that a modern account of CSF shuttling down the spinal canal would be generous. Saying he never considered replacement by another fluid sells him short. Apparently the most dangerous place to stop a literature review is the end of Part I.</p>
+</div>
+<details class="dig">
+<summary>Where did the three-part version come from?</summary>
+<p>George Burrows’s 1846 discussion gave fluid displacement a compensatory role. By 1926 Harvey Cushing was describing the familiar relationship among tissue, blood and fluid. The two names we kept belong to an earlier version of the idea. The older papers are worth reading precisely because you can watch the question change. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, George Burrows, 1846">9</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Benson and colleagues, 2023">10</button></sup></p>
+<p>One useful revision came much later. Over months or years, bone can remodel in response to altered pressure. The intact adult skull is an excellent approximation to a fixed container over the duration of this consult. Give it years and the approximation gets worse. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Benson and colleagues, 2023">10</button></sup></p>
+</details>
+</section><section id="volume"><div class="topic">04 &nbsp; / &nbsp; Where the volume goes</div><h2 id="volume-title">A clot arrives. What leaves?<a class="headerlink" href="#volume" title="Permanent link">&para;</a></h2>
+<p>For the next few minutes, assume a closed adult skull. Count the new subdural separately from circulating blood. Count tissue water with the tissue. Otherwise the hematoma or edema will turn up twice on your spreadsheet and you’ll have invented a new cause of intracranial hypertension.</p>
+<p><strong>Change in tissue + change in circulating blood + change in CSF + change in lesion volume ≈ 0.</strong> <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Benson and colleagues, 2023">10</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Mark H. Wilson, 2016">11</button></sup></p>
+<p>The equation is bookkeeping. It contains no term for pressure. To get pressure out of it, we need to know how difficult it is to displace the next bit of fluid.</p>
+<p>Bed 4 has a new clot. What could leave the skull to make room for it? Try displacing CSF and venous blood below. The 20 mL collection is a teaching example. We have no volume measurement for his clot.</p>
+<figure class="plate" id="fig2">
+  <div class="figtop"><span>Fig. 02</span><span>Interactive · Volume balance</span></div>
+  <h4>Make room for a 20 mL collection</h4>
+  <div class="budget-label"><b>Added volume</b><span>20 mL</span></div>
+  <div class="budget-bar added"></div>
+  <div class="budget-label"><b>Volume displaced</b><span id="paid"></span></div>
+  <div class="budget-bar" aria-hidden="true"><i id="csf-bar"></i><i id="venous-bar"></i></div>
+  <div class="slider"><label for="csf">CSF moved into the spine</label><output id="csf-value" for="csf"></output><input type="range" min="0" max="20" step="1" value="10" id="csf"></div>
+  <div class="slider"><label for="venous">Net venous volume lost</label><output id="venous-value" for="venous"></output><input type="range" min="0" max="20" step="1" value="5" id="venous"></div>
+  <p class="readout" id="debt" aria-live="polite"></p>
+  <figcaption>Hypothetical changes. An imbalance means the proposed accounting is incomplete. The skull cannot store an unmatched volume. The model cannot infer the pressure required to move fluid. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Benson and colleagues, 2023">10</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Mark H. Wilson, 2016">11</button></sup></figcaption>
+</figure>
+<h3 id="the-part-of-the-container-below-the-neck">The part of the container below the neck<a class="headerlink" href="#the-part-of-the-container-below-the-neck" title="Permanent link">&para;</a></h3>
+<p>CSF can move through the foramen magnum into the spinal subarachnoid space. That buys room in the skull before the body has absorbed a drop. Venous blood can also leave, provided the pressure gradient and outflow path permit it. Both processes have limits. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Mark H. Wilson, 2016">11</button><button class="cite" type="button" data-ref="12" aria-label="Source 12, Marmarou, Shulman and LaMorgese, 1975">12</button></sup></p>
+<p>In 1975 Marmarou, Shulman and LaMorgese separated the cranial and spinal contributions experimentally in ventilated cats. They asked two questions that are easy to accidentally merge. Where could they accommodate extra volume? Where was fluid being absorbed?</p>
+<figure class="plate" id="fig3">
+  <div class="figtop"><span>Fig. 03</span><span>Animal data · 1975</span></div>
+  <h4>The spinal share depends on what you measure</h4>
+  <div class="budget-label"><b>Compliance</b></div>
+  <div class="catbar"><span style="width:68%">68%</span><span style="width:32%">32%</span></div>
+  <div class="budget-label"><b>CSF absorption</b></div>
+  <div class="catbar"><span style="width:84%">84%</span><span style="width:16%">16%</span></div>
+  <div class="color-key"><span>Cranial</span><span>Spinal</span></div>
+  <figcaption>Share of each total in anesthetized, ventilated cats. Spinal absorption is the remaining 16% after the reported 84% cranial share. Transferring those percentages to the patient in bed 4 would require considerably more evidence. <sup><button class="cite" type="button" data-ref="12" aria-label="Source 12, Marmarou, Shulman and LaMorgese, 1975">12</button></sup></figcaption>
+</figure>
+<p>You can redistribute fluid quickly without clearing it from the body. You can also have a perfectly good absorptive surface on the wrong side of an obstruction. That distinction will matter when we get to the ventricles.</p>
+<h3 id="the-veins-get-a-vote">The veins get a vote<a class="headerlink" href="#the-veins-get-a-vote" title="Permanent link">&para;</a></h3>
+<p>Imagine an interval in which arterial inflow exceeds venous outflow by just 1 mL per second. In five seconds you’ve accumulated 5 mL. There’s no new bleed. Blood that was supposed to leave is still there. The arithmetic is illustrative. Real flow and pressure start responding immediately. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Mark H. Wilson, 2016">11</button></sup></p>
+<p>Now picture the patient with the head turned hard against a collar. Checking head position, external compression and venous drainage costs very little time. Maintain spinal precautions. If a positioning change lowers pressure, you’ve found a potentially reversible contributor. The clot is still on the CT. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Neurocritical Care Society, v6.0">1</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Mark H. Wilson, 2016">11</button></sup></p>
+</section><section id="curve"><div class="topic">05 &nbsp; / &nbsp; The next five milliliters</div><h2 id="curve-title">Why the next five milliliters hurt more<a class="headerlink" href="#curve" title="Permanent link">&para;</a></h2>
+<p><strong>Compliance</strong> asks how much additional volume you can accommodate per unit rise in pressure. <strong>Elastance</strong> asks how much the pressure rises per unit added volume. They’re reciprocals at a given point on the curve. If someone quotes a compliance, ask at what pressure they measured it. <sup><button class="cite" type="button" data-ref="13" aria-label="Source 13, Marmarou, Shulman and Rosende, 1978">13</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, Translational Research in Traumatic Brain Injury, 2016">14</button></sup></p>
+<p>Marmarou’s group modeled the pressure response to changing CSF volume. One useful way to describe the steepness is the <strong>pressure–volume index</strong>, or PVI. In the simple exponential approximation it’s the volume increment that would multiply pressure by ten. A larger PVI means more volume for the same proportional rise. <sup><button class="cite" type="button" data-ref="13" aria-label="Source 13, Marmarou, Shulman and Rosende, 1978">13</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, Translational Research in Traumatic Brain Injury, 2016">14</button></sup></p>
+<figure class="plate" id="fig4">
+  <div class="figtop"><span>Fig. 04</span><span>Interactive · Simplified model</span></div>
+  <h4>Same volume. Different starting pressure.</h4>
+  <div class="options" data-mode="pvi" role="group" aria-label="Starting ICP in millimeters of mercury">
+    <button type="button" aria-pressed="true">Start at 10</button><button type="button" aria-pressed="false">Start at 25</button>
+  </div>
+  <div class="plot"><svg id="pvi-chart" role="img" aria-label="Model ICP after an increase in volume"></svg></div>
+  <div class="slider"><label for="volume-step">Extra volume</label><output id="volume-out" for="volume-step"></output><input type="range" id="volume-step" min="0" max="10" value="5" step="1"></div>
+  <div class="slider"><label for="index-step">Pressure–volume index</label><output id="index-out" for="index-step"></output><input type="range" id="index-step" min="20" max="40" step="1" value="25"></div>
+  <div class="readout" id="pvi-out" aria-live="polite"></div>
+  <details class="raw"><summary>How the model works</summary>
+    <p>Final pressure = initial pressure × 10<sup>ΔV / PVI</sup>. The axes use mL and mm Hg. This simple version assumes a zero pressure offset, a fixed PVI and a rapid step before appreciable ongoing fluid clearance. The inputs are illustrative. Never inject fluid to reproduce this demonstration.</p>
+  </details>
+  <figcaption>Adapted from the pressure–volume relationship. A volume increment here is a mathematical disturbance, with no direct conversion to CT clot volume or an individual’s ICP. <sup><button class="cite" type="button" data-ref="13" aria-label="Source 13, Marmarou, Shulman and Rosende, 1978">13</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, Translational Research in Traumatic Brain Injury, 2016">14</button></sup></figcaption>
+</figure>
+<p>With a PVI of 25 mL, the same 5 mL takes the first pressure from <strong>10 to 15.8</strong> and the second from <strong>25 to 39.6 mm Hg</strong>. The rises are <strong>5.8 and 14.6 mm Hg</strong>. The percentage change is the same. How much room does bed 4 have left? His reading of 18 alone can’t tell us.</p>
+<p>That’s how a single flat-looking trend can be misleading. Pressure can stay modest while compensatory space disappears. By the time the trace turns up sharply, the process consuming space may have been going on for hours.</p>
+<details class="dig">
+<summary>If the curve is so useful, why don’t we report a PVI on rounds?</summary>
+<p>In 1987 Maset and colleagues followed 34 patients with severe head injury. Early PVI related to subsequent pressure elevation. A year earlier, Kosteljanetz had studied 16 head-injured patients and found that PVI varied independently of clinical course, outcome and <abbr title="Intracranial Pressure">ICP</abbr>. Even the direction of the measurement mattered. Injection gave higher PVI estimates than withdrawal. <sup><button class="cite" type="button" data-ref="15" aria-label="Source 15, Maset and colleagues, 1987">15</button><button class="cite" type="button" data-ref="16" aria-label="Source 16, M. Kosteljanetz, 1986">16</button></sup></p>
+<p>A real patient has ongoing CSF production and outflow, a vascular bed that changes tone, a changing venous pressure and possibly a drain. The full model deals with more of this than our slider. The slider is a thought experiment. Leave the patient’s ventricular catheter out of it. <sup><button class="cite" type="button" data-ref="13" aria-label="Source 13, Marmarou, Shulman and Rosende, 1978">13</button><button class="cite" type="button" data-ref="16" aria-label="Source 16, M. Kosteljanetz, 1986">16</button></sup></p>
+</details>
+</section><section id="beat"><div class="topic">06 &nbsp; / &nbsp; One arterial pulse</div><h2 id="beat-title">The heart runs a small experiment with every beat<a class="headerlink" href="#beat" title="Permanent link">&para;</a></h2>
+<p>Early in systole, blood is entering faster than it leaves. Intracranial blood volume rises transiently. Venous outflow and CSF displacement help accommodate the pulse. For the same small volume excursion, a steeper pressure–volume relationship gives you a larger pressure excursion. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Mark H. Wilson, 2016">11</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, Kazimierska and colleagues, 2023">17</button></sup></p>
+<p><em>For the same volume excursion</em> is doing most of the work in that sentence. Someone just changed the norepinephrine. You no longer know whether the input stayed the same.</p>
+<p>Read one heartbeat from left to right. <strong>P1</strong> is the early percussion peak, <strong>P2</strong> the tidal peak and <strong>P3</strong> the later dicrotic peak. Which one is tallest? Switch to the merged waveform and try again. <sup><button class="cite" type="button" data-ref="17" aria-label="Source 17, Kazimierska and colleagues, 2023">17</button></sup></p>
+<figure class="plate" id="fig5">
+  <div class="figtop"><span>Fig. 05</span><span>Illustrative waveforms</span></div>
+  <h4>Which peak is taller?</h4>
+  <div class="options" data-mode="pulse" role="group" aria-label="Pulse shapes">
+    <button type="button" aria-pressed="true">P1 dominant</button><button type="button" aria-pressed="false">P2 dominant</button><button type="button" aria-pressed="false">Merged peaks</button>
+  </div>
+  <div class="plot"><svg id="pulse-chart" role="img" aria-label="Schematic of an intracranial pressure pulse"></svg></div>
+  <div class="readout" id="pulse-out" aria-live="polite"></div>
+  <figcaption>Synthetic contours over one cardiac cycle. Relative height only. Identifying a peak gets difficult just when its height seems most interesting. <sup><button class="cite" type="button" data-ref="16" aria-label="Source 16, M. Kosteljanetz, 1986">16</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, Kazimierska and colleagues, 2023">17</button></sup></figcaption>
+</figure>
+<p>A rising P2 relative to P1 can accompany reduced compensatory reserve. The peaks can merge. The arterial pulse, vascular tone and recording system all influence the shape. There’s no conversion factor from “P2 looks enormous” to milliliters of remaining reserve. <sup><button class="cite" type="button" data-ref="16" aria-label="Source 16, M. Kosteljanetz, 1986">16</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, Kazimierska and colleagues, 2023">17</button></sup></p>
+<p><strong>At the bedside</strong>, pull up the arterial waveform alongside the <abbr title="Intracranial Pressure">ICP</abbr> trace. Compare with an earlier segment at similar blood pressure and ventilation. Check the signal and drainage state. A changing waveform warrants another look at the patient. It cannot select an osmotic agent or an operation. <sup><button class="cite" type="button" data-ref="17" aria-label="Source 17, Kazimierska and colleagues, 2023">17</button><button class="cite" type="button" data-ref="20" aria-label="Source 20, Rajanandini Muralidharan, 2015">20</button><button class="cite" type="button" data-ref="28" aria-label="Source 28, Cook and colleagues · Neurocritical Care Society, 2020">28</button></sup></p>
+</section><section id="gradient"><div class="topic">07 &nbsp; / &nbsp; Where the probe sits</div><h2 id="gradient-title">How many pressures are there in one skull?<a class="headerlink" href="#gradient" title="Permanent link">&para;</a></h2>
+<p>A pressure wave traveling through freely communicating fluid reaches the other side rapidly. Put a growing temporal mass next to the tentorial opening and that simple picture starts to unravel. Tissue deforms. Cisterns narrow. The falx and tentorium constrain where structures can move. A displaced medial temporal lobe can compromise the third nerve or brainstem while a distant frontal probe reports a much less impressive number. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Neurocritical Care Society, v6.0">1</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Dahlqvist and colleagues, 2010">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Won and colleagues, 2022">5</button></sup></p>
+<p><strong>Pressure is what the sensor measures where it sits. Herniation is tissue moving across an anatomical boundary.</strong> Look for both.</p>
+<div class="bridge trap">
+<div class="btag">A real case · Separate from bed 4</div>
+<p>In 2010 Dahlqvist and colleagues reported a patient with a large left basal ganglia hemorrhage and a right-sided parenchymal probe. The recorded <abbr title="Intracranial Pressure">ICP</abbr> never exceeded <strong>17 mm Hg</strong>. With clinical signs of herniation it was <strong>below 10</strong>. CT showed hematoma enlargement, edema and transtentorial herniation. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Dahlqvist and colleagues, 2010">4</button></sup></p>
+<p>Nobody had a second pressure probe beside the hemorrhage. The report documents the mismatch. It cannot tell us the pressure difference between hemispheres, or how often this happens.</p>
+</div>
+<h3 id="the-posterior-fossa-makes-the-point-rather-forcefully">The posterior fossa makes the point rather forcefully<a class="headerlink" href="#the-posterior-fossa-makes-the-point-rather-forcefully" title="Permanent link">&para;</a></h3>
+<p>A review of simultaneous pressure measurements above and below the tentorium found higher pressures below it at 12 and 24 hours in patients with posterior fossa lesions. There were <strong>27 human patients across four studies</strong>. That’s enough to take a new brainstem finding seriously despite a quiet supratentorial trace. It’s a precarious foundation for a universal correction factor. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Won and colleagues, 2022">5</button></sup></p>
+<div class="bridge bed" id="probe-case">
+<div class="btag">Back to bed 4</div>
+<p>The probe is in the right frontal lobe. The collection and crowded cisterns are on the left. Check the trace and the sensor location in parallel with treatment. Even a faultless sensor can be answering a narrower question than the one you asked.</p>
+<p><a class="continueCase" href="#surgery">In the OR · Does the bone flap go back? →</a></p>
+</div>
+</section><section id="threshold"><div class="topic">08 &nbsp; / &nbsp; Why 22 mm Hg?</div><h2 id="threshold-title">Where did 22 come from?<a class="headerlink" href="#threshold" title="Permanent link">&para;</a></h2>
+<p>You can run a very respectable statistical analysis by sorting patients into two piles at a cutoff, comparing their outcomes, moving the cutoff and repeating the exercise. Sorrentino and colleagues did this with data from <strong>459 patients</strong>. Among the thresholds tested, 22 mm Hg separated survival and functional outcomes best for the full cohort. Some subgroups differed. <sup><button class="cite" type="button" data-ref="18" aria-label="Source 18, Sorrentino and colleagues, 2012">18</button></sup></p>
+<p>The fourth-edition Brain Trauma Foundation guideline recommends treating pressure <strong>above 22 mm Hg in adults with severe <abbr title="Traumatic Brain Injury">TBI</abbr></strong>. It also asks us to integrate pressure, exam and brain imaging. The analysis that helped put 22 on the monitor never randomized anyone with a newly fixed pupil to wait for another four points. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Brain Trauma Foundation, 2017">3</button><button class="cite" type="button" data-ref="18" aria-label="Source 18, Sorrentino and colleagues, 2012">18</button></sup></p>
+<figure class="plate" id="fig6">
+  <div class="figtop"><span>Fig. 06</span><span>Interactive · Synthetic traces</span></div>
+  <h4>Two one-hour traces with the same mean ICP</h4>
+  <div class="options" data-mode="dose" role="group" aria-label="Select an illustrative hour">
+    <button type="button" aria-pressed="true">Hour A · Steady</button><button type="button" aria-pressed="false">Hour B · One rise</button>
+  </div>
+  <div class="plot"><svg id="dose-chart" role="img" aria-label="One hour of simulated ICP with a reference line at 22 mm Hg"></svg></div>
+  <div class="readout" id="dose-out" aria-live="polite"></div>
+  <figcaption>Each fictional hour averages 18 mm Hg. Shading shows the area above 22 in mm Hg·min. This arithmetic example uses the adult severe TBI threshold. The study below looked at many intensity and duration combinations. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Brain Trauma Foundation, 2017">3</button><button class="cite" type="button" data-ref="19" aria-label="Source 19, Güiza and colleagues, 2015">19</button></sup></figcaption>
+</figure>
+<p>Güiza and colleagues plotted intensity against duration. In their adult data, episodes above 20 lasting longer than 37 minutes were associated with worse outcomes. Higher pressures carried unfavorable associations at shorter durations. That 37-minute observation has occasionally tempting implications for the person holding the pager. Resist them. The study did not test a 36-minute grace period. <sup><button class="cite" type="button" data-ref="19" aria-label="Source 19, Güiza and colleagues, 2015">19</button></sup></p>
+<details class="dig">
+<summary>What if cerebral perfusion pressure (CPP) stays at 65?</summary>
+<p>At a mean arterial pressure (MAP) of 83 and <abbr title="Intracranial Pressure">ICP</abbr> of 18, the calculated CPP is 65. At a MAP of 95 and <abbr title="Intracranial Pressure">ICP</abbr> of 30, it is also 65. Both calculations assume the same cranial reference. The second patient still has substantial intracranial hypertension. And a global gradient tells you little about tissue being displaced at the edge of a mass. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Brain Trauma Foundation, 2017">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Dahlqvist and colleagues, 2010">4</button><button class="cite" type="button" data-ref="27" aria-label="Source 27, McNett and colleagues, 2018">27</button></sup></p>
+<p><a href="../cerebral-autoregulation/#dogma">Revisit the transducer argument in Chapter 1</a></p>
+</details>
+</section><section id="drain"><div class="topic">09 &nbsp; / &nbsp; The drain and the ruler</div><h2 id="drain-title">“The drain is at ten. Why is the <abbr title="Intracranial Pressure">ICP</abbr> twelve?”<a class="headerlink" href="#drain" title="Permanent link">&para;</a></h2>
+<p>First, find the units. A conventional external ventricular drain (EVD) may be ordered at <strong>10 cm H₂O</strong> while the monitor reports pressure in <strong>mm Hg</strong>. Ten centimeters of water is about <strong>7.4 mm Hg</strong>. The two numbers on the pole are already speaking different languages. <sup><button class="cite" type="button" data-ref="20" aria-label="Source 20, Rajanandini Muralidharan, 2015">20</button></sup></p>
+<p>Second, find the stopcocks. A conventional open, fluid-coupled drain allows flow. The pressure along the line then depends on where you measure it and the resistance to flow. To interpret an <abbr title="Intracranial Pressure">ICP</abbr>, confirm how this system is configured and whether it is set for a valid pressure measurement under the unit’s protocol. Some systems have a separate sensor. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Brain Trauma Foundation, 2017">3</button><button class="cite" type="button" data-ref="20" aria-label="Source 20, Rajanandini Muralidharan, 2015">20</button></sup></p>
+<figure class="plate" id="fig7">
+  <div class="figtop"><span>Fig. 07</span><span>Interactive · Hydrostatics</span></div>
+  <h4>Read the ruler on the drain</h4>
+  <div class="plot"><svg id="evd-chart" role="img" aria-label="Vertical distance between an EVD reference and the drainage threshold"></svg></div>
+  <div class="slider"><label for="drain-height">Height above reference</label><output id="height-out" for="drain-height"></output><input type="range" min="0" max="25" step="1" value="10" id="drain-height"></div>
+  <div class="readout" id="evd-out" aria-live="polite"></div>
+  <figcaption>Ideal water column. Multiply cm H₂O by 0.736 for approximate mm Hg. This converts units only. Actual CSF flow depends on the pressure gradient, patency and resistance. Use the prescribed height and local drain protocol. <sup><button class="cite" type="button" data-ref="20" aria-label="Source 20, Rajanandini Muralidharan, 2015">20</button></sup></figcaption>
+</figure>
+<p><strong>Give the reference with the reading.</strong> In our supine, head-up examples, the EVD reference and the arterial transducer used to calculate cerebral perfusion pressure are at the tragus. The prescribed drainage height sits relative to that reference. A parenchymal probe such as the one in bed 4 measures at its tip. There is no external fluid column to relevel on that probe. <sup><button class="cite" type="button" data-ref="20" aria-label="Source 20, Rajanandini Muralidharan, 2015">20</button><button class="cite" type="button" data-ref="27" aria-label="Source 27, McNett and colleagues, 2018">27</button><button class="cite" type="button" data-ref="31" aria-label="Source 31, Reinstrup and colleagues, 2019">31</button></sup></p>
+<p>If the drain abruptly goes quiet and the patient is harder to wake, assess the patient and call neurosurgery immediately. Check the prescribed setup, leveling, kinks, stopcocks, output trend and waveform with the bedside team. A quiet chamber could mean low driving pressure or an obstructed catheter. Don’t improvise a flush or a height change to find out. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Neurocritical Care Society, v6.0">1</button><button class="cite" type="button" data-ref="20" aria-label="Source 20, Rajanandini Muralidharan, 2015">20</button></sup></p>
+<figure class="plate" id="fig8">
+  <div class="figtop"><span>Fig. 08</span><span>Clinical imaging · 2026</span></div>
+  <h4>Look below the third ventricle</h4>
+  <button type="button" class="photo" aria-label="Enlarge CT views of obstructive hydrocephalus">
+    <img loading="lazy" src="../../assets/clinical/hydrocephalus-ct.jpg" width="800" height="388" alt="A shows enlarged ventricles with periventricular low attenuation. In B, the white arrow marks an ectatic basilar artery indenting the floor of the third ventricle.">
+    <span aria-hidden="true">⤢</span>
+  </button>
+  <p class="readout"><b>A</b> · Ventriculomegaly with periventricular low attenuation suggesting transependymal CSF movement. <b>B</b> · In this particular case the elongated basilar artery indents the third ventricular floor.</p>
+  <figcaption><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13198784/#f1">Watson et al. © 2026, Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Unchanged. <sup><button class="cite" type="button" data-ref="21" aria-label="Source 21, Watson and colleagues, 2026">21</button></sup></figcaption>
+</figure>
+<p>The enlarged ventricles are a clue to the mechanism. So is the anatomy around the third ventricle. In another patient, obstruction may be acute, or a shunt may fail without impressive interval enlargement. Compare with prior imaging and the patient’s best baseline. <a href="../../neurocritical-care/increased-icp/#shunt-malfunction">Review the shunt pathway</a>.</p>
+</section><section id="surgery"><div class="topic">10 &nbsp; / &nbsp; Three surgical questions</div><h2 id="surgery-title">“Should we decompress?” is three questions<a class="headerlink" href="#surgery" title="Permanent link">&para;</a></h2>
+<h3 id="1-does-the-clot-need-to-come-out">1. Does the clot need to come out?<a class="headerlink" href="#1-does-the-clot-need-to-come-out" title="Permanent link">&para;</a></h3>
+<p>In bed 4, yes. Shift is 6 mm and the patient has deteriorated. The team is treating a surgically removable mass. A trial about refractory pressure in diffuse injury is a long detour from that question. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Brain Trauma Foundation, 2006">2</button></sup></p>
+<h3 id="2-once-the-clot-is-out-does-the-bone-go-back">2. Once the clot is out, does the bone go back?<a class="headerlink" href="#2-once-the-clot-is-out-does-the-bone-go-back" title="Permanent link">&para;</a></h3>
+<p>With a <strong>craniotomy</strong>, the surgeon replaces the flap during that operation. With a <strong>decompressive craniectomy</strong>, the flap stays off, allowing outward expansion. Doing that during evacuation is primary decompression. The decision depends in part on what the brain looks like once the clot is out.</p>
+<p><strong>RESCUE-ASDH</strong> randomized 450 patients having an acute traumatic subdural evacuated. Disability and quality of life at 12 months were similar between groups. The complications differed. <sup><button class="cite" type="button" data-ref="22" aria-label="Source 22, Hutchinson and colleagues · RESCUE-ASDH, 2023">22</button></sup></p>
+<figure class="plate" id="fig9">
+  <div class="figtop"><span>Fig. 09</span><span>RESCUE-ASDH · 2023</span></div>
+  <h4>What happened after evacuation?</h4>
+  <div class="color-key"><span>Flap replaced</span><span>Flap left off</span></div>
+  <div id="asdh-results"></div>
+  <figcaption>Percent of patients in each arm. Craniotomy, n = 228. Decompressive craniectomy, n = 222. Both comparisons use a 0–20% scale. These are separate complications and cannot be added together. <sup><button class="cite" type="button" data-ref="22" aria-label="Source 22, Hutchinson and colleagues · RESCUE-ASDH, 2023">22</button></sup></figcaption>
+</figure>
+<p>Read the exception on page 10 of the trial protocol. If swelling prevented safe replacement of the flap, the patient didn’t enter the randomized comparison. The result helps when the surgeon has a genuine choice. <sup><button class="cite" type="button" data-ref="30" aria-label="Source 30, RESCUE-ASDH investigators, 2015">30</button></sup></p>
+<h3 id="3-what-if-pressure-stays-high-despite-treatment">3. What if pressure stays high despite treatment?<a class="headerlink" href="#3-what-if-pressure-stays-high-despite-treatment" title="Permanent link">&para;</a></h3>
+<p>Now we’re discussing <em>secondary</em> decompression. The apparently contradictory trials enrolled different patients at different points in treatment. <sup><button class="cite" type="button" data-ref="23" aria-label="Source 23, Cooper and colleagues · DECRA, 2011">23</button><button class="cite" type="button" data-ref="24" aria-label="Source 24, Hutchinson and colleagues · RESCUEicp, 2016">24</button><button class="cite" type="button" data-ref="26" aria-label="Source 26, Brain Trauma Foundation, 2020">26</button></sup></p>
+<p><strong>DECRA</strong> studied diffuse injury and relatively early pressure elevation, above 20 for more than 15 minutes in an hour despite first-tier treatment, within 72 hours. Early bifrontal decompression reduced <abbr title="Intracranial Pressure">ICP</abbr> and ICU time. The six-month functional results did not support routinely operating at that point. <sup><button class="cite" type="button" data-ref="23" aria-label="Source 23, Cooper and colleagues · DECRA, 2011">23</button><button class="cite" type="button" data-ref="26" aria-label="Source 26, Brain Trauma Foundation, 2020">26</button></sup></p>
+<p><strong>RESCUEicp</strong> studied more refractory pressure, above 25 for 1–12 hours despite two tiers of therapy, within ten days. Decompression reduced mortality. More patients also survived with severe disability. These were enrollment criteria. A patient actively herniating should never spend an hour accumulating eligibility for a paper published in 2016. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Neurocritical Care Society, v6.0">1</button><button class="cite" type="button" data-ref="24" aria-label="Source 24, Hutchinson and colleagues · RESCUEicp, 2016">24</button><button class="cite" type="button" data-ref="26" aria-label="Source 26, Brain Trauma Foundation, 2020">26</button></sup></p>
+<figure class="plate" id="fig10">
+  <div class="figtop"><span>Fig. 10</span><span>RESCUEicp · 2016</span></div>
+  <h4>Where did the survival difference go?</h4>
+  <div class="options" data-mode="trial" role="group" aria-label="Follow-up visit">
+    <button type="button" aria-pressed="true">6 months</button><button type="button" aria-pressed="false">12 months</button>
+  </div>
+  <div class="color-key"><span>Decompression</span><span>Medical care</span></div>
+  <div id="trial-results"></div>
+  <div class="readout" id="trial-out" aria-live="polite"></div>
+  <figcaption>Percentages by treatment assignment. All bars use a 0–60% scale. Moderate disability and good recovery each combine two Glasgow Outcome Scale–Extended (GOSE) categories. Totals can differ from 100% because of rounding. The comparison is between groups at each visit. <sup><button class="cite" type="button" data-ref="24" aria-label="Source 24, Hutchinson and colleagues · RESCUEicp, 2016">24</button></sup></figcaption>
+</figure>
+<p>Look at <strong>upper severe disability</strong>. Someone can manage alone at home for part of the day and still need substantial help outside it. Move that category across the line separating “favorable” from “unfavorable” and you can change the headline without changing the life of a single participant.</p>
+<p>At 24 months, mortality was 33.5% with surgery and 54.0% with medical care. Recovery continued beyond six months for some survivors. For a family meeting, explain the range of possible dependence, the uncertainty for this patient and the time horizon. Ask what kinds of recovery the patient would value. <sup><button class="cite" type="button" data-ref="25" aria-label="Source 25, Kolias and colleagues · RESCUEicp, 2022">25</button></sup></p>
+<p>The 2020 guideline update makes a distinction between early and late refractory <abbr title="Intracranial Pressure">ICP</abbr> based on these trials. The authors explicitly warn against extending the early secondary decompression recommendation to primary decompression during mass evacuation. <sup><button class="cite" type="button" data-ref="26" aria-label="Source 26, Brain Trauma Foundation, 2020">26</button></sup></p>
+<div class="bridge bed" id="or-case">
+<div class="btag">Back to bed 4</div>
+<p>The surgeon evacuated the clot. The brain remained too swollen to replace the flap safely. That was primary decompression. Our patient illustrates the very exception in the trial protocol. The next exam can still worsen from recurrent hemorrhage, edema or another complication. <sup><button class="cite" type="button" data-ref="26" aria-label="Source 26, Brain Trauma Foundation, 2020">26</button><button class="cite" type="button" data-ref="30" aria-label="Source 30, RESCUE-ASDH investigators, 2015">30</button></sup></p>
+<p><a class="continueCase" href="#callback">Go back to the nurse’s question →</a></p>
+</div>
+</section><section id="callback"><div class="topic">11 &nbsp; / &nbsp; The callback</div><h2 id="callback-title">What I’d say on the phone<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<p><a href="#call">Back to the original call</a></p>
+<div class="answer">
+<div class="btag">Bed 4 · First response</div>
+<blockquote>“Yes, call neurosurgery now. Tell them his left pupil just fixed and he’s stopped localizing. The probe is on the right. I’m on my way. Activate the herniation pathway and get the ICU team there for rescue treatment now. Have trauma check for anticoagulants and start reversal if indicated.”</blockquote>
+</div>
+
+<p>Then I’d want a shared clock. When were the pupils last symmetric? When did he last localize? Any new sedative, paralytic, eye exposure or hypoxic event? What has already been given, and what changed afterward? Verify the monitor in parallel. Escalation started with the first sentence. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Neurocritical Care Society, v6.0">1</button></sup></p>
+<div class="bridge bed">
+<div class="btag">Example handoff after surgery</div>
+<p>“Left acute subdural, 8 mm thick with 6 mm rightward shift. New fixed left pupil and loss of localization while the right frontal probe read 18. Clot evacuated, flap left off. Right frontal <abbr title="Intracranial Pressure">ICP</abbr> now 12. Left pupil previously fixed, now sluggishly reactive. No anticoagulant exposure identified. Repeat exam and postoperative CT pending. Neurosurgery aware.”</p>
+</div>
+<p><strong>The 12 is good news about pressure.</strong> Whether the third nerve, brainstem and hemisphere have recovered is a separate question for the next exam and scan.</p>
+<p><a href="../../neurocritical-care/increased-icp/#management">Open the <abbr title="Intracranial Pressure">ICP</abbr> management pathway</a> · <a href="../../neurocritical-care/increased-icp/#decompressive-craniectomy-the-evidence-honestly-stated">Review the surgical evidence</a></p>
+</section><section id="rounds"><div class="topic">12 &nbsp; / &nbsp; Four calls on rounds</div><h2 id="rounds-title">Four calls to try on rounds<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details class="dig">
+<summary>“It hit 29 when I suctioned him. Now it’s 14.”</summary>
+<p>Check that he’s back to his neurological and physiological baseline. Review duration, recurrence, oxygenation, ventilation and the quality of the trace. A brief provoked spike and an unprovoked sustained rise require different interpretations. Persistent elevation or new deterioration calls for immediate escalation. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Neurocritical Care Society, v6.0">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Brain Trauma Foundation, 2017">3</button><button class="cite" type="button" data-ref="19" aria-label="Source 19, Güiza and colleagues, 2015">19</button></sup></p>
+</details>
+<details class="dig">
+<summary>“The number fell after hyperventilation. Did we improve flow?”</summary>
+<p>Lower arterial CO₂ can constrict cerebral vessels. Blood volume and <abbr title="Intracranial Pressure">ICP</abbr> can fall while cerebral blood flow also falls. Brief rescue hyperventilation has a specific role in impending herniation while definitive treatment is arranged. Avoid routine prolonged prophylactic hyperventilation in severe <abbr title="Traumatic Brain Injury">TBI</abbr>. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Neurocritical Care Society, v6.0">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Brain Trauma Foundation, 2017">3</button></sup></p>
+</details>
+<details class="dig">
+<summary>“The right frontal pressure is 14. Can the cerebellum wait?”</summary>
+<p>A posterior fossa mass can compress the brainstem or obstruct the fourth ventricle. New deterioration warrants immediate assessment, urgent imaging and neurosurgical involvement regardless of the supratentorial number. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Neurocritical Care Society, v6.0">1</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Won and colleagues, 2022">5</button></sup></p>
+</details>
+<details class="dig">
+<summary>“What do I need to remember six months from now?”</summary>
+<p>Give the pressure with its location, waveform, duration, drainage state and reference where applicable. Give the exam with its trajectory. Give the scan with the direction of shift and the state of the cisterns. If those stories disagree, go see the patient. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Neurocritical Care Society, v6.0">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Brain Trauma Foundation, 2017">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Dahlqvist and colleagues, 2010">4</button><button class="cite" type="button" data-ref="20" aria-label="Source 20, Rajanandini Muralidharan, 2015">20</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">13 &nbsp; / &nbsp; Glossary</div><h2 id="glossary-title">A few terms worth keeping straight<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong><abbr title="Intracranial Pressure">ICP</abbr> · Intracranial pressure.</strong> Pressure at the measurement site, generally displayed in mm Hg.</p>
+<p><strong>CSF · Cerebrospinal fluid.</strong> Fluid in the ventricles and around the brain and spinal cord. It can redistribute before it is absorbed.</p>
+<p><strong>EVD · External ventricular drain.</strong> A catheter in a ventricle connected to an external system. Its drainage height, reference level and measured pressure describe different things.</p>
+<p><strong>Compliance and elastance.</strong> Local volume change per pressure change and its reciprocal. State the operating pressure and time scale.</p>
+<p><strong>PVI · Pressure–volume index.</strong> In the simplified model, the volume increment associated with a tenfold pressure rise.</p>
+<p><strong>MAP and CPP.</strong> Mean arterial pressure and cerebral perfusion pressure. Here, CPP is estimated by subtracting <abbr title="Intracranial Pressure">ICP</abbr> from MAP referenced at the tragus.</p>
+<p><strong>Mass effect and herniation.</strong> Mass effect includes distortion or displacement by a lesion. Herniation describes movement of tissue across an anatomical boundary.</p>
+<p><strong>GOSE · Glasgow Outcome Scale–Extended.</strong> Eight ordered categories from death to upper good recovery. The trial plots group the two moderate and two good recovery categories as reported in the original paper.</p>
+</section><section id="sources"><div class="topic">14 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Follow the argument back to the paper<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<p>Bed 4 and all bedside dialogue are fictional. The two scans come from separate published examples. Synthetic traces and models are labeled. The trial figures use reported group results. This educational chapter is pending clinician review. Use the applicable emergency pathway and local protocol for care.</p>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>Neurocritical Care Society · v6.0</b><h4><a href="https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/ENLS%206.0/Protocol%20V6_0_Intracranial%20Hypertension%20and%20Herniation.pdf#page=2" target="_blank" rel="noopener noreferrer">Intracranial hypertension and herniation ↗</a></h4><p>Emergency Neurological Life Support · Start with the algorithm on p. 2. Either clinical herniation or documented intracranial hypertension can bring the team into this pathway.</p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Brain Trauma Foundation · 2006</b><h4><a href="https://braintrauma.org/coma/guidelines/surgical" target="_blank" rel="noopener noreferrer">Surgical management of acute subdural hematomas ↗</a></h4><p>Surgical guideline · Read the separate indications and timing paragraphs. Thickness and shift are alternative criteria. The guidance also addresses smaller hematomas in patients in coma.</p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Brain Trauma Foundation · 2017</b><h4><a href="https://braintrauma.org/coma/guidelines/severe-tbi" target="_blank" rel="noopener noreferrer">Management of severe traumatic brain injury, fourth edition ↗</a></h4><p>Adult severe TBI · Sections 7, 12, 16 and 17 cover CSF drainage, ICP monitoring, the treatment threshold and CPP. Look for the recommendation about combining pressure with the exam and CT.</p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Dahlqvist and colleagues · 2010</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2936928/" target="_blank" rel="noopener noreferrer">Brain herniation in a patient with apparently normal intracranial pressure ↗</a></h4><p>Case report · See the probe position, the left basal ganglia hemorrhage and the serial scans. No simultaneous recording beside the lesion was available to quantify a gradient. <a href="https://pubmed.ncbi.nlm.nih.gov/20807427/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Won and colleagues · 2022</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9160102/" target="_blank" rel="noopener noreferrer">Intracranial pressure monitoring in posterior fossa lesions ↗</a></h4><p>Systematic review · Only four studies involved humans, totaling 27 patients. Read the separate analyses at 12 and 24 hours and the authors’ quality assessment. <a href="https://pubmed.ncbi.nlm.nih.gov/35118578/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Alexander Monro secundus · 1783</b><h4><a href="https://collections.library.utoronto.ca/view/anatomia%3ARBAI051" target="_blank" rel="noopener noreferrer">Observations on the structure and functions of the nervous system ↗</a></h4><p>Historical volume · University of Toronto anatomy collection. Compare the argument about the quantity of blood with the later three-component account. See Picard for historical context.</p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Nelson A. Picard · 2025</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/39126724/" target="_blank" rel="noopener noreferrer">The Monro-Kellie doctrine in its own context ↗</a></h4><p>History of neurosurgery · An especially good question in this paper is how a man so familiar with the ventricles left them out of the argument.</p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>George Kellie · 1824</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5405298/" target="_blank" rel="noopener noreferrer">The Leith dissections and reflections on the pathology of the brain, Part I ↗</a></h4><p>Primary account · Transactions of the Medico-Chirurgical Society of Edinburgh 1, 84–122. The deaths occurred in November 1821. The opening page sorts out the numbers of bodies found and examined. <a href="https://pubmed.ncbi.nlm.nih.gov/29583621/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>George Burrows · 1846</b><h4><a href="https://books.google.com/books?id=hGB0gHe7NCEC" target="_blank" rel="noopener noreferrer">On disorders of the cerebral circulation ↗</a></h4><p>Historical monograph · See the discussion of cerebral blood volume, fluid displacement and how much the postmortem appearance can tell us about life.</p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>Benson and colleagues · 2023</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9835920/" target="_blank" rel="noopener noreferrer">The Monro-Kellie doctrine · A review and call for revision ↗</a></h4><p>AJNR · Traces the addition of CSF, Cushing’s formulation and how chronic pressure can remodel the skull. Helpful illustrations of long-term change.</p></div></div><div class="ref" id="r11"><span class="refn">11</span><div><b>Mark H. Wilson · 2016</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4971608/" target="_blank" rel="noopener noreferrer">Monro-Kellie 2.0 ↗</a></h4><p>Physiology review · A vascular reading of the doctrine. Follow the difference between arterial inflow and venous outflow over one beat and consider how obstruction impedes venous return. <a href="https://pubmed.ncbi.nlm.nih.gov/27174995/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r12"><span class="refn">12</span><div><b>Marmarou, Shulman and LaMorgese · 1975</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/1181384/" target="_blank" rel="noopener noreferrer">Compartmental analysis of compliance and outflow resistance of the cerebrospinal fluid system ↗</a></h4><p>Animal physiology · The investigators separated cranial and spinal contributions in ventilated cats. The results for compliance and absorption are different and should stay separate.</p></div></div><div class="ref" id="r13"><span class="refn">13</span><div><b>Marmarou, Shulman and Rosende · 1978</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/632857/" target="_blank" rel="noopener noreferrer">A nonlinear analysis of the cerebrospinal fluid system and intracranial pressure dynamics ↗</a></h4><p>Mathematical model and animal experiments · The full model includes time and fluid outflow. The chapter’s slider isolates a single pressure–volume relationship.</p></div></div><div class="ref" id="r14"><span class="refn">14</span><div><b>Translational Research in Traumatic Brain Injury · 2016</b><h4><a href="https://www.ncbi.nlm.nih.gov/books/NBK326713/" target="_blank" rel="noopener noreferrer">Intracranial pressure monitoring and management ↗</a></h4><p>Textbook chapter · See volume–pressure response and the logarithmic definition of the pressure–volume index. The numerical examples in this chapter are invented.</p></div></div><div class="ref" id="r15"><span class="refn">15</span><div><b>Maset and colleagues · 1987</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/3681422/" target="_blank" rel="noopener noreferrer">Pressure-volume index in head injury ↗</a></h4><p>Clinical series · Serial studies over five days in 34 patients with severe head injury. The authors found an association between early PVI and later pressure elevation.</p></div></div><div class="ref" id="r16"><span class="refn">16</span><div><b>M. Kosteljanetz · 1986</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/3945374/" target="_blank" rel="noopener noreferrer">Acute head injury · Pressure-volume relations and cerebrospinal fluid dynamics ↗</a></h4><p>Clinical series · Sixteen patients. Look at the difference between injection and withdrawal estimates and the limits of inferring compliance from pulsatility.</p></div></div><div class="ref" id="r17"><span class="refn">17</span><div><b>Kazimierska and colleagues · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37793420/" target="_blank" rel="noopener noreferrer">Analysis of intracranial pressure pulse waveform in studies on cerebrospinal compliance ↗</a></h4><p>Methods review · Physiological Measurement. The review compares individual peaks, amplitude and indices derived from the entire pulse, including their assumptions and limitations.</p></div></div><div class="ref" id="r18"><span class="refn">18</span><div><b>Sorrentino and colleagues · 2012</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/21964774/" target="_blank" rel="noopener noreferrer">Critical thresholds for cerebrovascular reactivity after traumatic brain injury ↗</a></h4><p>Retrospective analysis · 459 patients. Read how thresholds were selected by statistical separation of outcomes and how they varied by subgroup.</p></div></div><div class="ref" id="r19"><span class="refn">19</span><div><b>Güiza and colleagues · 2015</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/25894624/" target="_blank" rel="noopener noreferrer">Visualizing the pressure and time burden of intracranial hypertension in adult and pediatric traumatic brain injury ↗</a></h4><p>Observational study · Outcomes at six months. Their plots combine intensity and duration. A population association cannot specify a safe delay for an individual.</p></div></div><div class="ref" id="r20"><span class="refn">20</span><div><b>Rajanandini Muralidharan · 2015</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4450504/" target="_blank" rel="noopener noreferrer">External ventricular drains · Management and complications ↗</a></h4><p>Practical review · Transducer reference, patient positioning, drainage height, pressure monitoring and the differential for a drain that stops draining.</p></div></div><div class="ref" id="r21"><span class="refn">21</span><div><b>Watson and colleagues · 2026</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13198784/#f1" target="_blank" rel="noopener noreferrer">Basilar artery dolichoectasia presenting as obstructive hydrocephalus mimicking normal pressure hydrocephalus ↗</a></h4><p>Case report · Figure 1 shows ventricular enlargement and indentation of the third ventricular floor. An unusual mechanism illustrated in one patient. <a href="https://pubmed.ncbi.nlm.nih.gov/42186496/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r22"><span class="refn">22</span><div><b>Hutchinson and colleagues · RESCUE-ASDH · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37092792/" target="_blank" rel="noopener noreferrer">Decompressive craniectomy versus craniotomy for acute subdural hematoma ↗</a></h4><p>Randomized trial · All patients were having the hematoma evacuated. Compare 12-month disability, additional cranial operations within two weeks and wound complications.</p></div></div><div class="ref" id="r23"><span class="refn">23</span><div><b>Cooper and colleagues · DECRA · 2011</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/21434843/" target="_blank" rel="noopener noreferrer">Decompressive craniectomy in diffuse traumatic brain injury ↗</a></h4><p>Randomized trial · Early refractory pressure in diffuse injury. Compare time above the pressure threshold with the six-month functional endpoint.</p></div></div><div class="ref" id="r24"><span class="refn">24</span><div><b>Hutchinson and colleagues · RESCUEicp · 2016</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/27602507/" target="_blank" rel="noopener noreferrer">Trial of decompressive craniectomy for traumatic intracranial hypertension ↗</a></h4><p>Randomized trial · Source of the six- and twelve-month outcome distributions. The investigators enrolled 408 patients. Each time point has its own denominators.</p></div></div><div class="ref" id="r25"><span class="refn">25</span><div><b>Kolias and colleagues · RESCUEicp · 2022</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/35666526/" target="_blank" rel="noopener noreferrer">Outcomes at 24 months after decompressive craniectomy ↗</a></h4><p>Prespecified secondary analysis · Follow changes in function between six and 24 months alongside the mortality difference. The additional survivors span several disability categories.</p></div></div><div class="ref" id="r26"><span class="refn">26</span><div><b>Brain Trauma Foundation · 2020</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7426189/" target="_blank" rel="noopener noreferrer">Update of the decompressive craniectomy recommendations ↗</a></h4><p>Guideline update · The trial definitions of early and late refractory ICP matter. See the footnote on why recommendations for secondary decompression cannot be applied to primary procedures.</p></div></div><div class="ref" id="r27"><span class="refn">27</span><div><b>McNett and colleagues · 2018</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/29067632/" target="_blank" rel="noopener noreferrer">A national trial on differences in cerebral perfusion pressure values by measurement location ↗</a></h4><p>Paired measurements · The arterial reference changes the calculated perfusion pressure. Hand over the measurement convention with the number.</p></div></div><div class="ref" id="r28"><span class="refn">28</span><div><b>Cook and colleagues · Neurocritical Care Society · 2020</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7272487/" target="_blank" rel="noopener noreferrer">Guidelines for the acute treatment of cerebral edema in neurocritical care patients ↗</a></h4><p>Clinical guidance · Review the TBI recommendations and safety monitoring. A pressure response and an improvement in long-term neurological outcomes are separate endpoints.</p></div></div><div class="ref" id="r29"><span class="refn">29</span><div><b>George Kellie · 1824</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5405301/" target="_blank" rel="noopener noreferrer">Reflections on the pathology of the brain, Part II ↗</a></h4><p>Primary account · Open p. 123. Kellie describes fluid replacing lost red blood, using the word “serum.” The paper was read on March 20, 1822. <a href="https://pubmed.ncbi.nlm.nih.gov/29583624/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r30"><span class="refn">30</span><div><b>RESCUE-ASDH investigators · 2015</b><h4><a href="https://njl-admin.nihr.ac.uk/document/download/2024681#page=10" target="_blank" rel="noopener noreferrer">Trial protocol · Who could be randomized? ↗</a></h4><p>Protocol · See the flowchart on p. 10, including the exception when swelling prevents safe replacement of the bone flap. This defines the limits of the trial comparison.</p></div></div><div class="ref" id="r31"><span class="refn">31</span><div><b>Reinstrup and colleagues · 2019</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6431298/" target="_blank" rel="noopener noreferrer">Best zero level for external ICP transducer ↗</a></h4><p>Anatomical measurement study · Compare external reference points in different head positions. The location of a parenchymal catheter tip poses a different issue. <a href="https://pubmed.ncbi.nlm.nih.gov/30848373/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r32"><span class="refn">32</span><div><b>American College of Surgeons · 2024</b><h4><a href="https://www.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf#page=55" target="_blank" rel="noopener noreferrer">Best practices guidelines for traumatic brain injury ↗</a></h4><p>Patient management, p. 55 · Anticoagulant reversal when urgent surgery or hematoma expansion is a concern. Match the reversal pathway to the agent and timing.</p></div></div></div></section>
+
+<div class="sourcefoot">Cover and Fig. 1 · <a href="https://commons.wikimedia.org/wiki/File:Trauma_subdural_arrows.jpg">Trauma subdural arrows</a> · Glitzy queen00 and Cestoda, public domain. Both CT examples are reproduced unchanged. The clinical scenario is fictional. Educational use only.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>26 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/pressure.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

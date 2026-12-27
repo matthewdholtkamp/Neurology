@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“First seizure. He’s awake now. Can I send him home?” His wife has seen the first fifteen seconds of this seizure before.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/seizure-dynamics/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>Why seizures start and why they stop · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>07</div>
+      <h1>Why seizures stop</h1>
+      <p>“First seizure. He’s awake now. Can I send him home?” His wife has seen the first fifteen seconds of this seizure before.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~13 min read <span>·</span> 20 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/seizure-dynamics.svg" alt="An advancing boundary between recruited cortical cells and adjacent cells receiving input with little local firing.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Cortical recruitment · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Bed 9</option><option value="witness">02 · Witness</option><option value="network">03 · Recruitment</option><option value="chloride">04 · Chloride</option><option value="brakes">05 · Termination</option><option value="rhythm">06 · Timing</option><option value="risk">07 · Recurrence</option><option value="plan">08 · Treatment</option><option value="callback">09 · Callback</option><option value="rounds">10 · Rounds</option><option value="glossary">11 · Glossary</option><option value="sources">12 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>The first seizure?</a>
+      
+        
+        <a href="#witness"><span>02</span>Replay the first seconds</a>
+      
+        <div class="navGroup">Inside the seizure</div>
+        <a href="#network"><span>03</span>When a neighbor joins</a>
+      
+        
+        <a href="#chloride"><span>04</span>When inhibition changes</a>
+      
+        
+        <a href="#brakes"><span>05</span>How does it end?</a>
+      
+        
+        <a href="#rhythm"><span>06</span>Why the last jerks slow</a>
+      
+        <div class="navGroup">The decision</div>
+        <a href="#risk"><span>07</span>One seizure or several?</a>
+      
+        
+        <a href="#plan"><span>08</span>Who needs treatment?</a>
+      
+        
+        <a href="#callback"><span>09</span>The callback</a>
+      
+        
+        <a href="#rounds"><span>10</span>Questions on rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>11</span>Glossary</a>
+      
+        
+        <a href="#sources"><span>12</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../seizure/#first-seizure-work-up-whether-to-treat">First seizure →</a>
+
+  <a href="../../seizure/#status-epilepticus-the-timed-escalation-ladder-the-code">Status protocol →</a>
+
+  <a href="../../presentation/eeg/#does-it-meet-seizure-criteria">ICU EEG →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; The first seizure?</div><h2 id="call-title">“He stopped on his own. Can I send him home?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p>Bed 9 is 32. At breakfast he stopped speaking, picked at his shirt, stiffened and had bilateral jerking for about 90 seconds. He’s breathing on his own. His eyes are open. He’s answered every question so far with “Tuesday.”</p>
+<p><strong>Stay with him and reassess.</strong> Check airway, breathing, circulation, glucose, injury and the neurologic exam. Find the actual stop time. Treat ongoing convulsions at five minutes or recurrence without recovery as an emergency. Persistent confusion, subtle twitching or failure to improve should prompt urgent evaluation for continuing seizures and other causes, including EEG. Activate the stroke pathway for a new focal deficit. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, NICE, NG217">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rowland and Lambert, 2022">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Herman and colleagues · ACNS, 2015">3</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, American Epilepsy Society, 2016">17</button></sup></p>
+<p><a href="../../seizure/#first-seizure-work-up-whether-to-treat">First seizure workup</a> · <a href="../../seizure/#status-epilepticus-the-timed-escalation-ladder-the-code">Status protocol</a> · <a href="#callback">Callback</a></p>
+<p>The ED has established that this is his first ambulance ride. We still have to count the seizures.</p>
+<p><a class="continueCase firstCase" href="#witness">Ask his wife to start before the fall →</a></p>
+</section><section id="witness"><div class="topic">02 &nbsp; / &nbsp; Replay the first seconds</div><h2 id="witness-title">“What was he doing with the coffee cup?”<a class="headerlink" href="#witness" title="Permanent link">&para;</a></h2>
+<p>His wife saw him put it down, stare and rub the seam of his shirt. He didn’t answer. A few seconds later he stiffened. On the second interview she adds, “He does the shirt thing sometimes.”</p>
+<p>Read the strip from left to right. Decide where you would start the history and where you would start the convulsion clock.</p>
+<figure class="plate" id="fig1">
+  <div class="figtop"><span>Fig. 01</span><span>Fictional timeline</span></div>
+  <h4>What happened before the first jerk?</h4>
+  <svg class="plan" viewBox="0 0 350 134" role="img" aria-label="Three events before the convulsion. An interval of confusion follows."><path fill="none" stroke="var(--mut)" stroke-width="2.4" d="M18 61H329" /><circle cx="28" cy="61" r="6" fill="var(--teal)"/><text x="11" y="39" class="">Cup down</text><circle cx="115" cy="61" r="6" fill="var(--teal)"/><text x="98" y="91" class="">Shirt rubbing</text><circle cx="202" cy="61" r="6" fill="var(--warm)"/><text x="185" y="39" class="">Stiffening</text><circle cx="301" cy="61" r="6" fill="var(--teal)"/><text x="284" y="91" class="">Confusion</text><text x="10" y="122" class="">Sequence only · not to scale</text></svg>
+  <figcaption>Reconstruct the whole event. Record onset of behavioral change, visible convulsions and recovery separately. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, NICE, NG217">1</button><button class="cite" type="button" data-ref="18" aria-label="Source 18, ILAE, Clinical reference">18</button></sup></figcaption>
+</figure>
+<p>Behavioral arrest and an <strong>automatism</strong>, a seemingly purposeful repetitive movement during impaired responsiveness, can precede a focal seizure that spreads to both hemispheres. Ask about an odd smell, fear, a rising abdominal sensation or a gap in memory. No single one of those observations proves a temporal onset. Get witness video if available and consider syncope and other mimics. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, NICE, NG217">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rowland and Lambert, 2022">2</button><button class="cite" type="button" data-ref="18" aria-label="Source 18, ILAE, Clinical reference">18</button></sup></p>
+<div class="bridge bed" id="again">
+<div class="btag">Bed 9 · Eight minutes after jerking stopped</div>
+<p>He follows commands and now gives his name and location. Glucose is normal. There’s no new focal deficit. Keep tracking recovery. His wife is checking their calendar for the other episodes. If improvement stalls or awareness worsens, reassess immediately and request urgent EEG. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rowland and Lambert, 2022">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Herman and colleagues · ACNS, 2015">3</button></sup></p>
+<p><a class="continueCase" href="#awake">What did he remember when he recovered? →</a></p>
+</div>
+<p>The same small behavior can occur alone on a Tuesday and precede a bilateral convulsion on a Friday. What happened to the neurons next door?</p>
+</section><section id="network"><div class="topic">03 &nbsp; / &nbsp; When a neighbor joins</div><h2 id="network-title">How does a seizure recruit a neighbor?<a class="headerlink" href="#network" title="Permanent link">&para;</a></h2>
+<p><a href="../action-potentials/#gates">Chapter 6</a> gave us a mechanism for making a single spike. The problem here is getting a group of cells to recruit another group. Excitatory input can activate principal cells and nearby inhibitory interneurons simultaneously. An incoming burst may therefore produce substantial electrical activity while the recipient cells fire very little. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Truccolo and colleagues, 2011">6</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Schevon and colleagues, 2012">7</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Buzsáki and colleagues, 2012">8</button></sup></p>
+<p>The electroencephalogram (EEG) records voltage differences influenced by the summed currents of many cells. An electrode close enough to resolve spikes can ask a different question. How many local neurons actually fired?</p>
+<p>Switch from <strong>Field voltage</strong> to <strong>Local spikes</strong>. Compare the recruited site with its neighbor. Which trace changes most?</p>
+<figure class="plate" id="fig2">
+  <div class="figtop"><span>Fig. 02</span><span>Human recordings · Concept</span></div>
+  <h4>Does a big field mean everyone fired?</h4>
+  <div class="switches" data-switch="array" role="group" aria-label="Recording"><button type="button" aria-pressed="true">Field voltage</button><button type="button" aria-pressed="false">Local spikes</button></div><svg class="plan" viewBox="0 0 350 120" role="img" aria-label="Two neighboring sites with similar field waves but different firing rates."><text x="5" y="29" class="">Recruited</text><text x="5" y="88" class="">Adjacent</text><path fill="none" stroke="var(--teal)" stroke-width="2.4" d="M100 28H335" id="rowA"/><path fill="none" stroke="var(--warm)" stroke-width="2.4" d="M100 87H335" id="rowB"/></svg><div class="result" aria-live="polite">Both sites have a prominent field response.</div>
+  <figcaption>Invented signals, common time direction to the right. Field size and local firing can disagree. The recordings in the original human study cover a small area. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Truccolo and colleagues, 2011">6</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Schevon and colleagues, 2012">7</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Buzsáki and colleagues, 2012">8</button></sup></figcaption>
+</figure>
+<p>Schevon and colleagues placed tiny electrode arrays in patients being evaluated for epilepsy surgery. They saw a sharp transition between intense local firing and nearby tissue with substantial field signals but relatively sparse firing. They called the surrounding zone an <strong>ictal penumbra</strong>. This shares a name with <a href="../ischemic-penumbra/#tissue">Chapter 5’s threatened stroke tissue</a>. Nobody measured a perfusion deficit by giving it that name. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Schevon and colleagues, 2012">7</button></sup></p>
+<p>Other human recordings found remarkably different firing patterns among individual neurons. “Every neuron fires together” is appealing, economical and a considerable imposition on the neurons. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Truccolo and colleagues, 2011">6</button></sup></p>
+<p>For bed 9, the ability of a discharge to recruit distant networks could help explain the change from a brief arrest to bilateral movements. The movements alone cannot reconstruct that route.</p>
+</section><section id="chloride"><div class="topic">04 &nbsp; / &nbsp; When inhibition changes</div><h2 id="chloride-title">Can an inhibitory signal depolarize a cell?<a class="headerlink" href="#chloride" title="Permanent link">&para;</a></h2>
+<p>A receptor for gamma-aminobutyric acid, <strong>GABA-A</strong>, opens a channel that passes mostly chloride and some bicarbonate. Opening it tends to pull the membrane toward the channel’s reversal voltage. Chloride carries a negative charge, so its concentration ratio enters the <a href="../action-potentials/#battery">Nernst equation</a> with the opposite sign from potassium. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Huberfeld and colleagues, 2007">9</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Magloire and colleagues, 2019">10</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Lado and Moshé, 2008">11</button></sup></p>
+<p>For chloride alone at 37°C, <strong>ECl ≈ 61.5 × log₁₀(inside / outside)</strong> in mV. Hold the outside at 130 mmol/L and the cell at −65 mV before the channel opens. Bring intracellular chloride up from 5 to 20.</p>
+<figure class="plate" id="fig3">
+  <div class="figtop"><span>Fig. 03</span><span>Interactive · Chloride</span></div>
+  <h4>Where does the channel pull?</h4>
+  <div class="dial"><label for="cl">Inside chloride · mmol/L</label><output for="cl">5</output><input type="range" min="3" max="25" step="1" value="5" id="cl"></div><div class="result" aria-live="polite">−87.0 mV, below the starting voltage.</div>
+  <figcaption>External chloride 130 mmol/L, initial voltage −65 mV, 37°C. This pure chloride model leaves out bicarbonate. It cannot decide whether a real cell will fire. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Huberfeld and colleagues, 2007">9</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Magloire and colleagues, 2019">10</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Lado and Moshé, 2008">11</button></sup></figcaption>
+</figure>
+<p>The pull changes direction. At 5 the equilibrium voltage is about −87 mV. At 20 it’s about −50. A depolarizing response can still inhibit firing. Opening channels lowers membrane resistance, so another excitatory input may produce less voltage change. This is <strong>shunting inhibition</strong>. To predict a spike you also need threshold, timing and the other currents. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Huberfeld and colleagues, 2007">9</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Magloire and colleagues, 2019">10</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Lado and Moshé, 2008">11</button></sup></p>
+<details>
+<summary>Did anyone actually see that in human tissue?</summary>
+<p>Huberfeld’s group studied slices of tissue removed during surgery for temporal lobe epilepsy with hippocampal sclerosis. A minority of pyramidal cells in the subiculum showed depolarizing GABA responses. Expression of KCC2, a transporter that normally helps move chloride out with potassium, differed across cells. These were selected specimens exhibiting activity between seizures. We don’t know the chloride concentration in bed 9. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Huberfeld and colleagues, 2007">9</button></sup></p>
+</details>
+<p>In a mouse experiment, Magloire’s group used light to activate a specific set of inhibitory cells. Change only <strong>when</strong> the stimulus arrived.</p>
+<figure class="plate" id="fig4">
+  <div class="figtop"><span>Fig. 04</span><span>Mouse study</span></div>
+  <h4>Same cells, different timing</h4>
+  <div class="switches" data-switch="inter" role="group" aria-label="Interneuron stimulation"><button type="button" aria-pressed="true">Early</button><button type="button" aria-pressed="false">After several seconds</button><button type="button" aria-pressed="false">With extra KCC2</button></div><div class="result" aria-live="polite">Early stimulation restrained seizures.</div>
+  <figcaption>In this model the delayed pro-seizure effect was prevented by increasing KCC2 in principal cells. The intervention selectively targeted one interneuron population. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Magloire and colleagues, 2019">10</button></sup></figcaption>
+</figure>
+<p>That experiment is an argument for specifying the preparation and timing. It gives no reason to withhold a benzodiazepine during convulsive status. <a href="../status-epilepticus/#call">Chapter 9</a> follows that treatment decision in real time. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Magloire and colleagues, 2019">10</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, American Epilepsy Society, 2016">17</button></sup></p>
+</section><section id="brakes"><div class="topic">05 &nbsp; / &nbsp; How does it end?</div><h2 id="brakes-title">Who turned it off at ninety seconds?<a class="headerlink" href="#brakes" title="Permanent link">&para;</a></h2>
+<p>There are several candidates. Sustained firing changes the ionic environment. Synapses may become less effective. Cells recruit slower outward currents. Metabolites accumulate and influence excitability. Several processes can be active by the time the last visible jerk occurs. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Lado and Moshé, 2008">11</button></sup></p>
+<p>In 1992 During and Spencer implanted depth electrodes modified for microdialysis in the hippocampi of four people with difficult epilepsy. Fluid sampled through a small membrane let them follow extracellular <strong>adenosine</strong>, a signaling molecule that can reduce excitatory transmission. Levels rose sixfold to 31-fold during seizures. <sup><button class="cite" type="button" data-ref="12" aria-label="Source 12, During and Spencer, 1992">12</button></sup></p>
+<p>Compare what the investigators could establish by sampling fluid with what they could establish by changing a channel.</p>
+<figure class="plate" id="fig5">
+  <div class="figtop"><span>Fig. 05</span><span>Mechanisms · Evidence</span></div>
+  <h4>What kind of proof do we have?</h4>
+  <div class="switches" data-switch="brake" role="group" aria-label="Experiment"><button type="button" aria-pressed="true">Human · Adenosine</button><button type="button" aria-pressed="false">Mouse · Acidity</button></div><div class="result" aria-live="polite">Four patients. A rise during seizures establishes an association.</div>
+  <figcaption>Sampling a molecule during a seizure and changing a molecule’s sensor experimentally test different claims. Neither identifies a unique stop switch for bed 9. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Lado and Moshé, 2008">11</button><button class="cite" type="button" data-ref="12" aria-label="Source 12, During and Spencer, 1992">12</button><button class="cite" type="button" data-ref="13" aria-label="Source 13, Ziemann and colleagues, 2008">13</button></sup></figcaption>
+</figure>
+<p>An increase during a seizure could contribute to termination, reflect energy use, or do both. Collected dialysate cannot tell us which molecule ended the discharge at second 90. In mice an acid-sensing channel called ASIC1a influenced seizure termination. That experiment offers a way to perturb the mechanism directly. It supplies no bedside indication to alter a patient’s pH. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Lado and Moshé, 2008">11</button><button class="cite" type="button" data-ref="12" aria-label="Source 12, During and Spencer, 1992">12</button><button class="cite" type="button" data-ref="13" aria-label="Source 13, Ziemann and colleagues, 2008">13</button></sup></p>
+</section><section id="rhythm"><div class="topic">06 &nbsp; / &nbsp; Why the last jerks slow</div><h2 id="rhythm-title">Why are the last jerks so far apart?<a class="headerlink" href="#rhythm" title="Permanent link">&para;</a></h2>
+<p>A continuous stiff contraction gives way to bursts of movement separated by pauses. Listen to a witness tap out the final seconds. Intervals can lengthen before the last burst. The rhythm has changed before it has stopped. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Lado and Moshé, 2008">11</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, Kramer and colleagues, 2012">14</button></sup></p>
+<p>Keep burst width fixed and compare the gaps in these two invented records.</p>
+<figure class="plate" id="fig6">
+  <div class="figtop"><span>Fig. 06</span><span>Schematic · Timing</span></div>
+  <h4>Compare the pauses</h4>
+  <svg class="plan" viewBox="0 0 350 135" role="img" aria-label="Regularly spaced bursts above and lengthening intervals below."><text x="14" y="19" class="">Fixed intervals</text><path fill="none" stroke="var(--teal)" stroke-width="2.4" d="M15 47v-17h7v17ZM59 47v-17h7v17ZM103 47v-17h7v17ZM147 47v-17h7v17ZM191 47v-17h7v17ZM235 47v-17h7v17ZM279 47v-17h7v17ZM323 47v-17h7v17Z" /><text x="14" y="77" class="">Lengthening intervals</text><path fill="none" stroke="var(--warm)" stroke-width="2.4" d="M15 105v-17h7v17ZM40 105v-17h7v17ZM70 105v-17h7v17ZM110 105v-17h7v17ZM162 105v-17h7v17ZM229 105v-17h7v17ZM320 105v-17h7v17Z" /><text x="252" y="129" class="">Time →</text></svg>
+  <figcaption>Hypothetical motor bursts. This illustrates slowing. The human study examined electrical activity, not these motor intervals. <sup><button class="cite" type="button" data-ref="14" aria-label="Source 14, Kramer and colleagues, 2012">14</button></sup></figcaption>
+</figure>
+<p>Kramer and colleagues looked for signatures of a transition in human electrical recordings at several spatial scales. Near termination, activity could slow and signals become more correlated. Increased synchrony can accompany the end of a seizure. The word “synchronous” has been doing too many jobs in the introductory lecture. <sup><button class="cite" type="button" data-ref="14" aria-label="Source 14, Kramer and colleagues, 2012">14</button></sup></p>
+<p>What the nurse sees is motor output. A widening gap between jerks does not predict when cortical seizure activity will stop. If convulsions persist, follow the treatment clock. If they stop but the patient fails to improve, follow the exam and EEG. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Herman and colleagues · ACNS, 2015">3</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, American Epilepsy Society, 2016">17</button></sup></p>
+<div class="bridge bed" id="awake">
+<div class="btag">Bed 9 · Thirty minutes later</div>
+<p>He’s back to baseline. He remembers a rising sensation before losing the breakfast conversation. His wife dates two previous events three weeks apart. Each began with the same sensation, followed by unresponsiveness, shirt rubbing and a brief gap in recall. He slept poorly before breakfast. The history now matters more than the duration of this morning’s jerking. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Fisher and colleagues · ILAE, 2014">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Lawn and colleagues, 2014">5</button><button class="cite" type="button" data-ref="18" aria-label="Source 18, ILAE, Clinical reference">18</button></sup></p>
+<p><a class="continueCase" href="#risk">Count the episodes again →</a></p>
+</div>
+</section><section id="risk"><div class="topic">07 &nbsp; / &nbsp; One seizure or several?</div><h2 id="risk-title">How many unprovoked seizures has he had?<a class="headerlink" href="#risk" title="Permanent link">&para;</a></h2>
+<p>Look for acute provoking causes, including a major metabolic disturbance, withdrawal, acute brain injury and infection. Obtain an ECG and appropriate labs, including a pregnancy test when applicable. Ask about medications and exposures. Order toxicology when the history or exam suggests it. Assess the need for emergency imaging and arrange epilepsy-protocol MRI and EEG. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, NICE, NG217">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rowland and Lambert, 2022">2</button><button class="cite" type="button" data-ref="19" aria-label="Source 19, Jagoda and Gupta, 2011">19</button></sup></p>
+<p>Sleep deprivation can lower the threshold. By itself it generally doesn’t reclassify an event as an acute symptomatic seizure. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, NICE, NG217">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rowland and Lambert, 2022">2</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Lawn and colleagues, 2014">5</button></sup></p>
+<p>The International League Against Epilepsy allows a diagnosis with two unprovoked seizures more than 24 hours apart, a recognized epilepsy syndrome, or one unprovoked seizure with at least a 60% probability of recurrence over ten years. Two convincing prior focal seizures count even if neither knocked him out of a chair. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Fisher and colleagues · ILAE, 2014">4</button></sup></p>
+<p><strong>Change one fact.</strong> Suppose the previous episodes were ordinary distractions with preserved responses. Now the evidence for a first unprovoked seizure becomes relevant.</p>
+<figure class="plate" id="fig7">
+  <div class="figtop"><span>Fig. 07</span><span>Evidence · Different clocks</span></div>
+  <h4>What does 60% refer to?</h4>
+  <div class="subhead">Observed recurrence across mixed follow-up</div><div class="measure "><b>Epileptiform EEG</b><span><i style="width:60%"></i></span><strong>60%</strong></div><div class="measure alt"><b>No such finding</b><span><i style="width:40%"></i></span><strong>40%</strong></div><div class="law">One-event diagnostic criterion<br>≥60% over 10 years</div>
+  <figcaption>Bars span 0–100% and show pooled proportions in mixed-age studies. The diagnostic criterion specifies an individual probability and a time horizon. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Fisher and colleagues · ILAE, 2014">4</button><button class="cite" type="button" data-ref="16" aria-label="Source 16, IFCN and ILAE task force, 2025">16</button></sup></figcaption>
+</figure>
+<p>The American Academy of Neurology and American Epilepsy Society estimate a 21–45% recurrence risk over the first two years after a first unprovoked adult seizure. Prior brain injury, epileptiform EEG findings, a relevant imaging lesion or nocturnal onset increase concern. A normal routine EEG does not exclude epilepsy. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, NICE, NG217">1</button><button class="cite" type="button" data-ref="15" aria-label="Source 15, Krumholz and colleagues · AAN/AES, 2015">15</button></sup></p>
+<details>
+<summary>Why can’t I use the pooled 60% as the diagnosis?</summary>
+<p>A 2025 review combined 22 studies with 4,847 patients. Recurrence was more frequent with interictal epileptiform discharges. The association was stronger in children than adults. Cohorts differed in treatment and follow-up, and the pooled proportion does not give the ten-year probability for a specific adult. The two sixties have met entirely by coincidence. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Fisher and colleagues · ILAE, 2014">4</button><button class="cite" type="button" data-ref="16" aria-label="Source 16, IFCN and ILAE task force, 2025">16</button></sup></p>
+</details>
+</section><section id="plan"><div class="topic">08 &nbsp; / &nbsp; Who needs treatment?</div><h2 id="plan-title">What would change the discharge plan?<a class="headerlink" href="#plan" title="Permanent link">&para;</a></h2>
+<p>First ensure complete recovery and address dangerous causes. Admit or continue urgent evaluation for persistent abnormalities, recurrence, concerning imaging, an unsafe situation or testing that can’t be completed promptly outside the hospital. Discuss driving restrictions, water, heights, machinery and a witnessed seizure plan before discharge. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, NICE, NG217">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rowland and Lambert, 2022">2</button></sup></p>
+<p>For a true first unprovoked event, immediate treatment reduces early recurrence without a demonstrated improvement in sustained long-term remission. Weigh adverse effects and personal consequences. For bed 9, corroborated recurrent focal events would move the conversation toward starting maintenance therapy after specialist review. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Fisher and colleagues · ILAE, 2014">4</button><button class="cite" type="button" data-ref="15" aria-label="Source 15, Krumholz and colleagues · AAN/AES, 2015">15</button></sup></p>
+<p><a class="continueCase firstCase" href="#callback">Answer the original question →</a></p>
+</section><section id="callback"><div class="topic">09 &nbsp; / &nbsp; The callback</div><h2 id="callback-title">“Does he get to go home?”<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“He’s back to himself. I want neurology to hear the three dates before we call this a first seizure. Finish the acute evaluation, make a treatment decision with him and confirm a safe plan before discharge. Call me immediately for any recurrence. If he convulses again without recovering, start the status pathway now.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> Normal repeat exam. No acute metabolic explanation or emergent CT finding in this fictional course. The team considers the older episodes convincing, starts maintenance treatment with him and arranges MRI and early EEG. No take-home rescue drug was prescribed in this case. No driving until cleared under applicable rules. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rowland and Lambert, 2022">2</button></sup></p>
+<p><strong>Have his wife talk you through the plan.</strong> Protect his head, turn him on his side when safe and time the seizure. Nothing in his mouth. Call 911 at five minutes of convulsions, sooner for another seizure in close succession, injury, breathing trouble or difficulty waking. <sup><button class="cite" type="button" data-ref="20" aria-label="Source 20, CDC, First aid">20</button></sup></p>
+<p><a href="#call">Back to the original call</a> · <a href="../../seizure/#counseling-rescue-plan-driving">Counseling and rescue planning</a></p>
+</section><section id="rounds"><div class="topic">10 &nbsp; / &nbsp; Questions on rounds</div><h2 id="rounds-title">Try three changes on rounds<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>He’s still repeating Tuesday at thirty minutes.</summary>
+<p>Recheck immediate threats, medications and glucose. Obtain urgent EEG and assess structural and systemic causes. A prolonged postictal state is possible. Don’t assume it. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rowland and Lambert, 2022">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Herman and colleagues · ACNS, 2015">3</button></sup></p>
+</details>
+<details>
+<summary>The EEG is normal. Can the earlier episodes still count?</summary>
+<p>Yes. Review the witnessed sequence and mimics. If uncertainty persists consider additional sleep-deprived, ambulatory or video EEG with the treating team. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, NICE, NG217">1</button></sup></p>
+</details>
+<details>
+<summary>He’s stable and this really was the first event. When should the EEG happen?</summary>
+<p>Arrange EEG as soon as possible, ideally within 24 hours after an unprovoked seizure per the US clinical review. UK NICE specifies ideally within 72 hours if requested after a first seizure. Persistent impaired consciousness needs urgent assessment now. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, NICE, NG217">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rowland and Lambert, 2022">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Herman and colleagues · ACNS, 2015">3</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">11 &nbsp; / &nbsp; Glossary</div><h2 id="glossary-title">Words that change the count<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>Ictal, interictal and postictal.</strong> During a seizure, between seizures and in the recovery period.</p>
+<p><strong>Recruitment.</strong> Local participation in the seizure’s firing pattern.</p>
+<p><strong>Reversal voltage.</strong> Voltage at which net current through a particular pathway changes direction.</p>
+<p><strong>Acute symptomatic seizure.</strong> A seizure closely linked in time to an acute insult. A familiar trigger alone may be insufficient.</p>
+</section><section id="sources"><div class="topic">12 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Follow the evidence<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>NICE · NG217</b><h4><a href="https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy" target="_blank" rel="noopener noreferrer">Diagnosis and assessment of epilepsy ↗</a></h4><p>Sections 1.1 and 1.2 · First suspected seizure, witness and video, ECG, metabolic causes, imaging and early EEG. A negative EEG does not rule epilepsy out.</p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Rowland and Lambert · 2022</b><h4><a href="https://www.aafp.org/pubs/afp/issues/2022/0500/p507.html" target="_blank" rel="noopener noreferrer">Evaluation after a first seizure in adults ↗</a></h4><p>Clinical review · Provoking factors, examination, imaging, admission, safety counseling and follow-up. Match testing to presentation.</p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Herman and colleagues · ACNS · 2015</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/25626778/" target="_blank" rel="noopener noreferrer">Continuous EEG indications in critically ill patients ↗</a></h4><p>Consensus · Persistent abnormal mental status after a convulsion, including the ten-minute improvement and thirty-minute impairment prompts. These are indications to consider monitoring, not prerequisites.</p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Fisher and colleagues · ILAE · 2014</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/24730690/" target="_blank" rel="noopener noreferrer">A practical clinical definition of epilepsy ↗</a></h4><p>Definition · Two unprovoked events more than 24 hours apart, one with at least 60% ten-year risk, or an epilepsy syndrome. Distinguish diagnosis from the decision to treat.</p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Lawn and colleagues · 2014</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/24657503/" target="_blank" rel="noopener noreferrer">Are seizures with sleep deprivation provoked? ↗</a></h4><p>First seizure cohort · Abstract and interpretation. Recurrence behaved differently from acute symptomatic seizures. Poor sleep alone does not settle etiology.</p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Truccolo and colleagues · 2011</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/21441925/" target="_blank" rel="noopener noreferrer">Single-neuron dynamics in human focal epilepsy ↗</a></h4><p>Intracortical human recordings · Abstract. Firing across units can be heterogeneous during a seizure. Selected surgical patients and limited coverage.</p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Schevon and colleagues · 2012</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/22968706/" target="_blank" rel="noopener noreferrer">Evidence of inhibitory restraint of seizure activity in humans ↗</a></h4><p>Microelectrode arrays · Compare local recruitment with neighboring large field potentials and sparse firing. The proposed inhibitory mechanism is an inference.</p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Buzsáki and colleagues · 2012</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/22595786/" target="_blank" rel="noopener noreferrer">Origin of extracellular fields and currents ↗</a></h4><p>Mechanistic review · Synaptic currents, geometry and volume conduction. An EEG voltage is a population signal.</p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>Huberfeld and colleagues · 2007</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/17855601/" target="_blank" rel="noopener noreferrer">Chloride homeostasis in human temporal lobe epilepsy ↗</a></h4><p>Resected hippocampal sclerosis tissue · Subicular recordings and transporter expression. Interictal-like events and a subset of cells, not a universal switch.</p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>Magloire and colleagues · 2019</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/30874549/" target="_blank" rel="noopener noreferrer">KCC2 and the paradoxical effect of somatic inhibition ↗</a></h4><p>Experimental seizures in awake mice · Timed activation of selected interneurons and KCC2 overexpression. Intervention timing and cell type matter.</p></div></div><div class="ref" id="r11"><span class="refn">11</span><div><b>Lado and Moshé · 2008</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/18503563/" target="_blank" rel="noopener noreferrer">How do seizures stop? ↗</a></h4><p>Mechanism review · Interacting intrinsic, synaptic, ionic and network explanations. A candidate process need not explain every seizure.</p></div></div><div class="ref" id="r12"><span class="refn">12</span><div><b>During and Spencer · 1992</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/1449242/" target="_blank" rel="noopener noreferrer">Adenosine as a potential mediator of seizure arrest ↗</a></h4><p>Hippocampal microdialysis in four patients · Abstract. Large relative rises in extracellular adenosine cannot resolve the final second of an individual seizure.</p></div></div><div class="ref" id="r13"><span class="refn">13</span><div><b>Ziemann and colleagues · 2008</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/18536711/" target="_blank" rel="noopener noreferrer">Acidosis, ASIC1a and seizure termination ↗</a></h4><p>Mouse experiments · Manipulating an acid-sensing channel changed seizure behavior. No clinical acidification recommendation follows.</p></div></div><div class="ref" id="r14"><span class="refn">14</span><div><b>Kramer and colleagues · 2012</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/23213262/" target="_blank" rel="noopener noreferrer">Human seizures self-terminate across spatial scales ↗</a></h4><p>Human recordings and dynamical analysis · Slowing and correlation as termination approaches. A descriptive pattern cannot time an individual rescue dose.</p></div></div><div class="ref" id="r15"><span class="refn">15</span><div><b>Krumholz and colleagues · AAN/AES · 2015</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/25901057/" target="_blank" rel="noopener noreferrer">Managing an unprovoked first seizure in adults ↗</a></h4><p>Recommendations · Two-year recurrence, predictors, adverse effects and long-term remission. Only for an actual first unprovoked event.</p></div></div><div class="ref" id="r16"><span class="refn">16</span><div><b>IFCN and ILAE task force · 2025</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12464601/" target="_blank" rel="noopener noreferrer">Interictal epileptiform discharges and recurrence after a first seizure ↗</a></h4><p>Meta-analysis · Results and age subgroups. Different follow-up durations, treatment exposures and baseline risks. All-age proportions cannot give an individual ten-year prognosis.</p></div></div><div class="ref" id="r17"><span class="refn">17</span><div><b>American Epilepsy Society · 2016</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/" target="_blank" rel="noopener noreferrer">Treatment of convulsive status epilepticus ↗</a></h4><p>Evidence-based guideline · Algorithm and initial therapy. Escalate ongoing convulsions or repeated seizures without recovery.</p></div></div><div class="ref" id="r18"><span class="refn">18</span><div><b>ILAE · Clinical reference</b><h4><a href="https://www.epilepsydiagnosis.org/seizure/temporal-overview" target="_blank" rel="noopener noreferrer">Temporal lobe seizure features ↗</a></h4><p>Clinical overview · Autonomic sensations, behavioral arrest and automatisms. Semiology guides investigation and does not determine the precise anatomical onset.</p></div></div><div class="ref" id="r19"><span class="refn">19</span><div><b>Jagoda and Gupta · 2011</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/21109101/" target="_blank" rel="noopener noreferrer">Emergency department evaluation of a first-time seizure in adults ↗</a></h4><p>Laboratory evaluation · Pregnancy testing when applicable. For targeted toxicology see the more recent clinical review in note 2.</p></div></div><div class="ref" id="r20"><span class="refn">20</span><div><b>CDC · First aid</b><h4><a href="https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html" target="_blank" rel="noopener noreferrer">First aid for seizures ↗</a></h4><p>Actions during a seizure, when to call 911 and what to avoid. Apply the individual rescue plan when one exists.</p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>26 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

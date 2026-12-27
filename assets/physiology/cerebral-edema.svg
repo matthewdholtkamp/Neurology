@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 460" width="990" height="690" role="img">
+<title>The blood–brain barrier in cross section</title>
+<defs>
+  <radialGradient id="tissue"><stop stop-color="#183b54"/><stop offset="1" stop-color="#050b15"/></radialGradient>
+  <linearGradient id="blood" x2="0" y2="1"><stop stop-color="#722d40"/><stop offset=".48" stop-color="#481f32"/><stop offset="1" stop-color="#312334"/></linearGradient>
+  <radialGradient id="rbc"><stop stop-color="#97303d"/><stop offset=".76" stop-color="#ff725c"/><stop offset="1" stop-color="#c04647"/></radialGradient>
+  <g id="red"><ellipse rx="43" ry="24" fill="url(#rbc)" stroke="#ff9683" stroke-width="2"/><ellipse rx="24" ry="10" fill="#942b3b" opacity=".46"/></g>
+  <marker id="arr" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5 0 5Z" fill="#fee59f"/></marker>
+</defs>
+<style>text{fill:#e1eef6;font:500 21px Helvetica,Arial,sans-serif}.a{fill:#78e2d1}.b{fill:#ffaf93}.line{fill:none;stroke:#a7bfcf;stroke-width:1.5}.dir{fill:none;stroke:#fee59f;stroke-width:3;marker-end:url(#arr)}</style>
+<rect width="660" height="460" fill="url(#tissue)"/>
+
+<path d="M25 103H635V198Q502 174 360 197T25 194Z" fill="url(#blood)"/>
+<use href="#red" transform="translate(112 137) rotate(-10)"/><use href="#red" transform="translate(295 149) rotate(12)"/><use href="#red" transform="translate(521 130) rotate(-5)"/>
+<path d="M25 103H635" fill="none" stroke="#d68280" stroke-width="6"/>
+<g fill="#317795" stroke="#98cfeb" stroke-width="3"><path d="M25 193 C72 189 109 130 193 177 S335 182 340 199V230Q157 247 25 231Z"/><path d="M350 198C450 183 520 148 635 197V232Q480 221 350 230Z"/></g>
+<ellipse cx="141" cy="197" rx="46" ry="19" fill="#1a3758"/>
+<path d="M338 204h15m-15 9h15" stroke-width="6" stroke="#ffce7c"/>
+<g stroke="#95e8e0" fill="#183553" stroke-width="2"><circle cx="494" cy="192" r="7"/><circle cx="491" cy="214" r="7"/></g>
+<path d="M25 245Q182 262 340 244T635 245" fill="none" stroke="#9891cf" stroke-width="8"/>
+<path d="M25 263Q190 285 297 262Q347 277 309 311Q224 325 207 347L167 361Q139 310 65 308Q24 312 25 263ZM342 261Q482 241 635 261V313Q534 279 487 335L465 345Q401 302 356 302Q327 290 342 261Z" fill="#19696e" stroke="#74e0c9" stroke-width="3"/>
+<path class="line" d="M127 75V105M296 55L344 83V200M525 71L491 110V182M143 380L172 329M520 377L542 248"/>
+<text x="44" y="64" class="b">Blood</text><text x="190" y="43">Tight junction</text><text x="487" y="61">Vesicle</text>
+<text x="35" y="406" class="a">Astrocyte endfoot</text><text x="386" y="407">Basement membrane</text>
+
+</svg>

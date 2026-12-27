@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“The core is 78 mL. Should I cancel the transfer?” An M1 occlusion, some very late contrast and a trial criterion still answering the phone years after enrollment closed.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/ischemic-penumbra/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>The ischemic penumbra and collateral circulation · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>05</div>
+      <h1>The ischemic penumbra</h1>
+      <p>“The core is 78 mL. Should I cancel the transfer?” An M1 occlusion, some very late contrast and a trial criterion still answering the phone years after enrollment closed.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~15 min read <span>·</span> 21 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/ischemic-penumbra.svg" alt="Surface connections let blood from a neighboring artery enter branches beyond a blocked artery">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Pial collateral flow · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Transfer</option><option value="tissue">02 · Viability</option><option value="detour">03 · Collaterals</option><option value="phase">04 · CTA phases</option><option value="maps">05 · Perfusion maps</option><option value="quality">06 · Artifacts</option><option value="mismatch">07 · Mismatch</option><option value="trial">08 · Evidence</option><option value="callback">09 · Callback</option><option value="rounds">10 · Rounds</option><option value="glossary">11 · Glossary</option><option value="sources">12 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>The transfer call</a>
+      
+        <div class="navGroup">What keeps tissue alive</div>
+        <a href="#tissue"><span>02</span>What can recover?</a>
+      
+        
+        <a href="#detour"><span>03</span>The long way around</a>
+      
+        
+        <a href="#phase"><span>04</span>Watch contrast arrive</a>
+      
+        <div class="navGroup">Reading the study</div>
+        <a href="#maps"><span>05</span>What the colors mean</a>
+      
+        
+        <a href="#quality"><span>06</span>When the map lies</a>
+      
+        
+        <a href="#mismatch"><span>07</span>The mismatch arithmetic</a>
+      
+        <div class="navGroup">Decisions</div>
+        <a href="#trial"><span>08</span>Who got randomized?</a>
+      
+        
+        <a href="#callback"><span>09</span>The callback</a>
+      
+        
+        <a href="#rounds"><span>10</span>Questions on rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>11</span>Glossary</a>
+      
+        
+        <a href="#sources"><span>12</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../stroke/#reperfusion-step-2-endovascular-thrombectomy-lvo">Thrombectomy →</a>
+
+  <a href="../../stroke/#acute-stroke-checklist-what-i-want-done-in-order">Acute stroke →</a>
+
+  <a href="../oxygen-delivery/#threshold">Chapter 4 · Thresholds →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; The transfer call</div><h2 id="call-title">“We’re over 70 mL. Should I cancel the transfer?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p>At 6 a.m. a referring emergency department calls about a 68-year-old woman who woke up aphasic with right-sided weakness. Last known well at 8 p.m., ten hours ago. She was independent without symptoms before this. Her National Institutes of Health Stroke Scale (<abbr title="NIH Stroke Scale">NIHSS</abbr>) score is 17.</p>
+<p><strong>Keep the transfer moving. Activate the receiving thrombectomy team now and send the images.</strong> The CT shows no hemorrhage or significant mass effect. CT angiography (<abbr title="CT Angiography">CTA</abbr>) shows an occluded left M1, the first segment of the middle cerebral artery. Review IV thrombolysis eligibility with the stroke team in parallel using the available images. Don’t hold the ambulance for MRI or a repeat color map. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2026">1</button></sup></p>
+<p><a href="../../stroke/#reperfusion-step-2-endovascular-thrombectomy-lvo">Open the thrombectomy pathway</a> · <a href="#callback">Jump to the callback</a></p>
+<p>The <strong>Alberta Stroke Program Early CT Score (ASPECTS)</strong> is 5. Start with ten regions and subtract a point for each with early ischemic change. The regions are different sizes. Losing five points does not mean losing half a hemisphere. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, ASPECTS investigators, 2001">2</button></sup></p>
+<p>Read the two volumes separately. Which one did the caller compare with 70?</p>
+<figure class="plate" id="fig1">
+  <div class="figtop"><span>Fig. 01</span><span>Fictional case · 6 a.m.</span></div>
+  <h4>Ten hours since last known well</h4>
+  <div class="law">Left M1 occlusion · ASPECTS 5<br>Prestroke disability score 0</div>
+<div class="subhead">Automated CT perfusion report</div>
+Estimated core <b>78 mL</b><br>Delayed perfusion <b>150 mL</b>
+  <figcaption>These are two measurements of overlapping territory. Adding them would give a very large, entirely fictional third measurement. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2026">1</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button></sup></figcaption>
+</figure>
+<p><strong>At 6:04 a.m.</strong> the stroke team documents no IV thrombolytic. Her estimated core of 78 mL falls outside the EXTEND perfusion criteria (core under 70 mL). No other qualifying imaging pathway is established here. That answers the IV question for this patient. What about the catheter? <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2026">1</button></sup></p>
+<p>This patient fits the major features of a selected group for whom the 2026 US stroke guideline recommends endovascular thrombectomy (EVT). The decision still requires patient and image review. The referring physician remembers a real cutoff. So why are we accepting her? <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2026">1</button><button class="cite" type="button" data-ref="15" aria-label="Source 15, Albers and colleagues · DEFUSE 3, 2018">15</button></sup></p>
+<p><a class="continueCase firstCase" href="#cta-case">Follow the transfer and review the <abbr title="CT Angiography">CTA</abbr> →</a></p>
+</section><section id="tissue"><div class="topic">02 &nbsp; / &nbsp; What can recover?</div><h2 id="tissue-title">How much brain is still worth reaching?<a class="headerlink" href="#tissue" title="Permanent link">&para;</a></h2>
+<p>A completely silent patch of cortex poses an inconvenient question. Is nothing happening because the cells are dead, or because the cells are busy staying alive?</p>
+<p><strong>Ischemic penumbra</strong> is tissue threatened by inadequate blood flow that may still recover if perfusion improves in time. <strong>Infarct core</strong> refers to irreversibly injured tissue. An imaging estimate of core is a prediction about that biology. <strong>Benign oligemia</strong> means reduced flow in tissue likely to survive even without immediate reperfusion. All three can live downstream of one clot. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Astrup, Siesjö and Symon, 1981">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Astrup and colleagues, 1977">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Marchal and colleagues, 1996">5</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button></sup></p>
+<p>In <a href="../oxygen-delivery/#threshold">Chapter 4</a> the electrical response in baboon cortex disappeared before a major rise in extracellular potassium. By 1981 Astrup, Siesjö and Symon had a name for the region between functional failure and more profound membrane failure. The first penumbra had no color palette. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Astrup, Siesjö and Symon, 1981">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Astrup and colleagues, 1977">4</button></sup></p>
+<details>
+<summary>How do you prove that human tissue was alive before it died?</summary>
+<p>One approach is to register an early metabolic image to a late image showing where infarction ultimately occurred. In a 1996 study, eight patients underwent positron emission tomography (PET) 7–17 hours after onset. Some tissue destined for infarction still had substantial oxygen metabolism on the first scan. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Marchal and colleagues, 1996">5</button></sup></p>
+<p>It’s compelling evidence that injury can evolve over hours. The investigators couldn’t repeat the same stroke in the same person with immediate reperfusion to see exactly which voxels would have survived.</p>
+</details>
+<p>Why would there be any metabolism ten hours after loss of a major artery? Find the other end of the plumbing.</p>
+</section><section id="detour"><div class="topic">03 &nbsp; / &nbsp; The long way around</div><h2 id="detour-title">Can blood go backward?<a class="headerlink" href="#detour" title="Permanent link">&para;</a></h2>
+<p>Branches of neighboring arteries meet through small surface vessels called <strong>leptomeningeal or pial collaterals</strong>. Normally the pressures at either end may be close. Occlude the left M1 and pressure beyond the clot falls. Now blood can cross from adjacent territories and run backward along distal middle cerebral artery branches. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Kaloss and Theus, 2022">6</button></sup></p>
+<p>Start at the neighboring artery. Trace the arrow toward the blocked vessel.</p>
+<figure class="plate" id="fig2">
+  <div class="figtop"><span>Fig. 02</span><span>Anatomy · Surface vessels</span></div>
+  <h4>Enter the threatened territory from above</h4>
+  <button type="button" class="photo" aria-label="Enlarge diagram"><img src="../../assets/physiology/ischemic-penumbra.svg" alt="Flow from a neighboring artery enters a distal branch above the clot through a pial connection."><span aria-hidden="true">⤢</span></button>
+  <figcaption>Gold arrows show directions of flow. A surface connection can supply distal branches without reopening the main artery. Simplified illustration, with the deep perforating circulation omitted. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Kaloss and Theus, 2022">6</button></sup></figcaption>
+</figure>
+<p>A vessel you can see is a possible route. How much oxygen it delivers depends on the pressure gradient along it, its resistance, the rest of the network and the oxygen content of the blood. That connects <a href="../cerebral-autoregulation/#laws">Chapter 1’s flow equation</a> to <a href="../oxygen-delivery/#flow">Chapter 4’s delivery equation</a>.</p>
+<p><strong>Flow through a connection ≈ (donor pressure − recipient pressure) / resistance.</strong> Use the local pressures at the two ends. The cuff reading on her arm is neither of them.</p>
+<p>Lower the donor pressure while holding the downstream pressure fixed. Then increase resistance.</p>
+<figure class="plate" id="fig3">
+  <div class="figtop"><span>Fig. 03</span><span>Interactive · One connection</span></div>
+  <h4>How much pressure is left across the detour?</h4>
+  <div class="dial"><label for="donor">Donor pressure · mm Hg</label><output for="donor">55</output><input type="range" id="donor" min="25" max="65" step="5" value="55"></div><div class="dial"><label for="resist">Resistance · relative units</label><output for="resist">2</output><input type="range" id="resist" min="1" max="5" step="0.5" value="2"></div>
+<div class="amount" aria-hidden="true"><i></i></div><div class="result" aria-live="polite">55 − 25 = 30 mm Hg. Flow index 15.</div>
+  <figcaption>Recipient pressure stays at 25 mm Hg. Index scale 0–40 arbitrary flow units. Double the resistance at the same gradient and flow halves. No pressure target or estimate of patient flow. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Kaloss and Theus, 2022">6</button></sup></figcaption>
+</figure>
+<p>The same clot can coexist with very different residual flow. The principle helps explain why we recognize and address hypotension during transport. It doesn’t give us a target for induced hypertension. Follow the stroke team’s pressure plan. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2026">1</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Kaloss and Theus, 2022">6</button></sup></p>
+</section><section id="phase"><div class="topic">04 &nbsp; / &nbsp; Watch contrast arrive</div><h2 id="phase-title">Did the contrast get there late, or never?<a class="headerlink" href="#phase" title="Permanent link">&para;</a></h2>
+<p><abbr title="CT Angiography">CTA</abbr> is a photograph taken during passage of contrast. Take it early and a long detour looks remarkably like a road closure. Multiphase <abbr title="CT Angiography">CTA</abbr> samples additional moments after the initial arterial acquisition. Look for how many vessels fill, how far they extend and how far behind the opposite side they are. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Menon and colleagues, 2015">7</button></sup></p>
+<p>Step through one schematic acquisition. The clot stays put.</p>
+<figure class="plate" id="fig4">
+  <div class="figtop"><span>Fig. 04</span><span>Interactive · CTA timing</span></div>
+  <h4>A branch can be late to the picture</h4>
+  <div class="switches" data-switch="phase" role="group" aria-label="Select CTA phase"><button type="button" aria-pressed="true">Arterial</button><button type="button" aria-pressed="false">Later</button><button type="button" aria-pressed="false">Latest</button></div>
+<svg role="img" aria-label="Schematic vessel filling on successive CTA images. Left distal branches become visible late despite persistent M1 blockage." viewBox="0 0 350 203" class="plan"><g transform="translate(92 91)"><circle r="74" fill="var(--tint)" stroke="var(--hair)"/><path stroke="var(--teal)" fill="none" stroke-width="5" d="M0 55V28l-28 -25l-16 -43M-26 6L-55 -7M-36 -13L-25 -44M0 28L31 2L49 -24M30 3L53 4M0 28V-21l12 -29" /><text text-anchor="middle" y="98">Right · Reference</text></g>
+<g transform="translate(257 91)"><circle r="74" fill="var(--tint)" stroke="var(--hair)"/><path stroke="var(--teal)" fill="none" stroke-width="5" d="M0 55V28l-28 -25l-16 -43M-26 6L-55 -7M-36 -13L-25 -44M0 28L31 2L49 -24M30 3L53 4M0 28V-21l12 -29" id="late" opacity=".14"/><path d="M0 55V37" stroke="var(--teal)" stroke-width="5"/><path d="M-7 36H7" stroke="var(--warm)" stroke-width="8"/><text text-anchor="middle" y="98">Left · M1 clot</text></g></svg>
+<div class="result" aria-live="polite">Early. Only a faint outline shows beyond the left M1 clot. Timing and poor filling are hard to separate.</div>
+  <figcaption>More visible vessels indicate greater contrast opacification. This two-territory cartoon shows the timing problem. It does not assign a collateral grade. The orange mark stays in place. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Menon and colleagues, 2015">7</button></sup></figcaption>
+</figure>
+<div class="bridge bed" id="cta-case">
+<div class="btag">Transfer · Source images</div>
+<p>On later images, some left-sided surface branches fill beyond the occlusion. That makes residual perfusion plausible. The aphasia and arm weakness are still severe, and the proximal artery remains blocked. Send all phases to the receiving team. Delayed collateral filling is no reason to slow down. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2026">1</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Menon and colleagues, 2015">7</button><button class="cite" type="button" data-ref="20" aria-label="Source 20, Saver and colleagues · HERMES, 2016">20</button></sup></p>
+<p><a class="continueCase" href="#map-case">Read her perfusion report →</a></p>
+</div>
+<details>
+<summary>Can you put a number on the delay?</summary>
+<p>One approach uses the proportion of markedly delayed tissue inside the broader delayed region. The hypoperfusion intensity ratio divides volume with Tmax above 10 seconds by volume above 6 seconds. Tmax is the time to peak of a processed contrast response. We’ll derive it in the next section. With 45 mL above 10 seconds out of 150 mL above 6, the ratio is 0.30. <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, Olivot and colleagues, 2014">8</button></sup></p>
+<p>In the DEFUSE 2 cohort a higher ratio was associated with poorer collateral flow and faster infarct growth. Our patient’s report supplies only the second volume. A ratio calculated with an invented numerator has excellent reproducibility and a few other problems.</p>
+</details>
+</section><section id="maps"><div class="topic">05 &nbsp; / &nbsp; What the colors mean</div><h2 id="maps-title">What did the scanner actually measure?<a class="headerlink" href="#maps" title="Permanent link">&para;</a></h2>
+<p>During <strong>CT perfusion (CTP)</strong> the scanner repeatedly samples tissue as iodinated contrast passes through. Each tiny volume of tissue supplies a curve of changing attenuation. A selected artery provides an estimate of the input arriving upstream. Software works backward from those curves to estimate what happened within tissue. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Li and Chen, 2019">9</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button></sup></p>
+<p><strong>Cerebral blood flow (CBF)</strong> describes blood passing through each minute. <strong>Cerebral blood volume (CBV)</strong> describes blood present at an instant. <strong>Mean transit time (MTT)</strong> is the average passage time. The central volume relationship links them.</p>
+<p><strong>MTT in seconds = 60 × CBV / CBF</strong>, with volume in mL/100 g and flow in mL/100 g/min. A volume of 4 with a flow of 40 gives six seconds. Keep the volume and halve the flow. Now it takes twelve. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Li and Chen, 2019">9</button></sup></p>
+<p>That is <strong>not</strong> the six seconds printed on this report.</p>
+<details>
+<summary>So what is Tmax, exactly?</summary>
+<p>Imagine an instantaneous input of tracer. The residue function describes how much remains in tissue over time. Real injections have width, so the software estimates a flow-scaled response by mathematically separating out the measured arterial input. That operation is called deconvolution. <strong>Tmax</strong> is the time to the peak of that estimated response, sensitive to delay and dispersion. It differs from MTT and from time to peak of the raw tissue curve. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Li and Chen, 2019">9</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button></sup></p>
+<p>An arterial input chosen poorly, a bolus arriving late, patient motion or incomplete acquisition can change the estimate. Software packages can produce different volumes from the same patient.</p>
+</details>
+<h3 id="the-two-labels-on-the-report">The two labels on the report<a class="headerlink" href="#the-two-labels-on-the-report" title="Permanent link">&para;</a></h3>
+<p><strong>Relative CBF below 30%.</strong> In one common implementation, tissue with very low flow compared with reference tissue is labeled estimated core. Thirty percent of a reference flow of 50 is 15. Thirty percent of 30 is 9. This is a ratio. It has no fixed equivalence to an absolute flow in an animal experiment. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Campbell and colleagues, 2011">11</button></sup></p>
+<p><strong>Tmax above six seconds.</strong> Tmax is the time to peak of the estimated tissue response after accounting for the arterial input. This threshold identifies substantially delayed tissue. Some of that region may already be injured. Calling all of it salvageable would misclassify tissue already in the estimated core. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button><button class="cite" type="button" data-ref="15" aria-label="Source 15, Albers and colleagues · DEFUSE 3, 2018">15</button></sup></p>
+<p>Compare pink with green in this published example from a different patient. Tap to enlarge.</p>
+<figure class="plate" id="fig5">
+  <div class="figtop"><span>Fig. 05</span><span>Published CT perfusion · Separate patient</span></div>
+  <h4>Two masks on one set of slices</h4>
+  <button type="button" class="photo" aria-label="Enlarge published CT perfusion"><img src="../../assets/clinical/stroke-ct-perfusion.jpg" alt="Matched CT slices with small pink low-flow regions on the left panel and larger green delayed regions on the right panel."><span aria-hidden="true">⤢</span></button>
+  <figcaption><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10378392/#diagnostics-13-02425-f001">Mangiardi et al. © 2023, Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Unchanged. Pink 15 mL, green 160 mL. The volume difference is 145 mL. This is a different scan from the transfer case. <sup><button class="cite" type="button" data-ref="13" aria-label="Source 13, Mangiardi and colleagues, 2023">13</button></sup></figcaption>
+</figure>
+<details>
+<summary>Why was 30% a plausible number?</summary>
+<p>Campbell and colleagues compared CT perfusion with closely timed diffusion MRI in 54 patients. Relative CBF performed best among the assessed parameters. The optimal threshold in their data was below 31% of mean contralateral flow. The comparison was against diffusion imaging. The reference standard had its own assumptions about tissue viability. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Campbell and colleagues, 2011">11</button></sup></p>
+<p>Thresholds depend on the algorithm and reference standard. Use the conventions validated for the software in front of you. Avoid reverse engineering an absolute perfusion threshold from a screenshot. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button></sup></p>
+</details>
+</section><section id="quality"><div class="topic">06 &nbsp; / &nbsp; When the map lies</div><h2 id="quality-title">How do you know the map deserves a vote?<a class="headerlink" href="#quality" title="Permanent link">&para;</a></h2>
+<p>Match side and territory to the deficit and <abbr title="CT Angiography">CTA</abbr>. Inspect source images for motion and the time curves for adequate contrast passage. Compare noncontrast CT changes with the automated result. Ask whether the reference hemisphere is a reasonable reference. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button></sup></p>
+<p>Switch between two acquisitions of a hypothetical bolus. Look at the right edge of the curve.</p>
+<figure class="plate" id="fig6">
+  <div class="figtop"><span>Fig. 06</span><span>Interactive · Quality check</span></div>
+  <h4>Did we capture the whole bolus?</h4>
+  <div class="switches" data-switch="bolus" role="group" aria-label="Select scan duration"><button type="button" aria-pressed="true">Complete</button><button type="button" aria-pressed="false">Stopped early</button></div>
+<svg role="img" aria-label="Illustrative attenuation curve. Ending acquisition before contrast has washed out loses the descending limb." viewBox="0 0 350 163" class="plan"><path d="M29 21V131H332" class="wall"/><text x="34" y="16">Tissue enhancement</text><text x="235" y="151">Time →</text><path d="M30 125H53Q77 125 96 60T160 74" stroke="var(--teal)" fill="none" stroke-width="4"/><path id="tail" d="M160 74Q202 130 327 125" stroke="var(--teal)" fill="none" stroke-width="4"/><path id="stop" d="M0 28V131" transform="translate(327)" stroke="var(--warm)" stroke-width="2" stroke-dasharray="5 4"/></svg>
+<div class="result" aria-live="polite">Complete acquisition. The signal is back near its starting value.</div>
+  <figcaption>The vertical dashed line marks the end of acquisition. Axes are illustrative. This shows a raw tissue curve, not a Tmax calculation. In practice review arterial and venous curves and the source images too. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Li and Chen, 2019">9</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button></sup></figcaption>
+</figure>
+<p>A scan ending too early can distort the estimated volumes. Another trap is the <strong>ghost core</strong>, an early low-flow estimate larger than the infarct seen later, particularly after prompt reperfusion. The follow-up lesion is itself influenced by treatment. A discrepancy can reflect physiology, postprocessing or both. A generous discount applied to every large estimate would be equally unhelpful. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button><button class="cite" type="button" data-ref="12" aria-label="Source 12, Ghost core systematic review, 2023">12</button></sup></p>
+<div class="bridge bed" id="map-case">
+<div class="btag">Transfer · Perfusion review</div>
+<p>Her clinical deficit, left M1 and delayed territory agree. The acquisition captures the bolus without obvious gross motion. Reported low-flow volume is 78 mL and delayed volume 150 mL. The transfer is already underway. The 72 mL difference and 1.92 ratio meet the old DEFUSE 3 mismatch requirements. The 78 mL core misses its separate size criterion. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2026">1</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button><button class="cite" type="button" data-ref="15" aria-label="Source 15, Albers and colleagues · DEFUSE 3, 2018">15</button></sup></p>
+<p><a class="continueCase" href="#trial">Which evidence applies to her? →</a></p>
+</div>
+</section><section id="mismatch"><div class="topic">07 &nbsp; / &nbsp; The mismatch arithmetic</div><h2 id="mismatch-title">Which of the three boxes did she miss?<a class="headerlink" href="#mismatch" title="Permanent link">&para;</a></h2>
+<p>In the DEFUSE 3 approach, subtract estimated core from delayed volume to get <strong>mismatch volume</strong>. Divide delayed volume by estimated core to get <strong>mismatch ratio</strong>. These summary measures assume appropriately processed, anatomically plausible maps. A subtraction by itself cannot check whether the masks actually overlap. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button><button class="cite" type="button" data-ref="15" aria-label="Source 15, Albers and colleagues · DEFUSE 3, 2018">15</button></sup></p>
+<p>Try her values. Then change just the estimated core from 78 to 69.</p>
+<figure class="plate" id="fig7">
+  <div class="figtop"><span>Fig. 07</span><span>Interactive · Historical trial criteria</span></div>
+  <h4>Change one volume. Keep the time fixed.</h4>
+  <div class="dial"><label for="core">Estimated core · mL</label><output for="core">78</output><input type="range" id="core" min="0" max="160" step="1" value="78"></div><div class="dial"><label for="delay">Delayed volume · mL</label><output for="delay">150</output><input type="range" id="delay" min="0" max="220" step="1" value="150"></div>
+<div class="fine">Core · Rust / Remaining delayed volume · Teal</div><div class="amount split" aria-hidden="true"><i></i><i></i></div>
+<div class="result" aria-live="polite">72 mL mismatch. Ratio 1.92. Core exceeds the trial limit.</div>
+  <figcaption>Assume nested masks, fixed scale 0–220 mL. DEFUSE 3 required core below 70 mL, difference at least 15 mL and ratio at least 1.8 plus additional eligibility criteria. Compare unrounded values. This historical exercise never determines transfer eligibility. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2026">1</button><button class="cite" type="button" data-ref="15" aria-label="Source 15, Albers and colleagues · DEFUSE 3, 2018">15</button></sup></figcaption>
+</figure>
+<p>At 78, the difference is 72 mL and the ratio is 1.92. Both meet the old mismatch requirements. The estimated core fails the separate <strong>less than 70 mL</strong> criterion. A core of exactly 70 fails it too. At 69, all three numerical conditions are satisfied. That nine-milliliter change alters historical trial enrollment. It does not determine whether we take the call.</p>
+</section><section id="trial"><div class="topic">08 &nbsp; / &nbsp; Who got randomized?</div><h2 id="trial-title">Who was allowed into the trial?<a class="headerlink" href="#trial" title="Permanent link">&para;</a></h2>
+<p><strong>DAWN</strong> selected patients 6–24 hours after last known well whose deficits were severe relative to their estimated core. At her age and <abbr title="NIH Stroke Scale">NIHSS</abbr> 17, the relevant core limit was below 31 mL. <strong>DEFUSE 3</strong> selected a perfusion mismatch 6–16 hours after last known well, with the three numerical tests above. Both trials showed substantial benefit in the people they enrolled. Neither randomized this woman’s imaging profile. <sup><button class="cite" type="button" data-ref="14" aria-label="Source 14, Nogueira and colleagues · DAWN, 2018">14</button><button class="cite" type="button" data-ref="15" aria-label="Source 15, Albers and colleagues · DEFUSE 3, 2018">15</button><button class="cite" type="button" data-ref="21" aria-label="Source 21, Ontario Health, 2020">21</button></sup></p>
+<p><strong>MR CLEAN-LATE</strong> asked a different question. Dutch investigators used <abbr title="CT Angiography">CTA</abbr> collateral flow for late selection, excluding patients eligible under their established late-window criteria. Disability outcomes shifted in favor of intervention. It is evidence for that selection approach, with actual collateral flow required for enrollment. <sup><button class="cite" type="button" data-ref="16" aria-label="Source 16, Olthuis and colleagues · MR CLEAN-LATE, 2023">16</button></sup></p>
+<p><strong>SELECT2</strong> enrolled selected internal carotid or proximal middle cerebral artery occlusions within 24 hours with ASPECTS 3–5 or estimated core at least 50 mL on advanced imaging. Here the patient starts to look familiar. <sup><button class="cite" type="button" data-ref="17" aria-label="Source 17, Sarraj and colleagues · SELECT2, 2023">17</button></sup></p>
+<p>Compare the chance of independent function <em>within</em> each randomized comparison. Then look at what the primary outcome was.</p>
+<figure class="plate" id="fig8">
+  <div class="figtop"><span>Fig. 08</span><span>Randomized trials · Independence at 90 days</span></div>
+  <h4>Similar endpoint, different people</h4>
+  <div class="subhead">DAWN · Clinical deficit and core</div><div class="measure "><b>EVT group</b><span><i style="width:49%"></i></span><strong>49%</strong></div><div class="measure alt"><b>Control</b><span><i style="width:13%"></i></span><strong>13%</strong></div>
+<div class="subhead">DEFUSE 3 · Perfusion mismatch</div><div class="measure "><b>EVT group</b><span><i style="width:45%"></i></span><strong>45%</strong></div><div class="measure alt"><b>Control</b><span><i style="width:17%"></i></span><strong>17%</strong></div>
+<div class="subhead">SELECT2 · Large ischemic injury</div><div class="measure "><b>EVT group</b><span><i style="width:20%"></i></span><strong>20%</strong></div><div class="measure alt"><b>Control</b><span><i style="width:7%"></i></span><strong>7%</strong></div>
+  <figcaption>Modified Rankin Scale 0–2. Each bar spans 0–100%. Intervention included medical management. Compare the two arms of each trial separately. These percentages cannot tell us how the same patient would fare under a different entry rule. <sup><button class="cite" type="button" data-ref="14" aria-label="Source 14, Nogueira and colleagues · DAWN, 2018">14</button><button class="cite" type="button" data-ref="15" aria-label="Source 15, Albers and colleagues · DEFUSE 3, 2018">15</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, Sarraj and colleagues · SELECT2, 2023">17</button></sup></figcaption>
+</figure>
+<p>In SELECT2 the primary analysis asked whether the <strong>whole distribution of disability</strong> moved in a better direction. It did, with a generalized odds ratio of 1.51 and 95% confidence interval 1.20–1.89. A person who still needs help can have benefited. Conversely, telling the family that independence is likely would be a considerable extrapolation from 20%. <sup><button class="cite" type="button" data-ref="17" aria-label="Source 17, Sarraj and colleagues · SELECT2, 2023">17</button></sup></p>
+<details>
+<summary>Where is the evidence still thin?</summary>
+<p>Very few participants in an exploratory SELECT2 analysis had minimal penumbra. The 2026 ATLAS individual patient analysis supports treatment across many large-core profiles but leaves meaningful uncertainty for estimated cores of at least 150 mL, particularly later. The 150 on our report is <strong>delayed volume</strong>. Her estimated core is 78. <sup><button class="cite" type="button" data-ref="18" aria-label="Source 18, Sarraj and colleagues, 2024">18</button><button class="cite" type="button" data-ref="19" aria-label="Source 19, Sarraj and colleagues · ATLAS, 2026">19</button></sup></p>
+</details>
+<p><strong>Today’s decision.</strong> For selected patients 6–24 hours out with proximal internal carotid or M1 occlusion, age under 80, <abbr title="NIH Stroke Scale">NIHSS</abbr> at least 6, prestroke modified Rankin Scale (mRS) 0–1, ASPECTS 3–5 and no significant mass effect, the 2026 AHA/ASA guideline recommends EVT. She fits these features. Review the actual images, timing, comorbidities and preferences with the treating center. A late window is an opportunity to proceed urgently. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2026">1</button><button class="cite" type="button" data-ref="20" aria-label="Source 20, Saver and colleagues · HERMES, 2016">20</button></sup></p>
+<p><a class="continueCase" href="#callback">Give the referring ED the answer →</a></p>
+</section><section id="callback"><div class="topic">09 &nbsp; / &nbsp; The callback</div><h2 id="callback-title">“Keep the ambulance?”<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“Yes. Send her now. She was independent, last known well at 8 p.m., left M1 occlusion, <abbr title="NIH Stroke Scale">NIHSS</abbr> 17, ASPECTS 5 without significant mass effect. No IV lytic after stroke review at 6:04. Send the source images and treatment record. Please call us immediately for deterioration or a change in the exam.”</p>
+</blockquote>
+<p><strong>During transfer</strong>, relay the agreed BP plan. For planned EVT without IV thrombolysis, maintaining BP at or below 185/110 mm Hg before the procedure is reasonable. Avoid hypotension and abrupt drops. Reassess any change in the exam immediately. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2026">1</button></sup></p>
+<p><strong>Receiving handoff.</strong> Confirm timing again on arrival. Repeat the exam, review images and hemodynamics and go directly through the receiving team’s EVT pathway. In this case the team proceeds with thrombectomy. After reperfusion document the angiographic result, new exam and ordered pressure range. New decline warrants immediate assessment for hemorrhage, reocclusion and <a href="../cerebral-edema/#call">swelling</a>. An open artery is one outcome. Whether she can speak is another. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2026">1</button></sup></p>
+<p><a href="#call">Return to the original call</a> · <a href="../../stroke/#reperfusion-step-2-endovascular-thrombectomy-lvo">Open the stroke pathway</a></p>
+</section><section id="rounds"><div class="topic">10 &nbsp; / &nbsp; Questions on rounds</div><h2 id="rounds-title">Change the report on rounds<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Same patient, now with major mass effect. Same answer?</summary>
+<p>That takes her outside the selected group just described. Escalate immediately for joint stroke, neurointerventional and neurosurgical review, including the swelling emergency. Avoid treating the perfusion ratio as authorization to proceed. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2026">1</button></sup></p>
+</details>
+<details>
+<summary>The software reports zero core. Is the ratio infinite?</summary>
+<p>Division by zero is undefined. Verify the scan, look at absolute volumes and territory and discuss candidacy immediately. A zero estimate cannot exclude tissue injury. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button></sup></p>
+</details>
+<details>
+<summary>Both hemispheres show delayed patches, but only one artery is blocked. Add them up?</summary>
+<p>Review bolus timing, motion, reference selection and the vascular anatomy. Ask for expert image review in parallel with transfer. Summing artifacts can manufacture a spectacular mismatch. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Christensen and Lansberg, 2019">10</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">11 &nbsp; / &nbsp; Glossary</div><h2 id="glossary-title">Which numbers go together?<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>M1.</strong> Proximal segment of the middle cerebral artery.</p>
+<p><strong>ASPECTS.</strong> Ten-region score for early ischemic change. Lower scores indicate more regions involved.</p>
+<p><strong>Collateral.</strong> An alternative vascular route supplying a threatened territory.</p>
+<p><strong>Core and penumbra.</strong> Irreversible injury and threatened potentially recoverable tissue. Imaging provides estimates.</p>
+<p><strong>Relative CBF.</strong> Flow expressed relative to reference tissue.</p>
+<p><strong>Tmax.</strong> Time to peak of the deconvolved tissue response. MTT instead describes average transit time.</p>
+<p><strong>EVT.</strong> Endovascular therapy, here catheter-based thrombectomy.</p>
+<p><strong>mRS.</strong> Modified Rankin Scale, from 0 for no symptoms through 6 for death. Scores 0–2 generally indicate functional independence.</p>
+</section><section id="sources"><div class="topic">12 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Go back to the scans and trials<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>AHA/ASA · 2026</b><h4><a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000513" target="_blank" rel="noopener noreferrer">Early management of acute ischemic stroke ↗</a></h4><p>Guideline · Systems of care, pre-EVT blood pressure, EXTEND imaging criteria for IV thrombolysis and §4.7.2 adult endovascular therapy, especially selected anterior circulation cases 6–24 hours with ASPECTS 3–5. Consult the full eligibility criteria and caveats.</p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>ASPECTS investigators · 2001</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7974585/" target="_blank" rel="noopener noreferrer">Use of the Alberta Stroke Program Early CT Score ↗</a></h4><p>Methods · Review the ten regions and how early ischemic changes are scored. The regions differ in size.</p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Astrup, Siesjö and Symon · 1981</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/6272455/" target="_blank" rel="noopener noreferrer">Thresholds in cerebral ischemia and the ischemic penumbra ↗</a></h4><p>Concept paper · Builds on the distinction between loss of electrical activity and failure of ionic homeostasis. Predates automated perfusion imaging.</p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Astrup and colleagues · 1977</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/13521/" target="_blank" rel="noopener noreferrer">Cortical responses and extracellular ions during graded ischemia ↗</a></h4><p>Baboon experiment · Abstract, evoked potential versus potassium release. A short-term physiologic separation does not define irreversible tissue in humans.</p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Marchal and colleagues · 1996</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/8614914/" target="_blank" rel="noopener noreferrer">Prolonged persistence of potentially viable tissue after stroke ↗</a></h4><p>Results · Eight selected patients had early PET at 7–17 hours and follow-up studies registered to final injury. Preserved early oxygen metabolism in tissue later infarcted suggests potential viability.</p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Kaloss and Theus · 2022</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9283306/" target="_blank" rel="noopener noreferrer">Leptomeningeal anastomoses and pial collateral remodeling ↗</a></h4><p>Anatomy and flow reversal · Surface connections, pressures after occlusion and limits of animal observations. The teaching circuit omits autoregulation.</p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Menon and colleagues · 2015</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/25633505/" target="_blank" rel="noopener noreferrer">Multiphase CT angiography in acute ischemic stroke ↗</a></h4><p>Imaging study · Methods and collateral assessment. Additional phases can reveal delayed filling. A vessel score cannot measure tissue viability.</p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Olivot and colleagues · 2014</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/24595591/" target="_blank" rel="noopener noreferrer">Hypoperfusion intensity ratio and infarct progression ↗</a></h4><p>DEFUSE 2 cohort · Methods and results. More severely delayed tissue within the delayed region was associated with growth. This is a prognostic association.</p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>Li and Chen · 2019</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7301764/" target="_blank" rel="noopener noreferrer">Statistics of cerebral CT perfusion, part II · Deconvolution ↗</a></h4><p>Theory · Central volume theorem and the contrast residue equations. The simple idealized bolus and real algorithms differ.</p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>Christensen and Lansberg · 2019</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6727131/" target="_blank" rel="noopener noreferrer">Practical guidance for acute stroke CT perfusion ↗</a></h4><p>Practical review · Processing, thresholds, quality checks and examples of incomplete capture. Selection recommendations predate the large-core trials.</p></div></div><div class="ref" id="r11"><span class="refn">11</span><div><b>Campbell and colleagues · 2011</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/21980202/" target="_blank" rel="noopener noreferrer">Cerebral blood flow and perfusion CT estimates of ischemic core ↗</a></h4><p>Validation against diffusion imaging · Abstract, optimal threshold below 31% of contralateral mean flow in 54 patients. The reference was another scan.</p></div></div><div class="ref" id="r12"><span class="refn">12</span><div><b>Ghost core systematic review · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37248074/" target="_blank" rel="noopener noreferrer">Overestimation of infarct core by CT perfusion ↗</a></h4><p>Results and limitations · Compare baseline estimates with final infarction, timing and reperfusion. Variability cuts against subtracting a standard correction.</p></div></div><div class="ref" id="r13"><span class="refn">13</span><div><b>Mangiardi and colleagues · 2023</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10378392/" target="_blank" rel="noopener noreferrer">The pathophysiology of collateral circulation in acute ischemic stroke ↗</a></h4><p>Figure 1 · The published example reports 15 mL of low relative flow and 160 mL of delay. Reproduced unchanged under CC BY 4.0. A different patient from the call.</p></div></div><div class="ref" id="r14"><span class="refn">14</span><div><b>Nogueira and colleagues · DAWN · 2018</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/29129157/" target="_blank" rel="noopener noreferrer">Thrombectomy 6 to 24 hours after stroke ↗</a></h4><p>Randomized clinical–core mismatch trial · Methods and results. Deficit and age set limits for estimated injury size. Functional independence is one of two primary endpoints.</p></div></div><div class="ref" id="r15"><span class="refn">15</span><div><b>Albers and colleagues · DEFUSE 3 · 2018</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6590673/" target="_blank" rel="noopener noreferrer">Thrombectomy 6 to 16 hours after stroke ↗</a></h4><p>Randomized trial · Patient selection and 90-day outcomes. Three separate perfusion criteria, with other clinical and vessel criteria. Trial eligibility is a historical comparator.</p></div></div><div class="ref" id="r16"><span class="refn">16</span><div><b>Olthuis and colleagues · MR CLEAN-LATE · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37003289/" target="_blank" rel="noopener noreferrer">Late endovascular treatment selected by collateral flow ↗</a></h4><p>Randomized trial · Methods, exclusions and primary analysis. Dutch standard late-window candidates were excluded. Patients needed CTA collateral flow.</p></div></div><div class="ref" id="r17"><span class="refn">17</span><div><b>Sarraj and colleagues · SELECT2 · 2023</b><h4><a href="https://www.nejm.org/doi/10.1056/NEJMoa2214403" target="_blank" rel="noopener noreferrer">Endovascular thrombectomy for large ischemic strokes ↗</a></h4><p>Randomized trial · Eligibility and 90-day results. The primary endpoint was the disability distribution. Independence was a separate secondary outcome.</p></div></div><div class="ref" id="r18"><span class="refn">18</span><div><b>Sarraj and colleagues · 2024</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/38324414/" target="_blank" rel="noopener noreferrer">Large stroke thrombectomy across injury and penumbra profiles ↗</a></h4><p>Exploratory SELECT2 analysis · Results and limitations. Few patients with minimal salvageable tissue. Subgroups are not independent new trials.</p></div></div><div class="ref" id="r19"><span class="refn">19</span><div><b>Sarraj and colleagues · ATLAS · 2026</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/42107392/" target="_blank" rel="noopener noreferrer">Thrombectomy for large-core stroke up to 24 hours ↗</a></h4><p>Individual patient data meta-analysis · Findings and interpretation. Benefit across many groups with uncertainty at very large estimated cores, particularly later presentations.</p></div></div><div class="ref" id="r20"><span class="refn">20</span><div><b>Saver and colleagues · HERMES · 2016</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/27673305/" target="_blank" rel="noopener noreferrer">Time to treatment with endovascular thrombectomy and outcomes ↗</a></h4><p>Meta-analysis of earlier trials · Time to puncture and reperfusion results. Later treatment was associated with worse outcomes. The original time distribution cannot define modern late-window exclusions.</p></div></div><div class="ref" id="r21"><span class="refn">21</span><div><b>Ontario Health · 2020</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7668535/" target="_blank" rel="noopener noreferrer">Automated CT perfusion in selection for thrombectomy ↗</a></h4><p>Compare the DAWN and DEFUSE 3 imaging requirements. Use for historical entry rules, then read the current guideline for today’s decision.</p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>26 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

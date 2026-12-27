@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“Do we have to wait for the IV?” Why an injection in the thigh can beat an IV drug that works faster, and which clock to watch once the jerking stops.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/status-epilepticus/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>Who decided five minutes is status epilepticus? · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>09</div>
+      <h1>The five-minute rule</h1>
+      <p>“Do we have to wait for the IV?” Why an injection in the thigh can beat an IV drug that works faster, and which clock to watch once the jerking stops.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~13 min read <span>·</span> 18 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/status-epilepticus.svg" alt="A five-minute operational threshold and a later estimate of risk shown on separate lines.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Two time points in convulsive status · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Bed 11</option><option value="clock">02 · The clock</option><option value="history">03 · Duration</option><option value="injury">04 · Injury</option><option value="receptor">05 · Resistance</option><option value="route">06 · RAMPART</option><option value="load">07 · ESETT</option><option value="after">08 · Recheck</option><option value="callback">09 · Callback</option><option value="rounds">10 · Rounds</option><option value="glossary">11 · Glossary</option><option value="sources">12 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>The emergency call</a>
+      
+        
+        <a href="#clock"><span>02</span>Whose clock is running?</a>
+      
+        <div class="navGroup">Origins of the rule</div>
+        <a href="#history"><span>03</span>How long is ordinary?</a>
+      
+        
+        <a href="#injury"><span>04</span>Why thirty minutes?</a>
+      
+        
+        <a href="#receptor"><span>05</span>Why can treatment get harder?</a>
+      
+        <div class="navGroup">Treatment decisions</div>
+        <a href="#route"><span>06</span>Which route is faster?</a>
+      
+        
+        <a href="#load"><span>07</span>What comes next?</a>
+      
+        
+        <a href="#after"><span>08</span>Did the seizure stop?</a>
+      
+        
+        <a href="#callback"><span>09</span>The callback</a>
+      
+        
+        <a href="#rounds"><span>10</span>Questions on rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>11</span>Glossary</a>
+      
+        
+        <a href="#sources"><span>12</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../seizure/#status-epilepticus-the-timed-escalation-ladder-the-code">Status protocol →</a>
+
+  <a href="../../presentation/eeg/#does-it-meet-seizure-criteria">ICU EEG →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; The emergency call</div><h2 id="call-title">“He’s still convulsing. Can we give it without the IV?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p>Bed 11 is an 80 kg adult. Continuous bilateral tonic–clonic activity began at 01:12. It’s 01:17. No IV access. The bedside team confirms he has received <strong>no rescue medication</strong>.</p>
+<p><strong>Yes. Give midazolam 10 mg IM once now.</strong> He weighs over 40 kg. The American Epilepsy Society’s single IM dose for 13–40 kg is 5 mg. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Glauser and colleagues · AES, 2016">1</button></sup></p>
+<p>Activate emergency support. Protect the airway, support oxygenation and ventilation, monitor ECG, blood pressure and oxygen saturation, check glucose and correct hypoglycemia immediately. Get access and prepare the next drug in parallel. Confirm the dose actually reached him and record the time. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Glauser and colleagues · AES, 2016">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Trinka and colleagues · ILAE, 2015">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Neurocritical Care Society, 6.0">3</button></sup></p>
+<p>If alcohol withdrawal is suspected, give thiamine promptly per protocol. Never delay glucose for it. <sup><button class="cite" type="button" data-ref="18" aria-label="Source 18, American Society of Addiction Medicine, 2020">18</button></sup></p>
+<p><a href="../../seizure/#status-epilepticus-the-timed-escalation-ladder-the-code">Open the full status protocol</a> · <a href="#callback">Callback</a></p>
+<p><strong>Still convulsing after adequate rescue?</strong> Start the prepared second-line load promptly. Here he’s still convulsing at reassessment five minutes after the full IM dose. For this 80 kg adult, levetiracetam 4,500 mg IV over 10 minutes. Call neurology and ICU, prepare airway support and continuous EEG. Ongoing seizures after both adequate lines require immediate refractory-status escalation. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Neurocritical Care Society, 6.0">3</button><button class="cite" type="button" data-ref="13" aria-label="Source 13, Kapur and colleagues · ESETT, 2019">13</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, Chamberlain and colleagues · ESETT, 2020">14</button><button class="cite" type="button" data-ref="15" aria-label="Source 15, American College of Emergency Physicians, 2024">15</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, Adult critical care guidance, 2025">17</button></sup></p>
+<p><a class="continueCase firstCase" href="#clock">Follow the first five minutes →</a></p>
+</section><section id="clock"><div class="topic">02 &nbsp; / &nbsp; Whose clock is running?</div><h2 id="clock-title">Who gets to start the clock?<a class="headerlink" href="#clock" title="Permanent link">&para;</a></h2>
+<p>The witness who saw the first sustained convulsion. Starting the timer when neurology enters the room is an elegant way to improve the department’s numbers.</p>
+<p>Support begins at recognition. Treat a continuous convulsion at five minutes, or recurrent seizures without intervening recovery. If onset is unknown and the patient arrives actively convulsing with concern for status, act on the available history and treat promptly. There is no obligation to witness a fresh five minutes. Check the individualized rescue plan and prior doses. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Glauser and colleagues · AES, 2016">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Trinka and colleagues · ILAE, 2015">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Neurocritical Care Society, 6.0">3</button></sup></p>
+<figure class="plate" id="fig1">
+  <div class="figtop"><span>Fig. 01</span><span>Convulsive status · Time</span></div>
+  <h4>Start counting at seizure onset</h4>
+  <button type="button" class="photo" aria-label="Enlarge figure"><img src="../../assets/physiology/status-epilepticus.svg" alt="Five minutes is the intervention threshold. Thirty minutes estimates risk of long-term consequences."><span aria-hidden="true">⤢</span></button>
+  <figcaption>The lower line marks estimated risk with ongoing activity. It does not show a safe interval. Start immediate supportive care at recognition. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Glauser and colleagues · AES, 2016">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Trinka and colleagues · ILAE, 2015">2</button></sup></figcaption>
+</figure>
+<p>The International League Against Epilepsy separates <strong>t₁</strong>, when persistent activity should be treated as abnormally prolonged, from <strong>t₂</strong>, the estimated time beyond which continued activity carries risk of lasting consequences. For tonic–clonic status the working estimates are five and thirty minutes. Neither is an exact biological switch. Other seizure types have different definitions. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Trinka and colleagues · ILAE, 2015">2</button></sup></p>
+<div class="bridge bed" id="shot">
+<div class="btag">Bed 11 · 01:17</div>
+<p>The team gives 10 mg midazolam IM while another clinician obtains access. A staff member documents the actual administration time. Glucose is normal. Ventilation is being supported and the second-line drug is being prepared. The order timestamp never enters the patient. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Glauser and colleagues · AES, 2016">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Neurocritical Care Society, 6.0">3</button></sup></p>
+<p><a class="continueCase" href="#iv">Reassess after the injection →</a></p>
+</div>
+</section><section id="history"><div class="topic">03 &nbsp; / &nbsp; How long is ordinary?</div><h2 id="history-title">What did investigators actually time?<a class="headerlink" href="#history" title="Permanent link">&para;</a></h2>
+<p>Theodore’s group reviewed video EEG of 120 generalized tonic–clonic seizures in 47 patients. The average generalized phase lasted <strong>62 seconds</strong>. Much of the interest lies immediately to the left of that measurement. Many seizures had earlier focal or other manifestations. A study of a generalized phase answers a narrower question than “How long has the brain been seizing?” <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Theodore and colleagues, 1994">4</button></sup></p>
+<p>Now compare an entirely different sample. Shinnar and colleagues studied children with a first unprovoked seizure. They modeled the observed duration distribution with a mixture of two exponential components. The shorter component had a mean of 3.6 minutes and weight of 76%. The longer one had a mean of 31 minutes and weight of 24%. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Shinnar and colleagues, 2001">5</button></sup></p>
+<p>Move the clock forward. Among events still going, which component becomes more prominent?</p>
+<figure class="plate" id="fig2">
+  <div class="figtop"><span>Fig. 02</span><span>Interactive · Historical fit</span></div>
+  <h4>Who is left in the denominator?</h4>
+  <div class="dial"><label for="elapsed">Elapsed minutes</label><output for="elapsed">5</output><input type="range" min="0" max="30" step="1" value="5" id="elapsed"></div><div class="fine">Shorter component · Teal / Longer component · Rust</div><div class="amount" aria-hidden="true"><i></i><i></i></div><div class="result" aria-live="polite">At five minutes about 52% of remaining events belong to the longer component.</div>
+  <figcaption>Reconstruction of a pediatric duration model. Each bar shows only events still ongoing at that time. It cannot forecast the next seizure or guide treatment. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Shinnar and colleagues, 2001">5</button></sup></figcaption>
+</figure>
+<p>At the start, the long component accounts for about a quarter of this <strong>model</strong>. At five minutes it accounts for just over half of the events still in progress. Short events have been removing themselves from the denominator with admirable efficiency. The model illustrates why elapsed time matters. It didn’t establish the adult threshold. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Shinnar and colleagues, 2001">5</button></sup></p>
+<details>
+<summary>Show me the calculation.</summary>
+<p>For an exponential duration with mean μ, the fraction still going at t is exp(−t/μ). The two initial contributions are 0.76 and 0.24. At five minutes they’re about 0.190 and 0.204. Divide the second by their sum to get about 52%. This is conditional membership in a fitted component. It is neither a prediction of permanent injury nor a claim that a particular child has one of two diseases. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Shinnar and colleagues, 2001">5</button></sup></p>
+</details>
+<p>Lowenstein, Bleck and Macdonald argued in 1999 for an operational definition useful while the patient was still in front of you. The pediatric study appeared in 2001. It cannot be the source of a proposal made two years earlier, a detail that occasionally proves inconvenient for an excellent retrospective explanation. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Shinnar and colleagues, 2001">5</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Lowenstein, Bleck and Macdonald, 1999">6</button></sup></p>
+</section><section id="injury"><div class="topic">04 &nbsp; / &nbsp; Why thirty minutes?</div><h2 id="injury-title">What was the old thirty-minute rule trying to prevent?<a class="headerlink" href="#injury" title="Permanent link">&para;</a></h2>
+<p>Convulsions change oxygen demand, ventilation, temperature and circulation. If an animal has neuronal injury afterward, how much came from the seizure and how much from systemic failure?</p>
+<p>Meldrum and colleagues studied prolonged seizures in paralyzed, artificially ventilated baboons. The design helped separate intense neural activity from muscular work and some respiratory consequences. The experiment also makes an immediate clinical point. Paralysis removes movement from view. It supplies no evidence that cortical seizures have stopped. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Meldrum and colleagues, 1973">7</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Historical review, 2002">8</button><button class="cite" type="button" data-ref="16" aria-label="Source 16, Herman and colleagues · ACNS, 2015">16</button></sup></p>
+<p>Choose which observation is available after neuromuscular blockade.</p>
+<figure class="plate" id="fig3">
+  <div class="figtop"><span>Fig. 03</span><span>Bedside · Measurement</span></div>
+  <h4>What is the paralytic hiding?</h4>
+  <div class="switches" data-switch="blocked" role="group" aria-label="Observation"><button type="button" aria-pressed="true">Motor exam</button><button type="button" aria-pressed="false">EEG</button></div><div class="result" aria-live="polite">Neuromuscular blockade prevents a useful assessment of movement.</div>
+  <figcaption>A recording is needed to evaluate continuing electrical seizures when movement has been abolished pharmacologically. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Meldrum and colleagues, 1973">7</button><button class="cite" type="button" data-ref="16" aria-label="Source 16, Herman and colleagues · ACNS, 2015">16</button></sup></figcaption>
+</figure>
+<p>The thirty-minute estimate reflects concern about ongoing injury. Mechanism, etiology, age and systemic physiology all matter. There’s no assurance of safety at 29 minutes and no way to certify irreversible injury at 31. The first intervention was due much earlier. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Trinka and colleagues · ILAE, 2015">2</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Meldrum and colleagues, 1973">7</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Historical review, 2002">8</button></sup></p>
+</section><section id="receptor"><div class="topic">05 &nbsp; / &nbsp; Why can treatment get harder?</div><h2 id="receptor-title">Does the same dose do less later?<a class="headerlink" href="#receptor" title="Permanent link">&para;</a></h2>
+<p>Benzodiazepines enhance inhibitory signaling through susceptible GABA-A receptors. For the drug to modulate an inhibitory synapse, a suitable receptor needs to be available there. <a href="../seizure-dynamics/#chloride">Chapter 7</a> added another requirement. Opening the channel has to have a useful effect on the receiving cell.</p>
+<p>In experimental status, Naylor and colleagues found changes in receptor location and inhibitory currents consistent with loss of synaptic inhibition. Some receptors normally available at the surface were being internalized. A receptor inside a cell is poorly situated to respond to transmitter released across a synaptic cleft. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Naylor and colleagues, 2005">9</button></sup></p>
+<p>Switch between the two schematic synapses. Count the receptors facing the cleft.</p>
+<figure class="plate" id="fig4">
+  <div class="figtop"><span>Fig. 04</span><span>Mechanism · Schematic</span></div>
+  <h4>Where did the receptors go?</h4>
+  <div class="switches" data-switch="receptors" role="group" aria-label="Synaptic receptors"><button type="button" aria-pressed="true">Earlier</button><button type="button" aria-pressed="false">Experimental status</button></div><svg class="plan" viewBox="0 0 350 147" role="img" aria-label="Some receptors move from the postsynaptic membrane into the cell."><text x="10" y="19" class="">Synaptic cleft</text><path fill="none" stroke="var(--mut)" stroke-width="2.4" d="M8 58H340M8 65H340" /><path d="M29 40v31h14V40" fill="none" stroke="var(--teal)" stroke-width="6" class="channel"/><path d="M76 40v31h14V40" fill="none" stroke="var(--teal)" stroke-width="6" class="channel"/><path d="M123 40v31h14V40" fill="none" stroke="var(--teal)" stroke-width="6" class="channel"/><path d="M170 40v31h14V40" fill="none" stroke="var(--teal)" stroke-width="6" class="channel"/><path d="M217 40v31h14V40" fill="none" stroke="var(--teal)" stroke-width="6" class="channel"/><path d="M264 40v31h14V40" fill="none" stroke="var(--teal)" stroke-width="6" class="channel"/><path d="M311 40v31h14V40" fill="none" stroke="var(--teal)" stroke-width="6" class="channel"/><text x="8" y="140" class="">Inside receiving cell</text></svg><div class="result" aria-live="polite">Surface receptors face the cleft.</div>
+  <figcaption>Counts are invented to show location only. The diagram cannot estimate a drug response or time a receptor change in a patient. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Naylor and colleagues, 2005">9</button></sup></figcaption>
+</figure>
+<p>This helps explain why an intervention can become less effective over time. The experimental clock is not a receptor census for bed 11. Before declaring drug resistance, establish <strong>drug, route, dose, actual time and response</strong>. Underdosing was common among patients reaching ESETT, a trial that selected for persistent seizures. Selection matters. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Naylor and colleagues, 2005">9</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, ESETT investigators, 2021">10</button></sup></p>
+</section><section id="route"><div class="topic">06 &nbsp; / &nbsp; Which route is faster?</div><h2 id="route-title">How can the slower route win?<a class="headerlink" href="#route" title="Permanent link">&para;</a></h2>
+<p>A placebo-controlled paramedic trial reported termination by emergency department arrival in 59.1% with IV lorazepam versus 21.1% with placebo. The placebo group still had cardiorespiratory complications. Untreated convulsive status is itself a threat to ventilation. Treat promptly and have someone prepared to support breathing. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Alldredge and colleagues, 2001">11</button></sup></p>
+<p>RAMPART then compared two prehospital strategies. For a patient without working IV access, one route has a preparatory procedure that the other route gets to skip.</p>
+<figure class="plate" id="fig5">
+  <div class="figtop"><span>Fig. 05</span><span>Prehospital · RAMPART</span></div>
+  <h4>Which stopwatch did you start?</h4>
+  <svg class="plan" viewBox="0 0 350 166" role="img" aria-label="IM time to active drug 1.2 versus IV 4.8 minutes. Administration to cessation IM 3.3 versus IV 1.6 minutes."><path fill="none" stroke="var(--teal)" stroke-width="2.4" d="M12 30h64.8" /><path fill="none" stroke="var(--warm)" stroke-width="2.4" d="M12 52h259.2" /><path fill="none" stroke="var(--teal)" stroke-width="2.4" d="M12 104h178.2" /><path fill="none" stroke="var(--warm)" stroke-width="2.4" d="M12 126h86.4" /><text x="14" y="16" class="">To medication · 1.2 vs 4.8 min</text><text x="14" y="90" class="">After medication · 3.3 vs 1.6 min</text><path d="M12 138H282M12 135v6M282 135v6" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="12" y="159" text-anchor="middle">0</text><text x="282" y="159" text-anchor="middle">5</text><text x="147" y="159" text-anchor="middle">min</text></svg><div class="measure "><b>IM midazolam</b><span><i style="width:73.4%"></i></span><strong>73.4%</strong></div><div class="measure alt"><b>IV lorazepam</b><span><i style="width:63.4%"></i></span><strong>63.4%</strong></div>
+  <figcaption>Teal IM and rust IV. Upper time bars are medians among those stopping before arrival. Lower bars, 0–100%, show cessation at ED arrival without rescue in the randomized comparison. <sup><button class="cite" type="button" data-ref="12" aria-label="Source 12, Silbergleit and colleagues · RAMPART, 2012">12</button></sup></figcaption>
+</figure>
+<p>In a subset whose seizures stopped before arrival, the median time to active drug was shorter by the IM strategy. Once active medication was given, cessation was faster by the IV strategy. Time spent obtaining access is very much a pharmacologically inactive ingredient. <sup><button class="cite" type="button" data-ref="12" aria-label="Source 12, Silbergleit and colleagues · RAMPART, 2012">12</button></sup></p>
+<details>
+<summary>Can I add the two medians and report a median time to control?</summary>
+<p>No. The person in the middle of the access-time distribution needn’t be the person in the middle of the postdose distribution. The timing analysis also selects people who stopped before arrival. Use the randomized comparison for the primary outcome. It compared two drugs delivered by two routes in the field. It cannot answer which drug to choose when IV access is already working. <sup><button class="cite" type="button" data-ref="12" aria-label="Source 12, Silbergleit and colleagues · RAMPART, 2012">12</button></sup></p>
+</details>
+<div class="bridge bed" id="iv">
+<div class="btag">Bed 11 · 01:22</div>
+<p>Five minutes after the injection he’s still convulsing. Access is in. The team confirms the full IM dose, reassesses breathing and starts the prepared IV load now. This pathway uses a single IM midazolam dose. Don’t add a repeat intended for a different route. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Glauser and colleagues · AES, 2016">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Neurocritical Care Society, 6.0">3</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, Chamberlain and colleagues · ESETT, 2020">14</button></sup></p>
+<p><a class="continueCase" href="#load">Check the load and ceiling →</a></p>
+</div>
+</section><section id="load"><div class="topic">07 &nbsp; / &nbsp; What comes next?</div><h2 id="load-title">Why is the order 4,500 instead of 4,800?<a class="headerlink" href="#load" title="Permanent link">&para;</a></h2>
+<p>In ESETT the levetiracetam regimen was <strong>60 mg/kg IV, capped at 4,500 mg, over ten minutes</strong>. For 80 kg, multiplication gives 4,800 mg. The study ceiling is reached at 75 kg. For this patient the cap determines the dose. Verify the formulation, infusion and local emergency protocol. This is an acute loading example. Maintenance requires a separate order. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Neurocritical Care Society, 6.0">3</button><button class="cite" type="button" data-ref="13" aria-label="Source 13, Kapur and colleagues · ESETT, 2019">13</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, Chamberlain and colleagues · ESETT, 2020">14</button></sup></p>
+<p><strong>Alternatives in ESETT</strong> were IV fosphenytoin 20 mg phenytoin equivalents (PE)/kg, maximum 1,500 mg PE, or IV valproate 40 mg/kg, maximum 3,000 mg. Each trial infusion ran over ten minutes. Choose one agent. Verify contraindications and infusion limits and monitor ECG and blood pressure. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Glauser and colleagues · AES, 2016">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Neurocritical Care Society, 6.0">3</button><button class="cite" type="button" data-ref="13" aria-label="Source 13, Kapur and colleagues · ESETT, 2019">13</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, Chamberlain and colleagues · ESETT, 2020">14</button></sup></p>
+<p>Compare the three study weights. Only the arithmetic is changing.</p>
+<figure class="plate" id="fig6">
+  <div class="figtop"><span>Fig. 06</span><span>ESETT · Worked examples</span></div>
+  <h4>Where the multiplication stops</h4>
+  <div class="switches" data-switch="cap" role="group" aria-label="Illustrative adult weights"><button type="button" aria-pressed="true">60 kg</button><button type="button" aria-pressed="false">75 kg</button><button type="button" aria-pressed="false">80 kg</button></div><div class="result" aria-live="polite">3,600 mg in the study regimen.</div>
+  <figcaption>Study loading regimen only. At 75 kg, 60 mg/kg reaches the cap. Both 75 and 80 kg examples receive 4,500 mg IV over ten minutes. Verify the local protocol. <sup><button class="cite" type="button" data-ref="13" aria-label="Source 13, Kapur and colleagues · ESETT, 2019">13</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, Chamberlain and colleagues · ESETT, 2020">14</button></sup></figcaption>
+</figure>
+<p><strong>ESETT</strong> enrolled patients with persistent or recurrent convulsions 5–30 minutes after their last adequate benzodiazepine treatment. That window defined who could enter the study. It didn’t test the best moment to start the next drug. Its endpoint required both absence of clinically apparent seizures and improved responsiveness at 60 minutes, without further antiseizure treatment. The trial was comparing drugs. It never assigned anyone to wait an hour with ongoing convulsions. <sup><button class="cite" type="button" data-ref="13" aria-label="Source 13, Kapur and colleagues · ESETT, 2019">13</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, Chamberlain and colleagues · ESETT, 2020">14</button></sup></p>
+<figure class="plate" id="fig7">
+  <div class="figtop"><span>Fig. 07</span><span>Randomized trial · ESETT</span></div>
+  <h4>Clinical success at sixty minutes</h4>
+  <div class="measure "><b>Levetiracetam</b><span><i style="width:47%"></i></span><strong>47%</strong></div><div class="measure "><b>Fosphenytoin</b><span><i style="width:45%"></i></span><strong>45%</strong></div><div class="measure "><b>Valproate</b><span><i style="width:46%"></i></span><strong>46%</strong></div>
+  <figcaption>0–100% scale. Primary endpoint met in 68/145, 53/118 and 56/121. The percentages do not establish superiority or identify how many had persistent electrographic seizures. <sup><button class="cite" type="button" data-ref="13" aria-label="Source 13, Kapur and colleagues · ESETT, 2019">13</button></sup></figcaption>
+</figure>
+<p>There was no convincing winner. Levetiracetam, fosphenytoin and valproate have different contraindications and administration risks. Use comorbidities, interactions, pregnancy considerations, circulatory status and the verified local protocol to choose. Failure of an adequate benzodiazepine and one adequate second-line agent warrants immediate ICU-level management of persistent seizures, including airway control, continuous EEG and anesthetic therapy for refractory convulsive status. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Neurocritical Care Society, 6.0">3</button><button class="cite" type="button" data-ref="15" aria-label="Source 15, American College of Emergency Physicians, 2024">15</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, Adult critical care guidance, 2025">17</button></sup></p>
+<p><a class="continueCase firstCase" href="#after">Return to the bedside as the infusion runs →</a></p>
+</section><section id="after"><div class="topic">08 &nbsp; / &nbsp; Did the seizure stop?</div><h2 id="after-title">What exactly stopped at 01:26?<a class="headerlink" href="#after" title="Permanent link">&para;</a></h2>
+<p>The jerking stopped four minutes into the load. The prescribed infusion finishes at 01:32. He remains unresponsive. The team supports ventilation and initiates urgent continuous electroencephalography (EEG). Review sedatives and any paralysis, repeat glucose and the neurologic exam and look for acute structural, infectious, metabolic or toxic causes. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Neurocritical Care Society, 6.0">3</button><button class="cite" type="button" data-ref="16" aria-label="Source 16, Herman and colleagues · ACNS, 2015">16</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, Adult critical care guidance, 2025">17</button></sup></p>
+<p>ACNS consensus suggests considering continuous EEG if alertness shows no clear improvement within ten minutes, or impairment persists more than thirty minutes after visible seizure activity ends. <strong>Use it sooner when concerned.</strong> Here the ten-minute interval runs from 01:26. The team is already acting. <sup><button class="cite" type="button" data-ref="16" aria-label="Source 16, Herman and colleagues · ACNS, 2015">16</button></sup></p>
+<figure class="plate" id="fig8">
+  <div class="figtop"><span>Fig. 08</span><span>Case · Three observations</span></div>
+  <h4>Which clock starts at 01:26?</h4>
+  <div class="switches" data-switch="recover" role="group" aria-label="Event"><button type="button" aria-pressed="true">01:22</button><button type="button" aria-pressed="false">01:26</button><button type="button" aria-pressed="false">01:32</button></div><div class="result" aria-live="polite">IV load starts. He is still convulsing.</div>
+  <figcaption>Compare infusion time with motor activity and the evolving exam. Six minutes have passed since the last visible movement at load completion. <sup><button class="cite" type="button" data-ref="16" aria-label="Source 16, Herman and colleagues · ACNS, 2015">16</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, Adult critical care guidance, 2025">17</button></sup></figcaption>
+</figure>
+<p>Recording begins at 01:35 in this case. The first reviewed EEG segment shows slowing without an ongoing seizure. He begins following commands. Continue surveillance as indicated and confirm cause-directed care, disposition and the first maintenance dose with the accepting team. A short reassuring segment can’t account for the rest of the night.</p>
+<p><a class="continueCase firstCase" href="#callback">Give the handoff →</a></p>
+</section><section id="callback"><div class="topic">09 &nbsp; / &nbsp; The callback</div><h2 id="callback-title">“What times do you need?”<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“Onset 01:12. Midazolam 10 mg IM at 01:17. Still convulsing when we started levetiracetam 4,500 mg IV at 01:22. Movement stopped at 01:26. Infusion finished at 01:32. Still unresponsive, ventilation supported. EEG on at 01:35, slowing without seizure in the first segment. He’s following commands now.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> Continue monitored care and review the next EEG interval, respiratory status, cause, recurrence plan and maintenance schedule. Recurrent convulsions without recovery or ongoing electrographic status require immediate escalation. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Neurocritical Care Society, 6.0">3</button><button class="cite" type="button" data-ref="16" aria-label="Source 16, Herman and colleagues · ACNS, 2015">16</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, Adult critical care guidance, 2025">17</button></sup></p>
+<p><a href="#call">Back to the call</a> · <a href="../../seizure/#status-epilepticus-the-timed-escalation-ladder-the-code">Open the emergency pathway</a> · <a href="../icu-eeg/#call">What if the EEG looks periodic?</a></p>
+</section><section id="rounds"><div class="topic">10 &nbsp; / &nbsp; Questions on rounds</div><h2 id="rounds-title">Three more calls<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>EMS already gave the full IM dose. Do we start over?</summary>
+<p>Count it. Establish timing, delivery and response, support ventilation and promptly move to the next indicated step for persistent convulsions. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Glauser and colleagues · AES, 2016">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Neurocritical Care Society, 6.0">3</button></sup></p>
+<p><strong>What if EMS reports only a partial dose?</strong> Reconcile the drug, route, amount delivered and time with EMS immediately. Have the resuscitation lead complete appropriate first-line treatment per the local pathway while supporting ventilation and preparing the next agent. Don’t automatically repeat a full dose or restart the clock. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Glauser and colleagues · AES, 2016">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Neurocritical Care Society, 6.0">3</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, ESETT investigators, 2021">10</button></sup></p>
+</details>
+<details>
+<summary>The patient is paralyzed after intubation. Can I document seizure cessation?</summary>
+<p>Document that motor assessment is unavailable. Obtain urgent continuous EEG and continue indicated treatment. Paralysis alone tells you nothing about electrographic control. <sup><button class="cite" type="button" data-ref="16" aria-label="Source 16, Herman and colleagues · ACNS, 2015">16</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, Adult critical care guidance, 2025">17</button></sup></p>
+</details>
+<details>
+<summary>Do five and thirty also apply to every staring spell?</summary>
+<p>No. The ILAE time estimates are seizure-type specific. Assess ongoing impairment, obtain urgent EEG when indicated and involve neurology early. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Trinka and colleagues · ILAE, 2015">2</button><button class="cite" type="button" data-ref="16" aria-label="Source 16, Herman and colleagues · ACNS, 2015">16</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">11 &nbsp; / &nbsp; Glossary</div><h2 id="glossary-title">Four different times<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>t₁.</strong> Operational time at which ongoing seizure activity is considered abnormally prolonged.</p>
+<p><strong>t₂.</strong> Estimated time beyond which continued activity carries risk of long-term consequences.</p>
+<p><strong>Treatment time.</strong> When medication actually entered the patient. Record the end of a prolonged infusion too.</p>
+<p><strong>Clinical cessation.</strong> Visible manifestations stop. Electrographic cessation requires a recording.</p>
+</section><section id="sources"><div class="topic">12 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Follow the evidence<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>Glauser and colleagues · AES · 2016</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/" target="_blank" rel="noopener noreferrer">Evidence-based treatment of convulsive status epilepticus ↗</a></h4><p>Figure 1 algorithm and initial therapy. For this adult example without IV access, IM midazolam is a single dose. The guideline predates ESETT.</p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Trinka and colleagues · ILAE · 2015</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/26336950/" target="_blank" rel="noopener noreferrer">Definition and classification of status epilepticus ↗</a></h4><p>Definition and operational dimensions · Best estimates for bilateral tonic–clonic status are five and thirty minutes. Other presentations have different estimates and uncertainty.</p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Neurocritical Care Society · 6.0</b><h4><a href="https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/ENLS%206.0/Protocol%20V6_0%20Status%20Epilepticus.pdf" target="_blank" rel="noopener noreferrer">Emergency Neurological Life Support · Status epilepticus ↗</a></h4><p>Adult emergency sequence · Initial support, urgent loading, refractory treatment and EEG. Follow an approved local protocol for route, repeat doses and infusion preparation.</p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Theodore and colleagues · 1994</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/8058138/" target="_blank" rel="noopener noreferrer">The secondarily generalized tonic-clonic seizure ↗</a></h4><p>Video EEG · 120 seizures in 47 patients. Mean generalized phase 62 seconds. Antecedent seizure activity was analyzed separately.</p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Shinnar and colleagues · 2001</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/11357957/" target="_blank" rel="noopener noreferrer">How long do new-onset seizures in children last? ↗</a></h4><p>First unprovoked pediatric seizure cohort · Results on the two-component duration fit. Group means and proportions are model estimates.</p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Lowenstein, Bleck and Macdonald · 1999</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/9924914/" target="_blank" rel="noopener noreferrer">Revising the definition of status epilepticus ↗</a></h4><p>Clinical proposal · Rationale for a usable intervention threshold. Separate this argument from the later ILAE framework.</p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Meldrum and colleagues · 1973</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/4197956/" target="_blank" rel="noopener noreferrer">Systemic factors and epileptic brain damage ↗</a></h4><p>Historical animal experiment · Prolonged seizures in paralyzed, ventilated baboons. The preparation addresses systemic confounding. It cannot set an adult minute of irreversible injury.</p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Historical review · 2002</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/12143350/" target="_blank" rel="noopener noreferrer">Activity-induced cell death in epilepsy ↗</a></h4><p>Review of experimental pathology · Susceptibility depends on preparation and biological context. Use for interpretation of the older experiments.</p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>Naylor and colleagues · 2005</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6725248/" target="_blank" rel="noopener noreferrer">GABA-A receptor trafficking and loss of inhibition in status ↗</a></h4><p>Experimental status · Receptor localization and inhibitory current measurements. The preparation cannot predict receptor availability minute by minute in a person.</p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>ESETT investigators · 2021</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8075113/" target="_blank" rel="noopener noreferrer">Patterns of benzodiazepine underdosing ↗</a></h4><p>Analysis of benzodiazepine treatment before trial enrollment · A selected refractory population, unsuitable for estimating rates in all patients with convulsions.</p></div></div><div class="ref" id="r11"><span class="refn">11</span><div><b>Alldredge and colleagues · 2001</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/11547716/" target="_blank" rel="noopener noreferrer">Prehospital lorazepam, diazepam and placebo ↗</a></h4><p>Randomized adult trial · Status termination by emergency department arrival and cardiorespiratory complications. Compare clinical endpoints with later trials.</p></div></div><div class="ref" id="r12"><span class="refn">12</span><div><b>Silbergleit and colleagues · RAMPART · 2012</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/22335736/" target="_blank" rel="noopener noreferrer">Intramuscular versus intravenous therapy for prehospital status ↗</a></h4><p>Randomized trial · Primary outcome at emergency department arrival and two median times for participants whose seizures ceased before arrival. Not a comparison after both drugs are in hand.</p></div></div><div class="ref" id="r13"><span class="refn">13</span><div><b>Kapur and colleagues · ESETT · 2019</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7098487/" target="_blank" rel="noopener noreferrer">Randomized trial of three anticonvulsants for status epilepticus ↗</a></h4><p>Methods and primary outcomes · Blinded adaptive trial. Distinguish the first randomized episode, clinical success and electrographic seizure control.</p></div></div><div class="ref" id="r14"><span class="refn">14</span><div><b>Chamberlain and colleagues · ESETT · 2020</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7241415/" target="_blank" rel="noopener noreferrer">Efficacy by age group in established status epilepticus ↗</a></h4><p>Methods, study drugs and procedures · 60 mg/kg levetiracetam, maximum 4,500 mg, plus fosphenytoin and valproate dosing. Each over ten minutes. Same trial family as the primary report.</p></div></div><div class="ref" id="r15"><span class="refn">15</span><div><b>American College of Emergency Physicians · 2024</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/38906639/" target="_blank" rel="noopener noreferrer">Critical issues in adults presenting with seizures ↗</a></h4><p>Clinical policy · Second-line treatment after an adequate benzodiazepine. Similar efficacy among the three specified agents. Patient-specific contraindications remain relevant.</p></div></div><div class="ref" id="r16"><span class="refn">16</span><div><b>Herman and colleagues · ACNS · 2015</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4435533/" target="_blank" rel="noopener noreferrer">Indications for continuous EEG ↗</a></h4><p>Section on persistent abnormal mental status after clinically evident seizures. The ten- and thirty-minute prompts do not restrict earlier assessment.</p></div></div><div class="ref" id="r17"><span class="refn">17</span><div><b>Adult critical care guidance · 2025</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12062632/" target="_blank" rel="noopener noreferrer">Acute management of adult status epilepticus ↗</a></h4><p>Refractory status, critical care admission and EEG sections · Escalation after adequate first and second lines. Drug and ICU implementation varies by center.</p></div></div><div class="ref" id="r18"><span class="refn">18</span><div><b>American Society of Addiction Medicine · 2020</b><h4><a href="https://downloads.asam.org/sitefinity-production-blobs/docs/default-source/guidelines/awg-3-20-20.pdf#page=88" target="_blank" rel="noopener noreferrer">Alcohol withdrawal management ↗</a></h4><p>Recommendation V.7 · Thiamine for patients in alcohol withdrawal. Glucose may be given in either order or concurrently. This is separate from seizure rescue.</p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>26 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>
