@@ -18,6 +18,16 @@ Browser walkthrough of the full text and 5 disclosures plus the separate case pa
 
 **Patient path**  call → signal → classification → response → telstar → future → callback.
 
-All 15 source dialogs and 3 zoomable images opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
+All 16 source dialogs and 3 image dialogs opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
 
 **Clinician review still needed.** Check the EEG glossary, post-arrest protocol, terminology and treatment trial with the interpreting neurophysiologist. Confirm local continuous EEG access and prognostication practice.
+
+## Independent editorial review · 26 December 2026
+
+The monitored example includes a named medication, verified calculation, paired observations, residual uncertainty and a time to review continued treatment. The 25 tick is now at the end of its scale. The figure companion includes full CT and EEG plates.
+
+Notes 1–2, 5–6, 9 and 16. Table 2 of the Delphi paper supplies an off-label example, distinct from the AHA recommendation to consider a trial. Check pharmacy policy and interpretation with a neurophysiologist.
+
+Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.
+
+Figure 2 attributes the rounded rates to the published legend. Use a timed sample for a boundary decision. Figures 3, 6 and 7 have explicit ticks at the strip or scale limits. For Figure 7, 9 units per mm Hg puts 23 at x = 298 and 25 at x = 316.

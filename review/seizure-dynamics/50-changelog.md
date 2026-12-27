@@ -18,6 +18,14 @@ Browser walkthrough of the full text and 5 disclosures plus the separate case pa
 
 **Patient path**  call → witness → awake → risk → callback.
 
-All 18 source dialogs and 1 zoomable images opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
+All 20 source dialogs and 1 image dialog opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
 
 **Clinician review still needed.** Compare the first-seizure, status and ICU EEG paths. Verify local driving restrictions, access to expedited workup and criteria for safe discharge.
+
+## Independent editorial review · 26 December 2026
+
+Separated immediate notification for any recurrence from the emergency status pathway. Added conditional pregnancy and toxicology testing, explicit family first aid, the fictional home rescue decision and a US versus UK timing comparison. The two recording modes are named.
+
+Notes 1–3, 17, 19 and 20. Confirm local access, safety counseling and driving requirements.
+
+Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.

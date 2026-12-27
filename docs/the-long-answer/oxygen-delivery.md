@@ -157,7 +157,7 @@ His hemoglobin has been stable near 8.3. There’s no obvious active bleeding. A
 
 **SAHARA** comes closest. Adults with aneurysmal SAH and anemia were assigned to mandatory transfusion at Hb **≤10** or optional transfusion at **≤8** g/dL. At 8.3 our patient would have crossed the liberal trigger. A trigger tells you when to intervene under a trial protocol. A maintenance target is a different instruction. [@12]
 
-Read each pair horizontally within its own study. Values show the percentage with an unfavorable neurological outcome.
+Compare the two groups within each trial. Values show the percentage with an unfavorable neurological outcome.
 
 {{trials}}
 
@@ -173,11 +173,13 @@ A 2026 SAH synthesis estimated about five fewer unfavorable outcomes per 100 wit
 
 ## “So do I hang the unit?” {#callback}
 
-> “Don’t place a standing order to keep him at 10. I’m coming now. Let’s reassess his speech and right arm, pressure and volume status together. Keep the neurovascular team involved. We’ll decide on blood now with the ICU team using the trend, evidence of ongoing ischemia, bleeding and transfusion risks.”
+> “Don’t place a standing order to keep him at 10. I’m coming now. Let’s reassess his speech and right arm, pressure and volume status together. Get the neurovascular team back to the bedside for the persistent drift. We’ll decide on blood now with the ICU team using the trend, evidence of ongoing ischemia, bleeding and transfusion risks.”
 
-For symptomatic vasospasm after a secured aneurysm, the treating team may raise blood pressure with close monitoring and maintain euvolemia. Avoid prophylactic pressure augmentation or hypervolemia. Persistent or worsening deficits warrant immediate escalation, including evaluation for endovascular rescue in severe vasospasm. [@1]
+**Who sets the pressure?** His aneurysm is secured. For suspected symptomatic vasospasm, neurocritical care may trial a monitored rise in systolic pressure. Agree on a patient-specific ceiling and stop for cardiac ischemia or pulmonary edema. Recheck naming and drift with each step. Maintain euvolemia and avoid prophylactic augmentation. [@1]
 
-**Handoff.** Last known well 2 a.m., new aphasia and right drift, left-sided narrowing without new hemorrhage. Naming improves during monitored hemodynamic treatment, but drift persists. Neurovascular reassessment is underway. The team defers automatic transfusion and records when to reconsider. Recheck the same naming task and motor exam with each change. Improvement alone cannot prove the cause.
+Check the last enteral nimodipine dose against the pressure trace. Continue if hypotension is manageable. Significant pressure swings may require a temporary hold with the ICU team. Persistent deficits warrant immediate reassessment for other causes and, with severe vasospasm, neurointerventional evaluation for rescue. [@1,3]
+
+**Handoff.** Last well 2 a.m. Left-sided narrowing without new hemorrhage. Naming improves with monitored pressure support, drift persists. Neurovascular reassessment is underway. Document the tolerated range, exam and next transfusion review. Improvement alone cannot prove the cause.
 
 [Return to the call](#call) · [Open the DCI guide](../stroke/subarachnoid-hemorrhage.md#nimodipine-the-delayed-cerebral-ischemia-watch)
 

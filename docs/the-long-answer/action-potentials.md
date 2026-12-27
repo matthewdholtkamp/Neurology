@@ -68,7 +68,7 @@ Hold intracellular potassium at 140 mmol/L. Double extracellular potassium from 
 
 {{nernst}}
 
-The potassium equilibrium voltage moves from about −95 to −76 mV. That’s an 18.5 mV shift before rounding. The membrane of a real neuron also passes sodium, chloride and other ions. Resting voltage depends on which paths are available. We haven’t measured her serum potassium, much less the voltage of her optic nerve. [@5,6]
+The potassium equilibrium voltage stays negative. It moves from about **−95 mV to −76 mV**. That’s an 18.5 mV shift before rounding. The membrane of a real neuron also passes sodium, chloride and other ions. Resting voltage depends on which paths are available. We haven’t measured her serum potassium, much less the voltage of her optic nerve. [@5,6]
 
 <details markdown="1">
 <summary>How much potassium has to leave to charge a cell?</summary>
@@ -144,7 +144,7 @@ In a visual evoked potential test, scalp electrodes record the response to a vis
 <div id="cool" class="bridge bed" markdown="1">
 <div class="btag">Bed 14 · Twenty minutes later</div>
 
-After cooling, acuity is back to her documented 20/25 on the left. The central blur is gone. A mild color asymmetry and a left afferent pupil defect were recorded last year and are unchanged. No new deficit appears on repeat exam. Twenty minutes is her course tonight, not a diagnostic cutoff. [@1,2,4]
+After cooling, acuity is back to her documented 20/25 on the left. The central blur is gone. A mild color asymmetry and a left afferent pupil defect were recorded last year and are unchanged. Dilated exam shows no retinal whitening, visible embolus or new disc swelling. A normal retinal exam after transient loss cannot exclude ischemia. Twenty minutes is her course tonight, not a diagnostic cutoff. [@1,2,4,19]
 
 <a class="continueCase" href="#decision">Decide about the steroids →</a>
 
@@ -152,9 +152,9 @@ After cooling, acuity is back to her documented 20/25 on the left. The central b
 
 ## Does this count as another attack? {#decision}
 
-Her familiar deficit appeared with heat and resolved with removal of the trigger. With the emergency assessment reassuring, **Uhthoff phenomenon** is a reasonable explanation. The prior demyelinated pathway temporarily conducted less effectively. Treating that event as fresh inflammation would expose her to corticosteroids without a clear target. [@1,2,18]
+Why favor **Uhthoff phenomenon**? The same central blur repeatedly builds with heat in the previously affected eye, then clears with cooling. The team found no new deficit. Recovery alone wouldn’t settle it. The prior demyelinated pathway temporarily conducted less effectively. Treating that event as fresh inflammation would expose her to corticosteroids without a clear target. [@1,2,18]
 
-For an MS relapse, NICE looks for new or worse symptoms lasting more than 24 hours, after at least a month of stability, without infection or another explanation. Ask about urinary or respiratory symptoms and other triggers. A persistent or atypical change needs assessment now. The definition is for classification. Waiting for tomorrow to investigate acute visual loss is dangerous. [@1,2,3]
+Cleveland Clinic describes a typical MS relapse lasting at least 24 hours without fever or infection. The UK NICE definition specifies more than 24 hours after at least a month of stability, without infection or another explanation. Ask about urinary or respiratory symptoms and other triggers. A persistent or atypical change needs assessment now. The definition is for classification. Waiting for tomorrow to investigate acute visual loss is dangerous. [@1,2,3,20]
 
 <a class="continueCase firstCase" href="#callback">Call the nurse back →</a>
 

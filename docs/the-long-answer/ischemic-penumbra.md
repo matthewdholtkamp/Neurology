@@ -31,7 +31,7 @@ study_sections:
 
 At 6 a.m. a referring emergency department calls about a 68-year-old woman who woke up aphasic with right-sided weakness. Last known well at 8 p.m., ten hours ago. She was independent without symptoms before this. Her National Institutes of Health Stroke Scale (NIHSS) score is 17.
 
-**Keep the transfer moving. Activate the receiving thrombectomy team now and send the images.** The CT shows no hemorrhage or significant mass effect. CT angiography (CTA) shows an occluded left M1, the first segment of the middle cerebral artery. Evaluate all reperfusion options with the stroke team in parallel, including any imaging-based IV thrombolysis eligibility. Don’t postpone transfer for a repeat color map. [@1]
+**Keep the transfer moving. Activate the receiving thrombectomy team now and send the images.** The CT shows no hemorrhage or significant mass effect. CT angiography (CTA) shows an occluded left M1, the first segment of the middle cerebral artery. Review IV thrombolysis eligibility with the stroke team in parallel using the available images. Don’t hold the ambulance for MRI or a repeat color map. [@1]
 
 [Open the thrombectomy pathway](../stroke/index.md#reperfusion-step-2-endovascular-thrombectomy-lvo) · [Jump to the callback](#callback)
 
@@ -40,6 +40,8 @@ The **Alberta Stroke Program Early CT Score (ASPECTS)** is 5. Start with ten reg
 Read the two volumes separately. Which one did the caller compare with 70?
 
 {{docket}}
+
+**At 6:04 a.m.** the stroke team documents no IV thrombolytic. Her estimated core of 78 mL falls outside the EXTEND perfusion criteria (core under 70 mL). No other qualifying imaging pathway is established here. That answers the IV question for this patient. What about the catheter? [@1]
 
 This patient fits the major features of a selected group for whom the 2026 US stroke guideline recommends endovascular thrombectomy (EVT). The decision still requires patient and image review. The referring physician remembers a real cutoff. So why are we accepting her? [@1,15]
 
@@ -131,7 +133,7 @@ An arterial input chosen poorly, a bolus arriving late, patient motion or incomp
 
 **Relative CBF below 30%.** In one common implementation, tissue with very low flow compared with reference tissue is labeled estimated core. Thirty percent of a reference flow of 50 is 15. Thirty percent of 30 is 9. This is a ratio. It has no fixed equivalence to an absolute flow in an animal experiment. [@10,11]
 
-**Tmax above six seconds.** Tmax is the time to peak of the estimated tissue response after accounting for the arterial input. This threshold identifies substantially delayed tissue. Some of that region may already be injured. Calling all of it salvageable counts some tissue twice. [@10,15]
+**Tmax above six seconds.** Tmax is the time to peak of the estimated tissue response after accounting for the arterial input. This threshold identifies substantially delayed tissue. Some of that region may already be injured. Calling all of it salvageable would misclassify tissue already in the estimated core. [@10,15]
 
 Compare pink with green in this published example from a different patient. Tap to enlarge.
 
@@ -202,7 +204,9 @@ Very few participants in an exploratory SELECT2 analysis had minimal penumbra. T
 
 ## “Keep the ambulance?” {#callback}
 
-> “Yes. Send her now. She was independent, last known well at 8 p.m., left M1 occlusion, NIHSS 17, ASPECTS 5 without significant mass effect. Send the source images and treatment record. Please call us immediately for deterioration or a change in the exam.”
+> “Yes. Send her now. She was independent, last known well at 8 p.m., left M1 occlusion, NIHSS 17, ASPECTS 5 without significant mass effect. No IV lytic after stroke review at 6:04. Send the source images and treatment record. Please call us immediately for deterioration or a change in the exam.”
+
+**During transfer**, relay the agreed BP plan. For planned EVT without IV thrombolysis, maintaining BP at or below 185/110 mm Hg before the procedure is reasonable. Avoid hypotension and abrupt drops. Reassess any change in the exam immediately. [@1]
 
 **Receiving handoff.** Confirm timing again on arrival. Repeat the exam, review images and hemodynamics and go directly through the receiving team’s EVT pathway. In this case the team proceeds with thrombectomy. After reperfusion document the angiographic result, new exam and ordered pressure range. New decline warrants immediate assessment for hemorrhage, reocclusion and [swelling](cerebral-edema.md#call). An open artery is one outcome. Whether she can speak is another. [@1]
 

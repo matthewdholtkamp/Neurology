@@ -18,6 +18,16 @@ Browser walkthrough of the full text and 8 disclosures plus the separate case pa
 
 **Patient path**  call → cta-case → map-case → trial → callback.
 
-All 21 source dialogs and 3 zoomable images opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
+All 21 source dialogs and 3 image dialogs opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
 
 **Clinician review still needed.** AHA/ASA ischemic stroke §4.7.2, including the selected 6–24 hour, ASPECTS 3–5 population. The older mismatch model deliberately cannot recommend a transfer or treatment. Confirm local transport, imaging, IV thrombolysis and EVT workflows.
+
+## Independent editorial review · 26 December 2026
+
+The stroke team documents its IV decision at 6:04 while transfer continues. The core limit is specific to the illustrated EXTEND pathway. The transport advice states which treatment context the BP ceiling applies to. The model separates delayed tissue from its estimated core.
+
+Note 1, 2026 AHA/ASA pre-EVT BP, imaging selection and endovascular recommendations. Verify local transport orders and alternative imaging selection.
+
+Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.
+
+Figure 4 now describes a faint outline beyond the clot in the early phase. Figure 3 in the browser and the raster proof shows 55 − 25 = 30 and an index of 15 at resistance 2.

@@ -18,6 +18,14 @@ Browser walkthrough of the full text and 7 disclosures plus the separate case pa
 
 **Patient path**  call → scan → bridge → operation → callback.
 
-All 20 source dialogs and 2 zoomable images opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
+All 20 source dialogs and 2 image dialogs opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
 
 **Clinician review still needed.** AHA/ASA ischemic stroke guidance on neurologic decline attributable to swelling, medical management and supratentorial decompression. NCS guidance on osmotherapy, acute ischemic stroke and safety. Confirm local emergency rescue policies and the operative discussion.
+
+## Independent editorial review · 26 December 2026
+
+The callback keeps OR preparation and the goals discussion moving together at hour 30. The first 48 hours describe the evidence window. Added access, electrolyte, volume and kidney checks. Kept the mechanistic evidence and its species limits off the short route.
+
+Notes 1, 2, 16 and 17. Concentration-specific access is a local policy. No universal sodium or osmolality cutoff was added.
+
+Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.

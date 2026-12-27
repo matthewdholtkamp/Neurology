@@ -68,7 +68,8 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 | trials | TRAIN found fewer unfavorable outcomes with a higher transfusion threshold in a mixed brain injury population. Its SAH analysis deserves attention. Of 188 patients with outcome data, 66.3% versus 76.4% had an unfavorable outcome. The unadjusted interval crossed one, the adjusted model favored the higher trigger and fewer cerebral ischemic events occurred in that group. These are patients already counted in TRAIN. | 13, 14 |
 | trials | HEMOTION studied traumatic brain injury. Its primary outcome difference was uncertain. Quoting it to settle an aneurysmal hemorrhage question requires a considerable amount of diagnostic flexibility. | 15 |
 | trials | A 2026 SAH synthesis estimated about five fewer unfavorable outcomes per 100 with more liberal strategies, with a confidence interval from ten fewer to one more. There is a plausible benefit. There is no precise individual trigger hiding in that interval. None of these estimates isolates a rescue transfusion at the moment this man loses language. | 16 |
-| callback | For symptomatic vasospasm after a secured aneurysm, the treating team may raise blood pressure with close monitoring and maintain euvolemia. Avoid prophylactic pressure augmentation or hypervolemia. Persistent or worsening deficits warrant immediate escalation, including evaluation for endovascular rescue in severe vasospasm. | 1 |
+| callback | Who sets the pressure? His aneurysm is secured. For suspected symptomatic vasospasm, neurocritical care may trial a monitored rise in systolic pressure. Agree on a patient-specific ceiling and stop for cardiac ischemia or pulmonary edema. Recheck naming and drift with each step. Maintain euvolemia and avoid prophylactic augmentation. | 1 |
+| callback | Check the last enteral nimodipine dose against the pressure trace. Continue if hypotension is manageable. Significant pressure swings may require a temporary hold with the ICU team. Persistent deficits warrant immediate reassessment for other causes and, with severe vasospasm, neurointerventional evaluation for rescue. | 1, 3 |
 | rounds | No. Large-vessel narrowing is only one contributor. Reassess for alternative causes, consider perfusion studies and EEG as appropriate and escalate the ongoing deficit. | 1, 3 |
 | rounds | Document onset, duration, treatment and recovery. A transient focal deficit still needs urgent investigation even if it fails a study duration criterion. | 1, 2 |
 
@@ -86,3 +87,9 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 ## Most important challenge
 Does better measured oxygen delivery establish a mandatory transfusion level? No. The eight-person PET study measured physiology. TRAIN used a mixed population. The SAH subgroup overlaps TRAIN. SAHARA had optional transfusion in the restrictive arm. Uncertainty includes clinically important benefit. Active bleeding changes the question.
 **Reopen** if the named guideline, study correction, clinical pathway, software threshold, figure or case assumptions change.
+
+## Callback review
+
+The ICU team owns a monitored pressure trial, repeat exam and safety limits. The text includes a nimodipine review, a rescue referral trigger and a within-trial comparison.
+
+Notes 1 and 3. No fixed pressure goal or automatic drug interruption. Additional CT and PET images suggested for Chapters 3 and 4 were left at the source. No new reproduction rights were assumed.

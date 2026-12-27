@@ -50,7 +50,7 @@ Compare the two right hemispheres by looking at the space around them. The patie
 
 [Try the same exercise on the CT in Figure 1 of this separate published case](https://pmc.ncbi.nlm.nih.gov/articles/PMC5534693/). Start with the frontal horns. The compressed right frontal horn has been pushed all the way across the original midline. [@20]
 
-This is [Chapter 2’s volume problem](intracranial-pressure.md#volume) in reverse. Now the lesion doing the displacing is the brain itself. A shift measurement describes geometry. The change in alertness makes it urgent. **Seven millimeters is a finding in this case, not a surgical cutoff.** [@1,3]
+It’s [Chapter 2’s volume problem](intracranial-pressure.md#volume) again. This time the extra volume is in the brain itself. A shift measurement describes geometry. The change in alertness makes it urgent. **Seven millimeters is a finding in this case, not a surgical cutoff.** [@1,3]
 
 <div id="ct-case" class="bridge bed" markdown="1">
 <div class="btag">Bed 8 · Hour 30</div>
@@ -151,6 +151,8 @@ At 310 K, use R ≈ 0.08206 L·atm/(mol·K). Multiply by 0.001 osmoles/L and 760
 
 For ischemic stroke with decline from swelling, the 2026 American Heart Association/American Stroke Association guideline supports osmotic therapy as a bridge to surgery. The Neurocritical Care Society allows either hypertonic saline or mannitol initially, with selection informed by circulation, electrolytes, renal status and local protocol. Studies targeting sodium in a range such as 145–155 have inconsistent results. Avoid scheduled preventive mannitol. [@1,2]
 
+**Before the bolus**, verify concentration and approved IV access with the local protocol. Track volume status and renal function. With hypertonic saline, watch for rising sodium and chloride. With mannitol, follow the osmolar gap. No single lab cutoff guarantees a safe repeat dose. [@2]
+
 <div id="bridge" class="bridge bed" markdown="1">
 <div class="btag">Bed 8 · After treatment</div>
 
@@ -184,7 +186,9 @@ Ask what activities she valued, what dependence she would accept and whether she
 
 ## “Do we wait for 155?” {#callback}
 
-> “No. She’s a little easier to wake after treatment, but the swelling is already pushing the brain across midline. Neurosurgery is here. Keep watching her exam and airway while we talk to her family. Call me immediately if she gets sleepier again or a pupil changes.”
+> “No. She’s a little easier to wake after treatment, but the swelling is already pushing the brain across midline. Keep preparing for the OR while neurosurgery and I speak with her family. Watch her exam and airway continuously. Call me immediately if she gets sleepier again or a pupil changes.”
+
+The brief improvement doesn’t reset the clock. At hour 30, she’s still within the first 48 hours studied for early decompression. That’s a reason to act now. [@1,16,17]
 
 **Handoff.** Previously independent, right MCA infarct, declining arousal at hour 30, new shift without hemorrhage. Brief response to rescue therapy. After discussing survival and likely dependence in light of her wishes, her surrogate elects surgery. On return from the OR, establish a fresh exam as sedation permits, review postoperative imaging and continue neurocritical monitoring. No promise about her eventual independence.
 

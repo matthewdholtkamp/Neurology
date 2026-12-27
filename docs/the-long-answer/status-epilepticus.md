@@ -31,7 +31,11 @@ study_sections:
 
 Bed 11 is an 80 kg adult. Continuous bilateral tonic–clonic activity began at 01:12. It’s 01:17. No IV access. The bedside team confirms he has received **no rescue medication**.
 
-**Yes. Give midazolam 10 mg IM once now** under this adult pathway. Activate emergency support. Protect the airway, support oxygenation and ventilation, monitor ECG, blood pressure and oxygen saturation, check glucose and correct hypoglycemia immediately. Get access and prepare the next drug in parallel. Confirm the dose actually reached him and record the time. [@1,2,3]
+**Yes. Give midazolam 10 mg IM once now.** He weighs over 40 kg. The American Epilepsy Society’s single IM dose for 13–40 kg is 5 mg. [@1]
+
+Activate emergency support. Protect the airway, support oxygenation and ventilation, monitor ECG, blood pressure and oxygen saturation, check glucose and correct hypoglycemia immediately. Get access and prepare the next drug in parallel. Confirm the dose actually reached him and record the time. [@1,2,3]
+
+If alcohol withdrawal is suspected, give thiamine promptly per protocol. Never delay glucose for it. [@18]
 
 [Open the full status protocol](../seizure/index.md#status-epilepticus-the-timed-escalation-ladder-the-code) · [Callback](#callback)
 
@@ -133,6 +137,8 @@ Five minutes after the injection he’s still convulsing. Access is in. The team
 
 In ESETT the levetiracetam regimen was **60 mg/kg IV, capped at 4,500 mg, over ten minutes**. For 80 kg, multiplication gives 4,800 mg. The study ceiling is reached at 75 kg. For this patient the cap determines the dose. Verify the formulation, infusion and local emergency protocol. This is an acute loading example. Maintenance requires a separate order. [@3,13,14]
 
+**Alternatives in ESETT** were IV fosphenytoin 20 mg phenytoin equivalents (PE)/kg, maximum 1,500 mg PE, or IV valproate 40 mg/kg, maximum 3,000 mg. Each trial infusion ran over ten minutes. Choose one agent. Verify contraindications and infusion limits and monitor ECG and blood pressure. [@1,3,13,14]
+
 Compare the three study weights. Only the arithmetic is changing.
 
 {{cap}}
@@ -153,13 +159,13 @@ ACNS consensus suggests considering continuous EEG if alertness shows no clear i
 
 {{recovery}}
 
-The first reviewed EEG segment shows slowing without an ongoing seizure. He begins following commands. Continue surveillance as indicated and confirm cause-directed care, disposition and the first maintenance dose with the accepting team. A short reassuring segment can’t account for the rest of the night.
+Recording begins at 01:35 in this case. The first reviewed EEG segment shows slowing without an ongoing seizure. He begins following commands. Continue surveillance as indicated and confirm cause-directed care, disposition and the first maintenance dose with the accepting team. A short reassuring segment can’t account for the rest of the night.
 
 <a class="continueCase firstCase" href="#callback">Give the handoff →</a>
 
 ## “What times do you need?” {#callback}
 
-> “Onset 01:12. Midazolam 10 mg IM at 01:17. Still convulsing at 01:22, so we gave levetiracetam 4,500 mg IV over ten minutes. Movement stopped at 01:26. He was still unresponsive afterward. We supported ventilation and got urgent EEG. He’s following commands now.”
+> “Onset 01:12. Midazolam 10 mg IM at 01:17. Still convulsing when we started levetiracetam 4,500 mg IV at 01:22. Movement stopped at 01:26. Infusion finished at 01:32. Still unresponsive, ventilation supported. EEG on at 01:35, slowing without seizure in the first segment. He’s following commands now.”
 
 **Handoff.** Continue monitored care and review the next EEG interval, respiratory status, cause, recurrence plan and maintenance schedule. Recurrent convulsions without recovery or ongoing electrographic status require immediate escalation. [@3,16,17]
 
@@ -171,6 +177,8 @@ The first reviewed EEG segment shows slowing without an ongoing seizure. He begi
 <summary>EMS already gave the full IM dose. Do we start over?</summary>
 
 Count it. Establish timing, delivery and response, support ventilation and promptly move to the next indicated step for persistent convulsions. [@1,3]
+
+**What if EMS reports only a partial dose?** Reconcile the drug, route, amount delivered and time with EMS immediately. Have the resuscitation lead complete appropriate first-line treatment per the local pathway while supporting ventilation and preparing the next agent. Don’t automatically repeat a full dose or restart the clock. [@1,3,10]
 
 </details>
 

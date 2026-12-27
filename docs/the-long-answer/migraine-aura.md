@@ -18,7 +18,7 @@ study_sections:
   - {"id":"wave","label":"Two kinds of silence","short":"Leão","aliases":["spreading depression"]}
   - {"id":"evidence","label":"Did anyone record it?","short":"Human data"}
   - {"id":"pain","label":"Why the headache follows","short":"Pain"}
-  - {"id":"criteria","label":"The five-minute myth","short":"Criteria","group":"The decision"}
+  - {"id":"criteria","label":"Whose clock is it?","short":"Criteria","group":"The decision"}
   - {"id":"compare","label":"What else looks like this?","short":"Alternatives"}
   - {"id":"callback","short":"Callback","label":"The callback"}
   - {"id":"rounds","label":"Questions on rounds","short":"Rounds"}
@@ -115,7 +115,7 @@ In 2025 an unusual patient provided a different recording. She was undergoing in
 <div id="scan" class="bridge bed" markdown="1">
 <div class="btag">Bed 2 · Imaging</div>
 
-Noncontrast CT shows no hemorrhage. CT angiography shows no proximal occlusion. Neither finding excludes a smaller ischemic stroke. She still makes naming errors. The stroke team continues the immediate treatment assessment without waiting for a headache, an hour or the physiology discussion. [@1,2]
+Noncontrast CT shows no hemorrhage. CT angiography shows no proximal occlusion. Neither finding excludes a smaller ischemic stroke. She still can’t reliably communicate. Glucose and blood pressure are acceptable, last known well was 9:05 and the team finds no contraindication to IV thrombolysis. **The aphasia is disabling. The team proceeds immediately to prepare the bolus.** Possible aura and an open proximal artery don’t justify waiting for recovery or MRI. [@1,2]
 
 <a class="continueCase" href="#repeat">Repeat the language exam →</a>
 
@@ -163,7 +163,7 @@ The groups were epilepsy and migraine. There was no emergency-department sample 
 <div id="repeat" class="bridge bed" markdown="1">
 <div class="btag">Bed 2 · 9:48</div>
 
-She now names objects, repeats and reads correctly. The language symptom lasted about 16 minutes. Head pain has begun. The team documents complete recovery and continues urgent transient ischemic attack evaluation, including brain MRI and vascular and cardiac assessment as indicated. Recovery changes the exam. It doesn’t retroactively establish the diagnosis. [@1,2]
+**Before the bolus**, she now names objects, repeats and reads correctly. Repeat exam confirms complete resolution. The team withholds the thrombolytic because no deficit remains. The language symptom lasted about 16 minutes. Head pain has begun. The team continues urgent transient ischemic attack evaluation, including brain MRI and vascular and cardiac assessment as indicated. Recovery changes the exam. It doesn’t retroactively establish the diagnosis. [@1,2]
 
 <a class="continueCase" href="#callback">Tell the ED what has changed →</a>
 
@@ -171,7 +171,7 @@ She now names objects, repeats and reads correctly. The language symptom lasted 
 
 ## “Can we call it her usual migraine?” {#callback}
 
-> “The visual part fits her previous attacks. The language problem is new. She’s back to baseline at 9:48. Keep the urgent vascular workup going. Repeat naming and fields and reactivate the stroke team immediately if anything returns.”
+> “The visual part fits her previous attacks. The language problem is new. She recovered completely at 9:48 before the bolus, so no thrombolytic was given. Keep the urgent vascular workup going. Repeat naming and fields and reactivate the stroke team immediately if anything returns.”
 
 **Handoff.** Normal at 9:05, spreading right-field symptoms at 9:10, new aphasia 9:32–9:48. CT and angiography without hemorrhage or proximal occlusion. Migraine aura remains plausible. A vascular cause remains open. Confirm the investigation and disposition plan before closing the consult.
 

@@ -18,6 +18,14 @@ Browser walkthrough of the full text and 6 disclosures plus the separate case pa
 
 **Patient path**  call → eye → cool → decision → callback.
 
-All 18 source dialogs and 2 zoomable images opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
+All 20 source dialogs and 2 image dialogs opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
 
 **Clinician review still needed.** Compare acute monocular vision loss with the eye emergencies guide and MS relapse section. Clinician to confirm escalation for transient retinal symptoms and locally available eye evaluation.
+
+## Independent editorial review · 26 December 2026
+
+Added the fictional eye findings and explained why the recurrent heat-linked pattern matters. Retinal ischemia can leave a normal exam. The original HTML and PDF both had a minus before 76. Kept the arithmetic and made the negative sign and units harder to miss. Added Mellen Center guidance. The channel algebra remains optional.
+
+Notes 3, 4, 5, 6 and 19–20. The thermal explanation remains provisional for a new visual complaint.
+
+Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.

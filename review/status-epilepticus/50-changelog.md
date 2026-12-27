@@ -18,6 +18,16 @@ Browser walkthrough of the full text and 5 disclosures plus the separate case pa
 
 **Patient path**  call → clock → iv → load → after → callback.
 
-All 17 source dialogs and 2 zoomable images opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
+All 18 source dialogs and 2 image dialogs opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
 
 **Clinician review still needed.** Verify the adult seizure ladder, IM dosing, IV preparation, second-line timing and escalation with the responding clinician and pharmacist. Confirm local EEG coverage.
+
+## Independent editorial review · 26 December 2026
+
+Added the AES weight bands and separate advice on reconciling incomplete rescue doses. Includes all three trial doses, ceilings, units and infusion duration. The actual start, movement cessation, infusion finish and EEG connection are distinct events. Thiamine is tied to alcohol withdrawal.
+
+Notes 1, 3, 10, 13–14 and 18. Verify local formulation, infusion limits, monitoring, rescue and maintenance orders with pharmacy.
+
+Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.
+
+In Figure 5 the 0–5 minute axis now spans 270 drawing units, aligned to the bars at 54 units per minute.

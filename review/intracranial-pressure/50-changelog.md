@@ -18,6 +18,14 @@ Browser walkthrough of the full text and 8 disclosures plus the separate case pa
 
 **Patient path**  call → scan → gradient → surgery → callback.
 
-All 31 source dialogs and 3 zoomable images opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
+All 32 source dialogs and 3 image dialogs opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
 
 **Clinician review still needed.** Brain Trauma Foundation acute subdural indications and timing, severe TBI §16, secondary decompression update and ENLS 6.0 herniation algorithm. Check platelet and anticoagulation issues, rescue orders and surgical timing against local policy. No universal drain order or osmotherapy dose is supplied.
+
+## Independent editorial review · 26 December 2026
+
+The handoff now distinguishes fixed before evacuation from sluggishly reactive afterward. The first response adds positioning, rescue osmotherapy and a limited role for brief hyperventilation. Trauma checks exposure and starts indicated reversal in parallel. The CT key identifies arrows by number and position.
+
+Notes 1, 2, 28 and 32. Confirm the local rescue and agent-specific reversal protocols.
+
+Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.

@@ -28,7 +28,9 @@ At 1:40 a.m. the nurse calls about a 43-year-old man with a severe traumatic bra
 
 {{vitals}}
 
-**Yes. Call now.** A new fixed pupil and a deteriorating motor exam in this setting are an emergency. Treat suspected herniation while verifying the findings. Get neurosurgery and neurocritical care involved immediately. Support oxygenation and perfusion, start the local herniation pathway and coordinate urgent imaging and definitive treatment. Waiting for the monitor to reach 22 could cost him the time he needs. [@1,2,3]
+**Yes. Call now.** A new fixed pupil and a deteriorating motor exam in this setting are an emergency. Treat suspected herniation while verifying the findings. Get neurosurgery and neurocritical care involved immediately. Support oxygenation and perfusion. Elevate the head about 30° if tolerated, keep the neck midline with spinal precautions and give rescue osmotherapy per protocol. Reserve brief controlled hyperventilation for herniation as a bridge to definitive care. Coordinate emergency imaging and surgery now. [@1,2,3,28]
+
+**In parallel**, check anticoagulants, last dose and coagulation studies. Start indicated reversal urgently with the trauma team. Don’t wait for the monitor to reach 22. [@32]
 
 [Open the emergency ICP guide](../neurocritical-care/increased-icp.md#rapid-approach) · [Jump to the callback](#callback)
 
@@ -261,7 +263,7 @@ The surgeon evacuated the clot. The brain remained too swollen to replace the fl
 
 <div class="answer">
 <div class="btag">Bed 4 · First response</div>
-<blockquote>“Yes, call neurosurgery now. Tell them his left pupil just fixed and he’s stopped localizing. The probe is on the right. I’m on my way. Activate the herniation pathway and get the ICU team there now.”</blockquote>
+<blockquote>“Yes, call neurosurgery now. Tell them his left pupil just fixed and he’s stopped localizing. The probe is on the right. I’m on my way. Activate the herniation pathway and get the ICU team there for rescue treatment now. Have trauma check for anticoagulants and start reversal if indicated.”</blockquote>
 </div>
 
 Then I’d want a shared clock. When were the pupils last symmetric? When did he last localize? Any new sedative, paralytic, eye exposure or hypoxic event? What has already been given, and what changed afterward? Verify the monitor in parallel. Escalation started with the first sentence. [@1]
@@ -269,7 +271,7 @@ Then I’d want a shared clock. When were the pupils last symmetric? When did he
 <div class="bridge bed" markdown="1">
 <div class="btag">Example handoff after surgery</div>
 
-“Left acute subdural, 8 mm thick with 6 mm rightward shift. New fixed left pupil and loss of localization while the right frontal probe read 18. Clot evacuated, flap left off. Right frontal ICP now 12. Left pupil still sluggish. Repeat exam and postoperative CT pending. Neurosurgery aware.”
+“Left acute subdural, 8 mm thick with 6 mm rightward shift. New fixed left pupil and loss of localization while the right frontal probe read 18. Clot evacuated, flap left off. Right frontal ICP now 12. Left pupil previously fixed, now sluggishly reactive. No anticoagulant exposure identified. Repeat exam and postoperative CT pending. Neurosurgery aware.”
 
 </div>
 

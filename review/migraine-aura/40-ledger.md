@@ -52,7 +52,7 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 | evidence | The imaging series had three participants. The intracranial recording captured one patient. Neither was a population estimate. | 10, 11, 12 |
 | evidence | Olesen and colleagues reported changes in regional flow including spreading oligemia, a region of reduced blood flow. In 2001 Hadjikhani’s team studied three people during visual aura using functional MRI. The blood oxygen level–dependent signal, BOLD , changed in a pattern aligned with the visual map. An early increase appeared in extrastriate visual cortex and progressed at about 3.5 ± 1.1 mm/min. A vascular signal can follow a neural event without being its cause. | 10, 11 |
 | evidence | In 2025 an unusual patient provided a different recording. She was undergoing invasive monitoring for epilepsy when she developed her typical migraine aura. With 94 intracranial contacts in place, investigators saw low-voltage suppression spread forward from the left mesial occipital region at about 3 mm/min. She described a right superior shimmering blind spot. | 12 |
-| evidence | Noncontrast CT shows no hemorrhage. CT angiography shows no proximal occlusion. Neither finding excludes a smaller ischemic stroke. She still makes naming errors. The stroke team continues the immediate treatment assessment without waiting for a headache, an hour or the physiology discussion. | 1, 2 |
+| evidence | Noncontrast CT shows no hemorrhage. CT angiography shows no proximal occlusion. Neither finding excludes a smaller ischemic stroke. She still can’t reliably communicate. Glucose and blood pressure are acceptable, last known well was 9:05 and the team finds no contraindication to IV thrombolysis. The aphasia is disabling. The team proceeds immediately to prepare the bolus. Possible aura and an open proximal artery don’t justify waiting for recovery or MRI. | 1, 2 |
 | pain | Sensory fibers of the trigeminal system supply the meninges. In experiments in rats, Zhang and colleagues recorded meningeal pain-sensing afferents after inducing cortical spreading depression. Some developed sustained activity, sometimes after a delay. This supplies a possible connection between the cortical event and head pain. | 13 |
 | pain | Schematic examples of symptom order. A headache is not required in every attack. | 3 |
 | pain | Headache may accompany aura, follow it or be absent. Its timing is one clue. Waiting for a headache to confirm an aura would miss the point of a reversible neurological syndrome that can occur without one. | 3 |
@@ -63,7 +63,7 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 | compare | No. Stroke and migraine interviews show overlap in positive phenomena, negative symptoms and gradual succession. A truly monocular disturbance changes the localization. Retinal migraine is rare and requires exclusion of other causes of transient monocular loss. Suspected retinal arterial ischemia needs urgent stroke evaluation. | 2, 4, 5, 15 |
 | compare | Horizontal length shows median duration on the same linear time scale. Groups overlap and do not include all potential causes. | 16 |
 | compare | The groups were epilepsy and migraine. There was no emergency-department sample of undifferentiated strokes in that comparison. Applying its duration cutoff to rule out stroke would be an ambitious expansion of the methods section. | 15, 16 |
-| compare | She now names objects, repeats and reads correctly. The language symptom lasted about 16 minutes. Head pain has begun. The team documents complete recovery and continues urgent transient ischemic attack evaluation, including brain MRI and vascular and cardiac assessment as indicated. Recovery changes the exam. It doesn’t retroactively establish the diagnosis. | 1, 2 |
+| compare | Before the bolus , she now names objects, repeats and reads correctly. Repeat exam confirms complete resolution. The team withholds the thrombolytic because no deficit remains. The language symptom lasted about 16 minutes. Head pain has begun. The team continues urgent transient ischemic attack evaluation, including brain MRI and vascular and cardiac assessment as indicated. Recovery changes the exam. It doesn’t retroactively establish the diagnosis. | 1, 2 |
 | rounds | If the left eye alone saw normally and the right eye alone was affected, investigate the right eye and anterior visual pathway urgently. Don’t assign retinal migraine until other causes are excluded. | 4, 5 |
 | rounds | Emergency stroke evaluation now. Even a prior diagnosis of motor aura does not establish the cause of this episode. | 1, 3 |
 | rounds | Ask about stereotyped field location, eye or head deviation, impaired awareness and recovery. Investigate focal seizures and structural causes while evaluating any urgent vascular concern. | 15, 16 |
@@ -82,3 +82,11 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 ## Most important challenge
 An orderly positive visual march and headache can coexist with stroke. ICHD-3 helps classify attacks. It cannot safely downgrade the new aphasia, even after normal initial vascular imaging.
 **Reopen** if the named guideline, study correction, clinical pathway, software threshold, figure or case assumptions change.
+
+## Callback review
+
+The team prepares treatment immediately for disabling aphasia. The fictional patient recovers completely before the bolus at 9:48. The call states why treatment was withheld and why urgent vascular evaluation continues.
+
+Notes 1 and 2. The timetable describes this case. It gives no waiting interval for improvement.
+
+Figure 2 labels cortical magnification in millimeters per degree. The six-millimeter distance stays fixed. Figure 7 now has ticks at 0, 10 and 20 minutes.

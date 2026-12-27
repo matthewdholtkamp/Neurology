@@ -18,6 +18,14 @@ Browser walkthrough of the full text and 4 disclosures plus the separate case pa
 
 **Patient path**  call → change → scan-case → blood-case → trials → callback.
 
-All 18 source dialogs and 1 zoomable images opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
+All 18 source dialogs and 1 image dialog opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
 
 **Clinician review still needed.** AHA/ASA aneurysmal SAH monitoring and treatment recommendations. The subsequent transfusion trials address a different question. Verify hemodynamic escalation, blood bank protocol and treatment of a persisting deficit with the local neurovascular team.
+
+## Independent editorial review · 26 December 2026
+
+The ICU team owns a monitored pressure trial, repeat exam and safety limits. The text includes a nimodipine review, a rescue referral trigger and a within-trial comparison.
+
+Notes 1 and 3. No fixed pressure goal or automatic drug interruption. Additional CT and PET images suggested for Chapters 3 and 4 were left at the source. No new reproduction rights were assumed.
+
+Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.

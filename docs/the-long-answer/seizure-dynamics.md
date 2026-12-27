@@ -66,7 +66,7 @@ The same small behavior can occur alone on a Tuesday and precede a bilateral con
 
 The electroencephalogram (EEG) records voltage differences influenced by the summed currents of many cells. An electrode close enough to resolve spikes can ask a different question. How many local neurons actually fired?
 
-Switch from the field recording to individual firing in this schematic. Look beyond the orange boundary.
+Switch from **Field voltage** to **Local spikes**. Compare the recruited site with its neighbor. Which trace changes most?
 
 {{array}}
 
@@ -134,7 +134,9 @@ He’s back to baseline. He remembers a rising sensation before losing the break
 
 ## How many unprovoked seizures has he had? {#risk}
 
-Look for acute provoking causes, including a major metabolic disturbance, withdrawal, acute brain injury and infection. Obtain an ECG and appropriate labs, assess the need for emergency imaging and arrange epilepsy-protocol MRI and EEG. Sleep deprivation can lower the threshold. By itself it generally doesn’t reclassify an event as an acute symptomatic seizure. [@1,2,5]
+Look for acute provoking causes, including a major metabolic disturbance, withdrawal, acute brain injury and infection. Obtain an ECG and appropriate labs, including a pregnancy test when applicable. Ask about medications and exposures. Order toxicology when the history or exam suggests it. Assess the need for emergency imaging and arrange epilepsy-protocol MRI and EEG. [@1,2,19]
+
+Sleep deprivation can lower the threshold. By itself it generally doesn’t reclassify an event as an acute symptomatic seizure. [@1,2,5]
 
 The International League Against Epilepsy allows a diagnosis with two unprovoked seizures more than 24 hours apart, a recognized epilepsy syndrome, or one unprovoked seizure with at least a 60% probability of recurrence over ten years. Two convincing prior focal seizures count even if neither knocked him out of a chair. [@4]
 
@@ -161,9 +163,11 @@ For a true first unprovoked event, immediate treatment reduces early recurrence 
 
 ## “Does he get to go home?” {#callback}
 
-> “He’s back to himself. I want neurology to hear the three dates before we call this a first seizure. Finish the acute evaluation, make a treatment decision with him and confirm a safe plan before discharge. If he has another event without recovery, call immediately.”
+> “He’s back to himself. I want neurology to hear the three dates before we call this a first seizure. Finish the acute evaluation, make a treatment decision with him and confirm a safe plan before discharge. Call me immediately for any recurrence. If he convulses again without recovering, start the status pathway now.”
 
-**Handoff.** Normal repeat exam. No acute metabolic explanation or emergent CT finding in this fictional course. The team considers the older episodes convincing, starts maintenance treatment with him and arranges MRI and early EEG. His wife understands rescue and return instructions. No driving until cleared under applicable rules.
+**Handoff.** Normal repeat exam. No acute metabolic explanation or emergent CT finding in this fictional course. The team considers the older episodes convincing, starts maintenance treatment with him and arranges MRI and early EEG. No take-home rescue drug was prescribed in this case. No driving until cleared under applicable rules. [@2]
+
+**Have his wife talk you through the plan.** Protect his head, turn him on his side when safe and time the seizure. Nothing in his mouth. Call 911 at five minutes of convulsions, sooner for another seizure in close succession, injury, breathing trouble or difficulty waking. [@20]
 
 [Back to the original call](#call) · [Counseling and rescue planning](../seizure/index.md#counseling-rescue-plan-driving)
 
@@ -186,7 +190,7 @@ Yes. Review the witnessed sequence and mimics. If uncertainty persists consider 
 <details markdown="1">
 <summary>He’s stable and this really was the first event. When should the EEG happen?</summary>
 
-As soon as practical. NICE specifies ideally within 72 hours if requested after a first seizure. That outpatient timeframe doesn’t apply to ongoing impaired consciousness. [@1,3]
+Arrange EEG as soon as possible, ideally within 24 hours after an unprovoked seizure per the US clinical review. UK NICE specifies ideally within 72 hours if requested after a first seizure. Persistent impaired consciousness needs urgent assessment now. [@1,2,3]
 
 </details>
 

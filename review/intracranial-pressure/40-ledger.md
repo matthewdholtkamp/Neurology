@@ -44,12 +44,14 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 | 29 | [George Kellie · 1824 · Reflections on the pathology of the brain, Part II](https://pmc.ncbi.nlm.nih.gov/articles/PMC5405301/) | Primary account · Open p. 123. Kellie describes fluid replacing lost red blood, using the word “serum.” The paper was read on March 20, 1822. PubMed record ↗ |
 | 30 | [RESCUE-ASDH investigators · 2015 · Trial protocol · Who could be randomized?](https://njl-admin.nihr.ac.uk/document/download/2024681#page=10) | Protocol · See the flowchart on p. 10, including the exception when swelling prevents safe replacement of the bone flap. This defines the limits of the trial comparison. |
 | 31 | [Reinstrup and colleagues · 2019 · Best zero level for external ICP transducer](https://pmc.ncbi.nlm.nih.gov/articles/PMC6431298/) | Anatomical measurement study · Compare external reference points in different head positions. The location of a parenchymal catheter tip poses a different issue. PubMed record ↗ |
+| 32 | [American College of Surgeons · 2024 · Best practices guidelines for traumatic brain injury](https://www.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf#page=55) | Patient management, p. 55 · Anticoagulant reversal when urgent surgery or hematoma expansion is a concern. Match the reversal pathway to the agent and timing. |
 
 ## Claims in reading order
 Numbers refer to the evidence rows above. Text is the author’s chapter wording. The case, manipulations and dialogue are teaching examples. Any resulting medical decision still requires clinician review.
 | Section | Claim or illustration | Source numbers |
 |---|---|---|
-| call | Yes. Call now. A new fixed pupil and a deteriorating motor exam in this setting are an emergency. Treat suspected herniation while verifying the findings. Get neurosurgery and neurocritical care involved immediately. Support oxygenation and perfusion, start the local herniation pathway and coordinate urgent imaging and definitive treatment. Waiting for the monitor to reach 22 could cost him the time he needs. | 1, 2, 3 |
+| call | Yes. Call now. A new fixed pupil and a deteriorating motor exam in this setting are an emergency. Treat suspected herniation while verifying the findings. Get neurosurgery and neurocritical care involved immediately. Support oxygenation and perfusion. Elevate the head about 30° if tolerated, keep the neck midline with spinal precautions and give rescue osmotherapy per protocol. Reserve brief controlled hyperventilation for herniation as a bridge to definitive care. Coordinate emergency imaging and surgery now. | 1, 2, 3, 28 |
+| call | In parallel , check anticoagulants, last dose and coagulation studies. Start indicated reversal urgently with the trauma team. Don’t wait for the monitor to reach 22. | 32 |
 | scan | Original annotated CT · Glitzy queen00 and Cestoda · Public domain. | 2 |
 | scan | The Brain Trauma Foundation surgical guideline calls for evacuation of an acute traumatic subdural hematoma over 10 mm thick or with more than 5 mm of midline shift , regardless of Glasgow Coma Scale score. Our patient qualifies on shift alone. The guideline also addresses smaller lesions in patients in coma with pupil abnormalities or other concerning findings. When indicated, evacuation should happen as soon as possible. | 2 |
 | leith | Start in Edinburgh in 1783. Alexander Monro secundus had a rigid case of bone, a brain that was very difficult to compress, and a problem. If arterial blood kept entering this space, what made room for it? He argued that the amount of blood in the head must stay nearly constant. Blood entering on one side of the circulation required blood to leave on the other. | 6, 7 |
@@ -123,3 +125,9 @@ Numbers refer to the evidence rows above. Text is the author’s chapter wording
 ## Most important challenge
 Could a working right frontal probe exclude herniation? No. The exam and the 6 mm shift independently require action. RESCUE-ASDH did not randomize the unsafe-to-replace flap. Preserve that exclusion alongside the trial and the OR decision. A postoperative fall to 12 cannot establish neurologic recovery.
 **Reopen** if the named guideline, study correction, clinical pathway, software threshold, figure or case assumptions change.
+
+## Callback review
+
+The handoff now distinguishes fixed before evacuation from sluggishly reactive afterward. The first response adds positioning, rescue osmotherapy and a limited role for brief hyperventilation. Trauma checks exposure and starts indicated reversal in parallel. The CT key identifies arrows by number and position.
+
+Notes 1, 2, 28 and 32. Confirm the local rescue and agent-specific reversal protocols.

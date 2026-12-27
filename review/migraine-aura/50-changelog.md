@@ -18,6 +18,16 @@ Browser walkthrough of the full text and 6 disclosures plus the separate case pa
 
 **Patient path**  call → field → scan → repeat → callback.
 
-All 16 source dialogs and 1 zoomable images opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
+All 16 source dialogs and 1 image dialog opened at phone and desktop sizes. Tested mouse, keyboard, emulated touch, dark mode, range limits and reset. Review of the underlying papers was separate from link and interface tests.
 
 **Clinician review still needed.** Review with stroke and headache clinicians. Reassess a new disabling symptom even in a person with stereotyped visual attacks. Check the current stroke treatment workflow.
+
+## Independent editorial review · 26 December 2026
+
+The team prepares treatment immediately for disabling aphasia. The fictional patient recovers completely before the bolus at 9:48. The call states why treatment was withheld and why urgent vascular evaluation continues.
+
+Notes 1 and 2. The timetable describes this case. It gives no waiting interval for improvement.
+
+Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.
+
+Figure 2 labels cortical magnification in millimeters per degree. The six-millimeter distance stays fixed. Figure 7 now has ticks at 0, 10 and 20 minutes.

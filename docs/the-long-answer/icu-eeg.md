@@ -140,7 +140,9 @@ A useful caution predates the current terminology. Fountain and Waldman reviewed
 <div id="response" class="bridge bed" markdown="1">
 <div class="btag">Bed 5 · Paired assessment</div>
 
-The team gives a monitored IV antiseizure trial. The discharges abate. He still doesn’t track or follow commands and the sedative history complicates the exam. The tracing improved without clear clinical improvement. Given the preceding 18 continuous minutes on the IIC, discuss **possible electroclinical status** with the reader. This response alone does not establish definite electroclinical seizure or recovery. [@1,2,10]
+At 14:00 the team records the exam and starts **IV levetiracetam** under continuous EEG. He weighs 75 kg. The team uses 40 mg/kg (3,000 mg) over five minutes in this monitored example. This off-label diagnostic regimen comes from expert consensus. Verify local pharmacy and EEG protocols. The AHA does not specify a regimen. Even a less sedating agent can cloud the exam. [@1,16]
+
+At 14:20 the pattern has been absent for 15 minutes. On repeat testing he still doesn’t track or follow commands. Recent sedation complicates interpretation. With 18 uninterrupted minutes on the continuum followed by EEG improvement alone, the reader reports **possible electroclinical status epilepticus**. That one adjective matters. [@1,2,10,16]
 
 <a class="continueCase" href="#telstar">What did the suppression trial find? →</a>
 
@@ -175,9 +177,9 @@ His family can hear what we know tonight, what is being treated, which findings 
 
 ## “So do we start the infusion?” {#callback}
 
-> “I wouldn’t start propofol solely to suppress these discharges. The EEG improved, but we haven’t seen a matching improvement in his exam. Keep recording. Review the next segment with me and call immediately for evolution, a definite correlate, seizures or clinical deterioration.”
+> “I wouldn’t start propofol solely to suppress these discharges. The reader calls this possible electroclinical status. The EEG improved without a matching change in his exam. Keep recording. Review the next segment with me and call immediately for evolution, a definite correlate, seizures or clinical deterioration.”
 
-**Handoff.** Static generalized periodic discharges, 1.5 Hz for 18 minutes, no consistent jerk correlate. EEG-only response to the IV trial. Reassess sedation, exam, background and recurrence together. Treat seizures promptly and escalate status urgently. Arrange the next family update separately from formal prognostication. [@1,2,13]
+**Handoff.** Possible electroclinical status. Static generalized periodic discharges, 1.5 Hz for 18 minutes, no consistent jerk correlate. Levetiracetam 3,000 mg IV at 14:00–14:05. EEG-only response at 14:20. Continue EEG. ICU and EEG teams will repeat the paired exam and tracing review at 15:00 or sooner for change, then decide on maintenance treatment. Treat seizures promptly and escalate status urgently. Arrange the next family update separately from formal prognostication. [@1,2,13]
 
 [Return to the call](#call) · [Postarrest pathway](../neurocritical-care/post-cardiac-arrest.md#what-to-do-in-order)
 

@@ -97,7 +97,7 @@ model('donor', fig => {
       (gradient ? '.' : '. No driving gradient remains.');
   });
   choose('phase', [
-    'Early. Few left-sided branches are visible. Timing and poor filling are hard to separate.',
+    'Early. Only a faint outline shows beyond the left M1 clot. Timing and poor filling are hard to separate.',
     'Later. Some branches beyond the left M1 occlusion are beginning to fill.',
     'Latest. More distal vessels are visible through delayed collateral filling. The left M1 remains blocked.'
   ], (fig, i) => {
