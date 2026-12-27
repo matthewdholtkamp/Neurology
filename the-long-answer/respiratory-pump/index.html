@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“His oxygen saturation is 98%. Why are you talking about intubating him?” Count the part of each breath that reaches functioning alveoli. Then listen to the cough.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/respiratory-pump/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>Neuromuscular respiratory failure · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>20</div>
+      <h1>Neuromuscular respiratory failure</h1>
+      <p>“His oxygen saturation is 98%. Why are you talking about intubating him?” Count the part of each breath that reaches functioning alveoli. Then listen to the cough.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~12 min read <span>·</span> 15 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/respiratory-pump.svg" alt="Two different tidal volumes contain the same dead space. Only the remaining volume contributes to alveolar ventilation.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Dead space and tidal volume · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Start</option><option value="signal">02 · Three jobs</option><option value="mechanism">03 · Dead space</option><option value="pressure">04 · Pump load</option><option value="evidence">05 · Warning values</option><option value="limit">06 · Myasthenia</option><option value="return">07 · Recheck</option><option value="callback">08 · Callback</option><option value="rounds">09 · Rounds</option><option value="glossary">10 · Glossary</option><option value="sources">11 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>A green number on the monitor</a>
+      
+        
+        <a href="#signal"><span>02</span>Airway clearance</a>
+      
+        <div class="navGroup">Physiology</div>
+        <a href="#mechanism"><span>03</span>Alveolar ventilation</a>
+      
+        
+        <a href="#pressure"><span>04</span>Respiratory load</a>
+      
+        
+        <a href="#evidence"><span>05</span>The GBS cohort</a>
+      
+        
+        <a href="#limit"><span>06</span>Transfer to myasthenia</a>
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#return"><span>07</span>The blood gas</a>
+      
+        
+        <a href="#callback"><span>08</span>Why intubate at 98%?</a>
+      
+        
+        <a href="#rounds"><span>09</span>On rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>10</span>Terms used here</a>
+      
+        
+        <a href="#sources"><span>11</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../nmj/#myasthenic-crisis-acute-management">Myasthenic crisis →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; A green number on the monitor</div><h2 id="call-title">“His oxygen saturation is 98%. Why are you talking about intubating him?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p><strong>Call the ICU and airway team now.</strong> Sit with him. Assess speech, cough, secretion clearance, mental status and work of breathing. Provide oxygen for hypoxemia and support ventilation as needed. Prepare a controlled airway for failing protection, exhaustion or deteriorating ventilation. Obtain CO₂ assessment and bedside mechanics if feasible without delaying support. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Wendell et al., 2011">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Sanders et al., 2016">2</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, De Vito EL, 2022">8</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Lagina et al., 2024">9</button></sup></p>
+<p>A man with generalized myasthenia is on 2 L/min by nasal cannula. The monitor says 98%. He breathes 28 times a minute, gets three words into an answer and stops. His abdomen moves inward on inspiration. He has just asked for suction twice.</p>
+<p><a href="../../nmj/#myasthenic-crisis-acute-management">Myasthenic crisis</a> · <a href="#callback">Jump to the callback</a></p>
+<p><a class="continueCase firstCase" href="#signal">Listen to what happens after the cough →</a></p>
+</section><section id="signal"><div class="topic">02 &nbsp; / &nbsp; Airway clearance</div><h2 id="signal-title">Gas exchange has more than one job<a class="headerlink" href="#signal" title="Permanent link">&para;</a></h2>
+<p>The oximeter estimates the fraction of hemoglobin carrying oxygen. It doesn’t measure tidal volume, carbon dioxide or the ability to eject the material rattling in the pharynx. Ask three separate questions. Can he oxygenate? Can he ventilate? Can he protect and clear his airway? A reassuring answer to the first leaves quite a bit of work for the other two. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Wendell et al., 2011">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Petersson et al., 2023">3</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, De Vito EL, 2022">8</button></sup></p>
+<figure class="plate" id="fig1">
+<div class="figtop"><span>Fig. 01</span><span>Fictional case</span></div>
+<h4>Same oxygen flow, same position</h4>
+<div class="evidence"><div class="paired"><div><b>At 6 p.m.</b>Speaks in sentences. Cough clears secretions. Vital capacity 2.1 L with a good seal.</div><div><b>At 7 p.m.</b>Short phrases, paradoxical abdominal motion and weak cough. Vital capacity 1.3 L with a questionable lip seal.</div></div></div>
+<figcaption>Invented readings. The apparent drop is about 38%. A leak limits quantitative comparison. Clinical deterioration is already evident. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Wendell et al., 2011">1</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Rieder et al., 1995">6</button></sup></figcaption>
+</figure>
+<p>Inspiration normally lowers the diaphragm and displaces abdominal contents outward. When the diaphragm is weak, accessory muscles can expand the rib cage and generate negative thoracic pressure that pulls the diaphragm upward. The abdomen moves inward. A cough also needs an adequate preceding breath, effective glottic closure and expiratory force. Bulbar weakness can defeat the middle step even when a maximal inspiration looks respectable. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Wendell et al., 2011">1</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Lagina et al., 2024">9</button></sup></p>
+<p><a class="continueCase" href="#return">See what changes while the team arrives →</a></p>
+</section><section id="mechanism"><div class="topic">03 &nbsp; / &nbsp; Alveolar ventilation</div><h2 id="mechanism-title">Where the last 150 mL went<a class="headerlink" href="#mechanism" title="Permanent link">&para;</a></h2>
+<p>A respiratory rate is a count of attempts. Multiply tidal volume <strong>Vₜ</strong> by frequency <strong>f</strong> to get total minute ventilation. Subtract the portion of each breath that contributes no effective gas exchange, <strong>Vᴅ</strong>, before multiplying to estimate alveolar ventilation. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Petersson et al., 2023">3</button></sup></p>
+<p><strong>V̇A = (Vₜ − Vᴅ) × f</strong></p>
+<p>Give our model a constant physiologic dead space of 150 mL per breath. Keep total minute ventilation at 6 L/min. Before switching patterns, predict what happens if we halve the breath size and double the rate.</p>
+<figure class="plate" id="fig2">
+<div class="figtop"><span>Fig. 02</span><span>Working model</span></div>
+<h4>Spend the same six liters three ways</h4>
+<div class="switches" hidden><button type="button" aria-controls="variant0">12 breaths/min</button><button type="button" aria-controls="variant1">20 breaths/min</button><button type="button" aria-controls="variant2">24 breaths/min</button></div><div aria-live="polite"><div id="variant0" class="variant"><b>12 breaths/min</b><div class="law">(500 − 150) × 12 ÷ 1,000 = 4.2 L/min*</div><div class="measure"><b>Effective</b><span><i style="width:70%"></i></span><strong>4.2</strong></div><div class="measure alt"><b>Dead space</b><span><i style="width:30%"></i></span><strong>1.8</strong></div><div class="result">1.8 liters per minute are wasted on dead space.</div></div><div id="variant1" class="variant"><b>20 breaths/min</b><div class="law">(300 − 150) × 20 ÷ 1,000 = 3.0 L/min*</div><div class="measure"><b>Effective</b><span><i style="width:50%"></i></span><strong>3.0</strong></div><div class="measure alt"><b>Dead space</b><span><i style="width:50%"></i></span><strong>3.0</strong></div><div class="result">Half of each breath participates in effective exchange.</div></div><div id="variant2" class="variant"><b>24 breaths/min</b><div class="law">(250 − 150) × 24 ÷ 1,000 = 2.4 L/min*</div><div class="measure"><b>Effective</b><span><i style="width:40%"></i></span><strong>2.4</strong></div><div class="measure alt"><b>Dead space</b><span><i style="width:60%"></i></span><strong>3.6</strong></div><div class="result">Dead space receives more of the six liters than functioning alveoli do.</div></div></div>
+<figcaption>*Volumes inside parentheses in mL. Convert the result from mL/min to L/min by dividing by 1,000. Fixed dead space is an illustration. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Petersson et al., 2023">3</button></sup></figcaption>
+</figure>
+<p>At steady state the CO₂ produced per minute has to leave in the effective alveolar ventilation. With constant production, <strong>PaCO₂ varies approximately as 1/V̇A</strong>. Start at 40 mm Hg with 4.2 L/min. Reducing effective ventilation to 2.4 L/min gives 40 × 4.2 ÷ 2.4 = <strong>70 mm Hg</strong> in the simplified steady state. The respiratory rate doubled. So did the number of times we ventilated the conducting airways. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Petersson et al., 2023">3</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Lagina et al., 2024">9</button></sup></p>
+<p>This calculation cannot predict his next blood gas. Production, dead space, perfusion, respiratory effort and CO₂ stores all change. Increased inspired oxygen can maintain alveolar oxygen tension even as CO₂ rises. Use blood gases to assess ventilation and pH. Capnography can help trend ventilation when the sample is reliable, but leaks and dead space can widen the gap between arterial and end-tidal CO₂. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Petersson et al., 2023">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Fu et al., 2004">4</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, De Vito EL, 2022">8</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Lagina et al., 2024">9</button></sup></p>
+</section><section id="pressure"><div class="topic">04 &nbsp; / &nbsp; Respiratory load</div><h2 id="pressure-title">How much pressure buys a breath?<a class="headerlink" href="#pressure" title="Permanent link">&para;</a></h2>
+<p>What changed first in Bed 20? A weak pump can compensate for smaller breaths by speeding up. It may even maintain a normal arterial CO₂ for a while. The price is more muscle work per useful liter. The effort can become unsustainable before a blood sample advertises the failure. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Wendell et al., 2011">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Petersson et al., 2023">3</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Lagina et al., 2024">9</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, McKenzie et al., 2024">11</button></sup></p>
+<figure class="plate" id="fig3">
+<div class="figtop"><span>Fig. 03</span><span>Physiology · Comparison</span></div>
+<h4>Separate strength from endurance</h4>
+<div class="evidence"><div class="paired"><div><b>One maximal effort</b>Inspiratory pressure measures a brief effort against an occluded airway. A good seal, cooperation and consistent technique matter.</div><div><b>The next hour</b>Breathing needs repeated pressure generation against elastic and resistive loads. Retained secretions can increase the load while weakness reduces reserve.</div></div></div>
+<figcaption>Two different questions. A maximal pressure cannot establish that the patient can protect the airway or sustain that effort. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Wendell et al., 2011">1</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Lagina et al., 2024">9</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, McKenzie et al., 2024">11</button></sup></figcaption>
+</figure>
+<p>This is why I ask what the nurse has been doing. “Saturation stable” and “saturation stable because I just suctioned him for the fourth time” are very different progress notes. The second one tells you who has taken over part of the patient’s job.</p>
+</section><section id="evidence"><div class="topic">05 &nbsp; / &nbsp; The GBS cohort</div><h2 id="evidence-title">What the <abbr title="Guillain-Barré Syndrome">GBS</abbr> cohort tells us about 20, 30 and 40<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>Lawn and colleagues examined 114 patients with <strong>severe Guillain-Barré syndrome</strong> retrospectively. Warning findings included vital capacity below <strong>20 mL/kg</strong>, maximal inspiratory pressure magnitude below <strong>30 cm H₂O</strong>, maximal expiratory pressure below <strong>40 cm H₂O</strong>, or a fall exceeding 30% in any of those measures. Rapid progression, bulbar or facial weakness and dysautonomia mattered too. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Lawn et al., 2001">5</button></sup></p>
+<p>With a signed negative inspiratory force, −18 cm H₂O is <strong>weaker</strong> than −35. State the convention. Use comparable position, interface, coaching, effort and weight convention. Document the raw volume as well. A poor lip seal can make an already sick patient look weaker on paper. Clinical distress remains real. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Wendell et al., 2011">1</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Lawn et al., 2001">5</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Leonhard et al., 2019">10</button></sup></p>
+<p>To see why risk and treatment are different questions, look at a randomized trial of early ventilation in high-risk <abbr title="Guillain-Barré Syndrome">GBS</abbr>. Each group had 25 patients. Early support used a mask when swallowing was intact and a tube when swallowing was impaired. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Melone et al., 2020">7</button></sup></p>
+<figure class="plate" id="fig4">
+<div class="figtop"><span>Fig. 04</span><span>Published observations</span></div>
+<h4>Pneumonia by assigned strategy</h4>
+<div class="measure"><b>Early support</b><span><i style="width:40%"></i></span><strong>10/25</strong></div><div class="measure alt"><b>Control</b><span><i style="width:36%"></i></span><strong>9/25</strong></div>
+<figcaption>40% versus 36%. The small trial did not demonstrate prevention of pneumonia with the early strategy. It did not test delaying airway support in a patient who already needs it. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Melone et al., 2020">7</button></sup></figcaption>
+</figure>
+<details class="dig evidence">
+<summary>How did oxygen hide the warning?</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/15539726/">Read the two phases separately in Fu and colleagues’ abstract.</a> <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Fu et al., 2004">4</button></sup></p>
+<div class="paired">
+<div><b>Operating room</b>In 45 anesthetized patients, controlled hypoventilation lasted up to five minutes on room air and ten minutes at inspired oxygen fractions of 0.25 or 0.30. Saturation fell only on room air.</div>
+<div><b>Recovery room</b>A separate randomized phase followed 288 recovering patients and tested how supplemental oxygen affected the detection of desaturation.</div>
+</div>
+<p>This was a perioperative experiment. It illustrates why the oximeter can miss inadequate ventilation. It provides no intubation cutoff for myasthenia. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Fu et al., 2004">4</button></sup></p>
+</details>
+</section><section id="limit"><div class="topic">06 &nbsp; / &nbsp; Transfer to myasthenia</div><h2 id="limit-title">What did the myasthenia studies actually measure?<a class="headerlink" href="#limit" title="Permanent link">&para;</a></h2>
+<p><strong>The evidence in myasthenia is mixed.</strong> In 1995 Rieder’s group tested serial vital capacity and two cutoffs, below 20 and below 13 mL/kg. None distinguished the four episodes that required ventilation from the six that didn’t. Those ten episodes belonged to just five people. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Rieder et al., 1995">6</button></sup></p>
+<p>Thieben and colleagues reviewed <strong>55 ICU admissions in 42 people</strong> with severe myasthenia. Mechanical ventilation was less likely with vital capacity above 20 mL/kg, maximal expiratory pressure above 40 cm H₂O or maximal inspiratory pressure more negative than −40 cm H₂O. A fall of <strong>at least 30% in the magnitude of maximal inspiratory pressure</strong> marked higher risk of needing invasive or noninvasive support. <sup><button class="cite" type="button" data-ref="12" aria-label="Source 12, Thieben et al., 2005">12</button></sup></p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 05</span><span>Physiology · Comparison</span></div>
+<h4>Which number just fell by 30%?</h4>
+<div class="evidence"><div class="paired"><div><b>A pressure change</b>From −50 to −35 cm H₂O, inspiratory strength fell by (50 − 35) ÷ 50 = 30%. The signed number moved toward zero.</div><div><b>A different measurement</b>Vital capacity falling from 2.0 to 1.4 L is also a 30% loss. The two measurements are not interchangeable.</div></div></div>
+<figcaption>Invented arithmetic. Only the pressure example matches Thieben’s predictor. The study did not establish a six-hour vital capacity rule for intubation. <sup><button class="cite" type="button" data-ref="12" aria-label="Source 12, Thieben et al., 2005">12</button></sup></figcaption>
+</figure>
+<p>Which number should get the ICU on the phone? The 2025 Association of British Neurologists guidance recommends referral for a drop in <strong>forced vital capacity (<abbr title="Forced Vital Capacity">FVC</abbr>) greater than 30% from baseline</strong> or <abbr title="Forced Vital Capacity">FVC</abbr> <strong>below 20 mL/kg</strong>. That answers a referral question. Use the whole examination to decide whether to intubate. <sup><button class="cite" type="button" data-ref="15" aria-label="Source 15, Jacob et al., 2025">15</button></sup></p>
+<p>Our patient’s vital capacity appears to have fallen 38%. We have a questionable lip seal and no confirmation that both measurements were forced maneuvers. Age and technique matter. Repeat reliable measurements if safe. The failing cough already warrants help. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Wendell et al., 2011">1</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, McKenzie et al., 2024">11</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, van Gaal et al., 2019">14</button></sup></p>
+<p>An alert patient who protects the airway and clears secretions may tolerate a monitored trial of bilevel positive airway pressure (BiPAP) with immediate access to intubation. Reassess promptly for exhaustion, rising CO₂ or impaired alertness. A mask cannot perform a swallow. Rapidly progressive <abbr title="Guillain-Barré Syndrome">GBS</abbr> carries additional risk. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Wendell et al., 2011">1</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Lagina et al., 2024">9</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, McKenzie et al., 2024">11</button></sup></p>
+<p>Seneviratne and colleagues reviewed <strong>60 crises in 52 patients</strong>. Only 24 episodes started with BiPAP. Fourteen avoided intubation and ten required it. Among the factors studied, the only predictor of failure was <strong>PaCO₂ above 45 mm Hg when BiPAP began</strong>. That is a warning from a small, selected group. <sup><button class="cite" type="button" data-ref="13" aria-label="Source 13, Seneviratne et al., 2008">13</button></sup></p>
+</section><section id="return"><div class="topic">07 &nbsp; / &nbsp; The blood gas</div><h2 id="return-title">The monitor is still green<a class="headerlink" href="#return" title="Permanent link">&para;</a></h2>
+<p>At 7:05 he is quieter. His respiratory rate has fallen to 20. The nurse has to suction him again. He is drowsier. An arterial sample drawn while help was arriving shows pH 7.28 and PaCO₂ 58 mm Hg. Saturation is still 98%.</p>
+<figure class="plate" id="fig6">
+<div class="figtop"><span>Fig. 06</span><span>Case recheck</span></div>
+<h4>A falling respiratory rate</h4>
+<div class="evidence"><div class="paired"><div><b>Improvement would look like</b>Longer sentences, less accessory effort, effective clearance and improving ventilation.</div><div><b>What happened here</b>Fewer breaths, shorter answers, retained secretions and hypercapnic acidemia. The team proceeds with intubation.</div></div></div>
+<figcaption>Fictional data. The airway team was mobilized before the arterial result. No particular blood gas value is required to recognize failure. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Wendell et al., 2011">1</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Lagina et al., 2024">9</button></sup></figcaption>
+</figure>
+<p>His PaCO₂ of 58 was measured on nasal oxygen. He never started BiPAP. The drowsiness and retained secretions already made a mask unsafe. Flag altered sensitivity to neuromuscular blockers in <abbr title="Myasthenia Gravis">MG</abbr> for the airway team. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Wendell et al., 2011">1</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, McKenzie et al., 2024">11</button><button class="cite" type="button" data-ref="13" aria-label="Source 13, Seneviratne et al., 2008">13</button></sup></p>
+<p>After airway control the ICU confirms ventilation and reassesses gases, while neurology treats the crisis and looks for a precipitant. See <a href="../neuromuscular-junction/">the neuromuscular junction</a> for why strength can change over a conversation. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Wendell et al., 2011">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Sanders et al., 2016">2</button></sup></p>
+<p><a class="continueCase" href="#callback">Answer the oxygen question →</a></p>
+</section><section id="callback"><div class="topic">08 &nbsp; / &nbsp; Why intubate at 98%?</div><h2 id="callback-title">Why intubate at 98%?<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“The oxygen is getting into his blood. He’s losing the strength to move air and clear his throat. He’s getting sleepy and retaining carbon dioxide. We’re supporting his breathing now.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> ICU reassesses ventilation, gases and secretion clearance immediately after support begins. Confirm the crisis treatment plan with neurology. Escalate any deterioration without waiting for desaturation. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Wendell et al., 2011">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Sanders et al., 2016">2</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Lagina et al., 2024">9</button></sup></p>
+<p><a href="#call">Return to the call</a> · <a href="../../nmj/#myasthenic-crisis-acute-management">Myasthenic crisis</a></p>
+</section><section id="rounds"><div class="topic">09 &nbsp; / &nbsp; On rounds</div><h2 id="rounds-title">One more breath<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Should we take off the oxygen to see how bad he is?</summary>
+<p>No. Treat hypoxemia, assess CO₂ and provide the needed ventilation. Withdrawing oxygen to expose a problem creates another one. <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, De Vito EL, 2022">8</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Lagina et al., 2024">9</button></sup></p>
+</details>
+<details>
+<summary>A 300 mL breath at 20 per minute looks good on the ventilator. What is missing?</summary>
+<p>At 150 mL dead space only 3 L/min is effective. In a real patient assess gas exchange, measured volumes, dead space and effort before judging adequacy. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Petersson et al., 2023">3</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">10 &nbsp; / &nbsp; Terms used here</div><h2 id="glossary-title">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>Vital capacity.</strong> Maximum volume exhaled following a maximal inspiration.</p>
+<p><strong>NIF.</strong> Negative inspiratory force. A more negative pressure generally reflects greater inspiratory strength when technique is comparable.</p>
+<p><strong>Physiologic dead space.</strong> Conducting airway volume plus ventilation of alveoli that does not participate effectively in gas exchange.</p>
+</section><section id="sources"><div class="topic">11 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Source notes<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>Wendell et al. · 2011</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/23983833/" target="_blank" rel="noopener noreferrer">Myasthenic crisis ↗</a></h4><p>Myasthenic crisis review. Respiratory assessment, facial weakness, secretion clearance and elective airway management. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3726100/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Sanders et al. · 2016</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/27358333/" target="_blank" rel="noopener noreferrer">International consensus guidance for management of myasthenia gravis: Executive summary ↗</a></h4><p>International MG consensus. Impending and manifest crisis need urgent monitoring, support and rescue treatment. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4977114/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Petersson et al. · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37816345/" target="_blank" rel="noopener noreferrer">Gas Exchange in the Lung ↗</a></h4><p>Gas exchange review. Alveolar ventilation, ventilation–perfusion mismatch and inefficient CO₂ elimination.</p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Fu et al. · 2004</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/15539726/" target="_blank" rel="noopener noreferrer">Supplemental oxygen impairs detection of hypoventilation by pulse oximetry ↗</a></h4><p>Perioperative study of oxygen and detection of hypoventilation. Separate the controlled first phase from the recovery-room trial.</p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Lawn et al. · 2001</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/11405803/" target="_blank" rel="noopener noreferrer">Anticipating mechanical ventilation in Guillain-Barré syndrome ↗</a></h4><p>Severe Guillain-Barré cohort. Clinical and respiratory measures associated with progression to ventilation. See Methods and Conclusions.</p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Rieder et al. · 1995</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/8522671/" target="_blank" rel="noopener noreferrer">The repeated measurement of vital capacity is a poor predictor of the need for mechanical ventilation in myasthenia gravis ↗</a></h4><p>Retrospective myasthenia ICU series. Four ventilated episodes and six others. A small study of prediction with repeated VC.</p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Melone et al. · 2020</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/32997260/" target="_blank" rel="noopener noreferrer">Early mechanical ventilation in patients with Guillain-Barré syndrome at high risk of respiratory failure: a randomized trial ↗</a></h4><p>Randomized trial in high-risk Guillain-Barré syndrome. Ventilation strategy and pneumonia outcome by assignment. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7525233/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>De Vito EL · 2022</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/35417389/" target="_blank" rel="noopener noreferrer">[When should and when should not use oxygen in neuromuscular diseases?] ↗</a></h4><p>Review of supplemental oxygen in neuromuscular disease. CO₂ monitoring and ventilatory assistance.</p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>Lagina et al. · 2024</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/38432694/" target="_blank" rel="noopener noreferrer">Diagnosis and Management of Acute Respiratory Failure ↗</a></h4><p>Acute respiratory failure review. Evaluation and support of patients with hypercapnia and hypoxemia. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10910131/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>Leonhard et al. · 2019</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/31541214/" target="_blank" rel="noopener noreferrer">Diagnosis and management of Guillain-Barré syndrome in ten steps ↗</a></h4><p>Guillain-Barré management review. Respiratory monitoring, bedside risk features and ICU admission. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6821638/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r11"><span class="refn">11</span><div><b>McKenzie et al. · 2024</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/39297721/" target="_blank" rel="noopener noreferrer">Risk Stratification and Management of Acute Respiratory Failure in Patients With Neuromuscular Disease ↗</a></h4><p>Neurocritical care review of GBS and MG. See differences in early noninvasive support and trajectory assessment.</p></div></div><div class="ref" id="r12"><span class="refn">12</span><div><b>Thieben et al. · 2005</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/16025526/" target="_blank" rel="noopener noreferrer">Pulmonary function tests and blood gases in worsening myasthenia gravis ↗</a></h4><p>Abstract reviewed. The authors reported a fall in maximal inspiratory pressure strength and a combined outcome of invasive or noninvasive support. Full text unavailable for this review.</p></div></div><div class="ref" id="r13"><span class="refn">13</span><div><b>Seneviratne et al. · 2008</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/18195139/" target="_blank" rel="noopener noreferrer">Noninvasive ventilation in myasthenic crisis ↗</a></h4><p>Retrospective cohort. See Results for the 24 initial BiPAP trials and the definition of failure. The relevant gas was measured at BiPAP initiation. No prospective decision rule was tested. <a href="https://doi.org/10.1001/archneurol.2007.1" target="_blank" rel="noopener noreferrer">Published correction ↗</a></p></div></div><div class="ref" id="r14"><span class="refn">14</span><div><b>van Gaal et al. · 2019</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/30915185/" target="_blank" rel="noopener noreferrer">Pulmonary Function Testing in Elderly Patients Treated for a Myasthenia Gravis Exacerbation ↗</a></h4><p>Observational cohort of MG exacerbations. Older patients often had lower respiratory measurements. See the results by age. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6429677/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r15"><span class="refn">15</span><div><b>Jacob et al. · 2025</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/40940171/" target="_blank" rel="noopener noreferrer">Association of British Neurologists (ABN) autoimmune myasthenia gravis management guidelines (2025 update) ↗</a></h4><p>UK guidance, 2025 update. See inpatient monitoring and escalation for deteriorating MG. The FVC criteria prompt ICU referral. The authors do not set an automatic intubation threshold. <a href="https://doi.org/10.1136/pn-2025-004655" target="_blank" rel="noopener noreferrer">Published correction ↗</a></p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>27 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

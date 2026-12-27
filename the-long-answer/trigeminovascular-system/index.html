@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“If it’s a migraine, why does her hair hurt?” Trace the pain from a meningeal afferent to a perfectly innocent ponytail.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/trigeminovascular-system/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>Migraine and the trigeminovascular system · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>24</div>
+      <h1>Migraine and the trigeminovascular system</h1>
+      <p>“If it’s a migraine, why does her hair hurt?” Trace the pain from a meningeal afferent to a perfectly innocent ponytail.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~9 min read <span>·</span> 12 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/trigeminovascular-system.svg" alt="Afferents from the dura and scalp converge on a second-order neuron. A peptide can alter signaling at multiple sites.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Converging trigeminal inputs · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Start</option><option value="signal">02 · Timing</option><option value="mechanism">03 · Pathway</option><option value="samples">04 · Blood</option><option value="evidence">05 · Study</option><option value="limit">06 · Limits</option><option value="return">07 · Recheck</option><option value="callback">08 · Callback</option><option value="rounds">09 · Rounds</option><option value="glossary">10 · Glossary</option><option value="sources">11 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>The ponytail</a>
+      
+        
+        <a href="#signal"><span>02</span>Attack clock</a>
+      
+        <div class="navGroup">Physiology</div>
+        <a href="#mechanism"><span>03</span>Convergence</a>
+      
+        
+        <a href="#samples"><span>04</span>The jugular papers</a>
+      
+        
+        <a href="#evidence"><span>05</span>Provocation</a>
+      
+        
+        <a href="#limit"><span>06</span>The wrong headache</a>
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#return"><span>07</span>Treatment timing</a>
+      
+        
+        <a href="#callback"><span>08</span>The answer</a>
+      
+        
+        <a href="#rounds"><span>09</span>On rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>10</span>Terms</a>
+      
+        
+        <a href="#sources"><span>11</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../headache/migraine/#rapid-approach">Migraine management →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; The ponytail</div><h2 id="call-title">“If it’s a migraine, why does her hair hurt?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p><strong>Establish that this is her usual attack.</strong> Ask how quickly it peaked, what is different, whether symptoms persist between attacks and whether there are new neurologic or systemic signs. A thunderclap, new focal deficit, fever with meningismus or acute vision loss requires emergency evaluation. A familiar migraine diagnosis offers no immunity. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, International Headache Society, 2018">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Do et al., 2019">2</button></sup></p>
+<p>In Room 24 a woman with years of stereotyped episodes describes unilateral throbbing, nausea, light sensitivity and the immediate wish to be somewhere without a television. Two hours in she takes out her ponytail. By the time she gets home even the pillow hurts. By breakfast she can brush her hair again.</p>
+<p>The follicles have done nothing to deserve this.</p>
+<p><a href="../../headache/migraine/#rapid-approach">Migraine management</a> · <a href="#callback">Jump to the callback</a></p>
+<p><a class="continueCase firstCase" href="#signal">Find out when touch starts to hurt →</a></p>
+</section><section id="signal"><div class="topic">02 &nbsp; / &nbsp; Attack clock</div><h2 id="signal-title">Which part of the attack does the comb detect?<a class="headerlink" href="#signal" title="Permanent link">&para;</a></h2>
+<p>Ask about eyeglass frames, earrings, a hat, the shower and the pillow. Did they cause the headache or become impossible to tolerate once it was underway? Pain from normally innocuous contact is cutaneous allodynia. Our patient can wear the same hairstyle through a long shift on a good day. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Burstein et al., 2000">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Woolf CJ, 2011">5</button></sup></p>
+<figure class="plate" id="fig1">
+<div class="figtop"><span>Fig. 01</span><span>Fictional case</span></div>
+<h4>Put the symptom on her clock</h4>
+<div class="evidence"><div class="paired"><div><b>First hour</b>Her ordinary attack begins before anything touches her scalp. She can still tolerate her glasses.</div><div><b>Later</b>The arms of the glasses press painfully at the temples. Removing them relieves that component. The headache continues.</div></div></div>
+<figcaption>Fictional sequence. The clock is personal. There is no universal hour at which the scalp becomes sensitive. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Burstein et al., 2000">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Woolf CJ, 2011">5</button></sup></figcaption>
+</figure>
+<p>Burstein and colleagues compared skin pain thresholds during and between attacks. They included periorbital skin and the forearm. Their definition identified allodynia in 79% of the patients studied. That figure depends on who returned for testing and what counted as a threshold change. Plenty of people with migraine can finish brushing their hair. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Burstein et al., 2000">4</button></sup></p>
+<p><a class="continueCase" href="#return">Revisit what happened before she took her medicine →</a></p>
+</section><section id="mechanism"><div class="topic">03 &nbsp; / &nbsp; Convergence</div><h2 id="mechanism-title">Why a membrane inside the skull can implicate the scalp<a class="headerlink" href="#mechanism" title="Permanent link">&para;</a></h2>
+<p>Start with a sensory ending in the dura near a vessel. Many such afferents travel through the ophthalmic division of the trigeminal nerve. Their cell bodies sit in the trigeminal ganglion. Central processes descend to the caudal trigeminal nucleus and upper cervical dorsal horn, often considered together as the trigeminocervical complex. Second-order neurons relay information toward the thalamus. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Levy et al., 2023">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Burstein et al., 2000">4</button></sup></p>
+<p>Some of those neurons receive convergent input from intracranial structures and superficial tissue. Suppose sustained meningeal input makes a shared neuron easier to excite. A small cutaneous input that previously had very little effect can now drive a larger response. This is one plausible account of changing sensitivity in the face. Sensitivity well outside the head requires thinking beyond that one local convergence point. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Levy et al., 2023">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Burstein et al., 2000">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Woolf CJ, 2011">5</button></sup></p>
+<figure class="plate" id="fig2">
+<div class="figtop"><span>Fig. 02</span><span>Working model</span></div>
+<h4>Follow the same pair of glasses</h4>
+<div class="switches" hidden><button type="button" aria-controls="variant0">Between attacks</button><button type="button" aria-controls="variant1">During the headache</button><button type="button" aria-controls="variant2">Take them off</button></div><div aria-live="polite"><div id="variant0" class="variant"><b>Between attacks</b><div class="law">Light temple pressure</div><div class="result">A small cutaneous signal produces an ordinary perception of contact.</div></div><div id="variant1" class="variant"><b>During the headache</b><div class="law">Meningeal input + contact</div><div class="result">Increased responsiveness in shared pathways can make the same contact hurt.</div></div><div id="variant2" class="variant"><b>Take them off</b><div class="law">Remove contact only</div><div class="result">The local discomfort eases. Ongoing headache can persist because the other input remains.</div></div></div>
+<figcaption>A convergence model. The clinical history cannot locate the sensitized synapse or identify one responsible molecule. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Levy et al., 2023">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Burstein et al., 2000">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Woolf CJ, 2011">5</button></sup></figcaption>
+</figure>
+<p>Calcitonin gene-related peptide, abbreviated <abbr title="Calcitonin Gene-Related Peptide">CGRP</abbr>, is released by populations of trigeminal sensory neurons. It can dilate vessels and participate in signaling among nerve endings, vascular structures and nearby cells. A mechanism that involves a vessel can also involve a neuron. Neurology spent a remarkable amount of time trying to give custody to just one of them. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Levy et al., 2023">3</button></sup></p>
+</section><section id="samples"><div class="topic">04 &nbsp; / &nbsp; The jugular papers</div><h2 id="samples-title">Does the blood test work?<a class="headerlink" href="#samples" title="Permanent link">&para;</a></h2>
+<p>In 1990 Goadsby and colleagues reported an increase in <abbr title="Calcitonin Gene-Related Peptide">CGRP</abbr> during spontaneous attacks in external jugular samples relative to controls. They did not see that elevation in samples from the arm. Local release could be diluted by the time blood reaches a distant sampling site. An appealing explanation has now entered the room. Give it a control group. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Goadsby et al., 1990">6</button></sup></p>
+<figure class="plate" id="fig3">
+<div class="figtop"><span>Fig. 03</span><span>Physiology · Comparison</span></div>
+<h4>Change the comparator</h4>
+<div class="evidence"><div class="paired"><div><b>Across people</b>The earlier investigators compared samples during attacks with a separate control population.</div><div><b>Within people</b>Tvedskov’s group obtained paired external jugular samples in 17 patients during and outside migraine without aura. Two assays failed to show the proposed increase.</div></div></div>
+<figcaption>Individual baselines, sampling time, vascular drainage and assay performance matter. A peripheral concentration cannot reliably adjudicate this attack. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Goadsby et al., 1990">6</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Tvedskov et al., 2005">7</button></sup></figcaption>
+</figure>
+<p>A failed replication of a concentration difference still leaves a useful question. If you perturb that pathway deliberately, does the probability of headache change?</p>
+</section><section id="evidence"><div class="topic">05 &nbsp; / &nbsp; Provocation</div><h2 id="evidence-title">Nine headaches walked into an abstract. Three qualified.<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>Lassen and colleagues brought 12 patients with migraine without aura into a blinded crossover study. Each condition involved an infusion of human α-<abbr title="Calcitonin Gene-Related Peptide">CGRP</abbr> or placebo. Two patients were excluded because of severe hypotension and one because of infection. Follow the remaining nine through the first hour and the next eleven separately. <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, Lassen et al., 2002">8</button></sup></p>
+<figure class="plate" id="fig4">
+<div class="figtop"><span>Fig. 04</span><span>Published observations</span></div>
+<h4>During the eleven hours after hour one</h4>
+<div class="measure"><b>CGRP, any headache</b><span><i style="width:100%"></i></span><strong>9/9</strong></div><div class="measure alt"><b>Placebo, any</b><span><i style="width:11.1%"></i></span><strong>1/9</strong></div><div class="measure"><b>CGRP, migraine</b><span><i style="width:33.3%"></i></span><strong>3/9</strong></div><div class="measure alt"><b>Placebo, migraine</b><span><i style="width:0%"></i></span><strong>0/9</strong></div>
+<figcaption>The migraine endpoint uses the study’s IHS criteria. The last two rows are subsets of the first two. The same people received both conditions. <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, Lassen et al., 2002">8</button></sup></figcaption>
+</figure>
+<details class="dig evidence">
+<summary>What happened when investigators blocked the receptor instead?</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/15014183/">Read the adaptive design and selected treatment comparison.</a> <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Olesen et al., 2004">9</button></sup></p>
+<div class="paired">
+<div><b>Challenge in reverse</b>In a 126-participant randomized study the selected intravenous BIBN 4096 BS arm had a two-hour headache response of 66% versus 27% with placebo.</div>
+<div><b>A different endpoint</b>Pain freedom at two hours was a separate secondary endpoint. The 126 participants were distributed across several doses and placebo.</div>
+</div>
+<p>Blocking this receptor helped some attacks. A response rate cannot tell us which tissue supplied the decisive peptide in Room 24. This historical trial is no prescription for a current drug. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Olesen et al., 2004">9</button></sup></p>
+</details>
+</section><section id="limit"><div class="topic">06 &nbsp; / &nbsp; The wrong headache</div><h2 id="limit-title">What would break this explanation?<a class="headerlink" href="#limit" title="Permanent link">&para;</a></h2>
+<p>Change her age to 74, make this the first persistent scalp tenderness of her life and add jaw fatigue with chewing or transient monocular visual loss. Evaluate urgently for giant cell arteritis, immediately if vision is affected. The word “scalp” has survived the change of story. Virtually nothing else has. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Do et al., 2019">2</button><button class="cite" type="button" data-ref="12" aria-label="Source 12, Ness et al., 2024">12</button></sup></p>
+<p><a href="../migraine-aura/">Visual aura</a> poses a separate timing question about cortical activity. She has never had focal visual symptoms. Her headache and allodynia require no preceding visual march. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, International Headache Society, 2018">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Levy et al., 2023">3</button></sup></p>
+</section><section id="return"><div class="topic">07 &nbsp; / &nbsp; Treatment timing</div><h2 id="return-title">She has been saving the rescue medication<a class="headerlink" href="#return" title="Permanent link">&para;</a></h2>
+<p>She waits until the nausea makes swallowing difficult. Review her actual drug, contraindications and previous benefit. Agree on early use of an appropriate acute option during her familiar headache and consider a nonoral route if vomiting repeatedly defeats it. Allodynia is a useful question about progression. It cannot declare that rescue treatment is now futile. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Burstein et al., 2000">4</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Wiley et al., 2025">11</button></sup></p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 05</span><span>Case recheck</span></div>
+<h4>Two jobs at follow-up</h4>
+<div class="evidence"><div class="paired"><div><b>This attack</b>Check relief, function, recurrence and tolerability after acute treatment. Ask whether she kept it down.</div><div><b>Future attacks</b>Record headache days, disability and days using acute medication. Discuss prevention when burden warrants it.</div></div></div>
+<figcaption>The American Headache Society includes CGRP-targeting therapies among first-line preventive choices. Coverage and individual suitability vary. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Charles et al., 2024">10</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Wiley et al., 2025">11</button></sup></figcaption>
+</figure>
+<p><a class="continueCase" href="#callback">Explain the ponytail →</a></p>
+</section><section id="callback"><div class="topic">08 &nbsp; / &nbsp; The answer</div><h2 id="callback-title">The answer<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“The nerves carrying headache signals share some of their wiring with the ones carrying touch. During an attack that can make your glasses and ponytail hurt. Let’s plan what you can take while you can still keep it down.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> Review the diary and rescue response at follow-up. Give explicit instructions to seek emergency help for sudden severe onset, a new deficit or acute visual loss. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Do et al., 2019">2</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Wiley et al., 2025">11</button></sup></p>
+<p><a href="#call">Return to the call</a> · <a href="../../headache/migraine/#rapid-approach">Migraine management</a></p>
+</section><section id="rounds"><div class="topic">09 &nbsp; / &nbsp; On rounds</div><h2 id="rounds-title">What did the experiment prove?<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Would a normal arm CGRP concentration argue strongly against her migraine?</summary>
+<p>Even the early positive jugular study found no corresponding elevation in the arm. The diagnosis remains clinical. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, International Headache Society, 2018">1</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Goadsby et al., 1990">6</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Tvedskov et al., 2005">7</button></sup></p>
+</details>
+<details>
+<summary>Did all nine people develop migraine after CGRP?</summary>
+<p>All nine had delayed headache. Three met the specified migraine criteria. <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, Lassen et al., 2002">8</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">10 &nbsp; / &nbsp; Terms</div><h2 id="glossary-title">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>Ictal.</strong> During the attack.</p>
+<p><strong>Interictal.</strong> Between attacks.</p>
+<p><strong>Convergence.</strong> Different sources of sensory information influence a shared neuron.</p>
+</section><section id="sources"><div class="topic">11 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Source notes<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>International Headache Society · 2018</b><h4><a href="https://ichd-3.org/1-migraine/1-1-migraine-without-aura/" target="_blank" rel="noopener noreferrer">ICHD-3 · Migraine without aura ↗</a></h4><p>International classification. Migraine without aura, associated symptoms and exclusion of a better explanation.</p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Do et al. · 2019</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/30587518/" target="_blank" rel="noopener noreferrer">Red and orange flags for secondary headaches in clinical practice: SNNOOP10 list ↗</a></h4><p>SNNOOP10 review. Secondary headache warning features and the limits of a screening list. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6340385/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Levy et al. · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/36913712/" target="_blank" rel="noopener noreferrer">Meningeal Mechanisms and the Migraine Connection ↗</a></h4><p>Meningeal afferents, surrounding tissues and neuropeptide signaling. Review of proposed mechanisms. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11412714/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Burstein et al. · 2000</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/10805332/" target="_blank" rel="noopener noreferrer">An association between migraine and cutaneous allodynia ↗</a></h4><p>Human sensory threshold testing between and during attacks. See which skin regions were tested.</p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Woolf CJ · 2011</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/20961685/" target="_blank" rel="noopener noreferrer">Central sensitization: implications for the diagnosis and treatment of pain ↗</a></h4><p>Mechanistic review. Central sensitization can change the response to an otherwise ordinary input. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3268359/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Goadsby et al. · 1990</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/1699472/" target="_blank" rel="noopener noreferrer">Vasoactive peptide release in the extracerebral circulation of humans during migraine headache ↗</a></h4><p>Original spontaneous migraine study comparing external jugular and arm samples against controls.</p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Tvedskov et al. · 2005</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/16178016/" target="_blank" rel="noopener noreferrer">No increase of calcitonin gene-related peptide in jugular blood during migraine ↗</a></h4><p>Paired attack and interictal sampling. Two assays and a different comparator from the 1990 study.</p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Lassen et al. · 2002</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/11993614/" target="_blank" rel="noopener noreferrer">CGRP may play a causative role in migraine ↗</a></h4><p>Double-blind crossover challenge. Read exclusions and separate any delayed headache from a qualifying migraine.</p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>Olesen et al. · 2004</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/15014183/" target="_blank" rel="noopener noreferrer">Calcitonin gene-related peptide receptor antagonist BIBN 4096 BS for the acute treatment of migraine ↗</a></h4><p>Adaptive randomized trial of an intravenous CGRP receptor antagonist. Primary response and pain freedom were separate outcomes.</p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>Charles et al. · 2024</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/38466028/" target="_blank" rel="noopener noreferrer">Calcitonin gene-related peptide-targeting therapies are a first-line option for the prevention of migraine: An American Headache Society position statement update ↗</a></h4><p>American Headache Society position statement on prevention. Prior failure of other classes is not required by this statement.</p></div></div><div class="ref" id="r11"><span class="refn">11</span><div><b>Wiley et al. · 2025</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/40238974/" target="_blank" rel="noopener noreferrer">Acute Migraine Headache: Treatment Strategies ↗</a></h4><p>Acute migraine treatment review. Match treatment to severity, safety and previous response.</p></div></div><div class="ref" id="r12"><span class="refn">12</span><div><b>Ness et al. · 2024</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/38593832/" target="_blank" rel="noopener noreferrer">Giant Cell Arteritis ↗</a></h4><p>Ophthalmology review of giant cell arteritis. Urgency of transient visual symptoms and jaw claudication.</p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>27 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

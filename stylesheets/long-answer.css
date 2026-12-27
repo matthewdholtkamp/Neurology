@@ -426,3 +426,6 @@ details.evidence > summary {color:var(--teal);padding-block:15px}
 .evidence .paired b {display:block;color:var(--teal);margin-bottom:6px}
 @media screen and (max-width:600px){.evidence .paired{grid-template-columns:1fr}}
 @media print{details.evidence{break-inside:avoid;margin-block:10px}details.evidence > summary{break-after:avoid}details.evidence .paired{display:grid!important}}
+
+.shelf h2[id]{scroll-margin-top:80px}
+.shelf h3{overflow-wrap:anywhere}

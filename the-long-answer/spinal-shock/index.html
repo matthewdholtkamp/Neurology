@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“His legs are flaccid and areflexic. How can this be a spinal cord injury?” Why a knee jerk can disappear with its entire circuit still in place.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/spinal-shock/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>Reflexes, muscle tone and spinal shock · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>17</div>
+      <h1>Reflexes, muscle tone and spinal shock</h1>
+      <p>“His legs are flaccid and areflexic. How can this be a spinal cord injury?” Why a knee jerk can disappear with its entire circuit still in place.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~11 min read <span>·</span> 12 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/spinal-shock.svg" alt="A muscle spindle sends a signal into the cord. The motor neuron also receives descending input and returns an axon to the muscle.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">The stretch reflex · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Start</option><option value="signal">02 · The level</option><option value="mechanism">03 · The arc</option><option value="evidence">04 · Serial data</option><option value="entry">05 · Reflex testing</option><option value="limit">06 · Completeness</option><option value="return">07 · Recheck</option><option value="callback">08 · Callback</option><option value="rounds">09 · Rounds</option><option value="glossary">10 · Glossary</option><option value="sources">11 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>Flaccid after a fall</a>
+      
+        
+        <a href="#signal"><span>02</span>The sensory level</a>
+      
+        <div class="navGroup">Physiology</div>
+        <a href="#mechanism"><span>03</span>The reflex arc</a>
+      
+        
+        <a href="#evidence"><span>04</span>Recovery order</a>
+      
+        
+        <a href="#entry"><span>05</span>Electrical stimulation</a>
+      
+        
+        <a href="#limit"><span>06</span>Sacral function</a>
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#return"><span>07</span>Repeat examination</a>
+      
+        
+        <a href="#callback"><span>08</span>Why are his legs limp?</a>
+      
+        
+        <a href="#rounds"><span>09</span>On rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>10</span>Terms used here</a>
+      
+        
+        <a href="#sources"><span>11</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../acute-myelopathy/#rapid-approach">Acute myelopathy →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; Flaccid after a fall</div><h2 id="call-title">“His legs are flaccid and areflexic. How can this be a spinal cord injury?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p><strong>Treat the new deficit as a spinal emergency.</strong> Protect the spine, stabilize breathing and circulation, look for hemorrhage, avoid hypotension and call trauma and spine surgery now. In an adult with traumatic neurologic findings attributable to the cord, obtain urgent MRI after CT even if CT fails to explain the deficit. Don’t wait for a reflex to return. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, NICE, 2016">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Fehlings et al., 2024">2</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Taylor et al., 2017">9</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Kwon et al., 2024">11</button></sup></p>
+<p>A construction worker falls from a scaffold. In the ED he moves his arms normally. Neither leg moves on command. Both knees and ankles are quiet. The resident was expecting spasticity from a cord lesion and is considering bilateral peripheral nerve injury.</p>
+<p><a href="../../acute-myelopathy/#rapid-approach">Acute myelopathy</a> · <a href="#callback">Jump to the callback</a></p>
+<p><a class="continueCase firstCase" href="#signal">Map what still works →</a></p>
+</section><section id="signal"><div class="topic">02 &nbsp; / &nbsp; The sensory level</div><h2 id="signal-title">The things a hammer cannot test<a class="headerlink" href="#signal" title="Permanent link">&para;</a></h2>
+<p>Localize from the whole examination. Check key muscle groups, pin and light touch from normal territory downward, side to side. Document the lowest reliable findings, factors that limit testing, sacral sensation and voluntary function using the formal spinal cord injury examination when feasible. Repeat after stabilization. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Rupp et al., 2021">3</button></sup></p>
+<figure class="plate" id="fig1">
+<div class="figtop"><span>Fig. 01</span><span>Fictional case</span></div>
+<h4>First examination after stabilization</h4>
+<div class="evidence"><div class="paired"><div><b>Above the waist</b>Normal arm strength. Pin sensation changes abruptly across the mid trunk on both sides.</div><div><b>Below the change</b>Both legs are limp, with absent knee and ankle jerks. Sacral examination is initially limited by other urgent care.</div></div></div>
+<figcaption>A fictional sensory boundary is a localization clue. It cannot assign a formal neurologic level or completeness by itself. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Rupp et al., 2021">3</button></sup></figcaption>
+</figure>
+<p>A pair of fibular nerves would have considerable difficulty arranging a bilateral sensory boundary across the chest. The cord moves up the list. <strong>Spinal shock</strong> describes depressed neurologic activity below an acute lesion. <strong>Neurogenic shock</strong> describes circulatory failure from loss of sympathetic control, often with relative bradycardia. They can coexist. The working level is mid-thoracic. Neurogenic shock was less common below T6 in one trauma cohort and still occurred. Keep looking for hemorrhage. Never assign low pressure to the cord until other causes have been sought and treated. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Ditunno et al., 2004">7</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Taylor et al., 2017">9</button></sup></p>
+<p><strong>After initial resuscitation</strong>, agree on a perfusion plan with trauma and spine teams. For adults with acute traumatic cord injury the 2024 guideline suggests augmenting mean arterial pressure (MAP) to a lower limit of <strong>75–80 mm Hg</strong>, avoiding active augmentation beyond <strong>90–95 mm Hg</strong>, for <strong>3–7 days</strong>. Both recommendations are weak, with very low quality evidence. The upper limit tells us when to stop pushing with pressors. It gives no instruction to lower a naturally higher MAP. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Kwon et al., 2024">11</button></sup></p>
+<p><a class="continueCase" href="#return">Check the imaging and sacral exam →</a></p>
+</section><section id="mechanism"><div class="topic">03 &nbsp; / &nbsp; The reflex arc</div><h2 id="mechanism-title">A knee jerk needs a starting voltage<a class="headerlink" href="#mechanism" title="Permanent link">&para;</a></h2>
+<p>A tap on the patellar tendon briefly stretches quadriceps. The receptor of interest sits in a muscle spindle. A group Ia afferent enters the spinal cord and excites the quadriceps alpha motor neuron. If that neuron fires, its axon returns through the femoral nerve and muscle fibers contract. Parallel interneurons help quiet the antagonists. “Monosynaptic” refers to the direct central excitatory connection, an admirably selective account of the personnel involved. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Walkowski et al., 2022">4</button></sup></p>
+<p>Resting motor neurons receive a mixture of descending and local input. Acute loss of descending facilitation can move a motor pool farther from firing. Spindle sensitivity and transmission at the afferent synapse also matter. The same tendon tap can now recruit fewer motor units even if the femoral nerve and lumbar segments survived intact. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Leis et al., 1996">5</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Ditunno et al., 2004">7</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Hiersemenzel et al., 2000">10</button></sup></p>
+<p>Hold the size of one excitatory input fixed. Estimate whether the membrane reaches a hypothetical threshold of −50 mV.</p>
+<figure class="plate" id="fig2">
+<div class="figtop"><span>Fig. 02</span><span>Working model</span></div>
+<h4>One illustrative neuron, same +8 mV input</h4>
+<div class="switches" hidden><button type="button" aria-controls="variant0">Before injury</button><button type="button" aria-controls="variant1">Less drive</button><button type="button" aria-controls="variant2">Later recovery</button></div><div aria-live="polite"><div id="variant0" class="variant"><b>Before injury</b><div class="law">−56 + 8 = −48 mV</div><div class="result">Threshold is crossed. The simple model predicts a spike.</div></div><div id="variant1" class="variant"><b>Less drive</b><div class="law">−64 + 8 = −56 mV</div><div class="result">The same excitatory input now falls short. The axon is still connected.</div></div><div id="variant2" class="variant"><b>Later recovery</b><div class="law">−57 + 8 = −49 mV</div><div class="result">Recruitment returns in this example despite continuing loss of voluntary control.</div></div></div>
+<figcaption>Invented voltages. The sums represent drive before spike generation. A real reflex depends on recruitment across many cells, synaptic gain and muscle mechanics. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Walkowski et al., 2022">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Leis et al., 1996">5</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Hiersemenzel et al., 2000">10</button></sup></figcaption>
+</figure>
+<p>A tendon jerk is a brief phasic response. Tone is resistance during passive movement. Compare slow movement with faster stretch when safe. Velocity-dependent extra resistance suggests spasticity. Fixed shortening, pain and guarding can also resist movement. Later changes in intrinsic excitability and spinal synaptic control help explain why a previously quiet limb can become overactive. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Ditunno et al., 2004">7</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Hiersemenzel et al., 2000">10</button></sup></p>
+</section><section id="evidence"><div class="topic">04 &nbsp; / &nbsp; Recovery order</div><h2 id="evidence-title">Which reflex ends spinal shock?<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>Ask three people when spinal shock ends and find out which reflex each was holding. The historical four-phase model describes initial depression, return of some reflexes and later increases in excitability. It is much tidier on paper than at the bedside. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Ditunno et al., 2004">7</button></sup></p>
+<p>Ko and colleagues followed 50 patients beginning on the day of injury. Fewer than 8% had <em>no</em> reflexes that day. A delayed plantar response often appeared before the textbook favorite, the bulbocavernosus reflex. Knee and ankle jerks could return later. The order was not a simple march up the cord. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Ko et al., 1999">6</button></sup></p>
+<figure class="plate" id="fig3">
+<div class="figtop"><span>Fig. 03</span><span>Published observations</span></div>
+<h4>Duration of the delayed plantar response</h4>
+<div class="measure"><b>At least 2 days</b><span><i style="width:70%"></i></span><strong>35</strong></div><div class="measure alt"><b>One day or less, or absent</b><span><i style="width:30%"></i></span><strong>15</strong></div>
+<figcaption>Counts out of 50. The second bar is the complement of the first. These observations describe one particular reflex. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Ko et al., 1999">6</button></sup></figcaption>
+</figure>
+<p>A delayed plantar response is a slow response after plantar stimulation. It is a different observation from the immediate tendon response the resident sought. Changing the endpoint changes the answer to “how long?”</p>
+<details class="dig evidence">
+<summary>Can an electrical response return before the tendon jerk?</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/8710084/">Compare the H-reflex and F-wave findings in the Results.</a> <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Leis et al., 1996">5</button></sup></p>
+<div class="paired">
+<div><b>H-reflex</b>Electrical recruitment of sensory afferents bypasses the muscle spindle. The response recovered within days in the spinal shock group.</div>
+<div><b>F-wave</b>A late motor response depends on some motor neurons firing back after antidromic activation. These responses could stay absent for weeks.</div>
+</div>
+<p>Tendon jerks were more depressed than H-reflexes. Different ways of entering the same motor pool expose different failures. A single bedside reflex cannot date recovery of the entire cord. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Leis et al., 1996">5</button></sup></p>
+</details>
+</section><section id="entry"><div class="topic">05 &nbsp; / &nbsp; Electrical stimulation</div><h2 id="entry-title">Three ways into the same motor pool<a class="headerlink" href="#entry" title="Permanent link">&para;</a></h2>
+<p>The bedside hammer has a calibration problem. We never know how much spindle input it bought us. Electrical stimulation lets the laboratory change which part of the pathway gets tested. Predict which response could survive a failure of afferent transmission. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Walkowski et al., 2022">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Leis et al., 1996">5</button></sup></p>
+<figure class="plate" id="fig4">
+<div class="figtop"><span>Fig. 04</span><span>Physiology · Comparison</span></div>
+<h4>Move the entry point</h4>
+<div class="evidence"><div class="paired"><div><b>Tendon tap and H-reflex</b>Both rely on sensory input reaching the motor pool. Only the tendon tap needs the spindle to convert stretch into that input.</div><div><b>Direct M-wave</b>Stimulating motor axons sends a volley straight to muscle. A response can persist even if the sensory limb is silent.</div></div></div>
+<figcaption>Conceptual pathways. The F-wave is a late motor response after a volley travels back toward the cord. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Walkowski et al., 2022">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Leis et al., 1996">5</button><button class="cite" type="button" data-ref="12" aria-label="Source 12, Ellrich et al., 1998">12</button></sup></figcaption>
+</figure>
+<p>Ellrich and colleagues moved the stimulus down the tibial nerve toward the ankle. The direct muscle response came <strong>earlier</strong>, while the reflex came <strong>later</strong>. The direct impulse had a shorter trip to the foot. The sensory volley now had farther to travel to reach the cord before the return trip even began. One small adjustment changed two latencies in opposite directions. <sup><button class="cite" type="button" data-ref="12" aria-label="Source 12, Ellrich et al., 1998">12</button></sup></p>
+<p>An electrically evoked muscle response establishes that some distal motor axons, junctions and muscle fibers can respond. It says very little about a voluntary command trying to get through the injured thoracic cord. Check the reference level of the lesion before using a test of a lumbar circuit to predict walking. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Rupp et al., 2021">3</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Leis et al., 1996">5</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Ko et al., 1999">6</button></sup></p>
+</section><section id="limit"><div class="topic">06 &nbsp; / &nbsp; Sacral function</div><h2 id="limit-title">What counts as sacral sparing?<a class="headerlink" href="#limit" title="Permanent link">&para;</a></h2>
+<p>The bulbocavernosus reflex tests a local sacral circuit. A reflex contraction can occur without descending voluntary control. Classification instead asks about S4–5 sensory function, deep anal pressure and voluntary anal contraction, with additional motor criteria for subclassification. Mark an untestable component honestly. A missing entry is not an absent function. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Rupp et al., 2021">3</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Previnaire JG, 2018">8</button></sup></p>
+<p>For an adult with an operative traumatic cord injury, current guidance favors offering decompression within 24 hours of injury when medically feasible. That window is a reason to mobilize the team immediately. It gives no permission to postpone imaging until tomorrow morning. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Fehlings et al., 2024">2</button></sup></p>
+</section><section id="return"><div class="topic">07 &nbsp; / &nbsp; Repeat examination</div><h2 id="return-title">A signal crosses the injury<a class="headerlink" href="#return" title="Permanent link">&para;</a></h2>
+<p>CT shows a thoracic fracture. MRI demonstrates cord compression. As the spine team prepares for intervention, repeat examination establishes reproducible perception of deep anal pressure. His knees remain areflexic.</p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 05</span><span>Case recheck</span></div>
+<h4>Two different routes into the cord</h4>
+<div class="evidence"><div class="paired"><div><b>Sensation reported</b>He consistently perceives deep anal pressure. Sacral sensory sparing is present.</div><div><b>Local stretch response</b>Neither knee jerks. The lumbar motor pools may still be depressed.</div></div></div>
+<figcaption>Fictional exam. Formal grading requires completion of the standardized assessment. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Rupp et al., 2021">3</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Leis et al., 1996">5</button></sup></figcaption>
+</figure>
+<p>Document the sensory finding and the time. It matters more for completeness than whether the next person has a heavier hammer.</p>
+<p><a class="continueCase" href="#callback">Explain the apparent contradiction →</a></p>
+</section><section id="callback"><div class="topic">08 &nbsp; / &nbsp; Why are his legs limp?</div><h2 id="callback-title">Why are his legs limp?<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“The injury interrupted input the lumbar cord normally gets from above. His reflexes can go quiet before they become brisk. The scan shows compression. Spine surgery is already here.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> Trauma monitors perfusion continuously. Repeat and time-stamp the standardized exam with any change and around intervention. Report an ascending level, new arm weakness, respiratory change or hypotension immediately. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, NICE, 2016">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Fehlings et al., 2024">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Rupp et al., 2021">3</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Taylor et al., 2017">9</button></sup></p>
+<p><a href="#call">Return to the call</a> · <a href="../../acute-myelopathy/#rapid-approach">Acute myelopathy</a></p>
+</section><section id="rounds"><div class="topic">09 &nbsp; / &nbsp; On rounds</div><h2 id="rounds-title">Change the reflex<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>A bulbocavernosus reflex appears tonight. Has voluntary function returned?</summary>
+<p>It establishes local reflex activity. Test voluntary and sensory sacral function separately. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Rupp et al., 2021">3</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Previnaire JG, 2018">8</button></sup></p>
+</details>
+<details>
+<summary>CT shows no fracture. Is MRI still needed with this exam?</summary>
+<p>Yes. A traumatic cord deficit can be present without an explanatory CT abnormality. Maintain precautions and urgent specialist review. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, NICE, 2016">1</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">10 &nbsp; / &nbsp; Terms used here</div><h2 id="glossary-title">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>Ia afferent.</strong> Fast sensory fiber carrying muscle spindle information to the cord.</p>
+<p><strong>Motor pool.</strong> Motor neurons supplying one muscle.</p>
+<p><strong>Sacral sparing.</strong> Preserved sensory or motor function at the lowest sacral segments as defined by the international standards.</p>
+</section><section id="sources"><div class="topic">11 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Source notes<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>NICE · 2016</b><h4><a href="https://www.nice.org.uk/guidance/ng41/chapter/Recommendations#diagnostic-imaging" target="_blank" rel="noopener noreferrer">Spinal injury. Assessment and initial management (NG41) ↗</a></h4><p>NG41 recommendations 1.5.6–1.5.7. Adult imaging after trauma and neurologic abnormality attributable to the cord.</p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Fehlings et al. · 2024</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/38526922/" target="_blank" rel="noopener noreferrer">An Update of a Clinical Practice Guideline for the Management of Patients With Acute Spinal Cord Injury: Recommendations on the Role and Timing of Decompressive Surgery ↗</a></h4><p>AO Spine guideline update. Recommendations on offering early decompression to adults with acute traumatic spinal cord injury when feasible. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10964895/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Rupp et al. · 2021</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/34108832/" target="_blank" rel="noopener noreferrer">International Standards for Neurological Classification of Spinal Cord Injury: Revised 2019 ↗</a></h4><p>Revised international classification standards. See sacral sensory and motor testing, completeness and limitations of examination. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Walkowski et al. · 2022</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/31082072/" target="_blank" rel="noopener noreferrer">Monosynaptic Reflex ↗</a></h4><p>Physiology of the muscle spindle and monosynaptic component of the stretch reflex.</p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Leis et al. · 1996</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/8710084/" target="_blank" rel="noopener noreferrer">Spinal motoneuron excitability after acute spinal cord injury in humans ↗</a></h4><p>Human electrophysiology after acute cord injury. Compare tendon responses, H-reflexes and F-waves over time.</p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Ko et al. · 1999</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/10432259/" target="_blank" rel="noopener noreferrer">The pattern of reflex recovery during spinal shock ↗</a></h4><p>Prospective serial observations in 50 patients. Review the timing of individual reflexes and the definition of the delayed plantar response.</p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Ditunno et al. · 2004</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/15037862/" target="_blank" rel="noopener noreferrer">Spinal shock revisited: a four-phase model ↗</a></h4><p>Historical review and proposed four-phase model. A framework for mechanisms rather than a clinical calendar.</p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Previnaire JG · 2018</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/29423307/" target="_blank" rel="noopener noreferrer">The importance of the bulbocavernosus reflex ↗</a></h4><p>Commentary on the bulbocavernosus reflex and its distinction from voluntary sacral motor function. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5798690/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>Taylor et al. · 2017</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/27697845/" target="_blank" rel="noopener noreferrer">Presentation of neurogenic shock within the emergency department ↗</a></h4><p>Emergency department cohort. Neurogenic shock could develop after initially normal hemodynamics.</p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>Hiersemenzel et al. · 2000</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/10762496/" target="_blank" rel="noopener noreferrer">From spinal shock to spasticity: neuronal adaptations to a spinal cord injury ↗</a></h4><p>Original serial human electrophysiology study. Compare early F-waves, H-reflexes and flexor reflexes during recovery.</p></div></div><div class="ref" id="r11"><span class="refn">11</span><div><b>Kwon et al. · 2024</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/38526923/" target="_blank" rel="noopener noreferrer">A Clinical Practice Guideline for the Management of Patients With Acute Spinal Cord Injury: Recommendations on Hemodynamic Management ↗</a></h4><p>Hemodynamic management guideline. Avoid secondary hypoperfusion after acute traumatic injury. Use specialist protocols for support. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10964888/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r12"><span class="refn">12</span><div><b>Ellrich et al. · 1998</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/9585326/" target="_blank" rel="noopener noreferrer">The Hoffmann reflex of human plantar foot muscles ↗</a></h4><p>Human plantar muscle recordings. Moving the stimulus distally changed the latency of the M-wave and H-reflex in opposite directions.</p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>27 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

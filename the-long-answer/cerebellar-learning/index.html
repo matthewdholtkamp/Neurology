@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“She hits my finger. Why can’t she sit up?” A stroke scale, a handful of clay and the difference between correcting a reach and learning from one.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/cerebellar-learning/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>The cerebellum and motor learning · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>29</div>
+      <h1>The cerebellum and motor learning</h1>
+      <p>“She hits my finger. Why can’t she sit up?” A stroke scale, a handful of clay and the difference between correcting a reach and learning from one.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~10 min read <span>·</span> 11 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/cerebellar-learning.svg" alt="An optical shift initially produces misses in one direction. After adaptation the first throw without the shift misses the other way.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Adaptation and aftereffect · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Start</option><option value="signal">02 · Exam</option><option value="mechanism">03 · Learning</option><option value="clay">04 · Prisms</option><option value="evidence">05 · Study</option><option value="limit">06 · Limits</option><option value="return">07 · Recheck</option><option value="callback">08 · Callback</option><option value="rounds">09 · Rounds</option><option value="glossary">10 · Glossary</option><option value="sources">11 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>The edge of the bed</a>
+      
+        
+        <a href="#signal"><span>02</span>Which task?</a>
+      
+        <div class="navGroup">Physiology</div>
+        <a href="#mechanism"><span>03</span>Prediction</a>
+      
+        
+        <a href="#clay"><span>04</span>Clay and prisms</a>
+      
+        
+        <a href="#evidence"><span>05</span>The zero score</a>
+      
+        
+        <a href="#limit"><span>06</span>Posterior fossa</a>
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#return"><span>07</span>The next shift</a>
+      
+        
+        <a href="#callback"><span>08</span>The answer</a>
+      
+        
+        <a href="#rounds"><span>09</span>On rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>10</span>Terms</a>
+      
+        
+        <a href="#sources"><span>11</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../presentation/gait-ataxia/#what-to-do-in-order">Acute gait and ataxia →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; The edge of the bed</div><h2 id="call-title">“She hits my finger. Why can’t she sit up?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p><strong>Activate the stroke pathway now. Keep her supported.</strong> Sudden inability to sit upright can be profoundly disabling with a perfectly respectable finger-to-nose exam. Establish last known well, check glucose, arrange emergency brain and vascular imaging per protocol and assess reperfusion eligibility with the stroke team. Do not make her walk to demonstrate the point. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Prabhakaran et al., 2026">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Prabhakaran et al. · correction, 2026">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Edlow et al., 2023">3</button></sup></p>
+<p>At 8:10 the woman in Bed 29 was carrying a tray across the cafeteria. At 8:15 she was holding on to the counter with both hands, vomiting and tipping to the right. In bed she reaches every target the resident offers. When the head of the bed comes up she folds sideways.</p>
+<p>The stroke scale comes to zero. The cafeteria has some additional data.</p>
+<p><a href="../../presentation/gait-ataxia/#what-to-do-in-order">Acute gait and ataxia</a> · <a href="#callback">Jump to the callback</a></p>
+<p><a class="continueCase firstCase" href="#signal">Separate the hand from its platform →</a></p>
+</section><section id="signal"><div class="topic">02 &nbsp; / &nbsp; Which task?</div><h2 id="signal-title">Who was holding the trunk?<a class="headerlink" href="#signal" title="Permanent link">&para;</a></h2>
+<p>With her shoulders supported, test finger pursuit, heel to shin, rapid alternating movements, speech, gaze, eye movements and hearing. Look for weakness and sensory loss. Observe trunk control with assistance. Record whether she can sit unsupported only if safe to assess. The mattress has been making a substantial contribution to coordination. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Edlow et al., 2023">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Bodranghien et al., 2016">4</button></sup></p>
+<figure class="plate" id="fig1">
+<div class="figtop"><span>Fig. 01</span><span>Fictional case</span></div>
+<h4>Two different motor problems</h4>
+<div class="evidence"><div class="paired"><div><b>Supported reach</b>A hand gets to a predictable target with adequate speed and accuracy. The trunk has an external support.</div><div><b>Upright control</b>As support is reduced she tilts sharply and needs immediate assistance. Limb strength remains good.</div></div></div>
+<figcaption>A midline or vestibulocerebellar problem can dominate the presentation. The pattern also requires assessment of brainstem and other causes. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Edlow et al., 2023">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Bodranghien et al., 2016">4</button></sup></figcaption>
+</figure>
+<p>There is no spontaneous nystagmus. Skip the temptation to generate a reassuring <abbr title="Head-Impulse, Nystagmus, Test-of-Skew">HINTS</abbr> result in the wrong population. GRACE-3 recommends <abbr title="Head-Impulse, Nystagmus, Test-of-Skew">HINTS</abbr> for trained examiners in appropriate acute vestibular syndrome with nystagmus. Without nystagmus the severity of gait unsteadiness matters. Inability even to sit safely has already supplied a reason to stop the mobility test. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Edlow et al., 2023">3</button></sup></p>
+<p><a class="continueCase" href="#return">Follow her into the monitored bed →</a></p>
+</section><section id="mechanism"><div class="topic">03 &nbsp; / &nbsp; Prediction</div><h2 id="mechanism-title">By the time vision reports a miss, the ball has left<a class="headerlink" href="#mechanism" title="Permanent link">&para;</a></h2>
+<p>The vermis and fastigial connections contribute to axial and postural control. Vestibular connections help stabilize gaze and orientation. More lateral circuits participate in coordinating limb movements and planning. There is extensive traffic among these systems. The examination samples a few outputs with different amounts of help from gravity, vision and the bed. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Bodranghien et al., 2016">4</button></sup></p>
+<figure class="plate" id="fig2">
+<div class="figtop"><span>Fig. 02</span><span>Teaching atlas</span></div>
+<h4>A single Purkinje cell in a cat</h4>
+<button type="button" class="photo atlasPrint" aria-label="Enlarge illustration"><img loading="lazy" src="../../assets/clinical/cajal-purkinje-cat.png" alt="An extensive, flat fan of dendrites converges on a cell body with a thin axon descending below."><span aria-hidden="true">⤢</span></button>
+<figcaption>Camera lucida drawing. Trace the branches to the cell body. The drawing shows structure. The activity during a reach needs a recording. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Streng et al., 2018">5</button></sup> <a href="https://commons.wikimedia.org/wiki/File:Purkinje_cell_by_Cajal.png">Santiago Ramón y Cajal</a> · Public domain · Unmodified.</figcaption>
+</figure>
+<p>Mossy fiber input reaches granule cells, whose parallel fibers contact that enormous dendritic arbor. Purkinje cells generate frequent simple spikes. A climbing fiber from the inferior olive can produce a distinctive complex spike and a large dendritic calcium signal. Purkinje output inhibits neurons in the deep nuclei or vestibular targets. Changing when that inhibition arrives changes the output available to other motor circuits. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Bodranghien et al., 2016">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Streng et al., 2018">5</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Zang et al., 2019">6</button></sup></p>
+<p>One influential idea is that the circuit learns to predict the sensory consequence of a command. Compare that prediction with the feedback that actually arrives. The mismatch can change the next command. Climbing fibers are candidates for teaching signals, but their activity can reflect more than one variable. Calcium signals also depend on what the cell was doing when the input arrived. A complex spike makes a remarkably complicated check mark. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Streng et al., 2018">5</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Zang et al., 2019">6</button></sup></p>
+<figure class="plate" id="fig3">
+<div class="figtop"><span>Fig. 03</span><span>Working model</span></div>
+<h4>Throw through imaginary prisms</h4>
+<div class="switches" hidden><button type="button" aria-controls="variant0">Put them on</button><button type="button" aria-controls="variant1">Adapt</button><button type="button" aria-controls="variant2">Take them off</button></div><div aria-live="polite"><div id="variant0" class="variant"><b>Put them on</b><div class="law">0° aim + 10° shift = +10° miss</div><div class="result">Rightward errors count as positive. The first throw lands right of the true target.</div></div><div id="variant1" class="variant"><b>Adapt</b><div class="law">−10° aim + 10° shift = 0°</div><div class="result">Repeated experience changes the command enough to cancel the displacement in this example.</div></div><div id="variant2" class="variant"><b>Take them off</b><div class="law">−10° aim + 0° shift = −10° miss</div><div class="result">If the adjustment persists, the first unshifted throw misses left. That opposite miss is an aftereffect.</div></div></div>
+<figcaption>Invented angles and complete adaptation for clarity. A retained adjustment is observable only after changing the conditions again. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Martin et al., 1996">7</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Tseng et al., 2007">8</button></sup></figcaption>
+</figure>
+</section><section id="clay"><div class="topic">04 &nbsp; / &nbsp; Clay and prisms</div><h2 id="clay-title">The best part of the experiment was the clay<a class="headerlink" href="#clay" title="Permanent link">&para;</a></h2>
+<p>Martin and colleagues had people throw balls of clay at a target through wedge prisms. A ball that has left the hand cannot be steered with a last-second wrist correction. Success on later throws must come from something that changes between attempts. Healthy participants initially missed in the direction of the optical displacement and adapted with repetition. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Martin et al., 1996">7</button></sup></p>
+<figure class="plate" id="fig4">
+<div class="figtop"><span>Fig. 04</span><span>Physiology · Comparison</span></div>
+<h4>Two findings that need separate columns</h4>
+<div class="evidence"><div class="paired"><div><b>Posterior inferior territory</b>Some patients with lesions in this distribution showed impaired adaptation with little overt ataxia.</div><div><b>Superior territory</b>Others showed ataxia while preserving adaptation on the throwing task.</div></div></div>
+<figcaption>Patterns in a lesion series. Vascular territories vary and these dissociations cannot identify an artery from one patient’s performance. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Martin et al., 1996">7</button></sup></figcaption>
+</figure>
+<p>Tseng and colleagues went further by varying whether a person could correct an ongoing reach. Allowing corrections failed to improve adaptation in controls. Participants with cerebellar disease were impaired in both conditions. The investigators argued that the discrepancy between predicted and observed sensory consequences could drive learning even without a corrective movement. <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, Tseng et al., 2007">8</button></sup></p>
+<details class="dig evidence">
+<summary>Can someone keep hitting the target while learning abnormally?</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/20697860/">Read the explicit aiming experiment.</a> <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Taylor et al., 2010">9</button></sup></p>
+<div class="paired">
+<div><b>Strategy</b>A person can deliberately aim away from the apparent target to counter a visual displacement.</div>
+<div><b>Adaptation</b>An implicit adjustment can continue underneath that strategy, even pushing performance away from the goal.</div>
+</div>
+<p>Ask what the person aimed at and inspect the first trial after removing the manipulation. A correct endpoint alone can hide the mechanism. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Taylor et al., 2010">9</button></sup></p>
+</details>
+</section><section id="evidence"><div class="topic">05 &nbsp; / &nbsp; The zero score</div><h2 id="evidence-title">Who got left out of the scale?<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>Martin-Schild and colleagues identified twenty symptomatic patients with <abbr title="NIH Stroke Scale">NIHSS</abbr> scores of zero and acute infarction on diffusion imaging. Truncal ataxia was the most frequent examination finding. Look at the direction of selection before converting anything into a probability. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Martin-Schild et al., 2011">10</button></sup></p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 05</span><span>Published observations</span></div>
+<h4>Findings in twenty confirmed infarcts</h4>
+<div class="measure"><b>Truncal ataxia</b><span><i style="width:45%"></i></span><strong>9/20</strong></div><div class="measure alt"><b>Normal exam recorded</b><span><i style="width:10%"></i></span><strong>2/20</strong></div>
+<figcaption>Selected rows from Table 2 in the NIHSS-zero series. Other findings omitted. The denominator already requires a stroke. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Martin-Schild et al., 2011">10</button></sup></figcaption>
+</figure>
+<p>The study demonstrates that misses are possible. It cannot tell us what fraction of all dizzy people with a zero score have had a stroke. For this woman the urgent decision was justified before imaging by the abrupt disabling change. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Prabhakaran et al., 2026">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Prabhakaran et al. · correction, 2026">2</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Martin-Schild et al., 2011">10</button></sup></p>
+</section><section id="limit"><div class="topic">06 &nbsp; / &nbsp; Posterior fossa</div><h2 id="limit-title">What else fits in the posterior fossa?<a class="headerlink" href="#limit" title="Permanent link">&para;</a></h2>
+<p>Very little. A swelling cerebellar infarct can compress the fourth ventricle, obstruct CSF flow and distort the brainstem. Drowsiness, a new eye movement abnormality, pupillary change or worsening emesis demands immediate reassessment. A patient who stops complaining because she is harder to wake has had a particularly unhelpful kind of improvement. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Prabhakaran et al., 2026">1</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Wijdicks et al., 2014">11</button></sup></p>
+</section><section id="return"><div class="topic">07 &nbsp; / &nbsp; The next shift</div><h2 id="return-title">Her finger is still accurate<a class="headerlink" href="#return" title="Permanent link">&para;</a></h2>
+<p>Imaging confirms a sizable cerebellar infarct involving the vermis. The stroke team completes acute treatment decisions and arranges close neurologic monitoring with early neurocritical care and neurosurgical involvement. The next shift needs to know what her alertness and eye movements looked like while she was doing well. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Prabhakaran et al., 2026">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Prabhakaran et al. · correction, 2026">2</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Wijdicks et al., 2014">11</button></sup></p>
+<figure class="plate" id="fig6">
+<div class="figtop"><span>Fig. 06</span><span>Case recheck</span></div>
+<h4>What gets repeated?</h4>
+<div class="evidence"><div class="paired"><div><b>Function</b>Trunk control with support, speech, coordination, swallowing safety and mobility precautions.</div><div><b>Deterioration</b>Serial consciousness and brainstem checks. New decline prompts emergency imaging and escalation for swelling or hydrocephalus.</div></div></div>
+<figcaption>Monitoring intensity follows infarct extent, clinical course and local stroke protocols. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Prabhakaran et al., 2026">1</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Wijdicks et al., 2014">11</button></sup></figcaption>
+</figure>
+<p><a class="continueCase" href="#callback">Return the call →</a></p>
+</section><section id="callback"><div class="topic">08 &nbsp; / &nbsp; The answer</div><h2 id="callback-title">The answer<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“Her hand can reach the target when the bed holds her steady. She can’t hold herself steady. She has a cerebellar stroke. Call immediately if she gets sleepier, her eyes change or the vomiting worsens.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> The stroke team owns serial exams and the escalation plan. Confirm access to urgent neurosurgical care before transfer. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Prabhakaran et al., 2026">1</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Wijdicks et al., 2014">11</button></sup></p>
+<p><a href="#call">Return to the call</a> · <a href="../../presentation/gait-ataxia/#what-to-do-in-order">Acute gait and ataxia</a></p>
+</section><section id="rounds"><div class="topic">09 &nbsp; / &nbsp; On rounds</div><h2 id="rounds-title">Change the experiment<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>The first throw after removing prisms misses in the original direction. Is that the predicted aftereffect?</summary>
+<p>No. A retained compensation should send it the opposite way. Check the sign convention, aiming strategy and whether adaptation occurred. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Martin et al., 1996">7</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Taylor et al., 2010">9</button></sup></p>
+</details>
+<details>
+<summary>No nystagmus and she cannot stand. Should I report a negative HINTS?</summary>
+<p>No. Describe what you observed, protect her from falling and pursue urgent central evaluation for this abrupt disabling presentation. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Edlow et al., 2023">3</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">10 &nbsp; / &nbsp; Terms</div><h2 id="glossary-title">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>Dysmetria.</strong> An error in the extent of a movement.</p>
+<p><strong>Sensory prediction error.</strong> Difference between expected and observed sensory feedback.</p>
+<p><strong>Aftereffect.</strong> A residual change in performance exposed when a perturbation is removed.</p>
+</section><section id="sources"><div class="topic">11 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Source notes<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>Prabhakaran et al. · 2026</b><h4><a href="https://doi.org/10.1161/str.0000000000000513" target="_blank" rel="noopener noreferrer">2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association ↗</a></h4><p>AHA/ASA stroke guideline. Emergency assessment, disability, imaging and management of swelling. <a href="https://pubmed.ncbi.nlm.nih.gov/41582814/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Prabhakaran et al. · correction · 2026</b><h4><a href="https://doi.org/10.1161/str.0000000000000530" target="_blank" rel="noopener noreferrer">Correction to: 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association ↗</a></h4><p>Published correction to the 2026 guideline. Consult the amended text for acute treatment. <a href="https://pubmed.ncbi.nlm.nih.gov/42507797/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Edlow et al. · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37166022/" target="_blank" rel="noopener noreferrer">Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department ↗</a></h4><p>GRACE-3 dizziness guideline. See selection for HINTS, examiner training and patients without nystagmus.</p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Bodranghien et al. · 2016</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/26105056/" target="_blank" rel="noopener noreferrer">Consensus Paper: Revisiting the Symptoms and Signs of Cerebellar Syndrome ↗</a></h4><p>Consensus review of cerebellar signs, sensorimotor anatomy and nonmotor loops. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5565264/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Streng et al. · 2018</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/29982917/" target="_blank" rel="noopener noreferrer">Complex Spike Wars: a New Hope ↗</a></h4><p>Physiology review of Purkinje simple and complex spikes and competing climbing fiber hypotheses. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6208864/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Zang et al. · 2019</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/31572132/" target="_blank" rel="noopener noreferrer">Climbing Fibers Provide Graded Error Signals in Cerebellar Learning ↗</a></h4><p>Review of graded calcium signaling and factors influencing plasticity at the Purkinje cell. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6749063/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Martin et al. · 1996</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/8813282/" target="_blank" rel="noopener noreferrer">Throwing while looking through prisms. I. Focal olivocerebellar lesions impair adaptation ↗</a></h4><p>Martin and colleagues. Prism throwing in people with different lesion distributions. Compare adaptation with ataxia.</p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Tseng et al. · 2007</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/17507504/" target="_blank" rel="noopener noreferrer">Sensory prediction errors drive cerebellum-dependent adaptation of reaching ↗</a></h4><p>Reaching under altered visual feedback. Compare tasks permitting and preventing online correction.</p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>Taylor et al. · 2010</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/20697860/" target="_blank" rel="noopener noreferrer">An explicit strategy prevails when the cerebellum fails to compute movement errors ↗</a></h4><p>Strategy experiment. Explicit aiming can compensate for impaired implicit adaptation in this paradigm. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2996538/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>Martin-Schild et al. · 2011</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/20828876/" target="_blank" rel="noopener noreferrer">Zero on the NIHSS does not equal the absence of stroke ↗</a></h4><p>Case series of symptomatic patients with a zero NIHSS and infarction. See Table 2 for findings outside the scale. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3426834/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r11"><span class="refn">11</span><div><b>Wijdicks et al. · 2014</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/24481970/" target="_blank" rel="noopener noreferrer">Recommendations for the management of cerebral and cerebellar infarction with swelling: a statement for healthcare professionals from the American Heart Association/American Stroke Association ↗</a></h4><p>AHA/ASA swelling statement. Posterior fossa deterioration, brainstem compression and hydrocephalus. Use current guidance for intervention.</p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>27 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

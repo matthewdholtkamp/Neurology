@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>Arousal, command and output</title><desc>An ascending signal branches to cortex. A separate route carries a response back to muscle.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<path d="M294 49Q251 28 234 51Q184 31 170 76Q123 81 129 127Q102 145 134 180Q121 221 164 230Q190 268 226 245Q257 269 289 235L300 190L311 235Q343 269 374 245Q410 268 436 230Q479 221 466 180Q498 145 471 127Q477 81 430 76Q416 31 366 51Q349 28 306 49L300 168Z" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#142d42" />
+<g transform="translate(0 0) scale(1 1)">
+<path d="M170 76q9 20 32 16t22 30m10-71q-17 36 14 44t19 34m-138-2q25-19 40 12t33 10m-68 31q44-14 41 31m51 34q-11-36 32-45m-64 35q-15-43 13-51t28-30" stroke="#40637d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<g transform="translate(600 0) scale(-1 1)">
+<path d="M170 76q9 20 32 16t22 30m10-71q-17 36 14 44t19 34m-138-2q25-19 40 12t33 10m-68 31q44-14 41 31m51 34q-11-36 32-45m-64 35q-15-43 13-51t28-30" stroke="#40637d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<path d="M264 248 Q223 329 274 357L277 444H323L326 357Q377 329 336 248" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#142d42" />
+<path d="M300 307 Q292 186 250 82" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<path d="M300 307 Q292 186 180 121" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<path d="M300 307 Q292 186 159 189" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<path d="M300 307 Q308 186 350 82" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<path d="M300 307 Q308 186 420 121" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<path d="M300 307 Q308 186 441 189" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<circle cx="300" cy="311" r="19" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="1"/>
+<circle cx="300" cy="311" r="12" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="300" cy="188" r="19" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="1"/>
+<circle cx="300" cy="188" r="12" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<path d="M396 103Q330 179 331 240T344 343L467 389" stroke="#ff9e80" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
+<text x="300" y="25" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Cortical networks</text>
+<text x="69" y="315" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Arousal</text>
+<path d="M116 310H275" stroke="#7ce1d1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="486" y="421" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Motor output</text>
+<text x="299" y="465" text-anchor="middle" fill="#80a3be" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Brainstem</text>
+</svg>

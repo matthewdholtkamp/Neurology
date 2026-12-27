@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>Gaze stabilization</title><desc>The head turns right. A matching leftward eye rotation keeps the target on the fovea.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<text x="300" y="39" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Stationary target</text>
+<circle cx="300" cy="76" r="15" fill="#0c1c2b" stroke="#ff9e80" stroke-width="3"/>
+<circle cx="300" cy="76" r="6" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<path d="M171 285Q130 349 199 410Q269 466 357 433Q442 403 448 303L474 259L441 250Q421 181 310 178Q210 180 171 285Z" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#142d42" />
+<circle cx="295" cy="230" r="35" fill="#c8dfed" stroke="none" stroke-width="2"/>
+<circle cx="289" cy="208" r="12" fill="#14344a" stroke="none" stroke-width="2"/>
+<path d="M295 230L300 76" stroke="#7ce1d1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<circle cx="391" cy="270" r="35" fill="#c8dfed" stroke="none" stroke-width="2"/>
+<circle cx="385" cy="248" r="12" fill="#14344a" stroke="none" stroke-width="2"/>
+<path d="M391 270L300 76" stroke="#7ce1d1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<path d="M153 204Q214 105 369 144" stroke="#ff9e80" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
+<path d="M440 271Q427 209 364 202" stroke="#7ce1d1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<text x="124" y="134" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Head right</text>
+<text x="472" y="179" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Eyes left</text>
+<text x="300" y="348" text-anchor="middle" fill="#ff9e80" font-size="26" font-weight="600" font-family="Helvetica,Arial,sans-serif">+150°/s</text>
+<text x="300" y="385" text-anchor="middle" fill="#7ce1d1" font-size="26" font-weight="600" font-family="Helvetica,Arial,sans-serif">−150°/s</text>
+<text x="300" y="466" text-anchor="middle" fill="#c8dfed" font-size="19" font-weight="600" font-family="Helvetica,Arial,sans-serif">Net gaze velocity  0°/s</text>
+</svg>

@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“His lumbar puncture is normal. Can we rule it out?” What a protein assay misses at a failing node of Ranvier.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/guillain-barre/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>How peripheral nerves fail — Guillain-Barré syndrome · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>18</div>
+      <h1>How peripheral nerves fail — Guillain-Barré syndrome</h1>
+      <p>“His lumbar puncture is normal. Can we rule it out?” What a protein assay misses at a failing node of Ranvier.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~10 min read <span>·</span> 11 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/guillain-barre.svg" alt="An impulse arrives at a node between myelin segments. The second trace shows no propagated response beyond a failing segment.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Conduction through a node · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Start</option><option value="signal">02 · Day two</option><option value="mechanism">03 · The node</option><option value="evidence">04 · CSF timing</option><option value="limit">05 · Serial tests</option><option value="return">06 · Recheck</option><option value="callback">07 · Callback</option><option value="rounds">08 · Rounds</option><option value="glossary">09 · Glossary</option><option value="sources">10 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>A normal result on day two</a>
+      
+        
+        <a href="#signal"><span>02</span>Weakness onset</a>
+      
+        <div class="navGroup">Physiology</div>
+        <a href="#mechanism"><span>03</span>Nodal failure</a>
+      
+        
+        <a href="#evidence"><span>04</span>The IGOS cohort</a>
+      
+        
+        <a href="#limit"><span>05</span>Reversible block</a>
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#return"><span>06</span>A weaker cough</a>
+      
+        
+        <a href="#callback"><span>07</span>Can we rule it out?</a>
+      
+        
+        <a href="#rounds"><span>08</span>On rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>09</span>Terms used here</a>
+      
+        
+        <a href="#sources"><span>10</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../presentation/acute-weakness/#what-to-do-in-order">Acute weakness →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; A normal result on day two</div><h2 id="call-title">“His lumbar puncture is normal. Can we rule it out?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p><strong>No. Admit and monitor suspected progressive Guillain-Barré syndrome (<abbr title="Guillain-Barré Syndrome">GBS</abbr>).</strong> Assess breathing, cough, swallowing, autonomic stability and serial respiratory mechanics now. Rapid progression, bulbar weakness, ineffective cough, dysautonomia or respiratory decline warrants immediate ICU assessment. Get neurology involved early. Treatment in a compelling progressive case must not wait for the protein to rise. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, van Doorn et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Lawn et al., 2001">8</button></sup></p>
+<p>A man who walked into urgent care yesterday now needs two people to stand. Tingling began in his feet after a diarrheal illness. Weakness began yesterday morning. Knee and ankle jerks are absent, both arms are getting heavy and his voice still sounds normal. Cerebrospinal fluid (CSF) has two white cells per microliter and protein within the lab’s reference interval.</p>
+<p><a href="../../presentation/acute-weakness/#what-to-do-in-order">Acute weakness</a> · <a href="#callback">Jump to the callback</a></p>
+<p><a class="continueCase firstCase" href="#signal">Date the specimen →</a></p>
+</section><section id="signal"><div class="topic">02 &nbsp; / &nbsp; Weakness onset</div><h2 id="signal-title">The clock starts with weakness<a class="headerlink" href="#signal" title="Permanent link">&para;</a></h2>
+<p>Record three dates separately. The gastrointestinal illness, the first abnormal sensation and the first objective motor difficulty need not coincide. For the study we’re about to use, count from <strong>weakness onset</strong>. If he reaches maximum disability within 24 hours, revisit alternatives urgently, including cord disease. Ask whether he can walk independently today, how far he got yesterday and what he could do at breakfast. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, van Doorn et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Al-Hakem et al., 2023">3</button></sup></p>
+<figure class="plate" id="fig1">
+<div class="figtop"><span>Fig. 01</span><span>Fictional case</span></div>
+<h4>The chart and the patient</h4>
+<div class="evidence"><div class="paired"><div><b>Yesterday morning</b>Climbed stairs with the rail. Needed his hands to rise from a chair.</div><div><b>Today at noon</b>Cannot walk unaided. Normal early CSF protein. New difficulty lifting both arms.</div></div></div>
+<figcaption>Invented timeline. Functional decline and an early normal protein can coexist. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, van Doorn et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Al-Hakem et al., 2023">3</button></sup></figcaption>
+</figure>
+<p>Check for a sharp sensory level, marked asymmetry, sphincter symptoms at onset, encephalopathy or a discordant tempo. Those findings should reopen the differential, especially cord disease. <a href="../spinal-shock/">Areflexia can accompany acute cord injury</a>. Keep testing for mimics while protecting the airway and circulation. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, van Doorn et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button></sup></p>
+<p><a class="continueCase" href="#return">Follow him to monitored care →</a></p>
+</section><section id="mechanism"><div class="topic">03 &nbsp; / &nbsp; Nodal failure</div><h2 id="mechanism-title">Why a working axon can go silent<a class="headerlink" href="#mechanism" title="Permanent link">&para;</a></h2>
+<p>Each node of Ranvier uses inward sodium current to regenerate a signal. Some of that current travels along the axon and charges the next excitable patch. Myelin limits current leaking across the intervening membrane and reduces its effective capacitance. Less charge is needed to change voltage. <a href="../action-potentials/">Review the action potential</a>. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Kokubun et al., 2010">6</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Rasminsky et al., 1972">9</button></sup></p>
+<p>Find the dark rings in this transverse section. Imagine asking a small patch of exposed membrane to charge all the way around the axon. Then imagine charging the effective capacitance through multiple insulating layers. For the same voltage step the required charge is <strong>Q = C × ΔV</strong>. More effective capacitance means more charge and, at fixed current, more time. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Rasminsky et al., 1972">9</button></sup></p>
+<figure class="plate" id="fig2">
+<div class="figtop"><span>Fig. 02</span><span>Teaching atlas</span></div>
+<h4>The insulation in cross section</h4>
+<button type="button" class="photo atlasPrint" aria-label="Enlarge illustration"><img loading="lazy" src="../../assets/clinical/myelin-transverse.jpg" alt="A dark stack of concentric membrane layers surrounds a lighter axon. The lower right scale bar is 500 nm."><span aria-hidden="true">⤢</span></button>
+<figcaption>Transmission electron micrograph. This is a myelinated segment. A node would interrupt the wraps along the fiber. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Rasminsky et al., 1972">9</button></sup> <a href="https://commons.wikimedia.org/wiki/File:Myelinated_neuron.jpg">Roadnottaken · Electron Microscopy Facility, Trinity College</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · Unmodified.</figcaption>
+</figure>
+<p>In 1972 Rasminsky and Sears recorded currents along individual rat ventral root fibers. Even in slowed, demyelinated fibers the sites of inward current remained separate. The impulse could still jump from site to site right up to failure. A closely following second impulse could block where the first had passed. One way to expose a marginal internode was to ask it to do the job again before it had recovered. This was a preparation for studying conduction, not a model of the entire human immune disease. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Rasminsky et al., 1972">9</button></sup></p>
+<p>Two injuries can reduce the same reserve. In a demyelinating segment, current leaks and more exposed membrane needs charging. In some motor axonal forms, antibody-mediated nodal injury can impair the excitable membrane itself. An anatomically continuous fiber can stop propagating a signal before structural degeneration is established. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Kokubun et al., 2010">6</button></sup></p>
+<p>Use <strong>charge available ÷ charge required</strong> as a crude safety factor over a fixed interval. Change one variable at a time.</p>
+<figure class="plate" id="fig3">
+<div class="figtop"><span>Fig. 03</span><span>Working model</span></div>
+<h4>Can the next node fire?</h4>
+<div class="switches" hidden><button type="button" aria-controls="variant0">Intact</button><button type="button" aria-controls="variant1">More load</button><button type="button" aria-controls="variant2">Less current</button></div><div aria-live="polite"><div id="variant0" class="variant"><b>Intact</b><div class="law">12 ÷ 8 = 1.5</div><div class="measure"><b>Available</b><span><i style="width:75%"></i></span><strong>12</strong></div><div class="measure alt"><b>Required</b><span><i style="width:50%"></i></span><strong>8</strong></div><div class="result">Enough charge arrives under the model assumptions.</div></div><div id="variant1" class="variant"><b>More load</b><div class="law">12 ÷ 16 = 0.75</div><div class="measure"><b>Available</b><span><i style="width:75%"></i></span><strong>12</strong></div><div class="measure alt"><b>Required</b><span><i style="width:100%"></i></span><strong>16</strong></div><div class="result">Increasing the effective load can defeat an unchanged source.</div></div><div id="variant2" class="variant"><b>Less current</b><div class="law">6 ÷ 8 = 0.75</div><div class="measure"><b>Available</b><span><i style="width:37.5%"></i></span><strong>6</strong></div><div class="measure alt"><b>Required</b><span><i style="width:50%"></i></span><strong>8</strong></div><div class="result">Reduced delivery can produce the same failure without the same structural injury.</div></div></div>
+<figcaption>Arbitrary charge units. A teaching analogy that omits channel kinetics, geometry and temporal dispersion. No diagnostic threshold is implied. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Kokubun et al., 2010">6</button></sup></figcaption>
+</figure>
+<p>In the lab, stimulate a motor nerve distally, then proximally. If some fibers fail between sites, the more proximal stimulus may recruit fewer fibers at the muscle. Temporal dispersion and phase cancellation can also shrink the summed response. Check technique, area, duration and evolution before attaching a pathologic label to one small waveform. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Kokubun et al., 2010">6</button></sup></p>
+</section><section id="evidence"><div class="topic">04 &nbsp; / &nbsp; The IGOS cohort</div><h2 id="evidence-title">What a lumbar puncture samples<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>CSF protein reflects events such as altered barrier permeability around roots. It does not count the sodium channels available at the next node. The clinical label <strong>albuminocytologic dissociation</strong> describes raised protein with relatively few cells. A disease of roots and nerves has no contractual obligation to deliver that combination by morning rounds. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Al-Hakem et al., 2023">3</button></sup></p>
+<p>In the International <abbr title="Guillain-Barré Syndrome">GBS</abbr> Outcome Study, investigators grouped specimens by time from weakness onset. Compare the fraction meeting the study definition in each group.</p>
+<figure class="plate" id="fig4">
+<div class="figtop"><span>Fig. 04</span><span>Published observations</span></div>
+<h4>CSF meeting the IGOS definition</h4>
+<div class="measure"><b>≤4 days</b><span><i style="width:57%"></i></span><strong>57%</strong></div><div class="measure alt"><b>After day 4</b><span><i style="width:84%"></i></span><strong>84%</strong></div>
+<figcaption>Protein >0.45 g/L with fewer than 50 white cells/µL. Percentages within time groups. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Al-Hakem et al., 2023">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Neurology · correction, 2023">4</button></sup></figcaption>
+</figure>
+<p>These are different samples across a cohort. The increase is <strong>27 percentage points</strong>. It cannot promise what tomorrow’s repeat tap would show in this man. The remaining 43% in the early group failed a <em>combined definition</em>. That is a poor way to count completely normal taps. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Al-Hakem et al., 2023">3</button></sup></p>
+<p>A research cell-count boundary is especially hazardous when copied into a clinical note as “normal.” Even mild pleocytosis warrants attention to alternative causes such as infectious polyradiculitis. Marked pleocytosis should prompt a vigorous search for another diagnosis. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Al-Hakem et al., 2023">3</button></sup></p>
+<details class="dig evidence">
+<summary>Would a nerve study settle it faster?</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/11405806/">Read the first-week series and compare the single sign with the full classification.</a> <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Gordon et al., 2001">5</button></sup></p>
+<div class="paired">
+<div><b>One abnormality</b>The H-reflex was absent in 30 of 31 patients.</div>
+<div><b>Definite classification</b>Only 17 of 31 met definite criteria. That classification was uncommon before day five. He is on day two.</div>
+</div>
+<p>The electrically evoked reflex samples a long sensory and motor circuit. Its absence is sensitive in this selected series and nonspecific in an unselected patient. Repeat electrodiagnostic testing if the first study is equivocal and suspicion persists. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Gordon et al., 2001">5</button></sup></p>
+</details>
+</section><section id="limit"><div class="topic">05 &nbsp; / &nbsp; Reversible block</div><h2 id="limit-title">Does conduction block mean demyelination?<a class="headerlink" href="#limit" title="Permanent link">&para;</a></h2>
+<p>Kokubun and colleagues followed motor responses in 18 patients with acute motor axonal neuropathy. Some blocks reversed and others accompanied axonal degeneration. Rapid resolution without the expected evolution of demyelinating changes suggests reversible nodal failure. The first tracing is a particularly ambitious place to predict the duration of rehabilitation. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Kokubun et al., 2010">6</button></sup></p>
+<p>For patients unable to walk unaided, the EAN/PNS guideline recommends IV immunoglobulin within two weeks of weakness onset or plasma exchange within four weeks. See the guideline for later presentations and ambulatory patients with severe progression. Choose with neurology based on risks and availability. Routine immediate sequential exchange and <abbr title="Intravenous Immunoglobulin">IVIG</abbr> has no demonstrated advantage. The guideline recommends against oral corticosteroids and gives a weaker recommendation against IV corticosteroids. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, van Doorn et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Plasma Exchange and Sandoglobulin GBS Trial Group, 1997">7</button></sup></p>
+</section><section id="return"><div class="topic">06 &nbsp; / &nbsp; A weaker cough</div><h2 id="return-title">The voice changes before the protein<a class="headerlink" href="#return" title="Permanent link">&para;</a></h2>
+<p>The ICU team evaluates him at noon. An hour later his cough is weaker and he pauses mid-sentence. The team escalates airway assessment immediately. His blood pressure is fluctuating. Tell the airway team <strong>suspected <abbr title="Guillain-Barré Syndrome">GBS</abbr>, avoid succinylcholine</strong>. Denervation can produce life-threatening hyperkalemia, and dysautonomia can destabilize pressure and rhythm. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Dalman et al., 1994">10</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Feldman JM, 1990">11</button></sup></p>
+<p>Use the modified Erasmus <abbr title="Guillain-Barré Syndrome">GBS</abbr> Respiratory Insufficiency Score (mEGRIS) to estimate the risk of needing ventilation. A low estimate cannot clear a weakening cough. Serial respiratory mechanics and rhythm monitoring continue while treatment starts. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, van Doorn et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Lawn et al., 2001">8</button></sup></p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 05</span><span>Case recheck</span></div>
+<h4>Which change matters this hour?</h4>
+<div class="evidence"><div class="paired"><div><b>Unchanged result</b>The morning protein remains in range. Nobody has ordered a repeat tap to authorize treatment.</div><div><b>New bedside findings</b>Bulbar and respiratory function are deteriorating. The airway team is at the bedside.</div></div></div>
+<figcaption>Fictional course. Respiratory and autonomic complications require active surveillance. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Lawn et al., 2001">8</button></sup></figcaption>
+</figure>
+<p>See <a href="../respiratory-pump/">neuromuscular respiratory failure</a> for the arithmetic behind an apparently comfortable saturation.</p>
+<p><a class="continueCase" href="#callback">Call the admitting resident →</a></p>
+</section><section id="callback"><div class="topic">07 &nbsp; / &nbsp; Can we rule it out?</div><h2 id="callback-title">Can we rule it out?<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“No. We sampled the fluid on day two. He can’t walk independently and his cough is fading. ICU is assessing his airway now and neurology is starting treatment.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> ICU owns immediate reassessment and continuous monitoring. Record the next respiratory measurements with technique and time. Escalate any secretion, breathing, rhythm or pressure change immediately. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, van Doorn et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Lawn et al., 2001">8</button></sup></p>
+<p><a href="#call">Return to the call</a> · <a href="../../presentation/acute-weakness/#what-to-do-in-order">Acute weakness</a></p>
+</section><section id="rounds"><div class="topic">08 &nbsp; / &nbsp; On rounds</div><h2 id="rounds-title">Two uncomfortable results<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Protein is elevated with 30 white cells/µL. Is that reassuring?</summary>
+<p>No. It can satisfy the study definition while demanding investigation for infection or another inflammatory process. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Al-Hakem et al., 2023">3</button></sup></p>
+</details>
+<details>
+<summary>The early nerve study is equivocal too. Can he leave?</summary>
+<p>No. This tempo, lost ambulation and weakening cough dictate monitored care. Plan reassessment and repeat electrodiagnosis while evaluating alternatives. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, van Doorn et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Leonhard et al., 2019">2</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Gordon et al., 2001">5</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">09 &nbsp; / &nbsp; Terms used here</div><h2 id="glossary-title">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong><abbr title="Guillain-Barré Syndrome">GBS</abbr>.</strong> Guillain-Barré syndrome, an acute immune-mediated polyradiculoneuropathy.</p>
+<p><strong>AMAN.</strong> Acute motor axonal neuropathy. Nodal dysfunction can precede or occur without irreversible axon loss.</p>
+<p><strong>Temporal dispersion.</strong> A wider spread of arrival times among fibers contributing to one recorded response.</p>
+</section><section id="sources"><div class="topic">10 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Source notes<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>van Doorn et al. · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37814552/" target="_blank" rel="noopener noreferrer">European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain-Barré syndrome ↗</a></h4><p>EAN/PNS guideline. Diagnosis, indications and windows for treatment, respiratory risk and ICU assessment.</p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Leonhard et al. · 2019</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/31541214/" target="_blank" rel="noopener noreferrer">Diagnosis and management of Guillain-Barré syndrome in ten steps ↗</a></h4><p>Ten steps review. Steps 2–5 and 8 cover CSF, early electrodiagnosis, ICU triggers, therapy and monitoring. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6821638/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Al-Hakem et al. · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37076309/" target="_blank" rel="noopener noreferrer">CSF Findings in Relation to Clinical Characteristics, Subtype, and Disease Course in Patients With Guillain-Barré Syndrome ↗</a></h4><p>IGOS cohort. Methods define the CSF pattern. Results split observations by days from weakness onset. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10256127/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Neurology · correction · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37643890/" target="_blank" rel="noopener noreferrer">CSF Findings in Relation to Clinical Characteristics, Subtype, and Disease Course in Patients With Guillain-Barré Syndrome ↗</a></h4><p>Published correction to IGOS. Adds an institutional affiliation for Gerardo Gutiérrez-Gutiérrez. The timing comparison is unaffected. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12522449/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Gordon et al. · 2001</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/11405806/" target="_blank" rel="noopener noreferrer">Early electrodiagnostic findings in Guillain-Barré syndrome ↗</a></h4><p>First-week electrodiagnostic series. H-reflex findings and proportion meeting definite criteria in 31 patients.</p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Kokubun et al. · 2010</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/20855419/" target="_blank" rel="noopener noreferrer">Conduction block in acute motor axonal neuropathy ↗</a></h4><p>Serial motor studies in acute motor axonal neuropathy. Reversible block and axonal degeneration can occur along a spectrum.</p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Plasma Exchange and Sandoglobulin GBS Trial Group · 1997</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/9014908/" target="_blank" rel="noopener noreferrer">Randomised trial of plasma exchange, intravenous immunoglobulin, and combined treatments in Guillain-Barré syndrome. Plasma Exchange/Sandoglobulin Guillain-Barré Syndrome Trial Group ↗</a></h4><p>Randomized comparison in severe disease within two weeks. See Interpretation for sequential versus single therapy.</p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Lawn et al. · 2001</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/11405803/" target="_blank" rel="noopener noreferrer">Anticipating mechanical ventilation in Guillain-Barré syndrome ↗</a></h4><p>Retrospective severe GBS series. See the clinical and respiratory features associated with later mechanical ventilation.</p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>Rasminsky et al. · 1972</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/4647244/" target="_blank" rel="noopener noreferrer">Internodal conduction in undissected demyelinated nerve fibres ↗</a></h4><p>Original rat ventral root recordings. Numbered observations 3–8 cover saltatory slowing, internodal electrical properties and paired impulses.</p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>Dalman et al. · 1994</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/7839804/" target="_blank" rel="noopener noreferrer">Cardiac arrest in Guillain-Barré syndrome and the use of suxamethonium ↗</a></h4><p>Severe GBS with autonomic instability. Cardiac arrest after suxamethonium on repeat intubation. Case report, not an incidence estimate.</p></div></div><div class="ref" id="r11"><span class="refn">11</span><div><b>Feldman JM · 1990</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/2339807/" target="_blank" rel="noopener noreferrer">Cardiac arrest after succinylcholine administration in a pregnant patient recovered from Guillain-Barré syndrome ↗</a></h4><p>Case report after apparent recovery from GBS. The report does not define a safe waiting period.</p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>27 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

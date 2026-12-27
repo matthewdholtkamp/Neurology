@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“The shingles cleared months ago. Why does a shirt still hurt?” A cotton seam, a patch of numb skin and an experiment that changed what touch meant.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/neuropathic-pain/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>Why neuropathic pain persists · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>23</div>
+      <h1>Why neuropathic pain persists</h1>
+      <p>“The shingles cleared months ago. Why does a shirt still hurt?” A cotton seam, a patch of numb skin and an experiment that changed what touch meant.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~9 min read <span>·</span> 9 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/neuropathic-pain.svg" alt="An illustrative touch signal evokes more output from a relay after a change in excitability or inhibition.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Touch in sensitized skin · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Start</option><option value="signal">02 · Map</option><option value="mechanism">03 · Mechanism</option><option value="experiment">04 · Experiment</option><option value="evidence">05 · Study</option><option value="limit">06 · Choice</option><option value="return">07 · Recheck</option><option value="callback">08 · Callback</option><option value="rounds">09 · Rounds</option><option value="glossary">10 · Glossary</option><option value="sources">11 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>The shirt</a>
+      
+        
+        <a href="#signal"><span>02</span>A sensory map</a>
+      
+        <div class="navGroup">Physiology</div>
+        <a href="#mechanism"><span>03</span>Changed input</a>
+      
+        
+        <a href="#experiment"><span>04</span>Bypass the skin</a>
+      
+        
+        <a href="#evidence"><span>05</span>Treatment effect</a>
+      
+        
+        <a href="#limit"><span>06</span>Treatment choice</a>
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#return"><span>07</span>Dinner</a>
+      
+        
+        <a href="#callback"><span>08</span>Why the shirt hurts</a>
+      
+        
+        <a href="#rounds"><span>09</span>On rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>10</span>Terms</a>
+      
+        
+        <a href="#sources"><span>11</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../presentation/peripheral-neuropathy/#what-to-do-in-order">Peripheral nerve evaluation →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; The shirt</div><h2 id="call-title">“The shingles cleared months ago. Why does a shirt still hurt?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p><strong>Map the symptom before prescribing for it.</strong> Ask when the rash started, inspect the skin and compare touch and pin on both sides. Reassess new vesicles, changing distribution, systemic illness or a new neurologic deficit promptly. A previous episode of shingles is perfectly capable of coexisting with a second problem. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, CDC, 2024">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Finnerup et al., 2016">2</button></sup></p>
+<p>Four months ago the patient in Room 23 had a painful band of vesicles beneath his left shoulder blade and around his chest. The skin has healed. He now sleeps sitting forward because the back of the chair hurts. The first physician documented numbness. The second documented extreme sensitivity.</p>
+<p>He has managed to disappoint neither physician.</p>
+<p><a href="../../presentation/peripheral-neuropathy/#what-to-do-in-order">Peripheral nerve evaluation</a> · <a href="#callback">Jump to the callback</a></p>
+<p><a class="continueCase firstCase" href="#signal">Trace the seam →</a></p>
+</section><section id="signal"><div class="topic">02 &nbsp; / &nbsp; A sensory map</div><h2 id="signal-title">How can an area be numb and painful?<a class="headerlink" href="#signal" title="Permanent link">&para;</a></h2>
+<p>Ask him to outline the spontaneous burning first. On a separate drawing mark where a light moving contact hurts. Approach from unaffected skin and stop once the effect is clear. Compare sharpness with the other side using a safe disposable stimulus. Leave enough white space to draw a normal area. The patient has already spent several months testing the shirt. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Finnerup et al., 2016">2</button></sup></p>
+<figure class="plate" id="fig1">
+<div class="figtop"><span>Fig. 01</span><span>Fictional case</span></div>
+<h4>Three findings along one rib</h4>
+<div class="evidence"><div class="paired"><div><b>Loss</b>In the old rash territory he describes a less distinct point to pin than on the right.</div><div><b>Gain</b>A soft moving seam evokes burning along part of the same band. Between contacts an occasional electric jolt arrives on its own.</div></div></div>
+<figcaption>Sensory loss, evoked pain and spontaneous pain can coexist. The borders need not match exactly. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, CDC, 2024">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Finnerup et al., 2016">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Fong et al., 2014">3</button></sup></figcaption>
+</figure>
+<p>The CDC describes postherpetic neuralgia as pain persisting in the affected area more than 90 days after rash onset. The history and plausible distribution get us to possible neuropathic pain in the NeuPSIG framework. Reproducible sensory signs in that distribution strengthen the diagnosis to probable here. Confirmatory evidence of a relevant lesion or disease can raise confidence further. Even the highest grade cannot guarantee that every symptom in the neighborhood has the same cause. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, CDC, 2024">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Finnerup et al., 2016">2</button></sup></p>
+<p><a class="continueCase" href="#return">Check what matters to him at follow-up →</a></p>
+</section><section id="mechanism"><div class="topic">03 &nbsp; / &nbsp; Changed input</div><h2 id="mechanism-title">One damaged system can lose information and generate noise<a class="headerlink" href="#mechanism" title="Permanent link">&para;</a></h2>
+<p>Damage some sensory axons and fewer faithfully report a pin. Surviving or damaged afferents can become abnormally excitable. Changes in ion channel distribution can allow impulses to start somewhere along the injured pathway without the appropriate stimulus at the receptor. The brain receives a message from a familiar address with an exceptionally unreliable postmark. That is one explanation for spontaneous shocks. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Fong et al., 2014">3</button></sup></p>
+<p>A seam presents a different problem. Low-threshold mechanoreceptors still report movement of fabric. In the dorsal horn their effect depends on the excitability of the neurons receiving them, the interneurons they recruit and the strength of local inhibition. Repeated nociceptor input can depolarize postsynaptic cells enough to reduce magnesium block of NMDA receptors. Calcium entry then participates in changes that leave the circuit more responsive. Loss of inhibition can also expose previously ineffective inputs. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Fong et al., 2014">3</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Woolf CJ, 2011">6</button></sup></p>
+<figure class="plate" id="fig2">
+<div class="figtop"><span>Fig. 02</span><span>Working model</span></div>
+<h4>Keep the shirt identical</h4>
+<div class="switches" hidden><button type="button" aria-controls="variant0">Before injury</button><button type="button" aria-controls="variant1">Reduced input</button><button type="button" aria-controls="variant2">Amplified response</button></div><div aria-live="polite"><div id="variant0" class="variant"><b>Before injury</b><div class="law">Brush → touch</div><div class="result">Low-threshold afferents report motion. The contact is recognizable and innocuous.</div></div><div id="variant1" class="variant"><b>Reduced input</b><div class="law">Pin → less sharp</div><div class="result">Loss of functioning afferents degrades one kind of discrimination. Other inputs still arrive.</div></div><div id="variant2" class="variant"><b>Amplified response</b><div class="law">Brush → touch plus pain</div><div class="result">A surviving tactile signal now recruits a painful response. The fabric has undergone no relevant pharmacologic change.</div></div></div>
+<figcaption>Candidate mechanisms, which may coexist. The exam alone cannot establish a particular receptor change. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Fong et al., 2014">3</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Torebjörk et al., 1992">5</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Woolf CJ, 2011">6</button></sup></figcaption>
+</figure>
+</section><section id="experiment"><div class="topic">04 &nbsp; / &nbsp; Bypass the skin</div><h2 id="experiment-title">What if you never touch the skin?<a class="headerlink" href="#experiment" title="Permanent link">&para;</a></h2>
+<p>In 1983 Woolf showed that part of the increased excitability of a flexion reflex after peripheral injury arose in the spinal cord. A reflex is a convenient outcome for an animal experiment. It leaves open the rather important question of what the animal felt. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Woolf CJ, 1983">4</button></sup></p>
+<p>Torebjörk and colleagues had volunteers who could answer. Capsaicin produced intense pain, a relatively narrow zone of heat hypersensitivity and a wider area where stroking hurt. Why should the skin farther out care? During selective pressure block, loss of myelinated fiber conduction took away the mechanical hypersensitivity while unmyelinated fibers could still carry other components of the response. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Torebjörk et al., 1992">5</button></sup></p>
+<figure class="plate" id="fig3">
+<div class="figtop"><span>Fig. 03</span><span>Physiology · Comparison</span></div>
+<h4>One experiment further</h4>
+<div class="evidence"><div class="paired"><div><b>Stimulate in the nerve</b>A small electrical stimulus ordinarily produces a tactile percept referred to a particular patch of skin.</div><div><b>Change the state of that patch’s circuit</b>When the projected sensation lay in the mechanically hypersensitive region, the stimulus could now be painful.</div></div></div>
+<figcaption>Stimulation bypassed the cutaneous endings. A change confined to those endings has difficulty accounting for the result. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Torebjörk et al., 1992">5</button></sup></figcaption>
+</figure>
+<p>That is a much stronger argument for changed central processing than the sentence “his pain sounds central.” It also lasted on the order of hours in volunteers. Our patient has had months of symptoms after a viral injury. The experiment supplies a mechanism worth considering and leaves its relative contribution in him unresolved. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Torebjörk et al., 1992">5</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Woolf CJ, 2011">6</button></sup></p>
+</section><section id="evidence"><div class="topic">05 &nbsp; / &nbsp; Treatment effect</div><h2 id="evidence-title">What does a successful drug trial buy him?<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>In the 1998 gabapentin trial, 113 people received gabapentin and 116 received placebo. The investigators followed daily pain ratings over eight weeks. Read both ends of each line. The patients receiving active treatment still had quite a bit to discuss at the end. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Rowbotham et al., 1998">7</button></sup></p>
+<figure class="plate" id="fig4">
+<div class="figtop"><span>Fig. 04</span><span>Published observations</span></div>
+<h4>Mean pain on a 0–10 scale</h4>
+<div class="measure"><b>Gabapentin, start</b><span><i style="width:63%"></i></span><strong>6.3</strong></div><div class="measure alt"><b>Gabapentin, end</b><span><i style="width:42%"></i></span><strong>4.2</strong></div><div class="measure"><b>Placebo, start</b><span><i style="width:65%"></i></span><strong>6.5</strong></div><div class="measure alt"><b>Placebo, end</b><span><i style="width:60%"></i></span><strong>6.0</strong></div>
+<figcaption>Published intention-to-treat means. The crude declines are 2.1 and 0.5 points. Subtracting rounded means is descriptive arithmetic. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Rowbotham et al., 1998">7</button></sup></figcaption>
+</figure>
+<details class="dig evidence">
+<summary>How many people got at least halfway better in a different trial?</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/12707429/">Read the pregabalin study’s responder analysis.</a> <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, Dworkin et al., 2003">8</button></sup></p>
+<div class="paired">
+<div><b>Lower bar</b>At least 30% improvement in mean pain occurred in 63% with pregabalin and 25% with placebo.</div>
+<div><b>Higher bar</b>At least 50% improvement occurred in 50% and 20%, respectively.</div>
+</div>
+<p>These are proportions of people clearing a threshold. They cannot rank pregabalin against gabapentin across separate trials with different participants and endpoints. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Rowbotham et al., 1998">7</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Dworkin et al., 2003">8</button></sup></p>
+</details>
+</section><section id="limit"><div class="topic">06 &nbsp; / &nbsp; Treatment choice</div><h2 id="limit-title">Start with the chair<a class="headerlink" href="#limit" title="Permanent link">&para;</a></h2>
+<p>He wants to sit through dinner and sleep on his back. Ask about kidney function, falls, other sedatives, mood and prior medication trials. NICE lists amitriptyline, duloxetine, gabapentin or pregabalin as initial options for neuropathic pain outside trigeminal neuralgia. Individual contraindications, interactions, dosing adjustments and tolerability narrow that list. Localized pain and a wish to avoid oral drugs can prompt a discussion of topical capsaicin cream on healed skin. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, NICE, 2020">9</button></sup></p>
+<p>Arrange early contact after starting or changing treatment to check tolerability and titration. Agree in advance what counts as improvement. Switch thoughtfully if the first choice fails and taper when appropriate. Severe pain or major disruption of sleep and daily life also warrants considering specialist referral early. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, NICE, 2020">9</button></sup></p>
+</section><section id="return"><div class="topic">07 &nbsp; / &nbsp; Dinner</div><h2 id="return-title">He reports a five again<a class="headerlink" href="#return" title="Permanent link">&para;</a></h2>
+<p>At early review he still says five out of ten. He sat through two dinners this week. His wife adds that he nearly fell on the way to the bathroom. Until now the only adverse event field in the note said “tolerating.”</p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 05</span><span>Case recheck</span></div>
+<h4>Two outcomes worth recording</h4>
+<div class="evidence"><div class="paired"><div><b>Benefit</b>Longer contact with the chair and fewer interruptions at dinner.</div><div><b>Harm</b>New unsteadiness at night after starting treatment. Review dose, clearance, other sedatives and fall risk today.</div></div></div>
+<figcaption>A useful activity and a safety outcome can move in opposite directions. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, NICE, 2020">9</button></sup></figcaption>
+</figure>
+<p><a class="continueCase" href="#callback">Call him back →</a></p>
+</section><section id="callback"><div class="topic">08 &nbsp; / &nbsp; Why the shirt hurts</div><h2 id="callback-title">Why the shirt hurts<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“Some of the nerve signals are missing and some of the ones that get through now hurt. That explains how you can feel less of a pin and still hate that shirt. I’m glad dinner is easier. Let’s deal with the near fall before we increase anything.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> The prescriber reviews the new imbalance today and arranges reassessment after any change. Track the mapped area, sleep, one activity and adverse effects. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, NICE, 2020">9</button></sup></p>
+<p><a href="#call">Return to the call</a> · <a href="../../presentation/peripheral-neuropathy/#what-to-do-in-order">Peripheral nerve evaluation</a></p>
+</section><section id="rounds"><div class="topic">09 &nbsp; / &nbsp; On rounds</div><h2 id="rounds-title">Change one finding<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>A pin that usually hurts now hurts more. Is that allodynia?</summary>
+<p>That is hyperalgesia. The painful shirt is allodynia because the stimulus is ordinarily innocuous. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Woolf CJ, 2011">6</button></sup></p>
+</details>
+<details>
+<summary>The rash was on the left chest. Both feet now burn symmetrically. Same explanation?</summary>
+<p>Reopen localization. A length-dependent pattern calls for its own neuropathy assessment. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Finnerup et al., 2016">2</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">10 &nbsp; / &nbsp; Terms</div><h2 id="glossary-title">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>Ectopic discharge.</strong> An impulse arising at an abnormal site along a nerve.</p>
+<p><strong>Allodynia.</strong> Pain from a stimulus that ordinarily does not hurt.</p>
+<p><strong>Central sensitization.</strong> Increased responsiveness of central nociceptive neurons to normal or subthreshold input.</p>
+</section><section id="sources"><div class="topic">11 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Source notes<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>CDC · 2024</b><h4><a href="https://www.cdc.gov/shingles/hcp/clinical-signs/index.html" target="_blank" rel="noopener noreferrer">Clinical features of shingles ↗</a></h4><p>Clinical features and timing of postherpetic neuralgia. The clock starts at rash onset.</p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Finnerup et al. · 2016</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/27115670/" target="_blank" rel="noopener noreferrer">Neuropathic pain: an updated grading system for research and clinical practice ↗</a></h4><p>NeuPSIG grading system. See the flowchart and the authors’ caution about causal attribution. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4949003/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Fong et al. · 2014</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/25255013/" target="_blank" rel="noopener noreferrer">Pathophysiology of pain: a practical primer ↗</a></h4><p>Mechanisms review. Ectopic activity, peripheral sensitization and changes in spinal transmission.</p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Woolf CJ · 1983</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/6656869/" target="_blank" rel="noopener noreferrer">Evidence for a central component of post-injury pain hypersensitivity ↗</a></h4><p>Original animal study of flexion reflex excitability after injury. A physiologic endpoint.</p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Torebjörk et al. · 1992</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/1593489/" target="_blank" rel="noopener noreferrer">Central changes in processing of mechanoreceptive input in capsaicin-induced secondary hyperalgesia in humans ↗</a></h4><p>Human capsaicin, selective block and intraneural stimulation experiments. Read observations 1–4 in order.</p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Woolf CJ · 2011</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/20961685/" target="_blank" rel="noopener noreferrer">Central sensitization: implications for the diagnosis and treatment of pain ↗</a></h4><p>Review of central sensitization. Experimental findings and clinical inference are different levels of evidence. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3268359/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Rowbotham et al. · 1998</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/9846778/" target="_blank" rel="noopener noreferrer">Gabapentin for the treatment of postherpetic neuralgia: a randomized controlled trial ↗</a></h4><p>Randomized eight-week gabapentin trial in postherpetic neuralgia. Intention-to-treat mean scores and completion rates.</p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Dworkin et al. · 2003</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/12707429/" target="_blank" rel="noopener noreferrer">Pregabalin for the treatment of postherpetic neuralgia: a randomized, placebo-controlled trial ↗</a></h4><p>Placebo-controlled pregabalin study in postherpetic neuralgia. Responder thresholds and sleep outcomes.</p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>NICE · 2020</b><h4><a href="https://www.nice.org.uk/guidance/cg173/chapter/Recommendations" target="_blank" rel="noopener noreferrer">Neuropathic pain in adults (CG173) ↗</a></h4><p>NICE CG173. See initial choices, early review after changing treatment, switching and tapering in nonspecialist care.</p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>27 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

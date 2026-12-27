@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“The MRI is negative. Can I send him home?” What the eyes do while the scanner is still catching up.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/vestibulo-ocular-reflex/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>The vestibulo-ocular reflex and the dizzy patient · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>13</div>
+      <h1>The vestibulo-ocular reflex and the dizzy patient</h1>
+      <p>“The MRI is negative. Can I send him home?” What the eyes do while the scanner is still catching up.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~10 min read <span>·</span> 9 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/vestibulo-ocular-reflex.svg" alt="The head turns right. A matching leftward eye rotation keeps the target on the fovea.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Gaze stabilization · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Start</option><option value="signal">02 · Timing</option><option value="mechanism">03 · VOR gain</option><option value="evidence">04 · The experiment</option><option value="limit">05 · Hearing</option><option value="return">06 · Recheck</option><option value="callback">07 · Callback</option><option value="rounds">08 · Rounds</option><option value="glossary">09 · Glossary</option><option value="sources">10 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>A normal scan at hour six</a>
+      
+        
+        <a href="#signal"><span>02</span>Timing and triggers</a>
+      
+        <div class="navGroup">Physiology</div>
+        <a href="#mechanism"><span>03</span>Reflex gain</a>
+      
+        
+        <a href="#evidence"><span>04</span>The 2009 cohort</a>
+      
+        
+        <a href="#limit"><span>05</span>AICA stroke</a>
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#return"><span>06</span>Hearing and gaze</a>
+      
+        
+        <a href="#callback"><span>07</span>Can he leave?</a>
+      
+        
+        <a href="#rounds"><span>08</span>On rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>09</span>Terms used here</a>
+      
+        
+        <a href="#sources"><span>10</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../presentation/dizziness/#the-bedside-flow">Acute dizziness →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; A normal scan at hour six</div><h2 id="call-title">“The MRI is negative. Can I send him home?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p><strong>Keep him here and activate the stroke pathway now.</strong> He has ongoing spontaneous vertigo, direction-changing gaze-evoked nystagmus and severe gait instability. Get last known well, urgent stroke assessment and appropriate vascular imaging. Discuss repeat posterior fossa MRI with the stroke team if the first diffusion study is negative. Don’t wait for a second scan to assess treatment eligibility. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Edlow et al., 2023">1</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kattah et al., 2009">5</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Kim et al., 2022">7</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Prabhakaran et al., 2026">8</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Prabhakaran et al. · correction, 2026">9</button></sup></p>
+<p>He was walking normally at 5:45 a.m. The spinning began abruptly at 6 a.m. At noon he still needs two people to keep him upright. The radiologist sees no restricted diffusion. Turning his head makes everything worse. The intern has written “positional.”</p>
+<p><a href="../../presentation/dizziness/#the-bedside-flow">Acute dizziness</a> · <a href="#callback">Jump to the callback</a></p>
+<p><a class="continueCase firstCase" href="#signal">Decide which examination belongs here →</a></p>
+</section><section id="signal"><div class="topic">02 &nbsp; / &nbsp; Timing and triggers</div><h2 id="signal-title">Did movement start it or make it worse?<a class="headerlink" href="#signal" title="Permanent link">&para;</a></h2>
+<p>A person who is comfortable until rolling over and a person who has been vomiting for six hours both hate the idea of turning their head. Ask what happens <strong>between</strong> movements. Persistent symptoms at rest with spontaneous nystagmus put this patient in the acute vestibular syndrome pathway. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Edlow et al., 2023">1</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Kim et al., 2022">7</button></sup></p>
+<p><abbr title="Head-Impulse, Nystagmus, Test-of-Skew">HINTS</abbr> combines a head impulse, examination of nystagmus and a test of skew. Use it only in an appropriate continuously symptomatic patient with nystagmus and a trained examiner. Without nystagmus, assess gait severity and the neurologic exam. Brief triggered episodes need a positional assessment when safe. Untrained use is unreliable. If expertise is unavailable or the exam is unsafe or equivocal, escalate. A benign-looking <abbr title="Head-Impulse, Nystagmus, Test-of-Skew">HINTS</abbr> from an untrained examiner or a normal noncontrast CT cannot clear the posterior fossa. Never force a head impulse through a potentially injured neck. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Edlow et al., 2023">1</button></sup></p>
+<figure class="plate" id="fig1">
+<div class="figtop"><span>Fig. 01</span><span>Fictional case</span></div>
+<h4>What the trained examiner saw</h4>
+<div class="evidence"><div class="paired"><div><b>Looking modestly right</b>Right-beating horizontal nystagmus. The fast phase points right.</div><div><b>Looking modestly left</b>Now left-beating. This occurs well before extreme gaze. He still cannot walk alone.</div></div></div>
+<figcaption>Fictional bedside observations. Reversal with gaze is a central sign in this setting. Physiologic end-gaze beats can confuse the exam. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Edlow et al., 2023">1</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Kim et al., 2022">7</button></sup></figcaption>
+</figure>
+<p>The eye finding has already changed management. The other two maneuvers can help localize the problem. They don’t get a veto.</p>
+<p><a class="continueCase" href="#return">Hear the rest of his examination →</a></p>
+</section><section id="mechanism"><div class="topic">03 &nbsp; / &nbsp; Reflex gain</div><h2 id="mechanism-title">How to read while shaking your head<a class="headerlink" href="#mechanism" title="Permanent link">&para;</a></h2>
+<p>Hold a word still and turn your head slightly while reading it. Now hold your head still and move the word as quickly. The first task gets a remarkably good head start. Sensors attached to the skull can report that the world is about to slide across the retina before visual pursuit has much chance of fixing it. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Fetter M, 2007">2</button></sup></p>
+<p>Turn right. Relative endolymph motion deflects the cupula in each horizontal canal. Firing increases on the right and decreases on the left. Resting discharge gives both sides room to change. The difference drives the vestibular nuclei. The left abducens nucleus recruits the left lateral rectus and sends an internuclear signal through the medial longitudinal fasciculus to recruit the right medial rectus. Both eyes rotate left. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Fetter M, 2007">2</button></sup></p>
+<p>Before working the numbers, find the right ear on the drawing. Trace excitation across the midline to the left abducens nucleus. Find the branch that crosses back. Why send a signal back to the side it just came from?</p>
+<figure class="plate" id="fig2">
+<div class="figtop"><span>Fig. 02</span><span>Original circuit diagram</span></div>
+<h4>A right head turn drives both eyes left</h4>
+<button type="button" class="photo atlasPrint" aria-label="Enlarge horizontal vestibular circuit"><img loading="lazy" src="../../assets/clinical/horizontal-gaze-circuit.svg" alt="Right horizontal canal excites right vestibular nuclei. The signal crosses to left VI, driving the left lateral rectus. An interneuron crosses back in the MLF to right III for the right medial rectus."><span aria-hidden="true">⤢</span></button>
+<figcaption>Patient’s left is on the left. Read upward from 1. The second crossing uses the medial longitudinal fasciculus (MLF). Only the excitatory route is drawn. Antagonist inhibition is omitted. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Fetter M, 2007">2</button></sup></figcaption>
+</figure>
+<p>One motor nucleus pulls the left eye outward. The right eye must move inward by a comparable amount. A central lesion that interrupts the internuclear connection can uncouple the eyes, so check conjugacy before reducing the entire examination to a single gain. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Fetter M, 2007">2</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Kim et al., 2022">7</button></sup></p>
+<p>Call rightward velocity positive. In a simple horizontal model, <strong>gaze velocity in space = head velocity + eye velocity in the head</strong>. For a distant stationary target we want the sum close to zero. Report compensatory gain here as the magnitude of opposing eye velocity divided by head velocity. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Fetter M, 2007">2</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, MacDougall et al., 2009">4</button></sup></p>
+<figure class="plate" id="fig3">
+<div class="figtop"><span>Fig. 03</span><span>Working model</span></div>
+<h4>Hold the head turn at +150°/s</h4>
+<div class="switches" hidden><button type="button" aria-controls="variant0">Gain 1.0</button><button type="button" aria-controls="variant1">Gain 0.6</button><button type="button" aria-controls="variant2">Gain 0.2</button></div><div aria-live="polite"><div id="variant0" class="variant"><b>Gain 1.0</b><div class="law">+150 − 150 = 0°/s</div><div class="measure"><b>Head</b><span><i style="width:100%"></i></span><strong>150</strong></div><div class="measure alt"><b>Eye</b><span><i style="width:100%"></i></span><strong>150</strong></div><div class="result">The target stays put on the retina.</div></div><div id="variant1" class="variant"><b>Gain 0.6</b><div class="law">+150 − 90 = +60°/s</div><div class="measure"><b>Head</b><span><i style="width:100%"></i></span><strong>150</strong></div><div class="measure alt"><b>Eye</b><span><i style="width:60%"></i></span><strong>90</strong></div><div class="result">Gaze drifts right. A leftward correction can recover the target.</div></div><div id="variant2" class="variant"><b>Gain 0.2</b><div class="law">+150 − 30 = +120°/s</div><div class="measure"><b>Head</b><span><i style="width:100%"></i></span><strong>150</strong></div><div class="measure alt"><b>Eye</b><span><i style="width:20%"></i></span><strong>30</strong></div><div class="result">A larger error accumulates over the same interval.</div></div></div>
+<figcaption>Invented instantaneous angular velocities. Bars compare magnitudes in degrees per second. Video systems can calculate gain over a time window. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Fetter M, 2007">2</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, MacDougall et al., 2009">4</button></sup></figcaption>
+</figure>
+<p>At gain 0.6, sustaining that mismatch for 0.1 second would leave a 6° error. A real impulse accelerates and decelerates. The useful point is that a corrective saccade repays accumulated <strong>position</strong> error. If it occurs during the turn, the naked eye can miss it. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, MacDougall et al., 2009">4</button></sup></p>
+</section><section id="evidence"><div class="topic">04 &nbsp; / &nbsp; The 2009 cohort</div><h2 id="evidence-title">What the original head impulse proved<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>In 1988 Halmagyi and Curthoys had an unusually informative comparison group. Twelve patients had undergone unilateral vestibular neurectomy. Search coils measured eye and head motion. A rapid turn toward the operated side exposed corrective saccades. The authors knew which input had been cut. The ED seldom supplies this courtesy. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Halmagyi et al., 1988">3</button></sup></p>
+<p>In 2009 Kattah and colleagues asked a different question in 101 high-risk patients with acute vestibular syndrome. Before interpreting test accuracy, inspect the case mix. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kattah et al., 2009">5</button></sup></p>
+<figure class="plate" id="fig4">
+<div class="figtop"><span>Fig. 04</span><span>Published observations</span></div>
+<h4>Who entered the 2009 study?</h4>
+<div class="measure"><b>Ischemic stroke</b><span><i style="width:68.32%"></i></span><strong>69</strong></div><div class="measure alt"><b>Hemorrhage</b><span><i style="width:3.96%"></i></span><strong>4</strong></div><div class="measure"><b>Other central</b><span><i style="width:2.97%"></i></span><strong>3</strong></div><div class="measure alt"><b>Peripheral</b><span><i style="width:24.75%"></i></span><strong>25</strong></div>
+<figcaption>Counts out of 101. This selected referral population was enriched for central disease. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kattah et al., 2009">5</button></sup></figcaption>
+</figure>
+<p>Initial diffusion MRI missed 8 of 69 ischemic strokes (12%). Those eight negative scans were obtained 8–48 hours after onset. His scan at about six hours is earlier still. An early small brainstem lesion can be hard to resolve. The study supplies a reason to investigate discordance. It cannot tell us that this patient has a 12% chance of stroke. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kattah et al., 2009">5</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Kim et al., 2022">7</button></sup></p>
+<details class="dig evidence">
+<summary>Can a stroke cause a corrective saccade?</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/19762709/">Read the Results paragraph on lateral pontine stroke.</a> <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kattah et al., 2009">5</button></sup></p>
+<div class="paired">
+<div><b>One component</b>Three lateral pontine strokes had an abnormal impulse that suggested a peripheral lesion.</div>
+<div><b>Independent sign</b>Skew identified two of those three. A vertical refixation on alternate cover supplied another clue.</div>
+</div>
+<p>A single damaged pathway may sit inside a larger lesion. Include gaze testing, alignment and hearing even when the first maneuver seems satisfying. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kattah et al., 2009">5</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Tarnutzer et al., 2023">6</button></sup></p>
+</details>
+</section><section id="limit"><div class="topic">05 &nbsp; / &nbsp; AICA stroke</div><h2 id="limit-title">The ear has an arterial supply<a class="headerlink" href="#limit" title="Permanent link">&para;</a></h2>
+<p>In the acute vestibular syndrome with nystagmus, a normal horizontal impulse, direction-changing gaze-evoked nystagmus <strong>or</strong> skew makes the battery concerning. A central or equivocal result warrants stroke evaluation and confirmatory MRI/MRA. Check for new unilateral hearing loss as well. An anterior inferior cerebellar artery territory event can compromise labyrinthine perfusion and produce a very convincing peripheral deficit. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Edlow et al., 2023">1</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Tarnutzer et al., 2023">6</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Kim et al., 2022">7</button></sup></p>
+<p>A meta-analysis found lower sensitivity of <abbr title="Head-Impulse, Nystagmus, Test-of-Skew">HINTS</abbr> for <abbr title="Anterior Inferior Cerebellar Artery">AICA</abbr> than <abbr title="Posterior Inferior Cerebellar Artery">PICA</abbr> strokes. Adding a bedside hearing check (<abbr title="Head-Impulse, Nystagmus, Test-of-Skew">HINTS</abbr> Plus) helped. Compare ears and establish whether any asymmetry is new. This is why a newly deaf ear changes the interpretation of an apparently peripheral examination. A longstanding hearing aid deserves a baseline history. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Tarnutzer et al., 2023">6</button></sup></p>
+</section><section id="return"><div class="topic">06 &nbsp; / &nbsp; Hearing and gaze</div><h2 id="return-title">The impulse looks peripheral<a class="headerlink" href="#return" title="Permanent link">&para;</a></h2>
+<p>At 12:12 the examiner reports a catch-up saccade on rightward impulses, no clear skew and newly reduced hearing on the right. His wife confirms normal hearing yesterday.</p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 05</span><span>Case recheck</span></div>
+<h4>Read all the findings together</h4>
+<div class="evidence"><div class="paired"><div><b>One damaged reflex</b>Poor rightward compensation would fit a right peripheral vestibular deficit.</div><div><b>The rest of the patient</b>Direction reversal, severe imbalance and new hearing asymmetry require a central vascular evaluation.</div></div></div>
+<figcaption>Read the whole exam. A single convincing central sign is sufficient to escalate. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Edlow et al., 2023">1</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Tarnutzer et al., 2023">6</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Kim et al., 2022">7</button></sup></figcaption>
+</figure>
+<p>At hour six, urgent vascular imaging and stroke-team review for possible basilar occlusion take priority over waiting for another diffusion sequence. Continue serial exams and arrange follow-up imaging. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Edlow et al., 2023">1</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Kim et al., 2022">7</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Prabhakaran et al., 2026">8</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Prabhakaran et al. · correction, 2026">9</button></sup> His precise lesion is still an open question.</p>
+<p><a class="continueCase" href="#callback">Return the discharge call →</a></p>
+</section><section id="callback"><div class="topic">07 &nbsp; / &nbsp; Can he leave?</div><h2 id="callback-title">Can he leave?<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“No. His eyes change direction with gaze, his hearing has changed and he can’t walk safely. Early MRI can miss this. The stroke team needs to see him now.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> Stroke team reviews the vascular study immediately, sets repeat imaging timing and reassesses for any new diplopia, dysarthria, weakness or decline. Maintain fall precautions. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Edlow et al., 2023">1</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Kim et al., 2022">7</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Prabhakaran et al., 2026">8</button></sup></p>
+<p><a href="#call">Return to the call</a> · <a href="../../presentation/dizziness/#the-bedside-flow">Acute dizziness</a></p>
+</section><section id="rounds"><div class="topic">08 &nbsp; / &nbsp; On rounds</div><h2 id="rounds-title">Change the patient<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Ten seconds of vertigo only when rolling over and no symptoms now. HINTS?</summary>
+<p>No. Use the triggered episodic pathway and appropriate positional testing if safe. A normal impulse between spells has a different meaning. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Edlow et al., 2023">1</button></sup></p>
+</details>
+<details>
+<summary>The eyes rotate left at 120°/s during the same right turn. What is the gain?</summary>
+<p>120 divided by 150 gives 0.8. Residual gaze velocity is 30°/s to the right. This sample alone cannot localize the lesion. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Fetter M, 2007">2</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, MacDougall et al., 2009">4</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">09 &nbsp; / &nbsp; Terms used here</div><h2 id="glossary-title">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong><abbr title="Vestibulo-Ocular Reflex">VOR</abbr>.</strong> Vestibulo-ocular reflex. A rapid eye movement compensating for head motion.</p>
+<p><strong><abbr title="Head-Impulse, Nystagmus, Test-of-Skew">HINTS</abbr>.</strong> Head impulse, nystagmus and test of skew.</p>
+<p><strong><abbr title="Anterior Inferior Cerebellar Artery">AICA</abbr> and <abbr title="Posterior Inferior Cerebellar Artery">PICA</abbr>.</strong> Anterior inferior and posterior inferior cerebellar arteries. Their territories differ in how often vestibular input itself is impaired.</p>
+</section><section id="sources"><div class="topic">10 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Source notes<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>Edlow et al. · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37166022/" target="_blank" rel="noopener noreferrer">Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department ↗</a></h4><p>GRACE-3 recommendations 2–7. Select the syndrome, examiner and imaging strategy before interpreting a result.</p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Fetter M · 2007</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/17314478/" target="_blank" rel="noopener noreferrer">Vestibulo-ocular reflex ↗</a></h4><p>Review of bilateral canal coding, eye rotation and compensation.</p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Halmagyi et al. · 1988</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/3390028/" target="_blank" rel="noopener noreferrer">A clinical sign of canal paresis ↗</a></h4><p>Original search-coil validation after unilateral vestibular nerve section. Horizontal canal function was the target.</p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>MacDougall et al. · 2009</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/19805730/" target="_blank" rel="noopener noreferrer">The video head impulse test: diagnostic accuracy in peripheral vestibulopathy ↗</a></h4><p>Simultaneous video and magnetic search-coil comparison. See the Results on corrective movements during and after the impulse. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2890997/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Kattah et al. · 2009</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/19762709/" target="_blank" rel="noopener noreferrer">HINTS to diagnose stroke in the acute vestibular syndrome: three-step bedside oculomotor examination more sensitive than early MRI diffusion-weighted imaging ↗</a></h4><p>Prospective high-risk acute vestibular syndrome cohort. Patient selection, initial diffusion imaging and misleading head impulses. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4593511/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Tarnutzer et al. · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37038843/" target="_blank" rel="noopener noreferrer">Impact of Clinician Training Background and Stroke Location on Bedside Diagnostic Test Accuracy in the Acute Vestibular Syndrome - A Meta-Analysis ↗</a></h4><p>Meta-analysis of ten cohorts. See the territory analysis, hearing assessment and examiner training. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10524166/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Kim et al. · 2022</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/35367974/" target="_blank" rel="noopener noreferrer">Vascular vertigo and dizziness: Diagnostic criteria ↗</a></h4><p>Bárány Society diagnostic criteria. Central signs, vascular mechanisms and acute audiovestibular presentations. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9249306/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Prabhakaran et al. · 2026</b><h4><a href="https://doi.org/10.1161/str.0000000000000513" target="_blank" rel="noopener noreferrer">2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association ↗</a></h4><p>AHA/ASA acute stroke guideline. Emergency assessment and time-sensitive treatment pathways. <a href="https://pubmed.ncbi.nlm.nih.gov/41582814/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>Prabhakaran et al. · correction · 2026</b><h4><a href="https://doi.org/10.1161/str.0000000000000530" target="_blank" rel="noopener noreferrer">Correction to: 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association ↗</a></h4><p>2026 correction, pp. e53 and e55. Revised thrombectomy selection and imaging discussion. The false-negative MRI figures here come from Kattah, independent of those changes. <a href="https://pubmed.ncbi.nlm.nih.gov/42507797/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>27 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

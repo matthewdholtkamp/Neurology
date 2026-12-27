@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>Perfusion inside a compartment</title><desc>Muscle and vein share a confined space. Swelling compresses the thin-walled vein while a larger artery can remain patent.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<text x="300" y="47" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Pressure rises inside fascia</text>
+<path d="M80 197Q80 88 292 97Q510 74 520 210T344 371Q85 409 80 197Z" stroke="#80a3be" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="#142d42" />
+<path d="M172 141l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M199 141l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M226 141l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M253 141l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M280 141l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M307 141l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M334 141l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M361 141l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M388 141l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M415 141l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M442 141l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M172 165l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M199 165l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M226 165l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M253 165l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M280 165l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M307 165l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M334 165l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M361 165l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M388 165l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M415 165l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M442 165l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M172 302l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M199 302l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M226 302l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M253 302l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M280 302l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M307 302l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M334 302l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M361 302l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M388 302l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M415 302l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M442 302l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M172 326l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M199 326l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M226 326l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M253 326l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M280 326l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M307 326l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M334 326l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M361 326l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M388 326l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M415 326l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M442 326l13 -10" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="201" cy="231" r="52" fill="#0c1c2b" stroke="#ff9e80" stroke-width="10"/>
+<circle cx="201" cy="231" r="30" fill="#582e2d" stroke="none" stroke-width="2"/>
+<path d="M306 236Q369 207 462 229Q371 247 306 236Z" stroke="#7ce1d1" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="#0c1c2b" />
+<path d="M378 154V200" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
+<path d="M378 305V259" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
+<path d="M201 298V395" stroke="#ff9e80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M454 249L470 277V395" stroke="#7ce1d1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="160" y="431" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Patent artery</text>
+<text x="435" y="431" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Compressed vein</text>
+</svg>

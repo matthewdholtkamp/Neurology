@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“He just moved his arm. Are you sure?” Where a movement can start and when a determination must stop.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/neurologic-death/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>How do we know the brain is dead? · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>15</div>
+      <h1>How do we know the brain is dead?</h1>
+      <p>“He just moved his arm. Are you sure?” Where a movement can start and when a determination must stop.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~12 min read <span>·</span> 10 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/neurologic-death.svg" alt="Sensory input enters the cord. A local interneuron can recruit a motor axon without an intact route to the brain.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">A segmental motor circuit · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Start</option><option value="signal">02 · Observation</option><option value="mechanism">03 · Local circuits</option><option value="drive">04 · Breathing</option><option value="evidence">05 · The cases</option><option value="limit">06 · Prerequisites</option><option value="return">07 · Recheck</option><option value="callback">08 · Callback</option><option value="rounds">09 · Rounds</option><option value="glossary">10 · Glossary</option><option value="sources">11 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>A movement during evaluation</a>
+      
+        
+        <a href="#signal"><span>02</span>Witness account</a>
+      
+        <div class="navGroup">Physiology</div>
+        <a href="#mechanism"><span>03</span>Segmental circuits</a>
+      
+        
+        <a href="#drive"><span>04</span>Respiratory drive</a>
+      
+        
+        <a href="#evidence"><span>05</span>Movement cohorts</a>
+      
+        
+        <a href="#limit"><span>06</span>US adult criteria</a>
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#return"><span>07</span>Uncertain origin</a>
+      
+        
+        <a href="#callback"><span>08</span>Are you sure?</a>
+      
+        
+        <a href="#rounds"><span>09</span>On rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>10</span>Terms used here</a>
+      
+        
+        <a href="#sources"><span>11</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../neurocritical-care/brain-death/#rapid-approach">Adult determination checklist →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; A movement during evaluation</div><h2 id="call-title">“He just moved his arm. Are you sure?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p><strong>Pause the determination. Maintain support and call the qualified examiner to the bedside immediately.</strong> Describe the movement and what preceded it. If there is evidence of brain-mediated activity, the patient does not meet criteria. If its origin is uncertain, do not declare death. No ancillary study can overrule evidence of brain function. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button></sup></p>
+<p>This chapter concerns <strong>adults under the US 2023 consensus guideline with its published clarification</strong>. Use the current hospital checklist, applicable law and qualified personnel for every formal evaluation. The discussion here cannot establish death. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Neurology · correction, 2024">2</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Greer et al., 2020">6</button></sup></p>
+<p>Bed 15 has a catastrophic hemispheric hemorrhage with herniation. The team has explained why an evaluation might be appropriate. No determination has been made. During routine repositioning his right elbow flexes. His son sees it. The nurse sees it. The examiner is in another room.</p>
+<p><a href="../../neurocritical-care/brain-death/#rapid-approach">Adult determination checklist</a> · <a href="#callback">Jump to the callback</a></p>
+<p><a class="continueCase firstCase" href="#signal">Record what they saw →</a></p>
+</section><section id="signal"><div class="topic">02 &nbsp; / &nbsp; Witness account</div><h2 id="signal-title">What belongs in the note?<a class="headerlink" href="#signal" title="Permanent link">&para;</a></h2>
+<p>Start by acknowledging it. “I saw his arm move too” is useful to a family who may now be wondering whether anyone else was watching. Ask who saw the onset, which joints moved in which order, whether a command preceded it, and whether the eyes, face or breathing changed. Preserve uncertainty. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Ropper AH, 1984">3</button></sup></p>
+<figure class="plate" id="fig1">
+<div class="figtop"><span>Fig. 01</span><span>Fictional case</span></div>
+<h4>Two descriptions of the same event</h4>
+<div class="evidence"><div class="paired"><div><b>Observation</b>During a turn the right elbow bent and the hand rose toward the chest, then returned. Nobody was giving a command.</div><div><b>Inference to withhold</b>“He reached for his tube.” The endpoint of a moving hand supplies no information about intent by itself.</div></div></div>
+<figcaption>Fictional event. A secondhand description is insufficient to certify a spinal origin. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Ropper AH, 1984">3</button></sup></figcaption>
+</figure>
+<p>Do not try to reproduce a dramatic movement by disconnecting a ventilator or manipulating oxygen delivery. Continue ordinary care. The examiner must determine what is safe and interpretable under the formal protocol. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button></sup></p>
+<p><a class="continueCase" href="#return">See what the examiner could establish →</a></p>
+</section><section id="mechanism"><div class="topic">03 &nbsp; / &nbsp; Segmental circuits</div><h2 id="mechanism-title">How can a cord move an arm?<a class="headerlink" href="#mechanism" title="Permanent link">&para;</a></h2>
+<p>Follow a sensory volley into a spinal segment. Primary afferents contact interneurons. Interneurons can excite one group of motor neurons and inhibit its antagonist. Connections across segments can recruit several joints. Motor axons still reach the neuromuscular junction, where muscle action potentials can release calcium and produce force. None of those local synapses requires a fresh instruction from the frontal lobe. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Ropper AH, 1984">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Saposnik et al., 2000">4</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Ko HY, 2018">8</button></sup></p>
+<p>What the brain normally contributes includes continuous adjustment of excitability. Remove descending input and the balance of facilitation and inhibition changes. Some circuits can be silent while others respond. Timing and shape vary. The movement can look organized because spinal connectivity is organized. The precise generator of many reported patterns remains uncertain. Organization alone cannot locate the source. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Saposnik et al., 2000">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kim et al., 2020">5</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Ko HY, 2018">8</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Jain et al., 2005">9</button></sup></p>
+<p>Predict what each observation changes. The question is whether the determination may proceed.</p>
+<figure class="plate" id="fig2">
+<div class="figtop"><span>Fig. 02</span><span>Working model</span></div>
+<h4>Change the observation</h4>
+<div class="switches" hidden><button type="button" aria-controls="variant0">Clear spinal reflex</button><button type="button" aria-controls="variant1">Uncertain arm movement</button><button type="button" aria-controls="variant2">Reproducible command response</button></div><div aria-live="polite"><div id="variant0" class="variant"><b>Clear spinal reflex</b><div class="law">Local circuit identified</div><div class="result">If the qualified examiner can establish a spinal origin, the movement alone need not prevent the rest of a valid evaluation.</div></div><div id="variant1" class="variant"><b>Uncertain arm movement</b><div class="law">Origin unresolved</div><div class="result">Defer determination. If uncertainty persists, the guideline requires appropriate ancillary testing after prerequisites and the fullest possible clinical assessment.</div></div><div id="variant2" class="variant"><b>Reproducible command response</b><div class="law">Brain function present</div><div class="result">Stop. Criteria are not met. An ancillary test cannot reverse this observation.</div></div></div>
+<figcaption>These are decision branches for an expert assessment. The drawing and the movement description cannot classify the patient. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button></sup></figcaption>
+</figure>
+<p>This is different from <a href="../post-arrest-brain/">predicting recovery after cardiac arrest</a>. A very poor forecast, prolonged coma or extensive injury on imaging cannot substitute for the determination of death. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Greer et al., 2020">6</button></sup></p>
+</section><section id="drive"><div class="topic">04 &nbsp; / &nbsp; Respiratory drive</div><h2 id="drive-title">What does the ventilator tell us?<a class="headerlink" href="#drive" title="Permanent link">&para;</a></h2>
+<p>Respiratory drive is a useful example of the difference between a movement and its generator. Metabolism produces CO₂. CO₂ crosses into the central nervous system, and the resulting change in hydrogen ion concentration contributes to the drive to breathe. A valid formal apnea assessment asks whether the patient initiates a breath despite a specified hypercarbic and acidemic stimulus. It requires qualified supervision, prerequisites, arterial samples and safety stops. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button></sup></p>
+<figure class="plate" id="fig3">
+<div class="figtop"><span>Fig. 03</span><span>Physiology · Comparison</span></div>
+<h4>Two ways to be wrong at the ventilator</h4>
+<div class="evidence"><div class="paired"><div><b>The machine counts a breath</b>Circuit leaks or cardiac oscillations can trigger a ventilator. The team must establish whether there was an actual respiratory effort.</div><div><b>The machine counts none</b>A low CO₂ stimulus, paralysis or a disconnected motor pathway can prevent an observable breath. Silence on the display cannot establish apnea under test conditions.</div></div></div>
+<figcaption>Teaching comparison only. A genuine spontaneous breath excludes the diagnosis. Unsafe or uninterpretable testing requires the formal pathway. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Greer et al., 2020">6</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Noujeim et al., 2013">10</button></sup></figcaption>
+</figure>
+<p>Noujeim and colleagues reported a patient whose cardiac oscillations triggered the ventilator. Airway pressure and flow changed with the heartbeat, and the machine obligingly delivered breaths. Have the team examine the waveforms against the ECG and the patient. A synchrony clue prompts investigation. It cannot certify absence of drive. <sup><button class="cite" type="button" data-ref="10" aria-label="Source 10, Noujeim et al., 2013">10</button></sup></p>
+<p>If high cervical injury makes the respiratory motor pathway uninterpretable, the absence of chest excursion may tell us more about the cord than the medulla. That is the mirror image of the arm problem. A functioning cord can produce movement, and a damaged cord can hide drive. The examiner has to account for both. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Greer et al., 2020">6</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Jain et al., 2005">9</button></sup></p>
+</section><section id="evidence"><div class="topic">05 &nbsp; / &nbsp; Movement cohorts</div><h2 id="evidence-title">What the historical cases establish<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>The 1968 Harvard report framed the problem around irreversible coma. Clinical practice has since acquired much more exact requirements. In 1984 Ropper described five patients with dramatic arm flexion toward the chest. Those movements followed ventilator removal or occurred during apnea testing. Our patient was being turned. It supplies no bedside shortcut for identifying the next one. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Ropper AH, 1984">3</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Harvard Medical School Ad Hoc Committee, 1984">7</button></sup></p>
+<p>Later investigators started with people who met criteria and asked how many showed movements. Read the direction of that question carefully.</p>
+<figure class="plate" id="fig4">
+<div class="figtop"><span>Fig. 04</span><span>Published observations</span></div>
+<h4>Movement in two selected cohorts</h4>
+<div class="measure"><b>15 of 38</b><span><i style="width:39.47%"></i></span><strong>39%</strong></div><div class="measure alt"><b>74 of 436</b><span><i style="width:16.97%"></i></span><strong>17%</strong></div>
+<figcaption>Saposnik and colleagues above, Kim and colleagues below. Proportion with spontaneous or reflex movement in each cohort. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Saposnik et al., 2000">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kim et al., 2020">5</button></sup></figcaption>
+</figure>
+<p>The estimates differ. The cohorts, ascertainment and circumstances need not match. Neither group started with undiagnosed people who moved an arm. We cannot invert these fractions to estimate the chance that the man in Bed 15 is dead. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Saposnik et al., 2000">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kim et al., 2020">5</button></sup></p>
+<details class="dig evidence">
+<summary>Do all 74 movements represent the same phenomenon?</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/32193902/">In the Results, look for the subdivision of the 74 patients.</a> <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kim et al., 2020">5</button></sup></p>
+<div class="paired">
+<div><b>One category</b>45 had reflex movements only and 18 had spontaneous movements only.</div>
+<div><b>Both categories</b>11 had both. Counting them in each single category would inflate the total.</div>
+</div>
+<p>The unit is a patient. A person can have several patterns. No pattern in this cohort removes the need to investigate an ambiguous response in our patient. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kim et al., 2020">5</button></sup></p>
+</details>
+</section><section id="limit"><div class="topic">06 &nbsp; / &nbsp; US adult criteria</div><h2 id="limit-title">What must be true before an exam counts?<a class="headerlink" href="#limit" title="Permanent link">&para;</a></h2>
+<p>First establish the known mechanism, permanence and compatible imaging of a catastrophic injury. Allow the required observation period. Verify temperature and hemodynamic prerequisites, exclude drug effects and paralysis, and address major metabolic confounders. For prior core temperature <strong>≤35.5°C</strong>, wait at least <strong>24 hours after rewarming to ≥36°C</strong> before evaluation. Apply any additional required intervals. Hypothermia also delays drug clearance. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Neurology · correction, 2024">2</button></sup></p>
+<p>In adults maintain <strong>SBP ≥100 and MAP ≥75 mm Hg</strong>, adjusted for the patient’s usual pressure when appropriate. The corrected checklist requires pentobarbital <strong>below 5 µg/mL</strong> if given. Check other CNS depressant levels when available and exclude an effect on the exam. Allow at least five half-lives for those agents, longer with kidney or liver dysfunction, obesity or prior hypothermia. Suspected overdose needs toxicology input. A stopwatch cannot exclude intoxication. Ancillary testing cannot bypass hypothermia or high sedative levels. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Neurology · correction, 2024">2</button></sup></p>
+<p>A valid clinical determination requires coma without brain-mediated responses, absent required brainstem reflexes and demonstration of apnea under prescribed conditions. Qualified clinicians perform all components possible, including formal apnea testing when safe. A ventilator display alone cannot demonstrate the absence of respiratory drive. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button></sup></p>
+<p><strong>Read the adult apnea result as a conjunction.</strong> With no chronic CO₂ retention, require no respiratory effort, arterial pH &lt;7.30, PaCO₂ ≥60 mm Hg <strong>and</strong> a rise ≥20 mm Hg from the pretest baseline. With known chronic retention, use the known elevated premorbid baseline for the rise. If chronic retention is suspected and that baseline is unknown, use the pretest value and also obtain required ancillary testing if the apnea findings otherwise qualify. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button></sup></p>
+<p>Stop for any spontaneous breath. Abort for pressure below either required minimum despite support, progressive desaturation below 85% or an arrhythmia with hemodynamic instability. An incomplete test cannot count as proof of apnea. Follow the full protocol for prerequisites, repeat testing, ancillary indications and <abbr title="Extracorporeal Membrane Oxygenation">ECMO</abbr>. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Neurology · correction, 2024">2</button></sup></p>
+<p>When an indicated ancillary test is necessary, US options include conventional four-vessel catheter angiography, appropriate radionuclide perfusion studies and, in adults, transcranial Doppler. EEG samples cortical electrical activity and cannot evaluate all brainstem function. EEG, <abbr title="CT Angiography">CTA</abbr> and MRI/MRA are unacceptable substitutes under this guideline. An equivocal ancillary result cannot support declaration. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button></sup></p>
+</section><section id="return"><div class="topic">07 &nbsp; / &nbsp; Uncertain origin</div><h2 id="return-title">The examiner returns<a class="headerlink" href="#return" title="Permanent link">&para;</a></h2>
+<p>The examiner reviews the event and prerequisites. There is no convincing response to a command, but the origin of the arm movement remains unclear. There is no qualifying determination.</p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 05</span><span>Case recheck</span></div>
+<h4>What has actually changed?</h4>
+<div class="evidence"><div class="paired"><div><b>Before review</b>The nurse witnessed an unexplained movement. The evaluation paused.</div><div><b>After review</b>The examiner still cannot certify its origin. The team documents the limitation and reviews the indicated ancillary pathway.</div></div></div>
+<figcaption>Absence of proof that the movement was purposeful does not establish that it was spinal. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button></sup></figcaption>
+</figure>
+<p>The family hears the uncertainty now. Support continues. The qualified team will complete every safely assessable component and arrange an accepted ancillary study if the indication persists and all prerequisites are met. The case ends before any result. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button></sup></p>
+<p><a class="continueCase" href="#callback">Speak to his son →</a></p>
+</section><section id="callback"><div class="topic">08 &nbsp; / &nbsp; Are you sure?</div><h2 id="callback-title">Are you sure?<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“You saw his arm move. Sometimes the spinal cord can produce that movement. We haven’t established where his came from. We have stopped the determination, and we’ll explain the next assessment before we go ahead.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> The responsible examiner documents the observation, unresolved component and plan now. Report any further movement, breathing effort or change in examination immediately. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button></sup></p>
+<p><a href="#call">Return to the call</a> · <a href="../../neurocritical-care/brain-death/#rapid-approach">Adult determination checklist</a></p>
+</section><section id="rounds"><div class="topic">09 &nbsp; / &nbsp; On rounds</div><h2 id="rounds-title">Two reasons to stop<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Can a perfusion study settle a reproducible response to command?</summary>
+<p>No. Brain-mediated activity precludes the determination. Do not order an ancillary study to override it. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button></sup></p>
+</details>
+<details>
+<summary>The patient is warm now, but was 34°C twelve hours ago. Is a normal temperature enough?</summary>
+<p>No. Verify the time of rewarming to at least 36°C and observe the minimum 24-hour interval from that point, plus all other prerequisites. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Greer et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Neurology · correction, 2024">2</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">10 &nbsp; / &nbsp; Terms used here</div><h2 id="glossary-title">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong><abbr title="Brain Death / Death by Neurologic Criteria">BD/DNC</abbr>.</strong> Brain death or death by neurologic criteria.</p>
+<p><strong>Ancillary test.</strong> A guideline-accepted study used for a specific limitation of the clinical determination.</p>
+<p><strong>Spinal reflex.</strong> A motor response that can be mediated within the spinal cord.</p>
+</section><section id="sources"><div class="topic">11 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Source notes<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>Greer et al. · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37821233/" target="_blank" rel="noopener noreferrer">Pediatric and Adult Brain Death/Death by Neurologic Criteria Consensus Guideline ↗</a></h4><p>US 2023 multisociety consensus guideline. Use the final version. Read prerequisites, motor responses, apnea testing and indications for ancillary testing together. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10791061/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Neurology · correction · 2024</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/38175986/" target="_blank" rel="noopener noreferrer">Pediatric and Adult Brain Death/Death by Neurologic Criteria Consensus Guideline: Report of the AAN Guidelines Subcommittee, AAP, CNS, and SCCM ↗</a></h4><p>Clarification of the published-ahead-of-print version. Check the corrected drug prerequisite in the checklist, including pentobarbital and delayed elimination. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11383867/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Ropper AH · 1984</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/6540387/" target="_blank" rel="noopener noreferrer">Unusual spontaneous movements in brain-dead patients ↗</a></h4><p>Five patients with striking arm movements. Description only. Do not reproduce the circumstances of this historical observation.</p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Saposnik et al. · 2000</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/10636153/" target="_blank" rel="noopener noreferrer">Spontaneous and reflex movements in brain death ↗</a></h4><p>Prospective standardized examination of 38 patients already meeting criteria. Results describe movement frequency and patterns.</p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Kim et al. · 2020</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/32193902/" target="_blank" rel="noopener noreferrer">Reflex and Spontaneous Movements in Adult Patients during the Process of Determining Brain Death in Korea ↗</a></h4><p>Multicenter adult cohort. Results distinguish reflex, spontaneous and combined movement patterns among 436 patients. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7086084/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Greer et al. · 2020</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/32761206/" target="_blank" rel="noopener noreferrer">Determination of Brain Death/Death by Neurologic Criteria: The World Brain Death Project ↗</a></h4><p>World Brain Death Project. International background. Actual requirements depend on jurisdiction.</p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Harvard Medical School Ad Hoc Committee · 1984</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/6376839/" target="_blank" rel="noopener noreferrer">Landmark article Aug 5, 1968: A definition of irreversible coma. Report of the Ad Hoc Committee of the Harvard Medical School to examine the definition of brain death ↗</a></h4><p>Reprint of the 1968 Harvard committee report. Historical language and context only.</p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Ko HY · 2018</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/30402418/" target="_blank" rel="noopener noreferrer">Revisit Spinal Shock: Pattern of Reflex Evolution during Spinal Shock ↗</a></h4><p>Review of spinal circuit excitability after loss of descending influence. Mechanistic analogy only. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6218357/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>Jain et al. · 2005</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/16174880/" target="_blank" rel="noopener noreferrer">Brain death-associated reflexes and automatisms ↗</a></h4><p>Review of reported movements and mechanisms. Precise generators remain uncertain for many complex patterns.</p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>Noujeim et al. · 2013</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/23968440/" target="_blank" rel="noopener noreferrer">Ventilator auto-cycling from cardiogenic oscillations: case report and review of literature ↗</a></h4><p>Case report of cardiogenic ventilator auto-triggering and apparent respiration. A mechanism to investigate, never a determination criterion.</p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>27 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

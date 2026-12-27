@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“He moves the most when his Parkinson medicine is working. How does that make sense?” Follow the medication clock, then try to explain what happens when a surgeon interrupts an output nucleus.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/basal-ganglia/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>The basal ganglia · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>26</div>
+      <h1>The basal ganglia</h1>
+      <p>“He moves the most when his Parkinson medicine is working. How does that make sense?” Follow the medication clock, then try to explain what happens when a surgeon interrupts an output nucleus.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~10 min read <span>·</span> 10 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/basal-ganglia.svg" alt="Direct, indirect and hyperdirect pathways converge on inhibitory output to the thalamus.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Three routes through the basal ganglia · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Start</option><option value="signal">02 · Clock</option><option value="mechanism">03 · Circuit</option><option value="experiment">04 · Evidence</option><option value="evidence">05 · Study</option><option value="limit">06 · Limits</option><option value="return">07 · Recheck</option><option value="callback">08 · Callback</option><option value="rounds">09 · Rounds</option><option value="glossary">10 · Glossary</option><option value="sources">11 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>Too much movement</a>
+      
+        
+        <a href="#signal"><span>02</span>Dose timing</a>
+      
+        <div class="navGroup">Physiology</div>
+        <a href="#mechanism"><span>03</span>Two inhibitions</a>
+      
+        
+        <a href="#experiment"><span>04</span>Two mouse papers</a>
+      
+        
+        <a href="#evidence"><span>05</span>The operation</a>
+      
+        
+        <a href="#limit"><span>06</span>The paradox</a>
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#return"><span>07</span>Second cycle</a>
+      
+        
+        <a href="#callback"><span>08</span>The answer</a>
+      
+        
+        <a href="#rounds"><span>09</span>On rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>10</span>Terms</a>
+      
+        
+        <a href="#sources"><span>11</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../movement-disorder/#parkinson-disease-motor-fluctuations-choosing-the-adjunct">Parkinson motor fluctuations →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; Too much movement</div><h2 id="call-title">“He moves the most when his Parkinson medicine is working. How does that make sense?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p><strong>Identify the movement and verify actual dose times before changing levodopa.</strong> Preserve the patient’s individualized schedule while arranging specialist review. Sudden severe generalized movements, fever, confusion, new focal signs or impaired swallowing deserve urgent assessment. Abruptly withholding dopaminergic therapy can create a second emergency. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Gupta et al., 2024">1</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, NICE, 2017">9</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Veilleux Carpentier et al., 2026">10</button></sup></p>
+<p>At breakfast the man in Bed 26 needs two hands to get a spoon to his mouth. An hour after his usual levodopa he is eating unaided. His left shoulder rolls, his head drifts sideways and a foot makes a small excursion under the tray.</p>
+<p>The nurse asks if the medication is working. He has a mouthful of eggs, which is already a fairly useful answer.</p>
+<p><a href="../../movement-disorder/#parkinson-disease-motor-fluctuations-choosing-the-adjunct">Parkinson motor fluctuations</a> · <a href="#callback">Jump to the callback</a></p>
+<p><a class="continueCase firstCase" href="#signal">Put his breakfast on the dose chart →</a></p>
+</section><section id="signal"><div class="topic">02 &nbsp; / &nbsp; Dose timing</div><h2 id="signal-title">How can moving more mean doing better?<a class="headerlink" href="#signal" title="Permanent link">&para;</a></h2>
+<p>Separate what he intends to do from what else moves along with it. Record reach, hand opening, rising and gait when safe. Then describe the other movement. Is it flowing and irregular, a repetitive leg movement or a sustained painful posture? Ask the family when they see it relative to benefit. A short consented video can rescue a consultation scheduled for exactly the wrong twenty minutes. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Gupta et al., 2024">1</button></sup></p>
+<figure class="plate" id="fig1">
+<div class="figtop"><span>Fig. 01</span><span>Fictional case</span></div>
+<h4>One observed dose cycle</h4>
+<div class="evidence"><div class="paired"><div><b>Before his dose</b>Small slow reaches. He needs help with the tray and describes painful curling of his toes on waking.</div><div><b>Best hand function</b>Reaches become larger and quicker. The new shoulder and neck movements are irregular and mobile.</div></div></div>
+<figcaption>These observations suggest more than one medication state. A clock time alone cannot identify a peak. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Gupta et al., 2024">1</button></sup></figcaption>
+</figure>
+<p>Ask which disability bothers him. The team sees the shoulder. He remembers how long it took to get the spoon out of the oatmeal.</p>
+<p><a class="continueCase" href="#return">See the second dose cycle →</a></p>
+</section><section id="mechanism"><div class="topic">03 &nbsp; / &nbsp; Two inhibitions</div><h2 id="mechanism-title">Start at the exit and work backward<a class="headerlink" href="#mechanism" title="Permanent link">&para;</a></h2>
+<figure class="plate" id="fig2">
+<div class="figtop"><span>Fig. 02</span><span>Teaching atlas</span></div>
+<h4>Find the two pallidal segments</h4>
+<button type="button" class="photo atlasPrint" aria-label="Enlarge illustration"><img loading="lazy" src="../../assets/clinical/pallidal-sections.png" alt="Two coronal diagrams. Striatum and external and internal pallidum appear on the left plate, subthalamic nucleus and substantia nigra on the right."><span aria-hidden="true">⤢</span></button>
+<figcaption>Look medial to the striatum for GPe and GPi. The right panel is a different plane. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, DeLong et al., 2007">2</button></sup> <a href="https://commons.wikimedia.org/wiki/File:Basal-ganglia-coronal-sections-large.png">Andrew Gillies (Anaru)</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · Unmodified.</figcaption>
+</figure>
+<p>The internal segment of the globus pallidus, GPi, and the substantia nigra pars reticulata are major output stations. Many output neurons fire at rest and release GABA onto their targets. A thalamic neuron receiving this input lives under ongoing inhibition. Reduce the output and another excitatory input may now get a response. Removing an inhibition is called disinhibition. It supplies an opportunity. Somebody still has to supply the excitation. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, DeLong et al., 2007">2</button></sup></p>
+<p>Now trace three routes from cortex. On the direct route, cortex excites a striatal projection neuron that inhibits GPi. On the classical indirect route, the striatum inhibits external pallidum, GPe. GPe ordinarily inhibits the subthalamic nucleus, STN. Release STN and its glutamatergic projection can drive GPi harder. A faster hyperdirect route goes from cortex to STN, bypassing the striatal detour. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, DeLong et al., 2007">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Nambu et al., 2002">3</button></sup></p>
+<figure class="plate" id="fig3">
+<div class="figtop"><span>Fig. 03</span><span>Working model</span></div>
+<h4>Count the inhibitory synapses</h4>
+<div class="switches" hidden><button type="button" aria-controls="variant0">Direct</button><button type="button" aria-controls="variant1">Indirect</button><button type="button" aria-controls="variant2">Hyperdirect</button></div><div aria-live="polite"><div id="variant0" class="variant"><b>Direct</b><div class="law">Striatum ⊣ GPi ⊣ thalamus</div><div class="result">More direct pathway activity can reduce inhibitory output to a particular thalamic target.</div></div><div id="variant1" class="variant"><b>Indirect</b><div class="law">Striatum ⊣ GPe ⊣ STN → GPi</div><div class="result">STN is released from inhibition. Its excitation can increase inhibitory output to the thalamus.</div></div><div id="variant2" class="variant"><b>Hyperdirect</b><div class="law">Cortex → STN → GPi</div><div class="result">A short excitatory route can recruit inhibitory output rapidly, before the longer routes have finished.</div></div></div>
+<figcaption>Arrows indicate excitation and blunt ends inhibition. Signs show a change with other inputs held fixed. Real pathways branch, interact and vary over time. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, DeLong et al., 2007">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Nambu et al., 2002">3</button></sup></figcaption>
+</figure>
+<p>Dopamine from substantia nigra pars compacta tends to facilitate D1-expressing direct pathway neurons and reduce excitability in D2-expressing indirect pathway neurons in the basic model. Lose dopamine and both changes can favor stronger inhibitory output. That helps predict difficulty initiating and scaling movement. It does a considerably worse job of predicting which shoulder will roll forty minutes after breakfast. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Gupta et al., 2024">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, DeLong et al., 2007">2</button></sup></p>
+</section><section id="experiment"><div class="topic">04 &nbsp; / &nbsp; Two mouse papers</div><h2 id="experiment-title">Does one pathway wait politely for the other?<a class="headerlink" href="#experiment" title="Permanent link">&para;</a></h2>
+<p>In 2010 Kravitz and colleagues drove identified populations in mice. Activating the indirect pathway produced freezing and less movement. Driving the direct pathway increased movement and alleviated several motor deficits in a parkinsonian model. This is a powerful way to ask what a population can cause when recruited experimentally. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Kravitz et al., 2010">4</button></sup></p>
+<p>Cui and colleagues asked what the populations actually do around ordinary action initiation. Signals from both increased around movement. How could opposing pathways be active together? Imagine reaching for the spoon while leaving the cup alone. Activity in one collection of channels could facilitate the selected action while activity elsewhere constrains competitors. Population recordings also average across cells and across time. The appealing story about the cup remains a hypothesis. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Nambu et al., 2002">3</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Cui et al., 2013">5</button></sup></p>
+<figure class="plate" id="fig4">
+<div class="figtop"><span>Fig. 04</span><span>Physiology · Comparison</span></div>
+<h4>Two experiments, two verbs</h4>
+<div class="evidence"><div class="paired"><div><b>Drive</b>An intervention imposed on a population changes behavior. It establishes causal leverage under those conditions.</div><div><b>Record</b>Activity in both populations precedes movements. Shared timing does not imply identical effects at every target.</div></div></div>
+<figcaption>Both studies were in mice. Neither recorded this patient’s dyskinesia. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Kravitz et al., 2010">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Cui et al., 2013">5</button></sup></figcaption>
+</figure>
+</section><section id="evidence"><div class="topic">05 &nbsp; / &nbsp; The operation</div><h2 id="evidence-title">Why would making a lesion improve movement?<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>Laitinen’s 1992 report revived an operation developed decades earlier by Leksell. In 1999 de Bie and colleagues randomized 37 patients with advanced Parkinson disease to early or deferred unilateral pallidotomy. Look at the motor examination during the OFF state six months later. Lower scores are better. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Laitinen et al., 1992">6</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, de Bie et al., 1999">7</button></sup></p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 05</span><span>Published observations</span></div>
+<h4>Median OFF motor scores</h4>
+<div class="measure"><b>Early, baseline</b><span><i style="width:47%"></i></span><strong>47</strong></div><div class="measure alt"><b>Early, follow-up</b><span><i style="width:32.5%"></i></span><strong>32.5</strong></div><div class="measure"><b>Deferred, baseline</b><span><i style="width:52.5%"></i></span><strong>52.5</strong></div><div class="measure alt"><b>Deferred, follow-up</b><span><i style="width:56.5%"></i></span><strong>56.5</strong></div>
+<figcaption>UPDRS part III points at baseline and six months. Bar scale shown to 100 points for comparison. These are group medians. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, de Bie et al., 1999">7</button></sup></figcaption>
+</figure>
+<details class="dig evidence">
+<summary>Was the primary outcome the amount of extra movement?</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/10568567/">Read the trial’s endpoint definitions.</a> <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, de Bie et al., 1999">7</button></sup></p>
+<div class="paired">
+<div><b>Primary</b>Motor impairment was rated in the OFF phase using UPDRS part III.</div>
+<div><b>Separate assessment</b>The investigators also evaluated levodopa-induced dyskinesias with a different rating scale.</div>
+</div>
+<p>A lower motor score during OFF cannot be read as a percentage reduction in dyskinesia. Subtracting group medians also cannot recover the median individual change. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, de Bie et al., 1999">7</button></sup></p>
+</details>
+</section><section id="limit"><div class="topic">06 &nbsp; / &nbsp; The paradox</div><h2 id="limit-title">One arrow too many<a class="headerlink" href="#limit" title="Permanent link">&para;</a></h2>
+<p>The rate model makes it easy to imagine improving slowness by reducing excessive pallidal inhibition. It makes it harder to explain why interrupting output can also help excess movement. If all the thalamus needed was less inhibition, pushing further in that direction should make dyskinesia worse. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, DeLong et al., 2007">2</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Magnusson et al., 2021">8</button></sup></p>
+<p>A train of spikes has timing, synchrony, pauses and bursts. Two trains with the same mean frequency can interrupt a downstream process at completely different moments. One proposed explanation is that surgery disrupts badly timed signals reaching a moving cortical network. This is a reason to keep the timing information in the physiology. It is a poor basis on which to recommend surgery to someone over breakfast. <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, Magnusson et al., 2021">8</button></sup></p>
+</section><section id="return"><div class="topic">07 &nbsp; / &nbsp; Second cycle</div><h2 id="return-title">The shoulder has a schedule<a class="headerlink" href="#return" title="Permanent link">&para;</a></h2>
+<p>On the next cycle the flowing movements again cluster during best mobility, then fade as his reaches slow. That favors peak-dose dyskinesia. Movements concentrated on the way into and out of benefit suggest a diphasic pattern. Sustained painful toe curling before the morning dose suggests OFF dystonia. Those patterns can coexist. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Gupta et al., 2024">1</button></sup></p>
+<figure class="plate" id="fig6">
+<div class="figtop"><span>Fig. 06</span><span>Case recheck</span></div>
+<h4>What goes in the referral?</h4>
+<div class="evidence"><div class="paired"><div><b>Useful movement</b>He feeds himself during the best response and wants to preserve it.</div><div><b>Unwanted movement</b>Shoulder movement bothers the observers more than him. Early painful foot posturing keeps him from walking.</div></div></div>
+<figcaption>The movement specialist needs the relationship to function before changing dose size or spacing. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Gupta et al., 2024">1</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, NICE, 2017">9</button></sup></figcaption>
+</figure>
+<p><a class="continueCase" href="#callback">Answer the nurse →</a></p>
+</section><section id="callback"><div class="topic">08 &nbsp; / &nbsp; The answer</div><h2 id="callback-title">The answer<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“The medicine is helping him use the spoon. The extra movements show up when his hand works best. Keep his verified schedule and document the painful toe curling before the next dose. That’s the part he wants us to fix.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> Nursing records actual administration and function over the next cycle. Neurology reviews the pattern before adjustment. Escalate delayed or unsafe medication delivery immediately. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, NICE, 2017">9</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Veilleux Carpentier et al., 2026">10</button></sup></p>
+<p><a href="#call">Return to the call</a> · <a href="../../movement-disorder/#parkinson-disease-motor-fluctuations-choosing-the-adjunct">Parkinson motor fluctuations</a></p>
+</section><section id="rounds"><div class="topic">09 &nbsp; / &nbsp; On rounds</div><h2 id="rounds-title">Reverse the pattern<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>His legs move only as benefit begins and as it wears off. Still peak dose?</summary>
+<p>Think diphasic dyskinesia. Ask whether the middle of his best period is quiet. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Gupta et al., 2024">1</button></sup></p>
+</details>
+<details>
+<summary>If a direct pathway neuron inhibits GPi, why can movement increase?</summary>
+<p>GPi itself inhibits a downstream target. Inhibiting that inhibitory input can make excitation more effective. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, DeLong et al., 2007">2</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">10 &nbsp; / &nbsp; Terms</div><h2 id="glossary-title">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>ON.</strong> A period of useful response to medication.</p>
+<p><strong>OFF.</strong> A period when motor benefit is inadequate or has worn off.</p>
+<p><strong>Dyskinesia.</strong> An involuntary movement, here occurring in relation to dopaminergic treatment.</p>
+</section><section id="sources"><div class="topic">11 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Source notes<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>Gupta et al. · 2024</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37987930/" target="_blank" rel="noopener noreferrer">A video-atlas of levodopa-induced dyskinesia in Parkinson&#x27;s disease: terminology matters ↗</a></h4><p>Video atlas. Compare the timing and appearance of peak-dose, biphasic and OFF-period movements.</p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>DeLong et al. · 2007</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/17210805/" target="_blank" rel="noopener noreferrer">Circuits and circuit disorders of the basal ganglia ↗</a></h4><p>Circuit review. Anatomy, parallel loops and limits of the classical model.</p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Nambu et al. · 2002</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/12067746/" target="_blank" rel="noopener noreferrer">Functional significance of the cortico-subthalamo-pallidal &#x27;hyperdirect&#x27; pathway ↗</a></h4><p>Hyperdirect pathway hypothesis. The proposed sequence of signals is a model of selection.</p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Kravitz et al. · 2010</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/20613723/" target="_blank" rel="noopener noreferrer">Regulation of parkinsonian motor behaviours by optogenetic control of basal ganglia circuitry ↗</a></h4><p>Experimental manipulation of direct and indirect pathway neurons in mice. Behavioral consequences of imposed activity. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3552484/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Cui et al. · 2013</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/23354054/" target="_blank" rel="noopener noreferrer">Concurrent activation of striatal direct and indirect pathways during action initiation ↗</a></h4><p>Recordings from genetically identified striatal populations during spontaneous actions in mice. See the timing relative to movement. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4039389/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Laitinen et al. · 1992</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/1727169/" target="_blank" rel="noopener noreferrer">Leksell&#x27;s posteroventral pallidotomy in the treatment of Parkinson&#x27;s disease ↗</a></h4><p>Laitinen and colleagues revisit posteroventral pallidotomy. See their account of Leksell’s earlier operations.</p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>de Bie et al. · 1999</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/10568567/" target="_blank" rel="noopener noreferrer">Unilateral pallidotomy in Parkinson&#x27;s disease: a randomised, single-blind, multicentre trial ↗</a></h4><p>Single-blind randomized comparison of early and deferred unilateral pallidotomy. Separate motor OFF scores and dyskinesia ratings.</p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Magnusson et al. · 2021</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/34512279/" target="_blank" rel="noopener noreferrer">Revisiting the &quot;Paradox of Stereotaxic Surgery&quot;: Insights Into Basal Ganglia-Thalamic Interactions ↗</a></h4><p>Review of the surgical paradox. A proposed role for precisely timed thalamocortical activity. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8429495/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>NICE · 2017</b><h4><a href="https://www.nice.org.uk/guidance/ng71/chapter/Recommendations" target="_blank" rel="noopener noreferrer">Parkinson’s disease in adults (NG71) ↗</a></h4><p>NICE NG71. See inpatient medication continuity and review of motor fluctuations with a specialist.</p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>Veilleux Carpentier et al. · 2026</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/40736219/" target="_blank" rel="noopener noreferrer">A Systematic Review of the Parkinson&#x27;s Foundation Hospital Care Recommendations ↗</a></h4><p>Systematic review of hospital care in Parkinson disease. Medication errors and strength of evidence by intervention. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12839495/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>27 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

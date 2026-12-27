@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“She can tap fast when I ask. Why does she take ten minutes to button a shirt?” Watch the space between her fingers and check the time of her last dose.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/bradykinesia/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>Why Parkinson’s disease causes bradykinesia · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>27</div>
+      <h1>Why Parkinson’s disease causes bradykinesia</h1>
+      <p>“She can tap fast when I ask. Why does she take ten minutes to button a shirt?” Watch the space between her fingers and check the time of her last dose.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~10 min read <span>·</span> 9 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/bradykinesia.svg" alt="Two series have the same number of taps. The second loses amplitude across the sequence.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Finger excursion over ten taps · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Start</option><option value="signal">02 · Exam</option><option value="mechanism">03 · Scaling</option><option value="evidence">04 · Study</option><option value="limit">05 · Cueing</option><option value="ward">06 · Ward</option><option value="return">07 · Recheck</option><option value="callback">08 · Callback</option><option value="rounds">09 · Rounds</option><option value="glossary">10 · Glossary</option><option value="sources">11 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>The shirt</a>
+      
+        
+        <a href="#signal"><span>02</span>Ten taps</a>
+      
+        <div class="navGroup">Physiology</div>
+        <a href="#mechanism"><span>03</span>Scaling force</a>
+      
+        
+        <a href="#evidence"><span>04</span>The extra trials</a>
+      
+        
+        <a href="#limit"><span>05</span>The observer</a>
+      
+        
+        <a href="#ward"><span>06</span>The late dose</a>
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#return"><span>07</span>Safe delivery</a>
+      
+        
+        <a href="#callback"><span>08</span>The answer</a>
+      
+        
+        <a href="#rounds"><span>09</span>On rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>10</span>Terms</a>
+      
+        
+        <a href="#sources"><span>11</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../movement-disorder/#inpatient-emergencies-act-now">Inpatient Parkinson emergencies →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; The shirt</div><h2 id="call-title">“She can tap fast when I ask. Why does she take ten minutes to button a shirt?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p><strong>Check the change from baseline and the last dose actually received.</strong> New abrupt or focal slowing needs acute neurologic assessment. In known Parkinson disease, look for infection, medication interruptions, dopamine blockers and impaired swallowing. Fever, severe rigidity or altered consciousness after interruption is an emergency. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, NICE, 2017">6</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Veilleux Carpentier et al., 2026">7</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Teranaka et al., 2025">9</button></sup></p>
+<p>Bed 27 was admitted overnight with pneumonia. At home she dresses herself when given enough time. Today she cannot finish the top button of her shirt. Asked to tap thumb and index finger together she gets off to a very respectable start. Her daughter says to watch the rest.</p>
+<p>The daughter has been doing longitudinal movement research for six years. We can spare her ten seconds.</p>
+<p><a href="../../movement-disorder/#inpatient-emergencies-act-now">Inpatient Parkinson emergencies</a> · <a href="#callback">Jump to the callback</a></p>
+<p><a class="continueCase firstCase" href="#signal">Watch the distance →</a></p>
+</section><section id="signal"><div class="topic">02 &nbsp; / &nbsp; Ten taps</div><h2 id="signal-title">The speed of which part?<a class="headerlink" href="#signal" title="Permanent link">&para;</a></h2>
+<p>Demonstrate large, fast thumb–index taps. Watch one hand at a time for speed, excursion, hesitations and arrests. Compare the first few cycles with the last few. Try hand opening, pronation and supination, and toe taps. Check strength, pain, range of motion, comprehension and sensation. A thumb with painful arthritis can produce a quite convincing impression of a neurologic problem. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Postuma et al., 2015">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Berardelli et al., 2001">2</button></sup></p>
+<figure class="plate" id="fig1">
+<div class="figtop"><span>Fig. 01</span><span>Fictional case</span></div>
+<h4>The count misses the deficit</h4>
+<div class="evidence"><div class="paired"><div><b>First three taps</b>She separates the fingers widely, then closes them promptly. The right side looks almost normal.</div><div><b>Last three taps</b>On the right the gap shrinks, a pause appears and she has to restart. The left maintains a larger excursion.</div></div></div>
+<figcaption>A fictional sequence. Taps per second retain no information about how far the fingers traveled. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Postuma et al., 2015">1</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Kang et al., 2010">4</button></sup></figcaption>
+</figure>
+<p>Clinical bradykinesia in the MDS diagnostic framework includes slowness with progressive reduction in speed or amplitude, or progressive hesitations or halts during repetition. Establishing parkinsonism also requires rigidity or rest tremor. Deciding the cause takes another pass through the history, exclusions, supportive features and red flags. A tiny tapping demonstration cannot carry an entire diagnosis. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Postuma et al., 2015">1</button></sup></p>
+<p><a class="continueCase" href="#return">Check the medication record against the bedside →</a></p>
+</section><section id="mechanism"><div class="topic">03 &nbsp; / &nbsp; Scaling force</div><h2 id="mechanism-title">Does the first muscle burst get the job done?<a class="headerlink" href="#mechanism" title="Permanent link">&para;</a></h2>
+<p>A fast reach begins with a burst in agonist muscles. The arm accelerates, antagonist activity helps brake it and subsequent activity brings the endpoint under control. The timing and size of each burst matter separately. In Parkinson disease a burst can arrive at a reasonable time yet be too small for the movement requested. Additional bursts can eventually get the hand to its target. The bill arrives in milliseconds. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Berardelli et al., 2001">2</button></sup></p>
+<p>Recall the <a href="../basal-ganglia/">basal ganglia</a> loops linking cortex, striatum, pallidum and thalamus. One proposal is that altered output reduces the reinforcement of cortical commands needed to generate an appropriately vigorous movement. A cue, an explicit amplitude target or a particularly urgent goal can sometimes improve performance. A successful instructed movement tells us what the system could do on that trial. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Berardelli et al., 2001">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Mazzoni et al., 2007">3</button></sup></p>
+<figure class="plate" id="fig2">
+<div class="figtop"><span>Fig. 02</span><span>Working model</span></div>
+<h4>Two hands each complete ten cycles</h4>
+<div class="switches" hidden><button type="button" aria-controls="variant0">Large and regular</button><button type="button" aria-controls="variant1">Small throughout</button><button type="button" aria-controls="variant2">Shrinking</button></div><div aria-live="polite"><div id="variant0" class="variant"><b>Large and regular</b><div class="law">10 × 4 cm = 40 cm</div><div class="result">Count the opening excursion only. Each tap covers the same distance.</div></div><div id="variant1" class="variant"><b>Small throughout</b><div class="law">10 × 2 cm = 20 cm</div><div class="result">The hand starts small and stays small. This is reduced amplitude without progressive decrement.</div></div><div id="variant2" class="variant"><b>Shrinking</b><div class="law">4 to 1 cm → 25 cm total</div><div class="result">If the opening distance falls linearly over ten taps, its mean is 2.5 cm. A count misses the progressive loss.</div></div></div>
+<figcaption>Invented excursions with the same cycle count and elapsed time. Closing distance excluded. This arithmetic is not a diagnostic scale. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Postuma et al., 2015">1</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Kang et al., 2010">4</button></sup></figcaption>
+</figure>
+</section><section id="evidence"><div class="topic">04 &nbsp; / &nbsp; The extra trials</div><h2 id="evidence-title">A peculiar way of hiding a movement disorder<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>Mazzoni and colleagues asked participants to reach within a required speed range. The experiment continued until each person had produced twenty movements in the range. Look only at successful movements and the patients were as accurate as controls across the conditions. The neurologic examination appears to have been cured by the inclusion criteria. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Mazzoni et al., 2007">3</button></sup></p>
+<p>The investigators counted all the attempts it took to get those twenty. Patients required more. As the estimated energetic cost of the movement rose, their attempts increased more steeply. The authors proposed a change in the implicit weighting of effort against benefit. Their term “motor motivation” refers to a computation about movement vigor. It says nothing about this woman’s willingness to get dressed. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Mazzoni et al., 2007">3</button></sup></p>
+<figure class="plate" id="fig3">
+<div class="figtop"><span>Fig. 03</span><span>Physiology · Comparison</span></div>
+<h4>The denominator that disappeared</h4>
+<div class="evidence"><div class="paired"><div><b>Twenty of twenty-two</b>With two misses, 20 qualifying movements require 22 attempts. About 91% qualify.</div><div><b>Twenty of forty</b>With twenty misses, the same twenty qualifying movements require 40 attempts. Half qualify.</div></div></div>
+<figcaption>Invented numbers illustrating the published stopping rule. The study compared trials to criterion across conditions. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Mazzoni et al., 2007">3</button></sup></figcaption>
+</figure>
+<details class="dig evidence">
+<summary>Would restoring dopamine necessarily fix the shrinking taps?</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/20669182/">Read the study of the sequence effect.</a> <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Kang et al., 2010">4</button></sup></p>
+<div class="paired">
+<div><b>Outcome</b>The investigators assessed progressive deterioration across a sequence and looked for a relationship to fatigue.</div>
+<div><b>Intervention</b>In their task levodopa, repetitive transcranial magnetic stimulation and the combination failed to relieve the sequence effect.</div>
+</div>
+<p>Patients can have useful improvement in other movements while decrement persists. One task cannot predict the medication response of an individual patient. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Kang et al., 2010">4</button></sup></p>
+</details>
+</section><section id="limit"><div class="topic">05 &nbsp; / &nbsp; The observer</div><h2 id="limit-title">What happens when the therapist leaves?<a class="headerlink" href="#limit" title="Permanent link">&para;</a></h2>
+<p>Morris and colleagues trained people with Parkinson disease using floor markers or a mental representation of an appropriate stride. Participants maintained improved walking during testing for up to two hours. Add a competing task or observe when they were unaware of measurement and stride length fell back toward baseline. Attention had been doing some of the work. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Morris et al., 1996">5</button></sup></p>
+<p>Ask therapy to examine transfers and the actual turn into the bathroom with appropriate protection. A beautifully executed walk down an empty, well-lit straight corridor with an expert giving cues has limited resemblance to carrying laundry around a dog.</p>
+</section><section id="ward"><div class="topic">06 &nbsp; / &nbsp; The late dose</div><h2 id="ward-title">The medication was prescribed on time<a class="headerlink" href="#ward" title="Permanent link">&para;</a></h2>
+<p>At home her first dose is at six. The hospital chart defaults to nine. At nine she coughed with water and the dose was held pending swallow assessment. At eleven everyone agrees that three times daily was ordered correctly. No one has delivered any levodopa. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, NICE, 2017">6</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Teranaka et al., 2025">9</button></sup></p>
+<figure class="plate" id="fig4">
+<div class="figtop"><span>Fig. 04</span><span>Published observations</span></div>
+<h4>Scheduled levodopa doses in an emergency admission study</h4>
+<div class="measure"><b>Omitted or over 30 min late</b><span><i style="width:39%"></i></span><strong>39%</strong></div><div class="measure alt"><b>Remaining doses</b><span><i style="width:61%"></i></span><strong>61%</strong></div>
+<figcaption>Skelly and colleagues studied 737 admissions involving 431 people. Percentages refer to doses. The second bar is the complement. <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, Skelly et al., 2017">8</button></sup></figcaption>
+</figure>
+<p>That study failed to find an association between delay or omission and length of stay. It did not measure the cost of this morning’s button, transfer or missed breakfast. Other observational studies link errors with worse outcomes. Confounding by illness severity matters in both directions. A study’s definition of late is a dreadful way to pick the next administration time. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Veilleux Carpentier et al., 2026">7</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Skelly et al., 2017">8</button></sup></p>
+</section><section id="return"><div class="topic">07 &nbsp; / &nbsp; Safe delivery</div><h2 id="return-title">A held dose needs an owner<a class="headerlink" href="#return" title="Permanent link">&para;</a></h2>
+<p>Keep oral medication off an unsafe route. Call the responsible clinician, pharmacist, swallowing team and Parkinson specialist now. Verify exact home products, formulation, last successful delivery and any device therapy. Establish a safe alternative plan before another dose disappears. An appropriate enteral formulation or a supervised nonoral alternative may be needed. Avoid blind tablet crushing or improvised one-for-one conversions. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, NICE, 2017">6</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Teranaka et al., 2025">9</button></sup></p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 05</span><span>Case recheck</span></div>
+<h4>After an individualized plan</h4>
+<div class="evidence"><div class="paired"><div><b>Useful change</b>When treatment resumes safely she can bring the button to the hole and finish with a cue.</div><div><b>Residual problem</b>The final taps still shrink. Pneumonia, fatigue and swallowing risk remain active concerns.</div></div></div>
+<figcaption>Repeat the same task in a documented medication state. A response does not clear swallowing. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Kang et al., 2010">4</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Veilleux Carpentier et al., 2026">7</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Teranaka et al., 2025">9</button></sup></figcaption>
+</figure>
+<p><a class="continueCase" href="#callback">Return the call →</a></p>
+</section><section id="callback"><div class="topic">08 &nbsp; / &nbsp; The answer</div><h2 id="callback-title">The answer<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“She can make the first movement large when you cue her. She has trouble keeping it large across a sequence. She also missed her morning medicine because swallowing became unsafe. We have a delivery plan now. Please call before any further interruption.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> Nursing verifies delivery at each individualized time. Pharmacy and neurology review the route daily until the usual regimen is safe again. Escalate fever with severe rigidity or altered mental status immediately. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, NICE, 2017">6</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Teranaka et al., 2025">9</button></sup></p>
+<p><a href="#call">Return to the call</a> · <a href="../../movement-disorder/#inpatient-emergencies-act-now">Inpatient Parkinson emergencies</a></p>
+</section><section id="rounds"><div class="topic">09 &nbsp; / &nbsp; On rounds</div><h2 id="rounds-title">What would you measure?<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>All taps are small from the outset. Is that a sequence effect?</summary>
+<p>Reduced amplitude alone lacks progressive change. Look for slowness, interruptions and decrement in this and other tasks. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Postuma et al., 2015">1</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Kang et al., 2010">4</button></sup></p>
+</details>
+<details>
+<summary>She walked well with floor markings. Is she safe alone tonight?</summary>
+<p>Assess the real task with appropriate assistance. Cueing and attention can change performance substantially. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Morris et al., 1996">5</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">10 &nbsp; / &nbsp; Terms</div><h2 id="glossary-title">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>Hypokinesia.</strong> Reduced movement amplitude.</p>
+<p><strong>Sequence effect.</strong> Progressive reduction of movement performance across repetitions.</p>
+<p><strong>Vigor.</strong> How quickly or forcefully a movement is generated under given task demands.</p>
+</section><section id="sources"><div class="topic">11 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Source notes<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>Postuma et al. · 2015</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/26474316/" target="_blank" rel="noopener noreferrer">MDS clinical diagnostic criteria for Parkinson&#x27;s disease ↗</a></h4><p>Movement Disorder Society criteria. Establish motor parkinsonism before deciding whether Parkinson disease explains it.</p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Berardelli et al. · 2001</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/11673316/" target="_blank" rel="noopener noreferrer">Pathophysiology of bradykinesia in Parkinson&#x27;s disease ↗</a></h4><p>Physiology review. Movement preparation, muscle activation, scaling and externally guided compensation.</p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Mazzoni et al. · 2007</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/17611263/" target="_blank" rel="noopener noreferrer">Why don&#x27;t we move faster? Parkinson&#x27;s disease, movement vigor, and implicit motivation ↗</a></h4><p>Speed-constrained reaching experiment. Read the stopping rule before comparing successful reaches. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6794577/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Kang et al. · 2010</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/20669182/" target="_blank" rel="noopener noreferrer">Characteristics of the sequence effect in Parkinson&#x27;s disease ↗</a></h4><p>Repetitive movement study. Sequence effect, fatigue and response to levodopa in this task. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4782591/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Morris et al. · 1996</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/8800948/" target="_blank" rel="noopener noreferrer">Stride length regulation in Parkinson&#x27;s disease. Normalization strategies and underlying mechanisms ↗</a></h4><p>Human gait training study. Compare visual cues and attention with secondary tasks and covert observation.</p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>NICE · 2017</b><h4><a href="https://www.nice.org.uk/guidance/ng71/chapter/Recommendations" target="_blank" rel="noopener noreferrer">Parkinson’s disease in adults (NG71) ↗</a></h4><p>NICE NG71. Timing in hospital, specialist advice and hazards of interruption or failed absorption.</p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Veilleux Carpentier et al. · 2026</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/40736219/" target="_blank" rel="noopener noreferrer">A Systematic Review of the Parkinson&#x27;s Foundation Hospital Care Recommendations ↗</a></h4><p>Systematic review of inpatient care. Evidence strength differs across medication, mobility and swallowing recommendations. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12839495/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Skelly et al. · 2017</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/27889470/" target="_blank" rel="noopener noreferrer">Delayed administration of dopaminergic drugs is not associated with prolonged length of stay of hospitalized patients with Parkinson&#x27;s disease ↗</a></h4><p>Emergency admissions cohort. Denominators are individuals, admissions and scheduled doses. Primary outcome was length of stay. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5292103/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>Teranaka et al. · 2025</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/39862020/" target="_blank" rel="noopener noreferrer">How to Manage an Individual Living with Parkinson&#x27;s Disease Who Acutely Cannot Swallow ↗</a></h4><p>Practical review of interrupted oral delivery. Alternative formulations and routes require individualized multidisciplinary planning.</p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>27 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

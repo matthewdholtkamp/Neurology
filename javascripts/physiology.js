@@ -35,6 +35,22 @@
     update(0);
   }
 
+  // Keep all cases readable in print and when JavaScript is unavailable.
+  document.querySelectorAll('.plate .switches[hidden]').forEach(group => {
+    const buttons = [...group.querySelectorAll('button[aria-controls]')];
+    const panels = buttons.map(b => byId(b.getAttribute('aria-controls')));
+    if (!buttons.length || panels.some(panel => !panel)) return;
+    function select(index) {
+      buttons.forEach((b, i) => {
+        b.setAttribute('aria-pressed', String(i === index));
+        panels[i].hidden = i !== index;
+      });
+    }
+    buttons.forEach((b, i) => b.addEventListener('click', () => select(i)));
+    select(0);
+    group.hidden = false;
+  });
+
   function stack(fig, values, limit) {
     fig.querySelectorAll('.amount i').forEach((bar, i) => {
       bar.style.width = (100 * values[i] / limit) + '%';

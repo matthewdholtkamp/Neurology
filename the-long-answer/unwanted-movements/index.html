@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“His arm keeps flying out. Is this a seizure?” Describe three seconds of movement before you name the disease that caused it.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/unwanted-movements/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>Dystonia, chorea and other unwanted movements · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>30</div>
+      <h1>Dystonia, chorea and other unwanted movements</h1>
+      <p>“His arm keeps flying out. Is this a seizure?” Describe three seconds of movement before you name the disease that caused it.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~9 min read <span>·</span> 11 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/unwanted-movements.svg" alt="Three schematic traces compare a sustained patterned posture, irregular shifting movement and a brief jerk.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Time and direction of movement · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Start</option><option value="signal">02 · Exam</option><option value="mechanism">03 · Circuit</option><option value="posture">04 · Posture</option><option value="evidence">05 · Networks</option><option value="limit">06 · Metabolic</option><option value="return">07 · Recheck</option><option value="callback">08 · Callback</option><option value="rounds">09 · Rounds</option><option value="glossary">10 · Glossary</option><option value="sources">11 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>The flying arm</a>
+      
+        
+        <a href="#signal"><span>02</span>Three seconds</a>
+      
+        <div class="navGroup">Physiology</div>
+        <a href="#mechanism"><span>03</span>Competing actions</a>
+      
+        
+        <a href="#posture"><span>04</span>Dystonia</a>
+      
+        
+        <a href="#evidence"><span>05</span>Lesion networks</a>
+      
+        
+        <a href="#limit"><span>06</span>The glucose</a>
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#return"><span>07</span>The second look</a>
+      
+        
+        <a href="#callback"><span>08</span>The answer</a>
+      
+        
+        <a href="#rounds"><span>09</span>On rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>10</span>Terms</a>
+      
+        
+        <a href="#sources"><span>11</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../movement-disorder/#inpatient-emergencies-act-now">Movement emergencies →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; The flying arm</div><h2 id="call-title">“His arm keeps flying out. Is this a seizure?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p><strong>Protect him from injury, check airway, glucose and responsiveness, and activate emergency stroke assessment for abrupt unilateral onset.</strong> Establish last known well and look for weakness, gaze deviation or language change. If ongoing seizure or status is suspected, follow the <a href="../status-epilepticus/">seizure emergency pathway</a> immediately. A better description can come from the witness while the team works. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sauerbier et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Prabhakaran et al., 2026">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Prabhakaran et al. · correction, 2026">3</button></sup></p>
+<p>At 4:32 the man in Bed 30 knocks a cup off the tray. His left shoulder suddenly abducts. The elbow straightens, the wrist turns and several fingers seem to have independent travel arrangements. He apologizes about the coffee while the left leg starts moving.</p>
+<p>Someone calls it shaking. Someone else calls it a seizure. We have enough witnesses to get three seconds of useful verbs.</p>
+<p><a href="../../movement-disorder/#inpatient-emergencies-act-now">Movement emergencies</a> · <a href="#callback">Jump to the callback</a></p>
+<p><a class="continueCase firstCase" href="#signal">Ask what happened to the wrist →</a></p>
+</section><section id="signal"><div class="topic">02 &nbsp; / &nbsp; Three seconds</div><h2 id="signal-title">Does the next movement look like the last one?<a class="headerlink" href="#signal" title="Permanent link">&para;</a></h2>
+<p>Describe direction, duration, rhythm and distribution. Is the same body part recruited in the same order? Does the limb keep returning to one twisted posture? Look for a normal movement that seems to have absorbed the involuntary one. Ask about sensation, warning, awareness and recovery. If safe and permitted, a brief video that shows the whole patient can be worth several pages of adverbs. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sauerbier et al., 2023">1</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Albanese et al., 2025">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Sanger et al., 2010">5</button></sup></p>
+<figure class="plate" id="fig1">
+<div class="figtop"><span>Fig. 01</span><span>Fictional case</span></div>
+<h4>Three seconds in Bed 30</h4>
+<div class="evidence"><div class="paired"><div><b>First second</b>The shoulder swings out and the elbow extends. His fingers flex in an uneven sequence.</div><div><b>Next two seconds</b>The wrist rotates inward, the shoulder quiets and the left foot moves sideways. There is no regular beat or repeated sequence.</div></div></div>
+<figcaption>An invented sample. Preserved conversation does not exclude a focal seizure with preserved consciousness. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Sanger et al., 2010">5</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Beniczky et al., 2025">10</button></sup></figcaption>
+</figure>
+<p>Chorea is an irregular succession of movements that seem to flow from one region to another. Ballism describes especially large flinging movements, often involving proximal joints. The two can blend in one patient. Use hemichorea–hemiballismus to describe this unilateral pattern while the cause is being investigated. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sauerbier et al., 2023">1</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Sanger et al., 2010">5</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Bansil et al., 2012">6</button></sup></p>
+<p><a class="continueCase" href="#return">See what the glucose and imaging show →</a></p>
+</section><section id="mechanism"><div class="topic">03 &nbsp; / &nbsp; Competing actions</div><h2 id="mechanism-title">Why does the subthalamic nucleus keep getting blamed?<a class="headerlink" href="#mechanism" title="Permanent link">&para;</a></h2>
+<p>Return to <a href="../basal-ganglia/">the basal ganglia</a>. In the simplest rate model the subthalamic nucleus excites the internal pallidum. Pallidal output inhibits motor thalamic targets. Disrupt the first excitatory input and pallidal inhibition can fall. Thalamocortical activity is then less constrained. That gives a wonderfully short answer to a board question about contralateral ballism. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Bansil et al., 2012">6</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Laganiere et al., 2016">7</button></sup></p>
+<p>It also predicts more uniform lesion anatomy than clinicians find. Strokes elsewhere in the basal ganglia, cortex and other regions can yield similar movements. A circuit distributes its work. Damaging one input, a relay or a connection can perturb overlapping functions while leaving very different footprints on the scan. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Bansil et al., 2012">6</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Laganiere et al., 2016">7</button></sup></p>
+<figure class="plate" id="fig2">
+<div class="figtop"><span>Fig. 02</span><span>Working model</span></div>
+<h4>Play the same three seconds differently</h4>
+<div class="switches" hidden><button type="button" aria-controls="variant0">Changing direction</button><button type="button" aria-controls="variant1">Recurring posture</button><button type="button" aria-controls="variant2">Repeated shock</button></div><div aria-live="polite"><div id="variant0" class="variant"><b>Changing direction</b><div class="law">Shoulder → wrist → foot</div><div class="result">The order and direction vary from one sample to the next. Describe chorea with a ballistic component.</div></div><div id="variant1" class="variant"><b>Recurring posture</b><div class="law">Turn inward → release → turn inward</div><div class="result">A consistent patterned twist that appears during a particular task raises dystonia. Look for overflow into nearby muscles.</div></div><div id="variant2" class="variant"><b>Repeated shock</b><div class="law">Brief jerk → pause → brief jerk</div><div class="result">Consider myoclonus. Characterize timing and triggers. A stereotyped evolving focal sequence also requires seizure assessment.</div></div></div>
+<figcaption>A comparison of appearances. Etiology and electrical origin require additional evidence. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sauerbier et al., 2023">1</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Albanese et al., 2025">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Sanger et al., 2010">5</button></sup></figcaption>
+</figure>
+</section><section id="posture"><div class="topic">04 &nbsp; / &nbsp; Dystonia</div><h2 id="posture-title">When a movement keeps finding the same address<a class="headerlink" href="#posture" title="Permanent link">&para;</a></h2>
+<p>Dystonia may be sustained or intermittent. Look for patterned, often twisting movements or postures, sometimes tremulous or jerky. Voluntary action can bring it out. An unwanted contraction elsewhere during the task is overflow. Ask a writer to show what happens with a pen, then compare another hand task. A perfectly ordinary handshake provides very little information about writing a prescription. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Albanese et al., 2025">4</button></sup></p>
+<figure class="plate" id="fig3">
+<div class="figtop"><span>Fig. 03</span><span>Physiology · Comparison</span></div>
+<h4>Change the medication history</h4>
+<div class="evidence"><div class="paired"><div><b>Before the movement</b>A new dopamine receptor blocker was given for nausea. Hours later the jaw pulls open, the neck rotates and the eyes deviate upward.</div><div><b>Change the priority</b>Review for an acute dystonic reaction, stop the suspected offending agent and treat urgently per local protocol. Stridor or breathing difficulty requires an immediate airway response.</div></div></div>
+<figcaption>A different patient. Consider mimics and assess swallowing, breathing and medication exposure before pursuing more elaborate classification. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sauerbier et al., 2023">1</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, van Harten et al., 1999">9</button></sup></figcaption>
+</figure>
+</section><section id="evidence"><div class="topic">05 &nbsp; / &nbsp; Lesion networks</div><h2 id="evidence-title">What did the famous overlap actually overlap?<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>Laganiere and colleagues mapped 29 published lesions associated with hemichorea–hemiballismus onto a common reference brain. Superimpose the injuries themselves and the locations are heterogeneous. Instead, take each lesion location and ask which other regions fluctuate with that location in resting scans of healthy people. Then overlap the resulting maps. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Laganiere et al., 2016">7</button></sup></p>
+<p>At least 90% of the lesion networks overlapped in the posterolateral putamen. That statement has occasionally been tempted to become “90% had putamen strokes.” It should resist. A functional relationship in a reference dataset is a different object from an infarct visible in one patient. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Laganiere et al., 2016">7</button></sup></p>
+<details class="dig evidence">
+<summary>Whose brains were connected in this experiment?</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/27170566/">Read the mapping methods and validation strategy.</a> <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Laganiere et al., 2016">7</button></sup></p>
+<div class="paired">
+<div><b>Patients</b>The published clinical cases supplied lesion locations and the movement phenotype.</div>
+<div><b>Reference participants</b>Healthy participants supplied the functional connectivity estimates used to build each lesion network.</div>
+</div>
+<p>Control comparisons and independent replication strengthened the association. The analysis cannot measure this patient’s synaptic activity or establish that his putamen is structurally injured. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Laganiere et al., 2016">7</button></sup></p>
+</details>
+</section><section id="limit"><div class="topic">06 &nbsp; / &nbsp; The glucose</div><h2 id="limit-title">The finger stick comes back at 438 mg/dL<a class="headerlink" href="#limit" title="Permanent link">&para;</a></h2>
+<p>Act on severe hyperglycemia now. Check hydration, electrolytes, acid–base status, ketones and osmolality with the emergency team and evaluate for a hyperglycemic crisis. In parallel, continue urgent evaluation of the acute focal change. Finding an impressive number on a meter does nothing to exclude hemorrhage or ischemia. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sauerbier et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Prabhakaran et al., 2026">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Prabhakaran et al. · correction, 2026">3</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Chua et al., 2020">8</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Umpierrez et al., 2024">11</button></sup></p>
+<figure class="plate" id="fig4">
+<div class="figtop"><span>Fig. 04</span><span>Published observations</span></div>
+<h4>What 72 reports included</h4>
+<div class="measure"><b>Type 2 diabetes</b><span><i style="width:96.6%"></i></span><strong>96.6%</strong></div><div class="measure alt"><b>Hemichorea or ballism</b><span><i style="width:88.1%"></i></span><strong>88.1%</strong></div>
+<figcaption>Chua and colleagues assembled 176 published patients with diabetic striatopathy. These are overlapping characteristics, not alternative diagnoses. <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, Chua et al., 2020">8</button></sup></figcaption>
+</figure>
+<p>Patients in that literature often had striatal abnormalities, particularly in the putamen. Contralateral CT hyperdensity or T1 hyperintensity on MRI can provide a clue. Findings can disagree across modalities and occasionally mimic blood. Review the images with radiology and pursue alternatives. The published cases tell us how selected patients presented. They cannot estimate how often an arm movement at a glucose of 438 represents diabetic striatopathy. <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, Chua et al., 2020">8</button></sup></p>
+</section><section id="return"><div class="topic">07 &nbsp; / &nbsp; The second look</div><h2 id="return-title">The movement is quieter. The question is better.<a class="headerlink" href="#return" title="Permanent link">&para;</a></h2>
+<p>Emergency review finds right striatal T1 hyperintensity without an acute infarct or hemorrhage identified on the completed workup. The irregular left-sided movements diminish during treatment of his metabolic disturbance. Taken together, these findings favor diabetic striatopathy. A response adds support but cannot assign causality on its own. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sauerbier et al., 2023">1</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Chua et al., 2020">8</button></sup></p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 05</span><span>Case recheck</span></div>
+<h4>What would reopen the case?</h4>
+<div class="evidence"><div class="paired"><div><b>Different movement</b>A stereotyped repeating spell, evolving rhythmic activity or altered awareness triggers urgent seizure reassessment and EEG when indicated.</div><div><b>Different examination</b>New focal weakness, speech change or reduced consciousness prompts emergency neurologic reevaluation regardless of glucose improvement.</div></div></div>
+<figcaption>Continue injury precautions and reassess function. A second process is possible. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sauerbier et al., 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Prabhakaran et al., 2026">2</button></sup></figcaption>
+</figure>
+<p><a class="continueCase" href="#callback">Return the call →</a></p>
+</section><section id="callback"><div class="topic">08 &nbsp; / &nbsp; The answer</div><h2 id="callback-title">The answer<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“His movements change direction and spread irregularly. That looks like left hemichorea with some ballism. His high glucose and right striatal scan fit together. Keep treating the metabolic problem and call me immediately if the spells become repetitive or his exam changes.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> Medicine manages the metabolic emergency and glucose trajectory. Neurology reassesses the movement, reviews imaging and considers symptom control if injury, feeding or mobility remain concerns. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sauerbier et al., 2023">1</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Chua et al., 2020">8</button></sup></p>
+<p><a href="#call">Return to the call</a> · <a href="../../movement-disorder/#inpatient-emergencies-act-now">Movement emergencies</a></p>
+</section><section id="rounds"><div class="topic">09 &nbsp; / &nbsp; On rounds</div><h2 id="rounds-title">Change the verbs<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>The wrist twists the same way every time he writes. Does the lack of a fixed posture at rest exclude dystonia?</summary>
+<p>No. A reproducible task-specific pattern supports the possibility. Look for overflow and compare other tasks. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Albanese et al., 2025">4</button></sup></p>
+</details>
+<details>
+<summary>He talks through every episode. Can you exclude epilepsy?</summary>
+<p>No. Awareness can be preserved in a focal motor seizure. Examine stereotypy, time course and associated signs and obtain urgent assessment when indicated. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sauerbier et al., 2023">1</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Beniczky et al., 2025">10</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">10 &nbsp; / &nbsp; Terms</div><h2 id="glossary-title">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>Ballism.</strong> Large-amplitude flinging movement, often proximal.</p>
+<p><strong>Overflow.</strong> Unintended muscle activation accompanying a voluntary task.</p>
+<p><strong>Lesion network mapping.</strong> Estimating networks associated with lesion locations using reference connectivity data.</p>
+</section><section id="sources"><div class="topic">11 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Source notes<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>Sauerbier et al. · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/37496100/" target="_blank" rel="noopener noreferrer">SOP: acute hyperkinetic movement disorders ↗</a></h4><p>Emergency approach to acute hyperkinetic movements. Phenotype, drugs, metabolic testing and imaging. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10373268/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Prabhakaran et al. · 2026</b><h4><a href="https://doi.org/10.1161/str.0000000000000513" target="_blank" rel="noopener noreferrer">2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association ↗</a></h4><p>AHA/ASA acute ischemic stroke guideline. Apply emergency evaluation to sudden focal changes. <a href="https://pubmed.ncbi.nlm.nih.gov/41582814/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Prabhakaran et al. · correction · 2026</b><h4><a href="https://doi.org/10.1161/str.0000000000000530" target="_blank" rel="noopener noreferrer">Correction to: 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association ↗</a></h4><p>Correction to the 2026 guideline. Use the amended guideline for acute care decisions. <a href="https://pubmed.ncbi.nlm.nih.gov/42507797/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Albanese et al. · 2025</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/40326714/" target="_blank" rel="noopener noreferrer">Definition and Classification of Dystonia ↗</a></h4><p>Updated consensus on dystonia. Patterned movement, posture and action dependence in the clinical description. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12273609/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Sanger et al. · 2010</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/20589866/" target="_blank" rel="noopener noreferrer">Definition and classification of hyperkinetic movements in childhood ↗</a></h4><p>Pediatric movement definitions. Used here for descriptive vocabulary only. Adult etiologies require separate evidence. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2929378/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Bansil et al. · 2012</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/23440948/" target="_blank" rel="noopener noreferrer">Movement disorders after stroke in adults: a review ↗</a></h4><p>Review of adult poststroke movement disorders. Acute and delayed manifestations and lesion distribution. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3570045/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Laganiere et al. · 2016</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/27170566/" target="_blank" rel="noopener noreferrer">Network localization of hemichorea-hemiballismus ↗</a></h4><p>Lesion network mapping in hemichorea and hemiballismus. The reference connectivity dataset came from healthy participants. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4898318/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Chua et al. · 2020</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/32005905/" target="_blank" rel="noopener noreferrer">&quot;Diabetic striatopathy&quot;: clinical presentations, controversy, pathogenesis, treatments, and outcomes ↗</a></h4><p>Review of published diabetic striatopathy cases. Case selection, hyperglycemia, imaging and presentation. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6994507/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>van Harten et al. · 1999</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/10473482/" target="_blank" rel="noopener noreferrer">Acute dystonia induced by drug treatment ↗</a></h4><p>Clinical review of acute drug-induced dystonia. See early medication exposure and dangerous laryngeal presentations. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1116493/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>Beniczky et al. · 2025</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/40264351/" target="_blank" rel="noopener noreferrer">Updated classification of epileptic seizures: Position paper of the International League Against Epilepsy ↗</a></h4><p>ILAE seizure classification. Consciousness, responsiveness and chronological description of observed manifestations. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12169392/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r11"><span class="refn">11</span><div><b>Umpierrez et al. · 2024</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/39052901/" target="_blank" rel="noopener noreferrer">Hyperglycemic Crises in Adults With Diabetes: A Consensus Report ↗</a></h4><p>Multisociety consensus. See initial samples and volume assessment when a hyperglycemic crisis is suspected. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>27 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

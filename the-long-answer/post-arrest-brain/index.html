@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“It’s been 72 hours. What can I tell the family?” Three clocks and a cortical signal small enough to disappear into the noise.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/post-arrest-brain/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>The injured brain after cardiac arrest · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>14</div>
+      <h1>The injured brain after cardiac arrest</h1>
+      <p>“It’s been 72 hours. What can I tell the family?” Three clocks and a cortical signal small enough to disappear into the noise.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~10 min read <span>·</span> 8 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/post-arrest-brain.svg" alt="A stimulus at the wrist passes recording sites at the shoulder and neck before a cortical response.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">From wrist to cortex · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Start</option><option value="signal">02 · Three clocks</option><option value="mechanism">03 · N20</option><option value="trace">04 · The tracing</option><option value="evidence">05 · Denominators</option><option value="limit">06 · Bias</option><option value="return">07 · Recheck</option><option value="callback">08 · Callback</option><option value="rounds">09 · Rounds</option><option value="glossary">10 · Glossary</option><option value="sources">11 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>A meeting at hour 72</a>
+      
+        
+        <a href="#signal"><span>02</span>Timing</a>
+      
+        <div class="navGroup">Physiology</div>
+        <a href="#mechanism"><span>03</span>Cortical responses</a>
+      
+        
+        <a href="#trace"><span>04</span>The N20 recording</a>
+      
+        
+        <a href="#evidence"><span>05</span>Delayed awakening</a>
+      
+        
+        <a href="#limit"><span>06</span>Withdrawal bias</a>
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#return"><span>07</span>Signal quality</a>
+      
+        
+        <a href="#callback"><span>08</span>A promise we can keep</a>
+      
+        
+        <a href="#rounds"><span>09</span>On rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>10</span>Terms used here</a>
+      
+        
+        <a href="#sources"><span>11</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../neurocritical-care/post-cardiac-arrest/#what-to-do-in-order">Postarrest care →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; A meeting at hour 72</div><h2 id="call-title">“It’s been 72 hours. What can I tell the family?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p><strong>Meet the family now. Defer a definitive neurologic forecast.</strong> Verify the arrest timeline, temperature course, drug exposure, organ function and current exam. Keep treating reversible problems. Use serial assessment and independent modalities before counseling about a poor neurologic outcome. Persistent coma by itself is insufficient. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Hirsch et al., 2025">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button></sup></p>
+<p>The patient in Bed 14 regained circulation Monday at noon. He was cooled, reached normothermia at 12 a.m. Wednesday (00:00) and received his last continuous sedative until Wednesday at 6 a.m. It’s Thursday at noon. His kidneys are failing. His daughter has been told someone will have an answer at 72 hours.</p>
+<p><a href="../../neurocritical-care/post-cardiac-arrest/#what-to-do-in-order">Postarrest care</a> · <a href="#callback">Jump to the callback</a></p>
+<p><a class="continueCase firstCase" href="#signal">Check the dates with her →</a></p>
+</section><section id="signal"><div class="topic">02 &nbsp; / &nbsp; Timing</div><h2 id="signal-title">Which 72 hours?<a class="headerlink" href="#signal" title="Permanent link">&para;</a></h2>
+<p>The family’s arithmetic is impeccable. The trouble is that the ICU has started three clocks and told them about one.</p>
+<figure class="plate" id="fig1">
+<div class="figtop"><span>Fig. 01</span><span>Fictional case</span></div>
+<h4>Thursday at noon</h4>
+<div class="evidence"><div class="paired"><div><b>Since circulation returned</b>Monday noon to Thursday noon. 72 hours.</div><div><b>Since rewarming and stopping sedation</b>36 hours since normothermia. Only 30 hours since the infusion stopped.</div></div></div>
+<figcaption>Fictional times. The biological effect of a drug can outlast its administration. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Hirsch et al., 2025">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button></sup></figcaption>
+</figure>
+<p>The Neurocritical Care Society advises waiting at least 72 hours after return of spontaneous circulation without therapeutic hypothermia, or 72 hours after rewarming if the treatment goal was below 36.5°C. The 2025 AHA guidance places consolidation at least 72 hours after normothermia and discontinuation of sedatives. In this case <strong>Saturday at 6 a.m.</strong> is the earliest planned synthesis under that latter approach. Residual drug effect or other confounders can push it later. Schedule updates in the meantime. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Hirsch et al., 2025">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button></sup></p>
+<p>Investigate seizures, new deficits and clinical instability as they occur. A waiting interval for prognosis is a terrible timetable for treating a seizure. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Hirsch et al., 2025">1</button></sup></p>
+<p><a class="continueCase" href="#return">Review the test that arrived during the meeting →</a></p>
+</section><section id="mechanism"><div class="topic">03 &nbsp; / &nbsp; Cortical responses</div><h2 id="mechanism-title">What did the stimulus actually reach?<a class="headerlink" href="#mechanism" title="Permanent link">&para;</a></h2>
+<p>Interrupted circulation deprives the cortex of oxygen and glucose. As ATP-dependent gradients fail, cells depolarize and swell. Restoring flow rescues a variable fraction of tissue. Synaptic transmission, background electrical activity and the ability to follow commands can recover on different schedules. For the metabolic steps see <a href="../oxygen-delivery/">oxygen delivery</a> and <a href="../cerebral-edema/">cytotoxic edema</a>. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Hirsch et al., 2025">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Sandroni et al., 2021">8</button></sup></p>
+<p>The somatosensory evoked potential (SSEP) lab asks a narrower question. Stimulate a median nerve at the wrist, then average many short sweeps aligned to that pulse. Activity time-locked to the pulse adds consistently. Unrelated noise tends to cancel. The machine can average quite diligently while a disconnected lead contributes absolutely nothing. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Cruccu et al., 2008">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Zandbergen et al., 2006">5</button></sup></p>
+<p>Look first near the brachial plexus at Erb’s point, then at the cervical recording. Ascending input continues through the dorsal column pathway, crosses in the medulla and reaches the opposite somatosensory cortex via the thalamus. The early cortical negative peak is called <strong>N20</strong> for its approximate latency in milliseconds. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Cruccu et al., 2008">4</button></sup></p>
+</section><section id="trace"><div class="topic">04 &nbsp; / &nbsp; The N20 recording</div><h2 id="trace-title">Read the lower traces first<a class="headerlink" href="#trace" title="Permanent link">&para;</a></h2>
+<p>On the recording below, “Rechts” means right. The two upper traces show the cortical response after right median nerve stimulation. Start on the lower pair and find the earlier cervical N13 component. Then move right along the time axis to the repeated N20 above it. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Cruccu et al., 2008">4</button></sup></p>
+<figure class="plate" id="fig2">
+<div class="figtop"><span>Fig. 02</span><span>Teaching atlas</span></div>
+<h4>Find the same N20 twice</h4>
+<button type="button" class="photo atlasPrint" aria-label="Enlarge illustration"><img loading="lazy" src="../../assets/clinical/median-nerve-ssep.gif" alt="Two N20 peaks align vertically in the upper traces. Cervical N13 components occur earlier in the lower traces."><span aria-hidden="true">⤢</span></button>
+<figcaption>Reference recording after right median nerve stimulation. Time and voltage scales at right. This is a separate teaching example. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Cruccu et al., 2008">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Zandbergen et al., 2006">5</button></sup> <a href="https://commons.wikimedia.org/wiki/File:SEPmedR.gif">Medicus of Borg</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Unmodified.</figcaption>
+</figure>
+<p>The repeated peaks occur at similar times in the two runs. That agreement is more persuasive than a single sharp deflection picked out of background noise. This image shows one side and does not establish the quality of every required recording site. Ask to see both sides, the peripheral controls and the reproducibility of each peak. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Cruccu et al., 2008">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Zandbergen et al., 2006">5</button></sup></p>
+<figure class="plate" id="fig3">
+<div class="figtop"><span>Fig. 03</span><span>Working model</span></div>
+<h4>Read from the wrist toward the brain</h4>
+<div class="switches" hidden><button type="button" aria-controls="variant0">Poor input</button><button type="button" aria-controls="variant1">Too noisy</button><button type="button" aria-controls="variant2">Clean bilateral loss</button></div><div aria-live="polite"><div id="variant0" class="variant"><b>Poor input</b><div class="law">Plexus absent → neck absent → cortex blank</div><div class="result">You cannot establish that the volley reached the cord. Troubleshoot the stimulus, recording and peripheral pathway.</div></div><div id="variant1" class="variant"><b>Too noisy</b><div class="law">Plexus present → neck present → cortex obscured</div><div class="result">A small cortical response could be buried. Reduce artifact and repeat. Report indeterminate.</div></div><div id="variant2" class="variant"><b>Clean bilateral loss</b><div class="law">Both sides reach the neck → neither cortical response seen</div><div class="result">At least 48 hours after circulation returns, technically confirmed bilateral absence can support a poor prognosis alongside independent findings. Never decide from this test alone.</div></div></div>
+<figcaption>Conceptual median nerve studies. The bilateral finding requires adequate stimulation and recordings on each side. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Hirsch et al., 2025">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Cruccu et al., 2008">4</button></sup></figcaption>
+</figure>
+<p>The Neurocritical Care Society guideline considers bilateral absence of N20 at least <strong>48 hours after return of spontaneous circulation (ROSC)</strong> a reliable poor-outcome predictor when peripheral and cervical responses are preserved and the recording is interpretable. The recommendation is weak, with moderate-quality evidence. AHA 2025 gives this finding Class 2b when combined with other tests. That timestamp belongs to the predictor. It does not move the family meeting clock forward. A present N20 proves even less in the other direction. Transmission through this pathway alone cannot demonstrate awareness. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Hirsch et al., 2025">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button></sup></p>
+</section><section id="evidence"><div class="topic">05 &nbsp; / &nbsp; Delayed awakening</div><h2 id="evidence-title">Where do the late awakeners go?<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>Paul and colleagues studied 326 temperature-managed patients in a Paris registry. Midazolam and fentanyl were stopped at the end of rewarming. They defined late awakening as more than 48 hours after sedation stopped. Start with everyone, then change the denominator. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Paul et al., 2016">3</button></sup></p>
+<figure class="plate" id="fig4">
+<div class="figtop"><span>Fig. 04</span><span>Published observations</span></div>
+<h4>The same 56 people twice</h4>
+<div class="measure"><b>Of 326 enrolled</b><span><i style="width:17.18%"></i></span><strong>17%</strong></div><div class="measure alt"><b>Of 194 awake</b><span><i style="width:28.87%"></i></span><strong>29%</strong></div>
+<figcaption>56 ÷ 326 and 56 ÷ 194, rounded. The second question is about timing among those who eventually awoke. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Paul et al., 2016">3</button></sup></figcaption>
+</figure>
+<p>Neither fraction estimates the probability that a specific patient still unconscious today will wake tomorrow. Among the 56 late awakeners the median was <strong>93 hours after sedation stopped</strong> (IQR 70–117). Renal insufficiency at admission was associated with delayed awakening. Our patient’s kidney function makes drug clearance a live question. Saturday is our earliest review. It is no deadline for waking. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Paul et al., 2016">3</button></sup></p>
+<details class="dig evidence">
+<summary>How much does noise change expert agreement?</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/16697253/">Find the two noise strata in Zandbergen’s Results.</a> <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Zandbergen et al., 2006">5</button></sup></p>
+<div class="paired">
+<div><b>Less than 0.25 µV noise</b>Mean κ was 0.74.</div>
+<div><b>At least 0.25 µV noise</b>Mean κ was 0.34.</div>
+</div>
+<p>Kappa describes agreement beyond chance. It is neither a survival probability nor the amplitude threshold for a living cortex. Ask the reader if a peak could be hidden before accepting “absent.” <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Zandbergen et al., 2006">5</button></sup></p>
+</details>
+</section><section id="limit"><div class="topic">06 &nbsp; / &nbsp; Withdrawal bias</div><h2 id="limit-title">The outcome our prediction can cause<a class="headerlink" href="#limit" title="Permanent link">&para;</a></h2>
+<p>If a test prompts withdrawal of life support, that patient may never have the opportunity to demonstrate that the test was wrong. Assuming 80% withdrawal among patients with absent responses, one analysis estimated a 7.7% false-positive rate (95% CI 4–13%). That number depends on an assumption about unobserved outcomes. It cannot give this man’s probability. This is one reason to ask whether independent, technically sound findings point the same way. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Amorim et al., 2018">6</button></sup></p>
+<p>Consider the serial examination including pupillary responses, EEG background in its medication context, appropriately timed imaging and evoked potentials. If results conflict, recheck technique, timing and alternative explanations. If uncertainty remains, discuss extended observation consistent with the patient’s goals. Distinguish the chance of awakening from the chance of regaining a life he would value. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Hirsch et al., 2025">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Faiver et al., 2025">7</button></sup></p>
+</section><section id="return"><div class="topic">07 &nbsp; / &nbsp; Signal quality</div><h2 id="return-title">The report says “no definite N20”<a class="headerlink" href="#return" title="Permanent link">&para;</a></h2>
+<p>The technologist confirms that peripheral and cervical responses were recorded. Both cortical channels had persistent muscle artifact. Record the result as <strong>indeterminate</strong>. His pupils react, which by itself cannot predict good recovery. He still does not reliably follow commands. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Hirsch et al., 2025">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button></sup></p>
+<p>Troubleshoot the recording and repeat it. If muscle activity still obscures the response, the ICU and neurophysiology teams can consider brief neuromuscular blockade with adequate sedation, ventilation and monitoring. Document the drugs and confirm recovery from block before interpreting a motor exam. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Cruccu et al., 2008">4</button></sup></p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 05</span><span>Case recheck</span></div>
+<h4>What goes in the family update?</h4>
+<div class="evidence"><div class="paired"><div><b>Thursday noon</b>The cortical signals could not be read through the noise. The team requests a technically adequate repeat.</div><div><b>Friday rounds</b>Both N20s are reproducible on repeat. He still does not follow commands. Review medication clearance again.</div></div></div>
+<figcaption>Fictional recheck. A usable response on repeat cannot tell us whether it was present under yesterday’s artifact. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Zandbergen et al., 2006">5</button></sup></figcaption>
+</figure>
+<p>We have removed one alarming inference. We still owe the family an honest discussion of the range of possible outcomes.</p>
+<p><a class="continueCase" href="#callback">Meet his daughter again →</a></p>
+</section><section id="callback"><div class="topic">08 &nbsp; / &nbsp; A promise we can keep</div><h2 id="callback-title">A promise we can keep<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“It has been three days since his heart restarted. He’s had much less time warm and off sedation. We can measure signals reaching his brain. We still don’t know if he’ll be able to talk to you or live independently. I’ll update you tomorrow, and we’ll review everything together Saturday if the medicines have cleared.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> ICU leads daily updates. Neurology reviews the exam, EEG, imaging and evoked potentials together Saturday morning or later if confounded. Escalate new deterioration immediately. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Hirsch et al., 2025">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button></sup></p>
+<p><a href="#call">Return to the call</a> · <a href="../../neurocritical-care/post-cardiac-arrest/#what-to-do-in-order">Postarrest care</a></p>
+</section><section id="rounds"><div class="topic">09 &nbsp; / &nbsp; On rounds</div><h2 id="rounds-title">Ask it two ways<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>N20 is absent on one side only. Can I use the bilateral rule?</summary>
+<p>No. Check stimulus and recording quality, lateralized lesions and the rest of the exam. The case does not meet the bilateral criterion. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Cruccu et al., 2008">4</button></sup></p>
+</details>
+<details>
+<summary>He still hasn’t awakened Saturday. Is the assessment finished?</summary>
+<p>Time permits a synthesis if confounders have cleared. A discordant or indeterminate assessment can justify more observation in line with his goals. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Hirsch et al., 2025">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Rajajee et al., 2023">2</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">10 &nbsp; / &nbsp; Terms used here</div><h2 id="glossary-title">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>ROSC.</strong> Return of spontaneous circulation.</p>
+<p><strong>SSEP.</strong> Somatosensory evoked potential. An averaged response to a defined sensory stimulus.</p>
+<p><strong>Withdrawal bias.</strong> An early prediction changes treatment and therefore influences the outcome used to judge the prediction.</p>
+</section><section id="sources"><div class="topic">11 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Source notes<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>Hirsch et al. · 2025</b><h4><a href="https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/" target="_blank" rel="noopener noreferrer">Part 11: Post-Cardiac Arrest Care: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care ↗</a></h4><p>AHA 2025 Part 11. See General Considerations for Neuroprognostication and the electrophysiology recommendations. Note the reference point for consolidation. <a href="https://pubmed.ncbi.nlm.nih.gov/41122894/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Rajajee et al. · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/36949360/" target="_blank" rel="noopener noreferrer">Guidelines for Neuroprognostication in Comatose Adult Survivors of Cardiac Arrest ↗</a></h4><p>Neurocritical Care Society guideline. Good practice statements and predictor table. Note timing, peripheral controls and noise for N20. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10241762/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Paul et al. · 2016</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/27098348/" target="_blank" rel="noopener noreferrer">Delayed awakening after cardiac arrest: prevalence and risk factors in the Parisian registry ↗</a></h4><p>Paris registry study. Methods define delayed awakening relative to sedative cessation. Results give both denominators.</p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Cruccu et al. · 2008</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/18486546/" target="_blank" rel="noopener noreferrer">Recommendations for the clinical use of somatosensory-evoked potentials ↗</a></h4><p>Clinical neurophysiology recommendations on somatosensory evoked potentials. Recording sites and technical interpretation.</p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Zandbergen et al. · 2006</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/16697253/" target="_blank" rel="noopener noreferrer">Interobserver variation in the interpretation of SSEPs in anoxic-ischaemic coma ↗</a></h4><p>Interobserver study. Results separate recordings by residual noise and report agreement on cortical and cervical responses.</p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Amorim et al. · 2018</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/30247243/" target="_blank" rel="noopener noreferrer">Estimating the False Positive Rate of Absent Somatosensory Evoked Potentials in Cardiac Arrest Prognostication ↗</a></h4><p>Systematic review and sensitivity analysis of withdrawal bias. Modeled estimates depend on assumptions about unobserved survival. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6424571/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Faiver et al. · 2025</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/39808443/" target="_blank" rel="noopener noreferrer">Timing of neuroprognostication in the ICU ↗</a></h4><p>Review of timing in neuroprognostication. The clinical decision, the test and resolution of confounders have different timelines. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12581068/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Sandroni et al. · 2021</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/34705079/" target="_blank" rel="noopener noreferrer">Brain injury after cardiac arrest: pathophysiology, treatment, and prognosis ↗</a></h4><p>Review of primary ischemic injury and subsequent reperfusion injury after arrest. Mechanistic background. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8548866/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>27 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

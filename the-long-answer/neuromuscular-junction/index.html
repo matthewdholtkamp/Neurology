@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“She was fine this morning. Now she can barely swallow.” A single muscle fiber either fires or it doesn’t. How does a whole swallow fade?">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/neuromuscular-junction/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>The neuromuscular junction and its remarkably small margin for error · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>19</div>
+      <h1>The neuromuscular junction and its remarkably small margin for error</h1>
+      <p>“She was fine this morning. Now she can barely swallow.” A single muscle fiber either fires or it doesn’t. How does a whole swallow fade?</p>
+      <div class="meta">Neurophysiology <span>·</span> ~11 min read <span>·</span> 14 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/neuromuscular-junction.svg" alt="Vesicles release acetylcholine across a gap toward receptors on the crests of the folded muscle membrane.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">The endplate safety factor · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Start</option><option value="signal">02 · Fatigability</option><option value="mechanism">03 · Safety factor</option><option value="evidence">04 · The assay</option><option value="limit">05 · Presynaptic failure</option><option value="return">06 · Recheck</option><option value="callback">07 · Callback</option><option value="rounds">08 · Rounds</option><option value="glossary">09 · Glossary</option><option value="sources">10 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>Dinner is still on the tray</a>
+      
+        
+        <a href="#signal"><span>02</span>Bulbar function</a>
+      
+        <div class="navGroup">Physiology</div>
+        <a href="#mechanism"><span>03</span>Safety factor</a>
+      
+        
+        <a href="#evidence"><span>04</span>Receptor binding</a>
+      
+        
+        <a href="#limit"><span>05</span>Lambert–Eaton syndrome</a>
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#return"><span>06</span>Airway assessment</a>
+      
+        
+        <a href="#callback"><span>07</span>Why breakfast went better</a>
+      
+        
+        <a href="#rounds"><span>08</span>On rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>09</span>Terms used here</a>
+      
+        
+        <a href="#sources"><span>10</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../nmj/#myasthenic-crisis-acute-management">Myasthenic crisis →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; Dinner is still on the tray</div><h2 id="call-title">“She was fine this morning. Now she can barely swallow.”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p><strong>Stop oral intake, get suction and call the ICU, airway team and neurology now.</strong> Check secretion handling, cough, speech, work of breathing and ventilation. Prepare for a controlled airway if she cannot protect it or is deteriorating. A sudden focal deficit still needs urgent stroke assessment. Do not wait for an antibody panel, a saturation change or one more sip of water. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sanders et al., 2016">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Wendell et al., 2011">2</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Prabhakaran et al., 2026">10</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Prabhakaran et al. · correction, 2026">11</button><button class="cite" type="button" data-ref="12" aria-label="Source 12, McKenzie et al., 2024">12</button></sup></p>
+<p>A woman with acetylcholine receptor antibody–positive myasthenia gravis ate breakfast normally. At lunch she gave up on a sandwich halfway through. Now her voice is nasal, saliva is collecting and she keeps holding up her head with one hand. The intern says she looked considerably better when he walked into the room.</p>
+<p><a href="../../nmj/#myasthenic-crisis-acute-management">Myasthenic crisis</a> · <a href="#callback">Jump to the callback</a></p>
+<p><a class="continueCase firstCase" href="#signal">Listen to the first sentence and the last →</a></p>
+</section><section id="signal"><div class="topic">02 &nbsp; / &nbsp; Bulbar function</div><h2 id="signal-title">Strength has a time axis<a class="headerlink" href="#signal" title="Permanent link">&para;</a></h2>
+<p>Ask what changed <strong>during</strong> ordinary activity and what returned after rest. She was intelligible at the start of a phone call. Her family could barely hear the last few words. Her eyelids droop as the interview progresses. Her cough sounds ineffective. Stop there. There is no educational dividend in making someone with unsafe swallowing finish the sandwich. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sanders et al., 2016">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Wendell et al., 2011">2</button></sup></p>
+<figure class="plate" id="fig1">
+<div class="figtop"><span>Fig. 01</span><span>Fictional case</span></div>
+<h4>Two observations at dinner</h4>
+<div class="evidence"><div class="paired"><div><b>After a rest</b>She can say her name clearly. Eyes open fully for a moment.</div><div><b>During ordinary conversation</b>Her voice fades, saliva pools and neck flexion is weak. She struggles to clear her throat.</div></div></div>
+<figcaption>Fictional bulbar decline. A brief improvement in one muscle group does not establish airway safety. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sanders et al., 2016">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Wendell et al., 2011">2</button></sup></figcaption>
+</figure>
+<p>Assess for infection, aspiration, missed treatment and recently added drugs that impair transmission. Ask about abrupt onset, diplopia, sensory changes and ataxia. Her diagnosis is relevant history. It doesn’t confer immunity to a brainstem stroke. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sanders et al., 2016">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Wendell et al., 2011">2</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Prabhakaran et al., 2026">10</button></sup></p>
+<p><a class="continueCase" href="#return">See what recovers after rest →</a></p>
+</section><section id="mechanism"><div class="topic">03 &nbsp; / &nbsp; Safety factor</div><h2 id="mechanism-title">The endplate has a budget<a class="headerlink" href="#mechanism" title="Permanent link">&para;</a></h2>
+<p>A healthy junction usually has considerable reserve. The remarkably small margin in this chapter belongs to the <strong>myasthenic</strong> endplate. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Ruff RL, 2011">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Fambrough et al., 1973">4</button></sup></p>
+<p>A nerve impulse opens presynaptic calcium channels. Local calcium entry promotes vesicle fusion. Acetylcholine crosses the cleft and opens nicotinic receptors concentrated near the crests of junctional folds. The resulting inward current produces a local, graded <strong>endplate potential</strong>. Voltage-gated sodium channels concentrated deeper in the folds help turn that local voltage into a propagated muscle action potential. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Ruff RL, 2011">3</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Verschuuren et al., 2016">6</button></sup></p>
+<p>Look at the distance across the cleft in the micrograph. Then follow the muscle membrane down one fold and back up. The membrane has acquired considerable surface area without asking the nerve terminal to get any wider.</p>
+<figure class="plate" id="fig2">
+<div class="figtop"><span>Fig. 02</span><span>Teaching atlas</span></div>
+<h4>Find the folds between T and M</h4>
+<button type="button" class="photo atlasPrint" aria-label="Enlarge illustration"><img loading="lazy" src="../../assets/clinical/endplate-folds.jpg" alt="A nerve terminal labeled T lies above muscle labeled M. The arrow points to the folded postsynaptic surface."><span aria-hidden="true">⤢</span></button>
+<figcaption>Electron micrograph. Scale bar 0.3 µm. Identify the folds before inferring where receptor and channel populations concentrate. This image cannot identify individual channels. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Ruff RL, 2011">3</button></sup> <a href="https://commons.wikimedia.org/wiki/File:Electron_micrograph_of_neuromuscular_junction_%28cross-section%29.jpg">National Institute of Mental Health, NIH</a> · Public domain · Unmodified.</figcaption>
+</figure>
+<p>Binding sites and sodium channels do different jobs. The receptor converts a chemical message into local current. The excitable membrane must then turn that current into a traveling spike. Flattening the folds can impair that second conversion even if a vesicle arrived successfully. The next equation deliberately keeps these two stages separate. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Ruff RL, 2011">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Fambrough et al., 1973">4</button></sup></p>
+<p>Call the average number of vesicles released per impulse <em>m</em> and the mean voltage effect of one quantum <em>q</em>. For a rough estimate, <strong>endplate depolarization ≈ m × q</strong>. Real potentials sum nonlinearly as the driving force falls. The product is useful because it makes two different ways of losing voltage visible. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Ruff RL, 2011">3</button><button class="cite" type="button" data-ref="6" aria-label="Source 6, Verschuuren et al., 2016">6</button></sup></p>
+<p>Divide the depolarization delivered by the depolarization required to reach threshold. The denominator is the <strong>distance from rest to threshold</strong>, not the signed membrane voltage. With 15 mV required, predict what happens when release falls by a fifth in each example. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Ruff RL, 2011">3</button></sup></p>
+<figure class="plate" id="fig3">
+<div class="figtop"><span>Fig. 03</span><span>Working model</span></div>
+<h4>Make a smaller endplate potential</h4>
+<div class="switches" hidden><button type="button" aria-controls="variant0">Healthy reserve</button><button type="button" aria-controls="variant1">Reduced reserve</button><button type="button" aria-controls="variant2">Higher threshold</button></div><div aria-live="polite"><div id="variant0" class="variant"><b>Healthy reserve</b><div class="law">30 → 24 mV</div><div class="measure"><b>First</b><span><i style="width:100%"></i></span><strong>30</strong></div><div class="measure alt"><b>Later</b><span><i style="width:80%"></i></span><strong>24</strong></div><div class="measure"><b>Needed</b><span><i style="width:50%"></i></span><strong>15</strong></div><div class="result">Safety factor falls from 2.0 to 1.6. Both impulses trigger a muscle spike.</div></div><div id="variant1" class="variant"><b>Reduced reserve</b><div class="law">17 → 13.6 mV</div><div class="measure"><b>First</b><span><i style="width:56.7%"></i></span><strong>17</strong></div><div class="measure alt"><b>Later</b><span><i style="width:45.33%"></i></span><strong>13.6</strong></div><div class="measure"><b>Needed</b><span><i style="width:50%"></i></span><strong>15</strong></div><div class="result">Safety factor falls from 1.13 to 0.91. The second endplate potential misses threshold.</div></div><div id="variant2" class="variant"><b>Higher threshold</b><div class="law">17 → 13.6 mV</div><div class="measure"><b>First</b><span><i style="width:56.7%"></i></span><strong>17</strong></div><div class="measure alt"><b>Later</b><span><i style="width:45.33%"></i></span><strong>13.6</strong></div><div class="measure"><b>Needed</b><span><i style="width:60%"></i></span><strong>18</strong></div><div class="result">Now require 18 mV. Even the first impulse fails. The fold and its sodium channels matter too.</div></div></div>
+<figcaption>Fictional depolarizations. The imposed fall in release illustrates reduced reserve. These values cannot grade a patient’s severity. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Ruff RL, 2011">3</button></sup></figcaption>
+</figure>
+<p>In acetylcholine receptor (<abbr title="Acetylcholine Receptor">AChR</abbr>) myasthenia fewer effective receptors reduce the response to a quantum. Structural injury can also impair conversion of local current into a spike. During repetitive activation a modest physiological fall in available transmitter now matters. Individual muscle fibers drop out at different times. Each failed spike is all-or-none. The sum of the successful ones fades quite gracefully. The swallow does not. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Ruff RL, 2011">3</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Fambrough et al., 1973">4</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Rousseff RT, 2021">9</button></sup></p>
+</section><section id="evidence"><div class="topic">04 &nbsp; / &nbsp; Receptor binding</div><h2 id="evidence-title">Counting receptors in 1973<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>Fambrough and colleagues used radiolabeled alpha-bungarotoxin to estimate acetylcholine receptors at human neuromuscular junctions. Muscles from eight patients with typical myasthenia showed fewer receptor binding sites than those from five controls. The elegant step was finding something measurable on the muscle side of the gap. The assay could not report how well a particular patient would handle secretions after dinner. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Fambrough et al., 1973">4</button></sup></p>
+<p>Repetitive stimulation asks a different question. If fewer muscle fibers fire on later stimuli, the compound muscle action potential can fall. Which muscle you record from and which patients you enroll substantially change the yield. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Abraham et al., 2017">5</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Rousseff RT, 2021">9</button></sup></p>
+<figure class="plate" id="fig4">
+<div class="figtop"><span>Fig. 04</span><span>Published observations</span></div>
+<h4>Sensitivity using a ≥10% decrement</h4>
+<div class="measure"><b>Generalized MG</b><span><i style="width:46%"></i></span><strong>46%</strong></div><div class="measure alt"><b>Ocular MG</b><span><i style="width:15%"></i></span><strong>15%</strong></div>
+<figcaption>Frontalis recordings in the same diagnostic study. Percentages are sensitivities within each clinical group. They do not measure the size of a decrement. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Abraham et al., 2017">5</button></sup></figcaption>
+</figure>
+<p>For example, a first compound muscle action potential (<abbr title="Compound Muscle Action Potential">CMAP</abbr>) of 8 mV and a later one of 7 mV give (8 − 7) ÷ 8 = 12.5% decrement. That is an amplitude change in one illustrative recording. The 46% bar asks how many patients in the study crossed the chosen cutoff. Mixing the two percentages produces a very confident and completely unusable EMG report. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Abraham et al., 2017">5</button></sup></p>
+<p>The investigators proposed 7% for frontalis and 8% for nasalis. The plot deliberately uses the traditional 10% threshold. Apply your laboratory’s validated method. A negative frontalis test is entirely compatible with disease, particularly with isolated ocular symptoms. Choose appropriate symptomatic muscles and pursue expert testing if suspicion persists. Never delay crisis management for electrophysiology. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sanders et al., 2016">1</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Abraham et al., 2017">5</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Rousseff RT, 2021">9</button></sup></p>
+<details class="dig evidence">
+<summary>What happens if the problem is on the nerve side?</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/18288711/">Compare the short and long exercise intervals in the Results.</a> <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, Hatanaka et al., 2008">8</button></sup></p>
+<div class="paired">
+<div><b>Ten seconds</b>Mean reported increment was about 243% in the study protocol.</div>
+<div><b>Thirty seconds</b>The increment was about 84%. The investigators performed 24 studies in nine patients.</div>
+</div>
+<p>These are changes from baseline amplitude, not proportions of patients. Brief activation can transiently improve release in Lambert–Eaton syndrome. Exercise duration changes what the recording shows. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Verschuuren et al., 2016">6</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Hatanaka et al., 2008">8</button></sup></p>
+</details>
+</section><section id="limit"><div class="topic">05 &nbsp; / &nbsp; Lambert–Eaton syndrome</div><h2 id="limit-title">When repetition helps<a class="headerlink" href="#limit" title="Permanent link">&para;</a></h2>
+<p>In Lambert–Eaton myasthenic syndrome, impaired presynaptic calcium entry reduces quantal release. Residual calcium during brief activity can improve release enough to recruit previously silent fibers. A small resting response can grow dramatically after exercise. Look for proximal leg weakness, autonomic symptoms and depressed reflexes that may facilitate. Consider the associated cancer risk. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Verschuuren et al., 2016">6</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Hatanaka et al., 2008">8</button></sup></p>
+<p>Immunoglobulin from two of three patients impaired transmission in mice. Investigators also found selective changes in presynaptic active zones. That is evidence linking antibody exposure to structural injury on the release side. It tells us considerably more about mechanism than about the safety of asking our patient to eat. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Fukunaga et al., 1983">7</button></sup></p>
+</section><section id="return"><div class="topic">06 &nbsp; / &nbsp; Airway assessment</div><h2 id="return-title">Her eyelids recover first<a class="headerlink" href="#return" title="Permanent link">&para;</a></h2>
+<p>After a few minutes of rest she opens both eyes. She still needs suction, has a weak cough and is using accessory muscles. The airway team is already present. Flag <strong>myasthenia and the last pyridostigmine dose</strong> before induction. Patients can be unusually sensitive to nondepolarizing blockers and relatively resistant to succinylcholine. Anticholinesterases can prolong the latter. Have anesthesia individualize dosing and monitor blockade quantitatively. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Wendell et al., 2011">2</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, Daum et al., 2021">14</button></sup></p>
+<p>They secure her airway and support ventilation. Neurology initiates rapid immunotherapy and investigates the precipitant. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sanders et al., 2016">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Wendell et al., 2011">2</button></sup></p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 05</span><span>Case recheck</span></div>
+<h4>Different muscles, different reserve</h4>
+<div class="evidence"><div class="paired"><div><b>Eye opening</b>Improved after rest. A visible sign of fluctuating transmission.</div><div><b>Airway protection</b>Secretions still accumulate. The cough does not clear them.</div></div></div>
+<figcaption>Fictional recheck. Airway protection and ventilatory capacity require separate assessment. <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Wendell et al., 2011">2</button></sup></figcaption>
+</figure>
+<p>Trials suggest comparable short-term benefit from IV immunoglobulin (<abbr title="Intravenous Immunoglobulin">IVIG</abbr>) and plasma exchange in severe disease. Expert consensus often favors exchange for speed in crisis when feasible. Hemodynamics, comorbidities, access and availability matter. Neither can clear the next mouthful of saliva. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sanders et al., 2016">1</button><button class="cite" type="button" data-ref="13" aria-label="Source 13, Narayanaswami et al., 2021">13</button></sup></p>
+<p>Once intubated, the team generally holds pyridostigmine to limit secretions and plans its return as strength improves near extubation. Coordinate steroid initiation with neurology because early worsening can occur. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sanders et al., 2016">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Wendell et al., 2011">2</button></sup></p>
+<p><a class="continueCase" href="#callback">Update the resident →</a></p>
+</section><section id="callback"><div class="topic">07 &nbsp; / &nbsp; Why breakfast went better</div><h2 id="callback-title">Why breakfast went better<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“She had enough reserve for breakfast. Now too many fibers are dropping out when she needs them repeatedly. Her eyes improved with rest, but her cough didn’t. We’re protecting the airway and treating the crisis now.”</p>
+</blockquote>
+<p><strong>Handoff.</strong> ICU manages ventilation and secretions. Neurology confirms rescue therapy and medication changes now. Reassess bulbar function before resuming oral intake. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, Sanders et al., 2016">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Wendell et al., 2011">2</button></sup></p>
+<p><a href="#call">Return to the call</a> · <a href="../../nmj/#myasthenic-crisis-acute-management">Myasthenic crisis</a></p>
+</section><section id="rounds"><div class="topic">08 &nbsp; / &nbsp; On rounds</div><h2 id="rounds-title">Move the defect across the cleft<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>An endplate potential falls from 20 to 16 mV and threshold requires 15 mV. Has this fiber failed?</summary>
+<p>No. The later safety factor is about 1.07. A neighboring fiber starting closer to threshold could fail under the same fractional change. <sup><button class="cite" type="button" data-ref="3" aria-label="Source 3, Ruff RL, 2011">3</button></sup></p>
+</details>
+<details>
+<summary>Do improving reflexes after brief exercise prove Lambert–Eaton syndrome?</summary>
+<p>They support a presynaptic hypothesis. Seek formal testing, appropriate antibodies and evaluation for associated disease. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Verschuuren et al., 2016">6</button><button class="cite" type="button" data-ref="8" aria-label="Source 8, Hatanaka et al., 2008">8</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">09 &nbsp; / &nbsp; Terms used here</div><h2 id="glossary-title">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>Quantum.</strong> The transmitter released by fusion of a single vesicle.</p>
+<p><strong><abbr title="Compound Muscle Action Potential">CMAP</abbr>.</strong> Compound muscle action potential, the summed electrical response of activated muscle fibers.</p>
+<p><strong>Bulbar weakness.</strong> Impaired actions such as speech, swallowing and airway protection mediated by cranial motor systems.</p>
+</section><section id="sources"><div class="topic">10 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">Source notes<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>Sanders et al. · 2016</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/27358333/" target="_blank" rel="noopener noreferrer">International consensus guidance for management of myasthenia gravis: Executive summary ↗</a></h4><p>International consensus, sections on IVIG, plasma exchange and impending or manifest crisis. Escalation and short-term rescue. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4977114/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Wendell et al. · 2011</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/23983833/" target="_blank" rel="noopener noreferrer">Myasthenic crisis ↗</a></h4><p>Clinical review of myasthenic crisis. Bulbar signs, cough, airway management and the limitations of respiratory measurements. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3726100/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Ruff RL · 2011</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/22102453/" target="_blank" rel="noopener noreferrer">Endplate contributions to the safety factor for neuromuscular transmission ↗</a></h4><p>Endplate physiology. Defines safety factor in terms of depolarization relative to that needed for a muscle action potential.</p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Fambrough et al. · 1973</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/4742736/" target="_blank" rel="noopener noreferrer">Neuromuscular junction in myasthenia gravis: decreased acetylcholine receptors ↗</a></h4><p>Original human receptor-binding study. Eight patients and five controls. Binding estimates receptor availability.</p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Abraham et al. · 2017</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/27287989/" target="_blank" rel="noopener noreferrer">Repetitive nerve stimulation cutoff values for the diagnosis of myasthenia gravis ↗</a></h4><p>Facial repetitive nerve stimulation study. Results separate muscle, cutoff and disease distribution.</p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Verschuuren et al. · 2016</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/27112691/" target="_blank" rel="noopener noreferrer">Neuromuscular junction disorders ↗</a></h4><p>Review of pre- and postsynaptic disorders, diagnosis and associated malignancies.</p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Fukunaga et al. · 1983</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/6584877/" target="_blank" rel="noopener noreferrer">Passive transfer of Lambert-Eaton myasthenic syndrome with IgG from man to mouse depletes the presynaptic membrane active zones ↗</a></h4><p>Passive transfer experiment. Active-zone changes in mice exposed to pathogenic Lambert–Eaton immunoglobulin. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC534395/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Hatanaka et al. · 2008</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/18288711/" target="_blank" rel="noopener noreferrer">Ten-second exercise is superior to 30-second exercise for post-exercise facilitation in diagnosing Lambert-Eaton myasthenic syndrome ↗</a></h4><p>Twenty-four exercise studies in nine patients with Lambert–Eaton syndrome. Increment depends on exercise duration.</p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>Rousseff RT · 2021</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/33923771/" target="_blank" rel="noopener noreferrer">Diagnosis of Myasthenia Gravis ↗</a></h4><p>Diagnostic review. Antibody testing, repetitive stimulation, muscle selection and single-fiber methods. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8073361/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>Prabhakaran et al. · 2026</b><h4><a href="https://doi.org/10.1161/str.0000000000000513" target="_blank" rel="noopener noreferrer">2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association ↗</a></h4><p>Acute stroke evaluation for abrupt focal bulbar deficits. See the linked correction as well. <a href="https://pubmed.ncbi.nlm.nih.gov/41582814/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r11"><span class="refn">11</span><div><b>Prabhakaran et al. · correction · 2026</b><h4><a href="https://doi.org/10.1161/str.0000000000000530" target="_blank" rel="noopener noreferrer">Correction to: 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association ↗</a></h4><p>Correction, §5.2 p. e74. Clarifies instrumental swallowing assessment after a failed or infeasible screen. Abrupt focal deficits still warrant emergency stroke evaluation. <a href="https://pubmed.ncbi.nlm.nih.gov/42507797/" target="_blank" rel="noopener noreferrer">PubMed record ↗</a></p></div></div><div class="ref" id="r12"><span class="refn">12</span><div><b>McKenzie et al. · 2024</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/39297721/" target="_blank" rel="noopener noreferrer">Risk Stratification and Management of Acute Respiratory Failure in Patients With Neuromuscular Disease ↗</a></h4><p>Neurocritical care review. Combined bulbar, ventilatory and trajectory assessment in MG and GBS.</p></div></div><div class="ref" id="r13"><span class="refn">13</span><div><b>Narayanaswami et al. · 2021</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/33144515/" target="_blank" rel="noopener noreferrer">International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update ↗</a></h4><p>2020 international consensus update. Read alongside the 2016 crisis recommendations, which supply the rescue comparison here. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7884987/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r14"><span class="refn">14</span><div><b>Daum et al. · 2021</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/34707886/" target="_blank" rel="noopener noreferrer">Perioperative management of myasthenia gravis ↗</a></h4><p>Anesthesia review. See neuromuscular blockade and interactions with anticholinesterases. Elective dosing instructions are not transferred to emergency induction. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8520038/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>27 December 2026 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>
