@@ -41,3 +41,18 @@ Note 1, 2026 AHA/ASA pre-EVT BP, imaging selection and endovascular recommendati
 Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.
 
 Figure 4 now describes a faint outline beyond the clot in the early phase. Figure 3 in the browser and the raster proof shows 55 − 25 = 30 and an index of 15 at resistance 2.
+
+## 28 December 2026 · Expanded local manuscript
+
+Added a worked change in reference flow, the competing errors behind a perfusion threshold, a spatial overlap exercise and the implications of an ordinal outcome for the referring family. Repeated the distinction between the two meanings of 150 mL.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 3260 | 4604 |
+| Figures | 8 | 9 |
+| Sources | 21 | 21 |
+| Investigations | 6 | 9 |
+
+Checked the rendered structure and the patient links with disclosures closed. The case route is unchanged. call → cta-case → map-case → trial → callback.
+
+**Limits.** Used indexed results and guideline recommendations. The two masks are invented for geometric reasoning. Processing depends on the package and the article does not estimate a personal treatment effect. Clinical review remains pending.

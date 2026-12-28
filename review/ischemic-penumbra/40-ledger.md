@@ -129,3 +129,24 @@ The stroke team documents its IV decision at 6:04 while transfer continues. The 
 Note 1, 2026 AHA/ASA pre-EVT BP, imaging selection and endovascular recommendations. Verify local transport orders and alternative imaging selection.
 
 Figure 4 now describes a faint outline beyond the clot in the early phase. Figure 3 in the browser and the raster proof shows 55 − 25 = 30 and an index of 15 at resistance 2.
+
+## 28 December 2026 · Expanded local manuscript
+
+Campbell Results compared 98 slabs from 54 people against diffusion imaging and reported areas 0.79 and 0.74. Holding 14 constant gives 28% and 35% against reference 50 and 40. Hypothetical overlap 66 gives 150−66=84 and 78−66=12. ATLAS Findings include 1,886 participants from six trials. Its generalized odds ratio is 1.63 (1.42–1.88). The large-volume caveat concerns core. Rechecked AHA/ASA 2026 §4.7.2 patient selection against the call.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/ischemic-penumbra.md#call) | 1, 2, 10, 15 |
+| [tissue](../../docs/the-long-answer/ischemic-penumbra.md#tissue) | 3, 4, 5, 10 |
+| [detour](../../docs/the-long-answer/ischemic-penumbra.md#detour) | 6, 1 |
+| [phase](../../docs/the-long-answer/ischemic-penumbra.md#phase) | 7, 1, 20, 8 |
+| [maps](../../docs/the-long-answer/ischemic-penumbra.md#maps) | 9, 10, 11, 15, 13 |
+| [quality](../../docs/the-long-answer/ischemic-penumbra.md#quality) | 10, 9, 12, 1, 15 |
+| [mismatch](../../docs/the-long-answer/ischemic-penumbra.md#mismatch) | 10, 15, 1, 9, 6, 7, 8 |
+| [trial](../../docs/the-long-answer/ischemic-penumbra.md#trial) | 14, 15, 21, 16, 17, 19, 1, 18, 20 |
+| [callback](../../docs/the-long-answer/ischemic-penumbra.md#callback) | 1 |
+| [rounds](../../docs/the-long-answer/ischemic-penumbra.md#rounds) | 1, 10 |
+
+**Limits.** Used indexed results and guideline recommendations. The two masks are invented for geometric reasoning. Processing depends on the package and the article does not estimate a personal treatment effect. Clinical review remains pending.

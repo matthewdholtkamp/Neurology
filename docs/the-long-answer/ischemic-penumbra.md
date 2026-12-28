@@ -2,10 +2,10 @@
 title: "The ischemic penumbra and collateral circulation"
 description: "“The core is 78 mL. Should I cancel the transfer?” An M1 occlusion, some very late contrast and a trial criterion still answering the phone years after enrollment closed."
 template: "physiology.html"
-updated: "27 December 2026"
+updated: "28 December 2026"
 number: "05"
 headline: "The ischemic penumbra"
-minutes: 15
+minutes: 22
 diagram: "ischemic-penumbra"
 alt: "Surface connections let blood from a neighboring artery enter branches beyond a blocked artery"
 caption: "Pial collateral flow"
@@ -159,6 +159,25 @@ Thresholds depend on the algorithm and reference standard. Use the conventions v
 
 </details>
 
+### Move the normal hemisphere
+
+The word *relative* has quietly enrolled the other hemisphere in this consultation. Put a tiny volume of tissue on the left at an estimated flow of 14 mL/100 g/min. Use 50 as the reference. Fourteen divided by fifty gives 28%. It acquires the color of estimated core. Now keep the tissue and its blood supply absolutely unchanged and replace the reference value with 40. Our little patch is now at 35% and loses its color. No catheter has yet left the tray.
+
+That calculation isolates the denominator in a ratio. Clinical software selects and processes reference tissue in more complicated ways. The useful question is whether the comparison is credible in this particular head. Severe bilateral vascular disease, an old contralateral infarct or a generally poor bolus should make you inspect the source images before accepting an impressively exact volume. [@10,11]
+
+<details class="dig" markdown="1">
+<summary>What did the investigators have to call “truth” to find the best cutoff?</summary>
+
+Campbell and colleagues had 98 CT perfusion slabs from 54 patients. The median gap from CT to MR was thirty minutes. They could register the images and ask whether a particular part of the perfusion study lay inside the diffusion abnormality. Vary the flow threshold and you change the balance between missing abnormal tissue and coloring tissue that looks normal on diffusion. [@11]
+
+Imagine sliding the boundary high enough to call almost the entire hemisphere abnormal. You will find nearly all the diffusion lesion. You will also have recommended a very large funeral for normal white matter. Slide the boundary the other way and the apparent specificity looks wonderful at the cost of overlooking part of the lesion. A receiver operating characteristic curve shows how sensitivity trades against the false positive rate as that boundary moves.
+
+The investigators found an area under this curve of 0.79 for relative flow versus 0.74 for absolute blood volume. Neither number is the fraction of this woman’s colored voxels that will die. The study also tells you where some mistakes came from. In the setting of weak contrast enhancement or white matter disease, low values in noninfarcted white matter reduced specificity. [@11]
+
+Diffusion imaging was a practical reference for injury close to the time of scanning. To identify tissue that would die *despite immediate reperfusion* would require knowing both its future and the exact moment its blood supply returned. The validation study answered a different question. Its result tells me where to start checking the pink map.
+
+</details>
+
 ## How do you know the map deserves a vote? {#quality}
 
 Match side and territory to the deficit and CTA. Inspect source images for motion and the time curves for adequate contrast passage. Compare noncontrast CT changes with the automated result. Ask whether the reference hemisphere is a reasonable reference. [@10]
@@ -188,6 +207,31 @@ Try her values. Then change just the estimated core from 78 to 69.
 
 At 78, the difference is 72 mL and the ratio is 1.92. Both meet the old mismatch requirements. The estimated core fails the separate **less than 70 mL** criterion. A core of exactly 70 fails it too. At 69, all three numerical conditions are satisfied. That nine-milliliter change alters historical trial enrollment. It does not determine whether we take the call.
 
+### If you subtract two volumes, do you get a place?
+
+Try to point to her 72 mL on a scan. This is harder than pushing the subtraction button. To get a location, you need to know which voxels are counted by *both* measurements. Two separate totals have thrown that information away.
+
+{{intersection}}
+
+In the second example our arithmetic still gives 150 minus 78. What would be wrong with carefully outlining 72 mL on her scan and telling her family this is the portion we can save? We would have made two promises. We would have claimed to know where the two masks overlap. We would also have claimed that everything delayed outside the low-flow region needs the artery opened in order to survive. Neither promise came with the subtraction. [@9,10,15]
+
+<details class="dig" markdown="1">
+<summary>What should we do with a patch that appears in the wrong place?</summary>
+
+Open the registered images side by side. Check the orientation and the slice. Is the discordant patch in the territory supplied by the artery that is actually occluded? Does it follow a vascular territory, trace the edge of the skull or line up with an old cavity on the noncontrast scan? A vessel can make an interesting detour. It is rarely interested in outlining the entire inner table of the skull.
+
+Return to the time series. Motion can put a different piece of tissue into the same location from one acquisition to the next. A time curve assembled from different pieces of anatomy ceases to describe contrast passing through a single piece of brain. The algorithm can still supply a number to several decimal places. It is contractually obliged to be more optimistic about the input than you are. [@10]
+
+In this case the receiving team has a left M1 occlusion, a matching disabling syndrome and a noncontrast CT it can review directly. Send the raw studies with the patient. A request for a second look at a technical discrepancy and a request for an ambulance can be placed during the same telephone call. [@1]
+
+</details>
+
+### Can a very late red patch still have been adequately supplied?
+
+Collateral flow can lengthen the route without reducing delivery below the level needed to maintain tissue. A long delay can therefore include tissue that would survive the present occlusion. Conversely, a region that still conducts just enough blood to avoid the low-flow threshold now can go on to infarct if collateral support falls. A single contrast passage cannot watch the rest of the night. [@6,7,8]
+
+This is the clinical version of the problem the animal investigators met when they changed the duration of an occlusion. A threshold that appears to separate two tissue states at one time may perform poorly after a substantially different exposure. That is also why “last known well ten hours ago” and “ten hours at the flow printed on this scan” are different histories. We have evidence for only the first one in the woman on the phone.
+
 ## Who was allowed into the trial? {#trial}
 
 **DAWN** selected patients 6–24 hours after last known well whose deficits were severe relative to their estimated core. At her age and NIHSS 17, the relevant core limit was below 31 mL. **DEFUSE 3** selected a perfusion mismatch 6–16 hours after last known well, with the three numerical tests above. Both trials showed substantial benefit in the people they enrolled. Neither randomized this woman’s imaging profile. [@14,15,21]
@@ -199,6 +243,23 @@ At 78, the difference is 72 mL and the ratio is 1.92. Both meet the old mismatch
 Compare the chance of independent function *within* each randomized comparison. Then look at what the primary outcome was.
 
 {{outcomes}}
+
+### What does a shift in disability look like to one family?
+
+Take two fictional outcomes at 90 days. In one the patient needs help with walking and basic care. In the other she can walk alone but still needs help managing her affairs. These are approximately grades four and three on the modified Rankin Scale. If the trial counts only whether she reached zero through two, both outcomes go in the same box. Ask her daughter whether being able to get to the bathroom without waiting for someone to come home would have mattered.
+
+A trial using the ordered scale can pick up shifts across the range of disability even when few patients regain complete independence. The same property makes an overall effect estimate a poor substitute for describing the range of eventual outcomes. Neither the odds ratio nor the median tells us how this particular woman’s language will recover. [@17,19]
+
+<details class="dig" markdown="1">
+<summary>Why was it useful to get the original scans and individual records back?</summary>
+
+The ATLAS investigators pooled individual records for 1,886 patients from six trials. A central imaging team reassessed ASPECTS and reanalyzed core volumes. This allowed a more comparable question across studies that had used different ways to admit someone to the large-core club. It also preserved the ability to ask how an individual’s imaging related to the outcome in that individual’s trial. [@19]
+
+At 90 days the median disability grade was four in the intervention group and five with medical management. The adjusted generalized odds ratio favoring a better distribution was 1.63, with a 95% confidence interval of 1.42 to 1.88. Resist the temptation to subtract the medians and issue everyone a one-grade improvement. Two distributions can move their middle observation while leaving many people at either extreme.
+
+Now ask the question from the opening call with one number changed. Suppose the estimate of **core** were 150 mL. The uncertainty around that subgroup is much greater, particularly late. The original woman has 150 mL of **delayed tissue**. Her estimated core is 78. Someone reading only the biggest number on her printout could do a fine literature search and still have the wrong patient. [@19]
+
+</details>
 
 In SELECT2 the primary analysis asked whether the **whole distribution of disability** moved in a better direction. It did, with a generalized odds ratio of 1.51 and 95% confidence interval 1.20–1.89. A person who still needs help can have benefited. Conversely, telling the family that independence is likely would be a considerable extrapolation from 20%. [@17]
 
