@@ -73,3 +73,31 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · How many showed lag?.** Detection within the Horner group. The second bar includes everyone in the first. These are overlapping observations. (source 4)
 
 **fig5 · One finding changed.** The urgent imaging decision rests on the whole presentation. (sources 1, 2, 4)
+
+## 28 December 2026 · Expanded local manuscript
+
+Recomputed serial diameters, optical densities and the two example lag trials. Compared the dark apraclonidine ranges in Bremner, the conditional percentages in Fang, and the overlapping groups and time range in Biousse.
+
+### Sources added in this revision
+
+- 11. [Kawasaki et al. · 2014 · Diagnostic approach to pupillary abnormalities](https://pubmed.ncbi.nlm.nih.gov/25099106/) — Localization and exceptions involving the dorsal midbrain. Review abstract checked.
+- 12. [Biousse et al. · 1998 · Ophthalmologic manifestations of internal carotid artery dissection](https://pubmed.ncbi.nlm.nih.gov/9780102/) — Original series of 146 patients with dissection, including 76 with ocular presentations. Historical timing only. Abstract reviewed.
+- 13. [Steck et al. · 2018 · Physiologic anisocoria under various lighting conditions](https://pubmed.ncbi.nlm.nih.gov/29379269/) — Healthy volunteers, sequential monocular measurements and different definitions of asymmetry. Abstract reviewed.
+- 14. [Fang et al. · 2017 · Incidence and Etiologies of Acquired Third Nerve Palsy Using a Population-Based Method](https://pubmed.ncbi.nlm.nih.gov/27893002/) — Population-based acquired third nerve palsies. Pupil involvement overlapped between causes. Abstract reviewed.
+- 15. [Bell et al. · 1993 · Clinical grading of relative afferent pupillary defects](https://pubmed.ncbi.nlm.nih.gov/8328935/) — Clinical grading versus filter measurements. Agreement and technique in one service. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/pupils.md#call) | 1, 2, 6, 8, 10 |
+| [signal](../../docs/the-long-answer/pupils.md#signal) | 3, 4, 1, 2 |
+| [mechanism](../../docs/the-long-answer/pupils.md#mechanism) | 3, 6, 2, 4, 13, 10, 1, 12 |
+| [swing](../../docs/the-long-answer/pupils.md#swing) | 9, 11, 15, 2, 12 |
+| [evidence](../../docs/the-long-answer/pupils.md#evidence) | 7, 4, 3, 5, 1 |
+| [limit](../../docs/the-long-answer/pupils.md#limit) | 6, 10, 3, 5, 14, 11, 1, 2, 8, 12 |
+| [return](../../docs/the-long-answer/pupils.md#return) | 1, 2, 4 |
+| [callback](../../docs/the-long-answer/pupils.md#callback) | 1, 2 |
+| [rounds](../../docs/the-long-answer/pupils.md#rounds) | 3, 6, 9 |
+
+**Limits.** New article records reviewed at abstract level. Historical dissection intervals cannot predict current individual risk. No pharmacologic test is used to delay imaging. Clinical review remains pending.

@@ -31,3 +31,18 @@ Separate section labels from the teaching questions. Each route goes from call t
 Confirm the local emergency imaging pathway for contrast contraindications. The author assumes an adult without a contraindication.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 28 December 2026 · Expanded local manuscript
+
+Reconstruct the first fifteen seconds, distinguish a weak input from a damaged iris, and investigate the history behind emergency imaging.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1396 | 4026 |
+| Figures | 5 | 10 |
+| Sources | 10 | 15 |
+| Investigations | 1 | 5 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** New article records reviewed at abstract level. Historical dissection intervals cannot predict current individual risk. No pharmacologic test is used to delay imaging. Clinical review remains pending.
