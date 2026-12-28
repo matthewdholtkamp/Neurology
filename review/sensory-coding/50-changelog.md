@@ -35,3 +35,18 @@ The locksmith’s inability to use a key reaches the stroke team before MRI. The
 Table 1 of Koh yields 16/36 in the early group and 2/43 in the later group. Their sum returns the original 18/79. The functional assessment uses the guideline’s return-to-work example.
 
 Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.
+
+## 28 December 2026 · Expanded local manuscript
+
+Follow the key from skin to grip, limb position, tactile identification and attention, then distinguish successful visual compensation from restored function.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1489 | 4172 |
+| Figures | 5 | 9 |
+| Sources | 9 | 15 |
+| Investigations | 1 | 7 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** New records reviewed at abstract level. The key example uses static mechanics and fictional tasks. The cursor experiment supplies no prognosis for focal stroke. Clinical review remains pending.

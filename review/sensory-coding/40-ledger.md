@@ -66,3 +66,32 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · What the scan showed in 79 admissions.** Share of a selected inpatient cohort. The second count is the complement. This is not an emergency department discharge rule. (source 8)
 
 **fig5 · Rebuild the localization.** The distribution narrows the possibilities. Imaging still has a job. (sources 1, 2, 9)
+
+## 28 December 2026 · Expanded local manuscript
+
+Recalculated receptor density reciprocals and the simplified friction model. Reconstructed the two denominators for the 16 early infarcts. Checked the experimental finger positions and single-participant visual perturbation design.
+
+### Sources added in this revision
+
+- 10. [Johansson et al. · 1979 · Tactile sensibility in the human hand: relative and absolute densities of four types of mechanoreceptive units in glabrous skin](https://pubmed.ncbi.nlm.nih.gov/439026/) — Recordings from 334 cutaneous units and a separate estimate of absolute density. Abstract reviewed.
+- 11. [Gandevia et al. · 1976 · Joint sense, muscle sense, and their combination as position sense, measured at the distal interphalangeal joint of the middle finger](https://pubmed.ncbi.nlm.nih.gov/978533/) — Finger movement judgments with and without muscular engagement. Abstract reviewed.
+- 12. [Westling et al. · 1984 · Factors influencing the force control during precision grip](https://pubmed.ncbi.nlm.nih.gov/6705863/) — Object friction, load, previous lift and grip margin in a precision task. Abstract reviewed.
+- 13. [Tomberg et al. · 1999 · Failure to recognise objects by active touch (astereognosia) results from lesion of parietal-cortex representation of finger kinaesthesis](https://pubmed.ncbi.nlm.nih.gov/10437873/) — Proposed cortical integration of finger kinematics with cutaneous input. One mechanism of impaired object recognition. Abstract reviewed.
+- 14. [Jayasinghe et al. · 2024 · Role of proprioception in corrective visually-guided movements: larger movement errors in both arms of a deafferented individual compared to control participants](https://pubmed.ncbi.nlm.nih.gov/39110161/) — Corrective reaching with visual feedback in a single deafferented participant. Abstract reviewed.
+- 15. [Häger-Ross et al. · 1996 · Nondigital afferent input in reactive control of fingertip forces during precision grip](https://pubmed.ncbi.nlm.nih.gov/8817264/) — Reactive grip with unpredictable loads and reduced digital input. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/sensory-coding.md#call) | 1, 2 |
+| [signal](../../docs/the-long-answer/sensory-coding.md#signal) | 3, 4 |
+| [mechanism](../../docs/the-long-answer/sensory-coding.md#mechanism) | 3, 4, 10, 12, 13, 7, 11, 5, 6, 15 |
+| [route](../../docs/the-long-answer/sensory-coding.md#route) | 3, 9, 6, 8, 13, 4, 11 |
+| [evidence](../../docs/the-long-answer/sensory-coding.md#evidence) | 8, 9, 1, 2 |
+| [limit](../../docs/the-long-answer/sensory-coding.md#limit) | 7, 3, 4, 14, 12, 1, 2 |
+| [return](../../docs/the-long-answer/sensory-coding.md#return) | 1, 2, 9 |
+| [callback](../../docs/the-long-answer/sensory-coding.md#callback) | 1, 2, 9 |
+| [rounds](../../docs/the-long-answer/sensory-coding.md#rounds) | 6 |
+
+**Limits.** New records reviewed at abstract level. The key example uses static mechanics and fictional tasks. The cursor experiment supplies no prognosis for focal stroke. Clinical review remains pending.
