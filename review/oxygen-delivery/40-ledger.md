@@ -112,3 +112,24 @@ Does better measured oxygen delivery establish a mandatory transfusion level? No
 The ICU team owns a monitored pressure trial, repeat exam and safety limits. The text includes a nimodipine review, a rescue referral trigger and a within-trial comparison.
 
 Notes 1 and 3. No fixed pressure goal or automatic drug interruption. Additional CT and PET images suggested for Chapters 3 and 4 were left at the source. No new reproduction rights were assumed.
+
+## 28 December 2026 · Expanded local manuscript
+
+Kety and Schmidt derivation explains tracer uptake divided by integrated arterial–venous difference. In the two-compartment exercise 420/60 = 7. The chart uses SAHARA primary Results (122/364 vs 136/361) and the TRAIN SAH secondary analysis (57/86 vs 78/102). Both neurologic confidence intervals cross one. The cerebral ischemia endpoint and covariate-adjusted result answer different questions. No subgroup is double-counted.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/oxygen-delivery.md#call) | 1, 2, 3 |
+| [change](../../docs/the-long-answer/oxygen-delivery.md#change) | 1, 3, 2 |
+| [content](../../docs/the-long-answer/oxygen-delivery.md#content) | 4, 1 |
+| [flow](../../docs/the-long-answer/oxygen-delivery.md#flow) | 4, 5, 7 |
+| [fick](../../docs/the-long-answer/oxygen-delivery.md#fick) | 4, 5, 7, 8, 18, 11, 17 |
+| [threshold](../../docs/the-long-answer/oxygen-delivery.md#threshold) | 6, 9, 10 |
+| [pet](../../docs/the-long-answer/oxygen-delivery.md#pet) | 11, 4, 1 |
+| [trials](../../docs/the-long-answer/oxygen-delivery.md#trials) | 12, 13, 15, 14, 16 |
+| [callback](../../docs/the-long-answer/oxygen-delivery.md#callback) | 1, 3 |
+| [rounds](../../docs/the-long-answer/oxygen-delivery.md#rounds) | 1, 3, 2 |
+
+**Limits.** Indexed Results and selected methods were used. The models assume steady flow and do not estimate a regional oxygen value in bed 12. Neither policy comparison assigns a rescue transfusion for a new focal deficit. Clinical review remains pending.

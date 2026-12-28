@@ -39,3 +39,18 @@ The ICU team owns a monitored pressure trial, repeat exam and safety limits. The
 Notes 1 and 3. No fixed pressure goal or automatic drug interruption. Additional CT and PET images suggested for Chapters 3 and 4 were left at the source. No new reproduction rights were assumed.
 
 Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.
+
+## 28 December 2026 · Expanded local manuscript
+
+Added a dissolved oxygen calculation, a reconstruction of the nitrous oxide experiment, a venous mixing model, a cellular energy budget and an interval plot for the transfusion discussion. Each returns to the language deficit.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 2599 | 4279 |
+| Figures | 7 | 9 |
+| Sources | 18 | 18 |
+| Investigations | 2 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. The case route is unchanged. call → change → scan-case → blood-case → trials → callback.
+
+**Limits.** Indexed Results and selected methods were used. The models assume steady flow and do not estimate a regional oxygen value in bed 12. Neither policy comparison assigns a rescue transfusion for a new focal deficit. Clinical review remains pending.
