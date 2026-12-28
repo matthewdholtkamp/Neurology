@@ -20,6 +20,8 @@ An unreliable exam loses pain as a signal. Seek urgent senior review and pressur
 
 Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
 
+The 30-minute reassessment belongs to the BOA standard. The heart-level recommendation comes from Donaldson. A high clinical suspicion prompts immediate surgical involvement even without an available measurement.
+
 | No. | Source and locator | Evidence scope | Access used |
 |---|---|---|---|
 | 1 | [Long et al. · 2019 · Evaluation and Management of Acute Compartment Syndrome in the Emergency Department](https://pubmed.ncbi.nlm.nih.gov/30685220/) · PMID 30685220 · DOI 10.1016/j.jemermed.2018.12.021 | Emergency medicine review. Clinical findings and limitations of the vascular exam in acute compartment syndrome. | Indexed abstract |
@@ -32,20 +34,17 @@ Checked the listed records against Europe PMC core publication types and notice 
 | 8 | [Melzack et al. · 1965 · Pain mechanisms: a new theory](https://pubmed.ncbi.nlm.nih.gov/5320816/) · PMID 5320816 · DOI 10.1126/science.150.3699.971 | Melzack and Wall’s 1965 proposal. Read as a historical model of spinal modulation. | Record only |
 | 9 | [Bingel et al. · 2011 · The effect of treatment expectation on drug efficacy: imaging the analgesic benefit of the opioid remifentanil](https://pubmed.ncbi.nlm.nih.gov/21325618/) · PMID 21325618 · DOI 10.1126/scitranslmed.3001244 | Human within-subject experiment. Heat and drug exposure held constant across expectation conditions. | Indexed abstract |
 | 10 | [Levine et al. · 1978 · The mechanism of placebo analgesia](https://pubmed.ncbi.nlm.nih.gov/80579/) · PMID 80579 · DOI 10.1016/s0140-6736(78)92762-9 | Historical dental pain experiment. Naloxone as a probe of endogenous analgesia. | Indexed abstract |
-
-
+| 11 | [Donaldson et al. · 2014 · The pathophysiology, diagnosis and current management of acute compartment syndrome](https://pubmed.ncbi.nlm.nih.gov/25067973/) · PMID 25067973 · DOI 10.2174/1874325001408010185 | Clinical review. Keep the limb at heart level to preserve arterial inflow while arranging emergency assessment. | Review, management and pathophysiology |
 
 ## Claim map
 
 Citations below follow the rendered paragraphs and figure captions. Follow each section to see the exact text, conditional language and surrounding explanation.
 
-
-
 | Section | Notes in reading order |
 |---|---|
-| [call](../../docs/the-long-answer/pain-physiology.md#call) | 1, 2 |
+| [call](../../docs/the-long-answer/pain-physiology.md#call) | 2, 11, 1 |
 | [signal](../../docs/the-long-answer/pain-physiology.md#signal) | 1, 2, 3 |
-| [mechanism](../../docs/the-long-answer/pain-physiology.md#mechanism) | 1, 3, 2 |
+| [mechanism](../../docs/the-long-answer/pain-physiology.md#mechanism) | 1, 11, 2, 3 |
 | [signalpath](../../docs/the-long-answer/pain-physiology.md#signalpath) | 1, 7, 6, 8 |
 | [evidence](../../docs/the-long-answer/pain-physiology.md#evidence) | 4, 2, 5 |
 | [limit](../../docs/the-long-answer/pain-physiology.md#limit) | 9, 10, 1, 6 |
@@ -53,8 +52,6 @@ Citations below follow the rendered paragraphs and figure captions. Follow each 
 | [callback](../../docs/the-long-answer/pain-physiology.md#callback) | 2 |
 | [rounds](../../docs/the-long-answer/pain-physiology.md#rounds) | 2, 5, 3 |
 | [glossary](../../docs/the-long-answer/pain-physiology.md#glossary) | Definitions in context |
-
-
 
 ## Figures and provenance
 
@@ -64,7 +61,7 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 
 **fig2 · Look for the interosseous membrane.** Trace the large tibia, then the smaller fibula. The anterior muscles lie in a bounded space. Historical section, separate from the case. (source 1) Henry Vandyke Carter · Gray’s Anatomy, plate 440 · Public domain · Unmodified. [Henry Vandyke Carter · Gray’s Anatomy, plate 440](https://commons.wikimedia.org/wiki/File:Gray440.png)
 
-**fig3 · Two ways to lose the same margin.** A differential below 30 mmHg indicates increased risk in the BOA standard. Urgent senior surgical judgment integrates the examination, location, technique and trend. (sources 2, 3)
+**fig3 · Two ways to lose the same margin.** BOA flags ΔP below 30 mmHg as higher risk. Above 40 mmHg absolute compartment pressure, consider urgent decompression. Call the surgeon on clinical suspicion regardless of the reading. (sources 2, 3)
 
 **fig4 · Patients crossing each criterion.** Published percentages in the same 13 patients. Units for both criteria are mmHg. These groups can overlap. (source 4)
 

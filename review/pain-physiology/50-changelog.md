@@ -27,3 +27,11 @@ Separate section labels from the teaching questions. Each route goes from call t
 Confirm the local orthopedic emergency policy. The link leads to a UK standard. The general acute weakness protocol does not cover this emergency.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 27 December 2026 · Local review of the published draft
+
+The immediate surgical call stays visible before the recheck. BOA supplies the 30-minute reassessment limit and the pressure cautions. Donaldson supports heart level and explains the venous mechanism. Added the monitoring cohort size and clarified the transfer handoff.
+
+The 30-minute reassessment belongs to the BOA standard. The heart-level recommendation comes from Donaldson. A high clinical suspicion prompts immediate surgical involvement even without an available measurement.
+
+Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.

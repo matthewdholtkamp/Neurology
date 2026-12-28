@@ -14,6 +14,8 @@ The [acute stroke guide](stroke/index.md#reperfusion-step-1-iv-thrombolysis) and
 
 [Chapters 1–10](the-long-answer/index.md) pair original observations with an explanation of their limits. Two trial correction notices remain unread. The cerebral edema discussion uses the current [CHARM abstract](https://pubmed.ncbi.nlm.nih.gov/39577921/). The status chapter’s loading regimens and infusion time were checked against the [primary ESETT report](https://pmc.ncbi.nlm.nih.gov/articles/PMC7098487/). It draws no age-specific efficacy conclusions. Clinician review remains pending.
 
+[Chapters 11–20](the-long-answer/index.md#part-iii) and [Chapters 21–30](the-long-answer/index.md#part-v) have had AI-assisted reviews of the fictional cases, figures and selected sources. The latest review checked whether the case shortcuts preserve key observations and lead to the relevant emergency guides. Some evidence checks used abstracts. Clinician review remains pending.
+
 ## 25 December 2026 — blood pressure and cerebral perfusion
 
 The [ICH guide](stroke/intracerebral-hemorrhage.md#blood-pressure) uses the [2026 AHA/ASA guideline](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000541) for acute BP and cerebellar evacuation. The [ischemic stroke guide](stroke/index.md#blood-pressure-the-rules-change-by-pathway) distinguishes the 2026 AHA/ASA recommendation from the later HOPE trial. These were focused updates. Clinician review remains pending.

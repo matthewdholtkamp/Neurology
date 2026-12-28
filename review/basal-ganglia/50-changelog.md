@@ -27,3 +27,11 @@ Separate section labels from the teaching questions. Each route goes from call t
 Check medication timing and specialist referral against local practice. NICE NG71 section 1.3 on medication continuity and motor fluctuations.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 27 December 2026 · Local review of the published draft
+
+Extended all three circuits to the thalamus, explained the atlas limitation and named the trained mouse task. Separated the OFF motor endpoint from ON dyskinesia and reported the two major adverse effects. Added the medication check.
+
+The trial measured ON dyskinesia separately. The median score improved by 50% with surgery and two treated patients had major adverse effects. The atlas is unchanged and the caption explains its use of color.
+
+Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.

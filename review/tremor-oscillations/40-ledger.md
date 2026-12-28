@@ -20,6 +20,8 @@ A stable peak may reflect compensatory stiffening. A single distractible trial c
 
 Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
 
+Nineteen of the 20 essential tremor comparators had no measurable delay. The latency distribution is too wide to use a group mean as an individual cutoff.
+
 | No. | Source and locator | Evidence scope | Access used |
 |---|---|---|---|
 | 1 | [Bhatia et al. · 2018 · Consensus Statement on the classification of tremors. from the task force on tremor of the International Parkinson and Movement Disorder Society](https://pubmed.ncbi.nlm.nih.gov/29193359/) · PMID 29193359 · DOI 10.1002/mds.27121 | Movement Disorder Society classification. See the two axes, duration criterion and exclusions for essential tremor. | Indexed abstract |
@@ -31,13 +33,9 @@ Checked the listed records against Europe PMC core publication types and notice 
 | 7 | [Albanese et al. · 2016 · Dystonia and Tremor: The Clinical Syndromes with Isolated Tremor](https://pubmed.ncbi.nlm.nih.gov/27152246/) · PMID 27152246 · DOI 10.7916/d8x34xbm | Review of dystonia and isolated tremor. Direction, posture and subtle accompanying abnormal movements. | Indexed abstract |
 | 8 | [Postuma et al. · 2015 · MDS clinical diagnostic criteria for Parkinson's disease](https://pubmed.ncbi.nlm.nih.gov/26474316/) · PMID 26474316 · DOI 10.1002/mds.26424 | MDS Parkinson disease criteria. Tremor alone does not establish motor parkinsonism. | Indexed abstract |
 
-
-
 ## Claim map
 
 Citations below follow the rendered paragraphs and figure captions. Follow each section to see the exact text, conditional language and surrounding explanation.
-
-
 
 | Section | Notes in reading order |
 |---|---|
@@ -51,8 +49,6 @@ Citations below follow the rendered paragraphs and figure captions. Follow each 
 | [callback](../../docs/the-long-answer/tremor-oscillations.md#callback) | 1, 8 |
 | [rounds](../../docs/the-long-answer/tremor-oscillations.md#rounds) | 1, 3, 4 |
 | [glossary](../../docs/the-long-answer/tremor-oscillations.md#glossary) | Definitions in context |
-
-
 
 ## Figures and provenance
 

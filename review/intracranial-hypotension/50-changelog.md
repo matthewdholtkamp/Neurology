@@ -27,3 +27,11 @@ Separate section labels from the teaching questions. Each route goes from call t
 Confirm local patch access and referral. See consensus working definition and recommendations on first investigations, myelography and timing of non-targeted patches.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 27 December 2026 · Local review of the published draft
+
+Added the MRI sequence, separate denominators, urgent return precautions, 24–48 hour safety contact and 10–14 day response assessment. The protocol remains subject to neuroradiology guidance.
+
+D’Antona pooled 92% for orthostatic features among those with headache. The 32% normal-pressure estimate came from 21 studies and 738 patients. The two normal-test percentages cannot be multiplied.
+
+Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.

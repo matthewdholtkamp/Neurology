@@ -16,7 +16,7 @@ No spontaneous nystagmus in this case. Avoid unsupported mobility testing or mis
 
 Compare the clay experiment with Tseng’s correction manipulation and Taylor’s aiming strategy. The clinical series begins with confirmed infarcts.
 
-Martin-Schild Table 2 gives 9/20 = 45% and 2/20 = 10% in different rows. Prism model signs are +10, 0, −10 degrees. No probabilities of infarction inferred.
+Martin-Schild Table 3 gives 9/20 = 45% and 2/20 = 10% in different rows. Prism model signs are +10, 0, −10 degrees. No probabilities of infarction inferred.
 
 ## Reader and technical checks
 
@@ -27,3 +27,11 @@ Separate section labels from the teaching questions. Each route goes from call t
 Check posterior fossa escalation plans and local access to trained vestibular examiners. Review GRACE-3 acute vestibular syndrome recommendations.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 27 December 2026 · Local review of the published draft
+
+Stroke comes first. Added the early CT caution, the surgical indications and a specific handoff. Corrected the figure and source note to Table 3. Retained the 9/20 and 2/20 counts and added the approximate aiming drift.
+
+The 2026 AHA/ASA cerebellar infarction recommendations distinguish obstructive hydrocephalus from the indications for decompression. Review surgical escalation and local volume estimation with neurosurgery. The earlier Table 2 locator was incorrect.
+
+Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.

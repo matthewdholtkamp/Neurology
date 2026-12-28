@@ -85,13 +85,15 @@ Blocking this receptor helped some attacks. A response rate cannot tell us which
 
 ## What would break this explanation? {#limit}
 
-Change her age to 74, make this the first persistent scalp tenderness of her life and add jaw fatigue with chewing or transient monocular visual loss. Evaluate urgently for giant cell arteritis, immediately if vision is affected. The word “scalp” has survived the change of story. Virtually nothing else has. [@2,12]
+Change her age to 74, make this the first persistent scalp tenderness of her life and add jaw fatigue with chewing or transient monocular visual loss. If giant cell arteritis is likely, [start high-dose glucocorticoids immediately](../headache/index.md#dont-miss-secondary-headaches-quick-recognition) without waiting for biopsy. Threatened vision warrants emergency ophthalmology and rheumatology involvement. ACR conditionally favors IV pulse treatment here. The word “scalp” has survived the change of story. Virtually nothing else has. [@2,12,15]
 
 [Visual aura](migraine-aura.md) poses a separate timing question about cortical activity. She has never had focal visual symptoms. Her headache and allodynia require no preceding visual march. [@1,3]
 
 ## She has been saving the rescue medication {#return}
 
-She waits until the nausea makes swallowing difficult. Review her actual drug, contraindications and previous benefit. Agree on early use of an appropriate acute option during her familiar headache and consider a nonoral route if vomiting repeatedly defeats it. Allodynia is a useful question about progression. It cannot declare that rescue treatment is now futile. [@4,11]
+She waits until the nausea makes swallowing difficult. Check her medication, contraindications and prior response. Plan early treatment of her familiar headache and a nonoral route if she keeps vomiting. [@11,13,14]
+
+In a small triptan study, 5 of 34 attacks with allodynia were pain-free at two hours, compared with 25 of 27 without it. In a separate almotriptan analysis, patients treated early while pain was mild had similar two-hour results with or without self-reported allodynia. The studies assessed allodynia differently. She can still treat an attack after the glasses start to hurt. [@13,14]
 
 {{recheck}}
 
@@ -101,7 +103,7 @@ She waits until the nausea makes swallowing difficult. Review her actual drug, c
 
 > “The nerves carrying headache signals share some of their wiring with the ones carrying touch. During an attack that can make your glasses and ponytail hurt. Let’s plan what you can take while you can still keep it down.”
 
-**Handoff.** Review the diary and rescue response at follow-up. Give explicit instructions to seek emergency help for sudden severe onset, a new deficit or acute visual loss. [@2,11]
+**Handoff.** Record relief, function and rescue use at two hours, then ask about recurrence. Review her diary at follow-up. Give explicit instructions to seek emergency help for sudden severe onset, a new deficit or acute visual loss. [@2,11]
 
 [Return to the call](#call) · [Migraine management](../headache/migraine.md#rapid-approach)
 

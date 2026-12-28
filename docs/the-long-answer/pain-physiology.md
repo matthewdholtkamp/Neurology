@@ -28,7 +28,7 @@ study_sections:
 
 ## “His foot has a pulse. Why does his leg hurt this much?” {#call}
 
-**Call orthopedic surgery immediately for suspected acute compartment syndrome.** Go to the bedside, document the time and examine both legs. Have the trauma team release circumferential dressings down to skin, maintain systemic perfusion and reassess urgently. A convincing clinical diagnosis needs emergency decompression. Waiting for a missing pulse, a pressure kit or this chapter can cost muscle. [@1,2]
+**Call orthopedic surgery immediately for suspected acute compartment syndrome.** Go to the bedside, document the time and examine both legs. Have the trauma team release circumferential dressings down to skin. Support the leg at heart level, maintain systemic perfusion and recheck immediately. [@2,11] A convincing clinical diagnosis needs emergency decompression. Waiting for a missing pulse, a pressure kit or this chapter can cost muscle. [@1,2]
 
 Bed 22 fractured his tibia this morning. An hour ago he was asking when he could eat. Now the same analgesic barely touches the deep pain in his anterior leg. The nurse has checked the dorsalis pedis twice. Beautiful pulse.
 
@@ -44,7 +44,7 @@ The anterior leg feels tense. Gentle passive plantar flexion stretches the muscl
 
 {{observation}}
 
-Give appropriate analgesia and record the dose, time and response. Under the [BOA standard](https://www.boa.ac.uk/static/d0432d40-5d99-4b64-9952f6eb1b60c166/BOASTCompartmentSyndromeSeptember-2025.pdf), reassess within 30 minutes after releasing constriction. That sets an outer limit for this check. The surgical call is already in progress. [@2]
+Give appropriate analgesia and record the dose, administration rate, time and response. Under the [BOA standard](https://www.boa.ac.uk/static/d0432d40-5d99-4b64-9952f6eb1b60c166/BOASTCompartmentSyndromeSeptember-2025.pdf), reassess within 30 minutes after releasing constriction. That sets an outer limit for this check. The surgical call is already in progress. [@2]
 
 <a class="continueCase" href="#return">See what happened after release →</a>
 
@@ -52,7 +52,7 @@ Give appropriate analgesia and record the dose, time and response. Under the [BO
 
 {{leg}}
 
-Add blood and edema to a muscle group bounded by bone, membrane and fascia. As compliance falls, a small addition to volume costs more pressure. Thin-walled veins become harder to drain. The higher downstream pressure reduces the gradient available for flow. Filtration and swelling can worsen the very problem that started the process. A palpable artery can persist through a great deal of this. [@1,3]
+Add blood and edema to a muscle group bounded by bone, membrane and fascia. As compliance falls, a small addition to volume costs more pressure. Thin-walled veins become harder to drain. The higher downstream pressure reduces the gradient available for flow. Filtration and swelling can worsen the very problem that started the process. A palpable artery can persist through a great deal of this. [@1,11]
 
 For an imperfect estimate of the remaining margin, subtract the measured compartment pressure from the **concurrent diastolic blood pressure**. The result is called the differential pressure or ΔP. Diastole is the low part of each arterial cycle. Neither of these two measurements is the capillary pressure in a threatened muscle fiber. [@2,3]
 
@@ -83,7 +83,7 @@ Those observations need not be simultaneous. No patient needed reoperation for m
 
 </details>
 
-McQueen and colleagues evaluated continuous monitoring in a much larger tibial fracture cohort. Following a change over time asks a different question from taking one sample at surgery. When the exam is unreliable or the picture equivocal, involve the surgeon in deciding which compartments to monitor and how to interpret the trajectory. [@2,5]
+In a retrospective analysis of 850 tibial shaft fracture patients, McQueen and colleagues estimated 94% sensitivity and 98% specificity for continuous monitoring. A spot reading cannot borrow those numbers. When the exam is unreliable or the picture equivocal, involve the surgeon in deciding which compartments to monitor and how to interpret the trajectory. [@2,5]
 
 ## The pump was minding its own business {#limit}
 
@@ -101,9 +101,9 @@ At the immediate repeat exam his forefoot remains warm. The deep pain persists a
 
 ## The answer {#callback}
 
-> “The pulse tells us blood is getting down the artery. His muscle may still be ischemic. The pain persisted after release and he has new tingling. Orthopedics is here and he’s going for decompression.”
+> “The pulse tells us blood is getting down the artery. His muscle may still be ischemic. On recheck immediately after release, the pain persisted and he had new tingling. Orthopedics is here and he’s going for decompression.”
 
-**Handoff.** Send the timed exams, blood pressures, analgesia, dressings released and surgeon’s decision with him. Any deterioration while awaiting transfer goes straight back to the surgical team. [@2]
+**Handoff.** Proceed to emergency decompression now. Send the diagnosis time, serial exams, blood pressures, analgesia and details of dressing release with him. Alert the surgeon immediately to deterioration en route. [@2]
 
 [Return to the call](#call) · [Compartment syndrome standard (PDF)](https://www.boa.ac.uk/static/d0432d40-5d99-4b64-9952f6eb1b60c166/BOASTCompartmentSyndromeSeptember-2025.pdf)
 

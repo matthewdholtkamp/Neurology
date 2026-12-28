@@ -74,12 +74,14 @@ Koh and colleagues reviewed hospitalized patients with hemisensory syndromes who
 
 {{study}}
 
+Koh’s Table 1 lets us ask a better question. How recently did the symptoms start? Among patients admitted within 24 hours of onset, 16 of 36 had an infarct. Among later presentations, 2 of 43 did. We reconstructed these counts from the table. Even the later group included strokes. [@8]
+
 <details class="dig evidence" markdown="1">
 <summary>Did every pure sensory stroke land in the thalamus?</summary>
 
 [Read Kim’s anatomic breakdown of the 21 cases.](https://pubmed.ncbi.nlm.nih.gov/1615549/) [@9]
 
-<div class="paired"><div><b>Thalamic</b>Eleven patients had thalamic lesions. Small lacunes sometimes produced very restricted changes.</div><div><b>Elsewhere</b>The series included lesions around the internal capsule, in the pons and in cortex.</div></div>
+<div class="paired"><div><b>Thalamic</b>Nine patients had thalamic lacunes and two had thalamic hemorrhages. The exam alone cannot tell you which.</div><div><b>Elsewhere</b>The series included lesions around the internal capsule, in the pons and in cortex.</div></div>
 
 This series starts with an identified lesion. It answers a localization question. Koh started with a complaint. Exchanging their denominators makes a mess of both papers. [@8,9]
 
@@ -97,15 +99,19 @@ During the stroke evaluation he holds both arms out. When his eyes close the rig
 
 {{recheck}}
 
-The stroke team asks if this is a mild isolated sensory complaint. He cannot reliably use the tools required to work. Describe that consequence explicitly. Treatment eligibility depends on the individual disability, timing, imaging and contraindications. A different patient with a genuinely nondisabling isolated symptom enters a different decision. [@1,2]
+An isolated sensory deficit can be nondisabling. Ask what would happen if this one persisted. Could he manage basic daily activities and return to work? **He’s a locksmith who can’t use a key.** Tell the stroke team that now. Assess treatment eligibility with them using disability, time, imaging and contraindications. [@1,2]
 
 <a class="continueCase" href="#callback">Return the call →</a>
 
 ## What survived? {#callback}
 
+**The first call back, before the MRI result**
+
 > “He feels contact. He loses track of where his fingers are when he can’t see them. The same thing is happening in his foot. The stroke team is evaluating him now, and I’ve told them exactly what he can’t do with that hand.”
 
-**Handoff.** Record the last reliable time, side, distribution, tested modalities and functional impact. Report any progression immediately. Ask therapy to assess tool use and safety before he resumes work. [@1,2]
+**Later that morning.** MRI shows a small acute left thalamic infarct. He needed the stroke team before anyone could point to the thalamus. [@1,2,9]
+
+**Handoff.** Record last known well, glucose, side, affected modalities, functional loss and the stroke team’s decision and time. Report any progression immediately. Ask therapy to assess tool use and safety before he resumes work. [@1,2]
 
 [Return to the call](#call) · [Acute stroke evaluation](../stroke/index.md#acute-stroke-checklist-what-i-want-done-in-order)
 

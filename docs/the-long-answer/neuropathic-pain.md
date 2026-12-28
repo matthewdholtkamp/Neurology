@@ -30,7 +30,7 @@ study_sections:
 
 **Map the symptom before prescribing for it.** Ask when the rash started, inspect the skin and compare touch and pin on both sides. Reassess new vesicles, changing distribution, systemic illness or a new neurologic deficit promptly. A previous episode of shingles is perfectly capable of coexisting with a second problem. [@1,2]
 
-Four months ago the patient in Room 23 had a painful band of vesicles beneath his left shoulder blade and around his chest. The skin has healed. He now sleeps sitting forward because the back of the chair hurts. The first physician documented numbness. The second documented extreme sensitivity.
+Four months ago the patient in Room 23 had a painful band of vesicles beneath his left shoulder blade and around his chest. The skin has healed. He rates the pain 5/10 and can’t sit through dinner. Even the back of his chair hurts. The first physician documented numbness. The second documented extreme sensitivity.
 
 He has managed to disappoint neither physician.
 
@@ -79,19 +79,21 @@ In the 1998 gabapentin trial, 113 people received gabapentin and 116 received pl
 
 <div class="paired"><div><b>Lower bar</b>At least 30% improvement in mean pain occurred in 63% with pregabalin and 25% with placebo.</div><div><b>Higher bar</b>At least 50% improvement occurred in 50% and 20%, respectively.</div></div>
 
-These are proportions of people clearing a threshold. They cannot rank pregabalin against gabapentin across separate trials with different participants and endpoints. [@7,8]
+Dworkin’s 173 participants had pain for at least three months after the rash healed. The CDC clock starts at rash onset. [@1,8] The response rates above tell us how many people crossed a threshold. Different participants and endpoints prevent a direct comparison with the gabapentin trial. [@7,8]
 
 </details>
 
 ## Start with the chair {#limit}
 
-He wants to sit through dinner and sleep on his back. Ask about kidney function, falls, other sedatives, mood and prior medication trials. NICE lists amitriptyline, duloxetine, gabapentin or pregabalin as initial options for neuropathic pain outside trigeminal neuralgia. Individual contraindications, interactions, dosing adjustments and tolerability narrow that list. Localized pain and a wish to avoid oral drugs can prompt a discussion of topical capsaicin cream on healed skin. [@9]
+He wants to sit through dinner and sleep on his back. For neuropathic pain outside trigeminal neuralgia, NICE lists amitriptyline, duloxetine, gabapentin or pregabalin as initial options. Check renal function, interactions, fall risk, mood and prior trials. For a small painful area, consider capsaicin cream on healed skin or a US-labeled lidocaine 5% patch for postherpetic neuralgia on intact skin. [@9,10]
 
-Arrange early contact after starting or changing treatment to check tolerability and titration. Agree in advance what counts as improvement. Switch thoughtfully if the first choice fails and taper when appropriate. Severe pain or major disruption of sleep and daily life also warrants considering specialist referral early. [@9]
+The gabapentin trial also found more dizziness, sleepiness and ataxia. Before increasing a gabapentinoid, check for opioids, other sedatives and impaired lung function. These can raise the risk of respiratory depression. [@7,11]
+
+Agree on one functional goal. Review benefit and adverse effects early after each change. Taper when appropriate and consider early referral for severe or disabling pain. [@9]
 
 ## He reports a five again {#return}
 
-At early review he still says five out of ten. He sat through two dinners this week. His wife adds that he nearly fell on the way to the bathroom. Until now the only adverse event field in the note said “tolerating.”
+At the first check after starting gabapentin, he still says 5/10. He sat through two dinners this week. His wife adds that he nearly fell on the way to the bathroom. Until now the only adverse event field in the note said “tolerating.”
 
 {{recheck}}
 
@@ -101,7 +103,7 @@ At early review he still says five out of ten. He sat through two dinners this w
 
 > “Some of the nerve signals are missing and some of the ones that get through now hurt. That explains how you can feel less of a pin and still hate that shirt. I’m glad dinner is easier. Let’s deal with the near fall before we increase anything.”
 
-**Handoff.** The prescriber reviews the new imbalance today and arranges reassessment after any change. Track the mapped area, sleep, one activity and adverse effects. [@9]
+**Handoff.** The prescriber reviews his balance, dose, kidney function and sedating medications today before any increase. Arrange a supervised taper if stopping gabapentin and reassess after any change. Track the mapped area, sleep, one activity and adverse effects. [@9]
 
 [Return to the call](#call) · [Peripheral nerve evaluation](../presentation/peripheral-neuropathy.md#what-to-do-in-order)
 

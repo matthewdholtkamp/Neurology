@@ -8,11 +8,11 @@
 <text x="140.0" y="59" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Position</text>
 <rect x="244" y="28" width="286" height="46" rx="12" fill="#142d42"/>
 <text x="387.0" y="59" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Pain / temperature</text>
-<path d="M254 52H233Q218 52 218 68V82" stroke="#ff9e80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M252 60H246Q232 60 232 74V82" stroke="#ff9e80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
 <rect x="203" y="98" width="194" height="293" rx="45" fill="#142d42"/>
 <path d="M300 105V391" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
 <path d="M504 396H350V195Q350 183 340 183H152Q140 183 140 170V92" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
-<path d="M504 420H379V311H218V92" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
+<path d="M504 420H379V311H232V92" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
 <circle cx="350" cy="193" r="14" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="1"/>
 <circle cx="350" cy="193" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
 <circle cx="379" cy="311" r="14" fill="#0c1c2b" stroke="#ff9e80" stroke-width="1"/>

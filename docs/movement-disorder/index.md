@@ -95,15 +95,16 @@ recognized early, and two of them are caused by the hospital.
       rechallenge for **≥2 weeks** after resolution, and then a low-potency agent at a low dose.
     - **Parkinsonism-hyperpyrexia:** **restart carbidopa-levodopa at the patient's usual dose
       now** — by NG tube if needed (immediate-release tablets can be crushed). No enteral route
-      → **rotigotine transdermal patch** (LEDD converters such as OPTIMAL count **1 mg rotigotine
-      ≈ 30 mg levodopa**) or **apomorphine SC** with specialist input. NMS-level cooling, fluids
-      and monitoring in parallel.
+      → **urgent Parkinson specialist and pharmacist input** for a rotigotine patch or SC apomorphine when appropriate.
+      Start cooling, IV fluids and monitoring in parallel as for NMS. For a patch, use a locally approved
+      conversion with pharmacy and check for confusion or hallucinations. A levodopa-equivalent total
+      alone cannot determine a safe patch dose. [Conversion cautions](https://www.parkinsons.org.uk/professionals/resources/pdmedcalc-nil-mouth-medication-dose-calculator)
 
 !!! orderset "Parkinson disease in hospital — the NPO patient"
     - **Time-critical** — confirm formulation, swallow safety and exact last and next home dose times. Give within 30 minutes of schedule. If NPO, call pharmacy and neurology **before the next dose** to arrange a route. Missed doses risk rigidity, aspiration and hyperpyrexia.
     - **NPO is not "nothing."** Immediate-release carbidopa-levodopa can be crushed and given by
       NG tube; **controlled-release/extended-release forms must not be crushed** — convert to the
-      IR equivalent. No enteral route → **rotigotine patch** (above).
+      IR regimen with pharmacy. If enteral delivery is impossible, contact the Parkinson team and pharmacy now for a supervised bridge. [Hospital care review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12839495/)
     - **Never give dopamine blockers:** **haloperidol, droperidol, metoclopramide,
       prochlorperazine, promethazine** and the typical antipsychotics. Antiemetic: **ondansetron
       4 mg IV** — but **never with apomorphine** (contraindicated: profound hypotension and loss

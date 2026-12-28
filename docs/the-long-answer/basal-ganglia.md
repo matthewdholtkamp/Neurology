@@ -28,7 +28,7 @@ study_sections:
 
 ## “He moves the most when his Parkinson medicine is working. How does that make sense?” {#call}
 
-**Identify the movement and verify actual dose times before changing levodopa.** Preserve the patient’s individualized schedule while arranging specialist review. Sudden severe generalized movements, fever, confusion, new focal signs or impaired swallowing deserve urgent assessment. Abruptly withholding dopaminergic therapy can create a second emergency. [@1,9,10]
+**Identify the movement and verify actual dose times before changing levodopa.** Preserve the verified schedule, check the administration record for dopamine blockers such as metoclopramide and arrange specialist review. Sudden severe generalized movements, fever, confusion, new focal signs or impaired swallowing deserve urgent assessment. Abruptly withholding dopaminergic therapy can create a second emergency. [@1,9,10]
 
 At breakfast the man in Bed 26 needs two hands to get a spoon to his mouth. An hour after his usual levodopa he is eating unaided. His left shoulder rolls, his head drifts sideways and a foot makes a small excursion under the tray.
 
@@ -64,7 +64,7 @@ Dopamine from substantia nigra pars compacta tends to facilitate D1-expressing d
 
 In 2010 Kravitz and colleagues drove identified populations in mice. Activating the indirect pathway produced freezing and less movement. Driving the direct pathway increased movement and alleviated several motor deficits in a parkinsonian model. This is a powerful way to ask what a population can cause when recruited experimentally. [@4]
 
-Cui and colleagues asked what the populations actually do around ordinary action initiation. Signals from both increased around movement. How could opposing pathways be active together? Imagine reaching for the spoon while leaving the cup alone. Activity in one collection of channels could facilitate the selected action while activity elsewhere constrains competitors. Population recordings also average across cells and across time. The appealing story about the cup remains a hypothesis. [@3,5]
+Cui and colleagues recorded from mice trained to press a lever at their own pace. Activity in both populations rose as the mice initiated movement. How could opposing pathways be active together? Imagine reaching for the spoon while leaving the cup alone. Activity in one collection of channels could facilitate the selected action while activity elsewhere constrains competitors. Population recordings also average across cells and across time. The appealing story about the cup remains a hypothesis. [@3,5]
 
 {{methods}}
 
@@ -79,9 +79,9 @@ Laitinen’s 1992 report revived an operation developed decades earlier by Lekse
 
 [Read the trial’s endpoint definitions.](https://pubmed.ncbi.nlm.nih.gov/10568567/) [@7]
 
-<div class="paired"><div><b>Primary</b>Motor impairment was rated in the OFF phase using UPDRS part III.</div><div><b>Separate assessment</b>The investigators also evaluated levodopa-induced dyskinesias with a different rating scale.</div></div>
+<div class="paired"><div><b>Primary</b>Motor impairment was rated in the OFF phase using UPDRS part III.</div><div><b>Separate assessment</b>During ON, the median dyskinesia score improved 50% after surgery and was unchanged in controls. Two treated patients had major adverse effects.</div></div>
 
-A lower motor score during OFF cannot be read as a percentage reduction in dyskinesia. Subtracting group medians also cannot recover the median individual change. [@7]
+The trial compared changes in OFF scores between groups. Subtracting the displayed medians cannot recover the median individual change. [@7]
 
 </details>
 

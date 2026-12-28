@@ -10,7 +10,7 @@ diagram: "cerebellar-learning"
 alt: "An optical shift initially produces misses in one direction. After adaptation the first throw without the shift misses the other way."
 caption: "Adaptation and aftereffect"
 aliases: ["Adaptation and aftereffect"]
-guides: {"Acute gait and ataxia": "presentation/gait-ataxia/#what-to-do-in-order"}
+guides: {"Acute stroke checklist": "stroke/#acute-stroke-checklist-what-i-want-done-in-order", "Gait assessment": "presentation/gait-ataxia/"}
 study_sections:
   - {"id": "call", "label": "The edge of the bed", "short": "Start", "group": "At the bedside"}
   - {"id": "signal", "label": "Which task?", "short": "Exam"}
@@ -28,13 +28,13 @@ study_sections:
 
 ## “She hits my finger. Why can’t she sit up?” {#call}
 
-**Activate the stroke pathway now. Keep her supported.** Sudden inability to sit upright can be profoundly disabling with a perfectly respectable finger-to-nose exam. Establish last known well, check glucose, arrange emergency brain and vascular imaging per protocol and assess reperfusion eligibility with the stroke team. Do not make her walk to demonstrate the point. [@1,2,3]
+**Activate the stroke pathway now. Keep her supported.** Sudden inability to sit upright can be profoundly disabling with a perfectly respectable finger-to-nose exam. Establish last known well, check glucose, arrange emergency brain and vascular imaging per protocol and assess reperfusion eligibility with the stroke team. **A normal early noncontrast head CT cannot rule out a cerebellar infarct.** Do not make her walk to demonstrate the point. [@1,2,3,12]
 
 At 8:10 the woman in Bed 29 was carrying a tray across the cafeteria. At 8:15 she was holding on to the counter with both hands, vomiting and tipping to the right. In bed she reaches every target the resident offers. When the head of the bed comes up she folds sideways.
 
 The stroke scale comes to zero. The cafeteria has some additional data.
 
-[Acute gait and ataxia](../presentation/gait-ataxia.md#what-to-do-in-order) · [Jump to the callback](#callback)
+[Acute stroke checklist](../stroke/index.md#acute-stroke-checklist-what-i-want-done-in-order) · [Jump to the callback](#callback)
 
 <a class="continueCase firstCase" href="#signal">Separate the hand from its platform →</a>
 
@@ -75,7 +75,7 @@ Tseng and colleagues went further by varying whether a person could correct an o
 
 <div class="paired"><div><b>Strategy</b>A person can deliberately aim away from the apparent target to counter a visual displacement.</div><div><b>Adaptation</b>An implicit adjustment can continue underneath that strategy, even pushing performance away from the goal.</div></div>
 
-Ask what the person aimed at and inspect the first trial after removing the manipulation. A correct endpoint alone can hide the mechanism. [@9]
+Controls drifted about 11° off target. Patients with cerebellar degeneration drifted about 6°. Less implicit adaptation let their deliberate strategy keep working. Ask where the person aimed before congratulating the cerebellum. [@9]
 
 </details>
 
@@ -89,7 +89,9 @@ The study demonstrates that misses are possible. It cannot tell us what fraction
 
 ## What else fits in the posterior fossa? {#limit}
 
-Very little. A swelling cerebellar infarct can compress the fourth ventricle, obstruct CSF flow and distort the brainstem. Drowsiness, a new eye movement abnormality, pupillary change or worsening emesis demands immediate reassessment. A patient who stops complaining because she is harder to wake has had a particularly unhelpful kind of improvement. [@1,11]
+Very little. A swelling cerebellar infarct can compress the fourth ventricle, obstruct CSF flow and distort the brainstem. Drowsiness, a new eye movement abnormality, pupillary change or worsening emesis demands immediate reassessment. Vomiting less because she is harder to wake is an especially unhelpful kind of improvement. [@1,11]
+
+**Call neurosurgery early.** For obstructive hydrocephalus, AHA/ASA recommends ventriculostomy. Ask for suboccipital decompression with dural expansion for either a cerebellar infarct ≥35 mL or neurologic decline caused by brainstem compression. Do not wait for a volume estimate to escalate a worsening exam. [@1,2]
 
 ## Her finger is still accurate {#return}
 
@@ -103,9 +105,9 @@ Imaging confirms a sizable cerebellar infarct involving the vermis. The stroke t
 
 > “Her hand can reach the target when the bed holds her steady. She can’t hold herself steady. She has a cerebellar stroke. Call immediately if she gets sleepier, her eyes change or the vomiting worsens.”
 
-**Handoff.** The stroke team owns serial exams and the escalation plan. Confirm access to urgent neurosurgical care before transfer. [@1,11]
+**Handoff.** The stroke team gives neurosurgery the last stable exam, infarct volume if available, fourth ventricle appearance and any hydrocephalus. Agree on serial exams, urgent imaging triggers and access to surgery before transfer. [@1,2,11]
 
-[Return to the call](#call) · [Acute gait and ataxia](../presentation/gait-ataxia.md#what-to-do-in-order)
+[Return to the call](#call) · [Acute stroke checklist](../stroke/index.md#acute-stroke-checklist-what-i-want-done-in-order) · [Gait assessment](../presentation/gait-ataxia.md)
 
 ## Change the experiment {#rounds}
 

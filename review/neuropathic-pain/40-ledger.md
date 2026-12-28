@@ -20,6 +20,8 @@ New symmetrical distal symptoms reopen localization. Near falls warrant prompt r
 
 Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
 
+The two trials use different endpoints. No head-to-head efficacy estimate was added. The proposed newer NeuPSIG synthesis has an unchecked correction and was not used to change the treatment order.
+
 | No. | Source and locator | Evidence scope | Access used |
 |---|---|---|---|
 | 1 | [CDC · 2024 · Clinical features of shingles](https://www.cdc.gov/shingles/hcp/clinical-signs/index.html) | Clinical features and timing of postherpetic neuralgia. The clock starts at rash onset. | Issuer clinical features |
@@ -31,14 +33,12 @@ Checked the listed records against Europe PMC core publication types and notice 
 | 7 | [Rowbotham et al. · 1998 · Gabapentin for the treatment of postherpetic neuralgia: a randomized controlled trial](https://pubmed.ncbi.nlm.nih.gov/9846778/) · PMID 9846778 · DOI 10.1001/jama.280.21.1837 | Randomized eight-week gabapentin trial in postherpetic neuralgia. Intention-to-treat mean scores and completion rates. | Indexed abstract |
 | 8 | [Dworkin et al. · 2003 · Pregabalin for the treatment of postherpetic neuralgia: a randomized, placebo-controlled trial](https://pubmed.ncbi.nlm.nih.gov/12707429/) · PMID 12707429 · DOI 10.1212/01.wnl.0000055433.55136.55 | Placebo-controlled pregabalin study in postherpetic neuralgia. Responder thresholds and sleep outcomes. | Indexed abstract |
 | 9 | [NICE · 2020 · Neuropathic pain in adults (CG173)](https://www.nice.org.uk/guidance/cg173/chapter/Recommendations) | NICE CG173. See initial choices, early review after changing treatment, switching and tapering in nonspecialist care. | NICE CG173 recommendations |
-
-
+| 10 | [DailyMed · 2026 · Lidocaine patch 5%](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebc05cf9-e82b-4f7d-b5e7-3e62025ce68c) | US label, updated May 21, 2026. Indications and usage specify postherpetic neuralgia and intact skin. | DailyMed indications and usage |
+| 11 | [FDA · 2019 · Gabapentin and pregabalin · Serious breathing problems](https://www.fda.gov/safety/medical-product-safety-information/neurontin-gralise-horizant-gabapentin-and-lyrica-lyrica-cr-pregabalin-drug-safety-communication) | FDA safety communication. Check concurrent opioids, other central nervous system depressants and respiratory risk before titration. | FDA safety communication |
 
 ## Claim map
 
 Citations below follow the rendered paragraphs and figure captions. Follow each section to see the exact text, conditional language and surrounding explanation.
-
-
 
 | Section | Notes in reading order |
 |---|---|
@@ -46,14 +46,12 @@ Citations below follow the rendered paragraphs and figure captions. Follow each 
 | [signal](../../docs/the-long-answer/neuropathic-pain.md#signal) | 2, 1, 3 |
 | [mechanism](../../docs/the-long-answer/neuropathic-pain.md#mechanism) | 3, 6, 5 |
 | [experiment](../../docs/the-long-answer/neuropathic-pain.md#experiment) | 4, 5, 6 |
-| [evidence](../../docs/the-long-answer/neuropathic-pain.md#evidence) | 7, 8 |
-| [limit](../../docs/the-long-answer/neuropathic-pain.md#limit) | 9 |
+| [evidence](../../docs/the-long-answer/neuropathic-pain.md#evidence) | 7, 8, 1 |
+| [limit](../../docs/the-long-answer/neuropathic-pain.md#limit) | 9, 10, 7, 11 |
 | [return](../../docs/the-long-answer/neuropathic-pain.md#return) | 9 |
 | [callback](../../docs/the-long-answer/neuropathic-pain.md#callback) | 9 |
 | [rounds](../../docs/the-long-answer/neuropathic-pain.md#rounds) | 6, 2 |
 | [glossary](../../docs/the-long-answer/neuropathic-pain.md#glossary) | Definitions in context |
-
-
 
 ## Figures and provenance
 

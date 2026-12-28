@@ -2,7 +2,7 @@
 
 27 December 2026 · Fictional adult teaching case · **Clinician review pending**
 
-[Chapter](../../docs/the-long-answer/intracranial-hypotension.md) · [On-call pathway](../../docs/headache/index.md#rapid-approach)
+[Chapter](../../docs/the-long-answer/intracranial-hypotension.md) · [On-call pathway](../../docs/headache/index.md#dont-miss-secondary-headaches-quick-recognition)
 
 ## Teaching decision
 
@@ -20,24 +20,22 @@ No spinal collection can suggest a different route. Negative MRI with persisting
 
 Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
 
+D’Antona pooled 92% for orthostatic features among those with headache. The 32% normal-pressure estimate came from 21 studies and 738 patients. The two normal-test percentages cannot be multiplied.
+
 | No. | Source and locator | Evidence scope | Access used |
 |---|---|---|---|
-| 1 | [Cheema et al. · 2023 · Multidisciplinary consensus guideline for the diagnosis and management of spontaneous intracranial hypotension](https://jnnp.bmj.com/content/94/10/835) · PMID 37147116 · DOI 10.1136/jnnp-2023-331166 | Multidisciplinary consensus guideline. Working definition, first imaging, MRI-negative pathway, patch timing and selection of myelography. | Guideline recommendations and algorithms |
+| 1 | [Cheema et al. · 2023 · Multidisciplinary consensus guideline for the diagnosis and management of spontaneous intracranial hypotension](https://jnnp.bmj.com/content/94/10/835) · PMID 37147116 · DOI 10.1136/jnnp-2023-331166 | Multidisciplinary consensus guideline. Working definition, first imaging, MRI-negative pathway, patch timing and selection of myelography. | Consensus guideline, imaging and follow-up |
 | 2 | [Kranz et al. · 2016 · How common is normal cerebrospinal fluid pressure in spontaneous intracranial hypotension?](https://pubmed.ncbi.nlm.nih.gov/26682575/) · PMID 26682575 · DOI 10.1177/0333102415623071 | Kranz and colleagues. Retrospective pretreatment lumbar opening pressures in 106 patients with spontaneous intracranial hypotension. | Indexed abstract |
-| 3 | [D'Antona et al. · 2021 · Clinical Presentation, Investigation Findings, and Treatment Outcomes of Spontaneous Intracranial Hypotension Syndrome: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/33393980/) · PMID 33393980 · DOI 10.1001/jamaneurol.2020.4799 | Systematic review and meta-analysis. Symptom and MRI proportions come from different sets of studies. | Indexed abstract |
+| 3 | [D'Antona et al. · 2021 · Clinical Presentation, Investigation Findings, and Treatment Outcomes of Spontaneous Intracranial Hypotension Syndrome: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/33393980/) · PMID 33393980 · DOI 10.1001/jamaneurol.2020.4799 | Systematic review and meta-analysis. Symptom and MRI proportions come from different sets of studies. | Systematic review and pooled estimates |
 | 4 | [Alperin et al. · 2005 · Quantifying the effect of posture on intracranial physiology in humans by MRI flow studies](https://pubmed.ncbi.nlm.nih.gov/16217773/) · PMID 16217773 · DOI 10.1002/jmri.20427 | Positional MRI in ten healthy volunteers. Venous flow patterns, compliance and estimates derived from MRI. | Indexed abstract |
 | 5 | [Kumar et al. · 2023 · Cerebrospinal Fluid Leaks, Spontaneous Intracranial Hypotension, and Chiari I Malformation](https://pubmed.ncbi.nlm.nih.gov/36424060/) · PMID 36424060 · DOI 10.1016/j.nec.2022.08.012 | Clinical and imaging review. Causes of spinal fluid loss and the distinction from Chiari malformation. | Indexed abstract |
 | 6 | [Schievink et al. · 2014 · CSF-venous fistula in spontaneous intracranial hypotension](https://pubmed.ncbi.nlm.nih.gov/24951475/) · PMID 24951475 · DOI 10.1212/wnl.0000000000000639 | Historical report of a CSF-venous fistula in spontaneous intracranial hypotension. Used for chronology only. | Bibliographic record only |
 | 7 | [Kranz et al. · 2021 · CSF-Venous Fistulas: Anatomy and Diagnostic Imaging](https://pubmed.ncbi.nlm.nih.gov/34191547/) · PMID 34191547 · DOI 10.2214/ajr.21.26182 | Anatomy and imaging review of CSF-venous fistulas. See positioning and timing in dynamic studies. | Indexed abstract |
 | 8 | [Do et al. · 2019 · Red and orange flags for secondary headaches in clinical practice: SNNOOP10 list](https://pubmed.ncbi.nlm.nih.gov/30587518/) · PMID 30587518 · DOI 10.1212/wnl.0000000000006697 | Secondary headache warning features. Positional symptoms do not cancel other emergencies. | Indexed abstract |
 
-
-
 ## Claim map
 
 Citations below follow the rendered paragraphs and figure captions. Follow each section to see the exact text, conditional language and surrounding explanation.
-
-
 
 | Section | Notes in reading order |
 |---|---|
@@ -50,8 +48,6 @@ Citations below follow the rendered paragraphs and figure captions. Follow each 
 | [callback](../../docs/the-long-answer/intracranial-hypotension.md#callback) | 1 |
 | [rounds](../../docs/the-long-answer/intracranial-hypotension.md#rounds) | 1 |
 | [glossary](../../docs/the-long-answer/intracranial-hypotension.md#glossary) | Definitions in context |
-
-
 
 ## Figures and provenance
 

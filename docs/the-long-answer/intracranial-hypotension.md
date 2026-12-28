@@ -10,7 +10,7 @@ diagram: "intracranial-hypotension"
 alt: "One arrow enters an extradural collection and another drains through a fistula into a vein."
 caption: "Two exits for spinal fluid"
 aliases: ["Two exits for spinal fluid"]
-guides: {"Secondary headache assessment": "headache/#rapid-approach"}
+guides: {"Secondary headache assessment": "headache/#dont-miss-secondary-headaches-quick-recognition"}
 study_sections:
   - {"id": "call", "label": "Normal pressure", "short": "Start", "group": "At the bedside"}
   - {"id": "signal", "label": "Breakfast", "short": "Timing"}
@@ -27,13 +27,13 @@ study_sections:
 
 ## “Her opening pressure was normal. Can she still have a CSF leak?” {#call}
 
-**Yes. Establish the postural history and screen for complications.** A thunderclap onset, declining alertness, seizure or new focal deficit needs emergency assessment. In a stable patient with suspected spontaneous intracranial hypotension, arrange brain MRI with IV contrast and ideally whole-spine MRI. Avoid a lumbar puncture solely to prove the pressure is low. [@1,8]
+**Yes. Establish the postural history and screen for complications.** A thunderclap onset, declining alertness, seizure or new focal deficit needs emergency assessment. In a stable patient with suspected spontaneous intracranial hypotension, order brain MRI with IV contrast and ideally whole-spine MRI with a high-resolution, heavily T2-weighted 3D sequence. Avoid a lumbar puncture solely to prove the pressure is low. [@1,8]
 
 In Room 25 a teacher is fine at 6:30, miserable by breakfast and horizontal in the nurse’s office by second period. An outside lumbar puncture last week recorded 14 cm H₂O in lateral decubitus. The discharge note says “pressure normal.” The headache started three weeks before the procedure.
 
 Our best measurement so far was made in the one position in which she feels pretty good.
 
-[Secondary headache assessment](../headache/index.md#rapid-approach) · [Jump to the callback](#callback)
+[Secondary headache assessment](../headache/index.md#dont-miss-secondary-headaches-quick-recognition) · [Jump to the callback](#callback)
 
 <a class="continueCase firstCase" href="#signal">Take a history in minutes →</a>
 
@@ -68,9 +68,9 @@ Kranz and colleagues looked back at 106 patients with the syndrome who had press
 
 [Compare the pooled results for symptoms and imaging.](https://pubmed.ncbi.nlm.nih.gov/33393980/) [@3]
 
-<div class="paired"><div><b>History</b>Orthostatic headache was reported in an estimated 92% of patients across the contributing series.</div><div><b>Imaging</b>Diffuse pachymeningeal enhancement was seen in 73%. An estimated 19% had normal brain MRI findings.</div></div>
+<div class="paired"><div><b>History</b>Among patients with headache, an estimated 92% had an orthostatic pattern. Some older case definitions required one.</div><div><b>Imaging</b>Diffuse pachymeningeal enhancement was seen in 73%. An estimated 19% had normal brain MRI findings.</div></div>
 
-These estimates use different study pools. Multiplying 19% by the proportion with a normal pressure would assume independence and compatible populations without evidence for either. [@3]
+Across 21 studies of 738 patients, the pooled estimate for normal opening pressure was 32%. Case selection varied. These estimates use different study pools. Multiplying 19% by the proportion with a normal pressure would assume independence and compatible populations without evidence for either. [@3]
 
 </details>
 
@@ -96,9 +96,11 @@ If both MRIs had been read as normal, review them with a neuroradiologist, revis
 
 > “Her pressure was 14 lying down. That doesn’t exclude a leak. Her symptoms and brain scan fit, and fluid can drain into a vein without collecting along the spine. I’m arranging a patch assessment now.”
 
-**Handoff.** Document time to headache, relief flat, imaging pattern and functional limits. Arrange follow-up after the intervention and review a new headache that reverses its postural preference for possible rebound hypertension. [@1]
+**After the patch.** Seek urgent assessment for new severe back or leg pain, leg weakness or numbness, saddle numbness, bladder or bowel dysfunction, fever, or new nausea and vomiting. A headache now worse lying flat raises concern for rebound hypertension. [@1]
 
-[Return to the call](#call) · [Secondary headache assessment](../headache/index.md#rapid-approach)
+**Handoff.** Record time to headache upright, relief flat and functional limits. The treating team checks for complications at 24–48 hours and reassesses benefit 10–14 days after the patch. [@1]
+
+[Return to the call](#call) · [Secondary headache assessment](../headache/index.md#dont-miss-secondary-headaches-quick-recognition)
 
 ## Change the chronology {#rounds}
 

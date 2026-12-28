@@ -20,6 +20,8 @@ New persistent symptoms with jaw claudication or visual loss require urgent gian
 
 Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
 
+Burstein counted attacks in 31 patients. The almotriptan analysis used a self-reported assessment and an early, mild-pain subgroup. Compare study questions before comparing outcomes.
+
 | No. | Source and locator | Evidence scope | Access used |
 |---|---|---|---|
 | 1 | [International Headache Society · 2018 · ICHD-3 · Migraine without aura](https://ichd-3.org/1-migraine/1-1-migraine-without-aura/) | International classification. Migraine without aura, associated symptoms and exclusion of a better explanation. | IHS diagnostic criteria |
@@ -34,14 +36,13 @@ Checked the listed records against Europe PMC core publication types and notice 
 | 10 | [Charles et al. · 2024 · Calcitonin gene-related peptide-targeting therapies are a first-line option for the prevention of migraine: An American Headache Society position statement update](https://pubmed.ncbi.nlm.nih.gov/38466028/) · PMID 38466028 · DOI 10.1111/head.14692 | American Headache Society position statement on prevention. Prior failure of other classes is not required by this statement. | Indexed abstract |
 | 11 | [Wiley et al. · 2025 · Acute Migraine Headache: Treatment Strategies](https://pubmed.ncbi.nlm.nih.gov/40238974/) · PMID 40238974 | Acute migraine treatment review. Match treatment to severity, safety and previous response. | Indexed abstract |
 | 12 | [Ness et al. · 2024 · Giant Cell Arteritis](https://pubmed.ncbi.nlm.nih.gov/38593832/) · PMID 38593832 · DOI 10.1055/a-2252-3371 | Ophthalmology review of giant cell arteritis. Urgency of transient visual symptoms and jaw claudication. | Ophthalmology abstract |
-
-
+| 13 | [Burstein et al. · 2004 · Defeating migraine pain with triptans: a race against the development of cutaneous allodynia](https://pubmed.ncbi.nlm.nih.gov/14705108/) · PMID 14705108 · DOI 10.1002/ana.10786 | Repeated attacks in 31 patients. Compare two-hour pain freedom with and without measured allodynia. | Indexed abstract |
+| 14 | [Díaz-Insa et al. · 2011 · The impact of allodynia on the efficacy of almotriptan when given early in migraine: data from the "Act when mild" study](https://pubmed.ncbi.nlm.nih.gov/21777163/) · PMID 21777163 · DOI 10.3109/00207454.2011.605191 | Secondary analysis of the Act when Mild trial. Allodynia was self-reported. Compare treatment during mild pain with later severity strata. | Indexed abstract |
+| 15 | [Maz et al. · 2021 · 2021 American College of Rheumatology/Vasculitis Foundation Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis](https://pubmed.ncbi.nlm.nih.gov/34235884/) · PMID 34235884 · DOI 10.1002/art.41774 | ACR/Vasculitis Foundation guideline. Recommendation 9 conditionally favors IV pulse glucocorticoids for threatened vision loss. | Guideline, recommendation 9 |
 
 ## Claim map
 
 Citations below follow the rendered paragraphs and figure captions. Follow each section to see the exact text, conditional language and surrounding explanation.
-
-
 
 | Section | Notes in reading order |
 |---|---|
@@ -50,13 +51,11 @@ Citations below follow the rendered paragraphs and figure captions. Follow each 
 | [mechanism](../../docs/the-long-answer/trigeminovascular-system.md#mechanism) | 3, 4, 5 |
 | [samples](../../docs/the-long-answer/trigeminovascular-system.md#samples) | 6, 7 |
 | [evidence](../../docs/the-long-answer/trigeminovascular-system.md#evidence) | 8, 9 |
-| [limit](../../docs/the-long-answer/trigeminovascular-system.md#limit) | 2, 12, 1, 3 |
-| [return](../../docs/the-long-answer/trigeminovascular-system.md#return) | 4, 11, 10 |
+| [limit](../../docs/the-long-answer/trigeminovascular-system.md#limit) | 2, 12, 15, 1, 3 |
+| [return](../../docs/the-long-answer/trigeminovascular-system.md#return) | 11, 13, 14, 10 |
 | [callback](../../docs/the-long-answer/trigeminovascular-system.md#callback) | 2, 11 |
 | [rounds](../../docs/the-long-answer/trigeminovascular-system.md#rounds) | 1, 6, 7, 8 |
 | [glossary](../../docs/the-long-answer/trigeminovascular-system.md#glossary) | Definitions in context |
-
-
 
 ## Figures and provenance
 

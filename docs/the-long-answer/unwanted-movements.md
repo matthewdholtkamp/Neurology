@@ -10,7 +10,7 @@ diagram: "unwanted-movements"
 alt: "Three schematic traces compare a sustained patterned posture, irregular shifting movement and a brief jerk."
 caption: "Time and direction of movement"
 aliases: ["Time and direction of movement"]
-guides: {"Movement emergencies": "movement-disorder/#inpatient-emergencies-act-now"}
+guides: {"Acute stroke checklist": "stroke/#acute-stroke-checklist-what-i-want-done-in-order", "Seizure emergencies": "seizure/", "Movement emergencies": "movement-disorder/#inpatient-emergencies-act-now"}
 study_sections:
   - {"id": "call", "label": "The flying arm", "short": "Start", "group": "At the bedside"}
   - {"id": "signal", "label": "Three seconds", "short": "Exam"}
@@ -28,7 +28,7 @@ study_sections:
 
 ## “His arm keeps flying out. Is this a seizure?” {#call}
 
-**Protect him from injury, check airway, glucose and responsiveness, and activate emergency stroke assessment for abrupt unilateral onset.** Establish last known well and look for weakness, gaze deviation or language change. If ongoing seizure or status is suspected, follow the [seizure emergency pathway](status-epilepticus.md) immediately. A better description can come from the witness while the team works. [@1,2,3]
+**Protect him from injury. Check airway, glucose and responsiveness.** Activate the [stroke pathway](../stroke/index.md#acute-stroke-checklist-what-i-want-done-in-order) for abrupt unilateral onset. Establish last known well and look for weakness, gaze deviation or language change. If ongoing seizure or status is suspected, follow the [seizure emergency pathway](../seizure/index.md) immediately. Get the witness description while the team works. [@1,2,3,12]
 
 At 4:32 the man in Bed 30 knocks a cup off the tray. His left shoulder suddenly abducts. The elbow straightens, the wrist turns and several fingers seem to have independent travel arrangements. He apologizes about the coffee while the left leg starts moving.
 
@@ -66,7 +66,7 @@ Dystonia may be sustained or intermittent. Look for patterned, often twisting mo
 
 Laganiere and colleagues mapped 29 published lesions associated with hemichorea–hemiballismus onto a common reference brain. Superimpose the injuries themselves and the locations are heterogeneous. Instead, take each lesion location and ask which other regions fluctuate with that location in resting scans of healthy people. Then overlap the resulting maps. [@7]
 
-At least 90% of the lesion networks overlapped in the posterolateral putamen. That statement has occasionally been tempted to become “90% had putamen strokes.” It should resist. A functional relationship in a reference dataset is a different object from an infarct visible in one patient. [@7]
+The lesion networks overlapped most in the posterolateral putamen, where 26 of 29 maps converged (89.7%). That statement has occasionally been tempted to become “90% had putamen strokes.” It should resist. A functional relationship in a reference dataset is a different object from an infarct visible in one patient. [@7]
 
 <details class="dig evidence" markdown="1">
 <summary>Whose brains were connected in this experiment?</summary>
@@ -89,7 +89,9 @@ Patients in that literature often had striatal abnormalities, particularly in th
 
 ## The movement is quieter. The question is better. {#return}
 
-Emergency review finds right striatal T1 hyperintensity without an acute infarct or hemorrhage identified on the completed workup. The irregular left-sided movements diminish during treatment of his metabolic disturbance. Taken together, these findings favor diabetic striatopathy. A response adds support but cannot assign causality on its own. [@1,8]
+**His glucose is 438 mg/dL.** The ED team assesses for a hyperglycemic crisis and starts correction while the stroke evaluation continues. Repeat the exam during and after correction. If a disabling deficit persists, reassess reperfusion eligibility immediately with the stroke team. [@2,3,11]
+
+MRI shows right striatal T1 hyperintensity without an acute infarct or hemorrhage identified on the completed workup. The irregular left-sided movements diminish during treatment of his metabolic disturbance. Taken together, these findings favor diabetic striatopathy. Improvement supports the diagnosis. The arm may take days or weeks to settle, so reassess safety even as the glucose improves. [@1,8]
 
 {{recheck}}
 
@@ -101,7 +103,7 @@ Emergency review finds right striatal T1 hyperintensity without an acute infarct
 
 **Handoff.** Medicine manages the metabolic emergency and glucose trajectory. Neurology reassesses the movement, reviews imaging and considers symptom control if injury, feeding or mobility remain concerns. [@1,8]
 
-[Return to the call](#call) · [Movement emergencies](../movement-disorder/index.md#inpatient-emergencies-act-now)
+[Return to the call](#call) · [Acute stroke checklist](../stroke/index.md#acute-stroke-checklist-what-i-want-done-in-order) · [Movement emergencies](../movement-disorder/index.md#inpatient-emergencies-act-now)
 
 ## Change the verbs {#rounds}
 
@@ -115,7 +117,7 @@ No. A reproducible task-specific pattern supports the possibility. Look for over
 <details markdown="1">
 <summary>He talks through every episode. Can you exclude epilepsy?</summary>
 
-No. Awareness can be preserved in a focal motor seizure. Examine stereotypy, time course and associated signs and obtain urgent assessment when indicated. [@1,10]
+No. Awareness can be preserved in a focal motor seizure. Assess stereotypy, timing and associated signs urgently. The [five-minute rule](status-epilepticus.md) concerns convulsive status. It is no reason to delay evaluating this spell. [@1,10,12]
 
 </details>
 

@@ -5,7 +5,7 @@
 **One-liner:** Ongoing convulsions at 5 minutes or recurrent convulsions without recovery need immediate treatment. Go straight to the [adult status orders](#status-epilepticus-the-timed-escalation-ladder-the-code). For children, use the [pediatric emergency pathway](../presentation/pediatric-neurology.md).
 
 !!! danger "🚩 Status epilepticus — recognize it and start the clock"
-    - **Definition (ILAE two-timepoint):** treat at **t1** (the seizure won't self-terminate) —
+    - The [ILAE treatment threshold](https://pubmed.ncbi.nlm.nih.gov/26336950/) **t1** tells us when to treat an ongoing seizure. It cannot predict whether the seizure will stop on its own. Use
       **5 min for a generalized tonic-clonic** seizure, but **10 min for focal SE with impaired
       awareness** and 10–15 min for absence; **or ≥2 seizures without recovery** between them. **t2**
       (risk of long-term injury) is ~30 min for GTC. Bottom line: **GTC at 5 min = treat now**, and

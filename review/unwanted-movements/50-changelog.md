@@ -16,7 +16,7 @@ Stereotyped recurrence reopens seizure assessment. Stridor after a dopamine bloc
 
 Laganiere Methods map published lesions to a healthy reference connectome. The overlapping networks do not measure this patient’s injured tissue.
 
-29 mapped cases and at least 90% network overlap. Chua Results include 176 patients from 72 reports. The 96.6% and 88.1% characteristics overlap.
+26 of 29 mapped networks overlap (89.7%). Chua Results include 176 patients from 72 reports. The 96.6% and 88.1% characteristics overlap.
 
 ## Reader and technical checks
 
@@ -27,3 +27,11 @@ Separate section labels from the teaching questions. Each route goes from call t
 Review with stroke, epilepsy and movement teams. Confirm local emergency seizure, dystonia and metabolic crisis protocols before release.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 27 December 2026 · Local review of the published draft
+
+Restored the glucose value, stroke and seizure pathways, reassessment and airway response. Corrected the network overlap to 26/29 and distinguished the two movement denominators. Clarified the linked seizure treatment threshold.
+
+Laganiere reports 26/29 network maps, or 89.7%. Chua reports the narrower phenotype in 88.1% and chorea of any distribution in 172/176. These reflect selected cases. Recovery times vary.
+
+Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.

@@ -27,3 +27,11 @@ Separate section labels from the teaching questions. Each route goes from call t
 Review disability wording and ensure emergency pathway eligibility is assessed case by case.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 27 December 2026 · Local review of the published draft
+
+The locksmith’s inability to use a key reaches the stroke team before MRI. The handoff includes glucose and decision time. Updated the drawing, reconstructed Koh’s two arrival groups and separated Kim’s nine thalamic lacunes from two hemorrhages.
+
+Table 1 of Koh yields 16/36 in the early group and 2/43 in the later group. Their sum returns the original 18/79. The functional assessment uses the guideline’s return-to-work example.
+
+Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.

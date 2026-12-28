@@ -27,3 +27,11 @@ Separate section labels from the teaching questions. Each route goes from call t
 Verify acute choices against the bedside page. AHS 2024 updates prior prevention guidance. PMID 34160823 is the older position, not a correction.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 27 December 2026 · Local review of the published draft
+
+Contrasted the studies and their methods. Added urgent treatment and specialist escalation for suspected giant cell arteritis, an early nonoral migraine plan and a two-hour function check. Specific antiemetic choices stay in the bedside guide.
+
+Burstein counted attacks in 31 patients. The almotriptan analysis used a self-reported assessment and an early, mild-pain subgroup. Compare study questions before comparing outcomes.
+
+Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.

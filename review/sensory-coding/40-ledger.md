@@ -20,7 +20,9 @@ If unilateral reports are intact but double stimulation fails, check extinction.
 
 Checked the listed records against Europe PMC core publication types and notice relationships. The screen is limited to those records. Some checks were limited to abstracts and selected guidance excerpts. Paper-specific entries describe what was used. Exercise values and case dates are invented unless expressly attributed.
 
-Used the [prior 34-item assessment](../long-answer-evidence-2026-12-27/50-changelog.md) of the [2026 correction](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000530). These chapters invoke emergency evaluation and carry no new treatment dose, blood pressure target or imaging eligibility cutoff.
+Used the [prior 34-item assessment](../long-answer-evidence-2026-12-27/50-changelog.md) of the [2026 correction](https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000530). Rechecked individualized disability and work against the guideline.
+
+Table 1 of Koh yields 16/36 in the early group and 2/43 in the later group. Their sum returns the original 18/79. The functional assessment uses the guideline’s return-to-work example.
 
 | No. | Source and locator | Evidence scope | Access used |
 |---|---|---|---|
@@ -31,16 +33,12 @@ Used the [prior 34-item assessment](../long-answer-evidence-2026-12-27/50-change
 | 5 | [Goodwin et al. · 1972 · Proprioceptive illusions induced by muscle vibration: contribution by muscle spindles to perception?](https://pubmed.ncbi.nlm.nih.gov/4258209/) · PMID 4258209 · DOI 10.1126/science.175.4028.1382 | Original human tendon vibration experiment. The large angle error was an extreme during contraction. | Indexed abstract |
 | 6 | [Brozzoli et al. · 2006 · Neglect and extinction: within and between sensory modalities](https://pubmed.ncbi.nlm.nih.gov/17119300/) · PMID 17119300 · DOI 10.3233/rnn-2006-00352 | Review of extinction across modalities. The single stimulus trials are essential controls. | Indexed abstract |
 | 7 | [Tong et al. · 2013 · Two-point orientation discrimination versus the traditional two-point test for tactile spatial acuity assessment](https://pubmed.ncbi.nlm.nih.gov/24062677/) · PMID 24062677 · DOI 10.3389/fnhum.2013.00579 | Psychophysics experiment. Compare the conventional two-point test with two-point orientation discrimination. | Indexed abstract |
-| 8 | [Koh et al. · 2021 · Hemisensory syndrome: Hyperacute symptom onset and age differentiates ischemic stroke from other aetiologies](https://pubmed.ncbi.nlm.nih.gov/33906637/) · PMID 33906637 · DOI 10.1186/s12883-021-02206-8 | Hospital cohort with hemisensory symptoms. Read the inclusion criteria and MRI definition of stroke. | Indexed abstract |
-| 9 | [Kim JS · 1992 · Pure sensory stroke. Clinical-radiological correlates of 21 cases](https://pubmed.ncbi.nlm.nih.gov/1615549/) · PMID 1615549 · DOI 10.1161/01.str.23.7.983 | Imaging series of 21 pure sensory strokes. Several lesion sites produced a similar complaint. | Indexed abstract |
-
-
+| 8 | [Koh et al. · 2021 · Hemisensory syndrome: Hyperacute symptom onset and age differentiates ischemic stroke from other aetiologies](https://pubmed.ncbi.nlm.nih.gov/33906637/) · PMID 33906637 · DOI 10.1186/s12883-021-02206-8 | Hospital cohort with hemisensory symptoms. Table 1 allows reconstruction of the denominators by arrival time. Study entry required hemisensory symptoms and MRI. | Original paper, Table 1 |
+| 9 | [Kim JS · 1992 · Pure sensory stroke. Clinical-radiological correlates of 21 cases](https://pubmed.ncbi.nlm.nih.gov/1615549/) · PMID 1615549 · DOI 10.1161/01.str.23.7.983 | Imaging series of 21 pure sensory strokes. The 11 thalamic lesions included nine lacunes and two hemorrhages. | Indexed abstract |
 
 ## Claim map
 
 Citations below follow the rendered paragraphs and figure captions. Follow each section to see the exact text, conditional language and surrounding explanation.
-
-
 
 | Section | Notes in reading order |
 |---|---|
@@ -51,11 +49,9 @@ Citations below follow the rendered paragraphs and figure captions. Follow each 
 | [evidence](../../docs/the-long-answer/sensory-coding.md#evidence) | 8, 9 |
 | [limit](../../docs/the-long-answer/sensory-coding.md#limit) | 7 |
 | [return](../../docs/the-long-answer/sensory-coding.md#return) | 1, 2, 9 |
-| [callback](../../docs/the-long-answer/sensory-coding.md#callback) | 1, 2 |
+| [callback](../../docs/the-long-answer/sensory-coding.md#callback) | 1, 2, 9 |
 | [rounds](../../docs/the-long-answer/sensory-coding.md#rounds) | 6 |
 | [glossary](../../docs/the-long-answer/sensory-coding.md#glossary) | Definitions in context |
-
-
 
 ## Figures and provenance
 
@@ -69,4 +65,4 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 
 **fig4 · What the scan showed in 79 admissions.** Share of a selected inpatient cohort. The second count is the complement. This is not an emergency department discharge rule. (source 8)
 
-**fig5 · Rebuild the localization.** One fictional outcome among several possible lesion sites. (sources 1, 2, 9)
+**fig5 · Rebuild the localization.** The distribution narrows the possibilities. Imaging still has a job. (sources 1, 2, 9)

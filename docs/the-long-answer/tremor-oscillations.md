@@ -52,7 +52,7 @@ A rest tremor occurs in a supported, relaxed body part. A postural tremor appear
 
 Displace the hand slightly. Elastic tissue and contracting muscles produce restoring torque. The hand has rotational inertia, so when it passes its equilibrium position it can keep going. Damping dissipates energy. Repeated neural activity, random force fluctuations or feedback can keep exciting a mechanical response. A moving accelerometer measures the resulting motion regardless of which contributor originated it. [@3,4]
 
-For a simplified, lightly damped wrist, natural frequency is approximately **f = √(k/I) ÷ 2π**. Here k is rotational stiffness and I is rotational inertia. Stiffen the joint and the restoring torque grows for the same displacement. Increase inertia and the same torque produces less angular acceleration. The square root explains why doubling inertia does considerably less than halving frequency. [@3,4]
+For a simplified, lightly damped wrist, natural frequency is approximately **f = [1/(2π)] × √(k/I)**. Here k is rotational stiffness and I is rotational inertia. Stiffen the joint and the restoring torque grows for the same displacement. Increase inertia and the same torque produces less angular acceleration. The square root explains why doubling inertia does considerably less than halving frequency. [@3,4]
 
 {{model}}
 
@@ -77,7 +77,7 @@ Jankovic and colleagues used an interrupted light beam to mark the instant the a
 
 <div class="paired"><div><b>Average latency</b>The reported mean in the re-emergent group was 9.37 seconds.</div><div><b>Variation</b>The standard deviation was 10.66 seconds. It exceeded the mean.</div></div>
 
-A mean describes this sample. It supplies no rule that everyone must start before a specified second. Examine the transition more than once and record the delay you see. [@2]
+In the comparison group, 19 of 20 people with essential tremor had no measurable delay. A group mean still cannot set a deadline for this wrist. Examine the transition more than once and record the delay you see. [@2]
 
 </details>
 
@@ -99,7 +99,7 @@ His left taps stay large. Right taps slow and shrink, with two interruptions. Th
 
 ## The answer {#callback}
 
-> “It pauses when he raises the arm and returns after he holds it there. That’s re-emergent tremor. His right hand also slows and gets smaller on repeated taps. I’d evaluate him for parkinsonism.”
+> “It pauses when he raises the arm and returns after he holds it there. That’s re-emergent tremor. His right taps slow and shrink, and the wrist stays rigid between bursts. That combination points to parkinsonism. We still need the cause.”
 
 **Handoff.** Document side, rest support, delay, tasks, medication exposures and functional impact. Arrange movement assessment and reassess promptly if the course changes. [@1,8]
 

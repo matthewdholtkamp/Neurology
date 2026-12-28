@@ -27,3 +27,11 @@ Separate section labels from the teaching questions. Each route goes from call t
 Review the local pharmacy escalation process, alternative formulation access and swallow pathway. No conversion table is proposed.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 27 December 2026 · Local review of the published draft
+
+Restored the dose timeline, named the feeding-tube treatment in the fictional handoff and assigned the next dose. Clarified the right-hand result in the 11-person study. Removed the fixed patch conversion from the linked orders and retained the published rounded 39%.
+
+[Skelly](https://pmc.ncbi.nlm.nih.gov/articles/PMC5292103/) gives 11,382 of 29,587 in Results. Table 1 sums to 11,382 + 18,005 = 29,387. The [subsequent review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12839495/) lists 11,392 of 29,397. These round to 39%. The exact dose denominator remains unresolved. The outcome was length of stay. The 30-minute classification does not establish a safe delay.
+
+Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.

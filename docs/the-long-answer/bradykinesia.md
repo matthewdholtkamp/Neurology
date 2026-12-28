@@ -65,13 +65,13 @@ The investigators counted all the attempts it took to get those twenty. Patients
 {{trials}}
 
 <details class="dig evidence" markdown="1">
-<summary>Would restoring dopamine necessarily fix the shrinking taps?</summary>
+<summary>Did levodopa prevent progressive slowing on a pegboard?</summary>
 
 [Read the study of the sequence effect.](https://pubmed.ncbi.nlm.nih.gov/20669182/) [@4]
 
-<div class="paired"><div><b>Outcome</b>The investigators assessed progressive deterioration across a sequence and looked for a relationship to fatigue.</div><div><b>Intervention</b>In their task levodopa, repetitive transcranial magnetic stimulation and the combination failed to relieve the sequence effect.</div></div>
+<div class="paired"><div><b>What they timed</b>Eleven patients moved pegs over a fixed distance. At baseline only the right hand showed significant progressive slowing.</div><div><b>What changed</b>Levodopa improved overall speed without a demonstrated improvement in the progressive slowing.</div></div>
 
-Patients can have useful improvement in other movements while decrement persists. One task cannot predict the medication response of an individual patient. [@4]
+The board fixed the distance. It could measure slowing, but it had no way to know whether the gap between her fingers would shrink. Repeat her actual task after treatment. [@4]
 
 </details>
 
@@ -83,7 +83,7 @@ Ask therapy to examine transfers and the actual turn into the bathroom with appr
 
 ## The medication was prescribed on time {#ward}
 
-At home her first dose is at six. The hospital chart defaults to nine. At nine she coughed with water and the dose was held pending swallow assessment. At eleven everyone agrees that three times daily was ordered correctly. No one has delivered any levodopa. [@6,9]
+The prescription says “three times daily.” Compare her home clock with the actual administration record. The hospital can give three doses a day and miss every time she takes them at home. [@6,9]
 
 {{study}}
 
@@ -91,7 +91,9 @@ That study failed to find an association between delay or omission and length of
 
 ## A held dose needs an owner {#return}
 
-Keep oral medication off an unsafe route. Call the responsible clinician, pharmacist, swallowing team and Parkinson specialist now. Verify exact home products, formulation, last successful delivery and any device therapy. Establish a safe alternative plan before another dose disappears. An appropriate enteral formulation or a supervised nonoral alternative may be needed. Avoid blind tablet crushing or improvised one-for-one conversions. [@6,9]
+Her usual 6 a.m. dose was scheduled for 9. She coughed with water and the nurse held it. **It’s 11 a.m. She has had no levodopa.** Keep the unsafe oral route on hold. Call the prescriber, pharmacist, swallow team and Parkinson specialist now. Check the exact product, last dose, device therapy and recent dopamine blockers, including metoclopramide and haloperidol. [@6,7,9]
+
+If enteral access is safe, ask pharmacy about immediate-release carbidopa/levodopa by tube. Never crush an extended-release tablet. If enteral delivery is impossible, a specialist can assess a temporary rotigotine patch. A levodopa-equivalent total alone cannot determine a safe patch dose. [@7,9,10]
 
 {{recheck}}
 
@@ -99,9 +101,9 @@ Keep oral medication off an unsafe route. Call the responsible clinician, pharma
 
 ## The answer {#callback}
 
-> “She can make the first movement large when you cue her. She has trouble keeping it large across a sequence. She also missed her morning medicine because swallowing became unsafe. We have a delivery plan now. Please call before any further interruption.”
+> “She starts well, then the taps shrink. She missed her morning levodopa. She got her immediate-release carbidopa/levodopa through the feeding tube. Nursing has the next dose time and will call before any interruption.”
 
-**Handoff.** Nursing verifies delivery at each individualized time. Pharmacy and neurology review the route daily until the usual regimen is safe again. Escalate fever with severe rigidity or altered mental status immediately. [@6,9]
+**Handoff.** Document drug, formulation, tube route, actual delivery and next agreed dose time. Nursing confirms each dose. Pharmacy and neurology review the route daily until swallowing is safe. Escalate fever, severe rigidity or altered alertness immediately. [@6,7,9]
 
 [Return to the call](#call) · [Inpatient Parkinson emergencies](../movement-disorder/index.md#inpatient-emergencies-act-now)
 

@@ -27,3 +27,11 @@ Separate section labels from the teaching questions. Each route goes from call t
 Review the non-specialist options against individual renal, interaction and fall risks. NICE CG173 recommendations 1.1.8–11 concern medication selection.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 27 December 2026 · Local review of the published draft
+
+Introduced the original 5/10 score, gabapentin and the near fall. Added a same-day medication review, the intact-skin restriction for lidocaine and the trial definitions. Retained NICE guidance while the suggested synthesis’s correction remains unchecked.
+
+The two trials use different endpoints. No head-to-head efficacy estimate was added. The proposed newer NeuPSIG synthesis has an unchecked correction and was not used to change the treatment order.
+
+Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.
