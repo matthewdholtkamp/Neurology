@@ -35,3 +35,18 @@ Introduced the original 5/10 score, gabapentin and the near fall. Added a same-d
 The two trials use different endpoints. No head-to-head efficacy estimate was added. The proposed newer NeuPSIG synthesis has an unchecked correction and was not used to change the treatment order.
 
 Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.
+
+## 28 December 2026 · Expanded local manuscript
+
+Map three symptoms independently, challenge the mirror control and work backward from dinner and a near fall to a treatment decision.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1351 | 4105 |
+| Figures | 5 | 10 |
+| Sources | 11 | 16 |
+| Investigations | 1 | 7 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** New source checks at abstract level. The thermal cohorts cannot choose treatment for an individual. The trial dose context is not a titration instruction. Clinical review remains pending.

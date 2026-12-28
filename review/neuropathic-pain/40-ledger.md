@@ -66,3 +66,31 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · Mean pain on a 0–10 scale.** Published intention-to-treat means. The crude declines are 2.1 and 0.5 points. Subtracting rounded means is descriptive arithmetic. (source 7)
 
 **fig5 · Two outcomes worth recording.** A useful activity and a safety outcome can move in opposite directions. (source 9)
+
+## 28 December 2026 · Expanded local manuscript
+
+Checked heat-pain subgroups, the separate ophthalmic study, the eight-study pooled outcome definitions and both absolute benefit calculations. Separated within-group patch findings from an interaction.
+
+### Sources added in this revision
+
+- 12. [Rowbotham et al. · 1996 · The relationship of pain, allodynia and thermal sensation in post-herpetic neuralgia](https://pubmed.ncbi.nlm.nih.gov/8800931/) — Four sessions of sensory mapping in 35 participants selected for brush allodynia. Abstract reviewed.
+- 13. [Petersen et al. · 2010 · Natural history of sensory function after herpes zoster](https://pubmed.ncbi.nlm.nih.gov/20452122/) — Six-month sensory follow-up and a comparison of mirror and distant control sites. Abstract reviewed.
+- 14. [Truini et al. · 2008 · Pathophysiology of pain in postherpetic neuralgia: a clinical and neurophysiological study](https://pubmed.ncbi.nlm.nih.gov/18954941/) — Ophthalmic postherpetic pain. Physiologic correlations by symptom, with no direct thoracic localization. Abstract reviewed.
+- 15. [Wiffen et al. · 2017 · Gabapentin for chronic neuropathic pain in adults](https://pubmed.ncbi.nlm.nih.gov/28597471/) — 2017 Cochrane update. Substantial and moderate response definitions and their respective postherpetic neuralgia subgroups. Abstract reviewed.
+- 16. [Wasner et al. · 2005 · Postherpetic neuralgia: topical lidocaine is effective in nociceptor-deprived skin](https://pubmed.ncbi.nlm.nih.gov/15778907/) — Small mechanistic comparison of lidocaine response by thermal and flare findings. Subgroups are exploratory. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/neuropathic-pain.md#call) | 1, 2 |
+| [signal](../../docs/the-long-answer/neuropathic-pain.md#signal) | 2, 1, 3 |
+| [mechanism](../../docs/the-long-answer/neuropathic-pain.md#mechanism) | 3, 6, 5, 2, 12, 1 |
+| [experiment](../../docs/the-long-answer/neuropathic-pain.md#experiment) | 4, 5, 6, 12, 13, 14, 2 |
+| [evidence](../../docs/the-long-answer/neuropathic-pain.md#evidence) | 7, 8, 1, 15, 9 |
+| [limit](../../docs/the-long-answer/neuropathic-pain.md#limit) | 9, 10, 7, 11, 6, 12, 16, 15 |
+| [return](../../docs/the-long-answer/neuropathic-pain.md#return) | 9 |
+| [callback](../../docs/the-long-answer/neuropathic-pain.md#callback) | 9 |
+| [rounds](../../docs/the-long-answer/neuropathic-pain.md#rounds) | 6, 2 |
+
+**Limits.** New source checks at abstract level. The thermal cohorts cannot choose treatment for an individual. The trial dose context is not a titration instruction. Clinical review remains pending.
