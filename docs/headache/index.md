@@ -109,6 +109,10 @@
     immediately** (vision loss is preventable but irreversible) and arrange temporal-artery biopsy /
     vascular imaging.
 
+    - **No visual or ischemic symptoms:** **prednisone 1 mg/kg PO daily (maximum 80 mg)**.
+    - **Vision threatened or already affected:** **methylprednisolone 500–1,000 mg IV daily for 3–5 days**, then high-dose oral prednisone. Call ophthalmology and rheumatology now.
+    - Check glucose, BP and infection risk without delaying the first dose. [ACR/Vasculitis Foundation guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC12344528/)
+
 !!! danger "Pregnancy & postpartum headache — a broad, dangerous differential"
     Secondary causes underlie **>⅓** of acute headaches referred for neuro consult in pregnancy.
     Actively consider: **pre-eclampsia/eclampsia, CVST, RCVS, PRES, cervical artery dissection,
@@ -184,4 +188,4 @@ its place.
 
 **Military follow-through:** [retention/profile framework](../military/deployability.md), [disease and medication deployment screen](../military/deployment-medications.md), and [TRICARE access](../military/tricare.md). Apply the diagnosis-specific assessment rather than clearing duty from symptom improvement alone.
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: added giant cell arteritis steroid doses. [Review scope and source limits](../evidence-review.md).*

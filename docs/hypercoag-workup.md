@@ -162,7 +162,7 @@ These are **research classification criteria, not diagnostic criteria** — a pa
 ## Management
 
 !!! orderset "Step 1 — thrombotic APS, especially triple-positive: warfarin, not a DOAC"
-    - **Warfarin (VKA) — target INR 2–3** for a first unprovoked venous thrombotic APS event. This is the conventional standard and the only drug target verified in this run's research.
+    - **Warfarin (VKA) — target INR 2–3** for a first unprovoked venous thrombotic APS event. This is the conventional standard.
     - **Avoid DOACs in triple-positive APS.** BSH recommends **against starting DOACs** in triple-positive APS (1B); patients already on a DOAC should generally be switched to a VKA after discussion of risks and benefits (continuing the DOAC beats no anticoagulation if the patient declines). EULAR specifically recommends against rivaroxaban in triple-positive APS (excess arterial events in the high-risk TRAPS population). The 2026 ACC statement likewise reserves VKA for high-risk APS: triple positivity, arterial or small-vessel thrombosis, organ involvement, or valve disease. Across RCTs, DOACs carried about **5-fold higher odds of arterial events, mainly stroke**, than warfarin — and the meta-analysis found no clear interaction by triple-positive status, which suggests VKA is the better choice for most thrombotic APS.
     - **Arterial APS is more individualized:** VKA remains preferred, INR 2–3 versus 3–4, or in selected circumstances VKA plus low-dose aspirin, per recurrent-thrombosis and bleeding risk. **Triple positivity alone is not an indication to automatically target INR 3–4.**
     - **Duration:** long-term anticoagulation is suggested even after VTE with **minor provoking factors** in triple-positive patients (BSH 2C).
@@ -232,4 +232,4 @@ These are **research classification criteria, not diagnostic criteria** — a pa
 7. Connors JM. *Thrombophilia testing and venous thrombosis. New England Journal of Medicine. 2017.* — NEJM testing algorithm (Figure 1, September 21, 2017): who to test after a first VTE; washout intervals (warfarin ≥2 weeks; DOACs ≥5 half-lives).
 - [Official TRICARE sources, retrieved forms and access limits](military/tricare.md).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: removed a drafting note (wording only; no clinical content changed). [Review scope and source limits](evidence-review.md).*

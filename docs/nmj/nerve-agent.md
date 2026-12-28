@@ -93,7 +93,9 @@ cholinesterase inhibitors produces the same crisis.**
     - **ATNAA / DuoDote** — a single autoinjector combining **atropine (2.1 mg) + pralidoxime
       (600 mg)** (ATNAA is the military designation; DuoDote the civilian EMS equivalent; the older
       **Mark I** kit was two separate injectors).
-    - **CANA (Convulsant Antidote, Nerve Agent) — diazepam 10 mg** autoinjector for seizures.
+    - **AAS (Advanced Anticonvulsant System) — midazolam 10 mg IM** autoinjector for seizures. It has
+      succeeded **CANA (diazepam 10 mg)**; [joint-force fielding was completed in March 2026](https://www.army.mil/article/294517/cpe_cbrnd_equips_joint_force_with_lifesaving_nerve_agent_device).
+      Read the label on the injector you were issued. The two contain different drugs.
     - Doctrine: repeat atropine/2-PAM autoinjectors per symptoms and training, then evacuate to
       definitive care and continuous therapy.
 
@@ -163,4 +165,4 @@ monitored so carefully.
 
 - [HHS CHEMM nerve-agent hospital management](https://chemm.hhs.gov/na_hospital_mmg.htm).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: updated the anticonvulsant autoinjector from CANA to AAS. [Review scope and source limits](../evidence-review.md).*

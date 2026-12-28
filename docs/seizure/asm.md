@@ -7,12 +7,17 @@
 have interaction/comorbidity/pregnancy constraints** that pick the agent for you. Start low, go slow,
 monotherapy first.
 
-!!! danger "🚩 Three prescribing traps"
+!!! danger "🚩 Four prescribing traps"
     - **These aggravate generalized/absence/myoclonic seizures — use broad-spectrum if the type is
       generalized or unknown:** **carbamazepine, oxcarbazepine, eslicarbazepine, phenytoin,
       gabapentin, and pregabalin** (and **tiagabine/vigabatrin** can worsen myoclonus).
-    - **Enzyme *inducers* (carbamazepine, phenytoin, phenobarbital, primidone) fail oral
-      contraceptives** and lower warfarin/DOAC/many drug levels; **valproate inhibits lamotrigine clearance**. Use the **specific lamotrigine-with-valproate
+    - **Contraceptive failure:** **carbamazepine, oxcarbazepine, eslicarbazepine, phenytoin, phenobarbital,
+      primidone, cenobamate, felbamate, rufinamide, clobazam, topiramate (>200 mg/day) and perampanel
+      (12 mg/day)** can make hormonal contraception less effective. Discuss an IUD or a nonhormonal method.
+      **Estrogen lowers lamotrigine levels** — review the dose when an estrogen-containing contraceptive
+      starts or stops. [VA table](https://www.epilepsy.va.gov/docs/2017_AED_Table_Rev3_27Mar2017.pdf) · [AES list](https://aesnet.org/otc/otc-medications-and-epilepsy--birth-control) · [Cenobamate label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/212839s013lbl.pdf)
+    - **Strong enzyme *inducers* (carbamazepine, phenytoin, phenobarbital, primidone)** also lower
+      warfarin/DOAC/many drug levels; **valproate inhibits lamotrigine clearance**. Use the **specific lamotrigine-with-valproate
       titration schedule**; a blanket “halve it” rule is inadequate, particularly during initiation.
     - **Pregnancy potential** — avoid valproate when clinically feasible. Consider lamotrigine, levetiracetam or oxcarbazepine when appropriate for the syndrome and comorbidities. In pregnancy, contact the epilepsy team before changing an effective regimen. Abrupt withdrawal risks seizures. [AAN/AES/SMFM guideline](https://pubmed.ncbi.nlm.nih.gov/40083742/)
 
@@ -143,7 +148,7 @@ and monitoring**: equal total milligrams is useful for some conversions, not a u
     - **Lamotrigine clearance rises up to ~2–2.7× by the third trimester** — increase the dose with
       levels, then **taper back within ~2–3 weeks postpartum** to avoid toxicity. (Levetiracetam and
       oxcarbazepine also fall in pregnancy.)
-    - **Enzyme-inducers reduce contraceptive efficacy** — counsel on reliable contraception.
+    - **Several ASMs reduce hormonal contraceptive efficacy, and estrogen lowers lamotrigine levels** — see the list at the top of this page and counsel on reliable contraception.
     - **Valproate safeguards depend on jurisdiction.** In the US, review the [indication-specific warnings and contraindications](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=db53c5aa-d7a5-49ba-8227-c2d67ced23e2), document counseling and address effective contraception. In the EU, follow the [pregnancy prevention programme](https://www.ema.europa.eu/en/news/new-measures-avoid-valproate-exposure-pregnancy-endorsed).
 
 !!! note "On the horizon"
@@ -214,4 +219,4 @@ Neurology 2024)**; cenobamate comparative-effectiveness (JAMA Neurol 2026); UK C
 5. Source scutbook: *Seizure* (M. Holtkamp) — per-drug MOA/metabolism/adverse/spectrum formulary.
 - [Official TRICARE sources, retrieved forms and access limits](../military/tricare.md).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 6 December 2026: removed a duplicated valproate sentence (no clinical content changed). [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 6 December 2026: removed a duplicated valproate sentence (no clinical content changed). 27 December 2026: expanded the contraceptive-interaction list and added the estrogen–lamotrigine interaction. [Review scope and source limits](../evidence-review.md).*

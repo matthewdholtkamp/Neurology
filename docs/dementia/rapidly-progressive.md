@@ -166,8 +166,8 @@ a degenerative one. Work these categories deliberately rather than by associatio
       IVIG, and/or plasma exchange, alone or in combination, per your neuroimmunology pathway.
       **Read the checklist below before the first steroid dose.** **Escalate to second-line (rituximab, cyclophosphamide) if the
       response is inadequate** — early escalation is associated with better outcomes.
-      *Regimens are not dosed on this page because they were not label-verified at drafting; use
-      your institutional protocol or the current consensus guidance.*
+      IVIG, plasma exchange and rituximab dosing is on the
+      [immunotherapy order-set page](../immunotherapy-order-sets.md).
     - **Remove the tumour** where a paraneoplastic cause is found — in ovarian teratoma-associated
       NMDAR encephalitis, resection is part of the treatment, not just the oncology.
     - **Treat the infection, the metabolic derangement, or the drug** — obvious, and still missed.
@@ -242,4 +242,4 @@ for sporadic CJD; the rapidly progressive dementia differential literature.
 4. **Status epilepticus** — [this site](../seizure/index.md), for non-convulsive status.
 5. **AR 40-501** para **3-31k**, **3-1**, **3-4**, **4-27**; **DoDI 6130.03 Vol 2** para **5.26.d**.
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: replaced a drafting note with a link to existing doses (no clinical content changed). [Review scope and source limits](../evidence-review.md).*

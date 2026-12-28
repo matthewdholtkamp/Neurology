@@ -105,7 +105,7 @@ does not need routine imaging. There is no blood or imaging test that "rules in"
         compound the TBI patient's existing cognitive complaints** (Lancet Neurology algorithm; not
         among the 2025 AAPM&R named options). **Prefer amitriptyline, venlafaxine, candesartan, or
         propranolol.**
-        **Prazosin** is a useful military-population option — emerging PTH evidence; monitor orthostatic hypotension and first-dose syncope and a **dual benefit for comorbid PTSD nightmares** (generic/formulary).
+        **Prazosin** is a useful military-population option (generic/formulary). PTH evidence is still emerging, and it may also help **comorbid PTSD nightmares**. Monitor for orthostatic hypotension and first-dose syncope.
 
 !!! orderset "Prescribe sub-threshold aerobic exercise — the best non-drug evidence in concussion/PTH"
     Exercise is a **specific therapy**, not generic advice — start it **early, even while symptomatic.**
@@ -268,4 +268,4 @@ review); **Saleh 2026** systematic review.
 
 - [TBICoE headache following concussion clinical recommendation (March 2024)](https://health.mil/Headache-mTBI-CR).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: clarified the prazosin sentence (wording only; no clinical content changed). [Review scope and source limits](../evidence-review.md).*

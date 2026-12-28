@@ -236,8 +236,14 @@ a **corticobasal syndrome** that is sometimes AD pathology. Young onset skews at
       dementia due to Alzheimer's disease added in 2026.** **The first non-antipsychotic approved
       for this indication**, which means it does **not** carry the antipsychotic class mortality
       warning — the main reason to consider it first in a patient where that warning is the
-      sticking point. *Dosing for the agitation indication was not label-verified for this page —
-      check the current label before prescribing.*
+      sticking point. **30 mg/105 mg PO once each morning for 7 days, then 30 mg/105 mg
+      twice daily from day 8, then 45 mg/105 mg twice daily from day 15**, as tolerated. Separate doses by
+      at least 8 hours; never more than two a day.
+        - **Moderate renal impairment (eGFR 30–59):** maximum 45 mg/105 mg once each morning, from day 8.
+        - **Contraindicated** with a seizure disorder, current or prior bulimia or anorexia nervosa, abrupt
+          withdrawal of alcohol, benzodiazepines, barbiturates or antiseizure drugs, or an MAOI within
+          14 days. Carries the **antidepressant boxed warning for suicidality**. Not for as-needed use.
+          [April 2026 FDA label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215430s009s018lbl.pdf)
     - **Brexpiprazole (Rexulti)** — approved May 2023. **0.5 mg PO once daily on days 1–7; increase
       to 1 mg once daily on days 8–14; then 2 mg once daily from day 15 — the recommended target.**
       May increase to a **maximum of 3 mg once daily after at least 14 days** on clinical response.
@@ -338,4 +344,4 @@ FDA labelling for the cholinesterase inhibitors, memantine and brexpiprazole.
 
 - [Donanemab current full prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: added label dosing and contraindications for dextromethorphan/bupropion in agitation. [Review scope and source limits](../evidence-review.md).*

@@ -144,14 +144,14 @@ atonia.**
           clonazepam in this population because of falls, sedation and cognitive effects.
         - *A benzodiazepine (clonazepam) works but is the wrong drug class in a falls-prone,
           cognitively impaired patient* — last resort only, lowest possible dose, explicit review
-          date. **Neither melatonin nor clonazepam is FDA-labelled for RBD; doses are deliberately
-          not quoted here pending review.**
+          date. **Neither melatonin nor clonazepam is FDA-labelled for RBD.** Melatonin dosing is on the
+          [sleep page](../presentation/sleep.md#dream-enactment-and-other-parasomnias).
 
     === "Parkinsonism"
 
         - *Carbidopa/levodopa is the treatment*, but the response is typically **less robust than
-          in Parkinson's disease** and it can **worsen hallucinations and confusion.** **Dosing is
-          deliberately not quoted here** — it is titrated to motor response in a population where
+          in Parkinson's disease** and it can **worsen hallucinations and confusion.** **There is
+          no standard dose here** — it is titrated to motor response in a population where
           the psychiatric ceiling, not the motor benefit, sets the dose.
         - **Treat only if the motor symptoms are functionally limiting**, use the lowest effective
           dose, and titrate slowly with an explicit warning to the family about psychiatric
@@ -232,4 +232,4 @@ the antipsychotic class boxed warning for dementia-related psychosis.
 
 - [FDA clozapine REMS removal](https://www.fda.gov/drugs/drug-safety-communications/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: replaced drafting notes with a link to existing melatonin dosing (no clinical content changed). [Review scope and source limits](../evidence-review.md).*

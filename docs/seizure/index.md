@@ -72,15 +72,19 @@
     anesthetic dosing.**
 
     - **Midazolam** — load 0.2 mg/kg, then 0.05–2.9 mg/kg/h.
-    - **Propofol** — load ~1–2 mg/kg, then 1–15 mg/kg/h (watch **propofol-infusion syndrome** —
-      **avoid in suspected mitochondrial disease or on a ketogenic diet**; limit dose/duration).
-    - **Ketamine** — increasingly used (NMDA-mediated late status), usually **with** a
-      GABAergic agent.
+    - **Propofol** — load 1–2 mg/kg, then 20–200 mcg/kg/min (1.2–12 mg/kg/h). **Propofol-infusion
+      syndrome limits the dose:** above ~4 mg/kg/h (65 mcg/kg/min), follow CK, lactate, triglycerides
+      and potassium; **avoid ≥80 mcg/kg/min (~5 mg/kg/h) for ≥48 h**. Add or switch agents instead.
+      **Avoid in suspected mitochondrial disease or on a ketogenic diet.**
+    - **Ketamine** — load 1–2 mg/kg, then 1–10 mg/kg/h. Increasingly used (NMDA-mediated late status),
+      usually **with** a GABAergic agent. Off-label.
+    - Dose ranges are from [adult](https://pmc.ncbi.nlm.nih.gov/articles/PMC4882483) [reviews](https://pmc.ncbi.nlm.nih.gov/articles/PMC6095773), not trials. Use your ICU protocol.
     - Keep the second-line ASM on board for maintenance.
 
 !!! orderset "Step 4 — Super-refractory (>24 h, or recurs on weaning)"
-    - **Pentobarbital/thiopental** infusion (load 5 mg/kg → titrate; **hypotension is expected** —
-      pressors ready), titrated to seizure/burst suppression.
+    - **Pentobarbital** — load 5 mg/kg at ≤50 mg/min (may repeat to a total of 15 mg/kg), then
+      0.5–5 mg/kg/h, titrated to seizure/burst suppression. **Hypotension is expected** — pressors ready.
+      Where thiopental is used instead, follow the local protocol.
     - **Hunt hard for the cause** — **autoimmune/paraneoplastic (NORSE/FIRES)**, CNS infection,
       PRES/RCVS, toxic-metabolic; consider **immunotherapy** (steroids/IVIg/PLEX) empirically in NORSE.
     - **Ketogenic diet** is used adjunctively in super-refractory SE (especially **FIRES/NORSE**).
@@ -286,4 +290,4 @@ surgical-referral consensus; ILAE SUDEP task force (Epilepsia 2026); **ILAE 2025
 
 - [Current FDA Valtoco prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211635Orig1s012corrected_lbl.pdf).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 6 December 2026: added cross-link to the post-traumatic seizures page (no clinical content changed). 7 December 2026: added cross-link to the spells page from the mimics section. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 6 December 2026: added cross-link to the post-traumatic seizures page (no clinical content changed). 7 December 2026: added cross-link to the spells page from the mimics section. 27 December 2026: added adult infusion ranges for ketamine and pentobarbital and a propofol dose limit. [Review scope and source limits](../evidence-review.md).*

@@ -366,7 +366,7 @@ before any additional treatment. A worsening or atypical course reopens the diag
     - **Chlorpromazine 12.5–25 mg IV** *(Level C)* — alternative neuroleptic. Use the monitored local protocol, assess volume status and BP, and account for preceding dopamine-antagonist doses. Avoid automatic repeat dosing.
 
 !!! orderset "Tier 3 — refractory / status migrainosus (monitored; consider neurology)"
-    - **Droperidol: the guideline’s Level C recommendation is for IM dosing, not IV** or **haloperidol 2.5–5 mg IV** *(Level C)* — alternative neuroleptics when preferred agents are unsuitable.
+    - **Droperidol IM** or **haloperidol 2.5–5 mg IV** *(both Level C)* — alternative neuroleptics when preferred agents are unsuitable. The guideline’s droperidol recommendation covers **IM, not IV**, dosing.
       Use a local protocol for dose/route and cumulative exposure. **Check ECG/QT and electrolytes**,
       consider prior dopamine-antagonist doses, and monitor hypotension, sedation, and extrapyramidal
       reactions. Do not automatically stack or redose these drugs.
@@ -520,4 +520,4 @@ Discharge when secondary causes have been addressed, symptoms and oral intake ar
 9. PREEMPT clinical program — onabotulinumtoxinA for chronic migraine (155 units/31 sites q12wk;
    up to 195 units/39 sites with follow-the-pain).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: clarified the droperidol sentence (wording only; no clinical content changed). [Review scope and source limits](../evidence-review.md).*

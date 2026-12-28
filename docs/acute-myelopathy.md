@@ -227,8 +227,15 @@ clinically isolated syndrome is established and alternatives are unlikely.
       e.g. denture cream, drives copper deficiency). B12 deficiency shows dorsal-column
       sensory ataxia and spasticity, often with neuropathy, and symmetric posterior or
       lateral column T2 signal, usually thoracic, rarely enhancing. Copper deficiency
-      looks identical. *Replacement dosing was not pinned in this research round — use
-      local protocol and verify before prescribing.*
+      looks identical.
+        - **B12 with neurologic involvement:** **hydroxocobalamin 1,000 mcg IM on alternate days until
+          no further improvement, then every 2 months** (British National Formulary). Cyanocobalamin
+          schedules differ; use the local protocol. Do not rely on oral replacement at the start.
+          Stop nitrous oxide exposure. [Regimens compared](https://pmc.ncbi.nlm.nih.gov/articles/PMC9559827/)
+        - **Copper:** **8 mg elemental copper PO daily**; a short IV course (about 5 days) can be
+          considered first. **Stop excess zinc**, including in the supplement. Recheck copper,
+          ceruloplasmin and CBC. Treatment may be indefinite if the cause persists.
+          [Copper deficiency myelopathy review](https://pmc.ncbi.nlm.nih.gov/articles/PMC3691478/)
     - **Infectious myelopathy — HSV, VZV, CMV, EBV, West Nile virus, Borrelia, TB,
       syphilis, histoplasma, HIV, HTLV-1.** Clues: fever, immunosuppression, CSF
       pleocytosis, positive serology/PCR. Treat the organism; do not anchor on steroids.
@@ -270,9 +277,9 @@ dysfunction, and pressure-injury prevention.
 
 - **Bladder and bowel:** check the post-void residual or place an indwelling catheter for
   retention in the acute phase; move to intermittent catheterization (or suprapubic
-  catheter when needed) plus a scheduled laxative and bowel program. (Specific PVR
-  thresholds and timing of catheter removal were not addressed in the sources used here.)
-- **DVT prophylaxis:** use mechanical prophylaxis while bleeding risk prohibits anticoagulant prophylaxis, then start LMWH when the spine/surgical team judges it safe. Adjust for renal function, weight, procedures, and bleeding. Select duration with the spinal cord rehabilitation team according to mobility and VTE risk; do not prescribe an extended course from an incompletely captured research regimen.
+  catheter when needed) plus a scheduled laxative and bowel program. Use the local
+  protocol for PVR thresholds and catheter removal.
+- **DVT prophylaxis:** use mechanical prophylaxis while bleeding risk prohibits anticoagulant prophylaxis, then start LMWH when the spine/surgical team judges it safe. Adjust for renal function, weight, procedures, and bleeding. Select duration with the spinal cord rehabilitation team according to mobility and VTE risk.
 
 - **Rehabilitation:** start mobilization and rehabilitation once the patient is medically
   and surgically stable, ideally during the acute admission in a spinal cord unit, then
@@ -362,4 +369,4 @@ AV fistulas (*Neurology* 2023).
     A Population-Based Cohort Study* — infarction prognosis.
 - [Official TRICARE sources, retrieved forms and access limits](military/tricare.md).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: added B12 and copper replacement doses and removed drafting notes. [Review scope and source limits](evidence-review.md).*

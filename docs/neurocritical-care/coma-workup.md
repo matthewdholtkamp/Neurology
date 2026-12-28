@@ -450,7 +450,7 @@ toxic-metabolic) with EEG, MRI, and LP by the clock.
   NCS ENLS coma pathway.
 - **EEG is not optional in unexplained coma.** NCSE occurs in 8–30% of unclear altered
   mental status; about 80–95% of nonconvulsive seizures are detected within the first
-  24–48 hours of continuous EEG. Both sources in this run agreed that a persistently
+  24–48 hours of continuous EEG. A persistently
   comatose patient should not be labeled "metabolic" or "postictal" without EEG.
 - **Second-line status treatment has several supported options.** ESETT found similar
   success rates with levetiracetam, fosphenytoin and valproate and did not establish a
@@ -463,11 +463,11 @@ toxic-metabolic) with EEG, MRI, and LP by the clock.
   full tiered approach.
 - **Prognostication after cardiac arrest is multimodal and time-gated.** The ERC-ESICM
   2021 algorithm and NCS 2023 guidance differ in predictor details. Use a complete current
-  protocol, including ≥72 h after ROSC/rewarming and absence of confounding, rather than
-  ≥2 of six predictors (absent pupillary + corneal reflexes at ≥72 h, absent N20 SSEP,
-  highly malignant EEG after 24 h, status myoclonus within 72 h, NSE >60 µg/L, diffuse
-  anoxic injury on imaging) before a poor outcome is considered likely — and 0–1
-  predictors means indeterminate, not good.
+  protocol, including ≥72 h after ROSC/rewarming and absence of confounding. The ERC-ESICM
+  algorithm requires **at least two of six predictors** before a poor outcome is considered
+  likely: absent pupillary + corneal reflexes at ≥72 h, absent N20 SSEP, highly malignant EEG
+  after 24 h, status myoclonus within 72 h, NSE >60 µg/L, and diffuse anoxic injury on imaging.
+  Zero or one predictor means **indeterminate, not good**.
 - **Brain death requires the complete 2023 AAN/AAP/CNS/SCCM prerequisites and examination.** In adults, maintain **SBP ≥100 AND MAP ≥75 mmHg**; clear confounding drugs with adequate time for the actual exposure, renal/hepatic function and temperature. Follow the specified observation, apnea-testing and ancillary-test requirements. Use the [brain-death page](brain-death.md) and the facility policy rather than a shortened checklist.
 
 **Limits:** a coma syndrome does not supply a single retention paragraph. Diagnose and treat the cause, and reassess residual function after recovery. Empiric antimicrobial regimens are detailed on the [neuroinfection page](../neuroinfections/index.md); adjust to local resistance, organ function and the individual patient.
@@ -514,4 +514,4 @@ toxic-metabolic) with EEG, MRI, and LP by the clock.
 - [NCS cardiac-arrest neuroprognostication guideline](https://link.springer.com/article/10.1007/s12028-023-01688-3).
 - [Functional outcome after prolonged hypoglycemic encephalopathy, multicenter cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC5440422/). Persistent coma after glucose correction can reflect brain injury and requires individualized assessment.
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: clarified the prognostic-predictor sentence and removed a drafting note (wording only; no clinical content changed). [Review scope and source limits](../evidence-review.md).*

@@ -232,7 +232,7 @@ Run Tier 1 **in parallel within the first 24 hours**, ordered by danger — not 
 
 - The **2024 ACR Appropriateness Criteria** (Soares et al., JACR 2024) give a variant-based imaging framework for AMS/coma/delirium/psychosis: noncontrast CT is "Usually Appropriate" first-line when intracranial pathology is suspected or when AMS persists despite treating the presumed cause, but only "May Be Appropriate (Disagreement)" for nonfocal suspected medical/toxic-metabolic AMS — and there is no validated decision rule for skipping imaging.
 - **CAM and 4AT are the bedside discriminators, and they perform well:** pooled CAM sensitivity 82% / specificity 99%; pooled 4AT sensitivity 88% / specificity 88%. The clinical framework emphasizes that acute, fluctuating inattention is the decisive feature, and that a negative CAM does not exclude delirium.
-- **EEG is not optional in unexplained AMS.** NCSE occurs in 8–30% of unexplained AMS, most with no visible clinical seizure; a 30–60 min EEG detects only 45–58% of cases, while 80–95% are detected within 24–48 h of continuous EEG. Clinical practice emphasizes on cEEG ≥24 h when comatose.
+- **EEG is not optional in unexplained AMS.** NCSE occurs in 8–30% of unexplained AMS, most with no visible clinical seizure; a 30–60 min EEG detects only 45–58% of cases, while 80–95% are detected within 24–48 h of continuous EEG. Continue cEEG for ≥24 h when the patient is comatose.
 - **The 2026 ACG hepatic encephalopathy guideline changed practice:** do not use serum ammonia to diagnose overt HE or guide inpatient treatment in cirrhosis — treat the clinical syndrome and precipitants. The same guideline notes a possible role for early renal replacement therapy when ammonia is >100 μmol/L in acute liver failure, a distinction from cirrhosis.
 - **Treat the cause and make the environment safer.** Antipsychotics may provide short-term symptom control when de-escalation fails and agitation poses danger. Reassess frequently. Parkinson disease and Lewy body dementia are contraindications to haloperidol. See the monitored rescue pathway above.
 - **Hyponatremia correction limits are settled and consistent with the cited guidance:** 3% saline 100 mL bolus for severe symptoms, 4–6 mEq/L rescue rise, ≤10 mEq/L/24 h (≤18/48 h) low risk, ≤8 mEq/L/24 h high risk — with D5W + desmopressin for overcorrection.
@@ -260,8 +260,8 @@ Run Tier 1 **in parallel within the first 24 hours**, ordered by danger — not 
 4. Marcantonio ER. Delirium. *Ann Intern Med.* 2011.
 5. Wijdicks EFM. Delirium. *N Engl J Med.* 2016.
 6. Wilson JE, Mart MF, Cunningham C, et al. Delirium. *Nat Rev Dis Primers.* 2020.
-7. The Confusion Assessment Method (CAM) — original validation and pooled operating characteristics (sensitivity 82%, specificity 99%) as reported in the 2026-11-14 research run.
-8. The 4AT — validation and pooled operating characteristics (sensitivity 88%, specificity 88%); hospitalized-older-adults comparison vs CAM, as reported in the 2026-11-14 research run.
+7. Shi Q, Warren L, Saposnik G, MacDermid JC. [Confusion assessment method: a systematic review and meta-analysis of diagnostic accuracy.](https://doi.org/10.2147/NDT.S49520) *Neuropsychiatr Dis Treat.* 2013 — pooled CAM sensitivity 82%, specificity 99%.
+8. Tieges Z, MacLullich AMJ, Anand A, et al. [Diagnostic accuracy of the 4AT for delirium detection in older adults: systematic review and meta-analysis.](https://doi.org/10.1093/ageing/afaa224) *Age Ageing.* 2021 — pooled sensitivity 88%, specificity 88%.
 9. Herman ST, Abend NS, Bleck TP, et al. Consensus Statement on Continuous EEG in Critically Ill Adults and Children, Part I: Indications. *J Clin Neurophysiol.* 2015. — cEEG ≥24 h (≥48 h if comatose/sedated/periodic discharges).
 10. Granerod J, et al. Diagnosis and Management of Infectious Encephalitis in Adults: Guidelines from the European Academy of Neurology and European Society of Clinical Microbiology and Infectious Diseases. *Eur J Neurol.* 2026. — MRI within 24 h, certainly within 48 h; LP in parallel.
 11. Veauthier B, Hornecker JR, Thrasher T. Recent-Onset Altered Mental Status: Evaluation and Management. *Am Fam Physician.* 2021.
@@ -282,4 +282,4 @@ Run Tier 1 **in parallel within the first 24 hours**, ordered by danger — not 
 
 - [SCCM focused PADIS update (2025)](https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: replaced drafting notes with the CAM and 4AT source papers (no clinical content changed). [Review scope and source limits](../evidence-review.md).*

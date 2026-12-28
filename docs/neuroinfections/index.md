@@ -66,6 +66,14 @@ Community-acquired disease outside epidemics. Apply the [adjunctive steroid crit
     - **Add ampicillin 2 g IV q4h** (Listeria cover) if **age >50, pregnant, or
       immunocompromised**.
     - Alternative cephalosporin: **cefotaxime 2 g IV q4–6h**.
+    - **Penicillin allergy? Do not delay treatment.** Even after penicillin **anaphylaxis**, the
+      [2022 allergy practice parameter](https://doi.org/10.1016/j.jaci.2022.08.028) supports a cephalosporin with a dissimilar side
+      chain, such as ceftriaxone. Give it where anaphylaxis can be treated.
+    - **Ceftriaxone cannot be used** (cephalosporin anaphylaxis, or a prior severe skin reaction such as
+      SJS/TEN or DRESS to a β-lactam): **vancomycin + moxifloxacin 400 mg IV q24h**. If **Listeria
+      cover** is needed without ampicillin, add **trimethoprim–sulfamethoxazole 5 mg/kg (trimethoprim)
+      IV q6–8h**, adjusted for renal function. Call ID now. [Hospital pathway citing IDSA](https://web.uri.edu/wp-content/uploads/sites/1349/Meningitis-Pathway-2019-JD.pdf);
+      other centers use different regimens, so follow local guidance if you have it.
     - **Any encephalitic feature** (confusion out of proportion, focal signs, seizures) → add
       **acyclovir 10 mg/kg IV q8h** until HSV PCR returns — see [HSV encephalitis](#hsv-encephalitis-adults).
     - **Image first if indicated** using the [adult safety checks](#rapid-approach). **Never delay antibiotics for CT or LP.**
@@ -651,4 +659,4 @@ recommendations (2021), Canadian AE consensus (2024), and paraneoplastic criteri
 
 - [2024 global cryptococcosis guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC11526416/).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: added meningitis options for severe β-lactam allergy. [Review scope and source limits](../evidence-review.md).*

@@ -136,7 +136,7 @@ rituximab ~0.5.**
 |---|---|---|
 | **IL-6 receptor blockade — tocilizumab** | **8 mg/kg IV every 4 weeks** (satralizumab SC is the alternative) | **The largest comparative evidence base in MOGAD.** Vilaseca et al. (*JAMA Neurol*, 2026; international multicentre, n=116, 90% tocilizumab): **ARR fell from 0.64 to 0.09** (IRR 0.08; 95% CI 0.04–0.16 — a 92% reduction). **Superior to low-dose IVIG** (HR 4.5) but **not significantly different from IVIG ≥1 g/kg q4wk** (HR 2.0; 95% CI 0.8–4.5). Adverse events in 50% (mostly mild infections), **9% severe infections.** Available as a **biosimilar** — substantially cheaper than satralizumab. Treat this as a **first-line option, not a last resort** |
 | **IVIG** | **≥1 g/kg every 4 weeks** — see the dosing warning below | The best-established maintenance therapy, especially in children. Performs **comparably to IL-6 blockade when properly dosed** |
-| **SCIG** (subcutaneous immunoglobulin) | Weekly or biweekly, self-administered | Steadier immunoglobulin levels without peak-and-trough, **self-administered at home.** Data are limited but it is increasingly used — and it is the a way to reduce infusion-center visits, **not a deployment clearance**, which matters for a service member |
+| **SCIG** (subcutaneous immunoglobulin) | Weekly or biweekly, self-administered | Steadier immunoglobulin levels without peak-and-trough, **self-administered at home.** Data are limited but it is increasingly used — and it can reduce infusion-center visits. For a service member, that is **not a deployment clearance** |
 | **Mycophenolate mofetil** | Oral | Reasonable oral maintenance; on-treatment ARR ~0.3 |
 | **Methotrexate** | Oral/SC weekly | Used in practice; limited MOGAD-specific evidence |
 | **Azathioprine** | Oral | Slow onset; requires steroid bridging for months. Phase 3 **MOGwAI** trial ongoing |
@@ -343,4 +343,4 @@ observational habit to one with randomised evidence.
 
 - [FDA priority review of satralizumab for MOGAD — September 2026 announcement, decision pending January 10, 2027](https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent).
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: corrected a sentence (wording only; no clinical content changed). [Review scope and source limits](../evidence-review.md).*

@@ -131,7 +131,7 @@ is easy to ask about.
       ≥60 mg/day.
 
 !!! tip "Pyridostigmine — not a substitute, but worth a trial as an add-on"
-    The page used to say it "adds little," which is stronger than the evidence supports. **The only
+    The evidence is thin in both directions. **The only
     randomized trial was intravenous, single-dose, and enrolled 9 patients** (pyridostigmine alone
     was no better than placebo, and adding it to IV 3,4-DAP conferred no extra benefit). **Chronic
     oral co-administration has never been randomized**, and the observational signal runs the other
@@ -303,4 +303,4 @@ stability is not reassurance.**
     **5.26.i**, **5.26.n**, **5.29**; **DoDI 6130.03 Vol 1** (Chg 6, 3 Feb 2026) paras **6.26.n**,
     **6.26.q**, **6.29.b** — see the military box for why LEMS is cited by analogy throughout.
 
-*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. [Review scope and source limits](../evidence-review.md).*
+*Evidence/policy audit: 21 November 2026. Material changes were checked against the linked primary sources; this is an AI-assisted review, not certification of every dose or claim. 27 December 2026: removed a drafting note (wording only; no clinical content changed). [Review scope and source limits](../evidence-review.md).*
