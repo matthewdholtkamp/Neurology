@@ -66,3 +66,31 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · Patients crossing each criterion.** Published percentages in the same 13 patients. Units for both criteria are mmHg. These groups can overlap. (source 4)
 
 **fig5 · What changed the action?.** Fictional clinical diagnosis. The arithmetic examples above were never measurements in this leg. (sources 1, 2)
+
+## 28 December 2026 · Expanded local manuscript
+
+Verified the mean versus diastolic definitions, known-pressure experiment, sampling by distance, and discordant operative results. Pollak corrigendum 10.1113/expphysiol.2014.078717 and linked PubMed metadata identify an author-list change.
+
+### Sources added in this revision
+
+- 12. [Heckman et al. · 1994 · Compartment pressure in association with closed tibial fractures. The relationship between tissue pressure, compartment, and the distance from the site of the fracture](https://pubmed.ncbi.nlm.nih.gov/8077257/) — Pressure by distance in 25 closed tibial fractures. Abstract reviewed.
+- 13. [Large et al. · 2015 · Interobserver Variability in the Measurement of Lower Leg Compartment Pressures](https://pubmed.ncbi.nlm.nih.gov/25756911/) — Cadaver model with known pressures. Accuracy conditional on observed technique. Abstract reviewed.
+- 14. [Whitney et al. · 2014 · Do one-time intracompartmental pressure measurements have a high false-positive rate in diagnosing compartment syndrome?](https://pubmed.ncbi.nlm.nih.gov/24458053/) — One-time measurements in clinically unsuspected cases. Published proportions and counts are reported separately in the source. Abstract reviewed.
+- 15. [Pollak et al. · 2014 · Exogenously applied muscle metabolites synergistically evoke sensations of muscle fatigue and pain in human subjects](https://pubmed.ncbi.nlm.nih.gov/24142455/) — Human sensory reports after metabolite combinations. The linked corrigendum amends the author list, adding Andrea T. White.
+- 16. [Hartsock et al. · 1998 · Effect of increased compartment pressure on the microcirculation of skeletal muscle](https://pubmed.ncbi.nlm.nih.gov/9674918/) — Animal microcirculation experiment. This paper used mean arterial pressure in its gradient. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/pain-physiology.md#call) | 2, 11, 1 |
+| [signal](../../docs/the-long-answer/pain-physiology.md#signal) | 1, 2, 3 |
+| [mechanism](../../docs/the-long-answer/pain-physiology.md#mechanism) | 1, 11, 2, 3, 16, 4, 14, 12 |
+| [signalpath](../../docs/the-long-answer/pain-physiology.md#signalpath) | 1, 7, 6, 8, 15, 2 |
+| [evidence](../../docs/the-long-answer/pain-physiology.md#evidence) | 4, 2, 5, 13, 1, 3, 14, 12, 11 |
+| [limit](../../docs/the-long-answer/pain-physiology.md#limit) | 9, 10, 1, 6, 16, 2, 11 |
+| [return](../../docs/the-long-answer/pain-physiology.md#return) | 1, 2 |
+| [callback](../../docs/the-long-answer/pain-physiology.md#callback) | 2 |
+| [rounds](../../docs/the-long-answer/pain-physiology.md#rounds) | 2, 5, 3 |
+
+**Limits.** No animal threshold transferred to fracture care. Measurement errors are illustrative. Added studies checked through indexed records and the accessible correction text. No invented decision interval. Clinical review remains pending.

@@ -35,3 +35,18 @@ The immediate surgical call stays visible before the recheck. BOA supplies the 3
 The 30-minute reassessment belongs to the BOA standard. The heart-level recommendation comes from Donaldson. A high clinical suspicion prompts immediate surgical involvement even without an available measurement.
 
 Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.
+
+## 28 December 2026 · Expanded local manuscript
+
+Distinguish transmural and driving pressure, investigate the sampling site, then separate nociception and treatment expectation from tissue viability.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1301 | 4111 |
+| Figures | 5 | 10 |
+| Sources | 11 | 16 |
+| Investigations | 1 | 7 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** No animal threshold transferred to fracture care. Measurement errors are illustrative. Added studies checked through indexed records and the accessible correction text. No invented decision interval. Clinical review remains pending.
