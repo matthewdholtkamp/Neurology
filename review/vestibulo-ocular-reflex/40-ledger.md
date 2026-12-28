@@ -73,3 +73,32 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · Who entered the 2009 study?.** Counts out of 101. This selected referral population was enriched for central disease. (source 5)
 
 **fig5 · Read all the findings together.** Read the whole exam. A single convincing central sign is sufficient to escalate. (sources 1, 6, 7)
+
+## 28 December 2026 · Expanded local manuscript
+
+Integrated the triangular impulse and verified 7.5°, 4.5° and 3°. Checked denominators in the two MRI cohorts, the skew study, both auditory series and the HINTS territory confidence intervals.
+
+### Sources added in this revision
+
+- 10. [Saber Tehrani et al. · 2014 · Small strokes causing severe vertigo: frequency of false-negative MRIs and nonlacunar mechanisms](https://pubmed.ncbi.nlm.nih.gov/24920847/) — Small versus larger infarcts, selection for repeat imaging and mechanisms. Abstract reviewed.
+- 11. [Oppenheim et al. · 2000 · False-negative diffusion-weighted MR findings in acute ischemic stroke](https://pubmed.ncbi.nlm.nih.gov/11003275/) — Historical early diffusion MRI cohort. Location of the vertebrobasilar misses. Abstract reviewed.
+- 12. [Korda et al. · 2022 · Acute vestibular syndrome: is skew deviation a central sign?](https://pubmed.ncbi.nlm.nih.gov/34244842/) — Prospective comparison of measured skew with the clinically visible sign. Abstract reviewed.
+- 13. [Shaikh et al. · 2013 · Physiology and pathology of saccades and gaze holding](https://pubmed.ncbi.nlm.nih.gov/23648604/) — Saccadic burst, sustained innervation and gaze holding. Abstract reviewed.
+- 14. [Weber et al. · 2008 · Head impulse test in unilateral vestibular loss: vestibulo-ocular reflex and catch-up saccades](https://pubmed.ncbi.nlm.nih.gov/18250290/) — Eye and head measurements during covert and overt corrective saccades. Abstract reviewed.
+- 15. [Lee et al. · 2003 · Auditory disturbance as a prodrome of anterior inferior cerebellar artery infarction](https://pubmed.ncbi.nlm.nih.gov/14638883/) — Auditory complaints before the other signs of AICA infarction in five of sixteen patients. Abstract reviewed.
+- 16. [Lee et al. · 2009 · Infarction in the territory of anterior inferior cerebellar artery: spectrum of audiovestibular loss](https://pubmed.ncbi.nlm.nih.gov/19797177/) — Spectrum of hearing and vestibular loss in 82 MRI-confirmed AICA events. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/vestibulo-ocular-reflex.md#call) | 1, 5, 7, 8, 9 |
+| [signal](../../docs/the-long-answer/vestibulo-ocular-reflex.md#signal) | 1, 7 |
+| [mechanism](../../docs/the-long-answer/vestibulo-ocular-reflex.md#mechanism) | 2, 3, 7, 14, 4, 1, 13, 5 |
+| [evidence](../../docs/the-long-answer/vestibulo-ocular-reflex.md#evidence) | 3, 5, 7, 6, 10, 11, 12, 1 |
+| [limit](../../docs/the-long-answer/vestibulo-ocular-reflex.md#limit) | 1, 6, 7, 15, 16, 5 |
+| [return](../../docs/the-long-answer/vestibulo-ocular-reflex.md#return) | 1, 6, 7, 8, 9 |
+| [callback](../../docs/the-long-answer/vestibulo-ocular-reflex.md#callback) | 1, 7, 8 |
+| [rounds](../../docs/the-long-answer/vestibulo-ocular-reflex.md#rounds) | 1, 2, 4 |
+
+**Limits.** New sources checked at abstract level. Figures use synthetic kinematics and published aggregate estimates. No treatment cutoffs or diagnostic guarantees inferred from them. Clinical review remains pending.

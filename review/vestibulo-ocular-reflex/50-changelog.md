@@ -31,3 +31,18 @@ Separate section labels from the teaching questions. Each route goes from call t
 Confirm trained HINTS availability, neck safety and the escalation route for inaccessible expertise.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 28 December 2026 · Expanded local manuscript
+
+Derive the retinal error through a turn, draw gaze drift and corrective movements, then explain how a single arterial territory can produce a mixed examination.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1395 | 4077 |
+| Figures | 5 | 10 |
+| Sources | 9 | 16 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** New sources checked at abstract level. Figures use synthetic kinematics and published aggregate estimates. No treatment cutoffs or diagnostic guarantees inferred from them. Clinical review remains pending.
