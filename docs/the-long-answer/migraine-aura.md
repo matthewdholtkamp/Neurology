@@ -2,10 +2,10 @@
 title: "Cortical spreading depolarization and migraine aura"
 description: "“The zigzag is gone. Now she can’t find her words.” Follow a visual aura across the cortex and find out what the clock can’t diagnose."
 template: "physiology.html"
-updated: "27 December 2026"
+updated: "28 December 2026"
 number: "08"
 headline: "The moving scotoma"
-minutes: 13
+minutes: 21
 diagram: "migraine-aura"
 alt: "A serrated bright crescent expands to the right of fixation leaving muted vision behind."
 caption: "Visual field over time"
@@ -58,6 +58,25 @@ Her prior attacks were visual only, with the same gradual expansion and complete
 
 </div>
 
+### Ask her to draw the missing part of the sentence
+
+Give her a page with a small fixation mark in the middle. Once she can describe the event, ask where the first piece of the staircase appeared relative to that mark. Now ask which letters went missing. In left-to-right text, a disturbance just to the right of fixation can take out the letters she is about to read. She may be able to recognize a word she has already reached and have great difficulty getting to the next one. The story may arrive in the chart as “couldn’t read.” [@3,6,7]
+
+Put the page down. Could she name the pen in her hand? Did she understand her husband’s question? Did the wrong word come out when she tried to answer him? Were the sentences grammatical but empty? Ask for an actual example while he can still remember it. Trying to decode a line of print with a hole in it and substituting the wrong noun in conversation are quite different ways of failing a language assessment.
+
+<details class="dig" markdown="1">
+<summary>What happens to the drawing if she looks directly at the zigzag?</summary>
+
+The map we want is centered on fixation. Imagine a spot three degrees to the right of where she is looking. Ask her to follow the spot and she changes where the center of the map falls on the page. Even if the spot remains at the same position relative to fixation, it can appear to have moved across several words. Measure how far it traveled on paper and we have accidentally included an eye movement in our estimate of cortical propagation. [@6,7]
+
+A fixed reference helps separate those two motions. Mark where she was looking and, if she can remember, sketch the inner and outer borders of the disturbance at several times. A fuzzy area left behind by a bright advancing edge tells a more interesting story than a large circle around the right half of the paper. It separates where the disturbance has been from where she is currently seeing activity.
+
+This is a history exercise for a patient who has recovered enough to do it. Bed 2 needed emergency assessment as soon as the new aphasia was recognized. Nobody in the CT suite should be waiting for her artwork.
+
+</details>
+
+Her husband remembers wrong words after the lights faded. That observation survives even if our entire reconstruction of the page turns out to be nonsense. Carry it forward separately.
+
 ## How fast is a zigzag? {#map}
 
 In 1941 psychologist Karl Lashley described and mapped his own scotomas. His measuring instrument was also the part of the brain having the event. The useful trick was to infer the behavior of a moving cortical disturbance from the changing outline in his visual field. [@6]
@@ -79,6 +98,25 @@ Only approximately. You’d need her fixation, the visual angle subtended by the
 
 The gradual advance suggests a process that recruits adjacent tissue. What would that look like under an electrode?
 
+### From the furniture in her room to millimeters of cortex
+
+The retinal quantity we need is an angle. Hold a ruler perpendicular to your line of sight. A mark 1 cm to the right of fixation at a viewing distance of 40 cm subtends an angle of arctan(1/40), or about 1.43°. Move the ruler to 80 cm while keeping the mark in the same place on the ruler and the angle is about 0.72°. The ruler has lost half its value as a neurological instrument without losing a single millimeter.
+
+Now go in the other direction. At 40 cm a feature two degrees to the right of fixation lies about 1.4 cm along the page. At six degrees it lies about 4.2 cm away. A reader describing the same event while looking at the opposite wall could quite truthfully report something a great deal larger. This is why Lashley’s method required much more discipline than periodically remarking that the thing looked bigger. [@6,7]
+
+{{geometry}}
+
+<details class="dig" markdown="1">
+<summary>What if the magnification changes continuously?</summary>
+
+Split the path into several short segments. Measure the angle crossed in each and multiply by the local millimeters per degree. Sum the distances. With sufficiently short segments this is just integration. To keep the arithmetic merciful, suppose the first two degrees each cost 3 mm of cortex and the next four degrees each cost 1 mm. The first part takes 6 mm and the remainder 4. Total travel is 10 mm. [@7]
+
+Apply the central scale across all six degrees and you get 18 mm. Apply only the outer scale and you get 6. At the same assumed propagation speed of 3 mm per minute, your estimates of duration now range from two minutes to six minutes. The arithmetic is correct in all three calculations. Only one used the map we specified.
+
+The real task is harder. Our scale changes with location and the path runs along folded cortex. A straight line drawn between two voxels on an axial image can cut across a sulcus and offer the wave a shortcut through CSF. We should be suspicious of a proposed propagation speed that depends on a process taking this particular shortcut. [@7,11]
+
+</details>
+
 ## What exactly gets depressed? {#wave}
 
 In 1944 Aristides Leão described a wave of depressed electrical activity moving across rabbit cerebral cortex. The observation that gave the phenomenon its original name was what disappeared. Ongoing activity quieted sequentially under different electrodes. [@8]
@@ -99,6 +137,25 @@ If cortex is already electrically silent, it has no ongoing activity left to sup
 </details>
 
 In metabolically compromised tissue, restoration of ion gradients can fail. [Oxygen delivery](oxygen-delivery.md#threshold) matters. A wave in injured cortex and a typical reversible visual aura have different clinical implications. [@9]
+
+### Why does a depolarized neuron go quiet?
+
+A large depolarization sounds like the sort of thing that should generate an exceptionally good action potential. A brief one might. Keep the membrane depolarized and the population of sodium channels available for the *next* spike falls. In [the paired-pulse experiment](action-potentials.md#gates) we deliberately returned the membrane to a negative voltage to restore availability. During a spreading depolarization the membrane can spend an uncomfortably long time in just the position we were trying to get away from. [@9]
+
+As extracellular potassium rises, the potassium equilibrium potential becomes less negative. For an illustrative twofold increase outside, with the intracellular concentration held fixed, the shift at body temperature is about +18.5 mV. Accumulation outside can therefore further favor depolarization of adjacent cells. Extracellular space, multiple ion gradients, transmitter release and uptake all change during the event. Assigning the entire propagation mechanism to potassium alone would give the Nernst equation jurisdiction over a surprisingly large part of the neuroscience department. [@9]
+
+<details class="dig" markdown="1">
+<summary>What would the recording look like if we removed all the slow changes?</summary>
+
+A recording system built to show rapid activity can suppress changes that occur over many seconds. Consider first a gradual voltage excursion followed by a slow return to baseline. Subtract a moving estimate of the baseline. Much of the excursion disappears because the estimated baseline follows it. Superimpose fast oscillations and they can remain quite visible. An amplifier can be working exactly as intended while eliminating much of the signal we came to inspect. [@9]
+
+Now let the fast oscillations disappear during the slow excursion. An ordinary trace may show a conspicuous period of suppression. A full-band recording can also show the slow potential change. Start instead with a region that already has very little fast activity. Filtering away the slow change leaves us trying to recognize a period of quiet during a period of quiet.
+
+The useful question for an article reporting a human aura is therefore what the electrodes could record, how the signal was filtered and whether the authors followed the same feature across contacts. In particular, the suppression of faster activity is an observation about the population. The intracellular event is a physiological interpretation. [@9,12]
+
+</details>
+
+This also explains an unfortunate historical accident. The disappearance of ordinary electrical activity was a perfectly good thing to name a phenomenon after. It just happens to be one of the observations that can become unavailable in the sickest tissue. [@8,9]
 
 ## Has anyone caught one in a person? {#evidence}
 
@@ -132,6 +189,16 @@ Noncontrast CT shows no hemorrhage. CT angiography shows no proximal occlusion. 
 
 </div>
 
+### A timing problem with the second symptom
+
+Consider the twenty-two minutes between the first visual symptom and the first wrong word. Multiply by the 3 mm per minute from the intracranial report. It gives 66 mm. It is a tempting exercise to open an atlas and see whether you can get from the left occipital lobe to somewhere useful for language in 66 mm.
+
+Here is what we have quietly assumed. We borrowed a speed from somebody else. We started our stopwatch the moment a percept became noticeable. We assumed an uninterrupted path at constant speed, guessed a second destination from a symptom that depends on a network and finished the measurement when somebody else noticed a word substitution. We even know what the electrode spacing was in the wrong patient. [@11,12]
+
+A more respectable test would map the visual field beforehand, record continuously through both symptoms and compare the measured sequence with a prediction made from that person’s anatomy. The fMRI experiment gets remarkably close to doing this for the visual symptom. The intracranial case supplies observations at particular locations during one attack. Neither has tracked a wave between the two proposed endpoints in this woman.
+
+That leaves an important asymmetry. We can explain how the visual event might arise in a left occipital map. We still owe her a separate explanation for the new disabling language deficit. The negative large-vessel study has narrowed one branch of that investigation. It hasn’t finished it. [@1,2]
+
 ## How does cortex give someone a headache? {#pain}
 
 An area of visual cortex loses its usual electrical activity. Some time later the patient has head pain. A missing step is how the event engages pain-sensitive structures.
@@ -158,6 +225,23 @@ The usual 5–60 minutes is a feature of **each individual symptom**. Three succ
 <summary>How often do visual symptoms last longer than an hour?</summary>
 
 A systematic review found estimates of 6–10% for individual visual symptoms lasting longer than an hour in the included reports. Estimates for the duration of the whole aura were different. A population distribution makes a poor emergency department timer. [@14]
+
+</details>
+
+### A history taken in the opposite direction
+
+Start at 9:32 and work backward. Her husband recognized a language change. Before that, he saw her trying one eye and then the other. Before that, she noticed something moving across the page. Before that, at 9:05, someone could describe her doing something normal. Write these as four entries. A timeline reconstructed this way is considerably harder to compress into “migraine since nine thirty.”
+
+<details class="dig" markdown="1">
+<summary>How much does it help that the visual symptom came first?</summary>
+
+Scutelnic and colleagues used structured interviews in groups with imaging-confirmed ischemic stroke and migraine with aura. A visual symptom came first much more often with migraine. The dangerous part of the comparison is that it came first in some of the strokes as well. Read each row below with the diagnosis already known. [@15]
+
+{{sequence}}
+
+Now reverse the question. The patient has told you about the lights. How often is it migraine? Imagine a teaching clinic with 100 people in each group. Apply the reported proportions and you would have about 72 people with migraine and 19 people with stroke in the visual-first pile. Bring the same interviewer to a hypothetical referral population with nine times as many strokes as migraines. With 900 strokes and 100 migraines you might now have about 169 and 72 respectively, even though the chance of starting with a visual symptom within each diagnosis has stayed exactly the same.
+
+These invented clinics leave out every other diagnosis and assume identical reporting. Their purpose is to expose what a predictive value has to borrow from the place the history was taken. The study tells us to ask about order. It gives the story of the visual staircase no authority to cancel the aphasia evaluation.
 
 </details>
 

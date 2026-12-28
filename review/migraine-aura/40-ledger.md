@@ -109,3 +109,23 @@ The team prepares treatment immediately for disabling aphasia. The fictional pat
 Notes 1 and 2. The timetable describes this case. It gives no waiting interval for improvement.
 
 Figure 2 labels cortical magnification in millimeters per degree. The six-millimeter distance stays fixed. Figure 7 now has ticks at 0, 10 and 20 minutes.
+
+## 28 December 2026 · Expanded local manuscript
+
+At 40 cm, arctan(1/40) is 1.43 degrees. The piecewise curve reaches eight degrees in four minutes. Compare the original BOLD methods in Hadjikhani with suppression at sampled sites in McLeod. Scutelnic Results give 72.1% and 18.8% as visual-first proportions. Reversing the conditioning changes the clinical question. The toy cohorts illustrate why. The timing distinction follows ICHD-3.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/migraine-aura.md#call) | 1, 2 |
+| [field](../../docs/the-long-answer/migraine-aura.md#field) | 3, 4, 5, 6, 1, 2, 7 |
+| [map](../../docs/the-long-answer/migraine-aura.md#map) | 6, 7, 11 |
+| [wave](../../docs/the-long-answer/migraine-aura.md#wave) | 8, 9, 12 |
+| [evidence](../../docs/the-long-answer/migraine-aura.md#evidence) | 10, 11, 12, 1, 2 |
+| [pain](../../docs/the-long-answer/migraine-aura.md#pain) | 13, 3 |
+| [criteria](../../docs/the-long-answer/migraine-aura.md#criteria) | 3, 1, 14, 15 |
+| [compare](../../docs/the-long-answer/migraine-aura.md#compare) | 2, 4, 5, 15, 16, 1 |
+| [rounds](../../docs/the-long-answer/migraine-aura.md#rounds) | 4, 5, 1, 3, 15, 16 |
+
+**Limits.** The 66 mm calculation is deliberately invalid as a localization. The intracranial case is a single patient. No symptom sequence or normal angiogram independently excludes ischemia. Clinical review remains pending.

@@ -41,3 +41,18 @@ Notes 1 and 2. The timetable describes this case. It gives no waiting interval f
 Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.
 
 Figure 2 labels cortical magnification in millimeters per degree. The six-millimeter distance stays fixed. Figure 7 now has ticks at 0, 10 and 20 minutes.
+
+## 28 December 2026 · Expanded local manuscript
+
+Separated reading a moving page from naming an object. Built a visual angle exercise, a space–time graph, a recording filter demonstration and a base-rate challenge. The new language deficit stays on the emergency pathway.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 2223 | 4012 |
+| Figures | 7 | 9 |
+| Sources | 16 | 16 |
+| Investigations | 1 | 5 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → field → scan → repeat → callback.
+
+**Limits.** The 66 mm calculation is deliberately invalid as a localization. The intracranial case is a single patient. No symptom sequence or normal angiogram independently excludes ischemia. Clinical review remains pending.
