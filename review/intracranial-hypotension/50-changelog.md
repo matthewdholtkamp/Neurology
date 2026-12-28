@@ -35,3 +35,18 @@ Added the MRI sequence, separate denominators, urgent return precautions, 24–4
 D’Antona pooled 92% for orthostatic features among those with headache. The 32% normal-pressure estimate came from 21 studies and 738 patients. The two normal-test percentages cannot be multiplied.
 
 Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.
+
+## 28 December 2026 · Expanded local manuscript
+
+Use a water column, sinus contour and position-sensitive search to distinguish pressure, leak location, symptomatic relief and anatomical closure.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1353 | 4091 |
+| Figures | 5 | 10 |
+| Sources | 8 | 15 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** Added papers reviewed at abstract level. No patient-specific upright pressure or diagnostic probability is inferred. Timing of invasive studies belongs to the leak service. Clinical review remains pending.

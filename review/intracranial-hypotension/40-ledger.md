@@ -62,3 +62,32 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · Two different exits.** A negative SLEC changes the search. It cannot diagnose a fistula by itself. (sources 1, 7)
 
 **fig5 · Four weeks into symptoms.** Consensus recommends offering a non-targeted patch after no more than two weeks of conservative management in appropriate patients. Her clock already started. (source 1)
+
+## 28 December 2026 · Expanded local manuscript
+
+Checked pressure concordance in 99 people, the 31-patient imaging split, separate position groups and the 51-patient patch outcomes. Recomputed the minimum overlap of 30 and the best-case estimate.
+
+### Sources added in this revision
+
+- 9. [Schievink et al. · 2019 · Lateral decubitus digital subtraction myelography to identify spinal CSF-venous fistulas in spontaneous intracranial hypotension](https://pubmed.ncbi.nlm.nih.gov/31518974/) — Fistula detection in separate decubitus and prone groups without extradural fluid on conventional imaging. Abstract reviewed.
+- 10. [Farb et al. · 2007 · The venous distension sign: a diagnostic sign of intracranial hypotension at MR imaging of the brain](https://pubmed.ncbi.nlm.nih.gov/17846197/) — Original description of the inferior contour of the dominant transverse sinus. Abstract reviewed.
+- 11. [Schievink et al. · 2019 · Rebound high-pressure headache after treatment of spontaneous intracranial hypotension: MRV study](https://pubmed.ncbi.nlm.nih.gov/31041122/) — MR venography and rebound headache. The case definition included a treatment response. Abstract reviewed.
+- 12. [Farb et al. · 2019 · Spontaneous Intracranial Hypotension: A Systematic Imaging Approach for CSF Leak Localization and Management Based on MRI and Digital Subtraction Myelography](https://pubmed.ncbi.nlm.nih.gov/30923083/) — Imaging algorithm in 31 selected patients stratified by the presence of a spinal collection. Abstract reviewed.
+- 13. [Kranz et al. · 2016 · Imaging Signs in Spontaneous Intracranial Hypotension: Prevalence and Relationship to CSF Pressure](https://pubmed.ncbi.nlm.nih.gov/26869465/) — Concordance of individual imaging signs and low opening pressure in 99 patients. Abstract reviewed.
+- 14. [Piechowiak et al. · 2023 · Epidural Blood Patching in Spontaneous Intracranial Hypotension-Do we Really Seal the Leak?](https://pubmed.ncbi.nlm.nih.gov/36028627/) — Anatomical and clinical outcomes after non-targeted patching of confirmed spinal leaks. Abstract reviewed.
+- 15. [Benson et al. · 2023 · Likelihood of Discovering a CSF Leak Based on Intracranial MRI Findings in Patients without a Spinal Longitudinal Extradural Collection: A New Probabilistic Scoring System](https://pubmed.ncbi.nlm.nih.gov/37884301/) — MRI features in a referral cohort without a longitudinal collection. Distinguish detection from disease prevalence. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/intracranial-hypotension.md#call) | 1, 8 |
+| [signal](../../docs/the-long-answer/intracranial-hypotension.md#signal) | 1, 3 |
+| [mechanism](../../docs/the-long-answer/intracranial-hypotension.md#mechanism) | 1, 4, 5, 7, 10, 13, 2, 15, 3, 8 |
+| [evidence](../../docs/the-long-answer/intracranial-hypotension.md#evidence) | 2, 3, 1, 5 |
+| [limit](../../docs/the-long-answer/intracranial-hypotension.md#limit) | 1, 5, 7, 6, 12, 9, 15, 14, 11, 8 |
+| [return](../../docs/the-long-answer/intracranial-hypotension.md#return) | 1, 5 |
+| [callback](../../docs/the-long-answer/intracranial-hypotension.md#callback) | 1 |
+| [rounds](../../docs/the-long-answer/intracranial-hypotension.md#rounds) | 1 |
+
+**Limits.** Added papers reviewed at abstract level. No patient-specific upright pressure or diagnostic probability is inferred. Timing of invasive studies belongs to the leak service. Clinical review remains pending.
