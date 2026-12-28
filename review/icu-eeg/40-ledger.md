@@ -116,3 +116,25 @@ The monitored example includes a named medication, verified calculation, paired 
 Notes 1–2, 5–6, 9 and 16. Table 2 of the Delphi paper supplies an off-label example, distinct from the AHA recommendation to consider a trial. Check pharmacy policy and interpretation with a neurophysiologist.
 
 Figure 2 attributes the rounded rates to the published legend. Use a timed sample for a boundary decision. Figures 3, 6 and 7 have explicit ticks at the strip or scale limits. For Figure 7, 9 units per mm Hg puts 23 at x = 298 and 25 at x = 316.
+
+## 28 December 2026 · Expanded local manuscript
+
+ACNS seizure versus IIC classification is separate from duration. Two seven-minute runs yield 23.3% of one moving hour. External Salzburg study Results reported 53/469 reference-positive cases, sensitivity 94%, specificity 77%, PPV 34%. The diagnostic trial consensus uses three times the longest prior interval and at least one minute. In the fictional baseline two minutes yields six. An electrical response without clear clinical recovery does not establish a definite electroclinical response.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/icu-eeg.md#call) | 1, 2, 3 |
+| [signal](../../docs/the-long-answer/icu-eeg.md#signal) | 1, 2, 3, 15, 4 |
+| [count](../../docs/the-long-answer/icu-eeg.md#count) | 2, 5, 4, 3, 1 |
+| [boundary](../../docs/the-long-answer/icu-eeg.md#boundary) | 2, 6, 1 |
+| [hour](../../docs/the-long-answer/icu-eeg.md#hour) | 2, 7, 1 |
+| [risk](../../docs/the-long-answer/icu-eeg.md#risk) | 8, 9, 1, 2, 14 |
+| [trial](../../docs/the-long-answer/icu-eeg.md#trial) | 1, 2, 10, 16, 14 |
+| [telstar](../../docs/the-long-answer/icu-eeg.md#telstar) | 11, 1, 12 |
+| [future](../../docs/the-long-answer/icu-eeg.md#future) | 1, 13 |
+| [callback](../../docs/the-long-answer/icu-eeg.md#callback) | 1, 2, 13 |
+| [rounds](../../docs/the-long-answer/icu-eeg.md#rounds) | 1, 2, 8 |
+
+**Limits.** The baseline pause is fictional. The diagnostic consensus has a different purpose from a treatment outcome trial. The population in the Salzburg study cannot generate a post-arrest probability. Prior source and correction limits stand. Clinical review remains pending.

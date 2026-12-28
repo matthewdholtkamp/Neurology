@@ -41,3 +41,18 @@ Notes 1–2, 5–6, 9 and 16. Table 2 of the Delphi paper supplies an off-label 
 Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.
 
 Figure 2 attributes the rounded rates to the published legend. Use a timed sample for a boundary decision. Figures 3, 6 and 7 have explicit ticks at the strip or scale limits. For Figure 7, 9 units per mm Hg puts 23 at x = 298 and 25 at x = 316.
+
+## 28 December 2026 · Expanded local manuscript
+
+Added montage subtraction, a moving-hour timeline and an explicit comparator for a diagnostic medication trial. Worked through the Salzburg study’s false positives. The EEG pause is now compared with an observed pretreatment gap in the case.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 2562 | 4108 |
+| Figures | 8 | 10 |
+| Sources | 16 | 16 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → classification → response → telstar → future → callback.
+
+**Limits.** The baseline pause is fictional. The diagnostic consensus has a different purpose from a treatment outcome trial. The population in the Salzburg study cannot generate a post-arrest probability. Prior source and correction limits stand. Clinical review remains pending.

@@ -2,10 +2,10 @@
 title: "Reading the ICU EEG and the ictal–interictal continuum"
 description: "“The report says 1.5 Hz. Do you want propofol?” The difference between changing the tracing and treating a seizure."
 template: "physiology.html"
-updated: "27 December 2026"
+updated: "28 December 2026"
 number: "10"
 headline: "The ICU EEG"
-minutes: 13
+minutes: 22
 diagram: "icu-eeg"
 alt: "Generalized periodic complexes in three schematic channels and a timing scale below."
 caption: "Periodic discharges"
@@ -77,6 +77,25 @@ Now count whole complexes in ten seconds. Change the count from 15 to 25 and the
 
 The American Clinical Neurophysiology Society (ACNS) chose **more than 2.5 Hz** averaged over at least ten seconds for one route into the electrographic seizure definition. Exactly 25 in ten seconds is 2.5. The word “more” does a surprising amount of night coverage. [@2]
 
+### The reference electrode has an opinion
+
+Here are three instantaneous scalp voltages relative to an arbitrary common reference. Let F3 be −20 microvolts, C3 be −80 and P3 be −30. In a longitudinal bipolar montage the first displayed channel is F3 minus C3, or +60. The next is C3 minus P3, or −50. Draw negative upward, as many EEG systems do. One line goes down and the next goes up. We have manufactured a phase reversal at C3 with a pencil. [@4,5]
+
+{{montagemath}}
+
+The opposing deflections locate an extremum of the *sampled potential field* along that chain. A very focal cortical source, the orientation of a more distant source and a troublesome electrode at C3 have quite different clinical implications. They can all make the two channels disagree rather vigorously. Before assigning a focus, ask whether neighboring electrodes show a plausible field, compare another montage and inspect the raw recording around the event. [@3,4,5]
+
+<details class="dig" markdown="1">
+<summary>What happens to the big generalized discharge in a bipolar chain?</summary>
+
+Suppose the same broad deflection contributes −100 microvolts to F3, C3 and P3 simultaneously. Apply the subtraction again. The three values become −120, −180 and −130. Both bipolar differences are identical to the first calculation. A substantial shared component has vanished from these two displayed traces. Move to a reference that sees less of it and it can become prominent again.
+
+If a technologist switches the display and the discharges seem to get much larger, first check the channel labels, sensitivity and filters. The question “Has the discharge spread?” deserves two samples processed the same way. The brain has no obligation to respect a montage change. [@4,5]
+
+In bed 5 the practical payoff is the ability to compare what happened just before the shoulder moved with what happened during the movement. A muscle artifact can obscure an underlying discharge or itself make a very sharp waveform. Ask for the video and the uncompressed EEG at several marked events. A single conveniently selected frame can support quite a few incompatible diagnoses. [@1,3]
+
+</details>
+
 ## How can a slower pattern still be a seizure? {#boundary}
 
 There’s a second route. A pattern with **definite evolution** for at least ten seconds can qualify. Look for the defined sequential changes in frequency, morphology or location. Getting taller alone is insufficient. Ask the reader what changed, in what order and for how long. [@2]
@@ -119,6 +138,25 @@ The ACNS authors describe expert consensus and supporting pediatric observations
 
 </details>
 
+### A nurse calls at 02:07. Which hour do you want?
+
+Ask for the preceding sixty minutes. Then slide the window across the recording. It is perfectly possible to submit two consecutive hourly summaries, each below the burden criterion, while a period spanning their boundary meets it. Consider two unequivocal electrographic seizures, each seven minutes long. The first runs from 01:51 to 01:58. The second runs from 02:00 to 02:07. Each has a clear beginning and end. [@2]
+
+{{hours}}
+
+No individual run reached ten minutes. In the hour ending at 02:07, though, qualifying activity occupied 14 of 60 minutes, about 23%. The cumulative criterion is met. The reporting period on the billing sheet has failed its first practical examination in neurophysiology.
+
+<details class="dig" markdown="1">
+<summary>How can the same fourteen minutes amount to zero minutes of definite electrographic seizure?</summary>
+
+Leave the times alone. Replace the two unequivocal seizures with two static runs of the generalized periodic discharges we reviewed in bed 5, without evolution or a definite clinical correlate. The *pattern* occupies exactly the same fraction of the hour. The amount meeting the electrographic seizure definition by frequency or evolution has fallen to zero. You cannot rescue the classification by adding a third hour of the same thing. [@2]
+
+This is where a trend display can be very persuasive. Power within a frequency band may remain high because the same periodic discharge keeps recurring. A compressed activity display can efficiently direct a reader to the relevant page. The color of a patch on the trend gives you little information about whether the individual complexes have a gap between them, change morphology in sequence or coincide with the patient’s movement.
+
+State what you counted. “Generalized periodic discharges occupied fourteen minutes” preserves a clinically important observation. “Fourteen minutes of seizure” makes an additional diagnostic assertion. A clinical correlate or a convincing coupled response to treatment could still change how we classify the first observation. The duration calculation remains available when we need it.
+
+</details>
+
 ## If it isn’t a seizure, why keep watching? {#risk}
 
 In 4,772 critically ill adults, the association between later or accompanying seizures and periodic or rhythmic patterns depended on the type, frequency and added features. Lateralized periodic discharges carried substantial seizure risk. Generalized rhythmic delta activity behaved differently. [@8]
@@ -140,6 +178,25 @@ One explanation is increased metabolic demand. Another is tissue already failing
 
 </details>
 
+### What did the electroencephalographer know about the patient?
+
+Take a new set of recordings from a hospital where clinicians had a reason to wonder about nonconvulsive status. Have two readers apply a formal set of EEG criteria without giving them the whole clinical story. Then compare their result with the diagnosis reached using the available clinical and ancillary data. This was the design of a prospective evaluation of the Salzburg criteria. There were 469 patients. The clinical reference diagnosis was nonconvulsive status in 53. [@14]
+
+For the combined category of certain or possible nonconvulsive status the sensitivity was 94% and the specificity 77%. Before looking at the positive predictive value, count how many people were available to contribute a false positive.
+
+<details class="dig" markdown="1">
+<summary>How can a test with 94% sensitivity be right only about a third of the time when positive?</summary>
+
+Apply the rounded study estimates to its denominators. Of the 53 people with the clinical diagnosis, 0.94 × 53 gives about 50 true positives. There are **416** other people in the room. A false positive rate of 23% of that much larger group gives about 96 false positives. Among the roughly 146 positive classifications, about 50 would agree with the clinical diagnosis. That is close to the reported positive predictive value of 34%. [@14]
+
+This calculation uses rounded inputs to reconstruct the scale of the problem. It also depends on what the investigators counted as a positive. Restrict the category to certain status and you have asked another question. Move the same test to a more selected patient population and the proportion of positive results that are true can change again.
+
+The reference diagnosis also deserves scrutiny. A clinical team using all available data can be wrong. Some of its information comes from the EEG itself. There is no independent tissue stain that turns blue in nonconvulsive status. The study gives us a concrete reason to examine postictal and encephalopathic mimics. It does not give us a 34% probability for a post-arrest patient classified with different terminology.
+
+</details>
+
+ACNS terminology lets us describe what we see in bed 5 before we have settled all of that. The next question is whether a carefully observed treatment response adds information the shape of the discharge could not supply.
+
 ## How do we keep a drug trial from proving itself right? {#trial}
 
 Write down the exam **before** giving anything. Choose a reproducible task or response. Record the background and pattern burden, recent sedatives, testing time and the specific change you would accept. Ask who will reassess at the bedside and who will read the matching EEG segment. [@1,2]
@@ -148,8 +205,21 @@ For an adult with an IIC pattern who remains unable to follow commands after ret
 
 A useful caution predates the current terminology. Fountain and Waldman reviewed patients with metabolic encephalopathy whose triphasic waves disappeared after benzodiazepines. Mental status failed to improve. Silencing a waveform and making someone easier to examine can be competing projects. [@10]
 
+<details class="dig" markdown="1">
+<summary>How long does the pattern have to disappear before we give the drug credit?</summary>
+
+Suppose a patient has periodic runs separated by quiet intervals of up to four minutes. You give a drug. The next two minutes are beautifully quiet. So were two minutes in the middle of the last four-minute gap, during which the patient received nothing more active than a blanket.
+
+The Delphi proposal for a diagnostic IV antiseizure trial asks for a pattern-free interval at least three times the longest prior spontaneous interval if one was present, with a minimum of one continuous minute. In the four-minute example the comparison is twelve minutes. With a previous gap of ten seconds the one-minute minimum matters. The proposal standardizes the electrical observation. It does not solve the problem of interpreting an exam under sedation. [@16]
+
+The team still needs to repeat the same task. Opening the eyes to a painful stimulus after previously failing a spoken command changes both the stimulus and the endpoint. Write down whether he tracked the same target or performed the same command under comparable conditions. If the clinical comparison is unreliable, say why and arrange another assessment. A convincing period of electrical quiet and an uninterpretable bedside exam are quite capable of coexisting. [@1,2,16]
+
+</details>
+
 <div id="response" class="bridge bed" markdown="1">
 <div class="btag">Bed 5 · Paired assessment</div>
+
+In the reviewed baseline, the longest spontaneous pause between runs was two minutes. The team agrees to look for at least six minutes without the pattern and to repeat the same tracking and command tasks. [@16]
 
 At 14:00 the team records the exam and starts **IV levetiracetam** under continuous EEG. He weighs 75 kg. The team uses 40 mg/kg (3,000 mg) over five minutes in this monitored example. This off-label diagnostic regimen comes from expert consensus. Verify local pharmacy and EEG protocols. The AHA does not specify a regimen. Even a less sedating agent can cloud the exam. [@1,16]
 
@@ -171,6 +241,16 @@ A prospective evaluation of the Salzburg criteria found false positives in condi
 TELSTAR randomized 172 comatose survivors of cardiac arrest with rhythmic or periodic patterns to a strategy targeting suppression for at least 48 consecutive hours plus standard care, or standard care alone. Look first at whether the treatment changed the EEG. Then ask about the patient at three months. [@11]
 
 {{telstar}}
+
+<details class="dig" markdown="1">
+<summary>Why can’t we compare only the patients whose patterns disappeared?</summary>
+
+Start with assignment to the strategy. TELSTAR randomized 88 people to antiseizure treatment and 84 to control. Sustained suppression for 48 hours was observed in 49 of 88 versus 2 of 83 with data for that comparison. The ability to change the screen was real. The importance of the missing patient in that denominator is largely that it makes us check which outcome we are counting. [@11]
+
+Now throw away randomization and line people up according to whether their recordings cleared. A less severely injured brain might respond more readily to a drug, recover on its own and be more likely to support independent function. A comparison conditioned on successful suppression would carry that difference along with any true effect of suppression. Even perfectly measured EEG data would leave the groups vulnerable to this bias.
+
+For the question about starting an anesthetic infusion, keep the initial treatment assignments intact. For the question about an individual patient’s trajectory, describe the background, the exam and their evolution. The same trial can be very helpful with the first question and leave considerable work to do on the second.
+</details>
 
 The intervention changed the EEG endpoint substantially. The trial did not demonstrate better three-month neurologic outcomes. That argues against reflexively escalating every such pattern to prolonged suppression. It does **not** justify withholding treatment for a definite seizure. [@1,11]
 
