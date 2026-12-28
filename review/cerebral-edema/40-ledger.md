@@ -114,3 +114,23 @@ Does a favorable osmotic force justify delaying a surgical call? The equation pr
 The callback keeps OR preparation and the goals discussion moving together at hour 30. The first 48 hours describe the evidence window. Added access, electrolyte, volume and kidney checks. Kept the mechanistic evidence and its species limits off the short route.
 
 Notes 1, 2, 16 and 17. Concentration-specific access is a local policy. No universal sodium or osmolality cutoff was added.
+
+## 28 December 2026 · Expanded local manuscript
+
+Dhar Results separate 738 serial studies from the 474 patients with the required time window. The 21 mL and 13% medians need not come from the same person. The new 20/200 and 20/80 examples are invented. Compare the two water-channel models in notes 11–12. NCS ischemic stroke recommendations and 2026 AHA/ASA brain swelling guidance support urgent escalation. Vahedi Findings give 75−43 and 24−21 as approximate percentage points in mRS 4. The subtraction cannot identify an individual causal path.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/cerebral-edema.md#call) | 1, 2 |
+| [scan](../../docs/the-long-answer/cerebral-edema.md#scan) | 3, 20, 1, 2, 14 |
+| [wall](../../docs/the-long-answer/cerebral-edema.md#wall) | 4, 5, 6, 7, 14 |
+| [water](../../docs/the-long-answer/cerebral-edema.md#water) | 8, 9, 10, 7, 14 |
+| [channel](../../docs/the-long-answer/cerebral-edema.md#channel) | 11, 12, 9, 19 |
+| [gradient](../../docs/the-long-answer/cerebral-edema.md#gradient) | 13, 14, 1, 2 |
+| [operation](../../docs/the-long-answer/cerebral-edema.md#operation) | 1, 16, 17, 18 |
+| [callback](../../docs/the-long-answer/cerebral-edema.md#callback) | 1, 16, 17 |
+| [rounds](../../docs/the-long-answer/cerebral-edema.md#rounds) | 1, 15, 3, 2 |
+
+**Limits.** Table percentages are rounded. No new outcome data from the unresolved CHARM correction were introduced. The osmotic calculation assumes a constant reflection coefficient and cannot guide dosing. Clinical review remains pending.

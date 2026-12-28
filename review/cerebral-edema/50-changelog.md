@@ -39,3 +39,18 @@ The callback keeps OR preparation and the goals discussion moving together at ho
 Notes 1, 2, 16 and 17. Concentration-specific access is a local policy. No universal sodium or osmolality cutoff was added.
 
 Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.
+
+## 28 December 2026 · Expanded local manuscript
+
+Connected serial CT volume loss, charge balance, channel direction and the changing osmotic gradient to the clinical course in bed 8. Added a scaled teaching comparison and a family discussion using nested disability endpoints.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 2790 | 4438 |
+| Figures | 7 | 8 |
+| Sources | 20 | 20 |
+| Investigations | 2 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. The case route is unchanged. call → scan → bridge → operation → callback.
+
+**Limits.** Table percentages are rounded. No new outcome data from the unresolved CHARM correction were introduced. The osmotic calculation assumes a constant reflection coefficient and cannot guide dosing. Clinical review remains pending.

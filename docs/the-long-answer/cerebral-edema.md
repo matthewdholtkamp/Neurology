@@ -2,10 +2,10 @@
 title: "Cerebral edema and the blood–brain barrier"
 description: "“Should we get her sodium to 155 first?” A hemisphere is running out of room. Follow the water from a swollen cell to the operating room."
 template: "physiology.html"
-updated: "27 December 2026"
+updated: "28 December 2026"
 number: "03"
 headline: "Cerebral edema"
-minutes: 14
+minutes: 21
 diagram: "cerebral-edema"
 alt: "A capillary wall with a tight junction between endothelial cells, a vesicle inside one and astrocyte endfeet outside"
 caption: "The blood–brain barrier"
@@ -60,6 +60,31 @@ Her declining arousal and CT fit dangerous swelling. While the surgical team eva
 <a class="continueCase" href="#bridge">What happens after the rescue dose? →</a>
 
 </div>
+
+### An experiment you can do with yesterday’s CT
+
+Take the tracing of the midline off the screen for a moment. If a hemisphere had already expanded but had so far managed to displace exactly its own increase in volume elsewhere, would you expect a gratifying amount of shift? What else could you measure while you waited for the septum to oblige?
+
+Dhar and colleagues turned the dark space into a measurement. Delineate the intracranial CSF on each scan, count the little three-dimensional elements belonging to it and multiply by their volume. A millimeter on an axial image tells you about position in a plane. A milliliter of missing CSF tells you about a change assembled across the skull. Neither tells you how much force the brainstem is experiencing. [@3]
+
+Start with the longer bar in each pair. Estimate what fraction has disappeared without reading the numbers. Now do it again in milliliters.
+
+{{compensation}}
+
+<details class="dig" markdown="1">
+<summary>Why could a smaller brain make the same infarct look less impressive?</summary>
+
+Someone with more space around the brain may displace a fair amount of fluid before the midline budges. A person starting with very little space may run into trouble earlier. This is one reason to put the baseline scan beside the current one. The same absolute displacement has a different denominator. Even the percentage gives a decidedly imperfect answer. Some pockets communicate readily with the spinal compartment. Others may have become trapped. [@3,14]
+
+Look at the patient selection in [Dhar’s study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6991889/). Serial images existed for 738 people. For the analysis around 24 hours, 474 had the required pair within the specified window. Their median CSF loss was 21 mL. The median percentage loss was 13%. Only 74 of those 474 already had measurable shift at that assessment. It takes a surprisingly large cohort to establish how much you can miss with a perfectly good ruler. [@3]
+
+Could we recover the typical starting CSF volume by dividing 21 by 0.13? Only if we got very lucky. The person in the middle of the absolute-loss distribution needn’t occupy the same place when we rank everyone by percentage loss. The ratio of those two published medians describes no particular skull.
+
+And there’s a more practical problem. Our resident wants to know whether this woman can safely stay where she is. Nobody in the study was assigned to wait until a particular percentage had disappeared. Her declining level of consciousness and the new mass effect have already answered the disposition question. [@1,3]
+
+</details>
+
+In bed 8 I would ask for the earlier images even if I already had both reports. “No significant midline shift” yesterday can coexist quite happily with a visibly shrinking ventricle yesterday. The missing fluid gives us a chronology of the swelling. It does not give yesterday’s CT veto power over today’s exam.
 
 ## Who actually found the barrier? {#wall}
 
@@ -117,6 +142,23 @@ That experiment challenges the idea that all early incoming water must have cros
 
 We now have an explanation for both parts of her CT. Water can accumulate in tissue as the visible CSF spaces get smaller.
 
+### A small bookkeeping problem with a very large consequence
+
+Pick a boundary before you start counting water. Draw the first one around a single astrocyte. Sodium enters, intracellular osmotic activity changes and water enters. Cross the membrane in the other direction to measure extracellular space and much of the missing water is accounted for. Draw the second boundary around all the tissue in the arterial territory. That first transfer now happens entirely inside your pencil line. The two entries cancel. The accounting department has just discovered the difference between cellular swelling and mass effect. [@9,14]
+
+<details class="dig" markdown="1">
+<summary>Why doesn’t sodium simply keep entering an electrically negative cell?</summary>
+
+There are two separate objections. First, the membrane voltage itself changes. Separating a tiny fraction of the available charges across a thin membrane is enough to generate a substantial voltage. If sodium were the only ion allowed to move, positive charge would quickly oppose further entry. A sustained gain of salt and water needs a way of accommodating the accompanying charge.
+
+Second, ask which ion went the other way. One sodium in exchange for one potassium can dramatically alter excitability while adding very little to the number of particles in the compartment. Bring in sodium with chloride instead and you can increase the number of intracellular particles while keeping the bulk solution electrically neutral. Water has an entirely different problem to solve. These are simplified balances. Actual ischemic tissue has multiple channels, exchangers, trapped intracellular solutes and changing ion gradients. [@9,14]
+
+That distinction is useful when someone draws a single enormous sodium arrow and announces that the hemisphere has now swollen. Give the arrow a starting compartment. Was the sodium already in the tissue? Did it come across the vascular wall? What was the accompanying charge? Only then ask where the water came from.
+
+</details>
+
+The distinction matters to our scan. A photograph of one swollen cell could be spectacular while telling us very little about the force displacing the septum. The compressed right ventricle reports a problem at the scale of a hemisphere.
+
 ## Why would blocking a water channel make edema worse? {#channel}
 
 Aquaporin-4 is a water channel concentrated in astrocyte endfeet. It makes water movement easier in either direction. Which way is useful depends on where the excess fluid starts and where it can go.
@@ -135,6 +177,14 @@ The distinction matters for the drug question in bed 8. A mechanism worth testin
 The SUR1–TRPM4 channel can contribute to ionic swelling after injury. CHARM studied early IV glibenclamide in large hemispheric infarction. Its primary analysis in adults aged 18–70 did not demonstrate a better distribution of disability at 90 days. The trial ended early, limiting precision. It tested an ion channel intervention, separate from the aquaporin experiments. [@9,19]
 
 </details>
+
+### The same channel at opposite ends of a rescue operation
+
+Imagine measuring brain water at a single time after an injury. A treated animal has less water than a control. Was the rate of entry lower, or was removal faster? Either would work. Even a painstakingly accurate measurement at sacrifice cannot reconstruct the traffic that produced it.
+
+The informative change between the channel experiments is where the investigators started the surplus of water. A water load presents the brain with an entry problem. Put excess fluid into the parenchyma and ask how it gets out, and the bottleneck can change sides. Preventing movement through an endfoot may slow the very clearance you were hoping to assist. An arrow on a membrane diagram describes the gradient at the instant the illustrator went to lunch. It is an unreliable guide to the channel’s political affiliations. [@11,12]
+
+By hour 30 our patient has injured cells, altered vessels and tissue being compressed by its neighbors. The two experiments let us retire the idea that a water channel has one permanently therapeutic direction. They do not give us a clinical assay for which way water is moving at the viable edge of her infarct.
 
 ## What does a sodium of 155 buy us? {#gradient}
 
@@ -168,6 +218,23 @@ She opens her eyes to voice again, briefly. Sodium is now 150. Keep reassessing 
 
 </div>
 
+### The other side of the gradient is conspicuously absent from the chemistry panel
+
+Try the following thought experiment with two patches of brain sharing the same arterial supply. On the left, assume that the effective extracellular concentration of a solute initially remains unchanged. On the right, imagine a barrier through which that solute gradually distributes. At the first instant both see the same new arterial concentration. Several minutes later the laboratory still reports the same value for both hemispheres. The useful gradient can already be quite different. [@13,14]
+
+<details class="dig" markdown="1">
+<summary>How can the gradient disappear while the sodium stays up?</summary>
+
+For arithmetic only, add 4 milliosmoles per liter of an imaginary substance to one side. Assume a reflection coefficient of one half. The initial effective difference is two. At body temperature the ideal opposing pressure would be about 39 mm Hg. Let the concentration on the tissue side subsequently increase by three in the same units. The measured blood side hasn’t moved. The effective difference is down to half a milliosmole per liter, worth about 10 mm Hg in this model. The two pressures describe a membrane experiment. Neither belongs in the ICP column of a flowsheet. [@13,14]
+
+We have allowed the concentration difference to change while keeping the coefficient fixed. Changing the selectivity of the membrane would introduce a second way to lose the effect. Water movement itself changes concentrations, and the circulation keeps replacing what is on one side. We’d need the time course as well as the two concentrations to say how much water actually moved.
+
+The bedside implication is humbler than the equation. Blood drawn from one vein cannot report a map of effective osmotic gradients across a damaged hemisphere. Follow the patient’s response and treatment toxicity while the definitive plan proceeds. [@1,2]
+
+</details>
+
+The question that would justify waiting for 155 is whether a policy of waiting for it improves her outcome. Two studies reviewed in the ischemic stroke section of the Neurocritical Care Society guideline looked at continuous infusions aimed at a sodium range. Even their findings about pressure crises disagreed. A pressure crisis is several steps removed from living independently, and neither comparison tested postponing surgery in this woman. [@2]
+
 ## What do we mean when we tell her family surgery works? {#operation}
 
 A **decompressive hemicraniectomy** removes a large section of skull on one side and opens and expands the covering of the brain. Swollen tissue gets room to expand outward. The infarct remains. Those two sentences belong next to each other when we talk about outcomes. [@1,16]
@@ -189,6 +256,17 @@ DESTINY II randomized older adults within 48 hours. At six months mortality was 
 Ask what activities she valued, what dependence she would accept and whether she had expressed wishes about life-prolonging treatment. A family can reasonably want to know both whether she might survive and what that survival could look like.
 
 <a class="continueCase" href="#callback">Hear what the team tells the nurse →</a>
+
+<details class="dig" markdown="1">
+<summary>Can we work out how many survivors needed help walking?</summary>
+
+Use the younger pooled trial population and keep the groups in their original denominators. Among every hundred surgical patients represented by those rounded percentages, about 75 were alive at grades zero through four, including about 43 at grades zero through three. Subtract and approximately 32 were at grade four. The corresponding difference in controls is about three percentage points. These are differences of rounded proportions within groups. The original study had only 93 participants in total. [@16]
+
+It is tempting to call the extra people at grade four the people whom surgery “saved into disability.” To establish that for an individual, we’d need to see the same person’s outcome both with and without surgery. The comparison includes people who might otherwise have died and people who might have survived with a different disability. Randomization lets us compare the distributions. It does not identify the counterfactual for the woman in bed 8.
+
+</details>
+
+What I’d ask her family is which activities made living independently important to her. One person means getting around the house without hands-on help. Another means managing finances, talking to friends and deciding what happens to her day. A trial can answer one of those questions considerably better than the others. Give the family the distribution, then find out which part they were actually asking about.
 
 ## “Do we wait for 155?” {#callback}
 
