@@ -31,3 +31,18 @@ Separate section labels from the teaching questions. Each route goes from call t
 Verify clinical indication and therapy timing against EAN/PNS and local access. Study cell count criteria must never be used as a normal lab range.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 28 December 2026 · Expanded local manuscript
+
+Separate delayed charging from lost current, reinterpret a changing compound response and follow the patient through respiratory assessment, treatment and recurrent deterioration.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1425 | 4048 |
+| Figures | 5 | 10 |
+| Sources | 11 | 17 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** New records checked at abstract level. Synthetic waveforms are not electrodiagnostic cutoffs. Product administration, exchange and airway decisions remain with the treating teams. Clinical review remains pending.

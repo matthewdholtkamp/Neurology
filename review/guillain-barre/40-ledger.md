@@ -75,3 +75,31 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · CSF meeting the IGOS definition.** Protein >0.45 g/L with fewer than 50 white cells/µL. Percentages within time groups. (sources 3, 4)
 
 **fig5 · Which change matters this hour?.** Fictional course. Respiratory and autonomic complications require active surveillance. (sources 2, 8)
+
+## 28 December 2026 · Expanded local manuscript
+
+Recomputed the CSF unit conversion and four pairs of Hegen proportions, the overlapping Kokubun counts and the illustrative guideline dose. Checked mEGRIS inputs and SID-GBS efficacy and safety endpoints.
+
+### Sources added in this revision
+
+- 12. [Walgaard et al. · 2021 · Second intravenous immunoglobulin dose in patients with Guillain-Barré syndrome with poor prognosis (SID-GBS): a double-blind, randomised, placebo-controlled trial](https://pubmed.ncbi.nlm.nih.gov/33743237/) — SID-GBS four-week disability endpoint and first-month serious adverse events. Abstract reviewed.
+- 13. [Luijten et al. · 2023 · Modified Erasmus GBS Respiratory Insufficiency Score: a simplified clinical tool to predict the risk of mechanical ventilation in Guillain-Barré syndrome](https://pubmed.ncbi.nlm.nih.gov/36428088/) — Development and internal validation of the modified respiratory risk model. Abstract reviewed.
+- 14. [Hegen et al. · 2021 · Cerebrospinal fluid protein in Guillain-Barré syndrome: Need for age-dependent interpretation](https://pubmed.ncbi.nlm.nih.gov/33073472/) — Within-cohort comparison of conventional and age-dependent protein limits. Abstract reviewed.
+- 15. [Ruts et al. · 2010 · Distinguishing acute-onset CIDP from fluctuating Guillain-Barre syndrome: a prospective study](https://pubmed.ncbi.nlm.nih.gov/20427754/) — Timing of deterioration in 16 fluctuating GBS and eight acute-onset CIDP patients. Abstract reviewed.
+- 16. [Kuwabara et al. · 1998 · IgG anti-GM1 antibody is associated with reversible conduction failure and axonal degeneration in Guillain-Barré syndrome](https://pubmed.ncbi.nlm.nih.gov/9708542/) — Serial changes associated with anti-GM1 antibodies. Nodal mechanism is inferred. Abstract reviewed.
+- 17. [Lu et al. · 2026 · Time- and threshold-dependent cerebrospinal fluid protein elevation and albuminocytologic dissociation in Guillain-Barré syndrome: a systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/42616135/) — 2026 synthesis of sampling times, definitions and substantial heterogeneity. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/guillain-barre.md#call) | 1, 2, 8 |
+| [signal](../../docs/the-long-answer/guillain-barre.md#signal) | 1, 2, 3 |
+| [mechanism](../../docs/the-long-answer/guillain-barre.md#mechanism) | 2, 6, 9, 16, 5, 1 |
+| [evidence](../../docs/the-long-answer/guillain-barre.md#evidence) | 2, 3, 4, 5, 14, 17 |
+| [limit](../../docs/the-long-answer/guillain-barre.md#limit) | 6, 1, 2, 7, 8, 13, 12, 15 |
+| [return](../../docs/the-long-answer/guillain-barre.md#return) | 2, 10, 11, 1, 8 |
+| [callback](../../docs/the-long-answer/guillain-barre.md#callback) | 1, 2, 8 |
+| [rounds](../../docs/the-long-answer/guillain-barre.md#rounds) | 2, 3, 1, 5 |
+
+**Limits.** New records checked at abstract level. Synthetic waveforms are not electrodiagnostic cutoffs. Product administration, exchange and airway decisions remain with the treating teams. Clinical review remains pending.
