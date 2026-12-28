@@ -78,3 +78,31 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · Sensitivity using a ≥10% decrement.** Frontalis recordings in the same diagnostic study. Percentages are sensitivities within each clinical group. They do not measure the size of a decrement. (source 5)
 
 **fig5 · Different muscles, different reserve.** Fictional recheck. Airway protection and ventilatory capacity require separate assessment. (source 2)
+
+## 28 December 2026 · Expanded local manuscript
+
+Recomputed the two voltage margins, three failed fibers, 20 µs consecutive difference and validation denominator. Separated the human observations from the animal mechanism and checked the day 14 trial.
+
+### Sources added in this revision
+
+- 15. [Ruff et al. · 2008 · How myasthenia gravis alters the safety factor for neuromuscular transmission](https://pubmed.ncbi.nlm.nih.gov/18632162/) — Human intercostal observations distinguished from an animal test of a direct sodium channel effect. Abstract reviewed.
+- 16. [Sanders et al. · 2022 · Single fiber electromyography and measuring jitter with concentric needle electrodes](https://pubmed.ncbi.nlm.nih.gov/35694863/) — What jitter measures, electrode differences, reinnervation and prior botulinum toxin. Abstract reviewed.
+- 17. [Bou Ali et al. · 2017 · New strategy for improving the diagnostic sensitivity of repetitive nerve stimulation in myasthenia gravis](https://pubmed.ncbi.nlm.nih.gov/27511866/) — Muscle selection and sensitivity by clinical phenotype. Abstract reviewed.
+- 18. [Tankisi et al. · 2025 · Electrodiagnostic criteria for neuromuscular transmission disorders suggested by a European consensus group](https://pubmed.ncbi.nlm.nih.gov/40129481/) — Proposed electrodiagnostic criteria and their small independent test sample. Abstract reviewed.
+- 19. [Engel et al. · 1978 · Structure-function correlations in myasthenia gravis and a new myasthenic syndrome](https://pubmed.ncbi.nlm.nih.gov/220007/) — Human structure and function. Only the acquired myasthenia observations are used here. Abstract reviewed.
+- 20. [Barth et al. · 2011 · Comparison of IVIg and PLEX in patients with myasthenia gravis](https://pubmed.ncbi.nlm.nih.gov/21562253/) — Randomized comparison in worsening moderate to severe disease. Distinguish the day 14 score from the immediate airway problem. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/neuromuscular-junction.md#call) | 1, 2, 10, 11, 12 |
+| [signal](../../docs/the-long-answer/neuromuscular-junction.md#signal) | 1, 2, 10 |
+| [mechanism](../../docs/the-long-answer/neuromuscular-junction.md#mechanism) | 3, 4, 6, 9, 15, 19, 1, 2, 5 |
+| [evidence](../../docs/the-long-answer/neuromuscular-junction.md#evidence) | 4, 5, 9, 1, 8, 6, 17, 18, 3, 16 |
+| [limit](../../docs/the-long-answer/neuromuscular-junction.md#limit) | 6, 8, 7, 3, 9, 1, 10, 11, 20, 2, 13, 14, 12 |
+| [return](../../docs/the-long-answer/neuromuscular-junction.md#return) | 2, 14, 1, 13 |
+| [callback](../../docs/the-long-answer/neuromuscular-junction.md#callback) | 1, 2 |
+| [rounds](../../docs/the-long-answer/neuromuscular-junction.md#rounds) | 3, 6, 8 |
+
+**Limits.** Added literature at abstract level. Synthetic examples are not diagnostic thresholds. Drug management and airway timing require individualized care. Clinical review remains pending.

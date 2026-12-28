@@ -31,3 +31,18 @@ Separate section labels from the teaching questions. Each route goes from call t
 Confirm rescue options and airway support with ICU. Review crisis pathway alongside Chapter 20.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 28 December 2026 · Expanded local manuscript
+
+Connect receptor and sodium channel loss to repetitive failure, derive jitter and compare the rescue trial endpoint with the immediate airway question.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1532 | 4037 |
+| Figures | 5 | 10 |
+| Sources | 14 | 20 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** Added literature at abstract level. Synthetic examples are not diagnostic thresholds. Drug management and airway timing require individualized care. Clinical review remains pending.
