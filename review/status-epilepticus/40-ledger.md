@@ -118,3 +118,24 @@ Added the AES weight bands and separate advice on reconciling incomplete rescue 
 Notes 1, 3, 10, 13–14 and 18. Verify local formulation, infusion limits, monitoring, rescue and maintenance orders with pharmacy.
 
 In Figure 5 the 0–5 minute axis now spans 270 drawing units, aligned to the bars at 54 units per minute.
+
+## 28 December 2026 · Expanded local manuscript
+
+Recomputed the Shinnar mixture as 1−S(t+1)/S(t) using means 3.6 and 31 minutes. RAMPART primary denominators 448 and 445 differ from 317 recorded successes in Figure 3. ESETT first doses in the underdosing analysis differ from cumulative eligibility. The 80 kg example remains 60 × 80 capped at 4,500 mg IV over ten minutes. The EEG gap is 01:26–01:35.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/status-epilepticus.md#call) | 1, 2, 3, 18, 13, 14, 15, 17 |
+| [clock](../../docs/the-long-answer/status-epilepticus.md#clock) | 1, 2, 3 |
+| [history](../../docs/the-long-answer/status-epilepticus.md#history) | 4, 5, 6, 1, 2, 9 |
+| [injury](../../docs/the-long-answer/status-epilepticus.md#injury) | 7, 8, 16, 2 |
+| [receptor](../../docs/the-long-answer/status-epilepticus.md#receptor) | 9, 10, 1 |
+| [route](../../docs/the-long-answer/status-epilepticus.md#route) | 11, 12, 1, 3, 14, 10, 13 |
+| [load](../../docs/the-long-answer/status-epilepticus.md#load) | 3, 13, 14, 1, 15, 17 |
+| [after](../../docs/the-long-answer/status-epilepticus.md#after) | 3, 16, 17, 13 |
+| [callback](../../docs/the-long-answer/status-epilepticus.md#callback) | 3, 16, 17 |
+| [rounds](../../docs/the-long-answer/status-epilepticus.md#rounds) | 1, 3, 10, 16, 17, 2 |
+
+**Limits.** Original RAMPART and ESETT results and the dose audit were consulted. No new age-subgroup result relies on the unresolved correction. The pediatric survival curve is for explanation only. Clinical review remains pending.

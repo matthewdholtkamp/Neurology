@@ -2,10 +2,10 @@
 title: "Who decided five minutes is status epilepticus?"
 description: "“Do we have to wait for the IV?” Why an injection in the thigh can beat an IV drug that works faster, and which clock to watch once the jerking stops."
 template: "physiology.html"
-updated: "27 December 2026"
+updated: "28 December 2026"
 number: "09"
 headline: "The five-minute rule"
-minutes: 13
+minutes: 22
 diagram: "status-epilepticus"
 alt: "A five-minute operational threshold and a later estimate of risk shown on separate lines."
 caption: "Two time points in convulsive status"
@@ -83,6 +83,27 @@ For an exponential duration with mean μ, the fraction still going at t is exp(�
 
 Lowenstein, Bleck and Macdonald argued in 1999 for an operational definition useful while the patient was still in front of you. The pediatric study appeared in 2001. It cannot be the source of a proposal made two years earlier, a detail that occasionally proves inconvenient for an excellent retrospective explanation. [@5,6]
 
+### What are the chances it stops in the *next* minute?
+
+There’s a rather better question hiding in the mixture experiment. Suppose you call the ED every minute and remove from your list everyone whose seizure has stopped. At each call you ask what fraction of the remaining events will stop before you ring again. If the fraction gets smaller, did something happen to the brain during the last minute?
+
+The answer could be yes. But first try the following experiment in which we have explicitly forbidden anything of the sort to happen.
+
+{{conditional}}
+
+<details class="dig" markdown="1">
+<summary>How can the chance of stopping change when neither component changes?</summary>
+
+For an exponential duration model with mean *m*, the fraction remaining after one more minute is exp(−1/m). It doesn’t matter how long an individual event has already lasted within that component. For the shorter component in the pediatric paper, the fraction ending in the next minute is about 24%. For the longer one it’s about 3%. Both of those percentages stay put. [@5]
+
+At onset the weighted average is about 19%. By minute five a much larger share of the events still going belongs to the longer component. Weight the same two probabilities by those new shares and the chance of stopping during the next minute is about 13%. At minute ten it’s about 8%. We’ve drawn a convincing deterioration in the aggregate behavior of the group while programming absolutely no deterioration in either component.
+
+To reproduce the curve, call the fraction of original events still going at time *t* S(t). The probability we want is **1 − S(t+1)/S(t)**. The denominator matters. S(t) minus S(t+1) alone gives the fraction of the original group that ends in this interval. It includes in the denominator a considerable number of children who have already gone home, mathematically speaking.
+
+</details>
+
+This is an explanation of selection. A second explanation is a change in the biology of a seizure while it is going on. We can have both. To distinguish them we need something more than a list of durations. In a few paragraphs we’ll look at precisely the same kind of synapse before and after prolonged activity. For bed 11, neither explanation supplies a reason to hold the midazolam while the departmental statistician locates a calculator. [@1,2,5,9]
+
 ## What was the old thirty-minute rule trying to prevent? {#injury}
 
 Convulsions change oxygen demand, ventilation, temperature and circulation. If an animal has neuronal injury afterward, how much came from the seizure and how much from systemic failure?
@@ -118,6 +139,23 @@ A larger background current can coexist with weaker precisely timed inhibition. 
 
 </details>
 
+### A miniature current is a fairly specific complaint
+
+Consider what a small, fast inhibitory postsynaptic current asks a receptor to do. A packet of transmitter is released. Its concentration near the facing membrane rises briefly. The current decays as the transmitter leaves and the channels close. A receptor that has moved away from that particular patch of membrane can still be an entirely competent receptor and yet be of very little use during the brief local event. [@9]
+
+<details class="dig" markdown="1">
+<summary>How would you decide whether the problem was release, receptor number or driving force?</summary>
+
+Begin with the record. Count the individual events in a fixed interval. Then measure their sizes. Fewer events could reflect fewer releases, a change in the number of functional contacts or a perfectly healthy event detector failing to find currents that have become very small. Smaller detected events might reflect less transmitter in a packet, fewer available channels or a different electrical driving force.
+
+Return to [the current equation](action-potentials.md#gates). Holding voltage constant removes one source of variation. It makes the comparison easier to interpret if the relevant reversal voltage is also controlled. It does not produce a photograph of a receptor. For that, use a second measurement. Ask whether the receptor signal still overlaps the markers identifying synapses. The combination of smaller transient currents and changed localization makes a stronger trafficking argument than either measurement alone. [@9]
+
+What about receptors exposed to lower transmitter concentrations outside the immediate synapse? Compare the sustained holding current before and after blocking the relevant conductance. A shift in that background can coexist with smaller discrete events. Adding the background back to the pulses and quoting one total would make it very difficult to explain why a well-timed inhibitory signal had failed.
+
+</details>
+
+The local timing matters. A brief inhibitory conductance arriving with a synchronized excitatory volley may determine whether neighboring principal cells cross threshold together. A similar amount of current distributed over the rest of the second need not prevent that volley. If you want the longer version of how a conductance can reduce the effect of a coincident input, [repeat the shunting experiment](seizure-dynamics.md#chloride). Then remember what the animal preparation cannot see. It has no idea whether a prehospital drug was ever delivered.
+
 ## How can the slower route win? {#route}
 
 A placebo-controlled paramedic trial reported termination by emergency department arrival in 59.1% with IV lorazepam versus 21.1% with placebo. The placebo group still had cardiorespiratory complications. Untreated convulsive status is itself a threat to ventilation. Treat promptly and have someone prepared to support breathing. [@11]
@@ -125,6 +163,23 @@ A placebo-controlled paramedic trial reported termination by emergency departmen
 RAMPART then compared two prehospital strategies. For a patient without working IV access, one route has a preparatory procedure that the other route gets to skip.
 
 {{rampart}}
+
+### There are two different sets of patients in this figure
+
+For the randomized comparison, ask how many people reached the ED free of seizures without rescue therapy. The investigators counted 329 of 448 in the IM midazolam group and 282 of 445 in the IV lorazepam group. The difference was ten percentage points, with a 95% confidence interval from 4.0 to 16.1 points. This comparison keeps the consequences of failing to establish access in the strategy to which the patient was assigned. [@12]
+
+For the detailed timing plot in the paper, the investigators needed a successful endpoint *and* recorded times for drug administration and cessation. That left 317 people. The paramedics with the most difficult access problem may have supplied exactly the patients whose missing cessation times make them impossible to put on that plot. A stopwatch analysis restricted to successes can make the trip look much easier than it was. [@12]
+
+<details class="dig" markdown="1">
+<summary>When does the treatment clock in RAMPART actually start?</summary>
+
+It starts with opening the study box. Our nurse started her seizure clock at 01:12. There may be an entire ambulance response between those two events. The 1.2 and 4.8 minute medians measure time to active treatment from the box opening in that subset. The 3.3 and 1.6 minute medians measure intervals starting when the active drug was given. The shorter interval changes sides when you change the starting point. [@12]
+
+Now change the case. A nurse is already using a working IV. The largest practical obstacle to the IV strategy in the field has just disappeared from this comparison. We can’t simply subtract the study’s median access time and rerun the trial for this hospital bed. Choice of drug, administration method and setting traveled together in the original experiment.
+
+I’d want the handoff to include the time sustained convulsions began, when the first effective attempt at administration occurred, the actual amount delivered, any interruption and the first time somebody could confirm the motor activity had stopped. “Got meds in the ambulance” turns out to be an extremely compact way to lose all five observations.
+
+</details>
 
 In a subset whose seizures stopped before arrival, the median time to active drug was shorter by the IM strategy. Once active medication was given, cessation was faster by the IV strategy. Time spent obtaining access is very much a pharmacologically inactive ingredient. [@12]
 
@@ -144,6 +199,23 @@ Five minutes after the injection he’s still convulsing. Access is in. The team
 
 </div>
 
+### How can everyone get an adequate dose in a study of underdosing?
+
+A review of treatment before entry into ESETT found that more than four fifths of the first midazolam doses and more than three quarters of the first lorazepam doses examined were below guideline recommendations. Yet eligibility required enough benzodiazepine treatment to establish ongoing seizures despite treatment. Check the noun after the word “dose.” The reviewers examined the *first administration*. The enrollment staff could count the *cumulative amount*. [@10,13]
+
+<details class="dig" markdown="1">
+<summary>Which patients never make it into the underdosing analysis?</summary>
+
+Draw the entrance to ESETT on the right side of a page. Every path reaching that entrance has to include ongoing or recurrent convulsions after qualifying treatment. On the left draw two people. Both receive appropriate initial treatment. One stops promptly and stays well. The other keeps convulsing. Which treatment record are we now allowed to inspect in a study of enrolled patients? [@10,13]
+
+Add a third person who receives several small administrations that eventually meet the qualifying cumulative amount. That person can enter if the other criteria are met. Add a fourth whose seizure stops after a small administration. That record disappears from our analysis too.
+
+The study documents a real delivery problem in patients who reached established status. It cannot give us the probability of progressing to established status after a small first dose. To estimate that, start the registry at the first treatment attempt and keep the successes. We would also need to account for severity, route, elapsed time and why clinicians chose the amount in the first place.
+
+</details>
+
+A final wrinkle in this particular chart. The full IM dose in bed 11 is documented at 01:17. At 01:22 our patient still has motor activity. Entering the same medication again as the first dose on a new service would give him a second pharmacologic exposure and a fresh five-minute administrative history. The patient has retained the original history. Reconcile it aloud while the prepared next treatment proceeds. [@1,3]
+
 ## Why is the order 4,500 instead of 4,800? {#load}
 
 In ESETT the levetiracetam regimen was **60 mg/kg IV, capped at 4,500 mg, over ten minutes**. For 80 kg, multiplication gives 4,800 mg. The study ceiling is reached at 75 kg. For this patient the cap determines the dose. Verify the formulation, infusion and local emergency protocol. This is an acute loading example. Maintenance requires a separate order. [@3,13,14]
@@ -158,6 +230,15 @@ Compare the three study weights. Only the arithmetic is changing.
 
 {{outcomes}}
 
+<details class="dig" markdown="1">
+<summary>In which column would bed 11 actually appear?</summary>
+
+Start the ESETT endpoint clock at 01:22, the start of the study-style infusion. Sixty minutes later would be 02:22. Our bedside description ends before we have a complete account of that interval. Jerking stopped early. The EEG recording started later. He began to follow commands. We would still need to know whether further anticonvulsant treatment was required and what his condition was at the assessment. It’s perfectly possible to give a sensible clinical handoff before having enough data to complete a research form. [@13]
+
+Now imagine that he needed urgent additional treatment at 01:30. He might subsequently do very well, yet the assigned infusion alone would not have met the endpoint. Rescue care takes precedence over making the assigned drug look successful. A study endpoint an hour away is never an instruction to spend the next fifty-nine minutes watching a seizure. [@1,3,13]
+
+</details>
+
 There was no convincing winner. Levetiracetam, fosphenytoin and valproate have different contraindications and administration risks. Use comorbidities, interactions, pregnancy considerations, circulatory status and the verified local protocol to choose. Failure of an adequate benzodiazepine and one adequate second-line agent warrants immediate ICU-level management of persistent seizures, including airway control, continuous EEG and anesthetic therapy for refractory convulsive status. [@3,15,17]
 
 <a class="continueCase firstCase" href="#after">Return to the bedside as the infusion runs →</a>
@@ -169,6 +250,16 @@ The jerking stopped four minutes into the load. The prescribed infusion finishes
 ACNS consensus suggests considering continuous EEG if alertness shows no clear improvement within ten minutes, or impairment persists more than thirty minutes after visible seizure activity ends. **Use it sooner when concerned.** Here the ten-minute interval runs from 01:26. The team is already acting. [@16]
 
 {{recovery}}
+
+<details class="dig" markdown="1">
+<summary>What if the EEG starts after the event we’re trying to time?</summary>
+
+Draw a line at 01:26 for the last observed jerk. Draw a second at 01:35 for the first recorded electrical sample. The strip between them contains nine minutes of important information that we do not possess. An EEG free of seizures from 01:35 onward is compatible with electrical cessation at 01:26. It is also compatible with a period of continuing electrographic activity that ended before the recording started. Smoothing the trend display will be of remarkably little assistance. [@16]
+
+Could we use his failure to wake up to fill the gap? A postictal state, sedating medication, a continuing seizure and the illness precipitating the seizure can all contribute. What helps is serial examination alongside a recording that extends through the period of concern. If a recurrent event occurs, mark its time on the recording and describe what the patient actually did.
+
+Report the motor stop time and the interval actually reviewed on EEG. Leave the exact electrical stop time unknown unless you saw it. The ESETT outcome also required a clinical change in responsiveness. A successful EEG snapshot cannot retroactively supply a trial endpoint or remove the need for continued care. [@13,16]
+</details>
 
 Recording begins at 01:35 in this case. The first reviewed EEG segment shows slowing without an ongoing seizure. He begins following commands. Continue surveillance as indicated and confirm cause-directed care, disposition and the first maintenance dose with the accepting team. A short reassuring segment can’t account for the rest of the night.
 

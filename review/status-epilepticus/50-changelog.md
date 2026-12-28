@@ -41,3 +41,18 @@ Notes 1, 3, 10, 13–14 and 18. Verify local formulation, infusion limits, monit
 Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.
 
 In Figure 5 the 0–5 minute axis now spans 270 drawing units, aligned to the bars at 54 units per minute.
+
+## 28 December 2026 · Expanded local manuscript
+
+Separated the clocks for onset, access, delivery, response and EEG. Added a conditional-duration curve, a synaptic measurement problem, selection diagrams in words for RAMPART and ESETT, and a nine-minute unobserved interval. Emergency actions stay up front.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 2330 | 4126 |
+| Figures | 8 | 9 |
+| Sources | 18 | 18 |
+| Investigations | 3 | 9 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → clock → iv → load → after → callback.
+
+**Limits.** Original RAMPART and ESETT results and the dose audit were consulted. No new age-subgroup result relies on the unresolved correction. The pediatric survival curve is for explanation only. Clinical review remains pending.
