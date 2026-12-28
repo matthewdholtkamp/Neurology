@@ -31,3 +31,18 @@ Separate section labels from the teaching questions. Each route goes from call t
 Verify trauma and spine escalation, classification and availability of early operative review. The 24 h recommendation is conditional on clinical feasibility.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 28 December 2026 · Expanded local manuscript
+
+Recruit ten neurons, move the stimulating electrode, interpret sacral sparing and revisit pressure support after the 2025 trial.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1523 | 4051 |
+| Figures | 5 | 10 |
+| Sources | 12 | 17 |
+| Investigations | 1 | 5 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** New studies reviewed at abstract level. Case classification requires a valid full standardized examination. No individualized pressure order or walking forecast is supplied. Clinical review remains pending.

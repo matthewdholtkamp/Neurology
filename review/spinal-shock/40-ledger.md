@@ -75,3 +75,31 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · Move the entry point.** Conceptual pathways. The F-wave is a late motor response after a volley travels back toward the cord. (sources 4, 5, 12)
 
 **fig5 · Two different routes into the cord.** Fictional exam. Formal grading requires completion of the standardized assessment. (sources 3, 5)
+
+## 28 December 2026 · Expanded local manuscript
+
+Recomputed 7/10 recruitment, −4 and +3.3 ms latency changes, the paired unit direction and respiratory proportions. Compared weak 2024 MAP suggestions with the randomized trial and incomplete follow-up.
+
+### Sources added in this revision
+
+- 13. [Burke et al. · 2016 · Clinical uses of H reflexes of upper and lower limb muscles](https://pubmed.ncbi.nlm.nih.gov/30214954/) — H reflex recording conditions, weak responses and the importance of background activity. Abstract reviewed.
+- 14. [Gorassini et al. · 2004 · Role of motoneurons in the generation of muscle spasms after spinal cord injury](https://pubmed.ncbi.nlm.nih.gov/15342360/) — Paired motor units as an indirect human estimate of persistent inward currents. Abstract reviewed.
+- 15. [Guly et al. · 2008 · The incidence of neurogenic shock in patients with isolated spinal cord injury in the emergency department](https://pubmed.ncbi.nlm.nih.gov/17688997/) — Classical hemodynamic presentation at ED arrival in an isolated spinal injury registry. Abstract reviewed.
+- 16. [Sajdeya et al. · 2025 · Early Blood Pressure Targets in Acute Spinal Cord Injury: A Randomized Clinical Trial](https://pubmed.ncbi.nlm.nih.gov/40965887/) — Randomized augmentation trial. Read follow-up counts and respiratory harms with the neurologic endpoint. Abstract reviewed.
+- 17. [Voerman et al. · 2005 · Neurophysiological methods for the assessment of spasticity: the Hoffmann reflex, the tendon reflex, and the stretch reflex](https://pubmed.ncbi.nlm.nih.gov/15799143/) — Methodological limits on equating evoked responses with clinical spasticity. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/spinal-shock.md#call) | 1, 2, 9, 11 |
+| [signal](../../docs/the-long-answer/spinal-shock.md#signal) | 3, 7, 9, 11 |
+| [mechanism](../../docs/the-long-answer/spinal-shock.md#mechanism) | 4, 5, 7, 10, 13, 17, 1, 2 |
+| [evidence](../../docs/the-long-answer/spinal-shock.md#evidence) | 7, 6, 5, 10, 14 |
+| [entry](../../docs/the-long-answer/spinal-shock.md#entry) | 4, 5, 12, 3, 6, 13, 17, 8 |
+| [limit](../../docs/the-long-answer/spinal-shock.md#limit) | 3, 8, 2, 1, 9, 15, 11, 16 |
+| [return](../../docs/the-long-answer/spinal-shock.md#return) | 3, 5 |
+| [callback](../../docs/the-long-answer/spinal-shock.md#callback) | 1, 2, 3, 9 |
+| [rounds](../../docs/the-long-answer/spinal-shock.md#rounds) | 3, 8, 1 |
+
+**Limits.** New studies reviewed at abstract level. Case classification requires a valid full standardized examination. No individualized pressure order or walking forecast is supplied. Clinical review remains pending.
