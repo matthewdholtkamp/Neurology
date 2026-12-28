@@ -35,3 +35,18 @@ Contrasted the studies and their methods. Added urgent treatment and specialist 
 Burstein counted attacks in 31 patients. The almotriptan analysis used a self-reported assessment and an early, mild-pain subgroup. Compare study questions before comparing outcomes.
 
 Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.
+
+## 28 December 2026 · Expanded local manuscript
+
+Separate scalp, neck, hand and light sensitivity, revisit arterial circumference and venous sampling, then reconcile two allodynia treatment studies.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1310 | 4161 |
+| Figures | 5 | 10 |
+| Sources | 15 | 20 |
+| Investigations | 1 | 7 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** New records reviewed at abstract level. Animal convergence, regional imaging and treatment response are distinct evidence. No threshold determines when a prescription becomes futile. Clinical review remains pending.

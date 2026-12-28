@@ -70,3 +70,31 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · During the eleven hours after hour one.** The migraine endpoint uses the study’s IHS criteria. The last two rows are subsets of the first two. The same people received both conditions. (source 8)
 
 **fig5 · Two jobs at follow-up.** The American Headache Society includes CGRP-targeting therapies among first-line preventive choices. Coverage and individual suitability vary. (sources 10, 11)
+
+## 28 December 2026 · Expanded local manuscript
+
+Verified the attack-day circumference comparisons, not side-to-side estimates, and the 19/78 selection. Checked the provocation windows, 61 attacks from 31 patients, early mild subgroup and the AIMS outcome.
+
+### Sources added in this revision
+
+- 16. [Bartsch et al. · 2002 · Stimulation of the greater occipital nerve induces increased central excitability of dural afferent input](https://pubmed.ncbi.nlm.nih.gov/12077000/) — Trigeminal and cervical convergence in rat C2 recordings. Local anatomy and response to conditioning. Abstract reviewed.
+- 17. [Burstein et al. · 2010 · Thalamic sensitization transforms localized pain into widespread allodynia](https://pubmed.ncbi.nlm.nih.gov/20582997/) — Single-cell physiology and human functional imaging during attacks with widespread allodynia. Abstract reviewed.
+- 18. [Noseda et al. · 2010 · A neural mechanism for exacerbation of headache by light](https://pubmed.ncbi.nlm.nih.gov/20062053/) — Preserved non-image light responses in blind participants, and a separate animal pathway study. Abstract reviewed.
+- 19. [Amin et al. · 2013 · Magnetic resonance angiography of intracranial and extracranial arteries in patients with spontaneous migraine without aura: a cross-sectional study](https://pubmed.ncbi.nlm.nih.gov/23578775/) — Circumference on attack versus attack-free days. Observe the distinction from a comparison of sides. Abstract reviewed.
+- 20. [Freitag et al. · 2007 · Effect of pain intensity and time to administration on responsiveness to almotriptan: results from AXERT 12.5 mg Time Versus Intensity Migraine Study (AIMS)](https://pubmed.ncbi.nlm.nih.gov/17445101/) — Timing and initial intensity as predictors of different outcomes in AIMS. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/trigeminovascular-system.md#call) | 1, 2 |
+| [signal](../../docs/the-long-answer/trigeminovascular-system.md#signal) | 4, 5 |
+| [mechanism](../../docs/the-long-answer/trigeminovascular-system.md#mechanism) | 3, 4, 5, 16, 17, 1, 2, 18, 19, 6, 7 |
+| [samples](../../docs/the-long-answer/trigeminovascular-system.md#samples) | 6, 7, 3 |
+| [evidence](../../docs/the-long-answer/trigeminovascular-system.md#evidence) | 8, 9, 1, 3, 7, 11, 13, 14, 20 |
+| [limit](../../docs/the-long-answer/trigeminovascular-system.md#limit) | 2, 12, 15, 1, 3, 11, 14, 20, 10 |
+| [return](../../docs/the-long-answer/trigeminovascular-system.md#return) | 11, 13, 14, 10 |
+| [callback](../../docs/the-long-answer/trigeminovascular-system.md#callback) | 2, 11 |
+| [rounds](../../docs/the-long-answer/trigeminovascular-system.md#rounds) | 1, 6, 7, 8 |
+
+**Limits.** New records reviewed at abstract level. Animal convergence, regional imaging and treatment response are distinct evidence. No threshold determines when a prescription becomes futile. Clinical review remains pending.
