@@ -39,3 +39,18 @@ Separated immediate notification for any recurrence from the emergency status pa
 Notes 1–3, 17, 19 and 20. Confirm local access, safety counseling and driving requirements.
 
 Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.
+
+## 28 December 2026 · Expanded local manuscript
+
+Traced the field signal back to current geometry, worked through a depolarizing shunt and connected chloride transport to the mouse intervention. Added a time-averaging counterexample and an age-stratified recurrence plot. Reopened the witness history before disposition.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 2241 | 4094 |
+| Figures | 7 | 9 |
+| Sources | 20 | 20 |
+| Investigations | 1 | 4 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → witness → awake → risk → plan → callback.
+
+**Limits.** Used study abstracts, existing figure-level documentation and guidance. The synthetic traces and one-minute samples illustrate measurement limits. No human drug choice is inferred from optogenetics. Clinical review remains pending.

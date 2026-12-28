@@ -114,3 +114,24 @@ A pooled recurrence proportion can equal the diagnostic threshold numerically an
 Separated immediate notification for any recurrence from the emergency status pathway. Added conditional pregnancy and toxicology testing, explicit family first aid, the fictional home rescue decision and a US versus UK timing comparison. The two recording modes are named.
 
 Notes 1–3, 17, 19 and 20. Confirm local access, safety counseling and driving requirements.
+
+## 28 December 2026 · Expanded local manuscript
+
+Schevon contrasts field and spiking. Huberfeld pairs intracellular recording with staining. Magloire manipulates KCC2 in mice. The passive model has resting values −70 and −63.33 mV and final values −55 and −58.33. The new plot uses odds ratios 2.32, 3.24 and 1.55 from the IFCN/ILAE review of 22 studies. These do not give a personal ten-year probability. NICE 1.2.7 uses an ideal 72-hour timing for a requested EEG.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/seizure-dynamics.md#call) | 1, 2, 3, 17 |
+| [witness](../../docs/the-long-answer/seizure-dynamics.md#witness) | 1, 18, 2, 3 |
+| [network](../../docs/the-long-answer/seizure-dynamics.md#network) | 6, 7, 8 |
+| [chloride](../../docs/the-long-answer/seizure-dynamics.md#chloride) | 9, 10, 11, 8, 17 |
+| [brakes](../../docs/the-long-answer/seizure-dynamics.md#brakes) | 11, 12, 13 |
+| [rhythm](../../docs/the-long-answer/seizure-dynamics.md#rhythm) | 11, 14, 3, 17, 4, 5, 18 |
+| [risk](../../docs/the-long-answer/seizure-dynamics.md#risk) | 1, 2, 19, 5, 4, 16, 15 |
+| [plan](../../docs/the-long-answer/seizure-dynamics.md#plan) | 1, 2, 4, 15 |
+| [callback](../../docs/the-long-answer/seizure-dynamics.md#callback) | 2, 20 |
+| [rounds](../../docs/the-long-answer/seizure-dynamics.md#rounds) | 2, 3, 1 |
+
+**Limits.** Used study abstracts, existing figure-level documentation and guidance. The synthetic traces and one-minute samples illustrate measurement limits. No human drug choice is inferred from optogenetics. Clinical review remains pending.
