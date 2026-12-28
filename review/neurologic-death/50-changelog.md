@@ -31,3 +31,18 @@ Separate section labels from the teaching questions. Each route goes from call t
 Check governing US law and hospital policy, qualified examiner, medication clearance, observation time and accepted ancillary studies. No pediatric or ECMO protocol here.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 28 December 2026 · Expanded local manuscript
+
+Reconstruct the witnessed turn, contrast cardiac triggering with respiratory effort, and audit two incomplete gas results and the ancillary literature.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1683 | 4346 |
+| Figures | 5 | 9 |
+| Sources | 10 | 17 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** ADULT US teaching only. Newly added journal sources checked at abstract level. The interpretation exercises cannot conduct an examination. Institutional protocol, qualified examiner and applicable law govern. Clinical review remains pending.

@@ -75,3 +75,33 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · Movement in two selected cohorts.** Saposnik and colleagues above, Kim and colleagues below. Proportion with spontaneous or reflex movement in each cohort. (sources 4, 5)
 
 **fig5 · What has actually changed?.** Absence of proof that the movement was purposeful does not establish that it was spinal. (source 1)
+
+## 28 December 2026 · Expanded local manuscript
+
+Checked US criteria and toxicology guidance. Recomputed increments of 18, 23 and 15 mm Hg, separated the pH inequality, verified 121/618 is an intentionally rejected pooled inference and checked Doppler intervals.
+
+### Sources added in this revision
+
+- 11. [Arbour et al. · 2009 · Cardiogenic oscillation and ventilator autotriggering in brain-dead patients: a case series](https://pubmed.ncbi.nlm.nih.gov/19723871/) — Three cases of cardiogenic triggering and the bedside waveform comparison. Abstract reviewed.
+- 12. [Neves Briard et al. · 2023 · Diagnostic accuracy of ancillary tests for death by neurologic criteria: a systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/37155120/) — Study selection, reference standards and risk of bias in ancillary test literature. Abstract reviewed.
+- 13. [Murphy et al. · 2021 · Toxicologic Confounders of Brain Death Determination: A Narrative Review](https://pubmed.ncbi.nlm.nih.gov/33000377/) — Review of 56 published toxicologic mimics, with particular attention to missing prerequisites. Abstract reviewed.
+- 14. [Chang et al. · 2016 · Diagnostic Accuracy of Transcranial Doppler for Brain Death Confirmation: Systematic Review and Meta-Analysis](https://pubmed.ncbi.nlm.nih.gov/26514611/) — Doppler pooled estimates, subset denominator and between-study variation. Abstract reviewed.
+- 15. [Aktaş et al. · 2024 · The Role of Radionuclide Imaging in Brain Death Diagnosis](https://pubmed.ncbi.nlm.nih.gov/38775696/) — Lipophilic radiopharmaceuticals and interpretation limits. Abstract reviewed.
+- 16. [Beckmann et al. · 2014 · Spinal reflexes in brain death](https://pubmed.ncbi.nlm.nih.gov/24604683/) — Additional movement cohort selected after determination. Abstract reviewed.
+- 17. [American College of Medical Toxicology · 2025 · Determining Brain Death in Adults and Children After Drug Overdose](https://www.acmt.net/news/acmt-position-statement-determining-brain-death-in-adults-and-children-after-drug-overdose/) — Position statement on incomplete drug screens, delayed absorption, altered elimination and toxicology consultation.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/neurologic-death.md#call) | 1, 2, 6 |
+| [signal](../../docs/the-long-answer/neurologic-death.md#signal) | 1, 3 |
+| [mechanism](../../docs/the-long-answer/neurologic-death.md#mechanism) | 3, 4, 8, 5, 9, 1, 6, 16 |
+| [drive](../../docs/the-long-answer/neurologic-death.md#drive) | 1, 6, 10, 9, 11, 2 |
+| [evidence](../../docs/the-long-answer/neurologic-death.md#evidence) | 1, 3, 7, 4, 5, 16, 6 |
+| [limit](../../docs/the-long-answer/neurologic-death.md#limit) | 1, 2, 17, 13, 6, 14, 15, 12 |
+| [return](../../docs/the-long-answer/neurologic-death.md#return) | 1 |
+| [callback](../../docs/the-long-answer/neurologic-death.md#callback) | 1 |
+| [rounds](../../docs/the-long-answer/neurologic-death.md#rounds) | 1, 2 |
+
+**Limits.** ADULT US teaching only. Newly added journal sources checked at abstract level. The interpretation exercises cannot conduct an examination. Institutional protocol, qualified examiner and applicable law govern. Clinical review remains pending.
