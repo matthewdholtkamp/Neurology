@@ -80,3 +80,31 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig5 · Which number just fell by 30%?.** Invented arithmetic. Only the pressure example matches Thieben’s predictor. The study did not establish a six-hour vital capacity rule for intubation. (source 12)
 
 **fig6 · A falling respiratory rate.** Fictional data. The airway team was mobilized before the arterial result. No particular blood gas value is required to recognize failure. (sources 1, 9)
+
+## 28 December 2026 · Expanded local manuscript
+
+Checked the 7.8 L/min compensation, three pressure sums, tension-time example, supine cohort, volume denominators and nested extubation proportions. Kept the earlier separation between Thieben, BiPAP initiation and this untreated gas.
+
+### Sources added in this revision
+
+- 16. [Bellemare et al. · 1982 · Effect of pressure and timing of contraction on human diaphragm fatigue](https://pubmed.ncbi.nlm.nih.gov/7174413/) — Four healthy subjects breathing against resistance. Derivation of a tension-time index. Abstract reviewed.
+- 17. [Wu et al. · 2009 · The role of non-invasive ventilation and factors predicting extubation outcome in myasthenic crisis](https://pubmed.ncbi.nlm.nih.gov/18810663/) — Ventilated crisis episodes and the causes of extubation failure. Abstract reviewed.
+- 18. [Fromageot et al. · 2001 · Supine fall in lung volumes in the assessment of diaphragmatic weakness in neuromuscular disorders](https://pubmed.ncbi.nlm.nih.gov/11239298/) — Positional vital capacity and transdiaphragmatic measurements in 24 rehabilitation patients. Abstract reviewed.
+- 19. [Rabinstein et al. · 2005 · Risk of extubation failure in patients with myasthenic crisis](https://pubmed.ncbi.nlm.nih.gov/16377831/) — Extubation, pulmonary complications and time to reintubation in 26 episodes. Abstract reviewed.
+- 20. [Dhulkhed et al. · 2023 · A novel approach in understanding the basic modes of ventilation in a recent generation mechanical ventilator- A review of the underlying principles](https://pubmed.ncbi.nlm.nih.gov/36970481/) — Equation of motion section. Elastic and resistive loads and the contribution of respiratory muscles during assistance.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/respiratory-pump.md#call) | 1, 2, 8, 9 |
+| [signal](../../docs/the-long-answer/respiratory-pump.md#signal) | 1, 3, 8, 6, 9 |
+| [mechanism](../../docs/the-long-answer/respiratory-pump.md#mechanism) | 3, 9, 4, 8, 1 |
+| [pressure](../../docs/the-long-answer/respiratory-pump.md#pressure) | 1, 3, 9, 11, 20, 17, 19, 16, 18 |
+| [evidence](../../docs/the-long-answer/respiratory-pump.md#evidence) | 5, 1, 10, 7, 4, 11 |
+| [limit](../../docs/the-long-answer/respiratory-pump.md#limit) | 6, 12, 15, 1, 11, 14, 9, 13, 5, 17, 19 |
+| [return](../../docs/the-long-answer/respiratory-pump.md#return) | 1, 9, 11, 13, 2 |
+| [callback](../../docs/the-long-answer/respiratory-pump.md#callback) | 1, 2, 9 |
+| [rounds](../../docs/the-long-answer/respiratory-pump.md#rounds) | 8, 9, 3 |
+
+**Limits.** Additional physiologic and clinical studies at abstract level with equation section reviewed. Thieben remains abstract only. No calculation delays support or sets a universal intervention threshold. Clinical review remains pending.

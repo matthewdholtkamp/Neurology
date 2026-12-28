@@ -31,3 +31,18 @@ Separate section labels from the teaching questions. Each route goes from call t
 Open editorial discrepancy. The existing bedside MG introduction uses categorical intubation wording for a 30% VC decline in six hours. Review that separately against the underlying population and clinical trajectory before release. The bedside guide was left intact.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 28 December 2026 · Expanded local manuscript
+
+Rearrange the dead space equation, separate load from endurance and reproduce the clinical hazards of a leak, changing denominators and weak clearance.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1792 | 4304 |
+| Figures | 6 | 10 |
+| Sources | 15 | 20 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** Additional physiologic and clinical studies at abstract level with equation section reviewed. Thieben remains abstract only. No calculation delays support or sets a universal intervention threshold. Clinical review remains pending.
