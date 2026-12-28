@@ -77,3 +77,30 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig5 · Same 12 pontine motor presentations.** The larger group comprised first-ever ischemic strokes. The smaller group had pure motor hemiparesis or hemiplegia and a negative acute CT. (source 7)
 
 **fig6 · Check the anatomy against the new finding.** A fictional imaging result consistent with reported pontine pure motor presentations. The scan alone does not establish stroke mechanism. (sources 7, 8)
+
+## 28 December 2026 · Expanded local manuscript
+
+Checked the selected cortical cells, three animals versus 167 motor neurons, the single formal dexterity assessment, 29 hand-area infarcts and the 54-patient recovery model. Recomputed the two invented force ratios.
+
+### Sources added in this revision
+
+- 12. [Mantel et al. · 1987 · Cross-correlation reveals facilitation of single motor units in thenar muscles by single corticospinal neurones in the conscious monkey](https://pubmed.ncbi.nlm.nih.gov/3601210/) — Selected pyramidal cells and thenar motor units during precision grip. The cells had already shown EMG facilitation. Abstract reviewed.
+- 13. [Xu et al. · 2017 · Separable systems for recovery of finger strength and control after stroke](https://pubmed.ncbi.nlm.nih.gov/28566461/) — Longitudinal finger force and individuation measurements in 54 stroke patients. Abstract reviewed.
+- 14. [Zaaimi et al. · 2012 · Changes in descending motor pathway connectivity after corticospinal tract lesion in macaque monkey](https://pubmed.ncbi.nlm.nih.gov/22581799/) — Unilateral macaque lesions. Gross grip, restricted dexterity testing and pathway physiology. Abstract reviewed.
+- 15. [Peters et al. · 2009 · Ischemic stroke of the cortical "hand knob" area: stroke mechanisms and prognosis](https://pubmed.ncbi.nlm.nih.gov/19353229/) — Retrospective selection of 29 diffusion-confirmed hand area infarcts and associated vascular findings. Abstract reviewed.
+- 16. [Xu et al. · 2023 · Loss of finger control complexity and intrusion of flexor biases are dissociable in finger individuation impairment after stroke](https://pubmed.ncbi.nlm.nih.gov/37693573/) — Unwanted finger forces after stroke. The behavioral result and proposed pathway are different levels of evidence. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/corticospinal-tract.md#call) | 1, 2 |
+| [signal](../../docs/the-long-answer/corticospinal-tract.md#signal) | 3, 4, 10, 8, 1, 7 |
+| [mechanism](../../docs/the-long-answer/corticospinal-tract.md#mechanism) | 3, 4, 8, 7, 9, 10, 1, 2, 6, 12, 13, 16 |
+| [evidence](../../docs/the-long-answer/corticospinal-tract.md#evidence) | 5, 6, 7, 8, 14, 3, 13, 16 |
+| [limit](../../docs/the-long-answer/corticospinal-tract.md#limit) | 1, 9, 11, 3, 15, 13, 16 |
+| [return](../../docs/the-long-answer/corticospinal-tract.md#return) | 7, 8 |
+| [callback](../../docs/the-long-answer/corticospinal-tract.md#callback) | 1, 2 |
+| [rounds](../../docs/the-long-answer/corticospinal-tract.md#rounds) | 3, 4, 6, 9 |
+
+**Limits.** New records checked at abstract level. Simulated spike counts and ratios are didactic. No pathway-specific diagnosis, prognosis or individual therapy cutoff follows. Clinical review remains pending.

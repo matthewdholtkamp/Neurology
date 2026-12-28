@@ -31,3 +31,18 @@ Separate section labels from the teaching questions. Each route goes from call t
 Check emergency routing and imaging practice. DWI location alone cannot establish small vessel mechanism.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 28 December 2026 · Expanded local manuscript
+
+Follow the cabinetmaker from overlapping pontine and capsular anatomy to a force-matched finger task and functional handoff.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1459 | 4095 |
+| Figures | 6 | 10 |
+| Sources | 11 | 16 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** New records checked at abstract level. Simulated spike counts and ratios are didactic. No pathway-specific diagnosis, prognosis or individual therapy cutoff follows. Clinical review remains pending.
