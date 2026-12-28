@@ -2,7 +2,7 @@
 title: Intracranial pressure and the Monro–Kellie doctrine
 description: "A new fixed pupil with an ICP of 18. The history and mechanics of compensation, the limits of a single probe and three different questions about taking off the bone flap."
 template: intracranial-pressure.html
-updated: "27 December 2026"
+updated: "28 December 2026"
 aliases: [Monro Kellie, Monro-Kellie doctrine, Monro Kellie hypothesis, pressure volume curve, intracranial compliance]
 study_sections:
   - {id: call, label: The overnight call, short: ICU call, group: At the bedside}
@@ -143,6 +143,23 @@ Kosteljanetz monitored ventricular pressure in 16 head-injured patients. Read th
 CSF outflow continues and vascular volume can change during the measurement. The curve has no clock. The patient does. Maset’s 34-patient series linked early PVI to later pressure elevation. Neither study lets us clear bed 4’s new fixed pupil on an ICP of 18. Leave the ventricular catheter out of this exercise. [@13,15,16]
 
 </details>
+### What is the compliance *at* 18?
+
+There is a small trap in the word “at.” The 5 mL example above takes us on a trip up a curve. The steepness changes while we’re traveling. If you divide 5 by the pressure rise you get the average compliance over that trip. What would the next *tiny* amount of blood do right here?
+
+<details class="dig" markdown="1">
+<summary>Two skulls at 18 mm Hg. How would their next heartbeats differ?</summary>
+
+Take the simplified pressure–volume model seriously for the next thirty seconds. Its prediction for an added volume ΔV is **P₂ = P₁ × 10<sup>ΔV/PVI</sup>**. The exponent is a volume divided by a volume. That’s why entering one in liters and the other in milliliters is such an efficient way to discover a new law of physics. [@13,14]
+
+At 18 mm Hg with a PVI of 25 mL, an extra 1 mL predicts 18 × 10<sup>0.04</sup> ≈ 19.74 mm Hg. Give a second model the same starting pressure and half the PVI. The very same milliliter now takes pressure to about 21.64. We have changed neither the initial reading nor the size of the disturbance.
+
+For a very small change, the slope of this exponential is **dP/dV = ln(10) × P/PVI**. Turn it over to get local compliance. At 18 the first model has about 0.60 mL/mm Hg, the second 0.30. The 1 mL calculations give slightly lower average compliances because we’ve already started climbing into steeper territory.
+
+To predict a larger pulse in the second patient we would have to supply the same net pulse of intracranial blood volume to both. The arterial line gives us a pressure waveform. It has neglected to tell us how much blood entered the skull and how much left during systole. That missing measurement is about to become important. [@16,17]
+
+</details>
+
 ## The heart runs a small experiment with every beat {#beat}
 
 Early in systole, blood is entering faster than it leaves. Intracranial blood volume rises transiently. Venous outflow and CSF displacement help accommodate the pulse. For the same small volume excursion, a steeper pressure–volume relationship gives you a larger pressure excursion. [@11,17]
@@ -185,9 +202,43 @@ The probe is in the right frontal lobe. The collection and crowded cisterns are 
 
 </div>
 
+<details class="dig" markdown="1">
+<summary>What would it take to prove a pressure gradient in bed 4?</summary>
+
+Suppose we found an old recording with the right frontal trace at 18 before transport and a left-sided reading of 26 after arrival. The apparent gradient is 8 mm Hg. Now list everything that happened in the elevator. Time passed. The stretcher moved. Ventilation changed. So did the site, the instrument and possibly the hematoma. Eight is the difference between two observations. We have since promoted it to a statement about anatomy without asking the elevator for an alibi.
+
+The useful comparison would be simultaneous readings, with known tip locations, comparable calibration and a common hydrostatic reference where applicable. Look for a sustained separation through several respiratory cycles. A consistent offset could still be instrumental. If the suspected obstruction were relieved and the readings converged while the instruments stayed put, the argument for a real gradient would become stronger. This is a thought experiment about study design. There is no request for another probe in bed 4. [@4,5,31]
+
+A CT supplies a different kind of evidence. It tells us which structures have moved and what is in their way. The surgeon needs to know that the left hemisphere has displaced the midline and crowded the cisterns. We can answer that question while the exact pressure on the left remains quite properly blank.
+
+</details>
+
 ## Where did 22 come from? {#threshold}
 
 You can run a very respectable statistical analysis by sorting patients into two piles at a cutoff, comparing their outcomes, moving the cutoff and repeating the exercise. Sorrentino and colleagues did this with data from **459 patients**. Among the thresholds tested, 22 mm Hg separated survival and functional outcomes best for the full cohort. Some subgroups differed. [@18]
+
+### What happened when somebody did it again?
+
+Suppose 22 is a property of injured human brain tissue. Take the same method to another unit, collect several hundred more brains and it ought to turn up in roughly the same place. Riparbelli and colleagues put that proposition in considerable difficulty. Before reading the result, pick which number you would expect to travel better between hospitals. The pressure that separates two groups of patients? Or the direction in which risk changes as the average pressure rises? [@18,33]
+
+{{replication}}
+
+The second group could still find a relationship between higher average pressure and worse outcomes. They couldn’t recover the same winning number. Even in the first series the split for favorable outcome moved to 18 in the female subgroup and in patients over 55. Nobody put a switch in the brain on the patient’s 55th birthday. [@18,33]
+
+<details class="dig" markdown="1">
+<summary>Why does a statistical contest always produce a winner?</summary>
+
+Draw four boxes on a piece of paper. Patients on either side of a candidate pressure go in two rows. Survivors and deaths go in two columns. If survival and the pressure groups were unrelated, the fraction surviving in each row would look much like the fraction surviving overall.
+
+For a deliberately invented example, take 100 patients of whom 80 survive. Put 50 on each side of the cutoff. You expect 40 survivors in each row. Suppose instead you see 47 in the lower row and 33 in the higher one. That leaves three deaths on one side and seventeen on the other. Move the cutoff and patients move between rows. Their outcomes stay exactly where they were.
+
+The investigators used a chi-square statistic to measure how far the observed counts departed from the expected ones, taking the size of each expected count into account. Repeat for a string of candidates and choose the largest statistic. Even a smooth rise in risk can win this contest at a very particular integer. Change the mix of patients near that integer and the prize can go to its neighbor. [@18,33]
+
+There’s a second difficulty. A high pressure prompts treatment. A patient with a terrible first hour followed by an excellent response can have a respectable average. The average now includes the consequences of what the staff did. To ask whether treating earlier helps, we would want a comparison of treatment strategies with a common starting point and outcomes meaningful to patients. Sorting the finished charts cannot recreate that experiment.
+
+</details>
+
+**Back in bed 4**, the replication has obligingly produced the number on our screen. It refers to a summary of a monitored course in other patients. We have one reading from one place during a new deficit. Substituting the newer number for the older one would repeat the entire mistake with a more recent citation.
 
 The fourth-edition Brain Trauma Foundation guideline recommends treating pressure **above 22 mm Hg in adults with severe TBI**. It also asks us to integrate pressure, exam and brain imaging. The analysis that helped put 22 on the monitor never randomized anyone with a newly fixed pupil to wait for another four points. [@3,18]
 

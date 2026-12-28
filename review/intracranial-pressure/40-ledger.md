@@ -150,3 +150,30 @@ Could a working right frontal probe exclude herniation? No. The exam and the 6 m
 The handoff now distinguishes fixed before evacuation from sluggishly reactive afterward. The first response adds positioning, rescue osmotherapy and a limited role for brief hyperventilation. Trauma checks exposure and starts indicated reversal in parallel. The CT key identifies arrows by number and position.
 
 Notes 1, 2, 28 and 32. Confirm the local rescue and agent-specific reversal protocols.
+
+## 28 December 2026 · Expanded local manuscript
+
+BTF surgical indications and severe TBI §16 answer different questions. Sorrentino Results and Riparbelli Methods and Results compare statistical separation in 459 and 331 patients. The replication yielded 18 for the full cohort. A population split cannot authorize delay in bed 4. Güiza Methods and Results describe monitored exposure, not a waiting rule. The new arithmetic uses invented values. At 18, the exponential gives 19.74 and 21.64 mm Hg after a 1 mL increase. Tangent compliances are 0.603 and 0.302 mL/mm Hg.
+
+### Sources added in this revision
+
+- 33. [Riparbelli and colleagues · 2024 · Critical ICP thresholds in relation to outcome: Is 22 mmHg really the answer?](https://pubmed.ncbi.nlm.nih.gov/38315234/) — Replication in 331 patients. Compare the threshold for average pressure with the instantaneous reading in the case. See Methods and Results for the six-month outcome definitions.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/intracranial-pressure.md#call) | 1, 2, 3, 28, 32 |
+| [scan](../../docs/the-long-answer/intracranial-pressure.md#scan) | 2 |
+| [leith](../../docs/the-long-answer/intracranial-pressure.md#leith) | 6, 7, 10, 8, 29, 9 |
+| [volume](../../docs/the-long-answer/intracranial-pressure.md#volume) | 10, 11, 12, 1 |
+| [curve](../../docs/the-long-answer/intracranial-pressure.md#curve) | 13, 14, 16, 15, 17 |
+| [beat](../../docs/the-long-answer/intracranial-pressure.md#beat) | 11, 17, 16, 20, 28 |
+| [gradient](../../docs/the-long-answer/intracranial-pressure.md#gradient) | 1, 4, 5, 31 |
+| [threshold](../../docs/the-long-answer/intracranial-pressure.md#threshold) | 18, 33, 3, 19, 4, 27 |
+| [drain](../../docs/the-long-answer/intracranial-pressure.md#drain) | 20, 3, 27, 31, 1, 21 |
+| [surgery](../../docs/the-long-answer/intracranial-pressure.md#surgery) | 2, 22, 30, 23, 24, 26, 1, 25 |
+| [callback](../../docs/the-long-answer/intracranial-pressure.md#callback) | 1 |
+| [rounds](../../docs/the-long-answer/intracranial-pressure.md#rounds) | 1, 3, 19, 5, 4, 20 |
+
+**Limits.** Used guideline sections, indexed abstracts and selected article text. No direct pressure measurement next to the lesion is assumed. The point of comparison is prediction versus intervention. Clinical review remains pending.

@@ -39,3 +39,18 @@ The handoff now distinguishes fixed before evacuation from sluggishly reactive a
 Notes 1, 2, 28 and 32. Confirm the local rescue and agent-specific reversal protocols.
 
 Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.
+
+## 28 December 2026 · Expanded local manuscript
+
+Rebuilt the pressure threshold argument around a replication. Worked the local compliance calculation and tested what evidence would establish a true spatial pressure difference. Preserved the immediate call and the separate postoperative handoff.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 4151 | 5188 |
+| Figures | 10 | 11 |
+| Sources | 32 | 33 |
+| Investigations | 3 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. The case route is unchanged. call → scan → gradient → surgery → callback.
+
+**Limits.** Used guideline sections, indexed abstracts and selected article text. No direct pressure measurement next to the lesion is assumed. The point of comparison is prediction versus intervention. Clinical review remains pending.
