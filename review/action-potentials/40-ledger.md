@@ -109,3 +109,23 @@ Improvement with cooling also leaves room for transient retinal ischemia. The co
 Added the fictional eye findings and explained why the recurrent heat-linked pattern matters. Retinal ischemia can leave a normal exam. The original HTML and PDF both had a minus before 76. Kept the arithmetic and made the negative sign and units harder to miss. Added Mellen Center guidance. The channel algebra remains optional.
 
 Notes 3, 4, 5, 6 and 19–20. The thermal explanation remains provisional for a new visual complaint.
+
+## 28 December 2026 · Expanded local manuscript
+
+Model checks at one millimeter give exp(−0.5)=0.607 and exp(−2)=0.135. A picofarad times 10 millivolts gives 10 femtocoulombs. In Rasminsky’s rat preparation selected intervals blocked reversibly. Saul Results distinguish latency in ten controls from amplitude in six patients. Four simultaneous pulses and two successive pairs conserve area. NICE NG220 relapse wording was rechecked.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/action-potentials.md#call) | 1, 2, 3, 4 |
+| [eye](../../docs/the-long-answer/action-potentials.md#eye) | 3, 4, 1, 2 |
+| [battery](../../docs/the-long-answer/action-potentials.md#battery) | 5, 6, 9 |
+| [overshoot](../../docs/the-long-answer/action-potentials.md#overshoot) | 7, 8, 9 |
+| [gates](../../docs/the-long-answer/action-potentials.md#gates) | 6, 9, 10 |
+| [myelin](../../docs/the-long-answer/action-potentials.md#myelin) | 11, 12, 13, 15, 6, 9 |
+| [heat](../../docs/the-long-answer/action-potentials.md#heat) | 14, 18, 15, 17, 16, 1, 2, 4, 19 |
+| [decision](../../docs/the-long-answer/action-potentials.md#decision) | 1, 2, 18, 3, 20 |
+| [rounds](../../docs/the-long-answer/action-potentials.md#rounds) | 3, 1, 4, 6, 9 |
+
+**Limits.** Single-fiber and human hyperthermia observations were checked at abstract level. Mixed scalp signals cannot quantify conduction block. No therapeutic temperature or new steroid recommendation follows. Clinical review remains pending.

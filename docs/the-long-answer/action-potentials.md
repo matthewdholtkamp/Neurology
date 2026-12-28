@@ -2,10 +2,10 @@
 title: "How neurons generate action potentials"
 description: "“Her vision went gray in the shower. Does she need steroids?” A hot bathroom, an old optic neuritis and a nerve impulse that didn’t make the trip."
 template: "physiology.html"
-updated: "27 December 2026"
+updated: "28 December 2026"
 number: "06"
 headline: "The action potential"
-minutes: 13
+minutes: 21
 diagram: "action-potentials"
 alt: "Three gaps in a myelinated axon. Local current reaches the next node through an intact segment and leaks across a damaged one."
 caption: "Nodes and internodes"
@@ -77,6 +77,23 @@ Surprisingly little. Separated charges accumulate on the two faces of the membra
 
 </details>
 
+### Why the sodium pump can take the afternoon off for this particular equation
+
+The pump is already working when the membrane voltage changes. Its job is awkward. The membrane leaks downhill every second and the pump has to pay to keep the concentrations apart. For each cycle, three sodium ions leave and two potassium ions enter. That is one net positive charge leaving. It makes an electrical contribution of its own, although the most interesting part of its work is the enormous chemical imbalance that makes the next impulse possible. [@5,6]
+
+If you could interrupt the pump for an instant, its own current would stop. The concentrations on the two sides would still be almost exactly what they were a moment ago. Potassium would still have every reason to leave through an open channel. Over a longer interval the gradients would deteriorate. The question “Does the pump make the resting voltage?” has therefore been missing an adverb.
+
+<details class="dig" markdown="1">
+<summary>Can there be a steady voltage while ions are still moving?</summary>
+
+Start with a membrane permeable only to potassium and wait for the potassium equilibrium voltage. The electrical and chemical forces balance for that ion. Now open a few sodium channels. At this voltage sodium has a pronounced inward drive. As positive charge moves in, the inside becomes less negative and potassium develops a net outward drive. [@5,6]
+
+At some intermediate voltage the inward and outward currents can cancel. Watch a voltmeter at that instant and nothing much happens. Put a label on the sodium instead and you would see it moving inward. Label potassium and it is leaving. The voltmeter measures the consequence of *net* charge transfer. It cannot tell you how expensive the stalemate is to maintain.
+
+In a living cell, sustaining the gradients over time requires active transport. In the language of the next section the same voltage can coexist with large opposing currents or with very small ones. That is going to matter when we try to work out which channels were open from the current recorded in a giant axon.
+
+</details>
+
 ## Why was going above zero such a problem? {#overshoot}
 
 Suppose excitation just opens a nonspecific hole. The voltage should collapse toward zero. In 1939 Hodgkin and Huxley threaded an electrode inside a squid giant axon and recorded an inconvenient detail. The inside went **positive** during the spike. An explanation that stopped at zero had run out of voltage before the axon did. [@7]
@@ -113,6 +130,23 @@ In the 1952 model, available sodium conductance is its maximum multiplied by m³
 
 So far we’ve made one piece of membrane fire. Our reader needs the impulse several centimeters farther along.
 
+### Two pulses and a somewhat uncooperative axon
+
+Ask the same patch of membrane to fire twice. Space the stimuli far enough apart and two similar impulses appear. Move the second stimulus progressively closer to the first. For a while it takes a larger stimulus to get the second response. Then there is an interval in which even a very impressive stimulus fails to produce another propagated spike. It’s quite possible for a cell to be depolarized and difficult to excite at the same time. [@9,10]
+
+<details class="dig" markdown="1">
+<summary>How can we tell whether the second stimulus failed because potassium channels were still open?</summary>
+
+Design a voltage-clamp experiment on paper. Apply a conditioning depolarization to make sodium channels unavailable. Return to a negative holding voltage for a variable interval. Then apply exactly the same test step each time. In a preparation where the sodium component can be separated, measure the early inward current during that test step. Keep the solutions the same. [@9]
+
+For the same command voltage and sodium equilibrium voltage, the driving force during the test is fixed. A smaller isolated sodium current after a short recovery interval tells you that less sodium conductance was available. As you lengthen the recovery interval the test current comes back. You can now explain a failure of excitation without appealing exclusively to an outward potassium current.
+
+With the clamp removed, both processes matter. Residual potassium conductance makes depolarization harder while too few available sodium channels can prevent regenerative inward current altogether. The distinction between the relative and absolute refractory periods comes from asking whether more stimulus can overcome the problem. Neither interval is an obligatory nap scheduled by the sodium pump. [@9,10]
+
+</details>
+
+The distinction between a voltage clamp and an ordinary stimulus is worth keeping. In the clamp experiment the investigator insists on a voltage and asks what current is necessary. In the optic nerve one patch of membrane has to supply that current to its neighbor, which is free to do something disappointingly different.
+
 ## What jumps from node to node? {#myelin}
 
 Current spreads through the axon to the next exposed patch, the **node of Ranvier**, where concentrated sodium channels regenerate the spike. Myelin raises the resistance to leakage across the insulated segment and lowers its effective capacitance. Less charge leaks away and less is needed to change the voltage across that segment. [@11,12,13]
@@ -140,6 +174,27 @@ Call the ratio of available depolarizing charge to the amount needed for propaga
 
 At an available charge of 12 arbitrary units and a requirement of 10, the margin is two units. Lose a quarter of the available charge and only nine arrive. The failure is local. No new lesion is required. A real axon has a distributed, time-dependent load, so this isn’t a way to calculate anyone’s shower temperature.
 
+### The spacing was perfectly sensible when they installed the nodes
+
+An exposed patch gives current two competing routes. Some travels lengthwise through the interior of the axon. Some leaves through the membrane before it gets where it was going. A narrower axon presents more resistance to longitudinal current. A leakier membrane makes the escape route easier. In each case the next node receives less help. [@6,11,12]
+
+The **length constant**, λ, describes how far a steady voltage change spreads passively before falling to about 37% of its starting size. In the simplest uniform cable the remaining fraction at distance *x* is **exp(−x/λ)**. Pick the point one millimeter along each curve. Leave the nodes exactly where they were.
+
+{{spread}}
+
+For the longer length constant we have traveled only half a length constant. For the shorter one we have traveled two. The next patch is sitting in the same place anatomically and has moved four times as far away electrically. In an intact myelinated fiber each excitable node restores the signal. Strip the insulation from just one interval and the next node may be beyond the reach of the preceding one. The curve illustrates passive spread. It would be a very poor drawing of the amplitude of a string of successfully regenerated action potentials.
+
+<details class="dig" markdown="1">
+<summary>Why can an impulse fail even when enough current would arrive eventually?</summary>
+
+Current is charge per unit time. A capacitor needs a certain amount of charge to reach a given voltage change, **Q = C × ΔV**. Imagine a tiny membrane with a capacitance of 1 picofarad. Moving it by 10 millivolts takes 10 femtocoulombs. A current of 10 picoamperes would deliver that in one millisecond if none leaked away. Double the effective capacitance and the same current must last twice as long. [@6,11]
+
+Myelin puts layers of insulating membrane in series and reduces the effective capacitance of an internode. Remove those layers and more charge must be supplied to change the voltage. The added leak is a separate penalty. We have managed to increase the cost of charging the membrane and arrange for some of the payment to disappear en route.
+
+Now give the upstream node a finite pulse of inward sodium current. The total charge it can supply depends on the area under its current trace. A shorter pulse can deliver less charge even if the peak is unchanged. The next node has no access to the current that *would* have arrived had the upstream channels stayed open longer. Connect that to the safety-factor exercise above. We are interested in the charge available during a real pulse, not what a laboratory power supply could accomplish with unlimited time. [@9,12,15]
+
+</details>
+
 ## What did Uhthoff actually measure? {#heat}
 
 Exercise. More precisely, the historical reports describe visual worsening with exertion in four of a series of 100 patients. That observation from 1890 is still repeated as if the ophthalmologist had installed a thermistor in the optic nerve. Exercise changes several variables at once. [@14,18]
@@ -149,6 +204,31 @@ Rasminsky studied temperature and conduction in individual demyelinated fibers. 
 Compare the recording methods before you compare the conclusions.
 
 {{heat}}
+
+### If heat speeds conduction, why does she see less?
+
+Rasminsky could identify a particular interval along an experimentally demyelinated rat ventral root fiber that was already conducting unusually slowly. In some such intervals a change of only half a degree Celsius was enough to interrupt conduction reversibly. Measuring a single fiber lets you say exactly which response disappeared. Neither the species nor the nerve has much business setting the temperature of our patient’s shower. [@15]
+
+The internal comparison in that experiment is more interesting than the half degree. Look along the fiber at a less damaged interval. Warming could actually shorten the time spent crossing it. At the badly affected interval the investigator might lose the downstream response altogether. Drawing a plot of conduction times using only the impulses which arrived would systematically throw away the very failures we came to study. [@15]
+
+Try it with three invented responses. At the cooler temperature they arrive at 10, 12 and 20 milliseconds. With warming, the first two arrive at 9 and 11 milliseconds. The third never arrives. The average among recorded arrivals has improved from 14 to 10 milliseconds. The fraction transmitted has fallen from three of three to two of three. There is no sensible way to average the missing response into the latency by assigning it a time of zero. Report whether you got a response before you tell me how early it was.
+
+Move to the scalp recording and make a prediction. If heat simply made every surviving fiber slower by the same amount, the whole response should arrive later. Its shape might be reasonably well preserved. If the most delayed fibers dropped out altogether, a smaller response could arrive at much the same time or even look earlier. There’s a third possibility. More variation in arrival times can reduce the peak by spreading the same contribution over a longer interval.
+
+{{summation}}
+
+In the study by Saul and colleagues, ten controls and six patients underwent visual evoked potential testing. In controls the mean latency of the second positive peak actually **fell by 6.1 milliseconds** with warming. In the patient group the amplitude consistently fell. The mean rise in temperature differed between groups, approximately 2.5 °C in controls and 1.6 °C in patients. The authors favored impaired conduction as the explanation for the amplitude change. A smaller scalp response alone cannot count the fibers that stopped conducting. [@17]
+
+<details class="dig" markdown="1">
+<summary>Why can a patient with less signal still read the same line on the chart?</summary>
+
+Consider the tasks. The electrode reports a sum across populations activated by a particular reversing visual pattern. A letter chart asks a person to identify a high-contrast shape at a fixed distance. A considerable change in a population response might leave just enough information for that task. Or a small change restricted to the part of the visual field being used for fixation could make a letter hard to read. There is no universal conversion from microvolts to lines of acuity. [@16,17]
+
+Try explaining the episode without using the word “vision.” Did she lose contrast in the center of one eye? Could she see color? Could she recognize a face? Did she lose the same half of the page with either eye covered? The earlier field diagram now earns its keep. A plausible mechanism for a damaged left optic nerve has very little to say about a new right homonymous defect.
+
+</details>
+
+The question for bed 14 is whether the symptom and the exam return to *her own* previous state. Having had optic neuritis gives her an excellent reason to have an unusual baseline. It gives us a particularly bad reason to skip looking it up.
 
 In a visual evoked potential test, scalp electrodes record the response to a visual stimulus. **Latency** asks when a component arrives. **Amplitude** reflects the size and synchrony of the contributing response. Some surviving fibers can conduct faster while others drop out. A smaller response needn’t mean every axon got slower. [@17]
 

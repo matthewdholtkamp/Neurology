@@ -39,3 +39,18 @@ Added the fictional eye findings and explained why the recurrent heat-linked pat
 Notes 3, 4, 5, 6 and 19–20. The thermal explanation remains provisional for a new visual complaint.
 
 Rechecked the rendered case route and source dialogs after editing. Clinician sign-off remains pending.
+
+## 28 December 2026 · Expanded local manuscript
+
+Followed the impulse from steady ionic traffic through a paired clamp experiment and spatial decay to a population recording. Worked out why a faster signal and poorer visual function can coexist. Compared the field complaint with her own documented baseline.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 2249 | 4072 |
+| Figures | 7 | 9 |
+| Sources | 20 | 20 |
+| Investigations | 3 | 7 |
+
+Checked the rendered structure and the patient links with disclosures closed. The case route is unchanged. call → eye → cool → decision → callback.
+
+**Limits.** Single-fiber and human hyperthermia observations were checked at abstract level. Mixed scalp signals cannot quantify conduction block. No therapeutic temperature or new steroid recommendation follows. Clinical review remains pending.
