@@ -31,3 +31,18 @@ Separate section labels from the teaching questions. Each route goes from call t
 Verify that the ICU can perform or refer for structured assessments. A negative task study cannot rule out awareness.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 28 December 2026 · Expanded local manuscript
+
+Follow a command from sound through movement, compare dorsal and ventral injury, then test whether gaze can carry a dependable answer.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1572 | 4141 |
+| Figures | 5 | 9 |
+| Sources | 12 | 15 |
+| Investigations | 1 | 5 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** Additional papers checked at abstract level. Neither the exercise nor the chronic examination schedule sets a bedside threshold. Clinical review remains pending.

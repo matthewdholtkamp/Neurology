@@ -75,3 +75,29 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · A command effect without visible movement.** Counts among 104 patients. Detection occurred a median of four days after injury. The second bar includes anyone the method missed. (source 6)
 
 **fig5 · What earns a new entry in the chart?.** Invented observations. Six trials illustrate reproducibility and do not define a diagnostic cutoff. (sources 1, 8)
+
+## 28 December 2026 · Expanded local manuscript
+
+Checked the Fischer lesion controls and normative network separately. Recomputed 60/241, 43/112 and 69 missed task responses in Bodien, distinguished the Schnakers denominators and the Wannez reference, and labeled the probability exercise as hypothetical.
+
+### Sources added in this revision
+
+- 13. [Fischer et al. · 2016 · A human brain network derived from coma-causing brainstem lesions](https://pubmed.ncbi.nlm.nih.gov/27815400/) — Lesion controls and connectivity. The healthy network is a separate analysis. Abstract reviewed.
+- 14. [Schnakers et al. · 2009 · Diagnostic accuracy of the vegetative and minimally conscious state: clinical consensus versus standardized neurobehavioral assessment](https://pubmed.ncbi.nlm.nih.gov/19622138/) — Discordance between a team diagnosis and a structured exam. The denominators belong to the initial consensus groups. Abstract reviewed.
+- 15. [Wannez et al. · 2017 · The repetition of behavioral assessments in diagnosis of disorders of consciousness](https://pubmed.ncbi.nlm.nih.gov/28543735/) — Repeated examinations in chronic disorders of consciousness. The reference incorporated the best of six. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/consciousness.md#call) | 1, 2 |
+| [signal](../../docs/the-long-answer/consciousness.md#signal) | 3, 1, 2, 8 |
+| [mechanism](../../docs/the-long-answer/consciousness.md#mechanism) | 1, 8, 9, 5, 3, 2, 13 |
+| [travel](../../docs/the-long-answer/consciousness.md#travel) | 11, 3 |
+| [evidence](../../docs/the-long-answer/consciousness.md#evidence) | 4, 7, 6, 1, 10 |
+| [limit](../../docs/the-long-answer/consciousness.md#limit) | 6, 10, 1, 7, 8, 12, 14, 15, 2 |
+| [return](../../docs/the-long-answer/consciousness.md#return) | 1, 8, 12, 2 |
+| [callback](../../docs/the-long-answer/consciousness.md#callback) | 1, 2 |
+| [rounds](../../docs/the-long-answer/consciousness.md#rounds) | 1, 8, 3 |
+
+**Limits.** Additional papers checked at abstract level. Neither the exercise nor the chronic examination schedule sets a bedside threshold. Clinical review remains pending.
