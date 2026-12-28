@@ -31,3 +31,18 @@ Separate section labels from the teaching questions. Each route goes from call t
 Confirm local prognostication policy, medication clearance and access to technical SSEP review. Rejected a retracted background citation before packaging.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
+
+## 28 December 2026 · Expanded local manuscript
+
+Work the three clocks, derive the limits of averaging, compare conflicting functional endpoints and prepare a family update.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1456 | 4042 |
+| Figures | 5 | 9 |
+| Sources | 8 | 15 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** Additional cohort and pharmacology sources checked at abstract level. No drug is imputed to Bed 14. Quantitative imaging thresholds remain research examples. Clinical review remains pending.

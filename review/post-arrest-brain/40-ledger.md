@@ -73,3 +73,33 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · The same 56 people twice.** 56 ÷ 326 and 56 ÷ 194, rounded. The second question is about timing among those who eventually awoke. (source 3)
 
 **fig5 · What goes in the family update?.** Fictional recheck. A usable response on repeat cannot tell us whether it was present under yesterday’s artifact. (sources 2, 5)
+
+## 28 December 2026 · Expanded local manuscript
+
+Verified Thursday and Saturday intervals against AHA 2025. Checked registry denominators and thresholds, the two meanings of CPC 3, the prospective MRI analysis set and the SSEP and EEG cohorts. Recomputed the synthetic half-life and noise curves.
+
+### Sources added in this revision
+
+- 9. [Bauer et al. · 1995 · Prolonged sedation due to accumulation of conjugated metabolites of midazolam](https://pubmed.ncbi.nlm.nih.gov/7603229/) — Renal failure case series with drug levels and receptor binding. Abstract reviewed.
+- 10. [Westhall et al. · 2018 · Time to epileptiform activity and EEG background recovery are independent predictors after cardiac arrest](https://pubmed.ncbi.nlm.nih.gov/29933239/) — Time of background recovery in a blinded EEG substudy. Abstract reviewed.
+- 11. [Hirsch et al. · 2020 · Prognostic value of diffusion-weighted MRI for post-cardiac arrest coma](https://pubmed.ncbi.nlm.nih.gov/32269116/) — Prospective clinician-blinded diffusion imaging study. Note its six-month endpoint. Abstract reviewed.
+- 12. [Aalberts et al. · 2023 · Cortical somatosensory evoked potential amplitudes and clinical outcome after cardiac arrest: a retrospective multicenter study](https://pubmed.ncbi.nlm.nih.gov/37639017/) — SSEP agreement and the CPC split at ICU discharge. Abstract reviewed.
+- 13. [Lee et al. · 2022 · Late Awakening Is Common in Settings Without Withdrawal of Life-Sustaining Therapy in Out-of-Hospital Cardiac Arrest Survivors Who Undergo Targeted Temperature Management](https://pubmed.ncbi.nlm.nih.gov/34524155/) — Korean registry without withdrawal of life support. Awakening criteria and six-month CPC. Abstract reviewed.
+- 14. [Lilja et al. · 2015 · Cognitive function in survivors of out-of-hospital cardiac arrest after target temperature management at 33°C versus 36°C](https://pubmed.ncbi.nlm.nih.gov/25681466/) — Survivor testing and infarction controls in the TTM cognitive substudy. Abstract reviewed.
+- 15. [Nakstad et al. · 2020 · Late awakening, prognostic factors and long-term outcome in out-of-hospital cardiac arrest - results of the prospective Norwegian Cardio-Respiratory Arrest Study (NORCAST)](https://pubmed.ncbi.nlm.nih.gov/31926258/) — Prospective Norwegian cohort. The conditional outcome among those still unconscious. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/post-arrest-brain.md#call) | 1, 2 |
+| [signal](../../docs/the-long-answer/post-arrest-brain.md#signal) | 1, 2 |
+| [mechanism](../../docs/the-long-answer/post-arrest-brain.md#mechanism) | 1, 2, 3, 8, 9, 4, 5 |
+| [trace](../../docs/the-long-answer/post-arrest-brain.md#trace) | 4, 5, 2, 1, 12 |
+| [evidence](../../docs/the-long-answer/post-arrest-brain.md#evidence) | 3, 5, 2, 13, 15, 12, 14, 1 |
+| [limit](../../docs/the-long-answer/post-arrest-brain.md#limit) | 2, 6, 1, 7, 8, 10, 11 |
+| [return](../../docs/the-long-answer/post-arrest-brain.md#return) | 1, 2, 4, 5 |
+| [callback](../../docs/the-long-answer/post-arrest-brain.md#callback) | 1, 2 |
+| [rounds](../../docs/the-long-answer/post-arrest-brain.md#rounds) | 2, 4, 1 |
+
+**Limits.** Additional cohort and pharmacology sources checked at abstract level. No drug is imputed to Bed 14. Quantitative imaging thresholds remain research examples. Clinical review remains pending.
