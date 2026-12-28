@@ -12,6 +12,7 @@ theme:
 hooks:
   - tools/scutbook.py
   - tools/study.py
+  - tools/check_chapter.py
 
 plugins:
   - search

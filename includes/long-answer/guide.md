@@ -3,6 +3,21 @@
 
 **Write the callback first.** If the resident can explain what to do, why, what could change the answer and what remains unknown, the chapter has done its job. Use the [worksheet](review-template.md) as a working document. Keep the published chapter in the existing reader.
 
+### Use the bed 6 chapter as the editorial benchmark
+
+Write one chapter at a time. The [worked example](../../docs/the-long-answer/cerebral-autoregulation.md) follows an apparent pressure change through the hardware, the physics and the original observations. It asks which conclusion survives each challenge. Choose a sequence that fits this chapter’s actual problem. The resident needs a short route to the callback and a student needs enough material to reconstruct the argument.
+
+| Measure in the rendered reader | Usual range | Editorial test |
+|---|---:|---|
+| Teaching words | 4,000–7,000 | Cut repetition. Spend the space on the next physiological step or unresolved question. |
+| Distinct annotated sources | 15–30 | Trace the first report, the contrary result and the applicable guidance. Cite each where it earns its place. |
+| Figures in the body | 8–12 | Include an original result, a mechanism the reader can manipulate, a labeled measurement and a counterexample. A paragraph in a box earns no credit in editorial review. |
+| Optional investigations outside rounds | 4–8 | Each answers its own question with evidence, an argument and a consequence for the same patient. Keep urgent exceptions visible. |
+
+The upper ends are guides. Chapter 1 exceeds several. A lower count should expose a gap before the next draft. Never inflate a count with repeated explanations, unused papers, artificial subdivisions or decorative art. Read the main path with disclosures shut and the whole chapter with them open. Compare the last two revised chapters with the benchmark, then record your judgment and the remaining limits in the ledger. An unanswered research question is a legitimate finding.
+
+Use the chapter checker with `--depth` on the rendered file. The build checks new and revised chapters automatically. A frozen list identifies untouched older drafts during the sequential review. Remove each entry once revised. Do not add new exemptions. Run the source and reader checks below separately. Meeting the counts says nothing about the quality of a clinical inference.
+
 ### Before the first paragraph
 
 Copy [the chapter starter](chapter-template.md) into `docs/the-long-answer/SLUG.md`. Replace every prompt. Match the section IDs in the front matter, the headings and the patient links. Adapt titles and order to the reasoning. Use the [review worksheet](review-template.md) alongside it. Preserve one continuous chapter with a short route through the same patient.
@@ -85,3 +100,7 @@ After edits, rerun the checks and reread both routes. Record a concrete finding 
 Use the project’s [review folder convention](../../review/README.md). Keep working notes in the local review folder. Use an original, shareable claim ledger and changelog for the durable record. Keep copied source material and private notes out of the repository. Send the owner a local preview, the material corrections and unresolved questions. Publication is a separate decision.
 
 Reopen the relevant sources when a guideline, safety notice, trial, figure or linked protocol changes, or when readers flag an ambiguity. Recheck every occurrence affected, including search shortcuts and the teach-back answer. Record the date and scope of that check. Never advance the clinical review date on the strength of a technical test.
+
+### Counting and reporting
+
+The reader check counts expanded article text, headings, captions, rounds and glossary. It excludes the bibliography, scripts, controls, navigation labels and citation buttons. A counted investigation has its own question, at least 60 words beyond the summary and a source. Tables without interpretation, answers on rounds and nested disclosures cannot substitute for the four investigations. Inspect figures for substance and compare source identifiers for duplicate works even when their URLs differ. During this revision, remove the matching key from `tools/study-backlog.json` when a chapter passes. Build checks use the source files as well as the rendered output, so changing the reader’s HTML cannot hide an older manuscript’s status.

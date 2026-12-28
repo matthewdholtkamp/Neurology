@@ -4,6 +4,21 @@ Copy this worksheet into the local review folder as `20-findings.md`. Use the ex
 
 **Draft** [version and date] · **Sources checked through** [date and scope] · **Clinician review** [pending, or documented reviewer and scope]
 
+## Compare with Chapter 1 before starting the next chapter
+
+| Rendered measures | Original | Revision | What did the extra material explain? |
+|---|---:|---:|---|
+| Teaching words excluding bibliography and interface | | | |
+| Distinct cited works | | | |
+| Figures with captions and attribution | | | |
+| Sourced investigations outside rounds | | | |
+
+- Which unanswered question changed the direction of your investigation? Trace the first publication and its strongest challenge.
+- Which two figures do the most work? Predict each result before revealing the graphic. Verify the print fallback and explain why a reader needs both.
+- What belongs in another chapter? Cut repeated background. Read this chapter beside bed 6 and its two nearest predecessors. Flag unexplained drops in depth even if every minimum passes.
+- Follow the patient shortcut without opening any disclosure. Point to the time, next decision and exception. Read the full chapter separately and flag where the case disappears.
+- Record before and after counts, a substantive remaining uncertainty, and the source or review that would resolve it. Keep clinician status separate.
+
 ## The case in six lines
 
 1. The call in the caller’s words — [one question]
@@ -96,7 +111,7 @@ From the current source checkout, use the project environment and a new, separat
 ```sh
 python3 -m mkdocs build --strict -d ../NEW-PREVIEW
 python3 tools/lint_page.py --all --strict --no-baseline
-python3 tools/check_chapter.py ../NEW-PREVIEW/the-long-answer/CHAPTER-SLUG/index.html
+python3 tools/check_chapter.py --depth ../NEW-PREVIEW/the-long-answer/CHAPTER-SLUG/index.html
 ```
 
 The bedside linter skips the study body. The chapter checker checks the reader structure, patient links, figure labels and citation wiring. It cannot evaluate medical truth, readability or the correctness of a clinical action. Inspect the rendered pages yourself.

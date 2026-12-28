@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Read-only structural review of one or more rendered Long Answer chapters."""
 import argparse
+import hashlib
+import json
+import re
+from copy import deepcopy
 from collections import Counter
 from pathlib import Path
 from urllib.parse import unquote
@@ -93,14 +97,85 @@ def inspect_chapter(doc):
     return errors, info
 
 
+LIMITS = {"words": 4000, "figures": 8, "sources": 15, "investigations": 4}
+BACKLOG = Path(__file__).with_name("study-backlog.json")
+
+
+def teaching_words(node):
+    return sum(bool(re.search(r"\w", token)) for token in node.get_text(" ", strip=True).split())
+
+
+def depth(doc):
+    """Count teaching material once, including collapsed explanations and captions."""
+    article = deepcopy(doc.article)
+    cited = {"r" + item.get("data-ref", "") for item in article.select(".cite")}
+    links = {a["href"].rstrip("/") for a in article.select("#sources .ref h4 a[href]")
+             if a.find_parent(class_="ref").get("id") in cited}
+    figures = [fig for fig in article.select("figure") if fig.select_one("figcaption")
+               and fig.select_one(".cite, figcaption a[href]")]
+    investigations = []
+    for block in article.select("details"):
+        if block.find_parent("details") or block.find_parent(id=["rounds", "sources", "glossary"]):
+            continue
+        summary = block.find("summary")
+        if summary and block.select_one(".cite, a[href^='https://']"):
+            body = teaching_words(block) - teaching_words(summary)
+            if body >= 60:
+                investigations.append(summary.get_text(" ", strip=True))
+    for item in article.select("#sources,.sourcefoot,.end,.topic,.figtop,.headerlink,"
+                               ".continueCase,script,style,.cite,.act,button,svg,noscript"):
+        item.decompose()
+    return dict(words=teaching_words(article), figures=len(figures),
+                sources=len(links), investigations=len(set(investigations)))
+
+
+def gaps(counts):
+    return [f"{k} {counts[k]} below {n}" for k, n in LIMITS.items() if counts[k] < n]
+
+
+def fingerprint(root, slug):
+    stem = {"intracranial-pressure": "pressure"}.get(slug, slug)
+    paths = [root / "docs/the-long-answer" / (slug + ".md"),
+             root / "tools/study" / (stem + ".tsv"),
+             root / "tools/study" / (stem + "-figures.html")]
+    return hashlib.sha256(b"\0".join(p.read_bytes().replace(b"\r\n", b"\n")
+                                   for p in paths)).hexdigest()
+
+
+def on_post_build(config):
+    """Grandfather only unchanged manuscripts during the first editorial pass."""
+    from mkdocs.exceptions import PluginError
+    backlog = json.loads(BACKLOG.read_text(encoding="utf-8"))
+    issues = []
+    for path in sorted((Path(config.site_dir) / "the-long-answer").glob("*/index.html")):
+        slug = path.parent.name
+        if slug in backlog and fingerprint(BACKLOG.parents[1], slug) == backlog[slug]:
+            continue
+        doc = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
+        errors, _ = inspect_chapter(doc)
+        if doc.article:
+            errors.extend(gaps(depth(doc)))
+        if errors:
+            issues.append(slug + " — " + ", ".join(errors))
+    if issues:
+        raise PluginError("Review chapter depth and structure before release.\n" + "\n".join(issues))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("html", nargs="+", type=Path)
+    parser.add_argument("--depth", action="store_true", help="Enforce the editorial minimums")
+    args = parser.parse_args()
     failures = 0
-    for filename in parser.parse_args().html:
+    for filename in args.html:
         try:
             doc = BeautifulSoup(filename.read_text(encoding="utf-8"), "html.parser")
             errors, info = inspect_chapter(doc)
+            if doc.article:
+                counts = depth(doc)
+                info.append("Teaching material  " + ", ".join(f"{k} {v}" for k, v in counts.items()))
+                if args.depth:
+                    errors.extend(gaps(counts))
         except (OSError, UnicodeError) as exc:
             errors, info = [str(exc)], []
         print(filename)
