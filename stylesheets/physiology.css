@@ -51,3 +51,10 @@
   .plate .variant{margin:6px 0}
   .plate .variant .law,.plate .variant .result{padding:4px;margin:2px 0}
 }
+
+.caseMarker{display:none;pointer-events:none}
+@media screen{.caseMarker.selected{display:inline}}
+@media print{
+ .plate:has(.variant svg){break-inside:auto}
+ .plate .variant svg{max-width:17rem;margin-block:5px}
+}

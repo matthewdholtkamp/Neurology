@@ -7,15 +7,7 @@
 <text x="300" y="39" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Stationary target</text>
 <circle cx="300" cy="76" r="15" fill="#0c1c2b" stroke="#ff9e80" stroke-width="3"/>
 <circle cx="300" cy="76" r="6" fill="#ff9e80" stroke="none" stroke-width="2"/>
-<path d="M171 285Q130 349 199 410Q269 466 357 433Q442 403 448 303L474 259L441 250Q421 181 310 178Q210 180 171 285Z" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#142d42" />
-<circle cx="295" cy="230" r="35" fill="#c8dfed" stroke="none" stroke-width="2"/>
-<circle cx="289" cy="208" r="12" fill="#14344a" stroke="none" stroke-width="2"/>
-<path d="M295 230L300 76" stroke="#7ce1d1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
-<circle cx="391" cy="270" r="35" fill="#c8dfed" stroke="none" stroke-width="2"/>
-<circle cx="385" cy="248" r="12" fill="#14344a" stroke="none" stroke-width="2"/>
-<path d="M391 270L300 76" stroke="#7ce1d1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
-<path d="M153 204Q214 105 369 144" stroke="#ff9e80" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
-<path d="M440 271Q427 209 364 202" stroke="#7ce1d1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<g stroke-linejoin="round"><g transform="rotate(24 300 303)"><ellipse cx="300" cy="303" rx="138" ry="131" fill="#152d42"/><path d="M280 175L300 148L320 175" fill="none" stroke="#88adcb" stroke-width="3"/><path d="M280 177L300 149L320 177Z" fill="#152d42"/><path d="M278 175C146 190 115 416 290 434Q300 435 310 434C485 416 454 190 322 175" fill="none" stroke="#88adcb" stroke-width="3"/><ellipse cx="160" cy="311" rx="8" ry="21" fill="#88adcb"/><ellipse cx="440" cy="311" rx="8" ry="21" fill="#88adcb"/></g><circle cx="286" cy="217" r="33" fill="#c8dfed"/><path d="M286 217L300 76" fill="none" stroke="#7ce1d1" stroke-width="2" stroke-dasharray="6 6"/><circle cx="287.98" cy="197.1" r="11" fill="#14344a"/><circle cx="375" cy="257" r="33" fill="#c8dfed"/><path d="M375 257L300 76" fill="none" stroke="#7ce1d1" stroke-width="2" stroke-dasharray="6 6"/><circle cx="367.34" cy="238.52" r="11" fill="#14344a"/><path d="M165 197Q224 104 352 135" fill="none" stroke="#ff9e80" stroke-width="5" marker-end="url(#fire)"/><path d="M436 255Q426 223 377 216" fill="none" stroke="#7ce1d1" stroke-width="5" marker-end="url(#ice)"/></g>
 <text x="124" y="134" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Head right</text>
 <text x="472" y="179" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Eyes left</text>
 <text x="300" y="348" text-anchor="middle" fill="#ff9e80" font-size="26" font-weight="600" font-family="Helvetica,Arial,sans-serif">+150°/s</text>

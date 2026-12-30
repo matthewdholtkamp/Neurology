@@ -8,7 +8,7 @@
   function model(id, render) {
     const first = byId(id);
     if (!first) return;
-    const fig = first.closest('figure');
+    const fig = first.closest('.plate');
     const inputs = [...fig.querySelectorAll('input')];
     const update = () => {
       inputs.forEach(input => {
@@ -21,14 +21,22 @@
     update();
   }
 
+  // A comparison keeps the alternatives visible while marking the selected case.
+  function markCase(fig, index) {
+    fig.querySelectorAll('.caseMarker').forEach(marker => {
+      marker.classList.toggle('selected', Number(marker.dataset.case) === index);
+    });
+  }
+
   function choose(name, lessons, paint) {
     const group = document.querySelector('[data-switch="' + name + '"]');
     if (!group) return;
-    const fig = group.closest('figure');
+    const fig = group.closest('.plate');
     const buttons = [...group.querySelectorAll('button')];
     const update = i => {
       buttons.forEach((b, j) => b.setAttribute('aria-pressed', String(i === j)));
       fig.querySelector('.result').textContent = lessons[i];
+      markCase(fig, i);
       if (paint) paint(fig, i);
     };
     buttons.forEach((b, i) => b.addEventListener('click', () => update(i)));
@@ -41,6 +49,7 @@
     const panels = buttons.map(b => byId(b.getAttribute('aria-controls')));
     if (!buttons.length || panels.some(panel => !panel)) return;
     function select(index) {
+      markCase(group.closest('.plate'), index);
       buttons.forEach((b, i) => {
         b.setAttribute('aria-pressed', String(i === index));
         panels[i].hidden = i !== index;
