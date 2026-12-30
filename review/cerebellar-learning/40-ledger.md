@@ -100,3 +100,15 @@ Verified torque signs, modeled aftereffects, CT counts and the minimum gait/limb
 | [rounds](../../docs/the-long-answer/cerebellar-learning.md#rounds) | 7, 9, 3 |
 
 **Limits.** Mechanistic papers checked at abstract level. The surgical association is observational. Use current guideline and correction for decisions. No estimates of stroke probability from case-only series. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Who was holding her upright during the reach?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Two different motor problems | 3, 4 |
+| One shoulder, two possible commands | 13 |
+| Same signed miss at two destinations | 15 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

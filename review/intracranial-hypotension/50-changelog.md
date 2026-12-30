@@ -50,3 +50,11 @@ Use a water column, sinus contour and position-sensitive search to distinguish p
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** Added papers reviewed at abstract level. No patient-specific upright pressure or diagnostic probability is inferred. Timing of invasive studies belongs to the leak service. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Where can the fluid go without leaving a collection?**
+
+Her morning in two positions, Two different exits, What did the first spinal MRI sort?.
+
+Rendered chapter · 8 figures · 2 separate prose comparisons · 15 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

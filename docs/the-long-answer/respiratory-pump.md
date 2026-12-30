@@ -3,7 +3,7 @@ title: "Neuromuscular respiratory failure"
 description: "“His oxygen saturation is 98%. Why are you talking about intubating him?” Count the part of each breath that reaches functioning alveoli. Then listen to the cough."
 template: "physiology.html"
 number: "20"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "Neuromuscular respiratory failure"
 minutes: 23
 diagram: "respiratory-pump"
@@ -215,6 +215,8 @@ At seven the falling vital capacity and the lip leak deserve separate entries. H
 At 7:05 he is quieter. His respiratory rate has fallen to 20. The nurse has to suction him again. He is drowsier. An arterial sample drawn while help was arriving shows pH 7.28 and PaCO₂ 58 mm Hg. Saturation is still 98%.
 
 {{recheck}}
+
+After the airway is secured, ask whether weakness **led to** critical illness or **appeared during** it. [Compare the two ICU histories](guillain-barre.md#icu-weakness).
 
 His PaCO₂ of 58 was measured on nasal oxygen. He never started BiPAP. The drowsiness and retained secretions already made a mask unsafe. Flag altered sensitivity to neuromuscular blockers in MG for the airway team. [@1,11,13]
 

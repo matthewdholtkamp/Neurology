@@ -25,12 +25,12 @@
 </figure>
 
 <!-- block:venous -->
-<figure class="plate" id="figNUMBER">
-  <div class="figtop"><span>Fig. NUMBER</span><span>Interactive · Fick principle</span></div>
+<aside class="plate comparison" id="figNUMBER">
+  <div class="figtop"><span>Compare</span><span>Interactive · Fick principle</span></div>
   <h4>What left in the vein?</h4>
   <div class="switches" data-switch="venous" role="group" aria-label="Venous oxygen content"><button type="button" aria-pressed="true">Vein · 8 mL/dL</button><button type="button" aria-pressed="false">Vein · 6 mL/dL</button></div><div class="law">Artery · 12 mL/dL<br>Flow · 50 mL/100 g/min</div><div class="result" aria-live="polite">4 mL/dL removed. OEF 33%. CMRO₂ 2 mL O₂/100 g/min.</div>
-  <figcaption>Hold delivery at 6 mL O₂/100 g/min. At a venous content of 6 mL/dL, half the oxygen was extracted and use rises to 3. Assume steady state and a vein draining just this region. [@5,7]</figcaption>
-</figure>
+  <div class="panelSource">Hold delivery at 6 mL O₂/100 g/min. At a venous content of 6 mL/dL, half the oxygen was extracted and use rises to 3. Assume steady state and a vein draining just this region. [@5,7]</div>
+</aside>
 
 <!-- block:thresholds -->
 <figure class="plate" id="figNUMBER">
@@ -65,8 +65,10 @@
 <figure class="plate" id="figNUMBER">
 <div class="figtop"><span>Fig. NUMBER</span><span>Model · Venous mixing</span></div>
 <h4>Pool by the volume of blood that returns</h4>
+<svg class="labDrawing" role="img" aria-label="A local probe samples one small site. Mixed venous blood favors the better perfused source. Naming tests the functioning network." viewBox="0 0 340 198"><g transform="translate(96 83) scale(1.13)"><g transform="scale(1 1)"><path d="M-2 -39 C-11 -58 -39 -41 -39 -28 C-54 -19 -48 -2 -51 8 C-50 27 -34 48 -18 47 Q-8 53 -2 39Z" stroke="var(--mut)" stroke-width="1.3" fill="var(--tint)" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><path d="M-38 -28q13 8 16-1M-46 -1q17-9 23-4M-42 24q7-13 17-9M-32 40q8-13 16-8M-7 -10q-11 7-3 22" stroke="var(--hair)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/></g><g transform="scale(-1 1)"><path d="M-2 -39 C-11 -58 -39 -41 -39 -28 C-54 -19 -48 -2 -51 8 C-50 27 -34 48 -18 47 Q-8 53 -2 39Z" stroke="var(--mut)" stroke-width="1.3" fill="var(--tint)" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><path d="M-38 -28q13 8 16-1M-46 -1q17-9 23-4M-42 24q7-13 17-9M-32 40q8-13 16-8M-7 -10q-11 7-3 22" stroke="var(--hair)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/></g></g><ellipse cx="122" cy="64" rx="17" ry="17" fill="none" stroke="var(--warm)"/><ellipse cx="122" cy="64" rx="3" ry="3" fill="var(--warm)" stroke="none"/><path d="M111 50L138 20H180" stroke="var(--warm)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><text x="187" y="24" fill="var(--warm)" font-size="12" text-anchor="start" font-weight="700">Focal probe</text><text x="187" y="40" fill="var(--mut)" font-size="11.5" text-anchor="start" font-weight="500">One neighborhood</text><path d="M62 72Q54 138 99 151M142 97Q144 143 99 151L99 190" stroke="var(--teal)" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><path d="M95 141L179 101" stroke="var(--teal)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><path d="M179 101L175.011 106.752" stroke="var(--teal)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><path d="M179 101L172.02 100.471" stroke="var(--teal)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><text x="187" y="101" fill="var(--teal)" font-size="12" text-anchor="start" font-weight="700">Venous outflow</text><text x="187" y="117" fill="var(--mut)" font-size="11.5" text-anchor="start" font-weight="500">Weighted mixture</text><text x="184" y="159" fill="var(--ink)" font-size="12" text-anchor="start" font-weight="700">Naming a pen</text><text x="184" y="175" fill="var(--mut)" font-size="11.5" text-anchor="start" font-weight="500">Network function</text></svg>
+
 <div class="evidence"><div class="paired"><div><b>Simple average</b>(8 + 2) / 2 = 5 mL/dL. This would require equal contributions to the sample.</div><div><b>Mixed effluent</b>(50 × 8 + 10 × 2) / 60 = 7 mL/dL. Five of every six milliliters came from the better supplied region.</div></div></div>
-<figcaption>Fictional steady flows with a shared venous outlet. Multiplying concentrations by the corresponding flows before mixing conserves the amount of oxygen. [@4,5]</figcaption>
+<figcaption>Schematic sampling map. Probe placement is illustrative. The arithmetic below concerns venous oxygen content, not probe oxygen tension. Fictional steady flows with a shared venous outlet. Multiplying concentrations by the corresponding flows before mixing conserves the amount of oxygen. [@4,5]</figcaption>
 </figure>
 
 <!-- block:intervals -->

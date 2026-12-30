@@ -94,3 +94,16 @@ Checked displacement gain, frequency ratios, onset crossings, rounded validation
 | [rounds](../../docs/the-long-answer/tremor-oscillations.md#rounds) | 1, 3, 4 |
 
 **Limits.** New reports reviewed at abstract level. Network direction is modeled. Intracranial observations came from one patient. The observer threshold and spring plots are synthetic. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**What happens to the spectrum when the window includes the pause?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| His second attempt | 1, 2 |
+| Two recordings in the same trial | 3, 4 |
+| Choose which detail to lose | 3, 10 |
+| How close was the frequency to rest? | 16 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

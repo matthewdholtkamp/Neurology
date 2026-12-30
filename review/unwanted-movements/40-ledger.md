@@ -98,3 +98,17 @@ Checked neuron versus animal counts, the 27 lesion categories, 26 of 29 network 
 | [rounds](../../docs/the-long-answer/unwanted-movements.md#rounds) | 4, 1, 10, 12 |
 
 **Limits.** Added studies reviewed at abstract level. Surgical EEG and referral cohorts cannot assign individual probabilities. The motor channels and sodium values are fictional. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Which part of the network map is actually injured?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Three seconds in Bed 30 | 5, 10 |
+| Remove three units of inhibition from each | 6, 13 |
+| What counts as a subthalamic lesion? | 14 |
+| What does a mark on the page mean? | 7 |
+| How much does measured sodium change the estimate? | 11 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

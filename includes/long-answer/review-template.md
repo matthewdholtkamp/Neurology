@@ -10,7 +10,8 @@ Copy this worksheet into the local review folder as `20-findings.md`. Use the ex
 |---|---:|---:|---|
 | Teaching words excluding bibliography and interface | | | |
 | Distinct cited works | | | |
-| Figures with captions and attribution | | | |
+| Visual figures with captions and attribution | | | |
+| Prose comparisons, outside the figure count | | | |
 | Sourced investigations outside rounds | | | |
 
 - Which unanswered question changed the direction of your investigation? Trace the first publication and its strongest challenge.
@@ -83,6 +84,8 @@ Log search terms, sources consulted, date, contrary findings, corrections and ac
 | | | | | |
 
 ## Challenge every figure
+
+Record one observation a reader can make with the caption hidden. Confirm the cited original panel, orientation, axes, rights, normal comparator, and which portions were drawn or simulated. Check missing data, control states and print output. Count text-only panels separately. Describe one changed finding after the initial intervention and what the resident should report on the second call.
 
 | Figure and intended lesson | Source or model, permission and units | Input changed and controls held fixed | Independent expected values vs observed | Label, placement or accessibility fix |
 |---|---|---|---|---|

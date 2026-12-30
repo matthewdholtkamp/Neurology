@@ -2,7 +2,7 @@
 title: Intracranial pressure and the Monro–Kellie doctrine
 description: "A new fixed pupil with an ICP of 18. The history and mechanics of compensation, the limits of a single probe and three different questions about taking off the bone flap."
 template: intracranial-pressure.html
-updated: "28 December 2026"
+updated: "30 December 2026"
 aliases: [Monro Kellie, Monro-Kellie doctrine, Monro Kellie hypothesis, pressure volume curve, intracranial compliance]
 study_sections:
   - {id: call, label: The overnight call, short: ICU call, group: At the bedside}
@@ -169,6 +169,14 @@ Early in systole, blood is entering faster than it leaves. Intracranial blood vo
 Read one heartbeat from left to right. **P1** is the early percussion peak, **P2** the tidal peak and **P3** the later dicrotic peak. Which one is tallest? Switch to the merged waveform and try again. [@17]
 
 {{pulse}}
+
+### The squiggle shrank. Should we be pleased?
+
+Imagine a second bed with a fluid-coupled ventricular catheter. The monitor in bed 4 measures at the parenchymal probe tip. Only one of these patients has a column of fluid between the ventricle and this particular pressure sensor. Cover the answer and choose the strip you would hesitate to interpret. [@17,20]
+
+{{tracecheck}}
+
+On the phone, report which device produced the trace, the drain configuration and what the patient was doing. An acute change in consciousness or a new fixed pupil still gets an immediate response. Bed 4 has already supplied the reason to call. [@1,2,20]
 
 A rising P2 relative to P1 can accompany reduced compensatory reserve. The peaks can merge. The arterial pulse, vascular tone and recording system all influence the shape. There’s no conversion factor from “P2 looks enormous” to milliliters of remaining reserve. [@16,17]
 

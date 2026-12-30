@@ -16,7 +16,7 @@ Write one chapter at a time. The [worked example](../../docs/the-long-answer/cer
 
 The upper ends are guides. Chapter 1 exceeds several. A lower count should expose a gap before the next draft. Never inflate a count with repeated explanations, unused papers, artificial subdivisions or decorative art. Read the main path with disclosures shut and the whole chapter with them open. Compare the last two revised chapters with the benchmark, then record your judgment and the remaining limits in the ledger. An unanswered research question is a legitimate finding.
 
-Use the chapter checker with `--depth` on the rendered file. The build checks new and revised chapters automatically. A frozen list identifies untouched older drafts during the sequential review. Remove each entry once revised. Do not add new exemptions. Run the source and reader checks below separately. Meeting the counts says nothing about the quality of a clinical inference.
+Use the chapter checker with `--depth` on the rendered file. The build checks every rendered chapter. Run the source and reader checks below separately. Meeting the counts says nothing about the quality of a clinical inference.
 
 ### Before the first paragraph
 
@@ -82,6 +82,14 @@ Use question headings. Finish each major detour with a sentence about the origin
 Use dry American humor after the useful point. Aim it at a teaching habit, a study design or the machinery of medicine. Leave patients, urgent instructions and uncertainty alone. If a joke requires explanation, it has already had a generous trial.
 
 ### 4. Make the figure do clinical work
+
+Count 8–12 substantive illustrations. Keep text comparisons separate in an \`aside.comparison\` with a \`.panelSource\`. Two paragraphs, a switch between two paragraphs, a table of recommendations or an equation alone cannot meet the illustration minimum. The build recognizes images, plotted values and named drawing surfaces. An editor must still check the content.
+
+- Start with the finding that would be hard to recognize from prose. Show the source recording or a licensed figure where possible. If drawing it yourself, distinguish original measurements, reconstructions and simulated signals in the caption. Give the figure or panel locator with the source.
+- At the original experiment, ask what the reader would point to before revealing the interpretation. Use consistent axes, orientation and units across conditions. Mark missing samples explicitly. A plausible curve through unmeasured time is still invented.
+- At the hardest decision, give the nearest competing explanation the same observations. Change one condition, then return to the patient after the apparent success. What could still go wrong? Link directly to the next bedside question.
+- Prefer a joke that exposes a questionable assumption. Cut any sentence that simply announces how peculiar the patient is.
+- Review each control with keyboard, touch, reduced motion and print. Require a text equivalent. A slider, image enlargement or two nearly identical drawings never earns a second figure.
 
 Use a real image with credit, rights and accessible description when anatomy matters. Distinguish the teaching image from the fictional patient. Identify measured, redrawn and simulated data. Include axes, scale, units, assumptions and a way to read the result without manipulating a control.
 

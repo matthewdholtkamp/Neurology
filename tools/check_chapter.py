@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 """Read-only structural review of one or more rendered Long Answer chapters."""
 import argparse
-import hashlib
-import json
 import re
 from copy import deepcopy
 from collections import Counter
@@ -83,6 +81,11 @@ def inspect_chapter(doc):
             errors.append(f"Figure {n} needs a caption.")
         if not fig.select_one(".cite, figcaption a[href]"):
             errors.append(f"Check source or model attribution on figure {n}.")
+        if not has_visual(fig):
+            errors.append(f"Figure {n} needs a drawing or data display. Use a comparison for prose.")
+    for panel in article.select("aside.comparison"):
+        if not panel.select_one(".panelSource .cite,.panelSource a[href]"):
+            errors.append("A comparison needs its own source or model attribution.")
     for node in article.select("img, svg[role=img]"):
         desc = "alt" if node.name == "img" else "aria-label"
         if not node.get(desc, "").strip() and not node.get("aria-labelledby"):
@@ -98,11 +101,21 @@ def inspect_chapter(doc):
 
 
 LIMITS = {"words": 4000, "figures": 8, "sources": 15, "investigations": 4}
-BACKLOG = Path(__file__).with_name("study-backlog.json")
 
 
 def teaching_words(node):
     return sum(bool(re.search(r"\w", token)) for token in node.get_text(" ", strip=True).split())
+
+
+def has_visual(fig):
+    """An actual illustration or plotted comparison. Switches and prose alone do not count."""
+    if fig.select_one("img[alt],canvas[aria-label],svg[role=img] path,svg[role=img] rect,"
+                      "svg[role=img] circle,svg[role=img] polyline,svg[role=img] ellipse,"
+                      ".plot svg[role=img],.measure i,.amount i,.budget-bar,.trialbar,"
+                      ".lumens .cross,.pipe .water,.catbar"):
+        return True
+    # Named drawing surfaces populated by the interactive chapter scripts.
+    return bool(fig.select_one("#levelpic,#arteriole,#pressure-plot,#pulse-plot"))
 
 
 def depth(doc):
@@ -111,7 +124,7 @@ def depth(doc):
     cited = {"r" + item.get("data-ref", "") for item in article.select(".cite")}
     links = {a["href"].rstrip("/") for a in article.select("#sources .ref h4 a[href]")
              if a.find_parent(class_="ref").get("id") in cited}
-    figures = [fig for fig in article.select("figure") if fig.select_one("figcaption")
+    figures = [fig for fig in article.select("figure") if has_visual(fig) and fig.select_one("figcaption")
                and fig.select_one(".cite, figcaption a[href]")]
     investigations = []
     for block in article.select("details"):
@@ -126,31 +139,19 @@ def depth(doc):
                                ".continueCase,script,style,.cite,.act,button,svg,noscript"):
         item.decompose()
     return dict(words=teaching_words(article), figures=len(figures),
-                sources=len(links), investigations=len(set(investigations)))
+                comparisons=len(article.select("aside.comparison")), sources=len(links), investigations=len(set(investigations)))
 
 
 def gaps(counts):
     return [f"{k} {counts[k]} below {n}" for k, n in LIMITS.items() if counts[k] < n]
 
 
-def fingerprint(root, slug):
-    stem = {"intracranial-pressure": "pressure"}.get(slug, slug)
-    paths = [root / "docs/the-long-answer" / (slug + ".md"),
-             root / "tools/study" / (stem + ".tsv"),
-             root / "tools/study" / (stem + "-figures.html")]
-    return hashlib.sha256(b"\0".join(p.read_bytes().replace(b"\r\n", b"\n")
-                                   for p in paths)).hexdigest()
-
-
 def on_post_build(config):
-    """Grandfather only unchanged manuscripts during the first editorial pass."""
+    """Enforce the same review checks on every rendered chapter."""
     from mkdocs.exceptions import PluginError
-    backlog = json.loads(BACKLOG.read_text(encoding="utf-8"))
     issues = []
     for path in sorted((Path(config.site_dir) / "the-long-answer").glob("*/index.html")):
         slug = path.parent.name
-        if slug in backlog and fingerprint(BACKLOG.parents[1], slug) == backlog[slug]:
-            continue
         doc = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
         errors, _ = inspect_chapter(doc)
         if doc.article:

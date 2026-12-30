@@ -46,3 +46,11 @@ Separate delayed charging from lost current, reinterpret a changing compound res
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** New records checked at abstract level. Synthetic waveforms are not electrodiagnostic cutoffs. Product administration, exchange and airway decisions remain with the treating teams. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Did weakness bring him to intensive care or develop there?**
+
+The chart and the patient.
+
+Rendered chapter · 8 figures · 2 separate prose comparisons · 18 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

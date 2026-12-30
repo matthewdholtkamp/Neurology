@@ -50,3 +50,11 @@ Trace the hand from resonance and prior movement through network recordings, det
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** New reports reviewed at abstract level. Network direction is modeled. Intracranial observations came from one patient. The observer threshold and spring plots are synthetic. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**What happens to the spectrum when the window includes the pause?**
+
+His second attempt, Two recordings in the same trial, Choose which detail to lose, How close was the frequency to rest?.
+
+Rendered chapter · 8 figures · 3 separate prose comparisons · 16 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

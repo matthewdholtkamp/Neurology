@@ -129,6 +129,8 @@ Imagine a choice between getting a cup now at considerable effort and getting it
 
 {{ball}}
 
+{{brake}}
+
 <details class="dig" markdown="1">
 <summary>What happens if the target refuses to wait?</summary>
 

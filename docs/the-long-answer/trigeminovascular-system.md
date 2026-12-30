@@ -3,7 +3,7 @@ title: "Migraine and the trigeminovascular system"
 description: "“If it’s a migraine, why does her hair hurt?” Trace the pain from a meningeal afferent to a perfectly innocent ponytail."
 template: "physiology.html"
 number: "24"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "Migraine and the trigeminovascular system"
 minutes: 22
 diagram: "trigeminovascular-system"
@@ -65,6 +65,8 @@ Start above her eyebrow and follow a sensory fiber in the ophthalmic division ba
 The interesting page shows the central terminations. A neuron receiving input from the dura can also receive input from tissues in the neck. There are two consequences. A discharge arriving farther upstream may be difficult to attribute to one of its possible origins. And activity in one input can change how vigorously a second input drives that same neuron. The first helps explain referral. The second supplies a mechanism by which a tolerable contact becomes painful as an attack progresses. [@3,5,16]
 
 {{shared}}
+
+Her watchband is a useful objection. Its sensory fibers enter well below this relay. A wider change in processing needs consideration. If instead she draws a moving zigzag before the headache, [map the visual field first](migraine-aura.md). A single attack can ask two different anatomy questions. [@3,4,16,17]
 
 <details class="dig" markdown="1">
 <summary>Can you tell convergence from a change in excitability?</summary>

@@ -3,7 +3,7 @@ title: "How do we know the brain is dead?"
 description: "“He just moved his arm. Are you sure?” Where a movement can start and when a determination must stop."
 template: "physiology.html"
 number: "15"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "How do we know the brain is dead?"
 minutes: 23
 diagram: "neurologic-death"
@@ -57,6 +57,8 @@ What the brain normally contributes includes continuous adjustment of excitabili
 Predict what each observation changes. The question is whether the determination may proceed.
 
 {{model}}
+
+**Which stop can an ancillary study address?** Wait out significant drug effect and meet the temperature requirements first. If the origin of the movement remains uncertain, or a required component cannot safely be assessed, complete the evaluation to the fullest extent possible. Only if everything assessable is consistent with death by neurologic criteria should the team proceed to an accepted ancillary test under local policy. Evidence of brain-mediated activity ends the determination. For orientation, compare the [different questions asked by eye movement tests](vestibulo-ocular-reflex.md#slow-phase). [@1,2]
 
 This is different from [predicting recovery after cardiac arrest](post-arrest-brain.md). A very poor forecast, prolonged coma or extensive injury on imaging cannot substitute for the determination of death. [@1,6]
 

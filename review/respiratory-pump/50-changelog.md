@@ -46,3 +46,11 @@ Rearrange the dead space equation, separate load from endurance and reproduce th
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** Additional physiologic and clinical studies at abstract level with equation section reviewed. Thieben remains abstract only. No calculation delays support or sets a universal intervention threshold. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**His respiratory rate fell. Did his ventilation improve?**
+
+Separate strength from endurance, Which load increased?, Which number just fell by 30%?, One recorded volume, two denominators, A falling respiratory rate.
+
+Rendered chapter · 9 figures · 1 separate prose comparisons · 20 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

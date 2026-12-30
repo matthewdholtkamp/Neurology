@@ -46,3 +46,11 @@ Reconstruct the witnessed turn, contrast cardiac triggering with respiratory eff
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** ADULT US teaching only. Newly added journal sources checked at abstract level. The interpretation exercises cannot conduct an examination. Institutional protocol, qualified examiner and applicable law govern. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Which findings pause the evaluation, and which end it?**
+
+Two descriptions of the same event, Change the observation, Two possible inputs converge on the same motor pool, Two ways to be wrong at the ventilator, Two superficially reassuring sets of numbers.
+
+Rendered chapter · 8 figures · 1 separate prose comparisons · 17 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

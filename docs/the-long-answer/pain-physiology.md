@@ -3,7 +3,7 @@ title: "The physiology of pain"
 description: "“His foot has a pulse. Why does his leg hurt this much?” The pulse answers a question about a large vessel. The muscle has a smaller problem."
 template: "physiology.html"
 number: "22"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "The physiology of pain"
 minutes: 22
 diagram: "pain-physiology"
@@ -117,6 +117,8 @@ The obvious candidate for pain in working muscle used to be whatever metabolite 
 Pollak and colleagues asked human volunteers to describe what they felt when exposed locally to combinations of those metabolites in muscle. Lower combinations evoked sensations described as fatigue. At higher levels, ache became prominent. At the high end the reported ache could increase without a corresponding increase in perceived fatigue. In the separate comparisons the individual substances alone were remarkably unimpressive. [@15]
 
 {{mixture}}
+
+Trace the muscle input to the dorsal horn. Local inhibition changes how strongly a projection neuron responds. Many ascending fibers cross in the cord and continue in the opposite anterolateral system. The volunteers could tell us when aching began. They could hardly be expected to identify which synapse had changed. [Now substitute a shirt seam for the muscle input](neuropathic-pain.md#brush-gain). [@6,7,8,15]
 
 <details class="dig" markdown="1">
 <summary>Did the volunteers actually lose muscle strength?</summary>

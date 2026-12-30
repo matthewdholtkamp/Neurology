@@ -3,7 +3,7 @@ title: "Why intracranial hypotension causes headaches"
 description: "“Her opening pressure was normal. Can she still have a CSF leak?” Ask what happens between getting out of bed and finishing breakfast."
 template: "physiology.html"
 number: "25"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "Why intracranial hypotension causes headaches"
 minutes: 22
 diagram: "intracranial-hypotension"
@@ -135,6 +135,8 @@ This matters when somebody proposes repeating the measurement under better condi
 A ventral dural tear can let fluid collect outside the thecal sac. On whole-spine MRI a spinal longitudinal extradural collection, usually abbreviated SLEC, helps select how to image the leak. The fluid can travel several levels. The longest puddle is under no obligation to identify the hole. [@1,5]
 
 {{exits}}
+
+Go back to the [volume budget in Chapter 2](intracranial-pressure.md). If the missing fluid went directly into a vein, why would a search for a puddle outside the dura have to find anything? [@1,7]
 
 Schievink and colleagues reported a CSF-venous fistula in this setting in 2014. The important shift was anatomical. Looking solely for an extradural lake systematically misses a route that empties into a moving stream. A specialist team chooses the side, timing and study based on prior imaging and treatment response. [@6,7]
 

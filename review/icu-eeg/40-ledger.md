@@ -138,3 +138,14 @@ ACNS seizure versus IIC classification is separate from duration. Two seven-minu
 | [rounds](../../docs/the-long-answer/icu-eeg.md#rounds) | 1, 2, 8 |
 
 **Limits.** The baseline pause is fictional. The diagnostic consensus has a different purpose from a treatment outcome trial. The population in the Salzburg study cannot generate a post-arrest probability. Prior source and correction limits stand. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Is the shoulder moving with the EEG discharge?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Can you tell when the shoulder moved? | 1, 2, 3, 4 |
+| Two channels share one electrode | 4, 5 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

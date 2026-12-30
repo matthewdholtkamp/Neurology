@@ -3,7 +3,7 @@ title: "Reflexes, muscle tone and spinal shock"
 description: "“His legs are flaccid and areflexic. How can this be a spinal cord injury?” Why a knee jerk can disappear with its entire circuit still in place."
 template: "physiology.html"
 number: "17"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "Reflexes, muscle tone and spinal shock"
 minutes: 22
 diagram: "spinal-shock"
@@ -132,6 +132,17 @@ That inference needs the first unit to report input to the second reasonably wel
 The bedside hammer has a calibration problem. We never know how much spindle input it bought us. Electrical stimulation lets the laboratory change which part of the pathway gets tested. Predict which response could survive a failure of afferent transmission. [@4,5]
 
 {{entry}}
+
+### Move the injury up. Keep the legs the same.
+
+| Ask now | Thoracic cord | High cervical cord |
+| --- | --- | --- |
+| Can the patient ventilate and cough? | Diaphragm drive is generally spared. Loss of abdominal drive can weaken cough. | Diaphragm drive itself may fail. Assess ventilation and cough immediately. |
+| Spinal shock | Quiet leg reflexes can fit. | The arms may join the legs. |
+| Neurogenic shock | An upper thoracic injury can interrupt sympathetic control. | Hypotension with relative bradycardia is a concern. Evaluate for bleeding at either level. |
+| Sacral sparing | Test sacral sensation and voluntary contraction when feasible. | Same examination. Silent leg reflexes cannot classify completeness. |
+
+**A patient can have both kinds of shock.** One belongs on the reflex exam, the other on the hemodynamic assessment. [Follow the respiratory mechanics](respiratory-pump.md) while the spine team evaluates the injury. [@1,3,7,15,18]
 
 Ellrich and colleagues moved the stimulus down the tibial nerve toward the ankle. The direct muscle response came **earlier**, while the reflex came **later**. The direct impulse had a shorter trip to the foot. The sensory volley now had farther to travel to reach the cord before the return trip even began. One small adjustment changed two latencies in opposite directions. [@12]
 

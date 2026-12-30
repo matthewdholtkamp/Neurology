@@ -98,3 +98,16 @@ Verified the attack-day circumference comparisons, not side-to-side estimates, a
 | [rounds](../../docs/the-long-answer/trigeminovascular-system.md#rounds) | 1, 6, 7, 8 |
 
 **Limits.** New records reviewed at abstract level. Animal convergence, regional imaging and treatment response are distinct evidence. No threshold determines when a prescription becomes futile. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**How far can one shared relay explain her tenderness?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Put the symptom on her clock | 4, 5 |
+| Two experiments at the same recording site | 16 |
+| What could each instrument see? | 17 |
+| Change the comparator | 6, 7 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

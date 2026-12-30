@@ -54,3 +54,11 @@ Rebuilt the pressure threshold argument around a replication. Worked the local c
 Checked the rendered structure and the patient links with disclosures closed. The case route is unchanged. call → scan → gradient → surgery → callback.
 
 **Limits.** Used guideline sections, indexed abstracts and selected article text. No direct pressure measurement next to the lesion is assumed. The point of comparison is prediction versus intervention. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Is the pulse smaller because the patient improved, or because the line stopped working?**
+
+Which pulse can you trust?.
+
+Rendered chapter · 9 figures · 3 separate prose comparisons · 33 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

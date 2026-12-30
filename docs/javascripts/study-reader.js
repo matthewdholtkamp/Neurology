@@ -3,8 +3,26 @@
 'use strict';
 const $ = id => document.getElementById(id);
 const all = selector => [...document.querySelectorAll(selector)];
+
+// Each illustrated comparison works independently. Unenhanced HTML includes all views.
+all('.labSet').forEach(set=>{
+  const controls=set.querySelector('.labTabs');
+  const buttons=[...controls.querySelectorAll('button')];
+  const frames=[...set.querySelectorAll('.labFrame')];
+  if (!buttons.length || buttons.length!==frames.length) return;
+  function show(index){
+    frames.forEach((frame,i)=>{
+      frame.hidden=i!==index;
+      buttons[i].setAttribute('aria-pressed',String(i===index));
+    });
+  }
+  buttons.forEach((button,i)=>button.addEventListener('click',()=>show(i)));
+  show(0);
+  set.classList.add('isReady');
+  controls.hidden=false;
+});
 // Return a model to the worked example without losing the reader's place.
-all('figure.plate').forEach(fig=>{
+all('.plate').forEach(fig=>{
   if (!fig.querySelector('.dial, #csf, #volume-step, #drain-height')) return;
   const inputs=[...fig.querySelectorAll('input[type=range]')];
   const reset=document.createElement('button');
@@ -17,7 +35,7 @@ all('figure.plate').forEach(fig=>{
     fig.querySelector('[data-mode] button')?.click();
     inputs[0].dispatchEvent(new Event('input',{bubbles:true}));
   };
-  fig.querySelector('figcaption').before(reset);
+  fig.querySelector('figcaption,.panelSource').before(reset);
 });
 const els=all('article > section'),navlinks=all('.toc a');
 let mark=-1;

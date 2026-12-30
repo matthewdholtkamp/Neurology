@@ -2,7 +2,7 @@
 title: "The ischemic penumbra and collateral circulation"
 description: "“The core is 78 mL. Should I cancel the transfer?” An M1 occlusion, some very late contrast and a trial criterion still answering the phone years after enrollment closed."
 template: "physiology.html"
-updated: "28 December 2026"
+updated: "30 December 2026"
 number: "05"
 headline: "The ischemic penumbra"
 minutes: 22
@@ -291,6 +291,16 @@ Very few participants in an exploratory SELECT2 analysis had minimal penumbra. T
 **Receiving handoff.** Confirm timing again on arrival. Repeat the exam, review images and hemodynamics and go directly through the receiving team’s EVT pathway. In this case the team proceeds with thrombectomy. After reperfusion document the angiographic result, new exam and ordered pressure range. If reperfusion succeeds (mTICI 2b–3), **do not target systolic BP below 140 mm Hg for the first 72 hours** absent another indication. This warning concerns active lowering. A spontaneously lower pressure does not need to be raised on this basis. New decline warrants immediate assessment for hemorrhage, reocclusion and [swelling](cerebral-edema.md#call). An open artery is one outcome. Whether she can speak is another. [@1]
 
 [Return to the original call](#call) · [Open the stroke pathway](../stroke/index.md#reperfusion-step-2-endovascular-thrombectomy-lvo)
+
+### The artery was open. Why did she stop speaking again? {#after-evt}
+
+**Treat a new deficit as an emergency.** Reactivate the stroke and procedural teams immediately. Recheck the exam, airway, glucose and pressure, establish the last reliable exam and obtain emergency repeat brain and vascular assessment per protocol. Evaluate for bleeding, reocclusion and swelling while the team reviews procedural details. [@1]
+
+For a second call, suppose she could name a pen after reperfusion. Twenty minutes later she cannot name it or lift the right arm. Someone reads you the final angiographic grade. Ask what time that picture was taken. [@1,22]
+
+{{secondcall}}
+
+Bring the two clocks back together. What was the vessel doing when the operator finished, and what is it doing now? What occupied the bright tissue on the repeat scan? A useful callback gives the last good examination, time of decline and what the team is doing to resolve both questions. [@1,22]
 
 ## Change the report on rounds {#rounds}
 

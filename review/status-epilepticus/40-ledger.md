@@ -139,3 +139,17 @@ Recomputed the Shinnar mixture as 1−S(t+1)/S(t) using means 3.6 and 31 minutes
 | [rounds](../../docs/the-long-answer/status-epilepticus.md#rounds) | 1, 3, 10, 16, 17, 2 |
 
 **Limits.** Original RAMPART and ESETT results and the dose audit were consulted. No new age-subgroup result relies on the unresolved correction. The pediatric survival curve is for explanation only. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**The convulsion stopped at 01:26. What is still getting worse?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Where the multiplication stops | 13, 14 |
+| Which clock starts at 01:26? | 16, 17 |
+| What kept changing after 01:26? | 16, 17, 19 |
+
+Added [Sánchez Fernández, Goodkin and Scott (2019)](https://pubmed.ncbi.nlm.nih.gov/30170734/). Physiological review of convulsive status. Systemic effects include cardiorespiratory instability and temperature disturbance. The case traces are illustrative.
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

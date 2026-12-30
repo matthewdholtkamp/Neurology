@@ -3,7 +3,7 @@ title: "How peripheral nerves fail — Guillain-Barré syndrome"
 description: "“His lumbar puncture is normal. Can we rule it out?” What a protein assay misses at a failing node of Ranvier."
 template: "physiology.html"
 number: "18"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "How peripheral nerves fail — Guillain-Barré syndrome"
 minutes: 22
 diagram: "guillain-barre"
@@ -162,6 +162,18 @@ What exactly has changed since the man climbed the stairs yesterday? He has gone
 The modified respiratory model uses the short interval between first weakness and admission, bulbar palsy, neck flexion and hip flexion. Some of those items are available even when the patient's lips cannot seal around a mouthpiece. They supply information about tempo and distribution that a single vital capacity reading does not contain. In our case we still lack formal grades for two of the movements. Inventing them to finish a score would be an unusually literal way to introduce a prediction error. [@13]
 
 {{resp}}
+
+### Who was weak before the ICU? {#icu-weakness}
+
+A second patient has survived septic shock. The sedatives are off and he cannot lift his legs or come off the ventilator. Find the last documented normal exam. In Bed 18, weakness brought him to the hospital. In the next bed it may have developed during critical illness.
+
+| Question | Bed 18 · suspected GBS | New weakness during critical illness |
+| --- | --- | --- |
+| Sensation | Paresthesias can precede weakness. Motor variants can spare sensation. | Distal loss suggests a neuropathic component. Pure myopathy generally spares sensation. |
+| Autonomic clues | Watch for rhythm and pressure swings. | Sepsis and pressors complicate interpretation. Review drugs and the whole course. |
+| What could repeat testing add? | Early studies may be nondiagnostic. Look for evolving nerve abnormalities. | Low motor responses can occur in either ICU neuropathy or myopathy. Reduced sensory responses favor neuropathy. Edema and technical factors interfere. Both processes can coexist. |
+
+A third pattern, **fatigable ocular and bulbar weakness with preserved sensation**, points toward the [neuromuscular junction](neuromuscular-junction.md). None of these distinctions buys extra time if [airway protection or ventilation](respiratory-pump.md) is failing. Keep the GBS risk estimate in its own population. [@1,2,13,18]
 
 <details class="dig" markdown="1">
 <summary>Does an area under the curve of 0.84 mean an 84% chance of intubation?</summary>

@@ -95,3 +95,17 @@ Recalculated receptor density reciprocals and the simplified friction model. Rec
 | [rounds](../../docs/the-long-answer/sensory-coding.md#rounds) | 6 |
 
 **Limits.** New records reviewed at abstract level. The key example uses static mechanics and fictional tasks. The cursor experiment supplies no prognosis for focal stroke. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Why can the locksmith feel the key and still need to watch his hand?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| One hand, two answers | 3, 4 |
+| How much skin belongs to the average unit? | 10 |
+| Change the information available | 3, 4, 5, 6 |
+| Keep the stimuli identical | 6 |
+| Keep the right hand and foot findings fixed | 3, 9 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

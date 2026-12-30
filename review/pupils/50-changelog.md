@@ -46,3 +46,11 @@ Reconstruct the first fifteen seconds, distinguish a weak input from a damaged i
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** New article records reviewed at abstract level. Historical dissection intervals cannot predict current individual risk. No pharmacologic test is used to delay imaging. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Which pupil failed to change in the dark?**
+
+Measure the gap twice, Watch only the right pupil, Two ways to get a poor direct response on the left.
+
+Rendered chapter · 8 figures · 2 separate prose comparisons · 15 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

@@ -94,3 +94,15 @@ Checked heat-pain subgroups, the separate ophthalmic study, the eight-study pool
 | [rounds](../../docs/the-long-answer/neuropathic-pain.md#rounds) | 6, 2 |
 
 **Limits.** New source checks at abstract level. The thermal cohorts cannot choose treatment for an individual. The trial dose context is not a titration instruction. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Why does a moving seam hurt in a patch with sensory loss?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Keep the shirt identical | 3, 5, 6 |
+| One experiment further | 5 |
+| Which skin seemed likely to respond? | 16 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

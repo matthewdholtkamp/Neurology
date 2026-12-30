@@ -2,7 +2,7 @@
 title: "Who decided five minutes is status epilepticus?"
 description: "“Do we have to wait for the IV?” Why an injection in the thigh can beat an IV drug that works faster, and which clock to watch once the jerking stops."
 template: "physiology.html"
-updated: "28 December 2026"
+updated: "30 December 2026"
 number: "09"
 headline: "The five-minute rule"
 minutes: 22
@@ -250,6 +250,14 @@ The jerking stopped four minutes into the load. The prescribed infusion finishes
 ACNS consensus suggests considering continuous EEG if alertness shows no clear improvement within ten minutes, or impairment persists more than thirty minutes after visible seizure activity ends. **Use it sooner when concerned.** Here the ten-minute interval runs from 01:26. The team is already acting. [@16]
 
 {{recovery}}
+
+### Somebody stopped the wrong clock
+
+{{system}}
+
+In this alternate course, movement stopped while ventilation worsened. Reassess and support the airway and ventilation immediately, check circulation, temperature, glucose and relevant labs, and account for the drugs just given. Arrange urgent EEG in parallel. A motionless arm cannot sign off on either gas exchange or electrical seizure control. [@3,16,17,19]
+
+[Read the next tracing with the ICU team](icu-eeg.md#call).
 
 <details class="dig" markdown="1">
 <summary>What if the EEG starts after the event we’re trying to time?</summary>

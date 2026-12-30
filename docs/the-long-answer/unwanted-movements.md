@@ -147,6 +147,10 @@ Suppose all three new sheets include a small patch of putamen. That patch earns 
 
 {{sheets}}
 
+### Which image belongs to the patient? {#injury-map}
+
+The structural mask comes from the patient’s scan. The correlation map borrows other people’s data. A shared point can suggest a useful circuit to investigate. It cannot show the [timing of discharge in this man’s pallidum](basal-ganglia.md). [@7]
+
 <details class="dig" markdown="1">
 <summary>Would a large, well-connected region win this contest every time?</summary>
 

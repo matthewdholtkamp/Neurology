@@ -50,3 +50,11 @@ Connect the cafeteria tray to joint torques, prediction errors and prism washout
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** Mechanistic papers checked at abstract level. The surgical association is observational. Use current guideline and correction for decisions. No estimates of stroke probability from case-only series. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Who was holding her upright during the reach?**
+
+Two different motor problems, One shoulder, two possible commands, Same signed miss at two destinations.
+
+Rendered chapter · 8 figures · 4 separate prose comparisons · 18 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

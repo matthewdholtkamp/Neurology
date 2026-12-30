@@ -193,3 +193,15 @@ Active at 60 mm Hg, 115 µm. Fully relaxed, 196 µm. This comparison does not fi
 ## Most important challenge
 
 Verify the transducer reference and the patient’s response before treating a derived index as a goal. Bed 6 has no direct measurement of whole-brain flow.
+
+## Illustrated teaching review · 30 December 2026
+
+**Which pressure experiment followed the same subject?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Lassen and Harper study designs | 2, 9, 47 |
+
+Added [A. Murray Harper (1966)](https://pubmed.ncbi.nlm.nih.gov/5926462/). Methods and discussion. Within-animal pressure reduction under different respiratory conditions. The diagram is a comparison of experimental designs.
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

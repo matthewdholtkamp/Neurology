@@ -56,3 +56,11 @@ Added a worked change in reference flow, the competing errors behind a perfusion
 Checked the rendered structure and the patient links with disclosures closed. The case route is unchanged. call → cta-case → map-case → trial → callback.
 
 **Limits.** Used indexed results and guideline recommendations. The two masks are invented for geometric reasoning. Processing depends on the package and the article does not estimate a personal treatment effect. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**She could name the pen after thrombectomy. Why can’t she name it now?**
+
+Where did the missing twelve milliliters go?, She was speaking in the recovery room.
+
+Rendered chapter · 9 figures · 1 separate prose comparisons · 22 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

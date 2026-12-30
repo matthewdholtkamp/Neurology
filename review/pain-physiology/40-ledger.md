@@ -94,3 +94,16 @@ Verified the mean versus diastolic definitions, known-pressure experiment, sampl
 | [rounds](../../docs/the-long-answer/pain-physiology.md#rounds) | 2, 5, 3 |
 
 **Limits.** No animal threshold transferred to fracture care. Measurement errors are illustrative. Added studies checked through indexed records and the accessible correction text. No invented decision interval. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Can the foot have a pulse while the muscle is in danger?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| The leg at 2 p.m. | 1, 3 |
+| Two ways to lose the same margin | 2, 3 |
+| One vessel can be open with very little flow | 11, 16 |
+| What did the volunteers report? | 6, 15 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

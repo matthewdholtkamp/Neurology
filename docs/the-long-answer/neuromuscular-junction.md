@@ -3,7 +3,7 @@ title: "The neuromuscular junction and its remarkably small margin for error"
 description: "“She was fine this morning. Now she can barely swallow.” A single muscle fiber either fires or it doesn’t. How does a whole swallow fade?"
 template: "physiology.html"
 number: "19"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "The neuromuscular junction and its remarkably small margin for error"
 minutes: 23
 diagram: "neuromuscular-junction"
@@ -116,6 +116,10 @@ Fambrough and colleagues used radiolabeled alpha-bungarotoxin to estimate acetyl
 Repetitive stimulation asks a different question. If fewer muscle fibers fire on later stimuli, the compound muscle action potential can fall. Which muscle you record from and which patients you enroll substantially change the yield. [@5,9]
 
 {{study}}
+
+{{train}}
+
+**Now turn over the requisition.** In this example she took pyridostigmine before testing. Document dose timing because treatment can change the decrement. Ask which symptomatic muscles were sampled and whether the setup stayed stable. A reassuring hand study cannot clear her to swallow. Review the [published stimulation series](https://pmc.ncbi.nlm.nih.gov/articles/PMC10756823/) beside these invented sweeps, then go back to her voice and [ability to clear secretions](respiratory-pump.md). For weakness that began after days in intensive care, [revisit the chronology](guillain-barre.md#icu-weakness). [@2,9,17,21]
 
 For example, a first compound muscle action potential (CMAP) of 8 mV and a later one of 7 mV give (8 − 7) ÷ 8 = 12.5% decrement. That is an amplitude change in one illustrative recording. The 46% bar asks how many patients in the study crossed the chosen cutoff. Mixing the two percentages produces a very confident and completely unusable EMG report. [@5]
 

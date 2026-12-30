@@ -46,3 +46,11 @@ Recruit ten neurons, move the stimulating electrode, interpret sacral sparing an
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** New studies reviewed at abstract level. Case classification requires a valid full standardized examination. No individualized pressure order or walking forecast is supplied. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**What changes if the same flaccid legs follow a higher injury?**
+
+First examination after stabilization, One illustrative neuron, same +8 mV input, Move the entry point.
+
+Rendered chapter · 8 figures · 2 separate prose comparisons · 18 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

@@ -2,7 +2,7 @@
 title: "Cerebral edema and the blood–brain barrier"
 description: "“Should we get her sodium to 155 first?” A hemisphere is running out of room. Follow the water from a swollen cell to the operating room."
 template: "physiology.html"
-updated: "28 December 2026"
+updated: "30 December 2026"
 number: "03"
 headline: "Cerebral edema"
 minutes: 21
@@ -97,6 +97,8 @@ Even a beautifully blue brain won’t tell you **where along the route the dye s
 Trace the two ways a large molecule could cross the capillary lining. Then compare the diagram with [the original electron micrographs](https://pmc.ncbi.nlm.nih.gov/articles/PMC2107213/).
 
 {{wall}}
+
+{{tracer}}
 
 The **endothelium** is the lining in contact with blood. Tight junctions restrict passage *between* cells. Tiny packets called vesicles can carry material *through* a cell, a process called transcytosis. Healthy brain endothelium keeps that traffic remarkably low. Astrocyte endfeet and other neighbors help maintain this specialized lining. The endfeet are on the tissue side. A tracer stopping at one seam tells us little about transport through the rest of the wall. [@5,6,14]
 
@@ -195,6 +197,8 @@ Start with a membrane that lets water through but holds back a solute. Extra par
 Keep the concentration difference fixed. Let the membrane become less selective.
 
 {{osm}}
+
+Before the next order, ask which compartment still maintains that separation and what happened to circulation and renal function after the last dose. [Compare saline and mannitol at the bedside](../neurocritical-care/increased-icp.md#hypertonic-saline-vs-mannitol-the-choice-nudge-saline-first). [@2]
 
 **That is not a predicted fall in intracranial pressure (ICP).** Actual water flux also depends on pressure opposing movement, available surface, water permeability and how long the gradient lasts. A serum sodium reports one ion on one side. Multiplying 155 minus 147 by 19.3 would produce an impressively precise answer to a question we didn’t ask. [@13,14]
 

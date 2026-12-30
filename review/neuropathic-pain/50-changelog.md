@@ -50,3 +50,11 @@ Map three symptoms independently, challenge the mirror control and work backward
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** New source checks at abstract level. The thermal cohorts cannot choose treatment for an individual. The trial dose context is not a titration instruction. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Why does a moving seam hurt in a patch with sensory loss?**
+
+Keep the shirt identical, One experiment further, Which skin seemed likely to respond?.
+
+Rendered chapter · 8 figures · 2 separate prose comparisons · 16 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

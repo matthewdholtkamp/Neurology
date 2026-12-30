@@ -3,7 +3,7 @@ title: "How the brain constructs sensation"
 description: "“He feels me touching his hand. Why does he keep dropping the keys?” Detection, position and object recognition can part company in a single hand."
 template: "physiology.html"
 number: "21"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "How the brain constructs sensation"
 minutes: 22
 diagram: "sensory-coding"
@@ -132,6 +132,10 @@ The dorsal column fibers from the leg enter below those from the hand. They trav
 Now add a third territory. Does the right cheek also feel different? A lesion confined to the cervical dorsal column needs an accomplice to explain a new facial deficit. A lesion at a higher level might involve neighboring projections from the trigeminal system. Test each region separately and ask about the timing of each change. Longstanding numb feet in a patient with a newly clumsy hand have a perfectly respectable claim to a separate diagnosis. [@3,8,9]
 
 {{crossings}}
+
+### Borrow the motor map {#shared-route}
+
+Place a lesion in the right cervical dorsal columns. Which hand needs visual supervision? The right. Move it to the left medial lemniscus and the answer stays the same. Add right hand weakness and [trace the descending fibers](corticospinal-tract.md) too. Does the proposed lesion extend far enough to reach both pathways? Watching the key can help him compensate in either location. It cannot tell us which side of the crossing was injured. [@3,9]
 
 ### What exactly did he fail to recognize?
 

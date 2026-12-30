@@ -103,3 +103,17 @@ Recomputed 7/10 recruitment, −4 and +3.3 ms latency changes, the paired unit d
 | [rounds](../../docs/the-long-answer/spinal-shock.md#rounds) | 3, 8, 1 |
 
 **Limits.** New studies reviewed at abstract level. Case classification requires a valid full standardized examination. No individualized pressure order or walking forecast is supplied. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**What changes if the same flaccid legs follow a higher injury?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| First examination after stabilization | 3 |
+| One illustrative neuron, same +8 mV input | 4, 5, 10 |
+| Move the entry point | 4, 5, 12 |
+
+Added [Berlowitz et al. (2016)](https://pubmed.ncbi.nlm.nih.gov/28270863/). Effects of injury level on ventilation, abdominal muscle function and cough.
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

@@ -94,3 +94,17 @@ Recomputed the triangle areas, travel, tap accuracy, dose interval and treatment
 | [rounds](../../docs/the-long-answer/bradykinesia.md#rounds) | 1, 4, 5 |
 
 **Limits.** New movement studies checked at abstract level. The button and torque examples are teaching models. The chart study remains limited to its reported endpoint. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**What did the count of ten taps miss?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Two hands each complete ten cycles | 1 |
+| The denominator that disappeared | 3 |
+| A moving deadline changes the reach | 16 |
+| Which burst starts the reach and which slows it? | 2 |
+| Two different delays by 11 a.m. | 6, 7, 9 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

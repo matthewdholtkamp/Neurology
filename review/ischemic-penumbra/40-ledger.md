@@ -150,3 +150,16 @@ Campbell Results compared 98 slabs from 54 people against diffusion imaging and 
 | [rounds](../../docs/the-long-answer/ischemic-penumbra.md#rounds) | 1, 10 |
 
 **Limits.** Used indexed results and guideline recommendations. The two masks are invented for geometric reasoning. Processing depends on the package and the article does not estimate a personal treatment effect. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**She could name the pen after thrombectomy. Why can’t she name it now?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Where did the missing twelve milliliters go? | 9, 10, 15 |
+| She was speaking in the recovery room | 1, 22 |
+
+Added [Iida et al. (2020)](https://pubmed.ncbi.nlm.nih.gov/37502615/). Small post-thrombectomy dual-energy CT series. Iodine distribution and subsequent bleeding were assessed separately. This cannot establish a universal diagnostic rule.
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

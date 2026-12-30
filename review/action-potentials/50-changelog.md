@@ -54,3 +54,11 @@ Followed the impulse from steady ionic traffic through a paired clamp experiment
 Checked the rendered structure and the patient links with disclosures closed. The case route is unchanged. call → eye → cool → decision → callback.
 
 **Limits.** Single-fiber and human hyperthermia observations were checked at abstract level. Mixed scalp signals cannot quantify conduction block. No therapeutic temperature or new steroid recommendation follows. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Where does the impulse disappear when the fiber warms?**
+
+One voltage, different currents, Can the next node fire?, Predict the response beyond the damaged segment, A smaller peak with all four inputs present.
+
+Rendered chapter · 9 figures · 1 separate prose comparisons · 20 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

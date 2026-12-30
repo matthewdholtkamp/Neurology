@@ -46,3 +46,11 @@ Connect receptor and sodium channel loss to repetitive failure, derive jitter an
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** Added literature at abstract level. Synthetic examples are not diagnostic thresholds. Drug management and airway timing require individualized care. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**What can the hand electrode tell us about her swallowing?**
+
+Two junctions deliver 12 mV, Which muscle did the electrode interrogate?.
+
+Rendered chapter · 8 figures · 3 separate prose comparisons · 21 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

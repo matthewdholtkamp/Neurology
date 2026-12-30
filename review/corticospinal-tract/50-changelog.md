@@ -46,3 +46,11 @@ Follow the cabinetmaker from overlapping pontine and capsular anatomy to a force
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** New records checked at abstract level. Simulated spike counts and ratios are didactic. No pathway-specific diagnosis, prognosis or individual therapy cutoff follows. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Where does the tract to the weak right hand cross?**
+
+Map the deficit before naming the structure, What else fits in the lesion?, Keep the right hand weak. Move the lesion..
+
+Rendered chapter · 8 figures · 2 separate prose comparisons · 16 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

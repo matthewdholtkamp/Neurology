@@ -3,7 +3,7 @@ title: "The injured brain after cardiac arrest"
 description: "“It’s been 72 hours. What can I tell the family?” Three clocks and a cortical signal small enough to disappear into the noise."
 template: "physiology.html"
 number: "14"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "The injured brain after cardiac arrest"
 minutes: 23
 diagram: "post-arrest-brain"
@@ -105,6 +105,18 @@ On the recording below, “Rechts” means right. The two upper traces show the 
 The repeated peaks occur at similar times in the two runs. That agreement is more persuasive than a single sharp deflection picked out of background noise. This image shows one side and does not establish the quality of every required recording site. Ask to see both sides, the peripheral controls and the reproducibility of each peak. [@2,4,5]
 
 {{model}}
+
+### What could we use on Thursday? {#evidence-clock}
+
+For the cooled adult in this case, the outcome below is **poor functional status at three months or later**. These are windows for interpreting particular findings under the Neurocritical Care Society guideline. Order diagnostic tests when needed. [@1,2,4,5]
+
+| Finding and clock | What must be true | What takes it off the table |
+| --- | --- | --- |
+| Both N20s absent ≥48 h after ROSC | Both peripheral and cervical responses present. Repeatable recordings. | Noise could hide a signal. That is today’s problem. |
+| Diffuse loss of gray–white distinction with sulcal effacement on CT ≥48 h after ROSC | Bilateral cortex and deep gray matter across territories | Motion, beam hardening or a focal infarct alone |
+| Suppression or burst suppression on EEG ≥72 h after rewarming here | Adequate recording without relevant confounding | Residual sedation, hypothermia or a major metabolic disturbance |
+
+The first finding, if valid, is rated reliable. The latter two are moderately reliable. **None stands alone.** The lab can repeat the noisy test today. The family discussion can also happen today. A firm prediction has to wait for the clocks, clearance and agreement between modalities. [@1,2]
 
 The Neurocritical Care Society guideline considers bilateral absence of N20 at least **48 hours after return of spontaneous circulation (ROSC)** a reliable poor-outcome predictor when peripheral and cervical responses are preserved and the recording is interpretable. The recommendation is weak, with moderate-quality evidence. AHA 2025 gives this finding Class 2b when combined with other tests. That timestamp belongs to the predictor. It does not move the family meeting clock forward. A present N20 proves even less in the other direction. Transmission through this pathway alone cannot demonstrate awareness. [@1,2]
 

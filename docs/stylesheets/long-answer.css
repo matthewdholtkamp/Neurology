@@ -429,3 +429,28 @@ details.evidence > summary {color:var(--teal);padding-block:15px}
 
 .shelf h2[id]{scroll-margin-top:80px}
 .shelf h3{overflow-wrap:anywhere}
+
+/* Illustrations stay inline at phone widths. Print and no-script show every state. */
+.labDrawing{display:block;width:100%;height:auto;max-width:31rem;margin:16px auto;font-family:var(--sans);font-variant-numeric:tabular-nums}
+.labFrame{border-bottom:1px solid var(--hair);margin:10px 0}
+.labSet.isReady .labFrame>b{display:none}
+.labRead{color:var(--ink);margin:8px auto 16px;line-height:1.55}
+.labTabs{display:flex;gap:5px;flex-wrap:wrap;padding:5px;background:var(--tint);border-radius:9px;margin:12px 0}
+.labTabs button{flex:1 1 auto;padding:8px 10px;font-weight:600;min-height:44px;border-radius:6px;font-size:14px}
+.labTabs button[aria-pressed=true]{background:var(--teal);color:var(--paper)}
+.labTabs button:focus-visible{outline-offset:1px}
+.labAnswer{margin:12px 0}
+.labAnswer summary{cursor:pointer;color:var(--teal);font-weight:650}
+.comparison.plate{border:0;border-radius:0;border-left:3px solid var(--teal);background:var(--tint);margin:22px 0;padding:14px 17px}
+.comparison .figtop span:first-child{color:var(--teal)}
+.comparison .panelSource{margin-top:10px;font:13.5px/1.52 var(--sans);color:var(--mut)}
+@media print{
+ .labTabs{display:none!important}
+ .labSet.isReady .labFrame>b,.labSet .labFrame[hidden]{display:block!important}
+ .labFrame,.labDrawing{break-inside:avoid}
+ .labDrawing{max-width:24rem}
+ .plate:has(.labSet){break-inside:auto}
+}
+
+.labTabs[hidden]{display:none}
+.plate[id],#harper-design{scroll-margin-top:6rem}

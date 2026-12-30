@@ -56,3 +56,11 @@ Added montage subtraction, a moving-hour timeline and an explicit comparator for
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → classification → response → telstar → future → callback.
 
 **Limits.** The baseline pause is fictional. The diagnostic consensus has a different purpose from a treatment outcome trial. The population in the Salzburg study cannot generate a post-arrest probability. Prior source and correction limits stand. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Is the shoulder moving with the EEG discharge?**
+
+Can you tell when the shoulder moved?, Two channels share one electrode.
+
+Rendered chapter · 9 figures · 2 separate prose comparisons · 16 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

@@ -133,3 +133,13 @@ Kety and Schmidt derivation explains tracer uptake divided by integrated arteria
 | [rounds](../../docs/the-long-answer/oxygen-delivery.md#rounds) | 1, 3, 2 |
 
 **Limits.** Indexed Results and selected methods were used. The models assume steady flow and do not estimate a regional oxygen value in bed 12. Neither policy comparison assigns a rescue transfusion for a new focal deficit. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Can a reassuring venous sample explain his new aphasia?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Pool by the volume of blood that returns | 4, 5 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

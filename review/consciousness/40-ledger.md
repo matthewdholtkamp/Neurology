@@ -101,3 +101,17 @@ Checked the Fischer lesion controls and normative network separately. Recomputed
 | [rounds](../../docs/the-long-answer/consciousness.md#rounds) | 1, 8, 3 |
 
 **Limits.** Additional papers checked at abstract level. Neither the exercise nor the chronic examination schedule sets a bedside threshold. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Can he follow the command without moving his hand?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Change one link in the exam | 1, 8 |
+| One MRI report, two very different conversations | 5, 8, 13 |
+| What happens after the first response? | 11 |
+| What did a standardized examination uncover? | 14 |
+| What earns a new entry in the chart? | 1, 8 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

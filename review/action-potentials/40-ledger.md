@@ -129,3 +129,16 @@ Model checks at one millimeter give exp(−0.5)=0.607 and exp(−2)=0.135. A pic
 | [rounds](../../docs/the-long-answer/action-potentials.md#rounds) | 3, 1, 4, 6, 9 |
 
 **Limits.** Single-fiber and human hyperthermia observations were checked at abstract level. Mixed scalp signals cannot quantify conduction block. No therapeutic temperature or new steroid recommendation follows. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Where does the impulse disappear when the fiber warms?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| One voltage, different currents | 6, 9 |
+| Can the next node fire? | 11, 12, 15 |
+| Predict the response beyond the damaged segment | 11, 15 |
+| A smaller peak with all four inputs present | 17 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

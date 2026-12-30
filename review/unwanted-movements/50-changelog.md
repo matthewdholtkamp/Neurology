@@ -50,3 +50,11 @@ Follow a spilled cup through pallidal recordings, human lesion distributions, su
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** Added studies reviewed at abstract level. Surgical EEG and referral cohorts cannot assign individual probabilities. The motor channels and sodium values are fictional. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Which part of the network map is actually injured?**
+
+Three seconds in Bed 30, Remove three units of inhibition from each, What counts as a subthalamic lesion?, What does a mark on the page mean?, How much does measured sodium change the estimate?.
+
+Rendered chapter · 8 figures · 4 separate prose comparisons · 18 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

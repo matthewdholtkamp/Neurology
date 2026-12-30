@@ -103,3 +103,15 @@ Recomputed the CSF unit conversion and four pairs of Hegen proportions, the over
 | [rounds](../../docs/the-long-answer/guillain-barre.md#rounds) | 2, 3, 1, 5 |
 
 **Limits.** New records checked at abstract level. Synthetic waveforms are not electrodiagnostic cutoffs. Product administration, exchange and airway decisions remain with the treating teams. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Did weakness bring him to intensive care or develop there?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| The chart and the patient | 1, 2, 3 |
+
+Added [Shepherd et al. (2017)](https://pubmed.ncbi.nlm.nih.gov/28042370/). ICU-acquired weakness, clinical distinctions, overlap and limitations of sensory and motor studies.
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

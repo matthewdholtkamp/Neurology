@@ -108,3 +108,17 @@ Checked the 7.8 L/min compensation, three pressure sums, tension-time example, s
 | [rounds](../../docs/the-long-answer/respiratory-pump.md#rounds) | 8, 9, 3 |
 
 **Limits.** Additional physiologic and clinical studies at abstract level with equation section reviewed. Thieben remains abstract only. No calculation delays support or sets a universal intervention threshold. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**His respiratory rate fell. Did his ventilation improve?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Separate strength from endurance | 1, 9, 11 |
+| Which load increased? | 3, 9, 11, 20 |
+| Which number just fell by 30%? | 12 |
+| One recorded volume, two denominators | 1, 5, 11, 14 |
+| A falling respiratory rate | 1, 9 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

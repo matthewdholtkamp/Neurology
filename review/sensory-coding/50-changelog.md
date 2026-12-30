@@ -50,3 +50,11 @@ Follow the key from skin to grip, limb position, tactile identification and atte
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** New records reviewed at abstract level. The key example uses static mechanics and fictional tasks. The cursor experiment supplies no prognosis for focal stroke. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Why can the locksmith feel the key and still need to watch his hand?**
+
+One hand, two answers, How much skin belongs to the average unit?, Change the information available, Keep the stimuli identical, Keep the right hand and foot findings fixed.
+
+Rendered chapter · 8 figures · 1 separate prose comparisons · 15 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

@@ -46,3 +46,11 @@ Work the three clocks, derive the limits of averaging, compare conflicting funct
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** Additional cohort and pharmacology sources checked at abstract level. No drug is imputed to Bed 14. Quantitative imaging thresholds remain research examples. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**What can this team actually tell the family on Thursday?**
+
+Thursday at noon, Read from the wrist toward the brain, Locate the same 38 people twice.
+
+Rendered chapter · 8 figures · 1 separate prose comparisons · 15 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

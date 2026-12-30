@@ -102,3 +102,16 @@ Integrated the triangular impulse and verified 7.5°, 4.5° and 3°. Checked den
 | [rounds](../../docs/the-long-answer/vestibulo-ocular-reflex.md#rounds) | 1, 2, 4 |
 
 **Limits.** New sources checked at abstract level. Figures use synthetic kinematics and published aggregate estimates. No treatment cutoffs or diagnostic guarantees inferred from them. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Are you watching the slow phase or the quick return?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| What the trained examiner saw | 1, 7 |
+| Which part of the movement are you naming? | 2, 17 |
+
+Added [Tarnutzer, Shaikh and Zee (2026)](https://pubmed.ncbi.nlm.nih.gov/41835076/). Review of ocular motor and vestibular findings during unconsciousness. The response depends on arousal and the level of dysfunction.
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

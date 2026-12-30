@@ -173,6 +173,8 @@ Imagine a neuron that fires ten times in a second. Distribute the spikes one eve
 
 {{spikes}}
 
+Imagine two competing actions each receiving ten inhibitory spikes. One target gets a long pause just as its excitatory input arrives. The other receives a spike at that instant. Which channel would you predict to be easier to recruit? Now look at the [lesion maps in Bed 30](unwanted-movements.md#injury-map). They cannot tell you which cell paused. [@8,14]
+
 The problem gets worse when several cells converge. If all of them fire together there may be a large transient followed by a shared pause. Spread their spikes evenly across the second and a target can receive almost continuous inhibition. An investigator averaging the spike counts of every cell will report that absolutely nothing happened. The time structure of the population is a different measurement from its mean activity. [@8,12]
 
 <details class="dig" markdown="1">

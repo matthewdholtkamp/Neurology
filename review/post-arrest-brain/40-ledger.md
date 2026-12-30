@@ -103,3 +103,15 @@ Verified Thursday and Saturday intervals against AHA 2025. Checked registry deno
 | [rounds](../../docs/the-long-answer/post-arrest-brain.md#rounds) | 2, 4, 1 |
 
 **Limits.** Additional cohort and pharmacology sources checked at abstract level. No drug is imputed to Bed 14. Quantitative imaging thresholds remain research examples. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**What can this team actually tell the family on Thursday?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Thursday at noon | 1, 2 |
+| Read from the wrist toward the brain | 1, 2, 4 |
+| Locate the same 38 people twice | 13 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

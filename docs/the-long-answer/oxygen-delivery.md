@@ -2,7 +2,7 @@
 title: "Cerebral metabolism, oxygen delivery and ischemic thresholds"
 description: "“His sat is 100%. Why can’t he name a pen?” A delayed deficit after aneurysm repair and a request to transfuse to 10."
 template: "physiology.html"
-updated: "28 December 2026"
+updated: "30 December 2026"
 number: "04"
 headline: "Cerebral oxygen delivery"
 minutes: 21
@@ -161,6 +161,8 @@ There’s a fairly substantial technical difficulty with the numerator. We would
 Give two equal pieces of brain the same arterial oxygen content of 12 mL/dL. Let one receive 50 mL of blood per minute and return blood with a content of 8. The other gets only 10 and returns blood with a content of 2. Which tissue gets more votes in the jugular sample?
 
 {{mixing}}
+
+Suppose his local probe looks reassuring while his language worsens. Draw a circle around the tissue that sensor actually samples. Does it include the region you are worried about? Go back to the exam and investigate the change urgently. Even a perfect global average would still give the low-flow territory the smallest vote. [@1,4,5,11]
 
 The low-flow piece is extracting five sixths of what arrives. Its neighbor extracts one third. If flow to the struggling piece falls further, it contributes *even less* to the outflow used to judge its welfare. With no outflow at all it could be the sickest tissue in the head and submit a completely blank ballot. [@4,5,18]
 

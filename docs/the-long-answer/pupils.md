@@ -3,7 +3,7 @@ title: "The pupils and the machinery behind them"
 description: "“One pupil is bigger. Which one is abnormal?” Turn the lights down and watch which eye falls behind."
 template: "physiology.html"
 number: "12"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "The pupils and the machinery behind them"
 minutes: 22
 diagram: "pupils"

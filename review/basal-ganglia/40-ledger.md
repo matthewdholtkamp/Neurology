@@ -95,3 +95,16 @@ Checked the human and primate denominators, the two six-month outcome scales and
 | [rounds](../../docs/the-long-answer/basal-ganglia.md#rounds) | 1, 2 |
 
 **Limits.** Added abstracts and existing source notes. The cartoon rates do not specify human treatment targets. Preserve the verified medication schedule. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**How many hours could he actually use this morning?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Count the inhibitory synapses | 2, 3 |
+| What does lifting inhibition accomplish? | 2, 8 |
+| Two experiments, two verbs | 4, 5 |
+| Count function and extra movement separately | 13 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

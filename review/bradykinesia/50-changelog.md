@@ -50,3 +50,11 @@ Follow the shirt from fingertip excursion through elbow torque, reach selection,
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** New movement studies checked at abstract level. The button and torque examples are teaching models. The chart study remains limited to its reported endpoint. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**What did the count of ten taps miss?**
+
+Two hands each complete ten cycles, The denominator that disappeared, A moving deadline changes the reach, Which burst starts the reach and which slows it?, Two different delays by 11 a.m..
+
+Rendered chapter · 9 figures · 2 separate prose comparisons · 16 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

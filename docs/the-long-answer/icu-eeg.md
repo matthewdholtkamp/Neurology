@@ -2,7 +2,7 @@
 title: "Reading the ICU EEG and the ictal–interictal continuum"
 description: "“The report says 1.5 Hz. Do you want propofol?” The difference between changing the tracing and treating a seizure."
 template: "physiology.html"
-updated: "28 December 2026"
+updated: "30 December 2026"
 number: "10"
 headline: "The ICU EEG"
 minutes: 22
@@ -50,6 +50,10 @@ A **montage** is the arrangement of electrode comparisons on the screen. A bipol
 
 Keep the first electrode constant. Change the voltage at the second electrode.
 
+{{synchronize}}
+
+Now try the same subtraction with a single pair of values.
+
 {{montage}}
 
 This is why the raw tracing matters. The scalp sees a spatially weighted sum of currents, including synchronized synaptic inputs in aligned cortical cells. [Chapter 7](seizure-dynamics.md#network) showed why a field signal and recruitment of local neurons can disagree. Even a perfectly functioning scalp recording can miss a small or deep seizure. [@3,4]
@@ -82,6 +86,8 @@ The American Clinical Neurophysiology Society (ACNS) chose **more than 2.5 Hz** 
 Here are three instantaneous scalp voltages relative to an arbitrary common reference. Let F3 be −20 microvolts, C3 be −80 and P3 be −30. In a longitudinal bipolar montage the first displayed channel is F3 minus C3, or +60. The next is C3 minus P3, or −50. Draw negative upward, as many EEG systems do. One line goes down and the next goes up. We have manufactured a phase reversal at C3 with a pencil. [@4,5]
 
 {{montagemath}}
+
+Hide the labels on the [bedside EEG examples](../presentation/eeg.md#eeg-examples). Find the shared electrode and the onset of each event. Ask the nurse to mark the movement on video. If a sharp deflection begins with a shoulder contraction, inspect channels less affected by muscle and review the seconds before movement. A change in montage can expose contamination. It cannot by itself establish the cause of his movements. [@1,2,4,5]
 
 The opposing deflections locate an extremum of the *sampled potential field* along that chain. A very focal cortical source, the orientation of a more distant source and a troublesome electrode at C3 have quite different clinical implications. They can all make the two channels disagree rather vigorously. Before assigning a focus, ask whether neighboring electrodes show a plausible field, compare another montage and inspect the raw recording around the event. [@3,4,5]
 

@@ -56,3 +56,11 @@ Separated the clocks for onset, access, delivery, response and EEG. Added a cond
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → clock → iv → load → after → callback.
 
 **Limits.** Original RAMPART and ESETT results and the dose audit were consulted. No new age-subgroup result relies on the unresolved correction. The pediatric survival curve is for explanation only. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**The convulsion stopped at 01:26. What is still getting worse?**
+
+Where the multiplication stops, Which clock starts at 01:26?, What kept changing after 01:26?.
+
+Rendered chapter · 9 figures · 1 separate prose comparisons · 19 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

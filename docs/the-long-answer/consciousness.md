@@ -3,7 +3,7 @@ title: "What actually makes you conscious?"
 description: "“His EEG looks better. Why won’t he wake up?” A reactive tracing, a silent hand and a way to ask the question again."
 template: "physiology.html"
 number: "11"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "What actually makes you conscious?"
 minutes: 22
 diagram: "consciousness"
@@ -57,6 +57,8 @@ Start in the upper pontine and midbrain tegmentum. Ascending populations reach t
 Now follow the instruction in the opposite direction. Speech has to reach the patient, a meaning has to be assigned, a response selected and a movement executed. Hold awareness constant in the model. Predict which finding survives a motor disconnection.
 
 {{model}}
+
+At 7:20, ask for the opposite direction while the eyes are already up. A reproducible reversal tied to the instruction is useful. If he drifts off between trials, document the change in arousal and repeat in a better window. If he stays awake but moves the same way to both cues, the command remains unanswered. A [reflex eye movement](vestibulo-ocular-reflex.md#slow-phase) answers a different question. [@1,8]
 
 A ventral pontine lesion can take out descending motor pathways while sparing enough dorsal machinery to sustain wakefulness. The classic locked-in patient may retain blinking and vertical eye movements. Complete forms can lose even those. Sudden quadriplegia with preserved eye communication is a basilar emergency. [@8]
 

@@ -3,7 +3,7 @@ title: "The vestibulo-ocular reflex and the dizzy patient"
 description: "“The MRI is negative. Can I send him home?” What the eyes do while the scanner is still catching up."
 template: "physiology.html"
 number: "13"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "The vestibulo-ocular reflex and the dizzy patient"
 minutes: 23
 diagram: "vestibulo-ocular-reflex"
@@ -66,6 +66,14 @@ Consider what happens immediately after the right input is lost. At rest the lef
 Now imagine that resting balance has partly recovered through central adaptation. There is less spontaneous drift and the patient can read the bottom of the menu. Try a rapid turn to the right. The surviving left nerve has only so much room to decrease its firing, and the missing right side cannot supply its normal burst. The fast turn exposes an asymmetry that quiet fixation had concealed. A slow predictable rotation also recruits help from visual tracking. The same person can follow your nose beautifully during a slow turn and lose it during a brief unpredictable one. [@2,3,14]
 
 {{push}}
+
+### What changes when the patient is unconscious? {#slow-phase}
+
+Leave the dizzy patient awake and under urgent stroke evaluation. Consider a different consult in the ICU. Someone reports “no nystagmus.” Did the eyes stay fixed, or did they drift together and fail to come back? One word has misplaced half the examination. [@17]
+
+{{twophases}}
+
+Record starting position, direction, range and whether the eyes remained conjugate. Review sedation and local eye or ear problems. Do not move the head when cervical injury is possible. HINTS belongs to the appropriate awake vestibular syndrome. [Coma assessment](../neurocritical-care/coma-workup.md) and [death determination](neurologic-death.md#limit) require their own prerequisites and protocols. [@1,17]
 
 <details class="dig" markdown="1">
 <summary>Why does the patient complain that the signs bounce when he walks?</summary>

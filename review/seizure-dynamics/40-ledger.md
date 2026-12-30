@@ -135,3 +135,15 @@ Schevon contrasts field and spiking. Huberfeld pairs intracellular recording wit
 | [rounds](../../docs/the-long-answer/seizure-dynamics.md#rounds) | 2, 3, 1 |
 
 **Limits.** Used study abstracts, existing figure-level documentation and guidance. The synthetic traces and one-minute samples illustrate measurement limits. No human drug choice is inferred from optogenetics. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**How can opening the same channel reverse chloride movement?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Where does the channel pull? | 9, 10, 11 |
+| Same synapse, different direction | 9, 10, 11 |
+| Same cells, different timing | 10 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

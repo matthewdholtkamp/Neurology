@@ -177,3 +177,13 @@ BTF surgical indications and severe TBI §16 answer different questions. Sorrent
 | [rounds](../../docs/the-long-answer/intracranial-pressure.md#rounds) | 1, 3, 19, 5, 4, 20 |
 
 **Limits.** Used guideline sections, indexed abstracts and selected article text. No direct pressure measurement next to the lesion is assumed. The point of comparison is prediction versus intervention. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Is the pulse smaller because the patient improved, or because the line stopped working?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Which pulse can you trust? | 17, 20 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

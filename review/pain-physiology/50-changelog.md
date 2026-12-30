@@ -50,3 +50,11 @@ Distinguish transmural and driving pressure, investigate the sampling site, then
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** No animal threshold transferred to fracture care. Measurement errors are illustrative. Added studies checked through indexed records and the accessible correction text. No invented decision interval. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Can the foot have a pulse while the muscle is in danger?**
+
+The leg at 2 p.m., Two ways to lose the same margin, One vessel can be open with very little flow, What did the volunteers report?.
+
+Rendered chapter · 8 figures · 2 separate prose comparisons · 16 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

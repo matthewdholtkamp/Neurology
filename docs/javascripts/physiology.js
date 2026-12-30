@@ -8,7 +8,7 @@
   function model(id, render) {
     const first = byId(id);
     if (!first) return;
-    const fig = first.closest('figure');
+    const fig = first.closest('.plate');
     const inputs = [...fig.querySelectorAll('input')];
     const update = () => {
       inputs.forEach(input => {
@@ -24,7 +24,7 @@
   function choose(name, lessons, paint) {
     const group = document.querySelector('[data-switch="' + name + '"]');
     if (!group) return;
-    const fig = group.closest('figure');
+    const fig = group.closest('.plate');
     const buttons = [...group.querySelectorAll('button')];
     const update = i => {
       buttons.forEach((b, j) => b.setAttribute('aria-pressed', String(i === j)));

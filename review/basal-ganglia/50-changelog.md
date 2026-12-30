@@ -50,3 +50,11 @@ Follow one thalamic target through the sign and timing calculations, compare two
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** Added abstracts and existing source notes. The cartoon rates do not specify human treatment targets. Preserve the verified medication schedule. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**How many hours could he actually use this morning?**
+
+Count the inhibitory synapses, What does lifting inhibition accomplish?, Two experiments, two verbs, Count function and extra movement separately.
+
+Rendered chapter · 8 figures · 3 separate prose comparisons · 15 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

@@ -2,7 +2,7 @@
 title: "Cortical spreading depolarization and migraine aura"
 description: "“The zigzag is gone. Now she can’t find her words.” Follow a visual aura across the cortex and find out what the clock can’t diagnose."
 template: "physiology.html"
-updated: "28 December 2026"
+updated: "30 December 2026"
 number: "08"
 headline: "The moving scotoma"
 minutes: 21

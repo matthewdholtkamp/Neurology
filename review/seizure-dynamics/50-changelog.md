@@ -54,3 +54,11 @@ Traced the field signal back to current geometry, worked through a depolarizing 
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → witness → awake → risk → plan → callback.
 
 **Limits.** Used study abstracts, existing figure-level documentation and guidance. The synthetic traces and one-minute samples illustrate measurement limits. No human drug choice is inferred from optogenetics. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**How can opening the same channel reverse chloride movement?**
+
+Where does the channel pull?, Same synapse, different direction, Same cells, different timing.
+
+Rendered chapter · 9 figures · 1 separate prose comparisons · 20 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

@@ -88,7 +88,7 @@ Checked the selected cortical cells, three animals versus 167 motor neurons, the
 - 13. [Xu et al. · 2017 · Separable systems for recovery of finger strength and control after stroke](https://pubmed.ncbi.nlm.nih.gov/28566461/) — Longitudinal finger force and individuation measurements in 54 stroke patients. Abstract reviewed.
 - 14. [Zaaimi et al. · 2012 · Changes in descending motor pathway connectivity after corticospinal tract lesion in macaque monkey](https://pubmed.ncbi.nlm.nih.gov/22581799/) — Unilateral macaque lesions. Gross grip, restricted dexterity testing and pathway physiology. Abstract reviewed.
 - 15. [Peters et al. · 2009 · Ischemic stroke of the cortical "hand knob" area: stroke mechanisms and prognosis](https://pubmed.ncbi.nlm.nih.gov/19353229/) — Retrospective selection of 29 diffusion-confirmed hand area infarcts and associated vascular findings. Abstract reviewed.
-- 16. [Xu et al. · 2023 · Loss of finger control complexity and intrusion of flexor biases are dissociable in finger individuation impairment after stroke](https://pubmed.ncbi.nlm.nih.gov/37693573/) — Unwanted finger forces after stroke. The behavioral result and proposed pathway are different levels of evidence. Abstract reviewed.
+- 16. [Xu et al. · 2023 · Loss of finger control complexity and intrusion of flexor biases are dissociable in finger individuation impairment after stroke](https://pubmed.ncbi.nlm.nih.gov/37693573/) — bioRxiv preprint. Unwanted finger forces after stroke. The behavioral result and proposed pathway are different levels of evidence. Abstract reviewed.
 
 ### Current citation map
 
@@ -104,3 +104,17 @@ Checked the selected cortical cells, three animals versus 167 motor neurons, the
 | [rounds](../../docs/the-long-answer/corticospinal-tract.md#rounds) | 3, 4, 6, 9 |
 
 **Limits.** New records checked at abstract level. Simulated spike counts and ratios are didactic. No pathway-specific diagnosis, prognosis or individual therapy cutoff follows. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Where does the tract to the weak right hand cross?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Map the deficit before naming the structure | 4, 8 |
+| What else fits in the lesion? | 3, 4, 7, 9 |
+| Keep the right hand weak. Move the lesion. | 3, 4, 7, 8 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.
+
+Source note 16. Europe PMC did not return this identifier in the MED query. The [PubMed record for PMID 37693573](https://pubmed.ncbi.nlm.nih.gov/37693573/) identifies the 2023 Xu article as a bioRxiv preprint. Marked in the text and source note. Abstract-level evidence only.

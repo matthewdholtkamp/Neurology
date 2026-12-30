@@ -106,3 +106,16 @@ Recomputed the two voltage margins, three failed fibers, 20 µs consecutive diff
 | [rounds](../../docs/the-long-answer/neuromuscular-junction.md#rounds) | 3, 6, 8 |
 
 **Limits.** Added literature at abstract level. Synthetic examples are not diagnostic thresholds. Drug management and airway timing require individualized care. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**What can the hand electrode tell us about her swallowing?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Two junctions deliver 12 mV | 3, 6, 19 |
+| Which muscle did the electrode interrogate? | 5, 9, 17, 21 |
+
+Added [Kouyoumdjian and Estephan (2023)](https://pubmed.ncbi.nlm.nih.gov/38157872/). Actual low-frequency repetitive stimulation examples, recording sites and conditions. The teaching curves here use separate invented values.
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

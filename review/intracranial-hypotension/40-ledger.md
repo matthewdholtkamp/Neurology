@@ -91,3 +91,15 @@ Checked pressure concordance in 99 people, the 31-patient imaging split, separat
 | [rounds](../../docs/the-long-answer/intracranial-hypotension.md#rounds) | 1 |
 
 **Limits.** Added papers reviewed at abstract level. No patient-specific upright pressure or diagnostic probability is inferred. Timing of invasive studies belongs to the leak service. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Where can the fluid go without leaving a collection?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Her morning in two positions | 1 |
+| Two different exits | 1, 7 |
+| What did the first spinal MRI sort? | 12 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

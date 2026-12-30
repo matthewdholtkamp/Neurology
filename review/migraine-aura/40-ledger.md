@@ -129,3 +129,14 @@ At 40 cm, arctan(1/40) is 1.43 degrees. The piecewise curve reaches eight degree
 | [rounds](../../docs/the-long-answer/migraine-aura.md#rounds) | 4, 5, 1, 3, 15, 16 |
 
 **Limits.** The 66 mm calculation is deliberately invalid as a localization. The intracranial case is a single patient. No symptom sequence or normal angiogram independently excludes ischemia. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Which part of the zigzag remains when she covers one eye?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Same cortex, different visual angle | 6, 7 |
+| What did the instrument see? | 10, 11, 12 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

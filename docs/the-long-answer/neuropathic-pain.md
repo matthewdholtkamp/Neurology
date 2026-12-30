@@ -3,7 +3,7 @@ title: "Why neuropathic pain persists"
 description: "“The shingles cleared months ago. Why does a shirt still hurt?” A cotton seam, a patch of numb skin and an experiment that changed what touch meant."
 template: "physiology.html"
 number: "23"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "Why neuropathic pain persists"
 minutes: 22
 diagram: "neuropathic-pain"
@@ -55,6 +55,10 @@ Damage some sensory axons and fewer faithfully report a pin. Surviving or damage
 A seam presents a different problem. Low-threshold mechanoreceptors still report movement of fabric. In the dorsal horn their effect depends on the excitability of the neurons receiving them, the interneurons they recruit and the strength of local inhibition. Repeated nociceptor input can depolarize postsynaptic cells enough to reduce magnesium block of NMDA receptors. Calcium entry then participates in changes that leave the circuit more responsive. Loss of inhibition can also expose previously ineffective inputs. [@3,6]
 
 {{model}}
+
+### What would a local block settle? {#brush-gain}
+
+Suppose an effective skin block silences the painful seam. That input mattered, but removing it also deprives a sensitized central circuit of its trigger. Suppose spontaneous pain persists despite loss of local touch. Check the territory and modalities actually blocked before moving the generator upstream. A quiet patch of skin leaves plenty of nervous system unexamined. [@3,4,5,6]
 
 ### Give each symptom its own piece of paper
 

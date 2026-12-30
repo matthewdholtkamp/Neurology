@@ -46,3 +46,11 @@ Derive the retinal error through a turn, draw gaze drift and corrective movement
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** New sources checked at abstract level. Figures use synthetic kinematics and published aggregate estimates. No treatment cutoffs or diagnostic guarantees inferred from them. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Are you watching the slow phase or the quick return?**
+
+What the trained examiner saw, Which part of the movement are you naming?.
+
+Rendered chapter · 9 figures · 2 separate prose comparisons · 17 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

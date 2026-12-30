@@ -26,7 +26,7 @@ study_sections:
   - {id: sources, label: Annotated sources, short: Sources}
 ---
 <!-- lint: nonclinical -->
-<!-- Read guide.md. Plan 4,000–7,000 words, 8–12 figures, 4–8 substantial
+<!-- Read guide.md. Plan 4,000–7,000 words, 8–12 visual figures excluding prose panels, 4–8 substantial
      optional investigations outside rounds and 15–30 distinct sources.
      Rename the sections for the actual science and update navigation above.
      Each figure block needs its own definition in the matching figure file.
@@ -173,4 +173,9 @@ study_sections:
 
 ## Annotated sources {#sources}
 
+<!-- Cover the caption and identify the finding. Record the exact source panel,
+     image rights, measured versus simulated values, scale and missing intervals.
+     Count prose comparisons separately. For an example see the distinction between
+     illustrated recordings and aside.comparison in the pressure chapter.
+     Before closing the case, ask what a second call after apparent success would change. -->
 {{refs}}

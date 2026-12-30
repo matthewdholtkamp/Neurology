@@ -292,18 +292,20 @@ def on_page_content(html, page, config, files):
         return html
     page.meta["source_count"] = len(sources)
     used = set()
-    number = 0
+    number = slot = 0
 
     def block(match):
-        nonlocal number
+        nonlocal number, slot
         name = match[1]
         if name in used or name not in blocks:
             raise PluginError(f"Duplicate or missing study block: {name}")
         used.add(name)
         markup = blocks[name]
+        if "figNUMBER" in markup:
+            slot += 1
+            markup = markup.replace("figNUMBER", f"fig{slot}", 1)
         if markup.startswith("<figure"):
             number += 1
-            markup = markup.replace("figNUMBER", f"fig{number}", 1)
             markup = markup.replace("Fig. NUMBER", f"Fig. {number:02}", 1)
         return markup
 

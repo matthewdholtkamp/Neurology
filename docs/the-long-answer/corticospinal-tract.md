@@ -3,7 +3,7 @@ title: "The corticospinal tract and the upper motor neuron"
 description: "“His entire right side is weak. Where’s the lesion?” Follow one thumb from the motor strip through the pyramids. Bring the face along only as far as it goes."
 template: "physiology.html"
 number: "16"
-updated: "28 December 2026"
+updated: "30 December 2026"
 headline: "The corticospinal tract and the upper motor neuron"
 minutes: 23
 diagram: "corticospinal-tract"
@@ -64,6 +64,8 @@ This is the attraction of the internal capsule in a man who has lost face, arm a
 Follow the same output down the cerebral peduncle and into the basis pontis. Fibers passing through the pons are interspersed with pontine nuclei and transverse fibers heading toward the cerebellum. A lesion can catch enough descending bundles to cause a substantial hemiparesis and leave the more dorsal circuitry for horizontal gaze relatively undisturbed. A small change in the footprint of that lesion might add a coordination problem or an eye movement abnormality. A normal gaze examination therefore leaves an appreciable amount of pons in business as a suspect. [@3,7,8]
 
 {{levels}}
+
+A new language deficit would bring the dominant hemisphere back to the front. A left facial palsy involving the forehead with right limb weakness would send you looking in the left pons for neighboring facial fibers. Add impaired right finger position sense and [run the route in reverse](sensory-coding.md#shared-route). [@3,4,7,9]
 
 <details class="dig" markdown="1">
 <summary>Why are the face and the hand weak on the same side if the lesion is in the brainstem?</summary>
@@ -164,7 +166,7 @@ In the lab you can sample a range of target forces and consider how the other di
 
 </details>
 
-There is another wrinkle. Suppose you measure the unwanted movement along the flexion axis alone. One interpretation is that the patient has lost some of the ability to choose different combinations of finger forces. Another is that a tendency toward flexion has intruded on every task. A group studying forces in multiple directions found evidence for both a loss of complexity in finger control and a separate flexor bias. The behavior can be measured much more directly than the anatomical source of the bias. [@16]
+There is another wrinkle. Suppose you measure the unwanted movement along the flexion axis alone. One interpretation is that the patient has lost some of the ability to choose different combinations of finger forces. Another is that a tendency toward flexion has intruded on every task. In a 2023 preprint, Xu and colleagues measured forces in multiple directions and reported evidence for both reduced complexity of finger control and a separate flexor bias. The behavior can be measured much more directly than the anatomical source of the bias. [@16]
 
 Ask him to extend his index finger while the others rest. Next ask him to close gently and let go. Does he get the first movement but bring three neighbors along? Can he eventually release if the task begins with less force? If the hand hurts or the joints will not move passively, account for that before assigning the entire performance to the descending motor system. The answer is already useful to the therapist even if we never get to name a second pathway. [@3,13,16]
 

@@ -46,3 +46,11 @@ Follow a command from sound through movement, compare dorsal and ventral injury,
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** Additional papers checked at abstract level. Neither the exercise nor the chronic examination schedule sets a bedside threshold. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Can he follow the command without moving his hand?**
+
+Change one link in the exam, One MRI report, two very different conversations, What happens after the first response?, What did a standardized examination uncover?, What earns a new entry in the chart?.
+
+Rendered chapter · 8 figures · 1 separate prose comparisons · 15 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

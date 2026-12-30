@@ -2,7 +2,7 @@
 title: "How neurons generate action potentials"
 description: "“Her vision went gray in the shower. Does she need steroids?” A hot bathroom, an old optic neuritis and a nerve impulse that didn’t make the trip."
 template: "physiology.html"
-updated: "28 December 2026"
+updated: "30 December 2026"
 number: "06"
 headline: "The action potential"
 minutes: 21
@@ -204,6 +204,10 @@ Rasminsky studied temperature and conduction in individual demyelinated fibers. 
 Compare the recording methods before you compare the conclusions.
 
 {{heat}}
+
+{{warming}}
+
+The optical complaint in this room and a [weak limb in Bed 18](guillain-barre.md) both invite the same question. Did the impulse start, and did it get through? A recording made at only one end leaves half the question unanswered. [@11,15,17]
 
 ### If heat speeds conduction, why does she see less?
 

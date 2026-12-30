@@ -54,3 +54,11 @@ Added a dissolved oxygen calculation, a reconstruction of the nitrous oxide expe
 Checked the rendered structure and the patient links with disclosures closed. The case route is unchanged. call → change → scan-case → blood-case → trials → callback.
 
 **Limits.** Indexed Results and selected methods were used. The models assume steady flow and do not estimate a regional oxygen value in bed 12. Neither policy comparison assigns a rescue transfusion for a new focal deficit. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Can a reassuring venous sample explain his new aphasia?**
+
+Pool by the volume of blood that returns.
+
+Rendered chapter · 8 figures · 1 separate prose comparisons · 18 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

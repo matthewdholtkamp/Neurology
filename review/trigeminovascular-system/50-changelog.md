@@ -50,3 +50,11 @@ Separate scalp, neck, hand and light sensitivity, revisit arterial circumference
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
 
 **Limits.** New records reviewed at abstract level. Animal convergence, regional imaging and treatment response are distinct evidence. No threshold determines when a prescription becomes futile. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**How far can one shared relay explain her tenderness?**
+
+Put the symptom on her clock, Two experiments at the same recording site, What could each instrument see?, Change the comparator.
+
+Rendered chapter · 8 figures · 2 separate prose comparisons · 20 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

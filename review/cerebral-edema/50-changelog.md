@@ -54,3 +54,11 @@ Connected serial CT volume loss, charge balance, channel direction and the chang
 Checked the rendered structure and the patient links with disclosures closed. The case route is unchanged. call → scan → bridge → operation → callback.
 
 **Limits.** Table percentages are rounded. No new outcome data from the unresolved CHARM correction were introduced. The osmotic calculation assumes a constant reflection coefficient and cannot guide dosing. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Where did the tracer stop at the blood–brain barrier?**
+
+Find the last particle before reading the legend, Delete aquaporin-4, The barrier gets a vote.
+
+Rendered chapter · 8 figures · 1 separate prose comparisons · 20 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.

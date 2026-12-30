@@ -2,7 +2,7 @@
 title: "Why seizures start and why they stop"
 description: "“First seizure. He’s awake now. Can I send him home?” His wife has seen the first fifteen seconds of this seizure before."
 template: "physiology.html"
-updated: "28 December 2026"
+updated: "30 December 2026"
 number: "07"
 headline: "Why seizures stop"
 minutes: 21
@@ -106,6 +106,8 @@ A receptor for gamma-aminobutyric acid, **GABA-A**, opens a channel that passes 
 For chloride alone at 37°C, **ECl ≈ 61.5 × log₁₀(inside / outside)** in mV. Hold the outside at 130 mmol/L and the cell at −65 mV before the channel opens. Bring intracellular chloride up from 5 to 20.
 
 {{chloride}}
+
+{{gate}}
 
 The pull changes direction. At 5 the equilibrium voltage is about −87 mV. At 20 it’s about −50. A depolarizing response can still inhibit firing. Opening channels lowers membrane resistance, so another excitatory input may produce less voltage change. This is **shunting inhibition**. To predict a spike you also need threshold, timing and the other currents. [@9,10,11]
 

@@ -105,3 +105,17 @@ Checked US criteria and toxicology guidance. Recomputed increments of 18, 23 and
 | [rounds](../../docs/the-long-answer/neurologic-death.md#rounds) | 1, 2 |
 
 **Limits.** ADULT US teaching only. Newly added journal sources checked at abstract level. The interpretation exercises cannot conduct an examination. Institutional protocol, qualified examiner and applicable law govern. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Which findings pause the evaluation, and which end it?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Two descriptions of the same event | 1, 3 |
+| Change the observation | 1 |
+| Two possible inputs converge on the same motor pool | 1, 8, 9 |
+| Two ways to be wrong at the ventilator | 1, 6, 10 |
+| Two superficially reassuring sets of numbers | 1, 2 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

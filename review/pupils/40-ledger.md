@@ -101,3 +101,15 @@ Recomputed serial diameters, optical densities and the two example lag trials. C
 | [rounds](../../docs/the-long-answer/pupils.md#rounds) | 3, 6, 9 |
 
 **Limits.** New article records reviewed at abstract level. Historical dissection intervals cannot predict current individual risk. No pharmacologic test is used to delay imaging. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Which pupil failed to change in the dark?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Measure the gap twice | 3, 4 |
+| Watch only the right pupil | 9 |
+| Two ways to get a poor direct response on the left | 9, 11, 15 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

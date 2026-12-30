@@ -134,3 +134,15 @@ Dhar Results separate 738 serial studies from the 474 patients with the required
 | [rounds](../../docs/the-long-answer/cerebral-edema.md#rounds) | 1, 15, 3, 2 |
 
 **Limits.** Table percentages are rounded. No new outcome data from the unresolved CHARM correction were introduced. The osmotic calculation assumes a constant reflection coefficient and cannot guide dosing. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Where did the tracer stop at the blood–brain barrier?**
+
+| Illustration | Chapter references |
+| --- | --- |
+| Find the last particle before reading the legend | 5 |
+| Delete aquaporin-4 | 11, 12 |
+| The barrier gets a vote | 13, 14 |
+
+Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.

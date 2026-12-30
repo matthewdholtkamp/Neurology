@@ -56,3 +56,11 @@ Separated reading a moving page from naming an object. Built a visual angle exer
 Checked the rendered structure and the patient links with disclosures closed. Case route · call → field → scan → repeat → callback.
 
 **Limits.** The 66 mm calculation is deliberately invalid as a localization. The intracranial case is a single patient. No symptom sequence or normal angiogram independently excludes ischemia. Clinical review remains pending.
+
+## Illustrated teaching review · 30 December 2026
+
+**Which part of the zigzag remains when she covers one eye?**
+
+Same cortex, different visual angle, What did the instrument see?.
+
+Rendered chapter · 8 figures · 1 separate prose comparisons · 16 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.
