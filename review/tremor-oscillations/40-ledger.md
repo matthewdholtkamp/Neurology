@@ -63,3 +63,34 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · Among 18 Parkinson patients with postural tremor.** Selected Parkinson group in the 1999 accelerometry study. The second count is the complement. Patients without evident postural tremor were outside this denominator. (source 2)
 
 **fig5 · Put the description before the cause.** A delayed tremor supports the pattern. Latency alone cannot diagnose Parkinson disease. (sources 1, 2, 8)
+
+## 30 December 2026 · Expanded local manuscript
+
+Checked displacement gain, frequency ratios, onset crossings, rounded validation counts and the postural subgroup denominator. Distinguished peak frequency from signal power.
+
+### Sources added in this revision
+
+- 9. [Lakie et al. · 2012 · The resonant component of human physiological hand tremor is altered by slow voluntary movements](https://pubmed.ncbi.nlm.nih.gov/22431335/) — Rectified extensor activity, acceleration and changing mechanical gain during slow movement. Abstract reviewed.
+- 10. [Reynolds et al. · 2010 · Postmovement changes in the frequency and amplitude of physiological tremor despite unchanged neural output](https://pubmed.ncbi.nlm.nih.gov/20660421/) — Eight healthy subjects. Postmovement power and frequency are separate measurements. Abstract reviewed.
+- 11. [Dirkx et al. · 2016 · The Cerebral Network of Parkinson's Tremor: An Effective Connectivity fMRI Study](https://pubmed.ncbi.nlm.nih.gov/27170132/) — Two cohorts and a model comparison using simultaneous EMG and functional imaging. Abstract reviewed.
+- 12. [Hirschmann et al. · 2019 · Longitudinal Recordings Reveal Transient Increase of Alpha/Low-Beta Power in the Subthalamic Nucleus Associated With the Onset of Parkinsonian Rest Tremor](https://pubmed.ncbi.nlm.nih.gov/30899240/) — Repeated direct recordings in one patient with leg tremor. Timing relative to onset matters. Abstract reviewed.
+- 13. [Mailankody et al. · 2016 · Re-emergent tremor in Parkinson's disease: A clinical and electromyographic study](https://pubmed.ncbi.nlm.nih.gov/27288772/) — Clinical and electrical comparison of the silent period and muscle activation. Abstract reviewed.
+- 14. [Aytürk et al. · 2017 · Re-emergent tremor in Parkinson's disease: Clinical and accelerometric properties](https://pubmed.ncbi.nlm.nih.gov/28017533/) — Accelerometry in the subgroup with re-emergence. Peak and total amplitude measurements differ. Abstract reviewed.
+- 15. [Wilken et al. · 2019 · Latency of re-emergent tremor in Parkinson's disease is influenced by levodopa](https://pubmed.ncbi.nlm.nih.gov/30348494/) — Observed correlations among pause duration, amplitude and medication state. Abstract reviewed.
+- 16. [Dirkx et al. · 2018 · The nature of postural tremor in Parkinson disease](https://pubmed.ncbi.nlm.nih.gov/29476038/) — Clustering postural tremors in a selected Parkinson population. No population prevalence inferred. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/tremor-oscillations.md#call) | 1, 3 |
+| [signal](../../docs/the-long-answer/tremor-oscillations.md#signal) | 1, 2, 3 |
+| [mechanism](../../docs/the-long-answer/tremor-oscillations.md#mechanism) | 3, 4, 9, 1, 5, 10, 2 |
+| [lab](../../docs/the-long-answer/tremor-oscillations.md#lab) | 3, 4, 5, 10, 9, 11, 12 |
+| [evidence](../../docs/the-long-answer/tremor-oscillations.md#evidence) | 2, 15, 3, 13, 14, 16, 1 |
+| [limit](../../docs/the-long-answer/tremor-oscillations.md#limit) | 1, 3, 7, 8, 6, 2 |
+| [return](../../docs/the-long-answer/tremor-oscillations.md#return) | 8, 1, 2 |
+| [callback](../../docs/the-long-answer/tremor-oscillations.md#callback) | 1, 8 |
+| [rounds](../../docs/the-long-answer/tremor-oscillations.md#rounds) | 1, 3, 4 |
+
+**Limits.** New reports reviewed at abstract level. Network direction is modeled. Intracranial observations came from one patient. The observer threshold and spring plots are synthetic. Clinical review remains pending.

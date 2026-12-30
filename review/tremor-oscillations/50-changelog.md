@@ -35,3 +35,18 @@ The callback names rigidity. The study comparison includes the 19 of 20 without 
 Nineteen of the 20 essential tremor comparators had no measurable delay. The latency distribution is too wide to use a group mean as an individual cutoff.
 
 Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.
+
+## 30 December 2026 · Expanded local manuscript
+
+Trace the hand from resonance and prior movement through network recordings, detection limits, medication state and a reproducible two-hand examination.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1302 | 4088 |
+| Figures | 5 | 11 |
+| Sources | 8 | 16 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** New reports reviewed at abstract level. Network direction is modeled. Intracranial observations came from one patient. The observer threshold and spring plots are synthetic. Clinical review remains pending.
