@@ -35,3 +35,18 @@ Stroke comes first. Added the early CT caution, the surgical indications and a s
 The 2026 AHA/ASA cerebellar infarction recommendations distinguish obstructive hydrocephalus from the indications for decompression. Review surgical escalation and local volume estimation with neurosurgery. The earlier Table 2 locator was incorrect.
 
 Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.
+
+## 30 December 2026 · Expanded local manuscript
+
+Connect the cafeteria tray to joint torques, prediction errors and prism washout, then follow the posterior fossa imaging and the origin of the surgical volume threshold.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1372 | 4033 |
+| Figures | 6 | 12 |
+| Sources | 12 | 18 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** Mechanistic papers checked at abstract level. The surgical association is observational. Use current guideline and correction for decisions. No estimates of stroke probability from case-only series. Clinical review remains pending.

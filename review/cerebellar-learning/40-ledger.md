@@ -71,3 +71,32 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig5 · Findings in twenty confirmed infarcts.** Selected rows from Table 3 in the NIHSS-zero series. Other findings omitted. The denominator already requires a stroke. (source 10)
 
 **fig6 · What gets repeated?.** Monitoring intensity follows infarct extent, clinical course and local stroke protocols. (sources 1, 11)
+
+## 30 December 2026 · Expanded local manuscript
+
+Verified torque signs, modeled aftereffects, CT counts and the minimum gait/limb discordance. Checked Won Figure 3 separately from the propensity-matched comparison.
+
+### Sources added in this revision
+
+- 13. [Bastian et al. · 1996 · Cerebellar ataxia: abnormal control of interaction torques across multiple joints](https://pubmed.ncbi.nlm.nih.gov/8836239/) — Video and inverse dynamics in seven participants with cerebellar lesions and seven controls. Abstract reviewed.
+- 14. [Bhanpuri et al. · 2014 · Predicting and correcting ataxia using a model of cerebellar function](https://pubmed.ncbi.nlm.nih.gov/24812203/) — Single-joint model and subject-specific mechanical compensation. Abstract reviewed.
+- 15. [Kitazawa et al. · 1998 · Cerebellar complex spikes encode both destinations and errors in arm movements](https://pubmed.ncbi.nlm.nih.gov/9548253/) — Timing and information in primate Purkinje recordings during short reaches. Abstract reviewed.
+- 16. [Yang et al. · 2017 · Modulation of Complex-Spike Duration and Probability during Cerebellar Motor Learning in Visually Guided Smooth-Pursuit Eye Movements of Monkeys](https://pubmed.ncbi.nlm.nih.gov/28698888/) — Complex-spike duration and probability during smooth-pursuit learning in monkeys. Abstract reviewed.
+- 17. [Deluca et al. · 2011 · Ataxia in posterior circulation stroke: clinical-MRI correlations](https://pubmed.ncbi.nlm.nih.gov/21035147/) — Gait and appendicular findings in a series of 92 posterior circulation strokes. Abstract reviewed.
+- 18. [Won et al. · 2024 · Functional Outcomes in Conservatively vs Surgically Treated Cerebellar Infarcts](https://pubmed.ncbi.nlm.nih.gov/38407889/) — Multicenter observational cohort. Compared the matched results with the secondary volume analysis in the open report, Figure 3. Favorable outcome was modified Rankin 0 to 3.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/cerebellar-learning.md#call) | 1, 2, 3, 12 |
+| [signal](../../docs/the-long-answer/cerebellar-learning.md#signal) | 3, 4 |
+| [mechanism](../../docs/the-long-answer/cerebellar-learning.md#mechanism) | 4, 5, 6, 7, 8, 13, 17, 14, 1, 15, 16 |
+| [clay](../../docs/the-long-answer/cerebellar-learning.md#clay) | 7, 8, 9 |
+| [evidence](../../docs/the-long-answer/cerebellar-learning.md#evidence) | 10, 1, 2, 17, 3, 4, 12 |
+| [limit](../../docs/the-long-answer/cerebellar-learning.md#limit) | 1, 11, 2, 18 |
+| [return](../../docs/the-long-answer/cerebellar-learning.md#return) | 1, 2, 11 |
+| [callback](../../docs/the-long-answer/cerebellar-learning.md#callback) | 1, 2, 11 |
+| [rounds](../../docs/the-long-answer/cerebellar-learning.md#rounds) | 7, 9, 3 |
+
+**Limits.** Mechanistic papers checked at abstract level. The surgical association is observational. Use current guideline and correction for decisions. No estimates of stroke probability from case-only series. Clinical review remains pending.
