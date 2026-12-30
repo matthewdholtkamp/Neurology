@@ -39,7 +39,7 @@ If alcohol withdrawal is suspected, give thiamine promptly per protocol. Never d
 
 [Open the full status protocol](../seizure/index.md#status-epilepticus-the-timed-escalation-ladder-the-code) · [Callback](#callback)
 
-**Still convulsing after adequate rescue?** Start the prepared second-line load promptly. Here he’s still convulsing at reassessment five minutes after the full IM dose. For this 80 kg adult, levetiracetam 4,500 mg IV over 10 minutes. Call neurology and ICU, prepare airway support and continuous EEG. Ongoing seizures after both adequate lines require immediate refractory-status escalation. [@3,13,14,15,17]
+**Still convulsing after adequate rescue?** Start the prepared second-line load promptly. Here he’s still convulsing at reassessment five minutes after the full IM dose. For this 80 kg adult, levetiracetam 4,500 mg IV over 10 minutes. Call neurology and ICU, prepare airway support and continuous EEG. Ongoing seizures after both adequate lines require immediate refractory-status escalation. [@3,13,15,17]
 
 <a class="continueCase firstCase" href="#clock">Follow the first five minutes →</a>
 
@@ -193,7 +193,7 @@ No. The person in the middle of the access-time distribution needn’t be the pe
 <div id="iv" class="bridge bed" markdown="1">
 <div class="btag">Bed 11 · 01:22</div>
 
-Five minutes after the injection he’s still convulsing. Access is in. The team confirms the full IM dose, reassesses breathing and starts the prepared IV load now. This pathway uses a single IM midazolam dose. Don’t add a repeat intended for a different route. [@1,3,14]
+Five minutes after the injection he’s still convulsing. Access is in. The team confirms the full IM dose, reassesses breathing and starts the prepared IV load now. This pathway uses a single IM midazolam dose. Don’t add a repeat intended for a different route. [@1,3]
 
 <a class="continueCase" href="#load">Check the load and ceiling →</a>
 
@@ -218,15 +218,17 @@ A final wrinkle in this particular chart. The full IM dose in bed 11 is document
 
 ## Why is the order 4,500 instead of 4,800? {#load}
 
-In ESETT the levetiracetam regimen was **60 mg/kg IV, capped at 4,500 mg, over ten minutes**. For 80 kg, multiplication gives 4,800 mg. The study ceiling is reached at 75 kg. For this patient the cap determines the dose. Verify the formulation, infusion and local emergency protocol. This is an acute loading example. Maintenance requires a separate order. [@3,13,14]
+In ESETT the levetiracetam regimen was **60 mg/kg IV, capped at 4,500 mg, over ten minutes**. For 80 kg, multiplication gives 4,800 mg. The study ceiling is reached at 75 kg. For this patient the cap determines the dose. Verify the formulation, infusion and local emergency protocol. This is an acute loading example. Maintenance requires a separate order. [@3,13]
 
-**Alternatives in ESETT** were IV fosphenytoin 20 mg phenytoin equivalents (PE)/kg, maximum 1,500 mg PE, or IV valproate 40 mg/kg, maximum 3,000 mg. Each trial infusion ran over ten minutes. Choose one agent. Verify contraindications and infusion limits and monitor ECG and blood pressure. [@1,3,13,14]
+**Alternatives in ESETT** were IV fosphenytoin 20 mg phenytoin equivalents (PE)/kg, maximum 1,500 mg PE, or IV valproate 40 mg/kg, maximum 3,000 mg. Each trial infusion ran over ten minutes. Choose one agent. Verify contraindications and infusion limits and monitor ECG and blood pressure. [@1,3,13]
 
 Compare the three study weights. Only the arithmetic is changing.
 
 {{cap}}
 
-**ESETT** enrolled patients with persistent or recurrent convulsions 5–30 minutes after their last adequate benzodiazepine treatment. That window defined who could enter the study. It didn’t test the best moment to start the next drug. Its endpoint required both absence of clinically apparent seizures and improved responsiveness at 60 minutes, without further antiseizure treatment. The trial was comparing drugs. It never assigned anyone to wait an hour with ongoing convulsions. [@13,14]
+**ESETT** enrolled patients with persistent or recurrent convulsions 5–30 minutes after their last adequate benzodiazepine treatment. That window defined who could enter the study. It didn’t test the best moment to start the next drug. Its endpoint required both absence of clinically apparent seizures and improved responsiveness at 60 minutes, without further antiseizure treatment. The trial was comparing drugs. It never assigned anyone to wait an hour with ongoing convulsions. [@13]
+
+The later age analysis drew from the same trial. Counting it as a second trial would give the same patients two votes. [@14]
 
 {{outcomes}}
 

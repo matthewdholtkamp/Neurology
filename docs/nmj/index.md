@@ -12,43 +12,32 @@ a named referral condition under AR 40-501 3-31c — but the ocular-only carve-o
 disposition is not automatic.
 
 !!! danger "🚩 Myasthenic crisis — respiratory failure is the emergency"
-    **The threat is the diaphragm, and pulse oximetry will reassure you right up until the patient
-    crashes.** Hypoxia is a late sign; hypercapnic fatigue comes first.
+    **Call ICU and the airway team now** for a failing cough, pooling secretions, increasing
+    work of breathing, exhaustion or declining alertness. Secure the airway early if protection
+    or ventilation is failing. A normal oxygen saturation can persist as ventilation falls.
+    Do not wait for desaturation, hypercapnia or the next spirometry result.
 
-    **Assess ventilation directly, not with the pulse ox — the "20/30/40 rule":**
+    **Trend the exam and respiratory mechanics together.** Check the mouth seal and effort.
+    A single-breath count can help while arranging spirometry. Facial or bulbar weakness can
+    distort both measurements. The 20/30/40 values are warning signs.
 
-    | Measure | Intubation-range value |
+    | Measure | Concerning result |
     |---|---|
-    | **Forced vital capacity (FVC)** | **<20 mL/kg** (or <1 L) |
-    | **Negative inspiratory force (NIF/MIP)** | **worse than −30 cmH₂O** |
-    | **Maximal expiratory pressure (MEP)** | **<40 cmH₂O** |
+    | Forced vital capacity (FVC) | **<20 mL/kg** |
+    | Negative inspiratory force (NIF) | **Weaker than −30 cmH₂O**, for example −20 |
+    | Maximal expiratory pressure (MEP) | **<40 cmH₂O** |
 
-    **None of these thresholds is prospectively validated, and MG patients can crash before any of
-    them trends down.** FVC and NIF together predict better than either alone. **Trajectory beats
-    any single number** — a patient whose FVC has fallen 30% in six hours is intubated tonight even
-    if tonight's number looks acceptable. A **fall in MEP of ≥30%** marks high risk. A **supine-vs-
-    seated drop in VC** flags diaphragm weakness.
+    **Refer to ICU** for FVC below 20 mL/kg or a fall of **more than 30% from baseline**
+    ([ABN guidance](https://pn.bmj.com/content/25/5/422)). No single value determines intubation or safe step-down.
+    The [separate study of inspiratory strength](https://pubmed.ncbi.nlm.nih.gov/16025526/) linked a fall of
+    ≥30% in maximal **inspiratory** pressure magnitude to increased use of invasive or noninvasive support.
 
-    - **Single-breath count** — after a deep breath in, sitting upright, count out loud at
-      **~2 counts per second**. **Reaching ~30 correlates with adequate pulmonary function; ≤20
-      indicates significant inspiratory muscle weakness** (~116 mL of VC per count). A 2023
-      systematic review puts the normal threshold at ≥25. **This is a correlate of VC/NIF, not a
-      validated independent intubation trigger** — use it to trigger spirometry, and where
-      spirometry is unavailable.
-    - **A normal PaCO₂ is not reassuring.** A rise from the patient's own baseline (30 → 42) means
-      the diaphragm is failing. Do not wait for hypercapnia by lab reference range.
-    - **Bulbar failure** — can't handle secretions, weak cough, nasal voice — is an independent
-      reason to secure the airway.
-    - **Low-risk / step-down:** VC >20 mL/kg, MEP >40 cmH₂O, NIF better than −40 cmH₂O.
-
-    **BiPAP can buy time early but fails fast** in true respiratory-muscle fatigue. **Check a blood
-    gas before you commit: PaCO₂ >45 mmHg at BiPAP initiation was the only predictor of BiPAP
-    failure** in a 60-episode cohort, and a trial started *before* hypercapnia developed prevented
-    intubation and shortened ventilation. A 2023 review cites **PaCO₂ >50**, pneumonia, and older
-    age as NIV-failure predictors; **failure rates reach ~38%.** Trial BiPAP in the non-hypercapnic
-    patient — **hypercapnia already present argues for intubation.** Intubate early in patients with
-    high pre-crisis MGFA class, severe dysphagia, or absent protective reflexes.
-    **If you are asking whether to intubate, intubate.**
+    **BiPAP** may buy time in an alert patient who protects the airway and clears secretions.
+    Monitor closely with immediate access to intubation. Reassess effort, alertness, gas exchange
+    and secretion control promptly. Escalate to intubation for deterioration or failing support.
+    In [24 episodes started on BiPAP](https://pubmed.ncbi.nlm.nih.gov/18195139/), initial PaCO₂
+    above 45 mm Hg predicted failure. Treat that as a warning from a small retrospective series.
+    [See the evidence and limitations in Chapter 20](../the-long-answer/respiratory-pump.md#limit).
 
     !!! warning "Two intubation traps specific to MG"
         - **The two paralytic classes go in OPPOSITE directions — do not treat them as one rule.**
@@ -774,7 +763,7 @@ other causes that are treated completely differently:
    and the extended-transsternal-vs-minimally-invasive caveat.
 8. Jacob S, Farrugia ME, Hewamadduma C, et al. **Association of British Neurologists autoimmune
    myasthenia gravis management guidelines (2025 update).** *Pract Neurol.* 2025;25(5):422-437.
-   [PubMed](https://pubmed.ncbi.nlm.nih.gov/40940171/) — early rituximab in generalized disease.
+   [PubMed](https://pubmed.ncbi.nlm.nih.gov/40940171/) — ICU referral criteria and early rituximab in generalized disease.
 9. Claytor B, Cho SM, Li Y. **Myasthenic crisis.** *Muscle Nerve.* 2023.
    [Article](https://onlinelibrary.wiley.com/doi/full/10.1002/mus.27832) — 20/30/40 rule and its
    lack of prospective validation; PLEX first-line in crisis; single-breath count.

@@ -4,6 +4,18 @@
 const $ = id => document.getElementById(id);
 const all = selector => [...document.querySelectorAll(selector)];
 
+// Native print previews hide the body of a closed disclosure. Restore the reader's place afterward.
+let closedForReading;
+window.addEventListener('beforeprint', () => {
+  if (closedForReading) return;
+  closedForReading = all('article details:not([open])');
+  closedForReading.forEach(item => { item.open = true; });
+});
+window.addEventListener('afterprint', () => {
+  (closedForReading || []).forEach(item => { item.open = false; });
+  closedForReading = undefined;
+});
+
 // Each illustrated comparison works independently. Unenhanced HTML includes all views.
 all('.labSet').forEach(set=>{
   const controls=set.querySelector('.labTabs');

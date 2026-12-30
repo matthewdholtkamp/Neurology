@@ -187,3 +187,7 @@ BTF surgical indications and severe TBI §16 answer different questions. Sorrent
 | Which pulse can you trust? | 17, 20 |
 
 Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.
+
+## 30 December 2026 · Illustrated review follow-up
+
+Viewing from the feet puts the patient’s left on the right of a conventional axial image. See [Radiology Introduction, Fig. 1.3](https://catalogimages.wiley.com/images/db/pdf/9781119809449.excerpt.pdf#page=4). This convention cannot authenticate the orientation of an unlabeled reproduction. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

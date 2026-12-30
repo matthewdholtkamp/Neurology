@@ -62,3 +62,7 @@ Checked the rendered structure and the patient links with disclosures closed. Th
 Which pulse can you trust?.
 
 Rendered chapter · 9 figures · 3 separate prose comparisons · 33 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.
+
+## 30 December 2026 · Illustrated review follow-up
+
+Added axial CT orientation to the separate teaching scan and kept bed 4’s laterality independent. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

@@ -48,6 +48,7 @@ Source access varied. Treat PubMed-only links as abstract or record checks unles
 | 18 | [Jüttler and colleagues · DESTINY II · 2014 · Hemicraniectomy in older patients with extensive MCA stroke](https://pubmed.ncbi.nlm.nih.gov/24645942/) | Randomized trial · Results at six months for 112 participants aged 61 or older. Read the disability distribution alongside the primary endpoint. |
 | 19 | [Sheth and colleagues · CHARM · 2024 · Intravenous glibenclamide for cerebral edema after large hemispheric stroke](https://pubmed.ncbi.nlm.nih.gov/39577921/) | Phase 3 trial · Current abstract, primary analysis ages 18–70. The trial ended early and did not demonstrate improved 90-day function. The correction notice remains unread. · [Published correction ↗](https://doi.org/10.1016/s1474-4422(24)00495-2) |
 | 20 | [BMJ Case Reports · 2017 · Malignant middle cerebral artery infarction](https://pmc.ncbi.nlm.nih.gov/articles/PMC5534693/) | Teaching image · Figure 1 is a different patient two days after a right hemispheric stroke. Look for the frontal horn across midline. This case illustrates anatomy only. |
+| 21 | [Osman and colleagues · 2024 · Management of stroke and cerebrovascular emergencies in the deployed setting](https://guidance.nattrauma.org/media/f5oj0h4x/stroke_cerebrovascular_emergencies_deployed_setting_03_july_2024.pdf#page=13) | Appendix D, page 13 · The initial adult bolus illustrates one protocol. The case uses the 15-minute end of its range. The timing of the repeat sample and the response are fictional. Follow local monitoring and redosing guidance. |
 
 ## Claims in reading order
 
@@ -60,7 +61,7 @@ These are the chapter’s statements, not quotations from the papers. Model and 
 | scan | The shapes and short lines within each hemisphere represent CSF. The dashed line marks the original midline. Drawings are schematic and cannot be used to measure shift. | 3 |
 | scan | Try the same exercise on the CT in Figure 1 of this separate published case . Start with the frontal horns. The compressed right frontal horn has been pushed all the way across the original midline. | 20 |
 | scan | It’s Chapter 2’s volume problem again. This time the extra volume is in the brain itself. A shift measurement describes geometry. The change in alertness makes it urgent. Seven millimeters is a finding in this case, not a surgical cutoff. | 1, 3 |
-| scan | Her declining arousal and CT fit dangerous swelling. While the surgical team evaluates her, the ICU team starts rescue osmotherapy under its emergency protocol. They’re also reviewing sedation, seizures and metabolic contributors. The surgeon needs her baseline function, onset time, imaging and exam trend now. | 1, 2 |
+| scan | Her declining arousal and CT fit dangerous swelling. While neurosurgery evaluates her, the ICU team verifies access and gives 3% sodium chloride 250 mL IV over 15 minutes under its local rescue protocol. This is one adult example. They monitor airway, pupils, arousal and hemodynamics throughout and escalate immediately for deterioration. In parallel, check for sedation, seizures and metabolic contributors. Send her baseline function, onset time, imaging and exam trend to the surgeon now. | 1, 2, 21 |
 | wall | The second explanation mattered to Paul Ehrlich, who usually gets credit for the first. Experiments putting dye directly into the fluid around the brain showed it could stain neural tissue. Goldmann’s work became famous. Others had already done relevant experiments. A century of lectures has been remarkably efficient at resolving the priority dispute by leaving out most of the contestants. | 4 |
 | wall | Even a beautifully blue brain won’t tell you where along the route the dye stopped . In 1967 Reese and Karnovsky injected mice intravenously with horseradish peroxidase, an enzyme they could localize by an electron-dense reaction product. Find the product in the lumen. Follow it into the cleft between adjacent cells. See where it stops. | 5 |
 | wall | Blood above, brain below. The pale bridges mark a tight junction. The green endfeet lie outside the vascular lining. Original illustration, with pericytes omitted for clarity. | 5, 6, 7 |
@@ -83,7 +84,7 @@ These are the chapter’s statements, not quotations from the papers. Model and 
 | gradient | That is not a predicted fall in intracranial pressure ( ICP ). Actual water flux also depends on pressure opposing movement, available surface, water permeability and how long the gradient lasts. A serum sodium reports one ion on one side. Multiplying 155 minus 147 by 19.3 would produce an impressively precise answer to a question we didn’t ask. | 13, 14 |
 | gradient | For ischemic stroke with decline from swelling, the 2026 American Heart Association/American Stroke Association guideline supports osmotic therapy as a bridge to surgery. The Neurocritical Care Society allows either hypertonic saline or mannitol initially, with selection informed by circulation, electrolytes, renal status and local protocol. Studies targeting sodium in a range such as 145–155 have inconsistent results. Avoid scheduled preventive mannitol. | 1, 2 |
 | gradient | Before the bolus , verify concentration and approved IV access with the local protocol. Track volume status and renal function. With hypertonic saline, watch for rising sodium and chloride. With mannitol, follow the osmolar gap. No single lab cutoff guarantees a safe repeat dose. | 2 |
-| gradient | She opens her eyes to voice again, briefly. Sodium is now 150. Keep reassessing arousal, pupils, airway and hemodynamics and follow electrolytes and renal function. A transient response can buy time. The sodium alone cannot tell us how much water moved. Don’t cancel surgical evaluation or redose reflexively to reach 155. Escalate immediately for renewed decline. | 1, 2 |
+| gradient | At the end of the bolus she briefly opens her eyes to voice. In this case, the blood sample drawn 30 minutes later shows sodium 150 mmol/L, up from 147. The surgical evaluation continued through both checks. Keep following the exam, electrolytes and renal function. A transient response can buy time. The sodium alone cannot tell us how much water moved. Don’t redose reflexively to reach 155. Escalate immediately for renewed decline. | 1, 2 |
 | operation | A decompressive hemicraniectomy removes a large section of skull on one side and opens and expands the covering of the brain. Swollen tissue gets room to expand outward. The infarct remains. Those two sentences belong next to each other when we talk about outcomes. | 1, 16 |
 | operation | In three European trials the investigators agreed to pool results for a defined group. Ninety-three patients aged 18–60 with a large space-occupying MCA infarct were treated within 48 hours. Our patient is close enough to ask what happened to them. | 16 |
 | operation | Pooled trials, 93 patients aged 18–60 treated within 48 hours. Bars run from 0 to 100%. Each successive endpoint is contained in the one above. Never add these rows. The bottom row still includes some people needing help. | 16 |
@@ -124,11 +125,11 @@ Dhar Results separate 738 serial studies from the 474 patients with the required
 | Section | Notes |
 |---|---|
 | [call](../../docs/the-long-answer/cerebral-edema.md#call) | 1, 2 |
-| [scan](../../docs/the-long-answer/cerebral-edema.md#scan) | 3, 20, 1, 2, 14 |
+| [scan](../../docs/the-long-answer/cerebral-edema.md#scan) | 3, 20, 1, 2, 21, 14 |
 | [wall](../../docs/the-long-answer/cerebral-edema.md#wall) | 4, 5, 6, 7, 14 |
 | [water](../../docs/the-long-answer/cerebral-edema.md#water) | 8, 9, 10, 7, 14 |
 | [channel](../../docs/the-long-answer/cerebral-edema.md#channel) | 11, 12, 9, 19 |
-| [gradient](../../docs/the-long-answer/cerebral-edema.md#gradient) | 13, 14, 1, 2 |
+| [gradient](../../docs/the-long-answer/cerebral-edema.md#gradient) | 13, 14, 2, 1 |
 | [operation](../../docs/the-long-answer/cerebral-edema.md#operation) | 1, 16, 17, 18 |
 | [callback](../../docs/the-long-answer/cerebral-edema.md#callback) | 1, 16, 17 |
 | [rounds](../../docs/the-long-answer/cerebral-edema.md#rounds) | 1, 15, 3, 2 |
@@ -146,3 +147,7 @@ Dhar Results separate 738 serial studies from the 474 patients with the required
 | The barrier gets a vote | 13, 14 |
 
 Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.
+
+## 30 December 2026 · Illustrated review follow-up
+
+The adult example uses the initial bolus in [Osman et al., Appendix D, p. 13](https://guidance.nattrauma.org/media/f5oj0h4x/stroke_cerebrovascular_emergencies_deployed_setting_03_july_2024.pdf#page=13). AHA/ASA supports a bridge during decline. NCS addresses drug choice and safety. Neither sets this specific local dose or recheck time. The blood sample 30 minutes after completion and sodium rise are invented case observations. Confirm local access, infusion and monitoring policy. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

@@ -64,3 +64,7 @@ Checked the rendered structure and the patient links with disclosures closed. Th
 Where did the missing twelve milliliters go?, She was speaking in the recovery room.
 
 Rendered chapter · 9 figures · 1 separate prose comparisons · 22 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.
+
+## 30 December 2026 · Illustrated review follow-up
+
+Kept the nested and shifted maps together on one printed page. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

@@ -64,3 +64,7 @@ Checked the rendered structure and the patient links with disclosures closed. Ca
 Where the multiplication stops, Which clock starts at 01:26?, What kept changing after 01:26?.
 
 Rendered chapter · 9 figures · 1 separate prose comparisons · 19 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.
+
+## 30 December 2026 · Illustrated review follow-up
+
+Separated the age analysis from all dosing, timing and trial endpoint citations, including the initial shortcut. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

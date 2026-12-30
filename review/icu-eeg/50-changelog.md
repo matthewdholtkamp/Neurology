@@ -64,3 +64,7 @@ Checked the rendered structure and the patient links with disclosures closed. Ca
 Can you tell when the shoulder moved?, Two channels share one electrode.
 
 Rendered chapter · 9 figures · 2 separate prose comparisons · 16 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.
+
+## 30 December 2026 · Illustrated review follow-up
+
+Moved bed 5’s trial and handoff into the overnight shift. Distinguished the separate seven-minute seizures from this patient. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

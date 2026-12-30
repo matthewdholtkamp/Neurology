@@ -66,7 +66,7 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 
 **fig1 · What the trained examiner saw.** Fictional bedside observations. Reversal with gaze is a central sign in this setting. Physiologic end-gaze beats can confuse the exam. (sources 1, 7)
 
-**fig2 · A right head turn drives both eyes left.** Patient’s left is on the left. Read upward from 1. The second crossing uses the medial longitudinal fasciculus (MLF). Only the excitatory route is drawn. Antagonist inhibition is omitted. (source 2)
+**fig2 · A right head turn drives both eyes left.** Imagine looking out through the patient’s eyes. Both eyes turn toward the left side of the page. Read upward from 1. The second crossing uses the medial longitudinal fasciculus (MLF). Only the excitatory route is drawn. Antagonist inhibition is omitted. (source 2)
 
 **fig3 · Hold the head turn at +150°/s.** Invented instantaneous angular velocities. Bars compare magnitudes in degrees per second. Video systems can calculate gain over a time window. (sources 2, 4)
 
@@ -115,3 +115,7 @@ Integrated the triangular impulse and verified 7.5°, 4.5° and 3°. Checked den
 Added [Tarnutzer, Shaikh and Zee (2026)](https://pubmed.ncbi.nlm.nih.gov/41835076/). Review of ocular motor and vestibular findings during unconsciousness. The response depends on arousal and the level of dysfunction.
 
 Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.
+
+## 30 December 2026 · Illustrated review follow-up
+
+Figures 1 and 3 face the patient. Figure 2 follows the patient’s perspective. Checked the direction of head turn, eye movements, fast and slow phases and that the zoom control clears the canal label. No examination criteria changed. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

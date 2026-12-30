@@ -146,7 +146,7 @@ The ACNS authors describe expert consensus and supporting pediatric observations
 
 ### A nurse calls at 02:07. Which hour do you want?
 
-Ask for the preceding sixty minutes. Then slide the window across the recording. It is perfectly possible to submit two consecutive hourly summaries, each below the burden criterion, while a period spanning their boundary meets it. Consider two unequivocal electrographic seizures, each seven minutes long. The first runs from 01:51 to 01:58. The second runs from 02:00 to 02:07. Each has a clear beginning and end. [@2]
+Ask for the preceding sixty minutes. Then slide the window across the recording. It is perfectly possible to submit two consecutive hourly summaries, each below the burden criterion, while a period spanning their boundary meets it. Take a different patient with two unequivocal electrographic seizures, each seven minutes long. The first runs from 01:51 to 01:58. The second runs from 02:00 to 02:07. Each has a clear beginning and end. [@2]
 
 {{hours}}
 
@@ -227,9 +227,9 @@ The team still needs to repeat the same task. Opening the eyes to a painful stim
 
 In the reviewed baseline, the longest spontaneous pause between runs was two minutes. The team agrees to look for at least six minutes without the pattern and to repeat the same tracking and command tasks. [@16]
 
-At 14:00 the team records the exam and starts **IV levetiracetam** under continuous EEG. He weighs 75 kg. The team uses 40 mg/kg (3,000 mg) over five minutes in this monitored example. This off-label diagnostic regimen comes from expert consensus. Verify local pharmacy and EEG protocols. The AHA does not specify a regimen. Even a less sedating agent can cloud the exam. [@1,16]
+At 02:00 the team records the exam and starts **IV levetiracetam** under continuous EEG. He weighs 75 kg. The team uses 40 mg/kg (3,000 mg) over five minutes in this monitored example. This off-label diagnostic regimen comes from expert consensus. Verify local pharmacy and EEG protocols. The AHA does not specify a regimen. Even a less sedating agent can cloud the exam. [@1,16]
 
-At 14:20 the pattern has been absent for 15 minutes. On repeat testing he still doesn’t track or follow commands. Recent sedation complicates interpretation. With 18 uninterrupted minutes on the continuum followed by EEG improvement alone, the reader reports **possible electroclinical status epilepticus**. That one adjective matters. [@1,2,10,16]
+At 02:20 the pattern has been absent for 15 minutes. On repeat testing he still doesn’t track or follow commands. Recent sedation complicates interpretation. With 18 uninterrupted minutes on the continuum followed by EEG improvement alone, the reader reports **possible electroclinical status epilepticus**. That one adjective matters. [@1,2,10,16]
 
 <a class="continueCase" href="#telstar">What did the suppression trial find? →</a>
 
@@ -276,7 +276,7 @@ His family can hear what we know tonight, what is being treated, which findings 
 
 > “I wouldn’t start propofol solely to suppress these discharges. The reader calls this possible electroclinical status. The EEG improved without a matching change in his exam. Keep recording. Review the next segment with me and call immediately for evolution, a definite correlate, seizures or clinical deterioration.”
 
-**Handoff.** Possible electroclinical status. Static generalized periodic discharges, 1.5 Hz for 18 minutes, no consistent jerk correlate. Levetiracetam 3,000 mg IV at 14:00–14:05. EEG-only response at 14:20. Continue EEG. ICU and EEG teams will repeat the paired exam and tracing review at 15:00 or sooner for change, then decide on maintenance treatment. Treat seizures promptly and escalate status urgently. Arrange the next family update separately from formal prognostication. [@1,2,13]
+**Handoff.** Possible electroclinical status. Static generalized periodic discharges, 1.5 Hz for 18 minutes, no consistent jerk correlate. Levetiracetam 3,000 mg IV at 02:00–02:05. EEG-only response at 02:20. Continue EEG. ICU and EEG teams will repeat the paired exam and tracing review at 03:00 or sooner for change, then decide on maintenance treatment. Treat seizures promptly and escalate status urgently. Arrange the next family update separately from formal prognostication. [@1,2,13]
 
 [Return to the call](#call) · [Postarrest pathway](../neurocritical-care/post-cardiac-arrest.md#what-to-do-in-order)
 

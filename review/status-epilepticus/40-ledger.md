@@ -56,7 +56,7 @@ These are the chapter’s statements, not quotations from the papers. Model and 
 | call | Yes. Give midazolam 10 mg IM once now. He weighs over 40 kg. The American Epilepsy Society’s single IM dose for 13–40 kg is 5 mg. | 1 |
 | call | Activate emergency support. Protect the airway, support oxygenation and ventilation, monitor ECG, blood pressure and oxygen saturation, check glucose and correct hypoglycemia immediately. Get access and prepare the next drug in parallel. Confirm the dose actually reached him and record the time. | 1, 2, 3 |
 | call | If alcohol withdrawal is suspected, give thiamine promptly per protocol. Never delay glucose for it. | 18 |
-| call | Still convulsing after adequate rescue? Start the prepared second-line load promptly. Here he’s still convulsing at reassessment five minutes after the full IM dose. For this 80 kg adult, levetiracetam 4,500 mg IV over 10 minutes. Call neurology and ICU, prepare airway support and continuous EEG. Ongoing seizures after both adequate lines require immediate refractory-status escalation. | 3, 13, 14, 15, 17 |
+| call | Still convulsing after adequate rescue? Start the prepared second-line load promptly. Here he’s still convulsing at reassessment five minutes after the full IM dose. For this 80 kg adult, levetiracetam 4,500 mg IV over 10 minutes. Call neurology and ICU, prepare airway support and continuous EEG. Ongoing seizures after both adequate lines require immediate refractory-status escalation. | 3, 13, 15, 17 |
 | clock | Support begins at recognition. Treat a continuous convulsion at five minutes, or recurrent seizures without intervening recovery. If onset is unknown and the patient arrives actively convulsing with concern for status, act on the available history and treat promptly. There is no obligation to witness a fresh five minutes. Check the individualized rescue plan and prior doses. | 1, 2, 3 |
 | clock | The lower line marks estimated risk with ongoing activity. It does not show a safe interval. Start immediate supportive care at recognition. | 1, 2 |
 | clock | The International League Against Epilepsy separates t₁ , when persistent activity should be treated as abnormally prolonged, from t₂ , the estimated time beyond which continued activity carries risk of lasting consequences. For tonic–clonic status the working estimates are five and thirty minutes. Neither is an exact biological switch. Other seizure types have different definitions. | 2 |
@@ -79,11 +79,12 @@ These are the chapter’s statements, not quotations from the papers. Model and 
 | route | Teal IM and rust IV. Upper time bars are medians among those stopping before arrival. Lower bars, 0–100%, show cessation at ED arrival without rescue in the randomized comparison. | 12 |
 | route | In a subset whose seizures stopped before arrival, the median time to active drug was shorter by the IM strategy. Once active medication was given, cessation was faster by the IV strategy. Time spent obtaining access is very much a pharmacologically inactive ingredient. | 12 |
 | route | No. The person in the middle of the access-time distribution needn’t be the person in the middle of the postdose distribution. The timing analysis also selects people who stopped before arrival. Use the randomized comparison for the primary outcome. It compared two drugs delivered by two routes in the field. It cannot answer which drug to choose when IV access is already working. | 12 |
-| route | Five minutes after the injection he’s still convulsing. Access is in. The team confirms the full IM dose, reassesses breathing and starts the prepared IV load now. This pathway uses a single IM midazolam dose. Don’t add a repeat intended for a different route. | 1, 3, 14 |
-| load | In ESETT the levetiracetam regimen was 60 mg/kg IV, capped at 4,500 mg, over ten minutes . For 80 kg, multiplication gives 4,800 mg. The study ceiling is reached at 75 kg. For this patient the cap determines the dose. Verify the formulation, infusion and local emergency protocol. This is an acute loading example. Maintenance requires a separate order. | 3, 13, 14 |
-| load | Alternatives in ESETT were IV fosphenytoin 20 mg phenytoin equivalents (PE)/kg, maximum 1,500 mg PE, or IV valproate 40 mg/kg, maximum 3,000 mg. Each trial infusion ran over ten minutes. Choose one agent. Verify contraindications and infusion limits and monitor ECG and blood pressure. | 1, 3, 13, 14 |
-| load | Study loading regimen only. At 75 kg, 60 mg/kg reaches the cap. Both 75 and 80 kg examples receive 4,500 mg IV over ten minutes. Verify the local protocol. | 13, 14 |
-| load | ESETT enrolled patients with persistent or recurrent convulsions 5–30 minutes after their last adequate benzodiazepine treatment. That window defined who could enter the study. It didn’t test the best moment to start the next drug. Its endpoint required both absence of clinically apparent seizures and improved responsiveness at 60 minutes, without further antiseizure treatment. The trial was comparing drugs. It never assigned anyone to wait an hour with ongoing convulsions. | 13, 14 |
+| route | Five minutes after the injection he’s still convulsing. Access is in. The team confirms the full IM dose, reassesses breathing and starts the prepared IV load now. This pathway uses a single IM midazolam dose. Don’t add a repeat intended for a different route. | 1, 3 |
+| load | In ESETT the levetiracetam regimen was 60 mg/kg IV, capped at 4,500 mg, over ten minutes. For 80 kg, multiplication gives 4,800 mg. The study ceiling is reached at 75 kg. For this patient the cap determines the dose. Verify the formulation, infusion and local emergency protocol. This is an acute loading example. Maintenance requires a separate order. | 3, 13 |
+| load | Alternatives in ESETT were IV fosphenytoin 20 mg phenytoin equivalents (PE)/kg, maximum 1,500 mg PE, or IV valproate 40 mg/kg, maximum 3,000 mg. Each trial infusion ran over ten minutes. Choose one agent. Verify contraindications and infusion limits and monitor ECG and blood pressure. | 1, 3, 13 |
+| load | Study loading regimen only. At 75 kg, 60 mg/kg reaches the cap. Both 75 and 80 kg examples receive 4,500 mg IV over ten minutes. Verify the local protocol. | 13 |
+| load | ESETT enrolled patients with persistent or recurrent convulsions 5–30 minutes after their last adequate benzodiazepine treatment. That window defined who could enter the study. It didn’t test the best moment to start the next drug. Its endpoint required both absence of clinically apparent seizures and improved responsiveness at 60 minutes, without further antiseizure treatment. The trial was comparing drugs. It never assigned anyone to wait an hour with ongoing convulsions. | 13 |
+| load | The later age analysis drew from the same trial. Counting it as a second trial would give the same patients two votes. | 14 |
 | load | 0–100% scale. Primary endpoint met in 68/145, 53/118 and 56/121. The percentages do not establish superiority or identify how many had persistent electrographic seizures. | 13 |
 | load | There was no convincing winner. Levetiracetam, fosphenytoin and valproate have different contraindications and administration risks. Use comorbidities, interactions, pregnancy considerations, circulatory status and the verified local protocol to choose. Failure of an adequate benzodiazepine and one adequate second-line agent warrants immediate ICU-level management of persistent seizures, including airway control, continuous EEG and anesthetic therapy for refractory convulsive status. | 3, 15, 17 |
 | after | The jerking stopped four minutes into the load. The prescribed infusion finishes at 01:32. He remains unresponsive. The team supports ventilation and initiates urgent continuous electroencephalography (EEG). Review sedatives and any paralysis, repeat glucose and the neurologic exam and look for acute structural, infectious, metabolic or toxic causes. | 3, 16, 17 |
@@ -127,14 +128,14 @@ Recomputed the Shinnar mixture as 1−S(t+1)/S(t) using means 3.6 and 31 minutes
 
 | Section | Notes |
 |---|---|
-| [call](../../docs/the-long-answer/status-epilepticus.md#call) | 1, 2, 3, 18, 13, 14, 15, 17 |
+| [call](../../docs/the-long-answer/status-epilepticus.md#call) | 1, 2, 3, 18, 13, 15, 17 |
 | [clock](../../docs/the-long-answer/status-epilepticus.md#clock) | 1, 2, 3 |
 | [history](../../docs/the-long-answer/status-epilepticus.md#history) | 4, 5, 6, 1, 2, 9 |
 | [injury](../../docs/the-long-answer/status-epilepticus.md#injury) | 7, 8, 16, 2 |
 | [receptor](../../docs/the-long-answer/status-epilepticus.md#receptor) | 9, 10, 1 |
-| [route](../../docs/the-long-answer/status-epilepticus.md#route) | 11, 12, 1, 3, 14, 10, 13 |
-| [load](../../docs/the-long-answer/status-epilepticus.md#load) | 3, 13, 14, 1, 15, 17 |
-| [after](../../docs/the-long-answer/status-epilepticus.md#after) | 3, 16, 17, 13 |
+| [route](../../docs/the-long-answer/status-epilepticus.md#route) | 11, 12, 1, 3, 10, 13 |
+| [load](../../docs/the-long-answer/status-epilepticus.md#load) | 3, 13, 1, 14, 15, 17 |
+| [after](../../docs/the-long-answer/status-epilepticus.md#after) | 3, 16, 17, 19, 13 |
 | [callback](../../docs/the-long-answer/status-epilepticus.md#callback) | 3, 16, 17 |
 | [rounds](../../docs/the-long-answer/status-epilepticus.md#rounds) | 1, 3, 10, 16, 17, 2 |
 
@@ -153,3 +154,7 @@ Recomputed the Shinnar mixture as 1−S(t+1)/S(t) using means 3.6 and 31 minutes
 Added [Sánchez Fernández, Goodkin and Scott (2019)](https://pubmed.ncbi.nlm.nih.gov/30170734/). Physiological review of convulsive status. Systemic effects include cardiorespiratory instability and temperature disturbance. The case traces are illustrative.
 
 Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.
+
+## 30 December 2026 · Illustrated review follow-up
+
+The [2019 primary report](https://www.nejm.org/doi/10.1056/NEJMoa1905795) specifies all loads, ceilings and the ten-minute infusion. The 2020 publication analyzes the same trial by age. [PMID 37149307](https://pubmed.ncbi.nlm.nih.gov/37149307/) confirms its 2023 correction. The notice text remains unread. No age-specific efficacy claim added. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

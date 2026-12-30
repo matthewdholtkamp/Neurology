@@ -55,7 +55,7 @@ It’s [Chapter 2’s volume problem](intracranial-pressure.md#volume) again. Th
 <div id="ct-case" class="bridge bed" markdown="1">
 <div class="btag">Bed 8 · Hour 30</div>
 
-Her declining arousal and CT fit dangerous swelling. While the surgical team evaluates her, the ICU team starts rescue osmotherapy under its emergency protocol. They’re also reviewing sedation, seizures and metabolic contributors. The surgeon needs her baseline function, onset time, imaging and exam trend now. [@1,2]
+Her declining arousal and CT fit dangerous swelling. While neurosurgery evaluates her, the ICU team verifies access and gives **3% sodium chloride 250 mL IV over 15 minutes** under its local rescue protocol. This is one adult example. They monitor airway, pupils, arousal and hemodynamics throughout and escalate immediately for deterioration. In parallel, check for sedation, seizures and metabolic contributors. Send her baseline function, onset time, imaging and exam trend to the surgeon now. [@1,2,21]
 
 <a class="continueCase" href="#bridge">What happens after the rescue dose? →</a>
 
@@ -214,9 +214,9 @@ For ischemic stroke with decline from swelling, the 2026 American Heart Associat
 **Before the bolus**, verify concentration and approved IV access with the local protocol. Track volume status and renal function. With hypertonic saline, watch for rising sodium and chloride. With mannitol, follow the osmolar gap. No single lab cutoff guarantees a safe repeat dose. [@2]
 
 <div id="bridge" class="bridge bed" markdown="1">
-<div class="btag">Bed 8 · After treatment</div>
+<div class="btag">Bed 8 · After the saline bolus</div>
 
-She opens her eyes to voice again, briefly. Sodium is now 150. Keep reassessing arousal, pupils, airway and hemodynamics and follow electrolytes and renal function. A transient response can buy time. The sodium alone cannot tell us how much water moved. Don’t cancel surgical evaluation or redose reflexively to reach 155. Escalate immediately for renewed decline. [@1,2]
+At the end of the bolus she briefly opens her eyes to voice. In this case, the blood sample drawn 30 minutes later shows sodium **150 mmol/L**, up from 147. The surgical evaluation continued through both checks. Keep following the exam, electrolytes and renal function. A transient response can buy time. The sodium alone cannot tell us how much water moved. Don’t redose reflexively to reach 155. Escalate immediately for renewed decline. [@1,2]
 
 <a class="continueCase" href="#operation">Join the discussion with her family →</a>
 
@@ -278,7 +278,7 @@ What I’d ask her family is which activities made living independently importan
 
 The brief improvement doesn’t reset the clock. At hour 30, she’s still within the first 48 hours studied for early decompression. That’s a reason to act now. [@1,16,17]
 
-**Handoff.** Previously independent, right MCA infarct, declining arousal at hour 30, new shift without hemorrhage. Brief response to rescue therapy. After discussing survival and likely dependence in light of her wishes, her surrogate elects surgery. On return from the OR, establish a fresh exam as sedation permits, review postoperative imaging and continue neurocritical monitoring. No promise about her eventual independence.
+**Handoff.** Previously independent, right MCA infarct, declining arousal at hour 30, new shift without hemorrhage. Brief eye opening after 3% saline, 250 mL IV over 15 minutes. Sodium 147 → 150 mmol/L. After discussing survival and likely dependence in light of her wishes, her surrogate elects surgery. On return from the OR, establish a fresh exam as sedation permits, review postoperative imaging and continue neurocritical monitoring. No promise about her eventual independence.
 
 [Return to the original call](#call) · [Open the emergency guide](../neurocritical-care/increased-icp.md#rapid-approach)
 

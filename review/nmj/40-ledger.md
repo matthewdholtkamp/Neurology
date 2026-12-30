@@ -43,12 +43,10 @@ FDA label facts were pulled programmatically via openFDA (`tools/evidence.py`);
 
 | Claim | Source |
 |---|---|
-| 20/30/40 rule (VC <20 mL/kg, NIF < −30, MEP <40); **not prospectively validated** | Claytor, *Muscle Nerve* 2023 |
-| MEP fall ≥30% = high risk; low-risk VC >20 / MEP >40 / NIF better than −40 | Claytor 2023; Thieben, *Muscle Nerve* 2005 |
-| Single-breath count ~30 normal / ≤20 significant, ~2 counts/sec, ~116 mL VC per count | Claytor 2023 (via OE) |
-| *Competing figure: normal ≥25* — stated on the page as a footnote | Dishnica, *J Clin Neurosci* 2023 systematic review |
-| PaCO₂ >45 mmHg predicts BiPAP failure | Seneviratne, *Arch Neurol* 2008 (n=60) |
-| PaCO₂ >50, pneumonia, older age predict NIV failure; failure ~38% | Claytor 2023; Neumann, *Neurology* 2020 (n=250) |
+| FVC <20 mL/kg, NIF weaker than −30 (e.g. −20), MEP <40 are warnings. Interpret with airway protection, ventilation, trend and measurement quality. | Claytor 2023 and [Wendell & Levine](https://pmc.ncbi.nlm.nih.gov/articles/PMC3726100/) |
+| FVC fall >30% from baseline or FVC <20 mL/kg prompts ICU referral. Counting is an adjunct. | [ABN 2025](https://pn.bmj.com/content/25/5/422), respiratory assessment |
+| ≥30% deterioration in MIP magnitude associated with invasive or noninvasive support across 55 admissions. No isolated MEP decline or discharge rule inferred. | [Thieben et al. 2005](https://pubmed.ncbi.nlm.nih.gov/16025526/), abstract only |
+| Initial PaCO₂ >45 mm Hg predicted BiPAP failure among 24 initially treated with BiPAP in 60 crisis episodes. Selection limits generalization. | [Seneviratne et al. 2008](https://pubmed.ncbi.nlm.nih.gov/18195139/) |
 | Succinylcholine resistance, ED95 ≈2.6× | Eisenkraft et al.; StatPearls anesthesia-in-MG |
 | Steroid worsening ~day 5, lasts 1–7 days, up to 50%; predictors older age + bulbar | Farmakidis, *Muscle Nerve* 2020 (via OE); PMID 17074487 |
 | IVIG 69% vs PLEX 65% — **moderate-to-severe worsening MG, not intubated crisis** | Barth, *Neurology* 2011 (n=84) |
@@ -83,3 +81,7 @@ FDA label facts were pulled programmatically via openFDA (`tools/evidence.py`);
 | 3-7b binocular diplopia standard | AR 40-501 PDF p.16 | confirmed |
 | Non-Army aeromedical specifics | — | **UNVERIFIED** — stated as such on the page |
 | TRICARE PA criteria, tiers, specialist-prescriber rule | — | **UNVERIFIED** — militaryrx PA path 404s; Formulary Search is dynamic. Page states this explicitly |
+
+## 30 December 2026 · Illustrated review follow-up
+
+This change arose from the archived Chapter 20 discrepancy. The bedside page was checked locally and was outside the external review packet. The updated ledger distinguishes referral from the airway decision. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

@@ -163,3 +163,7 @@ Campbell Results compared 98 slabs from 54 people against diffusion imaging and 
 Added [Iida et al. (2020)](https://pubmed.ncbi.nlm.nih.gov/37502615/). Small post-thrombectomy dual-energy CT series. Iodine distribution and subsequent bleeding were assessed separately. This cannot establish a universal diagnostic rule.
 
 Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.
+
+## 30 December 2026 · Illustrated review follow-up
+
+Both diagrams were present in the previous proof, on successive pages. Recount 150 − 78 = 72 and 150 − 66 = 84. Overlap differs by twelve tiles. No clinical threshold changed. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

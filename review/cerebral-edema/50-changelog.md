@@ -62,3 +62,7 @@ Checked the rendered structure and the patient links with disclosures closed. Th
 Find the last particle before reading the legend, Delete aquaporin-4, The barrier gets a vote.
 
 Rendered chapter · 8 figures · 1 separate prose comparisons · 20 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.
+
+## 30 December 2026 · Illustrated review follow-up
+
+Named the initial rescue bolus, when the eyes reopened, and when the repeat sample was drawn. Surgery proceeds in parallel. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

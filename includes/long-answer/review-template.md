@@ -17,6 +17,7 @@ Copy this worksheet into the local review folder as `20-findings.md`. Use the ex
 - Which unanswered question changed the direction of your investigation? Trace the first publication and its strongest challenge.
 - Which two figures do the most work? Predict each result before revealing the graphic. Verify the print fallback and explain why a reader needs both.
 - What belongs in another chapter? Cut repeated background. Read this chapter beside bed 6 and its two nearest predecessors. Flag unexplained drops in depth even if every minimum passes.
+- Count the visible prose comparisons on a phone, desktop and print preview against the source. Check that zoom controls clear image labels, orientation is explicit when views change and paired diagrams stay together in print.
 - Follow the patient shortcut without opening any disclosure. Point to the time, next decision and exception. Read the full chapter separately and flag where the case disappears.
 - Record before and after counts, a substantive remaining uncertainty, and the source or review that would resolve it. Keep clinician status separate.
 

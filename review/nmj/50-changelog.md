@@ -103,3 +103,7 @@ intubation trigger.**
   **not re-verified this round.**
 - Sibling pages (`lems.md`, `botulism.md`, `nerve-agent.md`) not reviewed — `nerve-agent.md`'s
   cross-reference to the cholinergic-crisis content now resolves correctly.
+
+## 30 December 2026 · Illustrated review follow-up
+
+Replaced automatic intubation and step-down rules in the opening warning. Separated FVC referral, MIP and the BiPAP cohort. Cross-linked Chapter 20. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

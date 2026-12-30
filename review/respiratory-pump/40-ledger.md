@@ -14,7 +14,7 @@ At fixed 6 L/min total, effective ventilation is 4.2, 3.0 or 2.4 L/min. 40 × 4.
 
 Drowsiness, secretion retention and worsening ventilation justify immediate airway action. A falling rate alone can mean fatigue.
 
-**Open for clinical review.** Open editorial discrepancy. The existing bedside MG introduction uses categorical intubation wording for a 30% VC decline in six hours. Review that separately against the underlying population and clinical trajectory before release. The bedside guide was left intact.
+**Open for clinical review.** The December 27 review flagged a categorical six-hour rule on the linked bedside page. The local revision on December 30 removes that rule. Clinician review remains pending.
 
 ## Evidence and access
 
@@ -122,3 +122,7 @@ Checked the 7.8 L/min compensation, three pressure sums, tension-time example, s
 | A falling respiratory rate | 1, 9 |
 
 Original teaching drawings. Read the captions for invented case values, study populations and model limitations. No new patient records were used. This editorial pass does not close outstanding source or correction checks. Clinician review remains pending.
+
+## 30 December 2026 · Illustrated review follow-up
+
+See the [bedside ledger](../nmj/40-ledger.md). The FVC referral guidance, Thieben’s MIP magnitude association and Seneviratne’s BiPAP subset answer different questions. Check patient selection and escalation language locally. Thieben remains abstract-only. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

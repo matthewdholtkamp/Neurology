@@ -54,3 +54,7 @@ Checked the rendered structure and the patient links with disclosures closed. Ca
 What the trained examiner saw, Which part of the movement are you naming?.
 
 Rendered chapter · 9 figures · 2 separate prose comparisons · 17 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.
+
+## 30 December 2026 · Illustrated review follow-up
+
+Labeled the examiner’s and patient’s viewpoints before Figures 1–3, with patient-right arrows. Moved zoom affordances below images. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.

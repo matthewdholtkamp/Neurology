@@ -28,7 +28,7 @@ Separate section labels from the teaching questions. Each route goes from call t
 
 ## Next clinical read
 
-Open editorial discrepancy. The existing bedside MG introduction uses categorical intubation wording for a 30% VC decline in six hours. Review that separately against the underlying population and clinical trajectory before release. The bedside guide was left intact.
+The December 27 review flagged a categorical six-hour rule on the linked bedside page. The local revision on December 30 removes that rule. Clinician review remains pending.
 
 Reopen on a new guideline, changed evidence, revised case or bedside pathway change.
 
@@ -54,3 +54,7 @@ Checked the rendered structure and the patient links with disclosures closed. Ca
 Separate strength from endurance, Which load increased?, Which number just fell by 30%?, One recorded volume, two denominators, A falling respiratory rate.
 
 Rendered chapter · 9 figures · 1 separate prose comparisons · 20 source notes. Illustrations and alternate views count once per figure. Existing fragment identifiers are retained. Local draft for clinical review.
+
+## 30 December 2026 · Illustrated review follow-up
+
+Aligned the linked bedside warning with Chapter 20. Left the teaching chapter’s evidence and arithmetic intact. [Comparison and limits](../long-answer-illustrated-2026-12-30/40-ledger.md). Clinician review pending.
