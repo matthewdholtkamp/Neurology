@@ -84,7 +84,7 @@ Checked the selected cortical cells, three animals versus 167 motor neurons, the
 
 ### Sources added in this revision
 
-- 12. [Mantel et al. · 1987 · Cross-correlation reveals facilitation of single motor units in thenar muscles by single corticospinal neurones in the conscious monkey](https://pubmed.ncbi.nlm.nih.gov/3601210/) — Selected pyramidal cells and thenar motor units during precision grip. The cells had already shown EMG facilitation. Abstract reviewed.
+- 12. [Mantel and Lemon · 1987 · Cross-correlation reveals facilitation of single motor units in thenar muscles by single corticospinal neurones in the conscious monkey](https://pubmed.ncbi.nlm.nih.gov/3601210/) — Selected pyramidal cells and thenar motor units during precision grip. The cells had already shown EMG facilitation. Abstract reviewed.
 - 13. [Xu et al. · 2017 · Separable systems for recovery of finger strength and control after stroke](https://pubmed.ncbi.nlm.nih.gov/28566461/) — Longitudinal finger force and individuation measurements in 54 stroke patients. Abstract reviewed.
 - 14. [Zaaimi et al. · 2012 · Changes in descending motor pathway connectivity after corticospinal tract lesion in macaque monkey](https://pubmed.ncbi.nlm.nih.gov/22581799/) — Unilateral macaque lesions. Gross grip, restricted dexterity testing and pathway physiology. Abstract reviewed.
 - 15. [Peters et al. · 2009 · Ischemic stroke of the cortical "hand knob" area: stroke mechanisms and prognosis](https://pubmed.ncbi.nlm.nih.gov/19353229/) — Retrospective selection of 29 diffusion-confirmed hand area infarcts and associated vascular findings. Abstract reviewed.

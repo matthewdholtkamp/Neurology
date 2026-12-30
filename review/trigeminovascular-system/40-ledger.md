@@ -77,7 +77,7 @@ Verified the attack-day circumference comparisons, not side-to-side estimates, a
 
 ### Sources added in this revision
 
-- 16. [Bartsch et al. · 2002 · Stimulation of the greater occipital nerve induces increased central excitability of dural afferent input](https://pubmed.ncbi.nlm.nih.gov/12077000/) — Trigeminal and cervical convergence in rat C2 recordings. Local anatomy and response to conditioning. Abstract reviewed.
+- 16. [Bartsch and Goadsby · 2002 · Stimulation of the greater occipital nerve induces increased central excitability of dural afferent input](https://pubmed.ncbi.nlm.nih.gov/12077000/) — Trigeminal and cervical convergence in rat C2 recordings. Local anatomy and response to conditioning. Abstract reviewed.
 - 17. [Burstein et al. · 2010 · Thalamic sensitization transforms localized pain into widespread allodynia](https://pubmed.ncbi.nlm.nih.gov/20582997/) — Single-cell physiology and human functional imaging during attacks with widespread allodynia. Abstract reviewed.
 - 18. [Noseda et al. · 2010 · A neural mechanism for exacerbation of headache by light](https://pubmed.ncbi.nlm.nih.gov/20062053/) — Preserved non-image light responses in blind participants, and a separate animal pathway study. Abstract reviewed.
 - 19. [Amin et al. · 2013 · Magnetic resonance angiography of intracranial and extracranial arteries in patients with spontaneous migraine without aura: a cross-sectional study](https://pubmed.ncbi.nlm.nih.gov/23578775/) — Circumference on attack versus attack-free days. Observe the distinction from a comparison of sides. Abstract reviewed.

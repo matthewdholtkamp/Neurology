@@ -85,7 +85,7 @@ Give both movements 0.2 seconds. The shorter one peaks at 100 degrees per second
 
 {{velocity}}
 
-In 1980 Hallett and colleagues actually asked people to flex an elbow through 10, 20 and 40 degrees. Controls covered the different angles in about the same time with a single sequence of biceps, triceps and biceps activity. Almost every patient made at least some movements that took extra cycles. In most patients the investigators could find a longer reach that cost more cycles than a shorter one. The difference was easiest to see when the job got bigger. [@11]
+In 1980 Hallett and Khoshbin actually asked people to flex an elbow through 10, 20 and 40 degrees. Controls covered the different angles in about the same time with a single sequence of biceps, triceps and biceps activity. Almost every patient made at least some movements that took extra cycles. In most patients the investigators could find a longer reach that cost more cycles than a shorter one. The difference was easiest to see when the job got bigger. [@11]
 
 Look back at the button. The separation required to get the edge through the hole is fixed by a textile engineer who has no interest in dopamine. Her shrinking pinch can eventually get there if she takes another purchase, rotates the button, then takes a third purchase. Every correction adds some time and another chance for the first edge to slip back out. That is a plausible explanation to test by watching her dress. Nobody recorded her biceps in the shirt. [@2,11]
 

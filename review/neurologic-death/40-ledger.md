@@ -82,11 +82,11 @@ Checked US criteria and toxicology guidance. Recomputed increments of 18, 23 and
 
 ### Sources added in this revision
 
-- 11. [Arbour et al. · 2009 · Cardiogenic oscillation and ventilator autotriggering in brain-dead patients: a case series](https://pubmed.ncbi.nlm.nih.gov/19723871/) — Three cases of cardiogenic triggering and the bedside waveform comparison. Abstract reviewed.
+- 11. [Arbour · 2009 · Cardiogenic oscillation and ventilator autotriggering in brain-dead patients: a case series](https://pubmed.ncbi.nlm.nih.gov/19723871/) — Three cases of cardiogenic triggering and the bedside waveform comparison. Abstract reviewed.
 - 12. [Neves Briard et al. · 2023 · Diagnostic accuracy of ancillary tests for death by neurologic criteria: a systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/37155120/) — Study selection, reference standards and risk of bias in ancillary test literature. Abstract reviewed.
 - 13. [Murphy et al. · 2021 · Toxicologic Confounders of Brain Death Determination: A Narrative Review](https://pubmed.ncbi.nlm.nih.gov/33000377/) — Review of 56 published toxicologic mimics, with particular attention to missing prerequisites. Abstract reviewed.
 - 14. [Chang et al. · 2016 · Diagnostic Accuracy of Transcranial Doppler for Brain Death Confirmation: Systematic Review and Meta-Analysis](https://pubmed.ncbi.nlm.nih.gov/26514611/) — Doppler pooled estimates, subset denominator and between-study variation. Abstract reviewed.
-- 15. [Aktaş et al. · 2024 · The Role of Radionuclide Imaging in Brain Death Diagnosis](https://pubmed.ncbi.nlm.nih.gov/38775696/) — Lipophilic radiopharmaceuticals and interpretation limits. Abstract reviewed.
+- 15. [Aktaş · 2024 · The Role of Radionuclide Imaging in Brain Death Diagnosis](https://pubmed.ncbi.nlm.nih.gov/38775696/) — Lipophilic radiopharmaceuticals and interpretation limits. Abstract reviewed.
 - 16. [Beckmann et al. · 2014 · Spinal reflexes in brain death](https://pubmed.ncbi.nlm.nih.gov/24604683/) — Additional movement cohort selected after determination. Abstract reviewed.
 - 17. [American College of Medical Toxicology · 2025 · Determining Brain Death in Adults and Children After Drug Overdose](https://www.acmt.net/news/acmt-position-statement-determining-brain-death-in-adults-and-children-after-drug-overdose/) — Position statement on incomplete drug screens, delayed absorption, altered elimination and toxicology consultation.
 

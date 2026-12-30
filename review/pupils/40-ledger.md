@@ -80,7 +80,7 @@ Recomputed serial diameters, optical densities and the two example lag trials. C
 
 ### Sources added in this revision
 
-- 11. [Kawasaki et al. · 2014 · Diagnostic approach to pupillary abnormalities](https://pubmed.ncbi.nlm.nih.gov/25099106/) — Localization and exceptions involving the dorsal midbrain. Review abstract checked.
+- 11. [Kawasaki · 2014 · Diagnostic approach to pupillary abnormalities](https://pubmed.ncbi.nlm.nih.gov/25099106/) — Localization and exceptions involving the dorsal midbrain. Review abstract checked.
 - 12. [Biousse et al. · 1998 · Ophthalmologic manifestations of internal carotid artery dissection](https://pubmed.ncbi.nlm.nih.gov/9780102/) — Original series of 146 patients with dissection, including 76 with ocular presentations. Historical timing only. Abstract reviewed.
 - 13. [Steck et al. · 2018 · Physiologic anisocoria under various lighting conditions](https://pubmed.ncbi.nlm.nih.gov/29379269/) — Healthy volunteers, sequential monocular measurements and different definitions of asymmetry. Abstract reviewed.
 - 14. [Fang et al. · 2017 · Incidence and Etiologies of Acquired Third Nerve Palsy Using a Population-Based Method](https://pubmed.ncbi.nlm.nih.gov/27893002/) — Population-based acquired third nerve palsies. Pupil involvement overlapped between causes. Abstract reviewed.

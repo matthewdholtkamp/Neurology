@@ -73,8 +73,8 @@ Checked heat-pain subgroups, the separate ophthalmic study, the eight-study pool
 
 ### Sources added in this revision
 
-- 12. [Rowbotham et al. · 1996 · The relationship of pain, allodynia and thermal sensation in post-herpetic neuralgia](https://pubmed.ncbi.nlm.nih.gov/8800931/) — Four sessions of sensory mapping in 35 participants selected for brush allodynia. Abstract reviewed.
-- 13. [Petersen et al. · 2010 · Natural history of sensory function after herpes zoster](https://pubmed.ncbi.nlm.nih.gov/20452122/) — Six-month sensory follow-up and a comparison of mirror and distant control sites. Abstract reviewed.
+- 12. [Rowbotham and Fields · 1996 · The relationship of pain, allodynia and thermal sensation in post-herpetic neuralgia](https://pubmed.ncbi.nlm.nih.gov/8800931/) — Four sessions of sensory mapping in 35 participants selected for brush allodynia. Abstract reviewed.
+- 13. [Petersen and Rowbotham · 2010 · Natural history of sensory function after herpes zoster](https://pubmed.ncbi.nlm.nih.gov/20452122/) — Six-month sensory follow-up and a comparison of mirror and distant control sites. Abstract reviewed.
 - 14. [Truini et al. · 2008 · Pathophysiology of pain in postherpetic neuralgia: a clinical and neurophysiological study](https://pubmed.ncbi.nlm.nih.gov/18954941/) — Ophthalmic postherpetic pain. Physiologic correlations by symptom, with no direct thoracic localization. Abstract reviewed.
 - 15. [Wiffen et al. · 2017 · Gabapentin for chronic neuropathic pain in adults](https://pubmed.ncbi.nlm.nih.gov/28597471/) — 2017 Cochrane update. Substantial and moderate response definitions and their respective postherpetic neuralgia subgroups. Abstract reviewed.
 - 16. [Wasner et al. · 2005 · Postherpetic neuralgia: topical lidocaine is effective in nociceptor-deprived skin](https://pubmed.ncbi.nlm.nih.gov/15778907/) — Small mechanistic comparison of lidocaine response by thermal and flare findings. Subgroups are exploratory. Abstract reviewed.

@@ -99,7 +99,7 @@ If the events are unrelated on this time scale, the chance of a motor unit spike
 <details class="dig" markdown="1">
 <summary>Can we tell the resident that 11 out of every 15 corticospinal cells go straight to the hand?</summary>
 
-Mantel and colleagues found positive correlations for 11 of 15 selected neurons. The shape of the peak was consistent with a monosynaptic influence. Now go back one step. To enter that analysis a cell had already demonstrated facilitation of surface electrical activity in those muscles after a spike. That is an exceptionally promising group in which to go looking for a connection to a motor unit. [@12]
+Mantel and Lemon found positive correlations for 11 of 15 selected neurons. The shape of the peak was consistent with a monosynaptic influence. Now go back one step. To enter that analysis a cell had already demonstrated facilitation of surface electrical activity in those muscles after a spike. That is an exceptionally promising group in which to go looking for a connection to a motor unit. [@12]
 
 A correlation can also arise from shared inputs. The shape and timing help distinguish explanations, and the investigator has an anatomical hypothesis in hand. This is physiological evidence about a carefully chosen group of cells engaged in a specific task. It cannot tell us what fraction of all corticospinal axons contact hand motor neurons directly. Nor is every selected cell dedicated to a single motor unit. Several sampled units could show an effect from the same cell. [@3,12]
 

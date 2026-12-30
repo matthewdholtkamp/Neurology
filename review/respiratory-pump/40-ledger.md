@@ -87,10 +87,10 @@ Checked the 7.8 L/min compensation, three pressure sums, tension-time example, s
 
 ### Sources added in this revision
 
-- 16. [Bellemare et al. · 1982 · Effect of pressure and timing of contraction on human diaphragm fatigue](https://pubmed.ncbi.nlm.nih.gov/7174413/) — Four healthy subjects breathing against resistance. Derivation of a tension-time index. Abstract reviewed.
+- 16. [Bellemare and Grassino · 1982 · Effect of pressure and timing of contraction on human diaphragm fatigue](https://pubmed.ncbi.nlm.nih.gov/7174413/) — Four healthy subjects breathing against resistance. Derivation of a tension-time index. Abstract reviewed.
 - 17. [Wu et al. · 2009 · The role of non-invasive ventilation and factors predicting extubation outcome in myasthenic crisis](https://pubmed.ncbi.nlm.nih.gov/18810663/) — Ventilated crisis episodes and the causes of extubation failure. Abstract reviewed.
 - 18. [Fromageot et al. · 2001 · Supine fall in lung volumes in the assessment of diaphragmatic weakness in neuromuscular disorders](https://pubmed.ncbi.nlm.nih.gov/11239298/) — Positional vital capacity and transdiaphragmatic measurements in 24 rehabilitation patients. Abstract reviewed.
-- 19. [Rabinstein et al. · 2005 · Risk of extubation failure in patients with myasthenic crisis](https://pubmed.ncbi.nlm.nih.gov/16377831/) — Extubation, pulmonary complications and time to reintubation in 26 episodes. Abstract reviewed.
+- 19. [Rabinstein and Mueller-Kronast · 2005 · Risk of extubation failure in patients with myasthenic crisis](https://pubmed.ncbi.nlm.nih.gov/16377831/) — Extubation, pulmonary complications and time to reintubation in 26 episodes. Abstract reviewed.
 - 20. [Dhulkhed et al. · 2023 · A novel approach in understanding the basic modes of ventilation in a recent generation mechanical ventilator- A review of the underlying principles](https://pubmed.ncbi.nlm.nih.gov/36970481/) — Equation of motion section. Elastic and resistive loads and the contribution of respiratory muscles during assistance.
 
 ### Current citation map

@@ -119,7 +119,7 @@ A skin region where surviving nociceptors are sensitized can supply ongoing inpu
 <details class="dig" markdown="1">
 <summary>Is the other side of his chest a normal control?</summary>
 
-The skin on the right has considerable appeal. Same age, same person, approximately the same distance from the spine and usually available without a second appointment. In a six-month study of 94 people at increased risk of persistent pain after zoster, Petersen and colleagues compared the affected skin with both the corresponding region across the midline and a more distant control region. The mirror area was itself unusually sensitive to several stimuli relative to the distant site. [@13]
+The skin on the right has considerable appeal. Same age, same person, approximately the same distance from the spine and usually available without a second appointment. In a six-month study of 94 people at increased risk of persistent pain after zoster, Petersen and Rowbotham compared the affected skin with both the corresponding region across the midline and a more distant control region. The mirror area was itself unusually sensitive to several stimuli relative to the distant site. [@13]
 
 Imagine a heat stimulus rated two at a distant site, four on the opposite chest and four in the old rash. A strictly left-right comparison says no difference. The second comparison asks whether the corresponding regions on both sides are behaving as expected. Different skin regions have different normal sensitivities, so the distant comparison has limitations too. It is useful to find a clearly unaffected reference, to record its location and to avoid treating one normal-looking patch as a calibrated instrument. [@12,13]
 

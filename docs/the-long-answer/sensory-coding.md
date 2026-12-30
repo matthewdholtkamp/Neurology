@@ -111,7 +111,7 @@ Westling and Johansson changed the weight and surfaces of a small test object wi
 
 One way to find out is to apply an unexpected load parallel to the surfaces the fingers are holding. Ask how quickly grip changes and how far the object moves. With sensation in the digits reduced, movement farther up the limb can still stretch skin and muscles in regions that retain sensation. A reaction is possible even when some of the best local information has gone missing. [@15]
 
-Häger-Ross and colleagues found that such information could contribute to reactive grip, although performance remained well short of normal. Think about the timing. If the object has to move enough to take part of the arm with it before you get a useful warning, the key may already have rotated out of alignment with the slot. We have a plausible way for contact detection and useful control to come apart. Our patient's exact mechanism still requires examination. [@12,15]
+Häger-Ross and Johansson found that such information could contribute to reactive grip, although performance remained well short of normal. Think about the timing. If the object has to move enough to take part of the arm with it before you get a useful warning, the key may already have rotated out of alignment with the slot. We have a plausible way for contact detection and useful control to come apart. Our patient's exact mechanism still requires examination. [@12,15]
 
 </details>
 

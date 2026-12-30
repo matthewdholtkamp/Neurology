@@ -66,7 +66,7 @@ Try a toy target which responds above five arbitrary units. Give it twelve units
 
 The rate model gives you a direction for a change in excitability. It leaves several jobs undone. It has no representation of the cup, the current position of the elbow or which population is receiving a command to open the hand. Neither does it specify the timing of each spike or how activity across populations becomes synchronized. We would be asking rather a lot of a plus sign if we asked it to predict the next finger. [@6,7,13]
 
-In 1992 Hamada and colleagues examined what happened to pallidal discharges after damage confined to the subthalamic region in a primate model. Two monkeys performed an elbow task. The investigators took measurements during the hold before an imposed torque. This detail matters. Counting spikes while the animal is already making large unwanted movements would mix the proposed cause with activity related to the movement itself. [@13]
+In 1992 Hamada and DeLong examined what happened to pallidal discharges after damage confined to the subthalamic region in a primate model. Two monkeys performed an elbow task. The investigators took measurements during the hold before an imposed torque. This detail matters. Counting spikes while the animal is already making large unwanted movements would mix the proposed cause with activity related to the movement itself. [@13]
 
 {{pallidum}}
 

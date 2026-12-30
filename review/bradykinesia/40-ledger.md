@@ -72,7 +72,7 @@ Recomputed the triangle areas, travel, tap accuracy, dose interval and treatment
 
 ### Sources added in this revision
 
-- 11. [Hallett et al. · 1980 · A physiological mechanism of bradykinesia](https://pubmed.ncbi.nlm.nih.gov/7397480/) — Ballistic elbow movements at three angles and the extra cycles of muscle activity. Abstract reviewed.
+- 11. [Hallett and Khoshbin · 1980 · A physiological mechanism of bradykinesia](https://pubmed.ncbi.nlm.nih.gov/7397480/) — Ballistic elbow movements at three angles and the extra cycles of muscle activity. Abstract reviewed.
 - 12. [Pfann et al. · 2001 · Control of movement distance in Parkinson's disease](https://pubmed.ncbi.nlm.nih.gov/11748736/) — Surface recordings over a range of distances in 14 patients and 14 controls. Abstract reviewed.
 - 13. [Flament et al. · 2003 · EMG remains fractionated in Parkinson's disease, despite practice-related improvements in performance](https://pubmed.ncbi.nlm.nih.gov/14652099/) — Practice shortened movement time despite continued fractionation of agonist activity. Abstract reviewed.
 - 14. [Espay et al. · 2011 · Differential response of speed, amplitude, and rhythm to dopaminergic medications in Parkinson's disease](https://pubmed.ncbi.nlm.nih.gov/21953789/) — Motion sensors separated excursion, speed and rhythm in 85 patients examined OFF and ON medication. Abstract reviewed.

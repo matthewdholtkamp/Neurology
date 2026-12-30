@@ -76,7 +76,7 @@ Reduce release by a fifth. With the original 30 mV response we still have 24. Wi
 <details class="dig" markdown="1">
 <summary>Did somebody actually find a second antibody attacking sodium channels?</summary>
 
-Ruff and colleagues examined human intercostal nerve and muscle tissue. Loss of acetylcholine receptors was associated with a smaller endplate potential. Loss of sodium channels increased the depolarization required to initiate an action potential. That is already a useful separation of the two jobs performed by the postsynaptic membrane. But it leaves open the question of why the sodium channels were missing. [@15]
+Ruff and Lennon examined human intercostal nerve and muscle tissue. Loss of acetylcholine receptors was associated with a smaller endplate potential. Loss of sodium channels increased the depolarization required to initiate an action potential. That is already a useful separation of the two jobs performed by the postsynaptic membrane. But it leaves open the question of why the sodium channels were missing. [@15]
 
 If antibody directed against the acetylcholine receptor also interfered directly with sodium channel function, one might detect an effect on the surviving channels. The investigators looked for that in a separate animal model. They did not find such an effect. They attributed the loss of channels to loss of the membrane containing them through complement-mediated injury. Earlier human work had already connected structural damage at the endplate with a reduction in the effect of an individual packet of transmitter. [@15,19]
 

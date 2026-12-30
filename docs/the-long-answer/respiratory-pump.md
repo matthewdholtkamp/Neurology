@@ -202,7 +202,7 @@ Noninvasive assistance can supply part of the inspiratory pressure. It cannot re
 <details class="dig" markdown="1">
 <summary>Why bring up extubation while the airway team is still arriving?</summary>
 
-Because the same job can defeat us again in a few days. Wu and colleagues described 13 failed extubations among 33 invasively ventilated crisis episodes. The most frequent explanation for failure was retained sputum in the setting of a poor cough. In a separate series, Rabinstein and colleagues saw seven failures in 26 episodes. The median interval to reintubation among failures was 36 hours. Pulmonary complications were associated with failure. [@17,19]
+Because the same job can defeat us again in a few days. Wu and colleagues described 13 failed extubations among 33 invasively ventilated crisis episodes. The most frequent explanation for failure was retained sputum in the setting of a poor cough. In a separate series, Rabinstein and Mueller-Kronast saw seven failures in 26 episodes. The median interval to reintubation among failures was 36 hours. Pulmonary complications were associated with failure. [@17,19]
 
 These are small retrospective series involving episodes, including repeated admissions. The time interval is a reason to plan for ongoing observation and clearance after tube removal. It does not establish a time by which every patient is safe. At handoff, tell the ICU which functions failed first and what the nurse had to do to maintain them. The ability to move a satisfactory volume for a few minutes will eventually answer only part of the question of whether he can manage without the tube. [@1,17,19]
 

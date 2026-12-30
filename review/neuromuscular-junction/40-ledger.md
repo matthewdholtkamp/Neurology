@@ -85,11 +85,11 @@ Recomputed the two voltage margins, three failed fibers, 20 µs consecutive diff
 
 ### Sources added in this revision
 
-- 15. [Ruff et al. · 2008 · How myasthenia gravis alters the safety factor for neuromuscular transmission](https://pubmed.ncbi.nlm.nih.gov/18632162/) — Human intercostal observations distinguished from an animal test of a direct sodium channel effect. Abstract reviewed.
+- 15. [Ruff and Lennon · 2008 · How myasthenia gravis alters the safety factor for neuromuscular transmission](https://pubmed.ncbi.nlm.nih.gov/18632162/) — Human intercostal observations distinguished from an animal test of a direct sodium channel effect. Abstract reviewed.
 - 16. [Sanders et al. · 2022 · Single fiber electromyography and measuring jitter with concentric needle electrodes](https://pubmed.ncbi.nlm.nih.gov/35694863/) — What jitter measures, electrode differences, reinnervation and prior botulinum toxin. Abstract reviewed.
 - 17. [Bou Ali et al. · 2017 · New strategy for improving the diagnostic sensitivity of repetitive nerve stimulation in myasthenia gravis](https://pubmed.ncbi.nlm.nih.gov/27511866/) — Muscle selection and sensitivity by clinical phenotype. Abstract reviewed.
 - 18. [Tankisi et al. · 2025 · Electrodiagnostic criteria for neuromuscular transmission disorders suggested by a European consensus group](https://pubmed.ncbi.nlm.nih.gov/40129481/) — Proposed electrodiagnostic criteria and their small independent test sample. Abstract reviewed.
-- 19. [Engel et al. · 1978 · Structure-function correlations in myasthenia gravis and a new myasthenic syndrome](https://pubmed.ncbi.nlm.nih.gov/220007/) — Human structure and function. Only the acquired myasthenia observations are used here. Abstract reviewed.
+- 19. [Engel and Lambert · 1978 · Structure-function correlations in myasthenia gravis and a new myasthenic syndrome](https://pubmed.ncbi.nlm.nih.gov/220007/) — Human structure and function. Only the acquired myasthenia observations are used here. Abstract reviewed.
 - 20. [Barth et al. · 2011 · Comparison of IVIg and PLEX in patients with myasthenia gravis](https://pubmed.ncbi.nlm.nih.gov/21562253/) — Randomized comparison in worsening moderate to severe disease. Distinguish the day 14 score from the immediate airway problem. Abstract reviewed.
 
 ### Current citation map

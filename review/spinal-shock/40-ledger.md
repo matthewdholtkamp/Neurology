@@ -82,7 +82,7 @@ Recomputed 7/10 recruitment, −4 and +3.3 ms latency changes, the paired unit d
 
 ### Sources added in this revision
 
-- 13. [Burke et al. · 2016 · Clinical uses of H reflexes of upper and lower limb muscles](https://pubmed.ncbi.nlm.nih.gov/30214954/) — H reflex recording conditions, weak responses and the importance of background activity. Abstract reviewed.
+- 13. [Burke · 2016 · Clinical uses of H reflexes of upper and lower limb muscles](https://pubmed.ncbi.nlm.nih.gov/30214954/) — H reflex recording conditions, weak responses and the importance of background activity. Abstract reviewed.
 - 14. [Gorassini et al. · 2004 · Role of motoneurons in the generation of muscle spasms after spinal cord injury](https://pubmed.ncbi.nlm.nih.gov/15342360/) — Paired motor units as an indirect human estimate of persistent inward currents. Abstract reviewed.
 - 15. [Guly et al. · 2008 · The incidence of neurogenic shock in patients with isolated spinal cord injury in the emergency department](https://pubmed.ncbi.nlm.nih.gov/17688997/) — Classical hemodynamic presentation at ED arrival in an isolated spinal injury registry. Abstract reviewed.
 - 16. [Sajdeya et al. · 2025 · Early Blood Pressure Targets in Acute Spinal Cord Injury: A Randomized Clinical Trial](https://pubmed.ncbi.nlm.nih.gov/40965887/) — Randomized augmentation trial. Read follow-up counts and respiratory harms with the neurologic endpoint. Abstract reviewed.

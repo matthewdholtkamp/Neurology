@@ -73,12 +73,12 @@ Recalculated receptor density reciprocals and the simplified friction model. Rec
 
 ### Sources added in this revision
 
-- 10. [Johansson et al. · 1979 · Tactile sensibility in the human hand: relative and absolute densities of four types of mechanoreceptive units in glabrous skin](https://pubmed.ncbi.nlm.nih.gov/439026/) — Recordings from 334 cutaneous units and a separate estimate of absolute density. Abstract reviewed.
-- 11. [Gandevia et al. · 1976 · Joint sense, muscle sense, and their combination as position sense, measured at the distal interphalangeal joint of the middle finger](https://pubmed.ncbi.nlm.nih.gov/978533/) — Finger movement judgments with and without muscular engagement. Abstract reviewed.
-- 12. [Westling et al. · 1984 · Factors influencing the force control during precision grip](https://pubmed.ncbi.nlm.nih.gov/6705863/) — Object friction, load, previous lift and grip margin in a precision task. Abstract reviewed.
-- 13. [Tomberg et al. · 1999 · Failure to recognise objects by active touch (astereognosia) results from lesion of parietal-cortex representation of finger kinaesthesis](https://pubmed.ncbi.nlm.nih.gov/10437873/) — Proposed cortical integration of finger kinematics with cutaneous input. One mechanism of impaired object recognition. Abstract reviewed.
+- 10. [Johansson and Vallbo · 1979 · Tactile sensibility in the human hand: relative and absolute densities of four types of mechanoreceptive units in glabrous skin](https://pubmed.ncbi.nlm.nih.gov/439026/) — Recordings from 334 cutaneous units and a separate estimate of absolute density. Abstract reviewed.
+- 11. [Gandevia and McCloskey · 1976 · Joint sense, muscle sense, and their combination as position sense, measured at the distal interphalangeal joint of the middle finger](https://pubmed.ncbi.nlm.nih.gov/978533/) — Finger movement judgments with and without muscular engagement. Abstract reviewed.
+- 12. [Westling and Johansson · 1984 · Factors influencing the force control during precision grip](https://pubmed.ncbi.nlm.nih.gov/6705863/) — Object friction, load, previous lift and grip margin in a precision task. Abstract reviewed.
+- 13. [Tomberg and Desmedt · 1999 · Failure to recognise objects by active touch (astereognosia) results from lesion of parietal-cortex representation of finger kinaesthesis](https://pubmed.ncbi.nlm.nih.gov/10437873/) — Proposed cortical integration of finger kinematics with cutaneous input. One mechanism of impaired object recognition. Abstract reviewed.
 - 14. [Jayasinghe et al. · 2024 · Role of proprioception in corrective visually-guided movements: larger movement errors in both arms of a deafferented individual compared to control participants](https://pubmed.ncbi.nlm.nih.gov/39110161/) — Corrective reaching with visual feedback in a single deafferented participant. Abstract reviewed.
-- 15. [Häger-Ross et al. · 1996 · Nondigital afferent input in reactive control of fingertip forces during precision grip](https://pubmed.ncbi.nlm.nih.gov/8817264/) — Reactive grip with unpredictable loads and reduced digital input. Abstract reviewed.
+- 15. [Häger-Ross and Johansson · 1996 · Nondigital afferent input in reactive control of fingertip forces during precision grip](https://pubmed.ncbi.nlm.nih.gov/8817264/) — Reactive grip with unpredictable loads and reduced digital input. Abstract reviewed.
 
 ### Current citation map
 

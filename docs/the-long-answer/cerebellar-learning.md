@@ -115,7 +115,7 @@ Kitazawa and colleagues recorded from Purkinje cells while trained monkeys made 
 
 Across repeated trials you can ask how often a complex spike follows a particular instruction. On trials where it does occur you can also measure how long it lasts. A change in either quantity can change the teaching information available across a block. The dendritic response introduces another source of variation. A climbing fiber can make a powerful input without delivering the same instruction on every occasion. [@5,6,16]
 
-Yang and colleagues examined smooth pursuit in monkeys. With repeated or alternating instruction directions, complex spikes became less likely and shorter as learning from one trial to the next declined. When the direction was randomized, the measurements remained more stable through the block. The order of teaching examples altered the behavior of the proposed teacher. [@16]
+Yang and Lisberger examined smooth pursuit in monkeys. With repeated or alternating instruction directions, complex spikes became less likely and shorter as learning from one trial to the next declined. When the direction was randomized, the measurements remained more stable through the block. The order of teaching examples altered the behavior of the proposed teacher. [@16]
 
 An association between discharge features and learning still leaves room for other sites of plasticity. These investigators were studying eye movements. A claim that a particular human axial deficit came from a specific change in complex-spike duration would require an exceptionally cooperative cafeteria. [@5,16]
 

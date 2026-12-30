@@ -76,7 +76,7 @@ Checked neuron versus animal counts, the 27 lesion categories, 26 of 29 network 
 
 ### Sources added in this revision
 
-- 13. [Hamada et al. · 1992 · Excitotoxic acid lesions of the primate subthalamic nucleus result in reduced pallidal neuronal activity during active holding](https://pubmed.ncbi.nlm.nih.gov/1479449/) — Pallidal unit recordings in two monkeys during a hold. Neuron counts are separate from animal counts. Abstract reviewed.
+- 13. [Hamada and DeLong · 1992 · Excitotoxic acid lesions of the primate subthalamic nucleus result in reduced pallidal neuronal activity during active holding](https://pubmed.ncbi.nlm.nih.gov/1479449/) — Pallidal unit recordings in two monkeys during a hold. Neuron counts are separate from animal counts. Abstract reviewed.
 - 14. [Chung et al. · 2004 · Hemichorea after stroke: clinical-radiological correlation](https://pubmed.ncbi.nlm.nih.gov/15311349/) — Lesion distribution in 27 cases among 5,009 patients with stroke. Abstract reviewed.
 - 15. [Beck et al. · 2008 · Short intracortical and surround inhibition are selectively reduced during movement initiation in focal hand dystonia](https://pubmed.ncbi.nlm.nih.gov/18842895/) — Motor responses in a resting thumb muscle at different stages of index movement. Abstract reviewed.
 - 16. [Beck et al. · 2009 · Surround inhibition depends on the force exerted and is abnormal in focal hand dystonia](https://pubmed.ncbi.nlm.nih.gov/19713426/) — Force dependence of surround inhibition in controls and focal hand dystonia. Abstract reviewed.
