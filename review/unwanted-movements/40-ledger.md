@@ -69,3 +69,32 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · 176 patients from 72 reports.** Chua and colleagues reported these overlapping features in diabetic striatopathy. Chorea of any distribution was more common (172/176). (source 8)
 
 **fig5 · What would reopen the case?.** Continue injury precautions and reassess function. A second process is possible. (sources 1, 2)
+
+## 30 December 2026 · Expanded local manuscript
+
+Checked neuron versus animal counts, the 27 lesion categories, 26 of 29 network maps, EEG event denominators and two tonicity calculations. Kept emergency links visible.
+
+### Sources added in this revision
+
+- 13. [Hamada et al. · 1992 · Excitotoxic acid lesions of the primate subthalamic nucleus result in reduced pallidal neuronal activity during active holding](https://pubmed.ncbi.nlm.nih.gov/1479449/) — Pallidal unit recordings in two monkeys during a hold. Neuron counts are separate from animal counts. Abstract reviewed.
+- 14. [Chung et al. · 2004 · Hemichorea after stroke: clinical-radiological correlation](https://pubmed.ncbi.nlm.nih.gov/15311349/) — Lesion distribution in 27 cases among 5,009 patients with stroke. Abstract reviewed.
+- 15. [Beck et al. · 2008 · Short intracortical and surround inhibition are selectively reduced during movement initiation in focal hand dystonia](https://pubmed.ncbi.nlm.nih.gov/18842895/) — Motor responses in a resting thumb muscle at different stages of index movement. Abstract reviewed.
+- 16. [Beck et al. · 2009 · Surround inhibition depends on the force exerted and is abnormal in focal hand dystonia](https://pubmed.ncbi.nlm.nih.gov/19713426/) — Force dependence of surround inhibition in controls and focal hand dystonia. Abstract reviewed.
+- 17. [Casale et al. · 2022 · The Sensitivity of Scalp EEG at Detecting Seizures-A Simultaneous Scalp and Stereo EEG Study](https://pubmed.ncbi.nlm.nih.gov/32925173/) — Paired intracranial and scalp seizure observations in 27 surgical evaluation patients. Selected population. Abstract reviewed.
+- 18. [Ryan et al. · 2018 · Hyperglycemic chorea/ballism ascertained over 15 years at a referral medical center](https://pubmed.ncbi.nlm.nih.gov/29305082/) — Seven referral cases over 15 years. Imaging denominator and time to resolution are distinct. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/unwanted-movements.md#call) | 1, 2, 3, 12 |
+| [signal](../../docs/the-long-answer/unwanted-movements.md#signal) | 1, 4, 5, 10, 6 |
+| [mechanism](../../docs/the-long-answer/unwanted-movements.md#mechanism) | 6, 7, 1, 4, 5, 13, 14, 8, 2, 3 |
+| [posture](../../docs/the-long-answer/unwanted-movements.md#posture) | 4, 1, 9, 15, 16, 5 |
+| [evidence](../../docs/the-long-answer/unwanted-movements.md#evidence) | 7, 14, 1, 2, 10, 12, 17 |
+| [limit](../../docs/the-long-answer/unwanted-movements.md#limit) | 1, 2, 3, 8, 11, 18, 9, 10 |
+| [return](../../docs/the-long-answer/unwanted-movements.md#return) | 2, 3, 11, 1, 8 |
+| [callback](../../docs/the-long-answer/unwanted-movements.md#callback) | 1, 8 |
+| [rounds](../../docs/the-long-answer/unwanted-movements.md#rounds) | 4, 1, 10, 12 |
+
+**Limits.** Added studies reviewed at abstract level. Surgical EEG and referral cohorts cannot assign individual probabilities. The motor channels and sodium values are fictional. Clinical review remains pending.

@@ -35,3 +35,18 @@ Restored the glucose value, stroke and seizure pathways, reassessment and airway
 Laganiere reports 26/29 network maps, or 89.7%. Chua reports the narrower phenotype in 88.1% and chorea of any distribution in 172/176. These reflect selected cases. Recovery times vary.
 
 Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.
+
+## 30 December 2026 · Expanded local manuscript
+
+Follow a spilled cup through pallidal recordings, human lesion distributions, surround inhibition, simultaneous EEG and the glucose workup.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1314 | 4080 |
+| Figures | 5 | 12 |
+| Sources | 12 | 18 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** Added studies reviewed at abstract level. Surgical EEG and referral cohorts cannot assign individual probabilities. The motor channels and sodium values are fictional. Clinical review remains pending.
