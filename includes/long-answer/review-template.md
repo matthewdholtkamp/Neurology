@@ -86,7 +86,7 @@ Log search terms, sources consulted, date, contrary findings, corrections and ac
 
 ## Challenge every figure
 
-Record one observation a reader can make with the caption hidden. Confirm the cited original panel, orientation, axes, rights, normal comparator, and which portions were drawn or simulated. Check missing data, control states and print output. Count text-only panels separately. Describe one changed finding after the initial intervention and what the resident should report on the second call.
+Record one observation a reader can make with the caption hidden. Confirm the cited original panel, orientation, axes, rights, normal comparator, and which portions were drawn or simulated. Check missing data, control states and print output. Trace the action in each scene. Can you see a hand grip the rail or bear weight on the chair? Check the patient’s left and right, points of support, gaze and movement across frames. Try every control and match the highlighted finding to the answer. Distinguish a single patient’s course from comparisons between groups. Count text-only panels separately. Describe one changed finding after the initial intervention and what the resident should report on the second call.
 
 | Figure and intended lesson | Source or model, permission and units | Input changed and controls held fixed | Independent expected values vs observed | Label, placement or accessibility fix |
 |---|---|---|---|---|
