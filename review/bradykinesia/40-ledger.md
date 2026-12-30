@@ -65,3 +65,32 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig4 · Scheduled levodopa doses in an emergency admission study.** Skelly and colleagues studied 737 admissions involving 431 people. Percentages refer to doses. The second bar is the complement. (source 8)
 
 **fig5 · After an individualized plan.** Repeat the same task in a documented medication state. A response does not clear swallowing. (sources 4, 7, 9)
+
+## 30 December 2026 · Expanded local manuscript
+
+Recomputed the triangle areas, travel, tap accuracy, dose interval and treatment contrast. Kept the electronic target task separate from the measured opening angle.
+
+### Sources added in this revision
+
+- 11. [Hallett et al. · 1980 · A physiological mechanism of bradykinesia](https://pubmed.ncbi.nlm.nih.gov/7397480/) — Ballistic elbow movements at three angles and the extra cycles of muscle activity. Abstract reviewed.
+- 12. [Pfann et al. · 2001 · Control of movement distance in Parkinson's disease](https://pubmed.ncbi.nlm.nih.gov/11748736/) — Surface recordings over a range of distances in 14 patients and 14 controls. Abstract reviewed.
+- 13. [Flament et al. · 2003 · EMG remains fractionated in Parkinson's disease, despite practice-related improvements in performance](https://pubmed.ncbi.nlm.nih.gov/14652099/) — Practice shortened movement time despite continued fractionation of agonist activity. Abstract reviewed.
+- 14. [Espay et al. · 2011 · Differential response of speed, amplitude, and rhythm to dopaminergic medications in Parkinson's disease](https://pubmed.ncbi.nlm.nih.gov/21953789/) — Motion sensors separated excursion, speed and rhythm in 85 patients examined OFF and ON medication. Abstract reviewed.
+- 15. [Thijssen et al. · 2022 · A Placebo-Controlled Study to Assess the Sensitivity of Finger Tapping to Medication Effects in Parkinson's Disease](https://pubmed.ncbi.nlm.nih.gov/36339295/) — Placebo crossover in 20 patients. The opening angle and the number of taps came from different tests. Abstract reviewed.
+- 16. [Majsak et al. · 1998 · The reaching movements of patients with Parkinson's disease under self-determined maximal speed and visually cued conditions](https://pubmed.ncbi.nlm.nih.gov/9577399/) — Six patients and six controls reached for a stationary or rolling ball. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/bradykinesia.md#call) | 6, 7, 9 |
+| [signal](../../docs/the-long-answer/bradykinesia.md#signal) | 1, 2 |
+| [mechanism](../../docs/the-long-answer/bradykinesia.md#mechanism) | 2, 3, 1, 14, 15, 4, 11, 12, 13 |
+| [evidence](../../docs/the-long-answer/bradykinesia.md#evidence) | 3, 4, 16 |
+| [limit](../../docs/the-long-answer/bradykinesia.md#limit) | 5, 14, 15, 16, 13, 1, 2 |
+| [ward](../../docs/the-long-answer/bradykinesia.md#ward) | 6, 9, 8, 7, 14, 1, 4 |
+| [return](../../docs/the-long-answer/bradykinesia.md#return) | 6, 7, 9, 10, 4 |
+| [callback](../../docs/the-long-answer/bradykinesia.md#callback) | 6, 7, 9 |
+| [rounds](../../docs/the-long-answer/bradykinesia.md#rounds) | 1, 4, 5 |
+
+**Limits.** New movement studies checked at abstract level. The button and torque examples are teaching models. The chart study remains limited to its reported endpoint. Clinical review remains pending.

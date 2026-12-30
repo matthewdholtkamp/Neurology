@@ -35,3 +35,18 @@ Restored the dose timeline, named the feeding-tube treatment in the fictional ha
 [Skelly](https://pmc.ncbi.nlm.nih.gov/articles/PMC5292103/) gives 11,382 of 29,587 in Results. Table 1 sums to 11,382 + 18,005 = 29,387. The [subsequent review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12839495/) lists 11,392 of 29,397. These round to 39%. The exact dose denominator remains unresolved. The outcome was length of stay. The 30-minute classification does not establish a safe delay.
 
 Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.
+
+## 30 December 2026 · Expanded local manuscript
+
+Follow the shirt from fingertip excursion through elbow torque, reach selection, drug effects and the first witnessed task after medication delivery.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1361 | 4163 |
+| Figures | 5 | 10 |
+| Sources | 10 | 16 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** New movement studies checked at abstract level. The button and torque examples are teaching models. The chart study remains limited to its reported endpoint. Clinical review remains pending.
