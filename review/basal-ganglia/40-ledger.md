@@ -67,3 +67,31 @@ The cover is an original vector schematic. Fictional cases, illustrative models 
 **fig5 · Median OFF motor scores.** UPDRS part III points at baseline and six months. Bar scale shown to 100 points for comparison. These are group medians. (source 7)
 
 **fig6 · What goes in the referral?.** The movement specialist needs the relationship to function before changing dose size or spacing. (sources 1, 9)
+
+## 30 December 2026 · Expanded local manuscript
+
+Checked the human and primate denominators, the two six-month outcome scales and the home diary definitions. Counted ten spikes in each train and six waking hours.
+
+### Sources added in this revision
+
+- 11. [Vitek et al. · 2003 · Randomized trial of pallidotomy versus medical therapy for Parkinson's disease](https://pubmed.ncbi.nlm.nih.gov/12730989/) — Randomized comparison using total UPDRS at six months. Abstract reviewed.
+- 12. [Pavlovsky et al. · 2025 · Pallidal activity in Parkinson's disease patients with intraoperative dyskinesias](https://pubmed.ncbi.nlm.nih.gov/40561718/) — Exploratory intraoperative comparison of two medicated patients with dyskinesia and three unmedicated patients. Abstract reviewed.
+- 13. [Hauser et al. · 2004 · Parkinson's disease home diary: further validation and implications for clinical trials](https://pubmed.ncbi.nlm.nih.gov/15390057/) — Home diary categories, agreement and patient perception. Abstract reviewed.
+- 14. [Papa et al. · 1999 · Internal globus pallidus discharge is nearly suppressed during levodopa-induced dyskinesias](https://pubmed.ncbi.nlm.nih.gov/10553990/) — Continuous recordings across motor states in a primate model. Abstract reviewed.
+- 15. [Porras et al. · 2014 · L-dopa-induced dyskinesia: beyond an excessive dopamine tone in the striatum](https://pubmed.ncbi.nlm.nih.gov/24429495/) — Primate evidence against a single obligatory mechanism for all dyskinesia. Abstract reviewed.
+
+### Current citation map
+
+| Section | Notes |
+|---|---|
+| [call](../../docs/the-long-answer/basal-ganglia.md#call) | 1, 9, 10 |
+| [signal](../../docs/the-long-answer/basal-ganglia.md#signal) | 1 |
+| [mechanism](../../docs/the-long-answer/basal-ganglia.md#mechanism) | 2, 3, 1, 8, 5, 4, 15 |
+| [experiment](../../docs/the-long-answer/basal-ganglia.md#experiment) | 4, 3, 5, 2, 14, 8, 12 |
+| [evidence](../../docs/the-long-answer/basal-ganglia.md#evidence) | 6, 7, 11, 8, 14, 2 |
+| [limit](../../docs/the-long-answer/basal-ganglia.md#limit) | 2, 8, 14, 12, 15, 1, 13, 9, 10 |
+| [return](../../docs/the-long-answer/basal-ganglia.md#return) | 1, 9 |
+| [callback](../../docs/the-long-answer/basal-ganglia.md#callback) | 9, 10 |
+| [rounds](../../docs/the-long-answer/basal-ganglia.md#rounds) | 1, 2 |
+
+**Limits.** Added abstracts and existing source notes. The cartoon rates do not specify human treatment targets. Preserve the verified medication schedule. Clinical review remains pending.

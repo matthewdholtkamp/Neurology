@@ -35,3 +35,18 @@ Extended all three circuits to the thalamus, explained the atlas limitation and 
 The trial measured ON dyskinesia separately. The median score improved by 50% with surgery and two treated patients had major adverse effects. The atlas is unchanged and the caption explains its use of color.
 
 Compared reviews from Codex, Claude and Gemini. Checked the full chapter, the four-step case path with expandable sections closed, interactive figures, citations and the PDF. See the [source ledger](40-ledger.md) for access limits. This revision remains local. Clinician review is pending.
+
+## 30 December 2026 · Expanded local manuscript
+
+Follow one thalamic target through the sign and timing calculations, compare two surgical trials, then reconstruct a morning in useful ON time.
+
+| Teaching measure | Before | Revised |
+|---|---:|---:|
+| Words | 1355 | 4098 |
+| Figures | 6 | 11 |
+| Sources | 10 | 15 |
+| Investigations | 1 | 6 |
+
+Checked the rendered structure and the patient links with disclosures closed. Case route · call → signal → return → callback.
+
+**Limits.** Added abstracts and existing source notes. The cartoon rates do not specify human treatment targets. Preserve the verified medication schedule. Clinical review remains pending.
