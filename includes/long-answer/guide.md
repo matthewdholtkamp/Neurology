@@ -95,6 +95,14 @@ Use a real image with credit, rights and accessible description when anatomy mat
 
 For a law, name the variables, show a small worked example, say what stays fixed and identify where the model breaks down. Recompute independently. For a control, move the thing the clinician actually changes. In bed 6 the MAP transducer moves and the ICP reference stays put. Test the starting point, a midpoint, both limits and reset. Check the wording and arrows as carefully as the arithmetic.
 
+#### Check the scene, then find it in the atlas
+
+Look first for an actual recording, examination, image or plot when the reader must learn to recognize a finding. Check the figure legend, orientation, time points, license and any separate credit inside the article. A public abstract does not grant image rights. Credit the actual figure and link the license next to the image. If the original cannot be reused, link the report and build an independent teaching example with the assumptions visible.
+
+Write one sentence describing what the patient does in each frame. Cover the caption and check the image against that sentence. If a hand is supporting weight, find its contact point. If attention shifts, identify what moved and what stayed fixed. If two images share colors, check the scales before comparing them. Test every alternate state on a phone and in print.
+
+The build collects the rendered figures at `the-long-answer/atlas.html`. Supply a unique figure anchor and a question a resident would recognize. Search for the clinical term and one likely abbreviation, then open the result and check where it lands. Add a search synonym in `render_atlas` only when the chapter title and current figure text cannot supply it.
+
 ### 5. Read the finished chapter three ways
 
 - **Resident on call.** Read only the opening, patient links, figures and callback on a phone. Can you state the first action, the dangerous exception and what to recheck? Note where the answer first becomes clear.

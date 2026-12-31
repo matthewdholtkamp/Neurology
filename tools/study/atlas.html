@@ -1,0 +1,66 @@
+<main id="chapters" class="wrap figureAtlas">
+  <a href="./">← The Long Answer</a>
+  <h1>Figure atlas</h1>
+  <p>Open a figure in its chapter for the patient, explanation and sources. Clinician review pending.</p>
+  <form role="search" hidden>
+    <input type="search" aria-label="Search by anatomy, finding or mechanism" placeholder="Try optic tract, neglect or CPP">
+    <select aria-label="Chapter"><option value="">All chapters</option><!-- chapters --></select>
+    <div class="choices" role="group" aria-label="Figure format">
+      <button type="button" data-mode="" aria-pressed="true">All</button>
+      <button type="button" data-mode="image" aria-pressed="false">Images</button>
+      <button type="button" data-mode="model" aria-pressed="false">Interactive</button>
+      <button type="button" data-mode="diagram" aria-pressed="false">Diagrams &amp; plots</button>
+      <button type="reset">Reset</button>
+    </div>
+  </form>
+  <output aria-live="polite"><!-- total --> figures</output>
+  <!-- entries -->
+  <a class="backtotop" href="#chapters">Top ↑</a>
+  <script>
+    (() => {
+      const root = document.querySelector('.figureAtlas');
+      const form = root.querySelector('form');
+      const input = form.querySelector('input');
+      const chapter = form.querySelector('select');
+      const buttons = [...form.querySelectorAll('[data-mode]')];
+      const sections = [...root.querySelectorAll('section')];
+      const clean = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, '').replace(/[–—-]/g, ' ');
+      const rows = [...root.querySelectorAll('li')].map(li => ({
+        li, number: li.closest('section').dataset.chapter, words: clean(li.dataset.terms)
+      }));
+      let mode = '';
+      function show(save = true) {
+        const terms = clean(input.value.trim()).split(/\s+/).filter(Boolean);
+        let count = 0;
+        for (const {li, number, words} of rows) {
+          li.hidden = Boolean((mode && mode !== li.dataset.kind) ||
+            (chapter.value && chapter.value !== number) || !terms.every(word => words.includes(word)));
+          if (!li.hidden) count++;
+        }
+        sections.forEach(section => section.hidden = !section.querySelector('li:not([hidden])'));
+        buttons.forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.mode === mode)));
+        root.querySelector('output').textContent = count ?
+          count + ' of ' + rows.length + ' figures' : 'No matches. Try fewer words or reset the filters.';
+        if (save) {
+          try { history.replaceState({q: input.value, chapter: chapter.value, mode}, ''); } catch {}
+        }
+      }
+      buttons.forEach(b => b.onclick = () => {mode = b.dataset.mode; show();});
+      form.onsubmit = e => e.preventDefault();
+      form.onreset = e => {
+        e.preventDefault();
+        input.value = chapter.value = mode = '';
+        show();
+        input.focus();
+      };
+      input.oninput = chapter.onchange = () => show();
+      if (history.state?.q !== undefined) {
+        input.value = history.state.q;
+        chapter.value = history.state.chapter;
+        mode = history.state.mode;
+      }
+      form.hidden = false;
+      show(false);
+    })();
+  </script>
+</main>

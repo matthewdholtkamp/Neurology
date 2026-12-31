@@ -104,6 +104,13 @@ Record one observation a reader can make with the caption hidden. Confirm the ci
 | Final test after fixes | [preview build, page checker, mobile and desktop widths, touch, keyboard, dark mode, dialogs, anchors and reread] |
 | Human review | [who read it, what they could teach back, or explicitly pending] |
 
+## Dogma, images and unresolved evidence
+
+- Write the familiar claim in one sentence. Which original experiment supports it, what is the strongest counterexample, and which action changes for the patient?
+- For each borrowed figure record the paper, figure number, license, credit, separate rights and any changes. Verify laterality, physical contact, scale, denominator and elapsed time in each view.
+- Find the chapter by symptom in the atlas. Open its image and interactive views on a narrow screen. Record the actual destination and verify print states.
+- Carry every unresolved item into the next edition’s review ledger. Include the affected statement, stable source link, what was actually read, what remains uncertain, any independent support and what would close it. Treat a notice listing, an abstract and the text of a correction as different evidence. Record medical approval separately.
+
 ## Handoff
 
 **Changed** [what, why and where] · **Open** [unresolved items and clinical implications] · **Recheck when** [specific trigger] · **Preview** [local link] · **Publication** [local draft unless separately authorized]

@@ -333,8 +333,9 @@ def on_page_content(html, page, config, files):
 def on_post_build(config):
     """Check the finished links from templates and interactive figures, too."""
     root = Path(config.site_dir)
+    render_atlas(root)
     targets = {}
-    for path in (root / "the-long-answer").rglob("index.html"):
+    for path in (root / "the-long-answer").rglob("*.html"):
         source = path.relative_to(root).as_posix()
         doc = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
         for node in doc.select("a[href], img[src], script[src], link[rel=stylesheet]"):
@@ -353,3 +354,60 @@ def on_post_build(config):
                     targets[target] = {element["id"] for element in page.select("[id]")}
                 if unquote(url.fragment) not in targets[target]:
                     raise PluginError(f"Missing study anchor on {source}: {href}")
+
+def render_atlas(root):
+    """Index the actual figure anchors, including chapters with unnumbered comparisons."""
+    folder = root / "the-long-answer"
+    if not (folder / "index.html").is_file():
+        return
+    aliases = {
+        "cerebral-autoregulation": "CPP CBF MAP",
+        "intracranial-pressure": "ICP",
+        "guillain-barre": "GBS Guillain Barre",
+        "neuromuscular-junction": "myasthenia gravis MG",
+        "vestibulo-ocular-reflex": "VOR HINTS",
+        "lewy-bodies": "DLB",
+        "frontotemporal-degeneration": "FTD bvFTD",
+        "amyloid": "Alzheimer dementia",
+    }
+    chapters = []
+    for path in folder.glob("*/index.html"):
+        doc = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
+        number = doc.select_one(".series").get_text(" ", strip=True).split()[-1]
+        title = doc.h1.get_text(" ", strip=True)
+        cards = []
+        for i, figure in enumerate(doc.select("article figure"), 1):
+            heading = figure.h4.get_text(" ", strip=True)
+            kind = figure.select_one(".figtop span:last-child").get_text(" ", strip=True)
+            category = figure.select_one("img")
+            mode = "image" if category else "model" if figure.select_one(
+                "input, .labSet, .switches, .options, .dial") else "diagram"
+            extra = " ".join(a.get("alt", a.get("aria-label", "")) for a in
+                             figure.select("svg[role=img],img[alt]"))
+            query = " ".join((title, aliases.get(path.parent.name, ""), heading, kind, extra, figure.get_text(" ", strip=True)))
+            link = esc(path.parent.name) + "/#" + esc(figure["id"])
+            preview = ""
+            if category and category.get("src", "").startswith("../../assets/"):
+                preview = '<img loading="lazy" alt="" src="' + esc(category["src"][3:]) + '">'
+            cards.append(
+                f'<li data-kind="{mode}" data-terms="{esc(query)}"><a href="{link}">'
+                f'<span class="order">{number}.{i:02}</span><span>{esc(heading)}'
+                f'<small>{esc(kind)}</small></span>{preview}</a></li>')
+        chapters.append((int(number), number, title, cards))
+    chapters.sort()
+    total = sum(len(row[3]) for row in chapters)
+    options = "".join(f'<option value="{n}">{n} · {esc(title)}</option>'
+                      for _, n, title, _ in chapters)
+    panels = "".join(
+        f'<section data-chapter="{n}"><h2><span>{n}</span>{esc(title)}</h2>'
+        f'<ul>{"".join(cards)}</ul></section>' for _, n, title, cards in chapters)
+    layout = (Path(__file__).parent / "study" / "atlas.html").read_text(encoding="utf-8")
+    body = layout.replace("<!-- chapters -->", options).replace("<!-- entries -->", panels)
+    body = body.replace("<!-- total -->", str(total))
+    # Keep the same theme, site navigation and relative URL depth as the library.
+    shell = (folder / "index.html").read_text(encoding="utf-8")
+    shell = shell.replace("<title>The Long Answer", "<title>Figure atlas · The Long Answer")
+    shell = shell.replace('the-long-answer/" rel="canonical"', 'the-long-answer/atlas.html" rel="canonical"')
+    shell = shell.replace('the-long-answer/">\n  <link rel="icon"', 'the-long-answer/atlas.html">\n  <link rel="icon"')
+    page = re.sub(r'<main id="chapters".*?</main>', lambda _: body, shell, count=1, flags=re.S)
+    (folder / "atlas.html").write_text(page, encoding="utf-8")

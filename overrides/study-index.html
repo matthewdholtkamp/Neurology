@@ -14,6 +14,7 @@
 {% include 'study-header.html' %}
 <main id="chapters" class="wrap">
   {% set chapters = page.content.split('<hr />') %}
+  <a class="atlas-link" href="atlas.html">Browse the figure atlas →</a>
   <div class="shelf">
     <article>{{ chapters[0] | safe }}</article>
     <figure>

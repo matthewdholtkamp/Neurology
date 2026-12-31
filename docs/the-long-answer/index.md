@@ -15,6 +15,10 @@ The call is over. Now there’s time to find out why the answer made sense.
 
 [Chapters 21–25 · Sensation, pain and headache](#part-v) · [Chapters 26–30 · Movement and coordination](#part-vi)
 
+[Chapters 31–35 · Vision and higher cortical function](#part-vii)
+
+[Chapters 36–40 · Memory, cognition and degeneration](#part-viii)
+
 ## Neurophysiology
 
 ### [Cerebral autoregulation](cerebral-autoregulation.md)
@@ -473,3 +477,157 @@ The call is over. Now there’s time to find out why the answer made sense.
 - [Lesion networks](unwanted-movements.md#evidence)
 - [The glucose](unwanted-movements.md#limit)
 - [The answer](unwanted-movements.md#callback)
+
+---
+
+## Part VII — Vision and higher cortical function {#part-vii}
+
+### [The visual pathways and visual field defects](visual-fields.md)
+
+“He keeps running into things on his left.” Two eyes, one missing half of the room and a very persuasive cup of coffee.
+
+[Read chapter 31 →](visual-fields.md)
+
+- [The missing door](visual-fields.md#call)
+- [One eye at a time](visual-fields.md#signal)
+- [The crossing](visual-fields.md#mechanism)
+- [Macular sparing](visual-fields.md#evidence)
+- [A useful exception](visual-fields.md#limit)
+- [The answer](visual-fields.md#callback)
+
+---
+
+### [Eye movements, diplopia and gaze palsies](diplopia.md)
+
+“He sees two of everything. Which nerve is it?” One eye is late. Follow the signal that was supposed to get it there on time.
+
+[Read chapter 32 →](diplopia.md)
+
+- [Two clocks](diplopia.md#call)
+- [The quick look](diplopia.md#signal)
+- [One command, two destinations](diplopia.md#mechanism)
+- [The microvascular assumption](diplopia.md#evidence)
+- [Vertical diplopia](diplopia.md#limit)
+- [The callback](diplopia.md#callback)
+
+---
+
+### [Aphasia and the machinery of language](aphasia.md)
+
+“She understands everything. Why can’t she get the words out?” One key, two ways to ask for it and a sentence nobody checked.
+
+[Read chapter 33 →](aphasia.md)
+
+- [A reassuring nod](aphasia.md#call)
+- [The same three objects](aphasia.md#signal)
+- [Sound, meaning and action](aphasia.md#mechanism)
+- [The two preserved brains](aphasia.md#evidence)
+- [Rehabilitation evidence](aphasia.md#limit)
+- [The answer](aphasia.md#callback)
+
+---
+
+### [Neglect and spatial attention](spatial-neglect.md)
+
+“She can see her left arm. Why is she leaving it behind?” Two competing hands and the difference between finding an arm and remembering it during a transfer.
+
+[Read chapter 34 →](spatial-neglect.md)
+
+- [The forgotten arm](spatial-neglect.md#call)
+- [One target, then two](spatial-neglect.md#signal)
+- [Competition](spatial-neglect.md#mechanism)
+- [A remembered square](spatial-neglect.md#evidence)
+- [The person in the chair](spatial-neglect.md#limit)
+- [The answer](spatial-neglect.md#callback)
+
+---
+
+### [Apraxia, agnosia and cortical disconnection](apraxia-agnosia.md)
+
+“He knows what a toothbrush is. Why can’t he use it?” A strong hand, a completely recognizable object and an unsuccessful attempt to put the two together.
+
+[Read chapter 35 →](apraxia-agnosia.md)
+
+- [A strong hand](apraxia-agnosia.md#call)
+- [A safe substitute](apraxia-agnosia.md#signal)
+- [Constraints on action](apraxia-agnosia.md#mechanism)
+- [An actual tool experiment](apraxia-agnosia.md#evidence)
+- [A missing connection](apraxia-agnosia.md#limit)
+- [The answer](apraxia-agnosia.md#callback)
+
+---
+
+## Part VIII — Memory, cognition and degeneration {#part-viii}
+
+### [How memories are made and lost](episodic-memory.md)
+
+“He’s asked me the same question seventeen times.” Why the answer lasts through a conversation and vanishes before the next one.
+
+[Read chapter 36 →](episodic-memory.md)
+
+- [The seventeenth question](episodic-memory.md#call)
+- [A new event](episodic-memory.md#signal)
+- [Learning and recollection](episodic-memory.md#mechanism)
+- [Tracing in a mirror](episodic-memory.md#evidence)
+- [The counterexample](episodic-memory.md#limit)
+- [The answer](episodic-memory.md#callback)
+
+---
+
+### [The physiology of delirium](delirium.md)
+
+“He was completely normal yesterday. Can we give him something?” He has already gone quiet. The first question is whether anyone can wake him.
+
+[Read chapter 37 →](delirium.md)
+
+- [He is quiet now](delirium.md#call)
+- [The overnight record](delirium.md#signal)
+- [Selection and attention](delirium.md#mechanism)
+- [The EEG question](delirium.md#evidence)
+- [The sedation trap](delirium.md#limit)
+- [Return the call](delirium.md#callback)
+
+---
+
+### [Alzheimer’s disease and the amyloid hypothesis](amyloid.md)
+
+“If we remove the amyloid, why doesn’t the dementia go away?” Her scan improved. She still needs help with the bills. Read both outcomes before quoting a percentage.
+
+[Read chapter 38 →](amyloid.md)
+
+- [Her scan improved](amyloid.md#call)
+- [Three possible futures](amyloid.md#signal)
+- [Cutting the precursor](amyloid.md#mechanism)
+- [Reading Clarity AD](amyloid.md#evidence)
+- [The negative trials](amyloid.md#limit)
+- [Return the call](amyloid.md#callback)
+
+---
+
+### [Lewy bodies, hallucinations and fluctuating cognition](lewy-bodies.md)
+
+“There are apparently three children in his hospital room.” His wife recognizes the story. What worries her is how difficult it has become to wake him.
+
+[Read chapter 39 →](lewy-bodies.md)
+
+- [Three visitors](lewy-bodies.md#call)
+- [The usual afternoon](lewy-bodies.md#signal)
+- [Visual inference](lewy-bodies.md#mechanism)
+- [Assembling the history](lewy-bodies.md#evidence)
+- [Neuroleptic sensitivity](lewy-bodies.md#limit)
+- [Return the call](lewy-bodies.md#callback)
+
+---
+
+### [Frontotemporal degeneration and personality](frontotemporal-degeneration.md)
+
+“His memory is fine. He’s just become an asshole.” His wife can date the change to a set of receipts. An excellent memory for the purchases is part of the problem.
+
+[Read chapter 40 →](frontotemporal-degeneration.md)
+
+- [The change at home](frontotemporal-degeneration.md#call)
+- [The receipts](frontotemporal-degeneration.md#signal)
+- [Choosing an action](frontotemporal-degeneration.md#mechanism)
+- [Changing the denominator](frontotemporal-degeneration.md#evidence)
+- [The phenocopy problem](frontotemporal-degeneration.md#limit)
+- [Return the call](frontotemporal-degeneration.md#callback)
