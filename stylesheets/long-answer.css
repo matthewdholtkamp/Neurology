@@ -482,3 +482,40 @@ details.evidence > summary {color:var(--teal);padding-block:15px}
  .caseStep+.caseStep{padding-top:14px;border-top:1px solid var(--hair)}
 }
 @media print{.clinicalScenes{break-inside:avoid}.caseStep{font-size:10.5pt}}
+/* Study figure atlas */
+.atlas-link{display:inline-block;margin:24px 0 0;color:var(--teal);font-weight:650;border-bottom:1px solid var(--teal);padding:8px 0}
+.library .atlas-link+.shelf{margin-top:25px}
+.figureAtlas{max-width:930px;padding:35px 0 60px}
+.figureAtlas h1{font:normal clamp(42px,6vw,70px)/1.1 var(--serif);letter-spacing:-.035em;margin:18px 0}
+.figureAtlas p,.figureAtlas small{color:var(--mut)}
+.figureAtlas form{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;margin-top:24px}
+.figureAtlas input,.figureAtlas select{width:100%;padding:12px;border-radius:6px;border:1px solid var(--hair);background:var(--panel);min-width:0;font:inherit;text-overflow:ellipsis}
+.figureAtlas input{cursor:text}
+.figureAtlas .choices{display:flex;flex-wrap:wrap;align-items:center;gap:6px;grid-column:1/-1}
+.figureAtlas button{border-radius:6px;min-height:44px;padding:9px 13px;font-size:15px;color:var(--teal);background:var(--soft)}
+.figureAtlas button[aria-pressed=true]{background:var(--teal);color:var(--paper)}
+.figureAtlas button[type=reset]{background:none;text-decoration:underline;margin-left:auto}
+.figureAtlas output{display:block;margin:16px 0;color:var(--mut);font-variant-numeric:tabular-nums}
+.figureAtlas section{padding:14px 0;margin:0}
+.figureAtlas h2{display:flex;gap:18px;font:600 20px/1.35 var(--sans);letter-spacing:-.02em;margin:0;padding-bottom:13px;border-bottom:2px solid var(--teal)}
+.figureAtlas h2 span,.figureAtlas .order{color:var(--teal);font-weight:600;font-variant-numeric:tabular-nums}
+.figureAtlas ul{list-style:none;margin:0;padding:0}
+.figureAtlas li{margin:0;padding:0;border-bottom:1px solid var(--hair)}
+.figureAtlas li a{display:grid;grid-template-columns:53px 1fr auto;gap:10px;align-items:center;padding:13px 5px;color:var(--ink);font-weight:550}
+.figureAtlas li a:hover{background:var(--soft);text-decoration:none}
+.figureAtlas li img{width:76px;height:58px;object-fit:contain;background:var(--tint);border-radius:4px}
+.figureAtlas li small{display:block;font-size:13px;font-weight:450}
+.figureAtlas .order{font-size:14px}
+.figureAtlas .backtotop{display:inline-block;margin:15px 0;padding:10px 18px;color:var(--ink);background:var(--panel);border:1px solid var(--hair);border-radius:8px}
+@media(max-width:600px){.figureAtlas form{grid-template-columns:1fr}.figureAtlas button{font-size:14px;padding:8px 10px}.figureAtlas li a{grid-template-columns:43px 1fr auto;padding-inline:0}.figureAtlas li img{width:54px}.figureAtlas h2{font-size:18px}}
+@media(max-width:600px){
+ .figureAtlas{padding-top:19px}
+ .figureAtlas h1{margin:14px 0 12px;font-size:41px}
+ .figureAtlas p{font-size:14px;line-height:1.45;margin-bottom:16px}
+ .figureAtlas form{margin-top:10px;gap:9px}
+ .figureAtlas button{padding:6px 7px;font-size:13px}
+ .figureAtlas .choices{gap:3px}
+ .figureAtlas output{margin:10px 0;font-size:14px}
+ .figureAtlas section{padding-top:7px}
+ .figureAtlas h2{gap:10px}
+}
