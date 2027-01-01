@@ -1368,3 +1368,9 @@ aside .decisions a { font-size: 13px; }
   .calls .row .tag { display:block; font-size:13px; grid-column:2; margin:0; }
   .calls .row > svg:last-child { grid-column:3; grid-row:1/3; }
 }
+
+/* Visit headings can also be reached directly from browser history. */
+#symptoms:has(:target) {display:block}
+#view:has(#symptoms :target) .split {display:none}
+#first-visit,#return-visit {scroll-margin-top:5rem}
+#symptoms .topic-mode a {flex:1;text-align:center}

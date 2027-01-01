@@ -224,4 +224,32 @@ model('donor', fig => {
       g.append(rect);
     }
   });
+  function paintBars(fig,scale,values) {
+    fig.querySelectorAll('.livebar').forEach((bar,i)=>bar.setAttribute('width',334*values[i]/scale));
+  }
+  model('axonTravel',fig=>{
+    const d=num('axonTravel');
+    paintBars(fig,1.5,[d/10,d]);
+    return 'Arrival at the cord in '+n(d/10,2)+' s and '+n(d,2)+' s. Gap '+n(d*0.9,2)+' s.';
+  });
+  model('vorFraction',fig=>{
+    const supplied=7.5*num('vorFraction'), left=7.5-supplied;
+    paintBars(fig,7.5,[supplied,left]);
+    return 'Slow phase '+n(supplied,2)+'°. Correction '+n(left,2)+'°.';
+  });
+  model('junctionReserve',fig=>{
+    const v=num('junctionReserve');
+    paintBars(fig,30,[v,18]);
+    return v+' ÷ 18 = '+n(v/18,2)+'. '+(v===18?'At threshold.':v>18?'Above threshold.':'Below threshold.');
+  });
+  model('pumpVolume',fig=>{
+    const rate=6000/num('pumpVolume'), useful=6-0.15*rate;
+    paintBars(fig,6,[useful,6-useful]);
+    return n(rate)+' breaths/min. Effective ventilation '+n(useful,2)+' L/min. Model PaCO₂ '+n(168/useful,0)+' mm Hg.';
+  });
+  model('wristLoad',fig=>{
+    const value=8/Math.sqrt(num('wristLoad'));
+    paintBars(fig,8,[value,8]);
+    return 'Fixed stiffness '+n(value,2)+' Hz. Matched change 8.00 Hz.';
+  });
 })();
