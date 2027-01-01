@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 460" width="990" height="690" role="img">
+<title>A pial artery supplies distal branches beyond an occlusion</title>
+<defs>
+  <radialGradient id="tissue"><stop stop-color="#183b54"/><stop offset="1" stop-color="#050b15"/></radialGradient>
+  <linearGradient id="blood" x2="0" y2="1"><stop stop-color="#722d40"/><stop offset=".48" stop-color="#481f32"/><stop offset="1" stop-color="#312334"/></linearGradient>
+  <radialGradient id="rbc"><stop stop-color="#97303d"/><stop offset=".76" stop-color="#ff725c"/><stop offset="1" stop-color="#c04647"/></radialGradient>
+  <g id="red"><ellipse rx="43" ry="24" fill="url(#rbc)" stroke="#ff9683" stroke-width="2"/><ellipse rx="24" ry="10" fill="#942b3b" opacity=".46"/></g>
+  <marker id="arr" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5 0 5Z" fill="#fee59f"/></marker>
+</defs>
+<style>text{fill:#e1eef6;font:500 21px Helvetica,Arial,sans-serif}.a{fill:#78e2d1}.b{fill:#ffaf93}.line{fill:none;stroke:#a7bfcf;stroke-width:1.5}.dir{fill:none;stroke:#fee59f;stroke-width:3;marker-end:url(#arr)}</style>
+<rect width="660" height="460" fill="url(#tissue)"/>
+
+<path d="M59 325Q48 262 80 213T151 157Q174 95 243 106Q308 66 365 95T462 111Q576 117 599 210Q630 247 616 332Z" fill="#25435d" stroke="#47657c" stroke-width="2"/>
+<path d="M255 329L251 245Q302 151 430 146Q509 142 576 231L589 328Z" fill="#633b42" opacity=".72"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M84 374L119 222Q129 111 222 127T338 124Q403 80 463 146" stroke="#77d9c7" stroke-width="13"/>
+<path d="M124 199L204 246L228 299M204 246L209 188M259 135L275 202L341 232L355 269M275 202L248 225" stroke="#77d9c7" stroke-width="7"/>
+<path d="M569 378L533 288" stroke="#ff886e" stroke-width="24"/>
+<path d="M516 244L488 192L463 146L523 124M516 244L441 221L408 168L404 121M516 244L552 200L580 198M441 221L404 251L367 213L338 124M404 251L402 297" stroke="#7db5c5" stroke-width="9"/>
+<path stroke="#f1b45b" stroke-width="22" d="M531 282L520 254"/>
+<path class="dir" d="M76 269L90 205"/>
+<path class="dir" d="M213 99L280 106"/>
+<path class="dir" d="M402 78Q470 79 493 164"/>
+<path class="dir" d="M427 149L449 194"/>
+<path class="dir" d="M551 333L540 308"/>
+</g>
+<text x="64" y="53" class="a">Neighboring artery</text><text x="382" y="52">Pial connection</text>
+<text x="281" y="324" class="b">Occlusion</text><path class="line" d="M375 315L510 271"/>
+<text x="72" y="425">Donor flow</text><text x="359" y="425">Blocked inflow</text>
+
+</svg>

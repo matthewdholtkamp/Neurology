@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>Adaptation and aftereffect</title><desc>An optical shift initially produces misses in one direction. After adaptation the first throw without the shift misses the other way.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<text x="300" y="47" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Where did the throw land?</text>
+<text x="95" y="128" text-anchor="end" fill="#80a3be" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Right</text>
+<path d="M111 122H550" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<text x="95" y="259" text-anchor="end" fill="#80a3be" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Target</text>
+<path d="M111 253H550" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<text x="95" y="390" text-anchor="end" fill="#80a3be" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Left</text>
+<path d="M111 384H550" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<path d="M380 83V410" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<text x="234" y="92" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Prisms on</text>
+<text x="476" y="92" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Removed</text>
+<path d="M126 123.0 L152 177.99652465053674 L178 209.72675911924966 L204 228.03351187930195 L230 238.5955894128966 L256 244.68937804312802 L282 248.2051882378388 L308 250.23363426301097 L334 251.4039458126011 L360 252.07915683922323" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="126" cy="123.0" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="152" cy="177.99652465053674" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="178" cy="209.72675911924966" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="204" cy="228.03351187930195" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="230" cy="238.5955894128966" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="256" cy="244.68937804312802" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="282" cy="248.2051882378388" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="308" cy="250.23363426301097" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="334" cy="251.4039458126011" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="360" cy="252.07915683922323" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<path d="M402 383.0 L428 328.00347534946326 L454 296.27324088075034 L480 277.96648812069805 L506 267.4044105871034 L532 261.31062195687196" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="402" cy="383.0" r="7" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<circle cx="428" cy="328.00347534946326" r="7" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<circle cx="454" cy="296.27324088075034" r="7" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<circle cx="480" cy="277.96648812069805" r="7" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<circle cx="506" cy="267.4044105871034" r="7" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<circle cx="532" cy="261.31062195687196" r="7" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<path d="M108 436H548" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<text x="300" y="465" text-anchor="middle" fill="#c8dfed" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Successive throws</text>
+</svg>

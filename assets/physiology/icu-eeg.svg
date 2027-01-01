@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="960" height="660" role="img">
+<title>Schematic periodic complexes recurring across channels</title>
+<defs><radialGradient id="glow"><stop stop-color="#173953"/><stop offset="1" stop-color="#050b15"/></radialGradient>
+<linearGradient id="wrap" x2="0" y2="1"><stop stop-color="#aae7d9"/><stop offset=".36" stop-color="#2f9b9c"/><stop offset="1" stop-color="#14586f"/></linearGradient>
+<marker id="tip" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5 0 5Z" fill="#ffe19b"/></marker></defs>
+<style>text{fill:#f0f4ff;font:500 22px Helvetica,Arial,sans-serif}.a{fill:#76e3d1}.b{fill:#ffa283}.c{fill:#ffe19b}.guide{fill:none;stroke:#a2b2c8;stroke-width:1.5}.blue{fill:none;stroke:#66dace;stroke-width:4}.red{fill:none;stroke:#ff966f;stroke-width:4}.arrow{fill:none;stroke:#ffe19b;stroke-width:3;marker-end:url(#tip)}</style>
+<rect width="640" height="440" fill="url(#glow)"/>
+<text x="45" y="49" class="a">Generalized periodic discharges</text>
+<g transform="translate(0 126)"><path d="M55 0q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2" class="blue"/><path d="M56 0H583" class="guide"/></g><g transform="translate(0 213)"><path d="M55 0q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2" class="red"/><path d="M56 0H583" class="guide"/></g><g transform="translate(0 300)"><path d="M55 0q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2q10 -8 23 1l10 8 9 -42 8 52 10 -17q10 -5 28 -2" class="blue"/><path d="M56 0H583" class="guide"/></g>
+<path class="guide" d="M55 350H583M55 341V359M187 341V359M319 341V359M451 341V359M583 341V359"/>
+<text x="54" y="399">0</text><text x="178" y="399">1</text><text x="312" y="399">2</text><text x="443" y="399">3</text><text x="559" y="399">4 s</text>
+</svg>

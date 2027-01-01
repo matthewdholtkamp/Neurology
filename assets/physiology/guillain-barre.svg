@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>Conduction through a node</title><desc>An impulse arrives at a node between myelin segments. The second trace shows no propagated response beyond a failing segment.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<text x="300" y="51" text-anchor="middle" fill="#c8dfed" font-size="24" font-weight="600" font-family="Helvetica,Arial,sans-serif">Propagation</text>
+<path d="M50 135H550" stroke="#80a3be" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="49" y="109" width="147" height="15" rx="8" fill="#5aa39f"/>
+<rect x="49" y="127" width="147" height="15" rx="8" fill="#316978"/>
+<rect x="49" y="145" width="147" height="15" rx="8" fill="#5aa39f"/>
+<rect x="223" y="109" width="147" height="15" rx="8" fill="#5aa39f"/>
+<rect x="223" y="127" width="147" height="15" rx="8" fill="#316978"/>
+<rect x="223" y="145" width="147" height="15" rx="8" fill="#5aa39f"/>
+<rect x="397" y="109" width="147" height="15" rx="8" fill="#5aa39f"/>
+<rect x="397" y="127" width="147" height="15" rx="8" fill="#316978"/>
+<rect x="397" y="145" width="147" height="15" rx="8" fill="#5aa39f"/>
+<circle cx="209" cy="135" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="383" cy="135" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<path d="M65 191h36l8 -31l9 45l15 -14h50" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M417 191h36l8 -31l9 45l15 -14h50" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M68 88H528" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<text x="300" y="251" text-anchor="middle" fill="#c8dfed" font-size="24" font-weight="600" font-family="Helvetica,Arial,sans-serif">Conduction failure</text>
+<path d="M50 335H550" stroke="#80a3be" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="49" y="309" width="147" height="15" rx="8" fill="#5aa39f"/>
+<rect x="49" y="327" width="147" height="15" rx="8" fill="#316978"/>
+<rect x="49" y="345" width="147" height="15" rx="8" fill="#5aa39f"/>
+<rect x="223" y="309" width="147" height="15" rx="8" fill="#5aa39f"/>
+<rect x="223" y="327" width="147" height="15" rx="8" fill="#316978"/>
+<rect x="223" y="345" width="147" height="15" rx="8" fill="#5aa39f"/>
+<rect x="397" y="309" width="147" height="15" rx="8" fill="#5aa39f"/>
+<rect x="397" y="327" width="147" height="15" rx="8" fill="#316978"/>
+<rect x="397" y="345" width="147" height="15" rx="8" fill="#5aa39f"/>
+<circle cx="209" cy="335" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="383" cy="335" r="7" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<path d="M65 391h36l8 -31l9 45l15 -14h50" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M417 391h119" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M68 288H360" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<path d="M370 318l26 34m0 -34l-26 34" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="123" y="445" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Proximal</text>
+<text x="473" y="445" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Distal</text>
+<text x="298" y="204" text-anchor="middle" fill="#c8dfed" font-size="19" font-weight="600" font-family="Helvetica,Arial,sans-serif">Node</text>
+<path d="M266 195L209 160" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</svg>

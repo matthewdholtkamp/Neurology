@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="“His sat is 100%. Why can’t he name a pen?” A delayed deficit after aneurysm repair and a request to transfuse to 10.">
+<link rel="canonical" href="https://matthewdholtkamp.github.io/Neurology/the-long-answer/oxygen-delivery/">
+<link rel="icon" href="../../assets/images/favicon.png">
+<meta name="referrer" content="no-referrer">
+<title>Cerebral metabolism, oxygen delivery and ischemic thresholds · The Long Answer · Neuro Scutbook</title>
+<link rel="stylesheet" href="../../stylesheets/long-answer.css">
+
+<link rel="stylesheet" href="../../stylesheets/physiology.css">
+
+</head>
+<body id="top">
+<a class="skip" href="#call">Skip to the chapter</a>
+<script>
+function studyTheme() {
+  try { return localStorage.getItem("scutbook.mode") || preferred(); }
+  catch { return preferred(); }
+}
+function preferred() { return matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light"; }
+document.documentElement.dataset.night = studyTheme() === "dark" ? "yes" : "no";
+</script>
+<header>
+ <nav class="wrap" aria-label="Neuro Scutbook">
+  <a class="brand" href="../../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 5c-1-4-7-3-7 2-4-1-6 6-3 8-3 4 0 8 4 8 1 4 6 3 6-1V5c1-4 7-3 7 2 4-1 6 6 3 8 3 4 0 8-4 8-1 4-6 3-6-1M7 7q0 4 3 4m11-4q0 4-3 4M8 23q-1-5 3-5m9 5q1-5-3-5M4 15q1-1 3 0m17 0q-1-1-3 0"/></svg>Neuro Scutbook</a>
+  <div class="global">
+   <a href="../../">On call</a>
+   <a href="../../#all-topics">All topics</a>
+   <a href="../../#military">Military</a>
+   <a href="../" aria-current="true">The Long Answer</a>
+  </div>
+  <button type="button" id="night" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.7A9.3 9.3 0 0 1 10.3 3.2a9 9 0 1 0 10.5 10.5Z"/></svg></button>
+ </nav>
+</header>
+
+<script>
+(() => {
+  const button = document.getElementById("night");
+  function apply(dark) {
+    document.documentElement.dataset.night = dark ? "yes" : "no";
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute("aria-label", dark ? "Use light mode" : "Use dark mode");
+  }
+  apply(document.documentElement.dataset.night === "yes");
+  button.onclick = () => {
+    const dark = document.documentElement.dataset.night !== "yes";
+    apply(dark);
+    try { localStorage.setItem("scutbook.mode", dark ? "dark" : "light"); } catch {}
+  };
+})();
+</script>
+<main>
+
+<div class="cover physiology">
+  <div class="wrap opening">
+    <div class="intro">
+      <div class="series"><span>The Long Answer</span><i></i>04</div>
+      <h1>Cerebral oxygen delivery</h1>
+      <p>“His sat is 100%. Why can’t he name a pen?” A delayed deficit after aneurysm repair and a request to transfuse to 10.</p>
+      <div class="meta">Neurophysiology <span>·</span> ~21 min read <span>·</span> 18 sources</div>
+    </div>
+    <div class="heroimg">
+      <button type="button" class="photo" aria-label="Enlarge diagram">
+        <img src="../../assets/physiology/oxygen-delivery.svg" alt="Capillary blood carries oxygen on hemoglobin. Oxygen diffuses into tissue and reaches a mitochondrion.">
+        <span aria-hidden="true">⤢</span>
+      </button>
+      <div class="image-caption">Oxygen exchange · Schematic</div>
+    </div>
+  </div>
+</div>
+ <div class="toolbar">
+   <div class="wrap flex">
+    <label for="jump" class="pick"><span>In this chapter</span><select id="jump" aria-label="Jump to section"><option value="call">01 · Bed 12</option><option value="change">02 · Day seven</option><option value="content">03 · Oxygen content</option><option value="flow">04 · Delivery</option><option value="fick">05 · Extraction</option><option value="threshold">06 · Thresholds</option><option value="pet">07 · PET</option><option value="trials">08 · Trials</option><option value="callback">09 · Callback</option><option value="rounds">10 · Rounds</option><option value="glossary">11 · Glossary</option><option value="sources">12 · Sources</option></select></label>
+    <div class="status"><a href="#glossary">Glossary</a><i>·</i> Clinician review pending</div>
+    <a class="to-bed" href="#callback">Jump to the callback ↓</a>
+   </div>
+   <div id="prog"></div>
+ </div>
+ <div class="wrap spread">
+   <aside>
+    <div class="contents">
+      <div class="railcap">In this chapter</div>
+      <nav class="toc" aria-label="Chapter sections">
+      
+        <div class="navGroup">At the bedside</div>
+        <a href="#call"><span>01</span>The overnight call</a>
+      
+        
+        <a href="#change"><span>02</span>Name the deficit</a>
+      
+        <div class="navGroup">From lung to neuron</div>
+        <a href="#content"><span>03</span>Saturation and content</a>
+      
+        
+        <a href="#flow"><span>04</span>Delivery per minute</a>
+      
+        
+        <a href="#fick"><span>05</span>What the brain kept</a>
+      
+        <div class="navGroup">The experiments</div>
+        <a href="#threshold"><span>06</span>Two kinds of failure</a>
+      
+        
+        <a href="#pet"><span>07</span>One unit under PET</a>
+      
+        <div class="navGroup">Decisions</div>
+        <a href="#trials"><span>08</span>Transfuse to 10?</a>
+      
+        
+        <a href="#callback"><span>09</span>The callback</a>
+      
+        
+        <a href="#rounds"><span>10</span>Questions on rounds</a>
+      
+        <div class="navGroup">Reference</div>
+        <a href="#glossary"><span>11</span>Glossary</a>
+      
+        
+        <a href="#sources"><span>12</span>Source notes</a>
+      
+      </nav>
+      <div class="railcap secondary">Bedside guides</div>
+
+<div class="routes">
+
+  <a href="../../stroke/subarachnoid-hemorrhage/#nimodipine-the-delayed-cerebral-ischemia-watch">Subarachnoid hemorrhage →</a>
+
+  <a href="../../stroke/#acute-stroke-checklist-what-i-want-done-in-order">Acute stroke →</a>
+
+  <a href="../cerebral-autoregulation/#laws">Chapter 1 · Flow →</a>
+
+
+    </div>
+   </aside>
+   <article><!-- lint: nonclinical -->
+
+<section id="call"><div class="topic">01 &nbsp; / &nbsp; The overnight call</div><h2 id="call-title">“His sat is 100%. Should I give him blood?”<a class="headerlink" href="#call" title="Permanent link">&para;</a></h2>
+<p>Bed 12, day seven after an aneurysmal subarachnoid hemorrhage (<abbr title="Subarachnoid Hemorrhage">SAH</abbr>). The ruptured aneurysm was coiled and secured. At 2 a.m. he requested a different breakfast. At 2:15 he can’t name a pen, and his right arm drifts. Pulse oximetry reads 100%. Hemoglobin is 8.3 g/dL.</p>
+<p><strong>Activate the acute neurologic change pathway now.</strong> Get neurocritical care and the stroke and neurovascular teams involved. Document last known well, check airway, oxygenation, ventilation, perfusion and glucose, repeat the exam and arrange emergency brain and vascular imaging. Don’t wait for blood to arrive. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Vergouwen and colleagues, 2010">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Abdulazim and colleagues, 2023">3</button></sup></p>
+<p><a href="../../stroke/subarachnoid-hemorrhage/#nimodipine-the-delayed-cerebral-ischemia-watch">Open the <abbr title="Subarachnoid Hemorrhage">SAH</abbr> guide</a> · <a href="#callback">Jump to the callback</a></p>
+<p>He may have fully saturated hemoglobin, too little oxygen in each deciliter of blood and too little blood reaching his left hemisphere. The pulse oximeter was only hired for one of those jobs.</p>
+<p><a class="continueCase firstCase" href="#change">Go to bed 12 for the repeat exam →</a></p>
+</section><section id="change"><div class="topic">02 &nbsp; / &nbsp; Name the deficit</div><h2 id="change-title">Why did the nurse bring up breakfast?<a class="headerlink" href="#change" title="Permanent link">&para;</a></h2>
+<p>It establishes a specific language baseline fifteen minutes ago. He follows a simple command with his left hand but cannot name or repeat normally. Confirm that this is new. Ask about sedatives, seizures and blood pressure changes. Compare glucose, sodium, oxygenation and ventilation with earlier values.</p>
+<p>After <abbr title="Subarachnoid Hemorrhage">SAH</abbr>, <strong>delayed cerebral ischemia (DCI)</strong> is high on the list at day seven. Look urgently for rebleeding, hydrocephalus, a new arterial occlusion, a seizure or a systemic cause. A noncontrast CT and CT angiogram (<abbr title="CT Angiography">CTA</abbr>) answer different questions. Add perfusion imaging when helpful. Consider electroencephalography (EEG) for suspected seizure or an unreliable exam. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2023">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Abdulazim and colleagues, 2023">3</button></sup></p>
+<figure class="plate" id="fig1">
+  <div class="figtop"><span>Fig. 01</span><span>Case clock · Day seven</span></div>
+  <h4>When did language change?</h4>
+  <svg role="img" aria-label="Normal language at 2 a.m. Deficit detected at 2:15. Evaluate immediately." viewBox="0 0 350 112" class="plan"><path d="M20 55H329" class="wall"/><circle cx="30" cy="55" r="6" fill="var(--teal)"/><circle cx="168" cy="55" r="6" fill="var(--warm)"/><text x="20" y="19">2 a.m.</text><text x="20" y="38">Naming intact</text><text x="157" y="19">2:15</text><text x="157" y="38">Aphasia and drift</text><path class="wall" d="M168 55v19h143"/><text x="159" y="96" class="low">Evaluate immediately</text></svg>
+  <figcaption>The last normal conversation anchors the emergency timeline. An hour-long research criterion is for classifying the episode later. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Vergouwen and colleagues, 2010">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Abdulazim and colleagues, 2023">3</button></sup></figcaption>
+</figure>
+<p>For studies, deterioration attributed to DCI can mean a new focal deficit or a fall of at least two points on the Glasgow Coma Scale. Either must last at least an hour, remain unexplained by another cause and be absent immediately after aneurysm treatment. The definition lets investigators count events consistently. <strong>It gives us no reason to wait an hour before evaluating aphasia.</strong> <sup><button class="cite" type="button" data-ref="2" aria-label="Source 2, Vergouwen and colleagues, 2010">2</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Abdulazim and colleagues, 2023">3</button></sup></p>
+<div class="bridge bed" id="image-case">
+<div class="btag">Bed 12 · First images</div>
+<p>No new blood or ventricular enlargement. <abbr title="CT Angiography">CTA</abbr> shows new narrowing of the left middle cerebral artery without a new large vessel occlusion. Perfusion imaging suggests delayed transit on that side. He’s still aphasic. The team treats this as suspected symptomatic vasospasm while looking for other contributors. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2023">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Abdulazim and colleagues, 2023">3</button></sup></p>
+<p><a class="continueCase" href="#scan-case">Would more oxygen fix this? →</a></p>
+</div>
+</section><section id="content"><div class="topic">03 &nbsp; / &nbsp; Saturation and content</div><h2 id="content-title">How can fully saturated blood carry so little oxygen?<a class="headerlink" href="#content" title="Permanent link">&para;</a></h2>
+<p><strong>Saturation</strong> is the fraction of available hemoglobin binding sites occupied by oxygen. <strong>Content</strong> is the amount of oxygen in a volume of blood. Losing half the hemoglobin doesn’t require the other half to be any less saturated.</p>
+<p>Arterial oxygen content, <strong>CaO₂</strong>, has two contributions. At full saturation, each gram of hemoglobin carries roughly 1.34 mL of oxygen. A much smaller amount dissolves in plasma in proportion to arterial oxygen pressure, PaO₂. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button></sup></p>
+<p><strong>CaO₂ ≈ 1.34 × Hb × SaO₂ + 0.003 × PaO₂.</strong></p>
+<p>Use hemoglobin (Hb) in g/dL, arterial saturation (SaO₂) as a fraction and PaO₂ in mm Hg. The result is mL of oxygen per deciliter of blood. The pulse oximeter estimates saturation (SpO₂). It hasn’t measured the arterial pressure or content.</p>
+<p>Give both samples full saturation. Change their hemoglobin, then see how much raising PaO₂ adds.</p>
+<figure class="plate" id="fig2">
+  <div class="figtop"><span>Fig. 02</span><span>Interactive · Content</span></div>
+  <h4>Saturation stays at 100%</h4>
+  <div class="dial"><label for="hb">Hemoglobin · g/dL</label><output for="hb">8.3</output><input type="range" id="hb" min="6" max="16" step="0.1" value="8.3"></div><div class="dial"><label for="po">PaO₂ · mm Hg</label><output for="po">100</output><input type="range" id="po" min="100" max="400" step="10" value="100"></div>
+<div class="fine">Hemoglobin-bound · Teal / Dissolved · Rust</div><div class="amount" aria-hidden="true"><i></i><i></i></div><div class="result" aria-live="polite">11.12 bound + 0.30 dissolved = 11.42 mL O₂/dL.</div>
+  <figcaption>At Hb 8.3, tripling PaO₂ from 100 to 300 adds just 0.60 mL O₂/dL in this model. The full scale is 24 mL/dL. Illustrative inputs only. No change to ventilation is implied. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button></sup></figcaption>
+</figure>
+<p>At Hb 8.3, assumed SaO₂ 1.00 and PaO₂ 100, we have 11.12 mL bound plus 0.30 dissolved. Total <strong>11.42 mL/dL</strong>. At Hb 15 under identical conditions it would be 20.40. Both patients can earn a perfect score on the monitor. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button></sup></p>
+<div class="bridge bed" id="scan-case">
+<div class="btag">Bed 12 · Oxygenation</div>
+<p>Verify the signal and ventilation and address hypoxemia if present. The modeled PaO₂ of 100 was an assumption. His pulse oximeter cannot give us regional blood flow. The team is pursuing the symptomatic narrowing now while reviewing the anemia and his hemodynamics. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2023">1</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button></sup></p>
+<p><a class="continueCase" href="#blood-case">Is a transfusion the next step? →</a></p>
+</div>
+<h3 id="how-much-oxygen-would-it-take-to-do-hemoglobins-job">How much oxygen would it take to do hemoglobin’s job?<a class="headerlink" href="#how-much-oxygen-would-it-take-to-do-hemoglobins-job" title="Permanent link">&para;</a></h3>
+<p>The oxygen on hemoglobin and the oxygen dissolved in plasma live in rapid communication. A molecule has to leave its binding site and enter solution before it can diffuse into tissue. So why do we spend most of the equation on the fraction that isn’t immediately available to diffuse?</p>
+<p>Think about taking a few molecules out of solution in a capillary. The local oxygen pressure falls. Hemoglobin releases oxygen as the equilibrium changes. The dissolved pool can therefore supply far more molecules over the length of the capillary than it contained at the arterial end. It has a very substantial checking account attached to it. In anemia, even if the first sample of plasma has an entirely respectable oxygen pressure, that account is smaller. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button></sup></p>
+<details class="dig">
+<summary>What would it take to replace one gram of hemoglobin using only dissolved oxygen?</summary>
+<p>Hold saturation at one in the content equation. Each additional gram per deciliter of hemoglobin can then carry about 1.34 mL of oxygen per deciliter. The coefficient for dissolved oxygen is approximately 0.003 mL of oxygen per deciliter for every mm Hg of oxygen pressure. Divide 1.34 by 0.003. To get the same increment from oxygen dissolved in plasma alone requires an increase of roughly <strong>447 mm Hg</strong>. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button></sup></p>
+<p>Run the calculation the other way. In our invented sample, doubling PaO₂ from 100 to 200 adds 0.30 mL/dL. At a fixed flow of 50 that buys 0.15 mL of oxygen per 100 g per minute. Doubling the value on the blood gas has bought about a 2.6% increase in delivery. We deliberately started on the flat part of the saturation curve. If many binding sites had been empty, raising the oxygen pressure could have recruited those as well. The answer would be very different.</p>
+<p>This is a comparison of the slopes in the equation. The 447 belongs on the back of an envelope. Please leave it there. The question in bed 12 is whether the part of the brain that supplies language can get enough oxygen from the blood actually reaching it.</p>
+</details>
+<p>One more useful distinction before leaving the blood gas. The units on a partial pressure report how strongly oxygen tends to diffuse down a gradient. The units on content tell us how much oxygen a given volume can deliver. If we want to know the number of molecules crossing a plane in the artery each second, neither number will do the job alone.</p>
+</section><section id="flow"><div class="topic">04 &nbsp; / &nbsp; Delivery per minute</div><h2 id="flow-title">How much arrives each minute?<a class="headerlink" href="#flow" title="Permanent link">&para;</a></h2>
+<p><a href="../cerebral-autoregulation/#laws">Cerebral blood flow (CBF)</a> is commonly expressed in mL of blood per 100 g of tissue per minute. Content is per <strong>100 mL</strong> of blood. Forget the conversion and you have just supplied the brain with the oxygen budget of a small neighborhood.</p>
+<p><strong>Delivery = CBF × CaO₂ / 100.</strong> The answer is mL O₂ per 100 g of tissue per minute. At an illustrative flow of 50 and content of 11.42, delivery is 5.71. Halve local flow and only 2.86 arrives. We have no measurement of his actual regional flow. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kety and Schmidt, 1948">5</button></sup></p>
+<p>The next calculation needs one more idea. <strong>Oxygen extraction fraction (OEF)</strong> is the share of arriving oxygen taken up by tissue. Suppose the tissue wants to keep using 3 mL O₂ per 100 g each minute. Dial down flow until the arithmetic becomes impossible.</p>
+<figure class="plate" id="fig3">
+  <div class="figtop"><span>Fig. 03</span><span>Interactive · Extraction</span></div>
+  <h4>Can delivery cover demand?</h4>
+  <div class="dial"><label for="cbf">Flow · mL/100 g/min</label><output for="cbf">50</output><input type="range" id="cbf" min="10" max="70" step="1" value="50"></div><div class="dial"><label for="met">Assumed use · mL O₂/100 g/min</label><output for="met">3</output><input type="range" id="met" min="1" max="5" step="0.1" value="3"></div>
+<div class="amount" aria-hidden="true"><i></i><i></i></div><div class="result" aria-live="polite">Delivery 5.71. Required extraction 53%.</div>
+  <figcaption>Separate model with fixed content 11.42 mL/dL. Below 100%, teal is the required share of delivery. Above 100%, the bar shows total demand and rust marks the unmet share. A mathematically possible fraction can still be physiologically unattainable. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kety and Schmidt, 1948">5</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Zhang, Yin, Li and Gao, 2020">7</button></sup></figcaption>
+</figure>
+<p>The model asks what extraction would be <strong>required</strong> to sustain a fixed demand. Real tissue can run out of reserve long before the display reaches 100%. Oxygen still has to diffuse out of capillaries, through tissue and into mitochondria. Some blood leaves with oxygen still on board. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Zhang, Yin, Li and Gao, 2020">7</button></sup></p>
+</section><section id="fick"><div class="topic">05 &nbsp; / &nbsp; What the brain kept</div><h2 id="fick-title">How would you find out what it actually used?<a class="headerlink" href="#fick" title="Permanent link">&para;</a></h2>
+<p>Take a sample going in and a representative sample coming out. Subtract venous oxygen content (CvO₂) from arterial content. Multiply that difference by flow, using matching units. This application of <strong>Fick’s principle</strong> gives the cerebral metabolic rate of oxygen, CMRO₂. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kety and Schmidt, 1948">5</button></sup></p>
+<p><strong>CMRO₂ = CBF × (CaO₂ − CvO₂) / 100 = delivery × OEF.</strong></p>
+<p>Keep the arterial content constant. Compare two hypothetical venous samples.</p>
+<aside class="plate comparison" id="fig4">
+  <div class="figtop"><span>Compare</span><span>Interactive · Fick principle</span></div>
+  <h4>What left in the vein?</h4>
+  <div class="switches" data-switch="venous" role="group" aria-label="Venous oxygen content"><button type="button" aria-pressed="true">Vein · 8 mL/dL</button><button type="button" aria-pressed="false">Vein · 6 mL/dL</button></div><div class="law">Artery · 12 mL/dL<br>Flow · 50 mL/100 g/min</div><div class="result" aria-live="polite">4 mL/dL removed. OEF 33%. CMRO₂ 2 mL O₂/100 g/min.</div>
+  <div class="panelSource">Hold delivery at 6 mL O₂/100 g/min. At a venous content of 6 mL/dL, half the oxygen was extracted and use rises to 3. Assume steady state and a vein draining just this region. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kety and Schmidt, 1948">5</button><button class="cite" type="button" data-ref="7" aria-label="Source 7, Zhang, Yin, Li and Gao, 2020">7</button></sup></div>
+</aside>
+<p>If flow falls and tissue extracts a larger fraction, oxygen consumption may be preserved for a while. Baron and colleagues used positron emission tomography (PET) to show a region working under just such unfavorable conditions. They called this <em>misery perfusion</em>. <sup><button class="cite" type="button" data-ref="8" aria-label="Source 8, Baron and colleagues, 1981">8</button></sup></p>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7554831/">Look at the paired maps in Figure 5 of this PET review</a>. Start with the low right-sided flow, then find the high extraction on the same side. This example is arterial occlusive disease in another patient. It illustrates compensation, without telling us how much extraction reserve bed 12 has left. <sup><button class="cite" type="button" data-ref="18" aria-label="Source 18, PET imaging review, 2020">18</button></sup></p>
+<details>
+<summary>Where should I get the venous sample?</summary>
+<p>That depends on the question. Kety and Schmidt used an inhaled tracer with arterial and jugular blood sampling to estimate global brain flow. Pair that with the oxygen difference to estimate global metabolism. Mixed jugular blood can dilute a striking abnormality in the left hemisphere. A central venous line sampling the body is a different experiment. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kety and Schmidt, 1948">5</button></sup></p>
+<p>PET can estimate regional flow, extraction and metabolism using tracers. A tissue oxygen probe samples local oxygen tension. The probe could be functioning perfectly in the other hemisphere. Always ask where it sits. <sup><button class="cite" type="button" data-ref="7" aria-label="Source 7, Zhang, Yin, Li and Gao, 2020">7</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Dhar and colleagues, 2009">11</button><button class="cite" type="button" data-ref="17" aria-label="Source 17, Brain oxygen monitoring review, 2023">17</button></sup></p>
+</details>
+<p>Bed 12 has a focal deficit. Normal global measurements would still leave the most interesting few cubic centimeters unaccounted for.</p>
+<h3 id="how-does-inhaling-an-anesthetic-measure-blood-flow">How does inhaling an anesthetic measure blood flow?<a class="headerlink" href="#how-does-inhaling-an-anesthetic-measure-blood-flow" title="Permanent link">&para;</a></h3>
+<p>In the original <a href="https://www.jci.org/articles/view/101994">Kety and Schmidt paper</a>, look at the two concentration curves before looking at the answer. A subject starts inhaling a low concentration of nitrous oxide. The arterial blood brings the gas in. At first the tissue is relatively empty of tracer, so less comes out. As the brain loads up, the venous concentration approaches the arterial one. The gap between the curves shrinks. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kety and Schmidt, 1948">5</button></sup></p>
+<p>Imagine the apparatus taking a photograph of the last second of the experiment. Arterial and venous concentrations now agree beautifully. By the simplest reading of that photograph, the brain appears to have taken up no gas at all. It has in fact spent the preceding minutes doing exactly that. The missing information is the area between the curves.</p>
+<details class="dig">
+<summary>Why does a smaller area sometimes mean faster flow?</summary>
+<p>Over a short interval, the amount retained is the volume of blood that passed through multiplied by the arterial minus venous concentration. Add those intervals together. If flow is approximately constant, the final amount in the tissue equals flow times the time integral of the concentration difference. Rearrange it and flow is the amount retained divided by the area between the curves. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kety and Schmidt, 1948">5</button></sup></p>
+<p>Give two theoretical preparations the same final tracer content, say 4 arbitrary tracer units per 100 g. One has an integrated difference of 0.08 tracer units times minutes per mL of blood. Its flow is 4/0.08, or 50 mL per 100 g per minute. The other takes twice the area to acquire the same amount. Flow is 25. In the faster preparation, more blood passes through per minute, so each milliliter can leave behind less tracer.</p>
+<p>There’s a fairly substantial technical difficulty with the numerator. We would prefer not to remove the subject’s brain at the end and weigh the gas. The investigators used the relation between gas dissolved in tissue and in blood at equilibrium to infer tissue content from the terminal venous concentration. That makes timing, equilibration and representative venous drainage part of the measurement. A slow region can make the equilibrium assumption particularly awkward. <sup><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kety and Schmidt, 1948">5</button></sup></p>
+</details>
+<h3 id="the-vein-has-a-sampling-preference">The vein has a sampling preference<a class="headerlink" href="#the-vein-has-a-sampling-preference" title="Permanent link">&para;</a></h3>
+<p>Give two equal pieces of brain the same arterial oxygen content of 12 mL/dL. Let one receive 50 mL of blood per minute and return blood with a content of 8. The other gets only 10 and returns blood with a content of 2. Which tissue gets more votes in the jugular sample?</p>
+<figure class="plate" id="fig5">
+<div class="figtop"><span>Fig. 04</span><span>Model · Venous mixing</span></div>
+<h4>Pool by the volume of blood that returns</h4>
+<svg class="labDrawing" role="img" aria-label="A local probe samples one small site. Mixed venous blood favors the better perfused source. Naming tests the functioning network." viewBox="0 0 340 198"><g transform="translate(96 83) scale(1.13)"><g transform="scale(1 1)"><path d="M-2 -39 C-11 -58 -39 -41 -39 -28 C-54 -19 -48 -2 -51 8 C-50 27 -34 48 -18 47 Q-8 53 -2 39Z" stroke="var(--mut)" stroke-width="1.3" fill="var(--tint)" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><path d="M-38 -28q13 8 16-1M-46 -1q17-9 23-4M-42 24q7-13 17-9M-32 40q8-13 16-8M-7 -10q-11 7-3 22" stroke="var(--hair)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/></g><g transform="scale(-1 1)"><path d="M-2 -39 C-11 -58 -39 -41 -39 -28 C-54 -19 -48 -2 -51 8 C-50 27 -34 48 -18 47 Q-8 53 -2 39Z" stroke="var(--mut)" stroke-width="1.3" fill="var(--tint)" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><path d="M-38 -28q13 8 16-1M-46 -1q17-9 23-4M-42 24q7-13 17-9M-32 40q8-13 16-8M-7 -10q-11 7-3 22" stroke="var(--hair)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/></g></g><ellipse cx="122" cy="64" rx="17" ry="17" fill="none" stroke="var(--warm)"/><ellipse cx="122" cy="64" rx="3" ry="3" fill="var(--warm)" stroke="none"/><path d="M111 50L138 20H180" stroke="var(--warm)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><text x="187" y="24" fill="var(--warm)" font-size="12" text-anchor="start" font-weight="700">Focal probe</text><text x="187" y="40" fill="var(--mut)" font-size="11.5" text-anchor="start" font-weight="500">One neighborhood</text><path d="M62 72Q54 138 99 151M142 97Q144 143 99 151L99 190" stroke="var(--teal)" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><path d="M95 141L179 101" stroke="var(--teal)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><path d="M179 101L175.011 106.752" stroke="var(--teal)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><path d="M179 101L172.02 100.471" stroke="var(--teal)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><text x="187" y="101" fill="var(--teal)" font-size="12" text-anchor="start" font-weight="700">Venous outflow</text><text x="187" y="117" fill="var(--mut)" font-size="11.5" text-anchor="start" font-weight="500">Weighted mixture</text><text x="184" y="159" fill="var(--ink)" font-size="12" text-anchor="start" font-weight="700">Naming a pen</text><text x="184" y="175" fill="var(--mut)" font-size="11.5" text-anchor="start" font-weight="500">Network function</text></svg>
+
+<div class="evidence"><div class="paired"><div><b>Simple average</b>(8 + 2) / 2 = 5 mL/dL. This would require equal contributions to the sample.</div><div><b>Mixed effluent</b>(50 × 8 + 10 × 2) / 60 = 7 mL/dL. Five of every six milliliters came from the better supplied region.</div></div></div>
+<figcaption>Schematic sampling map. Probe placement is illustrative. The arithmetic below concerns venous oxygen content, not probe oxygen tension. Fictional steady flows with a shared venous outlet. Multiplying concentrations by the corresponding flows before mixing conserves the amount of oxygen. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kety and Schmidt, 1948">5</button></sup></figcaption>
+</figure>
+<p>Suppose his local probe looks reassuring while his language worsens. Draw a circle around the tissue that sensor actually samples. Does it include the region you are worried about? Go back to the exam and investigate the change urgently. Even a perfect global average would still give the low-flow territory the smallest vote. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2023">1</button><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kety and Schmidt, 1948">5</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Dhar and colleagues, 2009">11</button></sup></p>
+<p>The low-flow piece is extracting five sixths of what arrives. Its neighbor extracts one third. If flow to the struggling piece falls further, it contributes <em>even less</em> to the outflow used to judge its welfare. With no outflow at all it could be the sickest tissue in the head and submit a completely blank ballot. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button><button class="cite" type="button" data-ref="5" aria-label="Source 5, Kety and Schmidt, 1948">5</button><button class="cite" type="button" data-ref="18" aria-label="Source 18, PET imaging review, 2020">18</button></sup></p>
+<p>That is why I’d still be standing at the bedside with a pen after a reassuring global oxygen measurement. In a man who was articulating his objections to breakfast fifteen minutes ago, a naming task supplies regional information our sampling system just discarded.</p>
+</section><section id="threshold"><div class="topic">06 &nbsp; / &nbsp; Two kinds of failure</div><h2 id="threshold-title">What stops first when delivery fails?<a class="headerlink" href="#threshold" title="Permanent link">&para;</a></h2>
+<p>A firing neuron spends energy restoring ion gradients after activity. Synaptic signaling costs energy too. Oxygen supports the production of adenosine triphosphate (ATP), the fuel used by pumps such as the sodium–potassium pump. Suspend signaling and a cell may still maintain its membrane gradients for a time. Lose the gradients and potassium escapes, sodium accumulates and <a href="../cerebral-edema/#water">water follows</a>. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Attwell and Laughlin, 2001">6</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Astrup and colleagues, 1977">9</button></sup></p>
+<p>In 1977 Astrup and colleagues studied baboon cortex. They stimulated a sensory pathway and looked for the electrical response. They also measured local flow and extracellular potassium. The evoked response vanished at a higher flow than the large potassium rise. The two electrodes were watching different failures. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Astrup and colleagues, 1977">9</button></sup></p>
+<p>Switch from the electrical experiment to the awake animal. Watch what changes when the occlusion lasts longer.</p>
+<figure class="plate" id="fig6">
+  <div class="figtop"><span>Fig. 05</span><span>Interactive · Animal studies</span></div>
+  <h4>Which endpoint, after how long?</h4>
+  <div class="switches" data-switch="thresholds" role="group" aria-label="Animal model and duration"><button type="button" aria-pressed="true">Baboon cortex</button><button type="button" aria-pressed="false">Monkeys · 2–3 h</button><button type="button" aria-pressed="false">Monkeys · Permanent</button></div>
+<svg role="img" aria-label="Flow estimates for different endpoints. The study, duration and endpoint are also listed below." viewBox="0 0 350 103" class="plan"><path d="M18 70H330" class="wall"/><text text-anchor="middle" x="18" y="91">0</text><text text-anchor="middle" x="122" y="91">10</text><text text-anchor="middle" x="226" y="91">20</text><text text-anchor="middle" x="330" y="91">30</text><g id="marker"><rect y="42" height="24" x="170" width="7" fill="var(--teal)"/><text x="174" text-anchor="middle" y="30" class="high">Response lost ≈15</text></g></svg>
+<div class="result" aria-live="polite">Baboon cortex. Evoked response failed around 15. A major potassium rise occurred at lower flows, median near 6.</div>
+  <figcaption>Local flow in mL/100 g/min. Awake monkeys showed reversible paralysis below about 23. Damage occurred below roughly 10–12 with 2–3 hours of occlusion and 17–18 with permanent occlusion. The shaded marks are reported estimates, not confidence bands or bedside thresholds. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Astrup and colleagues, 1977">9</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Jones and colleagues, 1981">10</button></sup></figcaption>
+</figure>
+<p>In awake monkeys, Jones and colleagues could observe paralysis and later look for tissue injury. Flow associated with irreversible damage depended on the duration of occlusion. Neither experiment hands us a universal human threshold. Even at the same measured flow, lowering hemoglobin would alter oxygen delivery. <sup><button class="cite" type="button" data-ref="9" aria-label="Source 9, Astrup and colleagues, 1977">9</button><button class="cite" type="button" data-ref="10" aria-label="Source 10, Jones and colleagues, 1981">10</button></sup></p>
+<p>This gap between losing function and losing tissue is the reason a patient who cannot speak now might recover language if perfusion improves. <a href="../ischemic-penumbra/#tissue">Chapter 5</a> asks what our scans can see of that interval.</p>
+<h3 id="why-a-silent-cortex-might-still-be-consuming-oxygen">Why a silent cortex might still be consuming oxygen<a class="headerlink" href="#why-a-silent-cortex-might-still-be-consuming-oxygen" title="Permanent link">&para;</a></h3>
+<p>It would be convenient if every milliliter of oxygen used by a neuron produced a corresponding quantity of conversation. A substantial share of signaling work actually consists of putting ions back where they were before the last conversation. Even between messages there are leaks to offset. An axon, its terminals and the cells receiving the signal all contribute costs. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Attwell and Laughlin, 2001">6</button></sup></p>
+<details class="dig">
+<summary>Can you build an energy budget from a single excitatory current?</summary>
+<p>Begin with a current of known size and duration. Multiply amperes by seconds and you get charge. For a pure sodium current, dividing the charge by the charge of a single sodium ion would tell you how many entered. The sodium pump can move three sodium ions outward per ATP hydrolyzed. In an intentionally stripped-down example, restoring the gradient after an inward transfer of three million sodium ions would consume a million ATP molecules through that pump.</p>
+<p>Now try the calculation on a real synaptic record. The electrode measures a net current. An inward sodium movement can be partly canceled electrically by an outward potassium movement. The smaller net signal hides traffic in both directions. Add transmitter recycling, calcium handling and activity in surrounding cells and the electrode starts looking like an exceptionally incomplete expense report. This is why an energy budget depends on a model of the underlying fluxes. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Attwell and Laughlin, 2001">6</button></sup></p>
+<p>Attwell and Laughlin assembled such a budget for rodent gray matter. Their numerical allocation depends on assumptions about how often cells fire and how much current each event carries. The useful part for our patient is the distinction between the cost of transmitting a message and the cost of maintaining tissue capable of sending another one. The first can fall while the second is still being paid. <sup><button class="cite" type="button" data-ref="6" aria-label="Source 6, Attwell and Laughlin, 2001">6</button><button class="cite" type="button" data-ref="9" aria-label="Source 9, Astrup and colleagues, 1977">9</button></sup></p>
+</details>
+<p>A scan showing low metabolism therefore needs a companion question. Is there less demand, inadequate supply or tissue that can no longer use what arrives? The next experiment changed the amount of oxygen offered and measured what the brain did with it.</p>
+</section><section id="pet"><div class="topic">07 &nbsp; / &nbsp; One unit under PET</div><h2 id="pet-title">What happened when someone actually gave blood?<a class="headerlink" href="#pet" title="Permanent link">&para;</a></h2>
+<p>The blood bank issues a unit to one patient. The PET scanner will give us an answer for each of several pieces of that patient’s brain. Keep track of which one gets counted in the next paragraph. A hundred regions from eight people still leaves us with eight people. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Dhar and colleagues, 2009">11</button></sup></p>
+<p>Dhar and colleagues studied eight anemic patients with <abbr title="Subarachnoid Hemorrhage">SAH</abbr> using oxygen-15 PET before and after one unit of red cells. This is a much better way to challenge our equation than plugging a higher hemoglobin into it and congratulating ourselves. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Dhar and colleagues, 2009">11</button></sup></p>
+<p>Compare the whole brain with the territory that had angiographic narrowing.</p>
+<figure class="plate" id="fig7">
+  <div class="figtop"><span>Fig. 06</span><span>Oxygen-15 PET · Eight patients</span></div>
+  <h4>An average hides the narrowed artery</h4>
+  <svg role="img" aria-label="Global delivery rose from 4.8 to 5.7 mL oxygen per 100 grams per minute after one unit." viewBox="0 0 350 105" class="plan"><text x="4" y="27">Before</text><rect width="115.19999999999999" x="113" y="15" height="14" fill="var(--warm)" rx="3"/><text x="235.2" y="27">4.8</text><text x="4" y="60">After</text><rect width="136.8" x="113" y="48" height="14" fill="var(--teal)" rx="3"/><text x="256.8" y="60">5.7</text><text x="113" y="91">mL O₂/100 g/min</text></svg>
+<div class="subhead">Reported change in delivery</div><div class="measure "><b>Whole brain</b><span><i style="width:18%"></i></span><strong>18%</strong></div><div class="measure alt"><b>Vasospasm regions</b><span><i style="width:10%"></i></span><strong>10%</strong></div>
+  <figcaption>Bar lengths in the upper plot begin at zero. Percentage bars span 0–100%. The authors reported an 18% mean increase globally and 10% in vasospasm territories. Regional flow fell 7% there. Rounded means cannot reconstruct a paired analysis. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Dhar and colleagues, 2009">11</button></sup></figcaption>
+</figure>
+<p>Global oxygen delivery increased. Measured oxygen metabolism stayed stable. In territories with vasospasm the delivery gain was smaller because flow fell. We changed the amount carried in the blood. Flow was free to have its own opinion. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Dhar and colleagues, 2009">11</button></sup></p>
+<details class="dig evidence">
+<summary>Did the extra hemoglobin reach the territory we’re worried about?</summary>
+<p>In <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2742367/#F3">Dhar’s Figure 3B</a>, find flow first, then delivery. The eight patients each received one unit. The investigators sorted brain regions by angiographic vasospasm. A region is a piece of a patient, which makes counting every region as an independent transfusion trial rather ambitious. <sup><button class="cite" type="button" data-ref="11" aria-label="Source 11, Dhar and colleagues, 2009">11</button></sup></p>
+<div class="paired">
+<div><b>Whole brain</b>Mean oxygen delivery rose 18%. The global flow measurement did not show a significant fall.</div>
+<div><b>Territories with vasospasm</b>Regional flow fell 7%. Delivery still rose, but by only 10%. These are reported group changes.</div>
+</div>
+<p>Now go back to the flow slider. At unchanged oxygen content a 7% flow loss costs 7% of delivery. If content also changes, multiply the two <strong>ratios</strong>. A 15% content gain and a 7% flow loss give 1.15 × 0.93 ≈ 1.07 in a hypothetical region. That calculation cannot recover the mean of individual PET responses. His new aphasia still needs a regional explanation. <sup><button class="cite" type="button" data-ref="4" aria-label="Source 4, Zhong and colleagues, 2021">4</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Dhar and colleagues, 2009">11</button></sup></p>
+</details>
+<div class="bridge bed" id="blood-case">
+<div class="btag">Bed 12 · Still aphasic</div>
+<p>His hemoglobin has been stable near 8.3. There’s no obvious active bleeding. A small study found higher average oxygen delivery after one unit, with a smaller gain in narrowed territories. The team is maintaining normal circulating volume, reviewing pressure tolerance and treating suspected symptomatic vasospasm. The question from the resident is narrower now. “Should we also transfuse everybody like him to 10?” <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2023">1</button><button class="cite" type="button" data-ref="11" aria-label="Source 11, Dhar and colleagues, 2009">11</button></sup></p>
+<p><a class="continueCase" href="#trials">Compare the transfusion trials →</a></p>
+</div>
+</section><section id="trials"><div class="topic">08 &nbsp; / &nbsp; Transfuse to 10?</div><h2 id="trials-title">Which transfusion trial enrolled the patient in front of us?<a class="headerlink" href="#trials" title="Permanent link">&para;</a></h2>
+<p><strong>SAHARA</strong> comes closest. Adults with aneurysmal <abbr title="Subarachnoid Hemorrhage">SAH</abbr> and anemia were assigned to mandatory transfusion at Hb <strong>≤10</strong> or optional transfusion at <strong>≤8</strong> g/dL. At 8.3 our patient would have crossed the liberal trigger. A trigger tells you when to intervene under a trial protocol. A maintenance target is a different instruction. <sup><button class="cite" type="button" data-ref="12" aria-label="Source 12, English and colleagues · SAHARA, 2025">12</button></sup></p>
+<p>Compare the two groups within each trial. Values show the percentage with an unfavorable neurological outcome.</p>
+<figure class="plate" id="fig8">
+  <div class="figtop"><span>Fig. 07</span><span>Randomized trials · Within-study comparisons</span></div>
+  <h4>Three definitions of unfavorable</h4>
+  <div class="subhead">SAHARA · Aneurysmal SAH · 12 months</div><div class="measure "><b>≤10</b><span><i style="width:33.5%"></i></span><strong>33.5%</strong></div><div class="measure alt"><b>≤8 optional</b><span><i style="width:37.7%"></i></span><strong>37.7%</strong></div><div class="fine">Modified Rankin Scale 4–6.</div>
+<div class="subhead">TRAIN · Mixed brain injury · 180 days</div><div class="measure "><b>&lt;9</b><span><i style="width:62.6%"></i></span><strong>62.6%</strong></div><div class="measure alt"><b>&lt;7</b><span><i style="width:72.6%"></i></span><strong>72.6%</strong></div><div class="fine">Glasgow Outcome Scale–Extended 1–5.</div>
+<div class="subhead">HEMOTION · Traumatic brain injury · Six months</div><div class="measure "><b>≤10</b><span><i style="width:68.4%"></i></span><strong>68.4%</strong></div><div class="measure alt"><b>≤7</b><span><i style="width:73.5%"></i></span><strong>73.5%</strong></div><div class="fine">Glasgow Outcome Scale–Extended classification adjusted for baseline prognosis.</div>
+  <figcaption>Hemoglobin triggers in g/dL. Teal denotes the liberal strategy. Each scale spans 0–100%. Only TRAIN showed a statistically significant primary benefit. The different outcome scales and follow-up times prevent ranking these populations against each other. <sup><button class="cite" type="button" data-ref="12" aria-label="Source 12, English and colleagues · SAHARA, 2025">12</button><button class="cite" type="button" data-ref="13" aria-label="Source 13, Taccone and colleagues · TRAIN, 2024">13</button><button class="cite" type="button" data-ref="15" aria-label="Source 15, Turgeon and colleagues · HEMOTION, 2024">15</button></sup></figcaption>
+</figure>
+<p>Look for the vertical line at one. Read the two estimates for functional outcome before you move to the last row. Which pair of point estimates is actually further apart than you expected?</p>
+<figure class="plate" id="fig9">
+<div class="figtop"><span>Fig. 08</span><span>Published results</span></div>
+<h4>Which uncertainty belongs to which question?</h4>
+<svg viewBox="0 0 350 255" role="img" aria-label="Which uncertainty belongs to which question?. Risk ratio · liberal / restrictive. SAHARA · disability¹ 0.88 (0.72–1.09). TRAIN SAH · disability¹ 0.87 (0.71–1.04). TRAIN SAH · ischemia 0.63 (0.41–0.97)" style="display:block;width:100%;max-width:34rem;margin:auto;font:13px sans-serif" fill="currentColor"><path d="M240.2 2V206" stroke="currentColor" stroke-dasharray="3 4" opacity=".45"/><text x="10" y="19" font-weight="bold">SAHARA · disability¹</text><text x="341" y="19" text-anchor="end">0.88 (0.72–1.09)</text><path d="M148.9 42 H269.5 M148.9 36v12 M269.5 36v12" stroke="#14897d" stroke-width="3"/><circle cx="201.1" cy="42" r="6" fill="#14897d"/><text x="10" y="86" font-weight="bold">TRAIN SAH · disability¹</text><text x="341" y="86" text-anchor="end">0.87 (0.71–1.04)</text><path d="M145.7 109 H253.2 M145.7 103v12 M253.2 103v12" stroke="#cf642a" stroke-width="3"/><circle cx="197.8" cy="109" r="6" fill="#cf642a"/><text x="10" y="153" font-weight="bold">TRAIN SAH · ischemia</text><text x="341" y="153" text-anchor="end">0.63 (0.41–0.97)</text><path d="M47.9 176 H230.4 M47.9 170v12 M230.4 170v12" stroke="#14897d" stroke-width="3"/><circle cx="119.6" cy="176" r="6" fill="#14897d"/><path d="M12 207H338" stroke="currentColor"/><text x="12.0" y="224" text-anchor="middle">0.3</text><text x="175.0" y="224" text-anchor="middle">0.8</text><text x="240.2" y="224" text-anchor="middle">1</text><text x="338.0" y="224" text-anchor="middle">1.3</text><text x="175" y="249" text-anchor="middle">Risk ratio · liberal / restrictive</text></svg>
+<figcaption>Points and published 95% confidence intervals. The dashed line marks equal risk. ¹Unfavorable neurologic outcome as defined by each trial, at 12 months in SAHARA and 180 days in TRAIN. The bottom two estimates share participants. <sup><button class="cite" type="button" data-ref="12" aria-label="Source 12, English and colleagues · SAHARA, 2025">12</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, TRAIN investigators, 2025">14</button></sup></figcaption>
+</figure>
+<details class="dig">
+<summary>Why was the adjusted result in the SAH subgroup different?</summary>
+<p>SAHARA randomized 742 patients. Its primary analysis included 725. There were 122 unfavorable outcomes among 364 in the liberal arm and 136 among 361 in the restrictive arm. The observed difference was roughly four percentage points. The reported interval around the risk ratio includes relative reductions as large as 28% and increases up to 9%. “I know these policies produce the same outcome” is a remarkably specific conclusion to extract from that interval. <sup><button class="cite" type="button" data-ref="12" aria-label="Source 12, English and colleagues · SAHARA, 2025">12</button></sup></p>
+<p>In the TRAIN subgroup, the unadjusted neurologic comparison included 57 events in 86 versus 78 in 102. Random allocation doesn’t guarantee that a particular subset will be balanced. Patients in the liberal subgroup were older. In a multivariable analysis, the estimated risk ratio for an unfavorable outcome was 0.83 with a 95% interval of 0.70 to 0.99. The adjusted and unadjusted estimates are quite close. A convention about the second decimal place makes them sound as though they were raised in different households. <sup><button class="cite" type="button" data-ref="14" aria-label="Source 14, TRAIN investigators, 2025">14</button></sup></p>
+<p>Adjustment can account for measured prognostic differences under the model’s assumptions. It does not turn a subgroup into a second randomized trial, and we cannot add its patients to the entire TRAIN population a second time. A reduction in recorded cerebral ischemia is clinically interesting. The family is entitled to ask separately about recovery six months later. <sup><button class="cite" type="button" data-ref="13" aria-label="Source 13, Taccone and colleagues · TRAIN, 2024">13</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, TRAIN investigators, 2025">14</button></sup></p>
+</details>
+<p>Bring the question all the way back to 2:15 a.m. The studies compared transfusion policies over a period of care. None randomized a man at the instant he lost the word “pen” to a unit of blood versus immediate treatment of a symptomatic arterial lesion. Waiting to see whether the unit restores his vocabulary would introduce an experiment of our own.</p>
+<p>SAHARA’s risk ratio was 0.88 with a 95% confidence interval of 0.72–1.09. The result leaves room for a useful benefit and for some harm. <strong>We cannot claim the policies were equivalent.</strong> <sup><button class="cite" type="button" data-ref="12" aria-label="Source 12, English and colleagues · SAHARA, 2025">12</button></sup></p>
+<p><strong>TRAIN</strong> found fewer unfavorable outcomes with a higher transfusion threshold in a mixed brain injury population. Its <abbr title="Subarachnoid Hemorrhage">SAH</abbr> analysis deserves attention. Of 188 patients with outcome data, 66.3% versus 76.4% had an unfavorable outcome. The unadjusted interval crossed one, the adjusted model favored the higher trigger and fewer cerebral ischemic events occurred in that group. These are patients already counted in TRAIN. <sup><button class="cite" type="button" data-ref="13" aria-label="Source 13, Taccone and colleagues · TRAIN, 2024">13</button><button class="cite" type="button" data-ref="14" aria-label="Source 14, TRAIN investigators, 2025">14</button></sup></p>
+<p><strong>HEMOTION</strong> studied traumatic brain injury. Its primary outcome difference was uncertain. Quoting it to settle an aneurysmal hemorrhage question requires a considerable amount of diagnostic flexibility. <sup><button class="cite" type="button" data-ref="15" aria-label="Source 15, Turgeon and colleagues · HEMOTION, 2024">15</button></sup></p>
+<p>A 2026 <abbr title="Subarachnoid Hemorrhage">SAH</abbr> synthesis estimated about five fewer unfavorable outcomes per 100 with more liberal strategies, with a confidence interval from ten fewer to one more. There is a plausible benefit. There is no precise individual trigger hiding in that interval. None of these estimates isolates a rescue transfusion at the moment this man loses language. <sup><button class="cite" type="button" data-ref="16" aria-label="Source 16, Pinedo-Avila and colleagues, 2026">16</button></sup></p>
+<p><a class="continueCase" href="#callback">Call the resident back about bed 12 →</a></p>
+</section><section id="callback"><div class="topic">09 &nbsp; / &nbsp; The callback</div><h2 id="callback-title">“So do I hang the unit?”<a class="headerlink" href="#callback" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>“Don’t place a standing order to keep him at 10. I’m coming now. Let’s reassess his speech and right arm, pressure and volume status together. Get the neurovascular team back to the bedside for the persistent drift. We’ll decide on blood now with the ICU team using the trend, evidence of ongoing ischemia, bleeding and transfusion risks.”</p>
+</blockquote>
+<p><strong>Who sets the pressure?</strong> His aneurysm is secured. For suspected symptomatic vasospasm, neurocritical care may trial a monitored rise in systolic pressure. Agree on a patient-specific ceiling and stop for cardiac ischemia or pulmonary edema. Recheck naming and drift with each step. Maintain euvolemia and avoid prophylactic augmentation. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2023">1</button></sup></p>
+<p>Check the last enteral nimodipine dose against the pressure trace. Continue enteral dosing if standard measures can manage the hypotension. Significant pressure swings may require a temporary hold with the ICU team. Persistent deficits warrant immediate reassessment for other causes and, with severe vasospasm, neurointerventional evaluation for rescue. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2023">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Abdulazim and colleagues, 2023">3</button></sup></p>
+<p><strong>Handoff.</strong> Last well 2 a.m. Left-sided narrowing without new hemorrhage. Naming improves with monitored pressure support, drift persists. Neurovascular reassessment is underway. Document the tolerated range, exam and next transfusion review. Improvement alone cannot prove the cause.</p>
+<p><a href="#call">Return to the call</a> · <a href="../../stroke/subarachnoid-hemorrhage/#nimodipine-the-delayed-cerebral-ischemia-watch">Open the DCI guide</a></p>
+</section><section id="rounds"><div class="topic">10 &nbsp; / &nbsp; Questions on rounds</div><h2 id="rounds-title">Change one fact on rounds<a class="headerlink" href="#rounds" title="Permanent link">&para;</a></h2>
+<details>
+<summary>Now he’s hypotensive and actively bleeding. Still debating 8 versus 10?</summary>
+<p>No. Activate bleeding and resuscitation protocols, identify and control the source and address perfusion immediately. A stable-anemia comparison cannot direct hemorrhage resuscitation.</p>
+</details>
+<details>
+<summary>The CTA looks normal. Have we excluded DCI?</summary>
+<p>No. Large-vessel narrowing is only one contributor. Reassess for alternative causes, consider perfusion studies and EEG as appropriate and escalate the ongoing deficit. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2023">1</button><button class="cite" type="button" data-ref="3" aria-label="Source 3, Abdulazim and colleagues, 2023">3</button></sup></p>
+</details>
+<details>
+<summary>He names the pen after twenty minutes. Do we erase the event?</summary>
+<p>Document onset, duration, treatment and recovery. A transient focal deficit still needs urgent investigation even if it fails a study duration criterion. <sup><button class="cite" type="button" data-ref="1" aria-label="Source 1, AHA/ASA, 2023">1</button><button class="cite" type="button" data-ref="2" aria-label="Source 2, Vergouwen and colleagues, 2010">2</button></sup></p>
+</details>
+</section><section id="glossary"><div class="topic">11 &nbsp; / &nbsp; Glossary</div><h2 id="glossary-title">What did we actually measure?<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
+<p><strong>SpO₂ and SaO₂.</strong> Peripheral estimate and arterial oxygen saturation. Use a fraction in the equation.</p>
+<p><strong>PaO₂ and CaO₂.</strong> Arterial oxygen pressure in mm Hg and oxygen content in mL O₂/dL.</p>
+<p><strong>CBF and delivery.</strong> Blood flow and oxygen arriving per time, both normalized here to 100 g of tissue.</p>
+<p><strong>OEF and CMRO₂.</strong> Fraction extracted and oxygen consumed per time.</p>
+<p><strong>Vasospasm and DCI.</strong> Arterial narrowing and a delayed ischemic complication after <abbr title="Subarachnoid Hemorrhage">SAH</abbr>. They can occur separately.</p>
+<p><strong>Euvolemia.</strong> Adequate circulating volume without intentional volume overload.</p>
+</section><section id="sources"><div class="topic">12 &nbsp; / &nbsp; Source notes</div><h2 id="sources-title">From the electrode to the randomized trial<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<div class="refs"><div class="ref" id="r1"><span class="refn">01</span><div><b>AHA/ASA · 2023</b><h4><a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000436" target="_blank" rel="noopener noreferrer">Management of aneurysmal subarachnoid hemorrhage ↗</a></h4><p>§8.3, recommendation 1 and supporting text · Consistent enteral nimodipine, management of hypotension and temporary interruption for significant BP variability. Distinguish treatment of symptomatic decline from prophylactic BP augmentation. See the corrected guideline. <a href="https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000449" target="_blank" rel="noopener noreferrer">Published correction ↗</a></p></div></div><div class="ref" id="r2"><span class="refn">02</span><div><b>Vergouwen and colleagues · 2010</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/20798370/" target="_blank" rel="noopener noreferrer">Definition of delayed cerebral ischemia after aneurysmal SAH ↗</a></h4><p>Consensus · Proposed outcome definitions for clinical trials and observational studies. Exclude other causes and distinguish clinical deterioration from a new infarct on imaging.</p></div></div><div class="ref" id="r3"><span class="refn">03</span><div><b>Abdulazim and colleagues · 2023</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10542310/" target="_blank" rel="noopener noreferrer">Diagnosis of delayed cerebral ischemia after subarachnoid hemorrhage ↗</a></h4><p>Definitions, mechanisms and monitoring · Compare clinical change, vessel narrowing, perfusion and EEG. Large artery narrowing explains only part of the syndrome.</p></div></div><div class="ref" id="r4"><span class="refn">04</span><div><b>Zhong and colleagues · 2021</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8466732/" target="_blank" rel="noopener noreferrer">Monitoring methods for cerebral blood oxygen saturation ↗</a></h4><p>Methods · Oxygen content equation with saturation as a fraction, hemoglobin capacity and dissolved oxygen. Keep dL and mL distinct.</p></div></div><div class="ref" id="r5"><span class="refn">05</span><div><b>Kety and Schmidt · 1948</b><h4><a href="https://www.jci.org/articles/view/101994" target="_blank" rel="noopener noreferrer">The nitrous oxide method for quantitative determination of cerebral blood flow in man ↗</a></h4><p>Human methods paper · Derivation and cerebral oxygen consumption calculations. Arterial and jugular sampling describe global exchange.</p></div></div><div class="ref" id="r6"><span class="refn">06</span><div><b>Attwell and Laughlin · 2001</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/11598490/" target="_blank" rel="noopener noreferrer">An energy budget for signaling in gray matter ↗</a></h4><p>Model · Abstract and allocation of energy to neuronal signaling. Estimates derived for rodent gray matter. Individual energy fractions depend on the model.</p></div></div><div class="ref" id="r7"><span class="refn">07</span><div><b>Zhang, Yin, Li and Gao · 2020</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7786846/" target="_blank" rel="noopener noreferrer">Measurement of CMRO₂ and its relationship with CBF in hypoxia with an extended calibrated BOLD method ↗</a></h4><p>Methods and modeling · Compare blood oxygen content, flow and extraction. Estimating oxygen use requires assumptions beyond measuring arterial saturation.</p></div></div><div class="ref" id="r8"><span class="refn">08</span><div><b>Baron and colleagues · 1981</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/6976022/" target="_blank" rel="noopener noreferrer">Reversal of focal misery perfusion by extracranial–intracranial bypass ↗</a></h4><p>Human PET case · Abstract. Regional low flow relative to oxygen metabolism motivated the term. A physiologic observation cannot establish a surgical indication.</p></div></div><div class="ref" id="r9"><span class="refn">09</span><div><b>Astrup and colleagues · 1977</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/13521/" target="_blank" rel="noopener noreferrer">Cortical evoked potential and extracellular K+ and H+ at critical levels of brain ischemia ↗</a></h4><p>Baboon cortex · Abstract, simultaneous microelectrode measurements. The evoked response and massive potassium release had distinct flow thresholds. The potassium estimate was particularly variable.</p></div></div><div class="ref" id="r10"><span class="refn">10</span><div><b>Jones and colleagues · 1981</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/7241187/" target="_blank" rel="noopener noreferrer">Thresholds of focal cerebral ischemia in awake monkeys ↗</a></h4><p>Reversible arterial occlusion · Abstract, durations and local flow results. Motor deficit and irreversible histological damage were different endpoints.</p></div></div><div class="ref" id="r11"><span class="refn">11</span><div><b>Dhar and colleagues · 2009</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/19628806/" target="_blank" rel="noopener noreferrer">Red cell transfusion increases cerebral oxygen delivery in anemic patients with SAH ↗</a></h4><p>Before-and-after oxygen-15 PET in eight patients. Metabolism stayed stable. No control group or functional efficacy endpoint. Full text checked selectively. Results by region. Eight participants contributed multiple regions, so regions and patients have different denominators. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2742367/" target="_blank" rel="noopener noreferrer">Full text at PMC ↗</a></p></div></div><div class="ref" id="r12"><span class="refn">12</span><div><b>English and colleagues · SAHARA · 2025</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/39655786/" target="_blank" rel="noopener noreferrer">Liberal or restrictive transfusion in aneurysmal subarachnoid hemorrhage ↗</a></h4><p>Randomized trial · Methods and primary result. Mandatory versus optional transfusion, 725 evaluable at 12 months. The confidence interval includes benefit and harm.</p></div></div><div class="ref" id="r13"><span class="refn">13</span><div><b>Taccone and colleagues · TRAIN · 2024</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/39382241/" target="_blank" rel="noopener noreferrer">Restrictive vs liberal transfusion strategy in acute brain injury ↗</a></h4><p>Randomized trial · Interventions and primary results. Mixed diagnoses, 806 evaluable at 180 days. The higher trigger was below 9, not 10. The correction fixes an author name. <a href="https://doi.org/10.1001/jama.2025.1719" target="_blank" rel="noopener noreferrer">Published correction ↗</a></p></div></div><div class="ref" id="r14"><span class="refn">14</span><div><b>TRAIN investigators · 2025</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/39920710/" target="_blank" rel="noopener noreferrer">Transfusion in the subarachnoid hemorrhage subgroup ↗</a></h4><p>Secondary analysis · Results for 188 evaluable patients. Compare the unadjusted estimate, adjusted model and cerebral ischemia outcome. These patients are also in TRAIN.</p></div></div><div class="ref" id="r15"><span class="refn">15</span><div><b>Turgeon and colleagues · HEMOTION · 2024</b><h4><a href="https://www.nejm.org/doi/10.1056/NEJMoa2404360" target="_blank" rel="noopener noreferrer">Transfusion strategy in traumatic brain injury ↗</a></h4><p>Randomized trial · Methods and results. Traumatic injury, six-month prognosis-adjusted outcome. The adjusted difference is reported as restrictive minus liberal.</p></div></div><div class="ref" id="r16"><span class="refn">16</span><div><b>Pinedo-Avila and colleagues · 2026</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/42159368/" target="_blank" rel="noopener noreferrer">Approaches to guide red blood cell transfusion in subarachnoid hemorrhage ↗</a></h4><p>Systematic review and meta-analysis · Results for neurological outcomes and new cerebral ischemia. Different protocols and outcomes were pooled. The interval for neurological outcome includes no effect.</p></div></div><div class="ref" id="r17"><span class="refn">17</span><div><b>Brain oxygen monitoring review · 2023</b><h4><a href="https://pubmed.ncbi.nlm.nih.gov/36802011/" target="_blank" rel="noopener noreferrer">Brain tissue oxygen pressure monitoring in subarachnoid hemorrhage ↗</a></h4><p>Scoping review · Probe position and clinical interpretation. Tissue oxygen tension describes a local environment and depends on placement.</p></div></div><div class="ref" id="r18"><span class="refn">18</span><div><b>PET imaging review · 2020</b><h4><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7554831/" target="_blank" rel="noopener noreferrer">PET imaging for oxidative stress and mitochondrial dysfunction ↗</a></h4><p>Figure 5 · Compare the oxygen-15 flow and extraction images in major arterial occlusive disease. The image is a physiologic illustration from a different disease setting.</p></div></div></div></section>
+
+<div class="sourcefoot">Fictional teaching case. Original diagrams and models are educational illustrations. See individual captions for data and image credits. Clinician review pending.</div>
+
+    <div class="end flex"><a href="#top">↑ Back to the top</a><span>1 January 2027 · <a href="../../evidence-review/">Review policy</a></span></div>
+   </article>
+ </div>
+</main>
+<dialog id="source" aria-label="Source note"><div class="dhead flex"><b>Source note</b><button type="button" class="close" aria-label="Close source">×</button></div><div id="note"></div><a id="see" href="#sources">Jump to annotated references ↓</a></dialog>
+<dialog id="zoom" aria-label="Enlarged image"><div class="dhead flex"><b id="imgname"></b><button type="button" class="close" aria-label="Close image">×</button></div><button type="button" id="bigimg" aria-label="Close image"><img alt=""></button><div id="piccredit"></div></dialog>
+
+<script src="../../javascripts/physiology.js"></script>
+
+<script src="../../javascripts/study-reader.js"></script>
+</body></html>

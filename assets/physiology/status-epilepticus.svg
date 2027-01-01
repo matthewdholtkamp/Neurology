@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="960" height="660" role="img">
+<title>Operational time points for ongoing tonic–clonic seizures</title>
+<defs><radialGradient id="glow"><stop stop-color="#173953"/><stop offset="1" stop-color="#050b15"/></radialGradient>
+<linearGradient id="wrap" x2="0" y2="1"><stop stop-color="#aae7d9"/><stop offset=".36" stop-color="#2f9b9c"/><stop offset="1" stop-color="#14586f"/></linearGradient>
+<marker id="tip" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5 0 5Z" fill="#ffe19b"/></marker></defs>
+<style>text{fill:#f0f4ff;font:500 22px Helvetica,Arial,sans-serif}.a{fill:#76e3d1}.b{fill:#ffa283}.c{fill:#ffe19b}.guide{fill:none;stroke:#a2b2c8;stroke-width:1.5}.blue{fill:none;stroke:#66dace;stroke-width:4}.red{fill:none;stroke:#ff966f;stroke-width:4}.arrow{fill:none;stroke:#ffe19b;stroke-width:3;marker-end:url(#tip)}</style>
+<rect width="640" height="440" fill="url(#glow)"/>
+<text x="52" y="61" class="a">Continuous tonic–clonic activity</text>
+<path class="guide" d="M52 122H590M52 280H590"/><path class="blue" d="M52 122H135"/><path class="red" d="M52 280H550"/>
+<path class="guide" d="M52 113v18M52 272v18"/><text x="45" y="326">0</text><path class="guide" d="M135 113v18M135 272v18"/><text x="128" y="326">5</text><path class="guide" d="M218 113v18M218 272v18"/><text x="211" y="326">10</text><path class="guide" d="M301 113v18M301 272v18"/><text x="294" y="326">15</text><path class="guide" d="M384 113v18M384 272v18"/><text x="377" y="326">20</text><path class="guide" d="M467 113v18M467 272v18"/><text x="460" y="326">25</text><path class="guide" d="M550 113v18M550 272v18"/><text x="543" y="326">30</text>
+<circle cx="135" cy="122" r="10" fill="#7de5d7"/><circle cx="550" cy="280" r="10" fill="#ffad87"/><text x="115" y="170" class="a">t₁ · 5 min</text><text x="115" y="203">Treatment threshold</text><text x="425" y="246" class="b">t₂ · 30 min</text><text x="52" y="388">Minutes since onset</text>
+</svg>

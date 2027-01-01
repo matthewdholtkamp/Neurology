@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="660" viewBox="0 0 820 660" role="img" aria-labelledby="name desc">
+<title id="name">The horizontal vestibulo-ocular reflex</title>
+<desc id="desc">Start at the right horizontal canal. A rightward head turn excites left abducens via right vestibular nuclei. Left abducens motor neurons activate the left lateral rectus. Internuclear neurons activate right oculomotor neurons for the right medial rectus. Both eyes look left relative to the head.</desc>
+<defs>
+  <marker id="green" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path fill="#087963" d="M0 0 6 3 0 6Z"/></marker>
+  <marker id="copper" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path fill="#b14620" d="M0 0 6 3 0 6Z"/></marker>
+  <g id="eye"><path fill="#fff" stroke="#244159" stroke-width="3" d="M-67 0Q0-68 67 0Q0 68-67 0Z"/><circle cx="-21" r="24" fill="#0a8177"/><circle cx="-21" r="12" fill="#102b40"/><circle cx="-27" cy="-6" r="4" fill="#fff"/></g>
+</defs>
+<rect width="820" height="660" fill="#f6f9fb" rx="20"/>
+<path d="M410 77V581" stroke="#a4bac7" stroke-width="2" stroke-dasharray="6 7"/>
+<use href="#eye" x="196" y="114"/><use href="#eye" x="624" y="114"/>
+<g stroke="#087963" stroke-width="5" fill="none" marker-end="url(#green)">
+  <path d="M286 54H115"/><path d="M720 54H549"/>
+  <path d="M624 534V489"/><path d="M515 450H352"/><path d="M196 414V244"/><path d="M196 180V157"/><path d="M624 180V157"/>
+  <path d="M104 605H329"/>
+</g>
+<path d="M268 416V362Q268 329 303 329H525Q548 329 548 304" fill="none" stroke="#b14620" stroke-width="5" marker-end="url(#copper)"/>
+<path d="M624 260V244" fill="none" stroke="#b14620" stroke-width="5" marker-end="url(#copper)"/>
+<g stroke-width="2" fill="#e0f3ec" stroke="#087963">
+ <rect x="46" y="181" width="300" height="56" rx="10"/>
+ <rect x="474" y="181" width="300" height="56" rx="10"/>
+ <rect x="46" y="418" width="300" height="65" rx="10"/>
+ <rect x="474" y="418" width="300" height="65" rx="10"/>
+ <rect x="474" y="535" width="300" height="102" rx="10"/>
+ <rect x="474" y="262" width="300" height="40" rx="10" stroke="#b14620" fill="#feece3"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="23" fill="#153447" text-anchor="middle">
+ <text x="196" y="32">Left eye</text><text x="624" y="32">Right eye</text>
+ <text x="196" y="218">Left lateral rectus</text><text x="624" y="218">Right medial rectus</text>
+ <text x="624" y="290" fill="#8b3515">4 · Right III nucleus</text>
+ <text x="196" y="458">3 · Left VI nucleus</text><text x="624" y="444">2 · Right vestibular</text><text x="624" y="470">nuclei</text>
+ <text x="624" y="578">1 · Right horizontal</text><text x="624" y="608">canal fires more</text>
+ <text x="215" y="566" fill="#087963">Turn head right</text>
+ <text x="435" y="365" fill="#8b3515" font-size="21">Cross back via MLF</text>
+ <text x="411" y="514" fill="#087963" font-size="21">Cross to left VI</text>
+ <text x="125" y="311" font-size="20">Motor</text><text x="125" y="335" font-size="20">output</text>
+</g></svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>The first seconds in darkness</title><desc>The right pupil widens in darkness while the left pupil lags behind it.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<text x="158" y="45" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Patient’s R</text>
+<text x="442" y="45" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Patient’s L</text>
+<path d="M51 137q107 -101 214 0q-107 90 -214 0Z" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#c3d6d9" />
+<circle cx="158" cy="137" r="44" fill="url(#iris)" stroke="none" stroke-width="2"/>
+<circle cx="158" cy="137" r="17" fill="#020a12" stroke="none" stroke-width="2"/>
+<circle cx="143" cy="120" r="5" fill="#edffff" stroke="none" stroke-width="2"/>
+<text x="158" y="224" text-anchor="middle" fill="#7ce1d1" font-size="24" font-weight="600" font-family="Helvetica,Arial,sans-serif">3 mm</text>
+<path d="M335 137q107 -101 214 0q-107 90 -214 0Z" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#c3d6d9" />
+<circle cx="442" cy="137" r="44" fill="url(#iris)" stroke="none" stroke-width="2"/>
+<circle cx="442" cy="137" r="14" fill="#020a12" stroke="none" stroke-width="2"/>
+<circle cx="427" cy="120" r="5" fill="#edffff" stroke="none" stroke-width="2"/>
+<text x="442" y="224" text-anchor="middle" fill="#7ce1d1" font-size="24" font-weight="600" font-family="Helvetica,Arial,sans-serif">2.5 mm</text>
+<text x="300" y="76" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Bright</text>
+<path d="M51 336q107 -101 214 0q-107 90 -214 0Z" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#c3d6d9" />
+<circle cx="158" cy="336" r="44" fill="url(#iris)" stroke="none" stroke-width="2"/>
+<circle cx="158" cy="336" r="34" fill="#020a12" stroke="none" stroke-width="2"/>
+<circle cx="143" cy="319" r="5" fill="#edffff" stroke="none" stroke-width="2"/>
+<text x="158" y="423" text-anchor="middle" fill="#7ce1d1" font-size="24" font-weight="600" font-family="Helvetica,Arial,sans-serif">6 mm</text>
+<path d="M335 336q107 -101 214 0q-107 90 -214 0Z" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#c3d6d9" />
+<circle cx="442" cy="336" r="44" fill="url(#iris)" stroke="none" stroke-width="2"/>
+<circle cx="442" cy="336" r="17" fill="#020a12" stroke="none" stroke-width="2"/>
+<circle cx="427" cy="319" r="5" fill="#edffff" stroke="none" stroke-width="2"/>
+<text x="442" y="423" text-anchor="middle" fill="#ff9e80" font-size="24" font-weight="600" font-family="Helvetica,Arial,sans-serif">3 mm</text>
+<text x="300" y="275" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Dark · 5 s</text>
+<path d="M50 255H550" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+</svg>

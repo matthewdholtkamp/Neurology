@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>Three routes through the basal ganglia</title><desc>Direct, indirect and hyperdirect pathways converge on inhibitory output to the thalamus.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<rect x="211" y="19" width="178" height="46" rx="12" fill="#142d42"/>
+<text x="300.0" y="50" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Cortex</text>
+<rect x="40" y="128" width="156" height="46" rx="12" fill="#142d42"/>
+<text x="118.0" y="159" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Striatum</text>
+<rect x="45" y="243" width="145" height="46" rx="12" fill="#142d42"/>
+<text x="117.5" y="274" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">GPe</text>
+<rect x="406" y="243" width="145" height="46" rx="12" fill="#142d42"/>
+<text x="478.5" y="274" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">STN</text>
+<rect x="218" y="323" width="164" height="46" rx="12" fill="#142d42"/>
+<text x="300.0" y="354" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">GPi</text>
+<rect x="218" y="417" width="164" height="46" rx="12" fill="#142d42"/>
+<text x="300.0" y="448" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Thalamus</text>
+<path d="M239 65L117 119" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<path d="M363 65Q477 84 477 234" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<path d="M110 174V231M98 231H122M191 266H395M395 254V278M178 174L264 309M251 315L277 301M300 369V404M288 404H312" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M483 290L394 343" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<text x="319" y="126" text-anchor="middle" fill="#7ce1d1" font-size="17" font-weight="600" font-family="Helvetica,Arial,sans-serif">Hyperdirect</text>
+<text x="309" y="208" text-anchor="middle" fill="#ff9e80" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Direct</text>
+<text x="310" y="290" text-anchor="middle" fill="#ff9e80" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Indirect</text>
+<text x="102" y="401" text-anchor="middle" fill="#ff9e80" font-size="20" font-weight="600" font-family="Helvetica,Arial,sans-serif">⊣ inhibits</text>
+<text x="495" y="401" text-anchor="middle" fill="#7ce1d1" font-size="20" font-weight="600" font-family="Helvetica,Arial,sans-serif">→ excites</text>
+</svg>

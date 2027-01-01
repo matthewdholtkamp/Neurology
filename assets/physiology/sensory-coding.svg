@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>Two routes from the same hand</title><desc>Light touch and position inputs can ascend in the dorsal column before crossing in the medulla. The pain and temperature pathway crosses near the level of entry.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<rect x="54" y="28" width="172" height="46" rx="12" fill="#142d42"/>
+<text x="140.0" y="59" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Position</text>
+<rect x="244" y="28" width="286" height="46" rx="12" fill="#142d42"/>
+<text x="387.0" y="59" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Pain / temperature</text>
+<path d="M252 60H246Q232 60 232 74V82" stroke="#ff9e80" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="203" y="98" width="194" height="293" rx="45" fill="#142d42"/>
+<path d="M300 105V391" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<path d="M504 396H350V195Q350 183 340 183H152Q140 183 140 170V92" stroke="#7ce1d1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<path d="M504 420H379V311H232V92" stroke="#ff9e80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
+<circle cx="350" cy="193" r="14" fill="#0c1c2b" stroke="#7ce1d1" stroke-width="1"/>
+<circle cx="350" cy="193" r="7" fill="#7ce1d1" stroke="none" stroke-width="2"/>
+<circle cx="379" cy="311" r="14" fill="#0c1c2b" stroke="#ff9e80" stroke-width="1"/>
+<circle cx="379" cy="311" r="7" fill="#ff9e80" stroke="none" stroke-width="2"/>
+<text x="117" y="183" text-anchor="end" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Medulla</text>
+<text x="184" y="310" text-anchor="end" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Cord</text>
+<text x="443" y="450" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Right hand</text>
+<text x="241" y="450" text-anchor="middle" fill="#80a3be" font-size="18" font-weight="600" font-family="Helvetica,Arial,sans-serif">Left</text>
+<text x="422" y="161" text-anchor="start" fill="#7ce1d1" font-size="20" font-weight="600" font-family="Helvetica,Arial,sans-serif">Higher</text>
+<text x="422" y="188" text-anchor="start" fill="#7ce1d1" font-size="20" font-weight="600" font-family="Helvetica,Arial,sans-serif">crossing</text>
+<text x="419" y="284" text-anchor="start" fill="#ff9e80" font-size="20" font-weight="600" font-family="Helvetica,Arial,sans-serif">Earlier</text>
+<text x="419" y="311" text-anchor="start" fill="#ff9e80" font-size="20" font-weight="600" font-family="Helvetica,Arial,sans-serif">crossing</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="900" height="720" role="img">
+<title>The pyramidal crossing</title><desc>Two descending limb pathways converge and cross in the lower medulla before continuing down opposite sides of the cord.</desc>
+<defs><radialGradient id="bg"><stop stop-color="#17364c"/><stop offset="1" stop-color="#07111e"/></radialGradient><radialGradient id="iris"><stop stop-color="#0b2335"/><stop offset=".84" stop-color="#52a9a3"/><stop offset="1" stop-color="#174453"/></radialGradient><marker id="ice" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#7ce1d1"/></marker>
+<marker id="fire" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff9e80"/></marker>
+</defs>
+<rect x="0" y="0" width="600" height="480" rx="0" fill="url(#bg)"/>
+<path d="M294 49Q251 28 234 51Q184 31 170 76Q123 81 129 127Q102 145 134 180Q121 221 164 230Q190 268 226 245Q257 269 289 235L300 190L311 235Q343 269 374 245Q410 268 436 230Q479 221 466 180Q498 145 471 127Q477 81 430 76Q416 31 366 51Q349 28 306 49L300 168Z" stroke="#80a3be" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#142d42" />
+<g transform="translate(0 0) scale(1 1)">
+<path d="M170 76q9 20 32 16t22 30m10-71q-17 36 14 44t19 34m-138-2q25-19 40 12t33 10m-68 31q44-14 41 31m51 34q-11-36 32-45m-64 35q-15-43 13-51t28-30" stroke="#40637d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<g transform="translate(600 0) scale(-1 1)">
+<path d="M170 76q9 20 32 16t22 30m10-71q-17 36 14 44t19 34m-138-2q25-19 40 12t33 10m-68 31q44-14 41 31m51 34q-11-36 32-45m-64 35q-15-43 13-51t28-30" stroke="#40637d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<path d="M220 89Q249 187 269 247" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M182 127Q249 187 269 247" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M152 157Q249 187 269 247" stroke="#7ce1d1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M269 247L269 297Q269 315 300 340T334 389V446" stroke="#7ce1d1" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#ice)"/>
+<path d="M380 89Q351 187 331 247" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M418 127Q351 187 331 247" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M448 157Q351 187 331 247" stroke="#ff9e80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M331 247L331 297Q331 315 300 340T266 389V446" stroke="#ff9e80" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#fire)"/>
+<text x="107" y="65" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Left</text>
+<text x="493" y="65" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Right</text>
+<text x="137" y="292" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Pons</text>
+<path d="M174 286H249" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<text x="444" y="346" text-anchor="middle" fill="#c8dfed" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Crossing</text>
+<path d="M348 340H391" stroke="#80a3be" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 8"/>
+<text x="147" y="431" text-anchor="middle" fill="#ff9e80" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Left cord</text>
+<text x="456" y="431" text-anchor="middle" fill="#7ce1d1" font-size="21" font-weight="600" font-family="Helvetica,Arial,sans-serif">Right cord</text>
+</svg>
