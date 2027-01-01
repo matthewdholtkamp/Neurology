@@ -3,14 +3,14 @@ title: "How the brain constructs sensation"
 description: "“He feels me touching his hand. Why does he keep dropping the keys?” Detection, position and object recognition can part company in a single hand."
 template: "physiology.html"
 number: "21"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "How the brain constructs sensation"
 minutes: 22
 diagram: "sensory-coding"
 alt: "Light touch and position inputs can ascend in the dorsal column before crossing in the medulla. The pain and temperature pathway crosses near the level of entry."
 caption: "Two routes from the same hand"
 aliases: ["Two routes from the same hand"]
-guides: {"Acute stroke evaluation": "stroke/#acute-stroke-checklist-what-i-want-done-in-order"}
+guides: {"Sensory exam": "presentation/peripheral-neuropathy/", "Acute stroke evaluation": "stroke/#acute-stroke-checklist-what-i-want-done-in-order"}
 study_sections:
   - {"id": "call", "label": "The keys", "short": "Start", "group": "At the bedside"}
   - {"id": "signal", "label": "Three tasks", "short": "Exam"}
@@ -30,7 +30,7 @@ study_sections:
 
 **Activate the stroke pathway now.** At 7:12 a locksmith drops his keys twice. By 7:18 he cannot line one up with a lock unless he watches his right hand. Establish last known well, glucose, current deficits and baseline function. Get emergency imaging underway while you ask what the hand can still do. Sudden loss of a useful hand deserves a disability assessment even when the stroke scale has very little to say. [@1,2]
 
-In Bed 21 his grip is excellent. The intern brushes both palms in turn and gets two perfectly reasonable yeses. The chart acquires the phrase “sensation intact.”
+The locksmith has excellent grip strength. The intern brushes both palms in turn and gets two perfectly reasonable yeses. The chart acquires the phrase “sensation intact.”
 
 The patient would like to appeal.
 
@@ -193,6 +193,8 @@ The timing is clinically informative. It is also essential to treatment assessme
 </details>
 
 ## Two pins and an accidental hint {#limit}
+
+Blindfold the locksmith and offer him a choice of one key or two. If you press twice as hard with two, he can get every answer right by judging force. You have just demonstrated your own consistency.
 
 You can sometimes tell two points from one using the overall intensity or quality of contact even when you cannot resolve their separation. Tong and colleagues compared that conventional task with reporting the orientation of a pair of points. Asking whether the pair runs along or across the finger keeps two contacts present in both choices. The test becomes harder to pass using an unintended cue. [@7]
 

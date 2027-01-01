@@ -3,7 +3,7 @@ title: "Aphasia and the machinery of language"
 description: "“She understands everything. Why can’t she get the words out?” One key, two ways to ask for it and a sentence nobody checked."
 template: "physiology.html"
 number: "33"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Aphasia and the machinery of language"
 minutes: 24
 diagram: "aphasia"
@@ -32,7 +32,7 @@ study_sections:
 
 **Treat the sudden loss of language as a stroke emergency.** Activate the stroke team, establish last known well, check glucose and stabilize immediate threats. Get emergency imaging through the acute pathway. Describe what she can no longer communicate and why that matters for her usual life. Do not wait for a high total score, a tidy aphasia subtype or a speech evaluation to start this process. [@1,2]
 
-At 09:10 the woman in Bed 33 dictated a grocery list to her husband. At 09:18 she could only get out “I need the… the… you know.” She was holding the car key. She normally runs the front desk at a dental office. Her husband says she understands everything. He knows this because he asked whether she could understand him and she nodded.
+At 09:10 a woman dictated a grocery list to her husband. At 09:18 she could only get out “I need the… the… you know.” She was holding the car key. She normally runs the front desk at a dental office. Her husband says she understands everything. He knows this because he asked whether she could understand him and she nodded.
 
 He is an excellent witness to a change. We are going to need a slightly better experiment for comprehension.
 
@@ -88,7 +88,7 @@ Listen to a substitution. A person may produce a clean, well-formed sound in the
 
 Ask for connected speech, repeated attempts at the same item and a change in word length. Examine the face, palate, voice and tongue. Compare writing and comprehension if the patient can use those channels. Inconsistent performance alone cannot sort the diagnoses. Coexisting aphasia and a motor speech disorder are common enough to make forced choices unhelpful.
 
-In Bed 33 the words she repeats sound clear. Her descriptions of use are intelligible. She cannot freely produce the same nouns. That combination moves our working explanation toward retrieval and away from a severe uniform weakness of the articulators. It leaves room for a milder accompanying disorder.
+On repeat testing the words she repeats sound clear. Her descriptions of use are intelligible. She cannot freely produce the same nouns. That combination moves our working explanation toward retrieval and away from a severe uniform weakness of the articulators. It leaves room for a milder accompanying disorder.
 
 </details>
 
@@ -118,6 +118,8 @@ The paper also examined directed statistical relationships among recordings. If 
 </details>
 
 ## Why did the stroke score miss her? {#measurement}
+
+Instead of writing “language better,” save one failed sentence and the cue, if any, that got it out. Tomorrow’s examiner can ask her to try again. A noun supplied by a helpful resident belongs on the resident’s score sheet.
 
 The stroke examiner has to describe severity quickly across multiple neurologic domains. A language assessment can spend its entire budget of time on naming, sentence structure, comprehension, reading, writing and repetition. Disagreement between them ought to surprise us about as much as a measuring tape failing to report the temperature. It still helps to know which errors occurred. [@3,4,5]
 
@@ -167,7 +169,7 @@ Imagine a teaching dataset of 100 people. Forty have damage to both regions. Fif
 
 Add imprecision in defining the edge of the infarct or variability in the tract’s location across individuals. Moving the classification of one of those five cases could change your answer substantially. A large total sample and a beautiful overlap map cannot guarantee that the specific comparison of interest has adequate support.
 
-Go to Figure 3 of the same paper and look at the distribution of regional damage in the comparison groups. Ask which groups permit the cortical and white matter contributions to be examined separately. In Bed 33 I want to know what the lesion includes, what tissue around it is still dysfunctional and what she can do now. There is no useful acute decision that depends on assigning honorary ownership of the key to one gyrus.
+Go to Figure 3 of the same paper and look at the distribution of regional damage in the comparison groups. Ask which groups permit the cortical and white matter contributions to be examined separately. For this woman I want to know what the lesion includes, what tissue around it is still dysfunctional and what she can do now. There is no useful acute decision that depends on assigning honorary ownership of the key to one gyrus.
 
 </details>
 
@@ -202,7 +204,7 @@ A Cochrane review found benefits of speech and language therapy compared with no
 
 The interval around the estimated difference includes benefit and harm. There was no demonstrated advantage for that early increase in intensity over the comparator. The trial leaves intact a great deal of useful work, including assessment, helping her communicate basic needs, educating staff and setting up an individual therapy plan. [@13,15]
 
-By contrast, a German trial enrolled people aged 70 or younger who had been living with aphasia for at least six months. Participants received at least ten hours per week of intensive treatment for three weeks or more, or had intensive treatment deferred for three weeks. The investigators tested change in verbal communication in everyday scenarios. That comparison favored treatment. Change the stage, the control and the endpoint and you have changed the question. [@16]
+A German trial asked a different question in chronic poststroke aphasia. Patients assigned to intensive therapy improved more in everyday verbal communication than those whose intensive therapy was deferred. That result cannot tell us how many hours of therapy to prescribe in the first days after a stroke. [@16]
 
 <details class="dig" markdown="1">
 <summary>Could we get better communication without treating her language system at all?</summary>

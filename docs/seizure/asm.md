@@ -37,11 +37,25 @@ monotherapy first.
     - **Generalized epilepsy → valproate** (most effective) — but **not** in anyone who could become
       pregnant → **lamotrigine or levetiracetam** (levetiracetam preferred over lamotrigine in **JME**).
 
+## Levetiracetam and kidney function { #renal-levetiracetam }
+
+**Adult maintenance only · immediate-release oral Keppra.** For ongoing convulsive status use the [emergency pathway](index.md#status-epilepticus-the-timed-escalation-ladder-the-code). Check the formulation, indication, last dose, current renal trend and dialysis schedule before prescribing.
+
+| Creatinine clearance adjusted to 1.73 m² (mL/min/1.73 m²) | Oral dose per administration | Interval |
+|---|---|---|
+| Above 80 | 500–1,500 mg | Every 12 hours |
+| 50–80 | 500–1,000 mg | Every 12 hours |
+| 30–50 | 250–750 mg | Every 12 hours |
+| Below 30, without dialysis | 250–500 mg | Every 12 hours |
+| End-stage disease on intermittent hemodialysis | 500–1,000 mg | Every 24 hours, plus 250–500 mg after dialysis |
+
+Use the clearance calculation and body surface area adjustment in [prescribing information, Table 1](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ca9df05-a506-4ec8-a4fe-320f1219ab21). Both printed ranges include 50. Confirm a boundary value, changing renal function or alternative dialysis modality with pharmacy. Recheck the regimen as clearance changes and ask about sedation, behavior and seizure control. Document when the next dose and any supplement are due.
+
 ## The working formulary
 
 | ASM | Spectrum | Mechanism | Typical adult maintenance | Watch for / monitoring | Enzyme effect |
 |---|---|---|---|---|---|
-| **Levetiracetam** | Broad | SV2A | 500–1500 mg BID | **Irritability/mood/psychosis**; renal dose | None (clean) |
+| **Levetiracetam** | Broad | SV2A | 500–1500 mg BID | **Irritability/mood/psychosis** · [renal dosing](#renal-levetiracetam) | None (clean) |
 | **Brivaracetam** | Labeled for focal seizures; generalized use off-label | SV2A (higher affinity) | 25–100 mg BID | Fewer behavioral AEs than LEV; **don't co-prescribe with LEV** (shared target); useful **switch from LEV ~10:1–15:1, no titration** | Minimal |
 | **Lamotrigine** | Broad | Na-channel + others | 100–200 mg BID (titrate **slowly**) | **Rash/SJS** (fast titration/valproate); **cardiac-conduction/arrhythmia warning in relevant heart disease**; **may worsen myoclonus in JME (~4–8%)**; low-risk in pregnancy | None (UGT; valproate ↑ it, inducers ↓ it) |
 | **Valproate** | Broad | Multiple (GABA, etc.) | 500–1500 mg/day (÷) | **Teratogen**, hepatotoxicity, **hyperammonemia**, pancreatitis, tremor, weight, thrombocytopenia | **Inhibitor** (↑ lamotrigine) |

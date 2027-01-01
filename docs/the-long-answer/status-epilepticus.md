@@ -2,7 +2,7 @@
 title: "Who decided five minutes is status epilepticus?"
 description: "“Do we have to wait for the IV?” Why an injection in the thigh can beat an IV drug that works faster, and which clock to watch once the jerking stops."
 template: "physiology.html"
-updated: "30 December 2026"
+updated: "1 January 2027"
 number: "09"
 headline: "The five-minute rule"
 minutes: 22
@@ -156,6 +156,16 @@ What about receptors exposed to lower transmitter concentrations outside the imm
 
 The local timing matters. A brief inhibitory conductance arriving with a synchronized excitatory volley may determine whether neighboring principal cells cross threshold together. A similar amount of current distributed over the rest of the second need not prevent that volley. If you want the longer version of how a conductance can reduce the effect of a coincident input, [repeat the shunting experiment](seizure-dynamics.md#chloride). Then remember what the animal preparation cannot see. It has no idea whether a prehospital drug was ever delivered.
 
+### The IV was already in when the trial clock started
+
+One reason the route debate goes in circles is that two excellent questions have been assigned the same answer. Ask which drug works once it enters a vein. Now ask which drug will reach this patient first. Our nurse is still looking for the vein.
+
+In the 1998 Veterans Affairs trial, Treiman and colleagues compared four **intravenous** regimens. Their definition of success required the motor and electrical seizures to stop within 20 minutes of starting the infusion and stay stopped for the next 40. Waiting for access was outside that clock. The endpoint was an hour-long research observation, never a reason to delay escalation. [@20]
+
+In verified overt convulsive status, lorazepam outperformed phenytoin alone. The investigators could not show that it beat each of the other regimens. The overall comparison also depended on which patients entered the analysis. The distinction between confirmed overt status and everyone enrolled matters a great deal to the person who has to recognize status in the field. [@20]
+
+Keep the VA endpoint on the left side of the page. On the right write down the time someone first opens the rescue kit. Which side of the page contains the minutes the nurse is trying to save?
+
 ## How can the slower route win? {#route}
 
 A placebo-controlled paramedic trial reported termination by emergency department arrival in 59.1% with IV lorazepam versus 21.1% with placebo. The placebo group still had cardiorespiratory complications. Untreated convulsive status is itself a threat to ventilation. Treat promptly and have someone prepared to support breathing. [@11]
@@ -228,7 +238,7 @@ Compare the three study weights. Only the arithmetic is changing.
 
 **ESETT** enrolled patients with persistent or recurrent convulsions 5–30 minutes after their last adequate benzodiazepine treatment. That window defined who could enter the study. It didn’t test the best moment to start the next drug. Its endpoint required both absence of clinically apparent seizures and improved responsiveness at 60 minutes, without further antiseizure treatment. The trial was comparing drugs. It never assigned anyone to wait an hour with ongoing convulsions. [@13]
 
-The later age analysis drew from the same trial. Counting it as a second trial would give the same patients two votes. [@14]
+The later age analysis extended enrollment, mostly in children. It still included the original ESETT cohort. Counting it as an independent trial gives those patients two votes. [@14]
 
 {{outcomes}}
 
@@ -274,6 +284,14 @@ Report the motor stop time and the interval actually reviewed on EEG. Leave the 
 Recording begins at 01:35 in this case. The first reviewed EEG segment shows slowing without an ongoing seizure. He begins following commands. Continue surveillance as indicated and confirm cause-directed care, disposition and the first maintenance dose with the accepting team. A short reassuring segment can’t account for the rest of the night.
 
 <a class="continueCase firstCase" href="#callback">Give the handoff →</a>
+
+### What else was convulsing?
+
+Almost every skeletal muscle was getting a workout that nobody had ordered. The EEG may improve while the lungs and kidneys are having an entirely different evening. Keep reassessing airway, breathing, oxygenation, circulation and temperature as the seizure is treated. If oxygenation worsens, evaluate ventilation and pulmonary complications including aspiration and, less commonly, pulmonary edema. [@17,19,21]
+
+After prolonged intense contractions, muscle breakdown can release potassium and myoglobin. Check for muscle and renal injury when the duration or examination raises concern, and follow the abnormalities. The evidence on prolonged intensive care courses tells us what can go wrong. It cannot tell us the odds of each complication after this particular event. [@17,21]
+
+When handing him over, separate **last motor activity**, **current airway and ventilation**, and **electrical seizure status**. One time stamp cannot do all three jobs.
 
 ## “What times do you need?” {#callback}
 

@@ -15,6 +15,16 @@ column. For a recent atherosclerotic event, jump to [lipid treatment](#lipids).
     Everything else (glucose, weight, tobacco, diet, activity, AF detection) matters — but if you
     only nail three things, nail these.
 
+## First visit after ischemic stroke or TIA { #after-discharge }
+
+**New or recurrent focal symptoms?** Use the [acute stroke pathway](index.md) immediately, including when symptoms are resolving. For a prior bleed, review the [hemorrhage plan](intracerebral-hemorrhage.md) separately.
+
+1. **Close the diagnostic loop.** Review the discharge diagnosis, suspected mechanism and outstanding imaging, cardiac tests or rhythm monitoring. Name the person who will check each result and contact the patient.
+2. **Compare the bottles with the discharge list.** Confirm the indication, intended duration and stop date of each antithrombotic. Check bleeding, access, home pressures, tobacco and [lipid follow-up](#lipids). Resolve a conflicting plan with the stroke team before changing therapy.
+3. **Ask what still takes help.** Check swallowing, walking and falls, communication, cognition, mood and caregiver strain. Confirm rehabilitation and follow-up appointments. Document driving and work restrictions and the symptoms that should prompt an emergency call.
+
+[American Heart Association and American Stroke Association guidance on primary care after stroke](https://doi.org/10.1161/STR.0000000000000382)
+
 === "Primary prevention (no prior stroke/TIA)"
 
     **Who:** anyone without a prior stroke/TIA — the goal is to prevent the first one. Anchored to the

@@ -345,15 +345,15 @@ The call is over. Now there’s time to find out why the answer made sense.
 
 ### [The physiology of pain](pain-physiology.md)
 
-“His foot has a pulse. Why does his leg hurt this much?” The pulse answers a question about a large vessel. The muscle has a smaller problem.
+“His foot has a pulse. Why does his leg hurt this much?” Follow the pain from an injured muscle to the cord, then see how the brain changes the next signal. The surgical call comes first.
 
 [Read chapter 22 →](pain-physiology.md)
 
 - [The pulse](pain-physiology.md#call)
-- [Stretch pain](pain-physiology.md#signal)
-- [Perfusion](pain-physiology.md#mechanism)
-- [Thresholds](pain-physiology.md#evidence)
-- [Expectation](pain-physiology.md#limit)
+- [From muscle to cord](pain-physiology.md#signalpath)
+- [Why repetition hurts](pain-physiology.md#gain)
+- [Descending control](pain-physiology.md#brain)
+- [Compartment pressure](pain-physiology.md#evidence)
 - [The answer](pain-physiology.md#callback)
 
 ---

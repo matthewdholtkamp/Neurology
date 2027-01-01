@@ -3,7 +3,7 @@ title: "Frontotemporal degeneration and personality"
 description: "“His memory is fine. He’s just become an asshole.” His wife can date the change to a set of receipts. An excellent memory for the purchases is part of the problem."
 template: "physiology.html"
 number: "40"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Frontotemporal degeneration and personality"
 minutes: 25
 diagram: "frontotemporal-degeneration"
@@ -35,7 +35,7 @@ study_sections:
 
 His wife apologizes for the way she put it. She has spent the last eighteen months trying to explain what has happened to a man she has known for thirty years. The referral letter has translated her concerns into “memory loss.” She is beginning to wonder whether anyone has been listening.
 
-The man in Bed 40 remembers the name of the hardware store, the price of the drill, the date he bought it and the name of the cashier. He also remembers buying five identical drills there later the same day. Asked why he needed six, he tells you they were on sale.
+The man in the family meeting remembers the name of the hardware store, the price of the drill, the date he bought it and the name of the cashier. He also remembers buying five identical drills there later the same day. Asked why he needed six, he tells you they were on sale.
 
 [Frontotemporal dementia guide](../dementia/frontotemporal.md) · [Rapid progression](../dementia/rapidly-progressive.md) · [Return the call](#callback)
 
@@ -211,6 +211,8 @@ A high value can increase concern about an active neurological process in the ri
 </details>
 
 ## Can the same behavior come from Alzheimer disease? {#pathology}
+
+His wife wants to know what caused the change. The history describes a pattern of behavior. Imaging can tell us which parts of his brain have changed. Neither observation puts a particular protein under the microscope.
 
 There is a further inconvenience. Alzheimer pathology itself can present with prominent early behavioral change. In the published comparison below, both patients illustrate a behavioral Alzheimer phenotype. Before looking at the lower schematics, compare anterior and posterior involvement in the two upper panels. [@11]
 

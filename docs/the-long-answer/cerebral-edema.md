@@ -2,7 +2,7 @@
 title: "Cerebral edema and the blood–brain barrier"
 description: "“Should we get her sodium to 155 first?” A hemisphere is running out of room. Follow the water from a swollen cell to the operating room."
 template: "physiology.html"
-updated: "30 December 2026"
+updated: "1 January 2027"
 number: "03"
 headline: "Cerebral edema"
 minutes: 21
@@ -47,6 +47,8 @@ Those black spaces contained **cerebrospinal fluid (CSF)**. As tissue expands, s
 Compare the two right hemispheres by looking at the space around them. The patient’s right is on your left.
 
 {{reserve}}
+
+{{clinicalplate}}
 
 [Try the same exercise on the CT in Figure 1 of this separate published case](https://pmc.ncbi.nlm.nih.gov/articles/PMC5534693/). Start with the frontal horns. The compressed right frontal horn has been pushed all the way across the original midline. [@20]
 
@@ -176,7 +178,7 @@ The distinction matters for the drug question in bed 8. A mechanism worth testin
 <details markdown="1">
 <summary>A recent test of a very plausible mechanism</summary>
 
-The SUR1–TRPM4 channel can contribute to ionic swelling after injury. CHARM studied early IV glibenclamide in large hemispheric infarction. Its primary analysis in adults aged 18–70 did not demonstrate a better distribution of disability at 90 days. The trial ended early, limiting precision. It tested an ion channel intervention, separate from the aquaporin experiments. [@9,19]
+The SUR1–TRPM4 channel can contribute to ionic swelling after injury. CHARM studied early IV glibenclamide in large hemispheric infarction. Its primary analysis did not show better functional outcomes with treatment. The trial ended early, limiting precision. It tested an ion channel intervention, separate from the aquaporin experiments. [@9,19]
 
 </details>
 

@@ -2,7 +2,7 @@
 title: "The ischemic penumbra and collateral circulation"
 description: "“The core is 78 mL. Should I cancel the transfer?” An M1 occlusion, some very late contrast and a trial criterion still answering the phone years after enrollment closed."
 template: "physiology.html"
-updated: "30 December 2026"
+updated: "1 January 2027"
 number: "05"
 headline: "The ischemic penumbra"
 minutes: 22
@@ -122,6 +122,8 @@ DEFUSE 2 used **MR perfusion**. Higher ratios tracked with poorer collaterals an
 </details>
 
 ## What did the scanner actually measure? {#maps}
+
+**What did the scanner see?** If we could watch one piece of cortex during the scan, we would see contrast arrive, accumulate and wash out. Everything from there to the word *dead* on the transfer call requires an inference. Let’s find the first one.
 
 During **CT perfusion (CTP)** the scanner repeatedly samples tissue as iodinated contrast passes through. Each tiny volume of tissue supplies a curve of changing attenuation. A selected artery provides an estimate of the input arriving upstream. Software works backward from those curves to estimate what happened within tissue. [@9,10]
 

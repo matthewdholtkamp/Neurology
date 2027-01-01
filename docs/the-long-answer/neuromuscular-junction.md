@@ -3,7 +3,7 @@ title: "The neuromuscular junction and its remarkably small margin for error"
 description: "“She was fine this morning. Now she can barely swallow.” A single muscle fiber either fires or it doesn’t. How does a whole swallow fade?"
 template: "physiology.html"
 number: "19"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "The neuromuscular junction and its remarkably small margin for error"
 minutes: 23
 diagram: "neuromuscular-junction"
@@ -65,6 +65,10 @@ Divide the depolarization delivered by the depolarization required to reach thre
 
 In acetylcholine receptor (AChR) myasthenia fewer effective receptors reduce the response to a quantum. Structural injury can also impair conversion of local current into a spike. During repetitive activation a modest physiological fall in available transmitter now matters. Individual muscle fibers drop out at different times. Each failed spike is all-or-none. The sum of the successful ones fades quite gracefully. The swallow does not. [@3,4,9]
 
+**Safety factor = endplate depolarization ÷ (threshold voltage − resting voltage).** Both terms measure a change in voltage. Dividing by the absolute value of the resting potential would answer a different question. [@3,15]
+
+{{firing}}
+
 ### Which side of the fraction did the antibody change?
 
 Give the endplate an initial depolarization of 30 mV and ask it for 15. The margin is comfortable. Lose enough functional receptors to reduce the response to 21 mV. There is still room to spare. Now imagine that damage to the folded membrane has also taken away enough voltage-gated sodium channels to increase the depolarization required for a spike to 18 mV. The patient can still get a spike through on the first try. The ratio has gone from 2 to about 1.17 and the examiner has seen two entirely successful twitches. [@3,15,19]
@@ -110,6 +114,8 @@ The result depends on how many fibers were close to threshold in the first place
 </details>
 
 ## Counting receptors in 1973 {#evidence}
+
+The receptor count answers an anatomical question. The voltage recorded inside one muscle fiber answers the question her lunch raised. How much of a response can a nerve impulse still buy? Watch for the switch between human muscle and experimental animals in the evidence that follows. [@15]
 
 Fambrough and colleagues used radiolabeled alpha-bungarotoxin to estimate acetylcholine receptors at human neuromuscular junctions. Muscles from eight patients with typical myasthenia showed fewer receptor binding sites than those from five controls. The elegant step was finding something measurable on the muscle side of the gap. The assay could not report how well a particular patient would handle secretions after dinner. [@4]
 

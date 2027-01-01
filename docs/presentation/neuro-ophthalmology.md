@@ -35,6 +35,8 @@
     - **Eye protection:** start preservative-free lubricating drops during the day and lubricating ointment at bedtime if closure is impaired. Demonstrate gentle taping with the lid fully closed or use a moisture chamber. Eye pain, redness, photophobia or blurred vision needs prompt ophthalmology.
     - Antiviral monotherapy has no role in idiopathic Bell palsy. An adjunct can be discussed with selected patients. Vesicles or other evidence of zoster warrants a separate diagnosis and treatment plan.
 
+**The Long Answer** · [Which pupil is failing to move?](../the-long-answer/pupils.md)
+
 ## Disposition
 
 Send acute sight-threatening or vascular presentations for emergency workup. For uncomplicated Bell palsy, confirm that the patient can protect the eye, arrange follow-up, and reassess with any new neurologic findings or ocular symptoms. Refer for incomplete recovery at three months.
@@ -44,6 +46,8 @@ Send acute sight-threatening or vascular presentations for emergency workup. For
 
 !!! military "Military medicine"
     Document acuity, fields, diplopia in primary gaze, and ability to close the eye. Record onset and any injury for EPTS/LOD. Apply [profile, retention and MEB/IDES guidance](../military/deployability.md) and [destination-specific deployment standards](../military/deployment-medications.md). Refer flight and other vision-critical duties to the applicable authority.
+
+**The Long Answer** · [What does a missing half of the room localize?](../the-long-answer/visual-fields.md) · [Which eye is late and why?](../the-long-answer/diplopia.md)
 
 ## Discover
 

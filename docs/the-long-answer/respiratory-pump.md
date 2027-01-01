@@ -3,7 +3,7 @@ title: "Neuromuscular respiratory failure"
 description: "“His oxygen saturation is 98%. Why are you talking about intubating him?” Count the part of each breath that reaches functioning alveoli. Then listen to the cough."
 template: "physiology.html"
 number: "20"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Neuromuscular respiratory failure"
 minutes: 23
 diagram: "respiratory-pump"
@@ -58,6 +58,8 @@ Give our model a constant physiologic dead space of 150 mL per breath. Keep tota
 
 At steady state the CO₂ produced per minute has to leave in the effective alveolar ventilation. With constant production, **PaCO₂ varies approximately as 1/V̇A**. Start at 40 mm Hg with 4.2 L/min. Reducing effective ventilation to 2.4 L/min gives 40 × 4.2 ÷ 2.4 = **70 mm Hg** in the simplified steady state. The respiratory rate doubled. So did the number of times we ventilated the conducting airways. [@3,9]
 
+{{constant}}
+
 This calculation cannot predict his next blood gas. Production, dead space, perfusion, respiratory effort and CO₂ stores all change. Increased inspired oxygen can maintain alveolar oxygen tension even as CO₂ rises. Use blood gases to assess ventilation and pH. Capnography can help trend ventilation when the sample is reliable, but leaks and dead space can widen the gap between arterial and end-tidal CO₂. [@3,4,8,9]
 
 ### Rearrange the equation so the cost of each breath shows up
@@ -91,7 +93,7 @@ Keep providing oxygen when he needs it. Taking it away to unmask hypoventilation
 
 ## How much pressure buys a breath? {#pressure}
 
-What changed first in Bed 20? A weak pump can compensate for smaller breaths by speeding up. It may even maintain a normal arterial CO₂ for a while. The price is more muscle work per useful liter. The effort can become unsustainable before a blood sample advertises the failure. [@1,3,9,11]
+What changed first in our patient? A weak pump can compensate for smaller breaths by speeding up. It may even maintain a normal arterial CO₂ for a while. The price is more muscle work per useful liter. The effort can become unsustainable before a blood sample advertises the failure. [@1,3,9,11]
 
 {{load}}
 
@@ -159,6 +161,8 @@ In the small GBS trial, ten people in the early group and nine in the control gr
 There is a physiological reason the endpoint is complicated. Better alveolar ventilation can lower PaCO₂. It does not restore the coordinated sequence of glottic closure and pharyngeal movement that keeps secretions out of the lungs. Airway instrumentation introduces additional risks. Two plans can change the timing of ventilation and still produce similar counts of a complication with several causes. That is a reason to read the primary outcome literally and keep asking the bedside questions separately. [@1,7,11]
 
 ## What did the myasthenia studies actually measure? {#limit}
+
+Before borrowing a rule from the GBS cohort, ask which job he is losing first. An excellent effort through a mouthpiece lasts a few seconds. Clearing saliva is a full-time occupation.
 
 **The evidence in myasthenia is mixed.** In 1995 Rieder’s group tested serial vital capacity and two cutoffs, below 20 and below 13 mL/kg. None distinguished the four episodes that required ventilation from the six that didn’t. Those ten episodes belonged to just five people. [@6]
 

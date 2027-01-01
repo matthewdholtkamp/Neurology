@@ -144,6 +144,8 @@ testing **cannot bypass** hypothermia, the post-rewarming waiting period, or hig
 | **Radionuclide cerebral blood flow scan** (e.g., HMPAO — "hollow skull") | **Evoked potentials** (auditory, somatosensory) |
 | **Transcranial Doppler** — **adults only** (reverberating flow / systolic spikes) | **CTA, MRA, MRI** |
 
+**The Long Answer** · [Where can an arm movement originate?](../the-long-answer/neurologic-death.md)
+
 ## Special situations
 
 - **ECMO:** apnea testing on ECMO is addressed in the guideline's published correction. For

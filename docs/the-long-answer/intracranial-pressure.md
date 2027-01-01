@@ -2,7 +2,7 @@
 title: Intracranial pressure and the Monro–Kellie doctrine
 description: "A new fixed pupil with an ICP of 18. The history and mechanics of compensation, the limits of a single probe and three different questions about taking off the bone flap."
 template: intracranial-pressure.html
-updated: "30 December 2026"
+updated: "1 January 2027"
 aliases: [Monro Kellie, Monro-Kellie doctrine, Monro Kellie hypothesis, pressure volume curve, intracranial compliance]
 study_sections:
   - {id: call, label: The overnight call, short: ICU call, group: At the bedside}
@@ -182,6 +182,14 @@ A rising P2 relative to P1 can accompany reduced compensatory reserve. The peaks
 
 **At the bedside**, pull up the arterial waveform alongside the ICP trace. Compare with an earlier segment at similar blood pressure and ventilation. Check the signal and drainage state. A changing waveform warrants another look at the patient. It cannot select an osmotic agent or an operation. [@17,20,28]
 
+### What if one wave lasts several minutes?
+
+Shrink the time axis until the individual heartbeats merge. A rise that occupies the width of the screen could be a slightly peculiar heartbeat or an intracranial emergency. The label on the horizontal axis has finally found employment.
+
+Lundberg’s **A wave** is a sustained rise to a plateau, then a fall, over minutes. **B waves** are repeated slower oscillations. **C waves** are smaller, faster oscillations that may follow arterial pressure. These are patterns across many beats. P1, P2 and P3 were features of **one** pulse. Calling a tall P2 a plateau wave confuses two different clocks. [@17,34,35]
+
+For the patient with a newly fixed pupil, compare the examination time with the pressure trend, arterial trace and drain state. A name for a wave gives us no permission to wait for the next one.
+
 ## How many pressures are there in one skull? {#gradient}
 
 A pressure wave traveling through freely communicating fluid reaches the other side rapidly. Put a growing temporal mass next to the tentorial opening and that simple picture starts to unravel. Tissue deforms. Cisterns narrow. The falx and tentorium constrain where structures can move. A displaced medial temporal lobe can compromise the third nerve or brainstem while a distant frontal probe reports a much less impressive number. [@1,4,5]
@@ -260,6 +268,17 @@ Güiza and colleagues plotted intensity against duration. In their adult data, e
 At a mean arterial pressure (MAP) of 83 and ICP of 18, the calculated CPP is 65. At a MAP of 95 and ICP of 30, it is also 65. Both calculations assume the same cranial reference. The second patient still has substantial intracranial hypertension. And a global gradient tells you little about tissue being displaced at the edge of a mass. [@3,4,27]
 
 [Revisit the transducer argument in Chapter 1](cerebral-autoregulation.md#dogma)
+
+</details>
+
+<details class="dig" markdown="1">
+<summary>Did BEST-TRIP show that we could throw the monitor away?</summary>
+
+Cover the title of the trial and read the orders in each arm. The group without a pressure catheter still had serial exams, CT at defined intervals, treatment for suspected intracranial hypertension and reassessment. Their physicians had rather more to do than wait for the pupils to change. The other arm used an intraparenchymal monitor and a treatment protocol built around a pressure target. Both groups received intensive care. [@36]
+
+Chesnut and colleagues randomized 324 patients aged 13 and older with severe traumatic brain injury in Bolivia and Ecuador. The primary comparison combined survival, recovery of consciousness and functional and cognitive outcomes. The pressure-guided strategy did not demonstrate superiority on that composite. Patients managed with examination and imaging received more days of brain-directed treatment. The amount of treatment and the outcome of treatment were separate measurements. [@36]
+
+The intervention was a way of **acting on information**. The result does not prove that either approach will work without the personnel, serial examinations and access to imaging that made the comparison possible. It certainly does not tell us to ignore an expanding mass while a probe reports 18. Look again at the scan that started this call. Which treatment decision is waiting for another data point? [@3,36]
 
 </details>
 

@@ -2,7 +2,7 @@
 title: "Reading the ICU EEG and the ictal–interictal continuum"
 description: "“The report says 1.5 Hz. Do you want propofol?” The difference between changing the tracing and treating a seizure."
 template: "physiology.html"
-updated: "30 December 2026"
+updated: "1 January 2027"
 number: "10"
 headline: "The ICU EEG"
 minutes: 22
@@ -68,6 +68,8 @@ The reader finds the jerks have no consistent time relationship to the discharge
 </div>
 
 ## How do you count a periodic discharge? {#count}
+
+Here are three questions the phone call has managed to roll into one. How many discharges occurred in a second? How long did this run last? How much of the hour did all the runs occupy? Write the units beside each answer. It saves a surprisingly long conversation.
 
 A many-pointed complex can still be one discharge. **Periodic** means similar waveforms recur with a discernible interval between them at approximately regular spacing. In a **rhythmic** pattern the waves run into one another without those clear intervals. **Generalized** means the pattern is synchronous and symmetric across both sides. It can still be most prominent up front. None of those terms by itself means seizure. [@2]
 

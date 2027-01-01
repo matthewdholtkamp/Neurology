@@ -3,7 +3,7 @@ title: "Neglect and spatial attention"
 description: "“She can see her left arm. Why is she leaving it behind?” Two competing hands and the difference between finding an arm and remembering it during a transfer."
 template: "physiology.html"
 number: "34"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Neglect and spatial attention"
 minutes: 24
 diagram: "spatial-neglect"
@@ -33,7 +33,7 @@ study_sections:
 
 **A new failure to attend to one side is a stroke emergency.** Activate the stroke team now for a new or worsening deficit. Establish last known well, check glucose, stabilize immediate threats and arrange emergency imaging. Stop the transfer. Support the arm, check for injury and keep her supervised. She can name every finger on a hand she is about to leave in the wheelchair. [@1,2,3]
 
-At 10:05 the nurse in Bed 34 watched her use both hands to open an envelope. At 10:15 she turned to stand with assistance. Her left forearm stayed behind the armrest. The therapist stopped her before it caught. Asked where her hand is, she looks down to the left, lifts it and says, “Right there.”
+At 10:05 a nurse watched a woman use both hands to open an envelope. At 10:15 she turned to stand with assistance. Her left forearm stayed behind the armrest. The therapist stopped her before it caught. Asked where her hand is, she looks down to the left, lifts it and says, “Right there.”
 
 There is no argument about whether she has an arm. There is considerable uncertainty about whether the arm is going to make the trip to the bed.
 
@@ -139,9 +139,11 @@ The two conditions share the stored location but change the route through it. Th
 
 </details>
 
-Back in Bed 34, simply asking her to name her left hand gives that hand extremely favorable conditions. A verbal instruction has placed the hand at the center of the task. The clinical failure occurred when it had to find its way into the task on its own.
+Back at the bedside, simply asking her to name her left hand gives that hand extremely favorable conditions. A verbal instruction has placed the hand at the center of the task. The clinical failure occurred when it had to find its way into the task on its own.
 
 ## Whose left are we talking about? {#frames}
+
+Move the envelope to her right. Now rotate the envelope without moving its center. If she still misses the same end of the envelope, *left of what?* has become a useful question.
 
 A gap in a ring can be on the left side of the ring while the entire ring sits on the right side of the page. That single sentence is most of the anatomy lesson we need before looking at the next figure.
 
@@ -193,7 +195,7 @@ Azouvi and colleagues evaluated the Catherine Bergego Scale in 83 consecutive pa
 
 A group association with a rehabilitation outcome is different from prediction of a specific event. A later rehabilitation study reported less functional improvement per day and lower rates of community discharge with moderate or severe neglect. It did not find a significant association with falls. Staff supervision, mobility opportunities and how events are recorded all affect the observed number of falls. [@16]
 
-Imagine two patients. The one with obvious severe neglect receives assistance whenever she stands. The one with a subtle deficit gets up alone six times. A simple count of falls cannot separate the impairment from opportunities to fall and the precautions already taken. The therapist in Bed 34 actually saw her arm caught behind the chair. That event justifies a specific precaution without a forecast about next month’s fall count.
+Imagine two patients. The one with obvious severe neglect receives assistance whenever she stands. The one with a subtle deficit gets up alone six times. A simple count of falls cannot separate the impairment from opportunities to fall and the precautions already taken. Her therapist actually saw her arm caught behind the chair. That event justifies a specific precaution without a forecast about next month’s fall count.
 
 </details>
 
@@ -207,7 +209,7 @@ Imagine the actual target is straight ahead. An optical shift makes it appear to
 
 The aftereffect is leftward. A bias in reaching has been induced by the recent relationship between action and visual feedback. Rossetti and colleagues examined whether this kind of adaptation could influence spatial judgments and neglect tasks beyond the reach itself. The appeal is obvious. If the system updating a movement also contributes to a spatial representation used by other tasks, a motor exercise might change more than the movement. [@13]
 
-Mizuno and colleagues randomized 38 patients in subacute rehabilitation, 20 to prism adaptation and 18 to control treatment. Their two-week intervention included repeated pointing. The study reported greater improvement on the Functional Independence Measure in the prism group. Findings in the milder subgroup require their own denominator and should be treated cautiously. The chair in Bed 34 has yet to be evaluated by this experiment. [@14]
+Mizuno and colleagues randomized 38 patients in subacute rehabilitation, 20 to prism adaptation and 18 to control treatment. Their two-week intervention included repeated pointing. The study reported greater improvement on the Functional Independence Measure in the prism group. Findings in the milder subgroup require their own denominator and should be treated cautiously. The chair in her room has yet to be evaluated by this experiment. [@14]
 
 {{f8}}
 

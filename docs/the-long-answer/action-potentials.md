@@ -2,7 +2,7 @@
 title: "How neurons generate action potentials"
 description: "“Her vision went gray in the shower. Does she need steroids?” A hot bathroom, an old optic neuritis and a nerve impulse that didn’t make the trip."
 template: "physiology.html"
-updated: "30 December 2026"
+updated: "1 January 2027"
 number: "06"
 headline: "The action potential"
 minutes: 21
@@ -113,6 +113,8 @@ A voltage clamp uses feedback to hold the membrane at a commanded voltage and me
 
 ## Why doesn’t sodium keep coming in? {#gates}
 
+A sodium channel can be shut in two very different circumstances. One is ready for the next depolarization. The other has just been used and needs time at a more negative voltage to recover. That distinction will follow this patient all the way into the shower.
+
 For a simple channel model **current = conductance × (membrane voltage − equilibrium voltage)**. Conductance tells you how readily charge passes. The voltage difference is the driving force. With the usual outward-positive convention, at −60 mV a sodium equilibrium of +60 gives a negative driving force. A potassium equilibrium of −95 gives a positive one. [@6,9]
 
 Choose the same membrane voltage for both ions. Then close the sodium pathway without changing either concentration.
@@ -207,7 +209,7 @@ Compare the recording methods before you compare the conclusions.
 
 {{warming}}
 
-The optical complaint in this room and a [weak limb in Bed 18](guillain-barre.md) both invite the same question. Did the impulse start, and did it get through? A recording made at only one end leaves half the question unanswered. [@11,15,17]
+The optical complaint in this room and a [weak limb in Guillain-Barré syndrome](guillain-barre.md) both invite the same question. Did the impulse start, and did it get through? A recording made at only one end leaves half the question unanswered. [@11,15,17]
 
 ### If heat speeds conduction, why does she see less?
 

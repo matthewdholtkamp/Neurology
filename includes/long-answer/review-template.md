@@ -126,3 +126,15 @@ python3 tools/check_chapter.py --depth ../NEW-PREVIEW/the-long-answer/CHAPTER-SL
 ```
 
 The bedside linter skips the study body. The chapter checker checks the reader structure, patient links, figure labels and citation wiring. It cannot evaluate medical truth, readability or the correctness of a clinical action. Inspect the rendered pages yourself.
+
+## Final editorial pass
+
+| Check | Evidence to record |
+|---|---|
+| Voice and setting | What task changes for this patient? Which sentence became easier to explain? |
+| Internist teach-back | In plain English, which link in the chain changes the action? Who actually tested it? |
+| Dogma | First observation, strongest challenge and what remains unproven |
+| Illustration | Prediction, static alternative, source and reuse terms, clinical limitation |
+| High-impact claims | Guidance or full-text locator, correction check, abstract-only limits and owner |
+| Round trip | Search phrase → clinical decision → explanation → practical guide. Verify both widths. |
+| One-screen answer | Observation, reason, next step and one exception with disclosures shut |

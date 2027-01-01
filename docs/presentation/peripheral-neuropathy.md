@@ -34,6 +34,8 @@
     - For mild typical carpal tunnel, try a neutral wrist splint at night. For ulnar symptoms at the elbow, reduce direct pressure and prolonged flexion. For foot drop, address fall risk and consider an ankle-foot orthosis while clarifying the cause. Progressive weakness or atrophy warrants prompt referral.
     - For **painful diabetic neuropathy** in a suitable adult, **duloxetine 60 mg PO daily** is one labeled option. A lower starting dose can improve tolerability. Avoid in chronic liver disease, substantial alcohol use or GFR **under 30 mL/min**. Review interactions and orthostatic symptoms. If benefit is inadequate or adverse effects limit therapy, consider a different evidence-supported class. Avoid opioids for this indication.
 
+**The Long Answer** · [Why can a hand feel touch and still drop the keys?](../the-long-answer/sensory-coding.md)
+
 ## Disposition
 
 Arrange expedited workup for motor, asymmetric, rapidly evolving or systemic features. For stable sensory symptoms or mild entrapment, make a follow-up plan around gait, pain interference, skin integrity and objective strength. Give clear instructions to return for progression, falls, new weakness or foot wounds.
@@ -43,6 +45,8 @@ Arrange expedited workup for motor, asymmetric, rapidly evolving or systemic fea
 
 !!! military "Military medicine"
     Document falls, gait on uneven ground, boot and orthosis tolerance, grip and dexterity. Record onset and exposure or injury details for EPTS/LOD. Tie profile limitations to the task and use the [retention and MEB/IDES guide](../military/deployability.md) and [deployment medication screen](../military/deployment-medications.md) to assess the condition and any sedating therapy.
+
+**The Long Answer** · [How does injured tissue generate pain?](../the-long-answer/pain-physiology.md) · [Why can a shirt hurt after shingles?](../the-long-answer/neuropathic-pain.md)
 
 ## Discover
 

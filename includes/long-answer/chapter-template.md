@@ -32,6 +32,10 @@ study_sections:
      Each figure block needs its own definition in the matching figure file.
      Leave the patient shortcut in place. Remove all drafting instructions. -->
 
+<!-- Begin with the patient's task and setting. Keep labels out of the case until explained.
+     Plan a prediction and a real counterexample. Link the bedside decision both ways.
+     Use guide.md and complete the final editorial pass in review-template.md. -->
+
 ## “[One question in the caller’s words]” {#call}
 
 **[Safe immediate response, who to call and urgency.]** [Dangerous exception. Name the protocol where necessary.] [@1]

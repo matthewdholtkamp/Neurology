@@ -3,7 +3,7 @@ title: "Alzheimer’s disease and the amyloid hypothesis"
 description: "“If we remove the amyloid, why doesn’t the dementia go away?” Her scan improved. She still needs help with the bills. Read both outcomes before quoting a percentage."
 template: "physiology.html"
 number: "38"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Alzheimer’s disease and the amyloid hypothesis"
 minutes: 22
 diagram: "amyloid"
@@ -33,7 +33,7 @@ study_sections:
 
 **Ask what has changed and over what interval.** A gradual decline despite treatment deserves a review of function, benefit, harm and goals. A new focal deficit, seizure, reduced alertness or other acute neurological change during anti-amyloid treatment needs emergency assessment. Tell the stroke team about the drug and last dose immediately. Consider amyloid-related imaging abnormalities, or ARIA, alongside stroke. A reassuring treatment scan last month cannot clear her today. [@14,15,17,18,21,22]
 
-The woman in Bed 38 used to do the accounts for a small business. Last year she paid the electric bill twice. Her husband took over after the third notice about a different bill that she had carefully filed and never paid. She has early symptomatic Alzheimer’s disease and has received an antibody through a specialist program. Her family has heard that the latest amyloid scan looks much better.
+The woman in memory clinic used to do the accounts for a small business. Last year she paid the electric bill twice. Her husband took over after the third notice about a different bill that she had carefully filed and never paid. She has early symptomatic Alzheimer’s disease and has received an antibody through a specialist program. Her family has heard that the latest amyloid scan looks much better.
 
 Today she has brought the same bill to clinic in three different envelopes. Her husband asks why the treatment failed. Before answering, ask him what he had been told a successful treatment would look like.
 
@@ -127,13 +127,17 @@ Tau adds a spatial dimension. Abnormal tau accumulates in particular neuronal po
 <details class="dig" markdown="1">
 <summary>Does the tau study settle which molecule is more important?</summary>
 
-Prediction and intervention are different experiments. A measurement closely related to existing circuit injury may predict subsequent decline particularly well. An earlier exposure can still be causally important even if its level changes very little during the observation interval. Conversely, a good prognostic association does not guarantee that changing the measured signal will change the clinical course. [@6,8]
+Her scan improved. She still needs help paying the bills. Can a scan help us predict what she might lose next? Possibly. Would changing what we see on the scan help her keep doing the accounts? To answer that we need to compare people who received the treatment with people who did not. The electric company has shown very little interest in her PET scan. [@6,8]
+
+A marker of damage already done may predict the next loss especially well. Something that started the damage years ago can still matter even if its level barely changes over the next year. Those are different jobs for a biomarker. [@6,8]
 
 The study followed a relatively small, selected population. Regional associations across a group do not tell us when this woman will stop managing a specific task. For that question I would still like to see what she does with the next envelope, with permission and without risking another missed payment.
 
 </details>
 
 ## Where did the 27% come from? {#evidence}
+
+She kept accounts for a living. Give her both entries before calculating the percentage. How much did the comparison group change? How much did the treated group change? Keep the original units in the ledger.
 
 Clarity AD enrolled 1,795 people with early symptomatic Alzheimer’s disease and evidence of amyloid. The primary comparison used the Clinical Dementia Rating Sum of Boxes, CDR-SB. It combines ratings across memory, orientation, judgment and problem solving, community affairs, home and hobbies, and personal care. Higher scores reflect greater impairment. Both groups began around 3.2 on an 18-point scale. [@9,10]
 
@@ -194,6 +198,12 @@ In the two GRADUATE trials, gantenerumab lowered PET amyloid relative to placebo
 The next explanation is often that treatment must begin earlier. A4 studied cognitively unimpaired people with elevated amyloid over 240 weeks. Solanezumab did not slow decline on the cognitive endpoint. It targeted soluble monomeric amyloid. This was a different molecular experiment as well as an earlier clinical one. It cannot settle the effect of every plaque-directed strategy in asymptomatic people. [@13]
 
 Keep three claims on separate lines. Disturbing amyloid biology can contribute causally to disease. Some interventions in selected symptomatic populations have slowed average measured decline. Changing an amyloid scan guarantees recovery. There is evidence for the first two. The third is what the family heard, possibly after a particularly efficient summary of the first two. [@4,9,11,12]
+
+### The same molecule got two different answers
+
+Aducanumab gave this argument a particularly uncomfortable test. EMERGE and ENGAGE studied the same antibody in similar populations. The trials stopped after an interim analysis predicted futility. Later analyses used more observations. The high-dose comparison met its primary clinical endpoint in EMERGE and missed it in ENGAGE, despite evidence that the drug affected its biological target in both. [@23,24]
+
+Imagine the only slide you saw at journal club showed the amyloid scans. Could you tell which trial met the clinical endpoint? That is what gets lost when target engagement stands in for a patient outcome. Our patient deserves both answers, including the uncertainty about how she would have done without treatment. [@23,24]
 
 ## Why is the stroke fellow asking about a memory drug? {#safety}
 

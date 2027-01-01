@@ -763,19 +763,36 @@
     {
       "label": "Endovascular thrombectomy",
       "href": "stroke/#reperfusion-step-2-endovascular-thrombectomy-lvo",
-      "aliases": ["thrombectomy", "EVT", "LVO", "large vessel occlusion", "M1 occlusion", "large core stroke", "ASPECTS"],
+      "aliases": [
+        "thrombectomy",
+        "EVT",
+        "LVO",
+        "large vessel occlusion",
+        "M1 occlusion",
+        "large core stroke",
+        "ASPECTS"
+      ],
       "note": "Acute stroke · Reperfusion pathway"
     },
     {
       "label": "Vasospasm and delayed cerebral ischemia",
       "href": "stroke/subarachnoid-hemorrhage/#nimodipine-the-delayed-cerebral-ischemia-watch",
-      "aliases": ["vasospasm", "DCI", "delayed cerebral ischemia", "symptomatic vasospasm"],
+      "aliases": [
+        "vasospasm",
+        "DCI",
+        "delayed cerebral ischemia",
+        "symptomatic vasospasm"
+      ],
       "note": "Subarachnoid hemorrhage · New deficit"
     },
     {
       "label": "AQP4 antibody and NMOSD",
       "href": "ms/nmosd/",
-      "aliases": ["AQP4", "AQP4 IgG", "aquaporin 4 antibody"],
+      "aliases": [
+        "AQP4",
+        "AQP4 IgG",
+        "aquaporin 4 antibody"
+      ],
       "note": "Neuromyelitis optica spectrum disorder"
     },
     {
@@ -1110,6 +1127,848 @@
         "CBS"
       ],
       "note": "Movement disorders"
+    }
+  ],
+  "visits": [
+    {
+      "href": "headache/migraine/#preventive-treatment-the-ladder",
+      "label": "Migraine follow-up",
+      "note": "Diary, trial duration, prevention and switching",
+      "aliases": [
+        "migraine follow up",
+        "headache follow up",
+        "migraine followup",
+        "migraine prevention",
+        "migraine not better",
+        "migraine prophylaxis",
+        "migraine treatment failure",
+        "botox",
+        "cgrp",
+        "migraine botox",
+        "botox migraine",
+        "topiramate"
+      ],
+      "intent": true
+    },
+    {
+      "href": "seizure/#breakthrough",
+      "label": "Seizure follow-up",
+      "note": "Ongoing, recurrent or back to baseline?",
+      "aliases": [
+        "breakthrough seizure",
+        "breakthrough seizures",
+        "seizure follow up",
+        "epilepsy follow up",
+        "recurrent seizure",
+        "seizure during dialysis",
+        "missed seizure medicine",
+        "seizure recurrence",
+        "seizure followup"
+      ],
+      "intent": true
+    },
+    {
+      "href": "stroke/prevention/#after-discharge",
+      "label": "Stroke or TIA follow-up",
+      "note": "Cause, medicines, function and outstanding results",
+      "aliases": [
+        "post stroke follow up",
+        "stroke follow up",
+        "after stroke",
+        "post stroke",
+        "poststroke",
+        "poststroke follow up",
+        "stroke followup",
+        "tia follow up",
+        "stroke clinic",
+        "secondary stroke prevention",
+        "stroke discharge",
+        "after tia"
+      ],
+      "intent": true
+    },
+    {
+      "href": "movement-disorder/#note-parkinson-disease-in-hospital-the-npo-patient",
+      "label": "Parkinson medication timing",
+      "note": "Missed dose, NPO or swallowing concern",
+      "aliases": [
+        "sinemet",
+        "missed sinemet",
+        "missed levodopa",
+        "npo parkinson",
+        "parkinson medications",
+        "parkinsons medications",
+        "parkinson meds",
+        "late sinemet",
+        "carbidopa levodopa",
+        "levodopa",
+        "sinemet npo",
+        "parkinsons npo",
+        "parkinson npo",
+        "levodopa npo"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "presentation/peripheral-neuropathy/",
+      "label": "Numbness, tingling or foot drop",
+      "note": "Check distribution, urgent features and need for EMG",
+      "aliases": [
+        "neuropathy workup",
+        "neuropathy work up",
+        "neuropathy",
+        "burning feet",
+        "numb hands",
+        "carpal tunnel",
+        "carpal tunnel syndrome",
+        "median neuropathy",
+        "numbness",
+        "tingling",
+        "pins and needles",
+        "paresthesia",
+        "paresthesias",
+        "sensory loss",
+        "when to order emg",
+        "emg indications",
+        "hand numbness",
+        "numb fingers",
+        "numb feet",
+        "cts",
+        "ulnar neuropathy"
+      ],
+      "intent": true
+    },
+    {
+      "href": "seizure/asm/#renal-levetiracetam",
+      "label": "Levetiracetam · kidney function",
+      "note": "Adult maintenance · label table and dialysis",
+      "aliases": [
+        "keppra renal dosing",
+        "renal keppra dose",
+        "renal dosing keppra",
+        "levetiracetam renal dosing",
+        "levetiracetam renal adjustment",
+        "levetiracetam dialysis",
+        "keppra renal",
+        "keppra kidney",
+        "keppra dialysis",
+        "keppra renal adjustment",
+        "levetiracetam renal",
+        "keppra ckd",
+        "keppra renal dose",
+        "renal dose levetiracetam",
+        "keppra dose renal",
+        "renal dose keppra",
+        "renal adjustment keppra",
+        "keppra renal dose adjustment",
+        "renal dose adjustment keppra",
+        "keppra renal impairment",
+        "renal impairment keppra",
+        "keppra renal failure",
+        "renal failure keppra",
+        "dose renal keppra",
+        "keppra dosing renal",
+        "dosing renal keppra",
+        "dialysis keppra",
+        "keppra dose adjustment in renal impairment",
+        "dose adjustment in renal impairment keppra",
+        "keppra kidney dosing",
+        "kidney dosing keppra",
+        "ckd keppra",
+        "keppra dose in ckd",
+        "dose in ckd keppra",
+        "keppra dose in dialysis",
+        "dose in dialysis keppra",
+        "keppra hemodialysis",
+        "hemodialysis keppra",
+        "keppra dialysis dose",
+        "dialysis dose keppra",
+        "keppra kidney dose",
+        "kidney dose keppra",
+        "keppra dose in renal failure",
+        "dose in renal failure keppra",
+        "levetiracetam renal dose",
+        "renal dosing levetiracetam",
+        "renal adjustment levetiracetam",
+        "levetiracetam renal dose adjustment",
+        "renal dose adjustment levetiracetam",
+        "levetiracetam renal impairment",
+        "renal impairment levetiracetam",
+        "levetiracetam renal failure",
+        "renal failure levetiracetam",
+        "levetiracetam dose renal",
+        "dose renal levetiracetam",
+        "levetiracetam dosing renal",
+        "dosing renal levetiracetam",
+        "dialysis levetiracetam",
+        "levetiracetam dose adjustment in renal impairment",
+        "dose adjustment in renal impairment levetiracetam",
+        "levetiracetam kidney dosing",
+        "kidney dosing levetiracetam",
+        "levetiracetam ckd",
+        "ckd levetiracetam",
+        "levetiracetam dose in ckd",
+        "dose in ckd levetiracetam",
+        "levetiracetam dose in dialysis",
+        "dose in dialysis levetiracetam",
+        "levetiracetam hemodialysis",
+        "hemodialysis levetiracetam",
+        "levetiracetam dialysis dose",
+        "dialysis dose levetiracetam",
+        "levetiracetam kidney dose",
+        "kidney dose levetiracetam",
+        "levetiracetam dose in renal failure",
+        "dose in renal failure levetiracetam",
+        "lev renal dose",
+        "renal dose lev",
+        "lev renal dosing",
+        "renal dosing lev",
+        "lev renal adjustment",
+        "renal adjustment lev",
+        "lev renal dose adjustment",
+        "renal dose adjustment lev",
+        "lev renal impairment",
+        "renal impairment lev",
+        "lev renal failure",
+        "renal failure lev",
+        "lev dose renal",
+        "dose renal lev",
+        "lev dosing renal",
+        "dosing renal lev",
+        "lev dialysis",
+        "dialysis lev",
+        "lev dose adjustment in renal impairment",
+        "dose adjustment in renal impairment lev",
+        "lev kidney dosing",
+        "kidney dosing lev",
+        "lev ckd",
+        "ckd lev",
+        "lev dose in ckd",
+        "dose in ckd lev",
+        "lev dose in dialysis",
+        "dose in dialysis lev",
+        "lev hemodialysis",
+        "hemodialysis lev",
+        "lev dialysis dose",
+        "dialysis dose lev",
+        "lev kidney dose",
+        "kidney dose lev",
+        "lev dose in renal failure",
+        "dose in renal failure lev"
+      ],
+      "intent": true,
+      "choose": true
+    }
+  ],
+  "intents": [
+    {
+      "href": "stroke/#acute-stroke-checklist-what-i-want-done-in-order",
+      "label": "Sudden or new focal deficit",
+      "note": "If sudden or new and focal · open the stroke checklist now",
+      "aliases": [
+        "face droop",
+        "drooping face",
+        "facial droop",
+        "slurred speech",
+        "slurring speech",
+        "new slurred speech",
+        "stroke symptoms",
+        "weak on one side",
+        "one sided weakness",
+        "one side weak",
+        "arm weakness",
+        "facial numbness",
+        "face numb",
+        "word finding difficulty",
+        "trouble talking",
+        "trouble speaking",
+        "aphasia vs dysarthria",
+        "dysarthria",
+        "todd paralysis",
+        "todds paralysis",
+        "todd paresis",
+        "sudden one sided weakness",
+        "speech difficulty",
+        "speech change",
+        "sudden weakness",
+        "sudden numbness",
+        "sudden vision loss",
+        "new facial weakness",
+        "unilateral weakness",
+        "left sided weakness",
+        "right sided weakness",
+        "sudden slurred speech",
+        "cant speak",
+        "new aphasia",
+        "facial weakness",
+        "slurred words",
+        "sudden facial droop",
+        "new facial droop",
+        "sudden face droop",
+        "new face droop",
+        "face drooping",
+        "sudden facial weakness",
+        "new facial numbness",
+        "sudden speech difficulty",
+        "sudden aphasia",
+        "new weakness",
+        "sudden arm weakness",
+        "new arm weakness",
+        "new leg weakness",
+        "sudden leg weakness",
+        "left arm weakness",
+        "right arm weakness",
+        "left leg weakness",
+        "right leg weakness",
+        "one sided numbness",
+        "unilateral numbness",
+        "sudden trouble speaking",
+        "sudden loss of vision",
+        "arm and leg weakness",
+        "aphasia",
+        "early stroke",
+        "possible stroke",
+        "suspected stroke",
+        "new stroke",
+        "stroke alert",
+        "acute aphasia",
+        "sudden dysarthria",
+        "new focal deficit",
+        "sudden arm and leg weakness",
+        "stroke code",
+        "sudden weakness on one side"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "presentation/neuro-exam/",
+      "label": "Localize a stable finding",
+      "note": "Exam · Language, cranial nerves and strength",
+      "aliases": [
+        "face droop",
+        "drooping face",
+        "facial droop",
+        "slurred speech",
+        "slurring speech",
+        "new slurred speech",
+        "stroke symptoms",
+        "weak on one side",
+        "one sided weakness",
+        "one side weak",
+        "arm weakness",
+        "facial numbness",
+        "face numb",
+        "word finding difficulty",
+        "trouble talking",
+        "trouble speaking",
+        "aphasia vs dysarthria",
+        "dysarthria",
+        "todd paralysis",
+        "todds paralysis",
+        "todd paresis",
+        "sudden one sided weakness",
+        "speech difficulty",
+        "speech change",
+        "sudden weakness",
+        "sudden numbness",
+        "sudden vision loss",
+        "new facial weakness",
+        "unilateral weakness",
+        "left sided weakness",
+        "right sided weakness",
+        "sudden slurred speech",
+        "cant speak",
+        "new aphasia",
+        "facial weakness",
+        "slurred words",
+        "aphasia"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "presentation/neuro-ophthalmology/",
+      "label": "Pupil, eye or facial symptoms",
+      "note": "Check for urgent causes first",
+      "aliases": [
+        "one pupil bigger",
+        "unequal pupils",
+        "anisocoria",
+        "new anisocoria",
+        "pupil dilated",
+        "facial weakness",
+        "face droop",
+        "facial droop",
+        "droopy eyelid",
+        "double vision"
+      ],
+      "intent": true
+    },
+    {
+      "href": "presentation/spells/",
+      "label": "Blackout or spell",
+      "note": "Check urgent causes and recovery first",
+      "aliases": [
+        "passed out",
+        "passing out",
+        "blackout",
+        "blacked out",
+        "syncope",
+        "fainted",
+        "fainting",
+        "collapse",
+        "loss of consciousness",
+        "transient loss of consciousness",
+        "spells",
+        "shaking",
+        "functional seizures",
+        "functional seizure",
+        "functional neurological disorder",
+        "functional neurologic disorder",
+        "pnes",
+        "non epileptic seizures",
+        "psychogenic nonepileptic seizures"
+      ],
+      "intent": true
+    },
+    {
+      "href": "seizure/#counseling-rescue-plan-driving",
+      "label": "After a seizure · driving and safety",
+      "note": "Check the applicable jurisdiction",
+      "aliases": [
+        "first seizure driving",
+        "seizure driving",
+        "can i drive after a seizure",
+        "driving restrictions",
+        "driving after seizure",
+        "epilepsy driving"
+      ],
+      "intent": true
+    },
+    {
+      "href": "seizure/#first-seizure-work-up-whether-to-treat",
+      "label": "First seizure",
+      "note": "Emergency check and first-event workup",
+      "aliases": [
+        "first fit",
+        "first time seizure",
+        "new onset seizure"
+      ],
+      "intent": true
+    },
+    {
+      "href": "presentation/acute-weakness/",
+      "label": "New or progressive weakness",
+      "note": "Check respiration, bulbar symptoms and time course",
+      "aliases": [
+        "leg weakness",
+        "arm and leg weakness",
+        "weak legs",
+        "legs weak",
+        "weak arms",
+        "difficulty swallowing",
+        "dysphagia",
+        "cant swallow",
+        "difficulty walking",
+        "difficulty breathing and weakness"
+      ],
+      "intent": true
+    },
+    {
+      "href": "headache/",
+      "label": "Headache triage",
+      "note": "Check for secondary causes",
+      "aliases": [
+        "new headache",
+        "new onset headache",
+        "headaches",
+        "headache workup",
+        "urgent headache",
+        "acute headache",
+        "bad headache",
+        "severe headache",
+        "headache red flags",
+        "red flags headache",
+        "secondary headache",
+        "headache emergency",
+        "new severe headache"
+      ],
+      "intent": true
+    },
+    {
+      "href": "headache/#note-iih-vs-sih-same-positional-opposite-pressure-and-treatment",
+      "label": "Disc swelling or pressure concern",
+      "note": "Headache · pressure and vision",
+      "aliases": [
+        "papilloedema",
+        "papilledema",
+        "optic disc swelling"
+      ],
+      "intent": true
+    },
+    {
+      "href": "presentation/incidental-mri/",
+      "label": "Incidental MRI findings",
+      "note": "Check the clinical context",
+      "aliases": [
+        "white matter changes",
+        "mri white matter",
+        "white matter disease",
+        "white matter lesions"
+      ],
+      "intent": true
+    },
+    {
+      "href": "dementia/",
+      "label": "Change in memory",
+      "note": "First visit · assess function and time course",
+      "aliases": [
+        "forgetfulness",
+        "forgetful",
+        "memory problems",
+        "memory concerns",
+        "memory loss"
+      ],
+      "intent": true
+    },
+    {
+      "href": "movement-disorder/#parkinson-disease-motor-fluctuations-choosing-the-adjunct",
+      "label": "Parkinson motor fluctuations",
+      "note": "Clinic · wearing off and dyskinesia",
+      "aliases": [
+        "sinemet",
+        "parkinson medications",
+        "parkinsons medications",
+        "dyskinesia",
+        "wearing off",
+        "levodopa",
+        "carbidopa levodopa"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "seizure/asm/#the-working-formulary",
+      "label": "Antiseizure medication formulary",
+      "note": "Maintenance · selection, interactions and adverse effects",
+      "aliases": [
+        "keppra",
+        "levetiracetam",
+        "lev",
+        "lamotrigine",
+        "lamictal",
+        "depakote",
+        "valproate",
+        "valproic acid",
+        "divalproex",
+        "phenytoin",
+        "dilantin",
+        "topiramate",
+        "topamax",
+        "vimpat",
+        "lacosamide",
+        "gabapentin",
+        "neurontin",
+        "carbamazepine",
+        "oxcarbazepine",
+        "pregabalin",
+        "brivaracetam",
+        "zonisamide",
+        "keppra dose",
+        "keppra dosing",
+        "levetiracetam dose"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "seizure/#status-second-line",
+      "label": "Convulsive status · second line",
+      "note": "Emergency loading only",
+      "aliases": [
+        "keppra",
+        "levetiracetam",
+        "lev",
+        "keppra load",
+        "valproate",
+        "phenytoin",
+        "fosphenytoin",
+        "levetiracetam loading dose",
+        "keppra loading dose"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "headache/migraine/#acute-abortive-treatment-the-ladder",
+      "label": "Acute migraine treatment",
+      "note": "Indication · migraine",
+      "aliases": [
+        "sumatriptan",
+        "imitrex",
+        "triptan",
+        "triptans",
+        "gepants",
+        "rizatriptan"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "headache/cluster-tac/",
+      "label": "Cluster headache",
+      "note": "Indication · cluster headache",
+      "aliases": [
+        "sumatriptan",
+        "imitrex",
+        "triptan"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "presentation/sleep/#restless-legs-syndrome",
+      "label": "Restless legs syndrome",
+      "note": "Indication · sleep",
+      "aliases": [
+        "gabapentin",
+        "neurontin",
+        "pregabalin"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "presentation/peripheral-neuropathy/",
+      "label": "Peripheral neuropathy",
+      "note": "Workup · painful or sensory symptoms",
+      "aliases": [
+        "b12",
+        "gabapentin",
+        "neuropathic pain",
+        "pregabalin"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "stroke/prevention/#note-af-timing-consider-early-doac-treatment-in-selected-patients",
+      "label": "Anticoagulation after ischemic stroke",
+      "note": "Atrial fibrillation · when to start in selected patients",
+      "aliases": [
+        "apixaban",
+        "eliquis",
+        "doac",
+        "anticoagulation after stroke",
+        "when to start apixaban after stroke",
+        "doac after stroke"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "stroke/intracerebral-hemorrhage/",
+      "label": "Intracerebral hemorrhage",
+      "note": "Emergency · bleeding and reversal",
+      "aliases": [
+        "apixaban",
+        "eliquis",
+        "doac"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "neuroinfections/",
+      "label": "Possible brain infection",
+      "note": "Urgent evaluation · infectious and inflammatory causes",
+      "aliases": [
+        "encephalitis",
+        "meningoencephalitis",
+        "brain infection"
+      ],
+      "intent": true
+    },
+    {
+      "href": "presentation/",
+      "label": "Start with the symptom",
+      "note": "Urgency, examination and referral question",
+      "aliases": [
+        "neurology referral",
+        "when to call neurology",
+        "need mri",
+        "what tests",
+        "referral",
+        "refer to neurology",
+        "when to refer",
+        "clinic",
+        "when to order mri"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "seizure/asm/#renal-levetiracetam",
+      "label": "Levetiracetam · kidney function",
+      "note": "Adult maintenance · label table and dialysis",
+      "aliases": [
+        "keppra",
+        "levetiracetam",
+        "lev"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "presentation/dizziness/#tinnitus",
+      "label": "Tinnitus and sudden hearing loss",
+      "note": "Referral timing · neurologic or vestibular red flags",
+      "aliases": [
+        "tinnitus",
+        "pulsatile tinnitus",
+        "ringing in ears",
+        "sudden hearing loss with tinnitus"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "neurocritical-care/ams-workup/#note-step-1-life-threatening-reversible-causes-in-the-first-minutes",
+      "label": "Hyponatremia with severe symptoms",
+      "note": "Emergency · altered consciousness or seizures",
+      "aliases": [
+        "symptomatic hyponatremia",
+        "severe hyponatremia",
+        "hyponatremia",
+        "low sodium"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "neurocritical-care/post-cardiac-arrest/#note-step-2-temperature-exam-and-eeg",
+      "label": "Jerks after cardiac arrest",
+      "note": "Postarrest context · EEG assessment",
+      "aliases": [
+        "myoclonus",
+        "post arrest myoclonus",
+        "myoclonus after arrest"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "presentation/tremor/#note-step-1-reproduce-it",
+      "label": "Jerks or rhythmic tremor?",
+      "note": "At the bedside · characterize the movement",
+      "aliases": [
+        "myoclonus",
+        "jerky movements"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "seizure/#breakthrough",
+      "label": "Breakthrough seizure",
+      "note": "Missed antiseizure medication · check the situation first",
+      "aliases": [
+        "missed dose",
+        "missed seizure meds",
+        "missed keppra",
+        "missed antiseizure medicine"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "movement-disorder/#note-parkinson-disease-in-hospital-the-npo-patient",
+      "label": "Parkinson medication delay",
+      "note": "Late or missed Parkinson medication",
+      "aliases": [
+        "missed dose",
+        "late sinemet"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "presentation/neuro-ophthalmology/",
+      "label": "Check double vision",
+      "note": "Onset, alignment, pupils and escalation",
+      "aliases": [
+        "diplopia",
+        "double vision"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "presentation/acute-weakness/",
+      "label": "Weakness assessment",
+      "note": "Distribution, breathing and progression",
+      "aliases": [
+        "new weakness",
+        "new leg weakness",
+        "new arm weakness"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "presentation/transient-amnesia/",
+      "label": "Acute change in memory",
+      "note": "Sudden amnesia · evaluate for urgent causes",
+      "aliases": [
+        "memory loss"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "stroke/#acute-stroke-checklist-what-i-want-done-in-order",
+      "label": "Sudden focal symptoms",
+      "note": "New deficit or sudden onset · open the stroke checklist now",
+      "aliases": [
+        "numbness",
+        "sensory loss",
+        "leg weakness",
+        "tingling",
+        "foot drop",
+        "dysphagia",
+        "difficulty swallowing",
+        "diplopia",
+        "double vision"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "seizure/#breakthrough",
+      "label": "Possible postictal weakness",
+      "note": "New focal deficit · check for stroke immediately",
+      "aliases": [
+        "todd paralysis",
+        "todds paralysis",
+        "todd paresis"
+      ],
+      "intent": true,
+      "choose": true
+    },
+    {
+      "href": "headache/#thunderclap",
+      "aliases": [
+        "sudden severe headache",
+        "sudden headache",
+        "worst headache ever",
+        "acute thunderclap headache",
+        "sudden onset headache"
+      ],
+      "label": "Sudden severe headache",
+      "note": "Emergency · evaluate for subarachnoid hemorrhage",
+      "intent": true
     }
   ]
 }

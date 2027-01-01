@@ -3,7 +3,7 @@
 {%- endmacro %}
 <div class="split" id="home">
   <section class="calls">
-    <div class="cap"><h1>On call</h1><a href="#symptoms">All symptoms {{ icon("arr") }}</a></div>
+    <div class="cap"><h1>On call</h1><a href="#symptoms">Symptoms &amp; clinic {{ icon("arr") }}</a></div>
     <div class="list">{% for item in links.calls %}{{ row(item) }}{% endfor %}</div>
     <nav class="mobile-actions" aria-label="Browse">
       <a href="#all-topics">All topics</a><a href="#tools">Doses &amp; scales</a><a href="#military">Military</a>
@@ -14,11 +14,9 @@
     <div class="list">
       {% for k in ['nihss','thrombolysis','gcs','status'] %}{{ row(tools[k],true) }}{% endfor %}
     </div>
-    {{ cap("Clinic & duty","#military","Military") }}
+    {{ cap("Clinic","#symptoms","All visits") }}
     <div class="list">
-      {{ row(dict(label="Migraine prevention",icon="pill",href=tools['migraine-prevention'].href)) }}
-      {{ row(dict(label="TRICARE forms",icon="shield",href=tools['headache-forms'].href)) }}
-      {{ row(links.military[2]) }}
+      {% for item in links.visits[:3] %}{{ row(item) }}{% endfor %}
     </div>
   </section>
 </div>
@@ -44,11 +42,20 @@
 </section>
 {% endfor %}
 {% for name,title,items in [
-    ('symptoms','All symptoms',links.calls + links.symptoms),
+    ('symptoms','Symptoms & clinic',links.calls + links.symptoms),
     ('military','Military medicine',links.military),
     ('tools','Doses & scales',links.tools)] %}
 <section class="browse" id="{{ name }}">
   {{ cap(title,"#home","On call") }}
+  {% if name == 'symptoms' %}
+    <nav class="topic-mode" aria-label="Visit type">
+      <a href="#first-visit">First visit</a><a href="#return-visit">Return visit</a>
+    </nav>
+    <a class="row" href="{{ 'presentation/' | url }}">What to check and when to refer {{ icon('arr') }}</a>
+    <div class="cap" id="return-visit"><h2>Follow-up &amp; medications</h2></div>
+    <div class="list">{% for item in links.visits %}{{ row(item,true) }}{% endfor %}</div>
+    <div class="cap" id="first-visit"><h2>Symptoms · check urgent causes first</h2></div>
+  {% endif %}
   <div class="list">{% for item in items %}{{ row(item,name=='tools') }}{% endfor %}</div>
   {% if name == 'tools' %}
     <a class="row" href="https://lern.la.gov/wp-content/uploads/Stroke-Reference-Cards-Final-update-05.05.2025.pdf#page=8">NIHSS cards · pages 8–11 {{ icon("arr") }}</a>

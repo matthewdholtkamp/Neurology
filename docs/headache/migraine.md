@@ -48,6 +48,8 @@ Screen for **medication overuse** in every chronic patient.
 - **Diary:** have the patient keep a headache diary; it drives both prevention decisions and
   (for service members) profile and disability documentation.
 
+**The Long Answer** · [Why does an aura move across the visual field?](../the-long-answer/migraine-aura.md)
+
 ## Workup
 
 Typical migraine with a normal exam needs **no imaging or labs**. Image (MRI preferred) only for
@@ -316,6 +318,8 @@ three bind the CGRP peptide (ligand) itself.** The oral **gepants** are all smal
     For migraine, **Emgality 120 mg** had no PA displayed in the live lookup; the **100 mg episodic-cluster formulation requires PA**. Ubrelvy/Qulipta have PA or claims-history rules; Nurtec is nonformulary with separate PA/MN requirements; Zavzpret is nonformulary with PA. See the **retrieved forms and exact failure/renewal criteria** below. A PTH/NDPH phenotype does not automatically establish covered Botox treatment.
 
     [Current PA/MN details, benefit routing and packet](../military/tricare.md) · [Live Formulary Search](https://www.express-scripts.com/frontend/open-enrollment/tricare/fst). Check the exact product, beneficiary and venue on the prescribing date.
+
+**The Long Answer** · [Why does brushing her hair hurt?](../the-long-answer/trigeminovascular-system.md)
 
 ## Order set — status migrainosus / ER
 

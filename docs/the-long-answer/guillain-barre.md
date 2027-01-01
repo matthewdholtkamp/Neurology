@@ -3,7 +3,7 @@ title: "How peripheral nerves fail — Guillain-Barré syndrome"
 description: "“His lumbar puncture is normal. Can we rule it out?” What a protein assay misses at a failing node of Ranvier."
 template: "physiology.html"
 number: "18"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "How peripheral nerves fail — Guillain-Barré syndrome"
 minutes: 22
 diagram: "guillain-barre"
@@ -78,6 +78,8 @@ An immune injury around the node offers another way to lose the margin. Consider
 
 The tendon tap has to stretch a spindle, send a synchronized sensory volley into a root, recruit enough motor neurons and return a relatively synchronized motor volley to muscle. A voluntary contraction can recruit motor units repeatedly over a much longer period. Reduce the number of fibers conducting in either limb of the reflex or spread their arrival times and a single tap can produce very little visible movement. Some voluntary force may remain. [@2,5,9]
 
+When Georges Guillain, Jean Alexandre Barré and André Strohl reported two soldiers in 1916, they included tracings of the reflex response alongside the spinal fluid findings. A **myogram** puts the muscle’s response on paper so the next person can inspect it. We preserved the observation, misplaced the third author and now routinely document the entire experiment as “0.” [@19]
+
 Now go back one chapter. Our construction worker lost input from above the lumbar motor pools. This patient may have trouble getting into or out of those pools along roots and peripheral nerves. Both knees can give us the same answer. A new sensory boundary on the trunk, sphincter disturbance or a sharply asymmetric examination requires us to reopen the localization while we keep monitoring respiratory function. [@1,2]
 
 </details>
@@ -102,6 +104,8 @@ These are illustrative values, with no attempt to apply formal diagnostic criter
 There is a clinical reason to care about the difference. Restoring nodal conduction along an intact axon is a different repair job from reconnecting muscle fibers after their supply has degenerated. Even if today's tracing convincingly identifies a site of failure, one snapshot can leave the direction of that process unresolved. The man who needed help to get up this morning cannot wait for a second recording to settle which repair he will need. [@1,2,6]
 
 ## What a lumbar puncture samples {#evidence}
+
+Try reading the very same spinal fluid report twice. Keep the protein concentration fixed and change only the upper limit used to flag it. Now put yesterday morning’s first difficult climb beside the collection time. Both choices matter to the fraction called abnormal. [@3,14]
 
 CSF protein reflects events such as altered barrier permeability around roots. It does not count the sodium channels available at the next node. The clinical label **albuminocytologic dissociation** describes raised protein with relatively few cells. A disease of roots and nerves has no contractual obligation to deliver that combination by morning rounds. [@2,3]
 
@@ -165,9 +169,9 @@ The modified respiratory model uses the short interval between first weakness an
 
 ### Who was weak before the ICU? {#icu-weakness}
 
-A second patient has survived septic shock. The sedatives are off and he cannot lift his legs or come off the ventilator. Find the last documented normal exam. In Bed 18, weakness brought him to the hospital. In the next bed it may have developed during critical illness.
+A second patient has survived septic shock. The sedatives are off and he cannot lift his legs or come off the ventilator. Find the last documented normal exam. In our first patient, weakness brought him to the hospital. In the next bed it may have developed during critical illness.
 
-| Question | Bed 18 · suspected GBS | New weakness during critical illness |
+| Question | Weakness before admission · suspected GBS | New weakness during critical illness |
 | --- | --- | --- |
 | Sensation | Paresthesias can precede weakness. Motor variants can spare sensation. | Distal loss suggests a neuropathic component. Pure myopathy generally spares sensation. |
 | Autonomic clues | Watch for rhythm and pressure swings. | Sepsis and pressors complicate interpretation. Review drugs and the whole course. |
@@ -178,7 +182,7 @@ A third pattern, **fatigable ocular and bulbar weakness with preserved sensation
 <details class="dig" markdown="1">
 <summary>Does an area under the curve of 0.84 mean an 84% chance of intubation?</summary>
 
-Luijten and colleagues studied 1,133 eligible participants. A useful way to think about discrimination is to draw one person who needed ventilation and another who did not over a specified interval. How often does the model put the first person higher on the risk list? An area under the curve of 0.84 describes that kind of ordering performance. A patient's individual probability is a separate calculation using the actual inputs and the time horizon. [@13]
+Luijten and colleagues studied 1,133 eligible participants. A useful way to think about discrimination is to draw one person who needed ventilation and another who did not over a specified interval. How often does the model put the first person higher on the risk list? The area under the curve measures that ability to rank patients. It was 0.84 in the development sample and 0.83 when the team resampled the data to check the model internally. A patient's individual probability is a separate calculation using the actual inputs and the time horizon. [@13]
 
 A hospital could have a very different threshold for starting ventilation and still see similar ordering of risk. Whether the predicted percentages agree with the local event rates is a calibration question. And a person who already cannot manage secretions needs bedside intervention regardless of his rank among 1,132 other people. This model helps decide where to watch closely. The team at the bed decides what support is needed now. [@1,2,8,13]
 

@@ -279,6 +279,8 @@ In this published example, the estimated core is **15 mL** in pink and the delay
 
 [Enlarge figure](../assets/clinical/stroke-ct-perfusion.jpg){ .expand-image } · [Mangiardi et al. © 2023, Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10378392/#diagnostics-13-02425-f001) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Original figure, unchanged.
 
+**The Long Answer** · [How much of that perfusion “core” is an estimate?](../the-long-answer/ischemic-penumbra.md)
+
 ## Major stroke trials — what changes the decision { #major-stroke-trials-20202025-cliffs }
 
 **Read the entry criteria first.** The abstract has never met the patient on your stretcher.

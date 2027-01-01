@@ -2,7 +2,7 @@
 title: "Cerebral metabolism, oxygen delivery and ischemic thresholds"
 description: "“His sat is 100%. Why can’t he name a pen?” A delayed deficit after aneurysm repair and a request to transfuse to 10."
 template: "physiology.html"
-updated: "30 December 2026"
+updated: "1 January 2027"
 number: "04"
 headline: "Cerebral oxygen delivery"
 minutes: 21
@@ -200,6 +200,8 @@ Attwell and Laughlin assembled such a budget for rodent gray matter. Their numer
 A scan showing low metabolism therefore needs a companion question. Is there less demand, inadequate supply or tissue that can no longer use what arrives? The next experiment changed the amount of oxygen offered and measured what the brain did with it.
 
 ## What happened when someone actually gave blood? {#pet}
+
+The blood bank issues a unit to one patient. The PET scanner will give us an answer for each of several pieces of that patient’s brain. Keep track of which one gets counted in the next paragraph. A hundred regions from eight people still leaves us with eight people. [@11]
 
 Dhar and colleagues studied eight anemic patients with SAH using oxygen-15 PET before and after one unit of red cells. This is a much better way to challenge our equation than plugging a higher hemoglobin into it and congratulating ourselves. [@11]
 

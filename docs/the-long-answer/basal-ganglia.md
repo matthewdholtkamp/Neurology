@@ -3,7 +3,7 @@ title: "The basal ganglia"
 description: "“He moves the most when his Parkinson medicine is working. How does that make sense?” Follow the medication clock, then try to explain what happens when a surgeon interrupts an output nucleus."
 template: "physiology.html"
 number: "26"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "The basal ganglia"
 minutes: 22
 diagram: "basal-ganglia"
@@ -30,7 +30,7 @@ study_sections:
 
 **Identify the movement and verify actual dose times before changing levodopa.** Preserve the verified schedule, check the administration record for dopamine blockers such as metoclopramide and arrange specialist review. Sudden severe generalized movements, fever, confusion, new focal signs or impaired swallowing deserve urgent assessment. Abruptly withholding dopaminergic therapy can create a second emergency. [@1,9,10]
 
-At breakfast the man in Bed 26 needs two hands to get a spoon to his mouth. An hour after his usual levodopa he is eating unaided. His left shoulder rolls, his head drifts sideways and a foot makes a small excursion under the tray.
+At breakfast a man with Parkinson disease needs two hands to get a spoon to his mouth. An hour after his usual levodopa he is eating unaided. His left shoulder rolls, his head drifts sideways and a foot makes a small excursion under the tray.
 
 The nurse asks if the medication is working. He has a mouthful of eggs, which is already a fairly useful answer.
 
@@ -104,6 +104,8 @@ Restoring dopamine availability changes the responsiveness of multiple populatio
 
 ## Does one pathway wait politely for the other? {#experiment}
 
+Before looking at the animal, decide what you would count as an improvement. Getting the spoon off the table? Getting it to his mouth? Keeping the cereal on it? The first of these is considerably easier to measure in a mouse.
+
 In 2010 Kravitz and colleagues drove identified populations in mice. Activating the indirect pathway produced freezing and less movement. Driving the direct pathway increased movement and alleviated several motor deficits in a parkinsonian model. This is a powerful way to ask what a population can cause when recruited experimentally. [@4]
 
 Cui and colleagues recorded from mice trained to press a lever at their own pace. Activity in both populations rose as the mice initiated movement. How could opposing pathways be active together? Imagine reaching for the spoon while leaving the cup alone. Activity in one collection of channels could facilitate the selected action while activity elsewhere constrains competitors. Population recordings also average across cells and across time. The appealing story about the cup remains a hypothesis. [@3,5]
@@ -173,7 +175,7 @@ Imagine a neuron that fires ten times in a second. Distribute the spikes one eve
 
 {{spikes}}
 
-Imagine two competing actions each receiving ten inhibitory spikes. One target gets a long pause just as its excitatory input arrives. The other receives a spike at that instant. Which channel would you predict to be easier to recruit? Now look at the [lesion maps in Bed 30](unwanted-movements.md#injury-map). They cannot tell you which cell paused. [@8,14]
+Imagine two competing actions each receiving ten inhibitory spikes. One target gets a long pause just as its excitatory input arrives. The other receives a spike at that instant. Which channel would you predict to be easier to recruit? Now look at the [lesion maps in the chapter on unwanted movements](unwanted-movements.md#injury-map). They cannot tell you which cell paused. [@8,14]
 
 The problem gets worse when several cells converge. If all of them fire together there may be a large transient followed by a shared pause. Spread their spikes evenly across the second and a target can receive almost continuous inhibition. An investigator averaging the spike counts of every cell will report that absolutely nothing happened. The time structure of the population is a different measurement from its mean activity. [@8,12]
 

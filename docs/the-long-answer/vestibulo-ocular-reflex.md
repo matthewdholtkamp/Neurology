@@ -3,7 +3,7 @@ title: "The vestibulo-ocular reflex and the dizzy patient"
 description: "“The MRI is negative. Can I send him home?” What the eyes do while the scanner is still catching up."
 template: "physiology.html"
 number: "13"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "The vestibulo-ocular reflex and the dizzy patient"
 minutes: 23
 diagram: "vestibulo-ocular-reflex"
@@ -100,7 +100,11 @@ Give the turn a more believable shape. Begin at rest, increase head speed unifor
 
 {{triangle}}
 
-If a quick leftward saccade supplies the remaining 3 degrees just as the head stops, the line of sight ends up exactly where it started. Compare a photograph at the beginning with one at the end and you will congratulate the reflex on doing a job somebody else finished. The visual error was present in the middle. A momentary slip of the image and a perfectly respectable final eye position can coexist. [@4,14]
+{{angle}}
+
+{{clinicalplate}}
+
+Back at gain 0.6, if a quick leftward saccade supplies the remaining 3 degrees just as the head stops, the line of sight ends up exactly where it started. Compare a photograph at the beginning with one at the end and you will congratulate the reflex on doing a job somebody else finished. The visual error was present in the middle. A momentary slip of the image and a perfectly respectable final eye position can coexist. [@4,14]
 
 <details class="dig" markdown="1">
 <summary>Can you miss the correction even if you watch the eyes the whole time?</summary>
@@ -125,7 +129,15 @@ Compare that with the patient whose resting vestibular imbalance produces left-b
 
 Our man's examiner saw a genuine change in direction well before the limit of gaze. A right labyrinth problem could explain a poor right impulse. We would still need to account for the way he loses the target with his head resting quietly on the pillow. In the acute syndrome that is already enough to act. [@1,5,7]
 
+### Faster in one direction, or actually changing direction?
+
+Draw an arrow for the fast phase while the patient looks straight ahead. Suppose the arrow points left. Move the target a modest distance left, then right. If the beats become more conspicuous on the left and quieter on the right but the fast phase still goes left, the **intensity** has changed. That is the pattern described by Alexander’s law. [@18]
+
+Now suppose the arrow itself turns around when the patient looks right. You have a different finding. Check that you did not drive the eyes to the extreme end of gaze. A true direction change with modest eccentric gaze raises central concern. A fixed direction by itself cannot settle the cause. Our patient’s new hearing loss still matters, and a head impulse trace cannot clear him for discharge. [@1,18]
+
 ## What the original head impulse proved {#evidence}
+
+The most educational part of an eye movement can occur while your own eyes are busy watching something else. A recording lets you rewind. At the bedside we have to decide in advance which movement we are looking for.
 
 In 1988 Halmagyi and Curthoys had an unusually informative comparison group. Twelve patients had undergone unilateral vestibular neurectomy. Search coils measured eye and head motion. A rapid turn toward the operated side exposed corrective saccades. The authors knew which input had been cut. The ED seldom supplies this courtesy. [@3]
 

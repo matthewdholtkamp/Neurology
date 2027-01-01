@@ -287,6 +287,8 @@ a **corticobasal syndrome** that is sometimes AD pathology. Young onset skews at
 
 ---
 
+**The Long Answer** · [What does a better scan mean for the person paying the bills?](../the-long-answer/amyloid.md)
+
 ## 📚 Discover — evidence brief
 
 **Amyloid is necessary and insufficient — and the drugs prove both halves.** For decades the amyloid

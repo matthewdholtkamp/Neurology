@@ -3,7 +3,7 @@ title: "Dystonia, chorea and other unwanted movements"
 description: "“His arm keeps flying out. Is this a seizure?” Describe three seconds of movement before you name the disease that caused it."
 template: "physiology.html"
 number: "30"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Dystonia, chorea and other unwanted movements"
 minutes: 23
 diagram: "unwanted-movements"
@@ -30,7 +30,7 @@ study_sections:
 
 **Protect him from injury. Check airway, glucose and responsiveness.** Activate the [stroke pathway](../stroke/index.md#acute-stroke-checklist-what-i-want-done-in-order) for abrupt unilateral onset. Establish last known well and look for weakness, gaze deviation or language change. If ongoing seizure or status is suspected, follow the [seizure emergency pathway](../seizure/index.md) immediately. Get the witness description while the team works. [@1,2,3,12]
 
-At 4:32 the man in Bed 30 knocks a cup off the tray. His left shoulder suddenly abducts. The elbow straightens, the wrist turns and several fingers seem to have independent travel arrangements. He apologizes about the coffee while the left leg starts moving.
+At 4:32 a man on the medical ward knocks a cup off the tray. His left shoulder suddenly abducts. The elbow straightens, the wrist turns and several fingers seem to have independent travel arrangements. He apologizes about the coffee while the left leg starts moving.
 
 Someone calls it shaking. Someone else calls it a seizure. We have enough witnesses to get three seconds of useful verbs.
 
@@ -118,9 +118,11 @@ The response to a magnetic pulse reflects several levels of the motor system. It
 
 </details>
 
-Come back to Bed 30. He occasionally ends up with the wrist turned inward. If you freeze the video at that instant you could make a persuasive slide on dystonia. Let the next few seconds play. The postures change, the direction wanders and the leg joins in without a reproducible sequence. A still photograph of a traffic accident can also make a car appear parked. The trajectory carries much of the diagnosis. [@1,4,5]
+Come back to the spilled drink. He occasionally ends up with the wrist turned inward. If you freeze the video at that instant you could make a persuasive slide on dystonia. Let the next few seconds play. The postures change, the direction wanders and the leg joins in without a reproducible sequence. A still photograph of a traffic accident can also make a car appear parked. The trajectory carries much of the diagnosis. [@1,4,5]
 
 ## What did the famous overlap actually overlap? {#evidence}
+
+Put all the published lesions on one brain and ask where they touch. Now take each lesion separately and ask which other regions usually fluctuate with that location in a group of healthy volunteers. We have just made two maps. The first map asks where tissue was injured. The second asks what that tissue might have communicated with before the injury.
 
 Laganiere and colleagues mapped 29 published lesions associated with hemichorea–hemiballismus onto a common reference brain. Superimpose the injuries themselves and the locations are heterogeneous. Instead, take each lesion location and ask which other regions fluctuate with that location in resting scans of healthy people. Then overlap the resulting maps. [@7]
 
@@ -188,6 +190,8 @@ Act on severe hyperglycemia now. Check hydration, electrolytes, acid–base stat
 {{study}}
 
 Patients in that literature often had striatal abnormalities, particularly in the putamen. Contralateral CT hyperdensity or T1 hyperintensity on MRI can provide a clue. Findings can disagree across modalities and occasionally mimic blood. Review the images with radiology and pursue alternatives. The published cases tell us how selected patients presented. They cannot estimate how often an arm movement at a glucose of 438 represents diabetic striatopathy. [@8]
+
+{{clinicalplate}}
 
 ### What does a glucose of 438 explain by itself?
 

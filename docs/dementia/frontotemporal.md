@@ -151,6 +151,8 @@ valuable interventions are non-pharmacological.
 
 ---
 
+**The Long Answer** · [What can change while memory stays intact?](../the-long-answer/frontotemporal-degeneration.md)
+
 ## 📚 Discover — evidence brief
 
 **FTD is the dementia that arrives disguised as a character change.** Because the earliest damage is

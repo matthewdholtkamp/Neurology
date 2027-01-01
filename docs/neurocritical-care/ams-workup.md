@@ -204,6 +204,8 @@ Run Tier 1 **in parallel within the first 24 hours**, ordered by danger — not 
 
     [Current PA/MN details, benefit routing and packet](../military/tricare.md) · [Live Formulary Search](https://www.express-scripts.com/frontend/open-enrollment/tricare/fst). Check the exact product, beneficiary and venue on the prescribing date.
 
+**The Long Answer** · [How can you miss delirium in a quiet room?](../the-long-answer/delirium.md)
+
 ## Disposition
 
 | Situation | Disposition |

@@ -101,6 +101,8 @@
 
 For ongoing impaired consciousness or new periodic discharges, use [EEG interpretation on call](../presentation/eeg.md).
 
+**The Long Answer** · [Who decided that five minutes is status?](../the-long-answer/status-epilepticus.md)
+
 ## Is it actually a seizure? (mimics)
 
 Before you commit to lifelong ASMs, exclude the imitators — **syncope** (convulsive syncope after a
@@ -136,6 +138,18 @@ seizure-vs-syncope-vs-functional differentiation table and workup, see
     - **Seizure after TBI?** Distinguish early provoked seizures from **post-traumatic epilepsy** —
       see [Post-traumatic seizures](../tbi/seizures.md). Prophylaxis is a 7-day intervention that does
       *not* prevent epilepsy.
+
+## Breakthrough seizure and follow-up { #breakthrough }
+
+**Still convulsing, recurring without recovery, or not waking as expected?** Get emergency help. Use the [status pathway](#status-epilepticus-the-timed-escalation-ladder-the-code) for ongoing status. Assess persistent altered consciousness urgently, including possible nonconvulsive status. A new focal deficit needs the [stroke pathway](../stroke/index.md) even if the event looked like a seizure.
+
+1. **Back to baseline?** Compare with the usual event. Get the witness account, duration, injuries, rescue doses and recovery. A different event reopens the differential, including [syncope](../presentation/spells.md).
+2. **What changed?** Reconcile actual doses and access, recent changes, interactions, illness, sleep and alcohol. Check glucose, targeted labs and a drug level when it would change the plan. Document sampling time and the last dose. Avoid reflexively increasing a drug the patient could not obtain.
+3. **Before leaving** confirm the next scheduled dose, a written [rescue and safety plan](#counseling-rescue-plan-driving), who will review results and when epilepsy follow-up will occur. Escalate recurrent events or an unsafe plan. At follow-up compare seizure days, recovery and adverse effects against baseline.
+
+[Acute medical review, seizures in known epilepsy](https://pmc.ncbi.nlm.nih.gov/articles/PMC6334097/) · [Reassessment after recurrence, NICE NG217](https://www.nice.org.uk/guidance/ng217/chapter/Diagnosis-and-assessment-of-epilepsy)
+
+**The Long Answer** · [What ends a seizure?](../the-long-answer/seizure-dynamics.md)
 
 ## Picking an ASM (by seizure type & the patient)
 

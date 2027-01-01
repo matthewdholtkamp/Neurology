@@ -3,14 +3,14 @@ title: "Lewy bodies, hallucinations and fluctuating cognition"
 description: "“There are apparently three children in his hospital room.” His wife recognizes the story. What worries her is how difficult it has become to wake him."
 template: "physiology.html"
 number: "39"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Lewy bodies, hallucinations and fluctuating cognition"
 minutes: 23
 diagram: "lewy-bodies"
 alt: "He normally recovers his attention by afternoon. Today he remains impaired."
 caption: "A familiar fluctuation changes"
 aliases: ["A familiar fluctuation changes"]
-guides: {"Lewy body guide": "dementia/lewy-body/", "Altered mental status": "neurocritical-care/ams-workup/#rapid-approach"}
+guides: {"Symptoms and treatment": "dementia/lewy-body/#management", "Altered mental status": "neurocritical-care/ams-workup/#rapid-approach"}
 study_sections:
   - {"id": "call", "label": "Three visitors", "short": "Start", "group": "At the bedside"}
   - {"id": "signal", "label": "The usual afternoon", "short": "Baseline"}
@@ -31,7 +31,7 @@ study_sections:
 
 **Find out whether he is safe and awake.** A new reduction in arousal or change from baseline warrants immediate medical evaluation. Check airway, ventilation, circulation, glucose, temperature, oxygenation and a focused neurological exam. Get emergency help for impaired consciousness, unstable physiology, a sudden deficit or suspected seizure. Ask what drugs he has actually received. **Avoid haloperidol in suspected dementia with Lewy bodies.** Flag the risk before anyone reaches for the ward’s usual agitation order. [@1,2,3]
 
-The man in Bed 39 is watching three children sit on the radiator. He asks the nurse to leave the door open so their mother can find them. She checks the radiator. The census remains unchanged.
+The man on the medical unit is watching three children sit on the radiator. He asks the nurse to leave the door open so their mother can find them. She checks the radiator. The census remains unchanged.
 
 His wife recognizes the description immediately. The children have been visiting their house for months. What she has never seen before is her husband sleeping through breakfast and lunch and barely responding when she shakes his shoulder. The team calls for urgent assistance.
 
@@ -165,6 +165,8 @@ In an uncertain history, give ranges and say who provided them. A diagnosis of P
 
 ## Would a scan settle the argument? {#tests}
 
+His nurse wants to know how to keep him safe while he is seeing children on the radiator. Which test could change what she does tonight? Which question belongs in the later investigation of his decline?
+
 The consensus indicative biomarkers include reduced striatal dopamine transporter uptake on functional imaging, low cardiac uptake on MIBG scintigraphy and polysomnographic confirmation of REM sleep without atonia. These measure different functions. A presynaptic dopaminergic terminal, a cardiac sympathetic nerve ending and a sleep-related motor circuit are unlikely to fail in perfect synchrony. [@1]
 
 FP-CIT binds to dopamine transporters. Reduced striatal signal can support degeneration of the nigrostriatal system. Ask what the competing diagnosis is. Alzheimer’s disease without substantial nigrostriatal involvement is a different comparator from another degenerative parkinsonian syndrome. Review possible medication interference and the quality of the acquisition with the imaging team.
@@ -208,6 +210,8 @@ The study was small and retrospective. Prescribing was influenced by behavior, d
 In a 20-week randomized study of 120 people with Lewy body dementia, rivastigmine improved broader behavioral outcomes and the investigators reported fewer hallucinations and delusions during treatment. A confirmatory donepezil trial did not meet its prespecified combined requirements for superiority even though a cognitive outcome improved in one dose group. The neuropsychiatric comparison did not establish a corresponding benefit. [@15,16]
 
 A review including 89 papers found only six trials that reported visual hallucination outcomes separately from other neuropsychiatric symptoms. A total score can improve through changes in anxiety or apathy while the same three children continue to occupy the radiator. Decide whether the intended outcome is fewer images, less fear, fewer injuries or improved attention. Ask the same question after treatment. [@17]
+
+**Two different calls.** A new drop in arousal or immediate danger needs help at the bedside now. A frightening hallucination that keeps returning after the acute illness clears calls for a [longer-term medication review](../dementia/lewy-body.md#management). The treatments discussed there have different indications, onset times and risks. None is a general-purpose rescue order. [@1]
 
 For ongoing symptoms review cholinesterase inhibitor options with the treating team, including pulse, conduction history, syncope, weight and gastrointestinal tolerance. Specialist treatment of severe persistent psychosis requires an individual safety plan. A long-term cognitive treatment is of very little use as an immediate answer to an unsafe situation at two in the morning. [@14,18]
 

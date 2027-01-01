@@ -26,11 +26,19 @@ If walking is the main problem, see [adult gait, ataxia and falls](gait-ataxia.m
     - **Triggered positional spells:** use Dix–Hallpike for suspected posterior canal BPPV. Brief, characteristic upbeat-torsional nystagmus supports that diagnosis. If compatible, use the Epley maneuver on the affected side, adapting or deferring positional maneuvers when neck mobility or injury makes them unsafe. With a compatible history and horizontal or absent positional nystagmus on Dix–Hallpike, use the supine roll test or refer for lateral canal assessment.
     - **Spontaneous episodic symptoms with TIA concern:** use the [TIA pathway](../stroke/tia.md) and discuss CTA or MRA for large-vessel pathology. The scan should answer the vascular question.
 
+**The Long Answer** · [Why can an eye movement matter after a negative MRI?](../the-long-answer/vestibulo-ocular-reflex.md)
+
 ## Treatment and disposition
 
 Use repositioning for typical posterior canal BPPV and review fall precautions. Routine imaging and vestibular suppressants are unnecessary in a characteristic, confirmed case. Arrange reassessment within one month, sooner for ongoing disability or atypical findings. For probable vestibular neuritis after a central cause has been addressed, review hydration, symptom support and vestibular rehabilitation. GRACE-3 treats corticosteroids in the first three days as a shared decision with very low certainty of benefit. Use local prescribing guidance if considering them.
 
 Observe, admit, or transfer when stroke remains plausible, walking is unsafe, oral intake is inadequate, or timely evaluation cannot be completed locally. For a secure peripheral diagnosis, document gait and reassessment, arrange follow-up, and give return instructions for new neurologic symptoms or worsening imbalance. For symptoms after head injury, use [post-TBI vestibular care](../tbi/vestibular.md).
+
+## Tinnitus and hearing change { #tinnitus }
+
+**New focal deficit, suspected stroke or uncontrolled acute vertigo with tinnitus?** Seek emergency assessment now. Use the [stroke checklist](../stroke/index.md) for suspected stroke.
+
+Ask exactly when hearing changed. NICE recommends assessment within **24 hours** for tinnitus with hearing loss developing over **3 days or less** within the last **30 days**. Use the local urgent ENT pathway. Refer persistent pulse-synchronous tinnitus for evaluation. [NICE NG155, §§1.2 and 1.4](https://www.nice.org.uk/guidance/ng155/resources/tinnitus-assessment-and-management-pdf-66141841962949#page=9)
 
 !!! military "Military medicine"
     Document whether symptoms impair safe driving, climbing, weapons handling, or flight duties. Record onset and exposure or injury history for EPTS/LOD. Use [profile, retention and MEB/IDES guidance](../military/deployability.md) and the [deployment medication screen](../military/deployment-medications.md). Review sedating medications and involve flight medicine for covered duties.

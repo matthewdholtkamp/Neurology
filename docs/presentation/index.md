@@ -4,6 +4,10 @@
 
 Choose the closest symptom. Check urgent actions before the differential.
 
+**When to call neurology.** Use the time-critical pathways below for emergencies. For a new or progressive deficit, give onset and trajectory, baseline function, the finding that localizes it and what has changed since the last exam. State what decision you need help with now. Include the actual imaging, medication list, last relevant dose and pending tests when available. Never wait for a complete referral packet to make an emergency call.
+
+**At a return visit** compare function with baseline, confirm what the patient actually took and assign the next result to a named clinician. Jump to [migraine prevention](../headache/migraine.md#preventive-treatment-the-ladder), [breakthrough seizure](../seizure/index.md#breakthrough), [after stroke](../stroke/prevention.md#after-discharge), or [Parkinson medication timing](../movement-disorder/index.md#inpatient-emergencies-act-now).
+
 | What are you seeing? | Start here |
 |---|---|
 | New neurologic finding without a clear localization | [Focused neuro exam and localization](neuro-exam.md) |

@@ -3,7 +3,7 @@ title: "Why intracranial hypotension causes headaches"
 description: "“Her opening pressure was normal. Can she still have a CSF leak?” Ask what happens between getting out of bed and finishing breakfast."
 template: "physiology.html"
 number: "25"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Why intracranial hypotension causes headaches"
 minutes: 22
 diagram: "intracranial-hypotension"
@@ -29,7 +29,7 @@ study_sections:
 
 **Yes. Establish the postural history and screen for complications.** A thunderclap onset, declining alertness, seizure or new focal deficit needs emergency assessment. In a stable patient with suspected spontaneous intracranial hypotension, order brain MRI with IV contrast and ideally whole-spine MRI with a high-resolution, heavily T2-weighted 3D sequence. Avoid a lumbar puncture solely to prove the pressure is low. [@1,8]
 
-In Room 25 a teacher is fine at 6:30, miserable by breakfast and horizontal in the nurse’s office by second period. An outside lumbar puncture last week recorded 14 cm H₂O in lateral decubitus. The discharge note says “pressure normal.” The headache started three weeks before the procedure.
+A teacher is fine at 6:30, miserable by breakfast and horizontal in the nurse’s office by second period. An outside lumbar puncture last week recorded 14 cm H₂O in lateral decubitus. The discharge note says “pressure normal.” The headache started three weeks before the procedure.
 
 Our best measurement so far was made in the one position in which she feels pretty good.
 
@@ -108,6 +108,8 @@ At 6:30 she feels well lying down. Twenty-five minutes after sitting up she has 
 What if the headache takes until late afternoon to appear now? Ask about the first few days of illness as well as the current pattern. Record the delay she actually describes. A working definition helps make histories comparable, but its time boundary has no authority to erase a well-documented earlier positional syndrome. Keep considering migraine, autonomic symptoms and neck-related pain when the pattern changes. [@1,3,8]
 
 ## Who put “hypotension” in charge of the diagnosis? {#evidence}
+
+The teacher has supplied a beautifully reproducible experiment five mornings a week. The lumbar puncture supplied a pressure measured on one occasion while she was lying down. How often do those observations disagree?
 
 Kranz and colleagues looked back at 106 patients with the syndrome who had pressure measurements before treatment. Only 34% had an opening pressure at or below 6 cm H₂O. Body habitus, symptom duration and imaging features explained some variation. A value of 14 has plenty of company. [@2]
 

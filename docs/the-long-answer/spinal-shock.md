@@ -3,7 +3,7 @@ title: "Reflexes, muscle tone and spinal shock"
 description: "“His legs are flaccid and areflexic. How can this be a spinal cord injury?” Why a knee jerk can disappear with its entire circuit still in place."
 template: "physiology.html"
 number: "17"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Reflexes, muscle tone and spinal shock"
 minutes: 22
 diagram: "spinal-shock"
@@ -49,6 +49,8 @@ A pair of fibular nerves would have considerable difficulty arranging a bilatera
 <a class="continueCase" href="#return">Check the imaging and sacral exam →</a>
 
 ## A knee jerk needs a starting voltage {#mechanism}
+
+Take the scaffold out of the history for a moment. What would have to work for his foot to move after a tap below the kneecap? Draw that circuit first. Then add the pathways from the brain that the injury might have interrupted.
 
 A tap on the patellar tendon briefly stretches quadriceps. The receptor of interest sits in a muscle spindle. A group Ia afferent enters the spinal cord and excites the quadriceps alpha motor neuron. If that neuron fires, its axon returns through the femoral nerve and muscle fibers contract. Parallel interneurons help quiet the antagonists. “Monosynaptic” refers to the direct central excitatory connection, an admirably selective account of the personnel involved. [@4]
 

@@ -19,6 +19,8 @@
     5. **Sensation and coordination.** Compare sides for touch and pin, test vibration and joint position when needed, and look for a truncal level or extinction. Check finger–nose and heel–shin with weakness accounted for.
     6. **Stance and gait, when safe.** Watch the patient stand, start, turn and walk. Use assistance and document when testing is unsafe. If gait is the symptom, a normal supine exam leaves the key question unanswered.
 
+**The Long Answer** · [Where do the fibers for the thumb cross?](../the-long-answer/corticospinal-tract.md)
+
 ## Where is the lesion?
 
 | Pattern to look for | Likely level or next question |
@@ -32,12 +34,16 @@
 
 **Handoff example:** “Last known well 01:10. Awake, follows two-step commands. New right lower facial weakness, right arm drift and word-finding difficulty. Baseline walks independently. Glucose checked. Stroke team activated.” Name the next exam time and callback trigger. Repeat the same exam before transfer and immediately for any change.
 
+**The Long Answer** · [How do you separate language from articulation?](../the-long-answer/aphasia.md) · [What can two simultaneous stimuli uncover?](../the-long-answer/spatial-neglect.md)
+
 ## Disposition
 
 New or progressing focal deficits, declining alertness, unsafe swallowing or breathing, inability to walk safely, and suspected cord compression need emergency evaluation. For stable outpatient findings, document the working localization, the test or referral that would change it, and the escalation instructions.
 
 !!! military "Military medicine"
     Record observable function such as gait, hand dexterity, visual fields and fatigability. Document onset and duty or injury context for EPTS/LOD. Use the [profile, retention and MEB/IDES guide](../military/deployability.md) and [deployment and medication screen](../military/deployment-medications.md) for the confirmed diagnosis, task limitations and applicable theater or special-duty standards.
+
+**The Long Answer** · [Why can a strong hand fail to use a familiar object?](../the-long-answer/apraxia-agnosia.md)
 
 ## Discover
 

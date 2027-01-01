@@ -2,7 +2,7 @@
 title: "Cortical spreading depolarization and migraine aura"
 description: "“The zigzag is gone. Now she can’t find her words.” Follow a visual aura across the cortex and find out what the clock can’t diagnose."
 template: "physiology.html"
-updated: "30 December 2026"
+updated: "1 January 2027"
 number: "08"
 headline: "The moving scotoma"
 minutes: 21
@@ -78,6 +78,8 @@ This is a history exercise for a patient who has recovered enough to do it. Bed 
 Her husband remembers wrong words after the lights faded. That observation survives even if our entire reconstruction of the page turns out to be nonsense. Carry it forward separately.
 
 ## How fast is a zigzag? {#map}
+
+A patient can tell us where the shimmering edge was in her **visual field**. We want to know how far something moved across **cortex**. Those two maps have very different scales. An inch on a piece of graph paper would make a lousy ruler for the occipital lobe.
 
 In 1941 psychologist Karl Lashley described and mapped his own scotomas. His measuring instrument was also the part of the brain having the event. The useful trick was to infer the behavior of a moving cortical disturbance from the changing outline in his visual field. [@6]
 

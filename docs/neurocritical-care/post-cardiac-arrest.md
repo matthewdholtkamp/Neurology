@@ -34,6 +34,8 @@ Patients requiring ventilatory, hemodynamic, temperature or seizure management n
 !!! military "Military medicine"
     Give the transport team the arrest timeline, exam trend, drug times and temperature phase. During recovery document cognitive, motor and endurance limitations, plus onset and duty context for EPTS/LOD. Use the [profile, retention and MEB/IDES guide](../military/deployability.md) and [deployment screen](../military/deployment-medications.md).
 
+**The Long Answer** · [Which clock starts the waiting period?](../the-long-answer/post-arrest-brain.md)
+
 ## Discover
 
 Temperature targets are a range within an active protocol. Prognostication is a separate decision that depends on timing, confounders and the agreement of several findings. See [death by neurologic criteria](brain-death.md) for that distinct determination.

@@ -3,7 +3,7 @@ title: "The visual pathways and visual field defects"
 description: "“He keeps running into things on his left.” Two eyes, one missing half of the room and a very persuasive cup of coffee."
 template: "physiology.html"
 number: "31"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "The visual pathways and visual field defects"
 minutes: 26
 diagram: "visual-fields"
@@ -32,7 +32,7 @@ study_sections:
 
 **Activate the acute stroke pathway now.** Get his last known well, check glucose, assess airway and circulation, and arrange immediate brain and vascular imaging through the stroke team. Tell them exactly what he can no longer do. A low stroke score and a very good eye chart can coexist with a disabling deficit. Field testing goes on while the team moves. Nobody is waiting for a Humphrey printout. [@1,2,3]
 
-At 07:12 the man in Bed 31 read the breakfast menu to his wife. At 07:19 he walked into the left side of the bathroom door. He says his left eye went out. He reads your name badge, recognizes his wife and objects to the coffee on general principles. His arms stay up. Speech sounds normal. He still misses your hand on his left.
+At 07:12 our patient read the breakfast menu to his wife. At 07:19 he walked into the left side of the bathroom door. He says his left eye went out. He reads your name badge, recognizes his wife and objects to the coffee on general principles. His arms stay up. Speech sounds normal. He still misses your hand on his left.
 
 His wife supplies the times. He normally drives a delivery truck. She wants to know how somebody who can read the fine print on a hospital menu could possibly have missed a door.
 
@@ -119,7 +119,7 @@ De Luca and colleagues studied 67 people with right hemisphere damage after stro
 
 There is no mathematical conflict with Kerr. A small depressed patch in a mixed eye population is a different target from a large dense defect in a selected stroke population. The test procedures differed too. Even a technique with a true sensitivity of 95% has about a 31% chance of hitting 23 out of 23 positives if results are independent and the chance is constant. Multiply 0.95 by itself 23 times. That calculation illustrates sampling variability. It does not estimate this protocol’s true sensitivity.
 
-The part I would import into Bed 31 is the discipline of a person watching fixation and a second method of looking for a missed boundary. I would leave the guarantee in the original sample.
+The part I would bring back to the breakfast table is the discipline of a person watching fixation and a second method of looking for a missed boundary. I would leave the guarantee in the original sample.
 
 <div class="paired"><div><b>Single test</b>An isolated response samples one type of target.</div><div><b>Combined screen</b>Static quadrants and moving boundaries provided different opportunities to detect loss.</div></div>
 
@@ -140,6 +140,8 @@ The classic disconnection account starts with a damaged left visual cortex. Rema
 A slow reader who loses the first word on a line has a different problem to solve from someone who cannot recognize a clearly presented word even when they can describe its letters. A field deficit, eye movement strategy, attention and higher visual processing can each contribute. Our patient reads his name badge at fixation. We have learned very little about the time it takes him to find the beginning of the next line. [@12,15]
 
 ## Why is the center so expensive? {#evidence}
+
+**Cortical magnification = millimeters of cortex along a map ÷ degrees of visual field represented.** Measure a short stretch at a time. Multiplying the size of his entire missing field by the value at fixation would give him a very impressive occipital lobe.
 
 Draw a row of equal ten-degree intervals from fixation to the periphery. Now cut up primary visual cortex and pay each interval the amount of tissue devoted to processing it. The first interval will walk out of the meeting with a spectacularly disproportionate settlement. This is **cortical magnification**. A degree near fixation occupies much more cortical distance than a degree farther out. The map has a scale, and the scale changes as you walk along it. [@8,9]
 
@@ -204,7 +206,7 @@ Shin and colleagues reported a man with a right homonymous deficit following a l
 
 In a larger referral cohort, Zhang and colleagues found improvement in 101 of 263 defects followed in 254 patients. A person tested early has time to show a change between tests. A person first referred after months of adaptation has already lived through part of the period in which improvement might have occurred. Timing of entry changes the apparent prognosis. The subset who returned for formal follow-up may also differ from the people who did not. [@14]
 
-For Bed 31, record a baseline he can reproduce and the question you hope the next test will answer. Bring back the prior report, the settings, the visual correction and the reliability information. The sentence “fields better” is going to have a very short and unhappy life at the next visit.
+For this patient, record a baseline he can reproduce and the question you hope the next test will answer. Bring back the prior report, the settings, the visual correction and the reliability information. The sentence “fields better” is going to have a very short and unhappy life at the next visit.
 
 </details>
 

@@ -31,6 +31,8 @@
     - **Plasma exchange** is an alternative, typically **four to five exchanges over one to two weeks** for patients unable to walk unaided presenting within four weeks. Choose with neurology and apheresis based on access, contraindications and clinical stability. See [infusion and exchange protocols](../immunotherapy-order-sets.md).
     - Use aspiration and thrombosis precautions as indicated, monitor autonomic instability, and start rehabilitation in hospital. Corticosteroids are ineffective for classic GBS. Avoid routine sequential IVIG and exchange or a second IVIG course for predicted poor outcome. Reassess new deterioration after stabilization with neurology. Worsening beyond eight weeks from onset or three or more treatment-related fluctuations should raise acute-onset CIDP.
 
+**The Long Answer** · [What can an early lumbar puncture miss?](../the-long-answer/guillain-barre.md)
+
 ## Disposition and handoff
 
 Admit suspected GBS for serial neurologic and respiratory assessment. Escalate to ICU for respiratory, bulbar or autonomic risk. If the facility cannot provide monitoring or respiratory support, call early for transfer. Send onset and progression, last safe ambulation, cough and swallowing status, respiratory trends, and hemodynamic events.

@@ -28,6 +28,16 @@ For each new study chapter, add the Markdown path to the Long Answer list in `mk
 
 Make an evidence decision before the first draft. If a correction is inaccessible, record exactly what remains unknown, independently support any decision that survives and remove any unsupported detail. Track a corrected abstract, an outside review and a directly read notice separately. Keep the unresolved limitation in the reader when it could change interpretation. Keep review artifacts and publication approval separate.
 
+### Make the reasoning recognizable and the story specific
+
+- **Choose a setting that changes the question.** A family member, therapist, resident or nurse notices something different in clinic, in the recovery room or at home. Give the patient a concrete task to recover. A chapter number is never a room assignment.
+- **Pass the internist test.** Describe what the patient does, explain one causal step in ordinary language, then name it. Ask a reader to teach it back without the glossary. If the explanation needs an unstated intermediate step, write that step before adding terminology.
+- **Investigate one real disagreement.** Find the earliest relevant observation, the strongest competing explanation or negative study, and the detail that decides how far you can apply either. Use an actual trial only when one addresses this question. Label animal, model and human evidence.
+- **Show a prediction.** Use a worked relationship with units when appropriate. Choose a continuous control for a continuum, paired exams for a classification, or an observed trace for timing. Ask which result would change the call. Include a legible static state. Seek authentic, permission-cleared images when they add evidence. Record provenance, license, credits and modifications. Never present a schematic as patient data.
+- **Teach from the image.** Tell the reader where to look and what to conclude. Aim for two short sentences. Keep a clinically important exception beside the result. Remove generic repeated caveats.
+- **Audit the evidence by consequence.** Obtain full text for new treatment decisions and numeric study plots, identify the relevant table, supplement, corrections and exclusions, or narrow or omit the claim. Distinguish a verified label or guideline from a trial, an abstract and an untested interpretation. Record open items by claim. A citation count cannot establish validity.
+- **Return the call in one screen.** Give the observation, the mechanism and the action, then change one detail on rounds. Vary the central investigation and preserve familiar navigation. Add a short question at the related bedside decision with a link into this chapter, plus a return link to the practical pathway. Test symptom wording and ambiguity on both screens.
+
 ### 1. Start with a decision
 
 Choose one fictional patient, one question a nurse or resident might actually ask and one tempting mistake. Give the safe first response before the history lesson. Link to the matching section of the on-call guide. Keep the full protocol there. Repeat a safety condition in the chapter if omitting it would make the answer unsafe.

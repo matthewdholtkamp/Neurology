@@ -23,6 +23,15 @@ def inspect_chapter(doc):
         if unquote(link["href"][1:]) not in ids:
             errors.append(f"Unknown anchor {link['href']}")
 
+    series = doc.select_one(".series")
+    number = series.get_text(" ", strip=True).split()[-1] if series else ""
+    if number.isdigit() and int(number) >= 11 and re.search(
+            rf"\b(?:Bed|Room) {int(number)}\b", article.get_text(" ")):
+        errors.append("Introduce the patient by their situation instead of the chapter number.")
+    for graph in article.select(".plot svg,svg[id$='-chart']"):
+        if not (graph.get("viewBox") or graph.get("viewbox")) or not graph.select_one("path,rect,line,polyline,circle"):
+            errors.append("Provide the populated starting graph for print and offline reading.")
+
     sections = [s.get("id") for s in article.find_all("section", recursive=False)]
     for required in ("call", "callback", "rounds", "glossary", "sources"):
         if required not in sections:

@@ -71,6 +71,8 @@ A plus modifier describes additional seizure-like features such as superimposed 
 
 [Enlarge figure](../assets/clinical/eeg-spectrogram-artifact.jpg){ .expand-image } · [Marcinski Nascimento et al. © American Academy of Neurology 2024, figure](https://pmc.ncbi.nlm.nih.gov/articles/PMC11436318/#F1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Original figure, unchanged.
 
+**The Long Answer** · [When should a periodic tracing change management?](../the-long-answer/icu-eeg.md)
+
 ## Disposition
 
 For ongoing seizures or instability use a monitored setting with immediate treatment and airway support. Hand over last seizure, burden and response. A normal routine EEG cannot clear a convincing [first seizure](../seizure/index.md#first-seizure-work-up-whether-to-treat).

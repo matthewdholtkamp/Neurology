@@ -172,6 +172,8 @@ outpatient aneurysm/imaging follow-up.
 
 ---
 
+**The Long Answer** · [Why can an oxygen saturation of 100% coexist with ischemia?](../the-long-answer/oxygen-delivery.md)
+
 ## 📚 Discover — evidence brief
 
 - **Two theaters, weighted equally (2023 AHA/ASA paradigm).** Securing the aneurysm early **and**

@@ -3,7 +3,7 @@ title: "Why neuropathic pain persists"
 description: "“The shingles cleared months ago. Why does a shirt still hurt?” A cotton seam, a patch of numb skin and an experiment that changed what touch meant."
 template: "physiology.html"
 number: "23"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Why neuropathic pain persists"
 minutes: 22
 diagram: "neuropathic-pain"
@@ -30,7 +30,7 @@ study_sections:
 
 **Map the symptom before prescribing for it.** Ask when the rash started, inspect the skin and compare touch and pin on both sides. Reassess new vesicles, changing distribution, systemic illness or a new neurologic deficit promptly. A previous episode of shingles is perfectly capable of coexisting with a second problem. [@1,2]
 
-Four months ago the patient in Room 23 had a painful band of vesicles beneath his left shoulder blade and around his chest. The skin has healed. He rates the pain 5/10 and can’t sit through dinner. Even the back of his chair hurts. The first physician documented numbness. The second documented extreme sensitivity.
+Four months ago the man in pain clinic had a painful band of vesicles beneath his left shoulder blade and around his chest. The skin has healed. He rates the pain 5/10 and can’t sit through dinner. Even the back of his chair hurts. The first physician documented numbness. The second documented extreme sensitivity.
 
 He has managed to disappoint neither physician.
 
@@ -49,6 +49,8 @@ The CDC describes postherpetic neuralgia as pain persisting in the affected area
 <a class="continueCase" href="#return">Check what matters to him at follow-up →</a>
 
 ## One damaged system can lose information and generate noise {#mechanism}
+
+Put his two observations in adjacent columns. The pin has lost some of its sharpness. The seam of his shirt has acquired a great deal of it. Any explanation based on simply turning the entire sensory system up or down has a problem.
 
 Damage some sensory axons and fewer faithfully report a pin. Surviving or damaged afferents can become abnormally excitable. Changes in ion channel distribution can allow impulses to start somewhere along the injured pathway without the appropriate stimulus at the receptor. The brain receives a message from a familiar address with an exceptionally unreliable postmark. That is one explanation for spontaneous shocks. [@3]
 

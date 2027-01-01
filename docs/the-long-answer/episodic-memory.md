@@ -3,7 +3,7 @@ title: "How memories are made and lost"
 description: "“He’s asked me the same question seventeen times.” Why the answer lasts through a conversation and vanishes before the next one."
 template: "physiology.html"
 number: "36"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "How memories are made and lost"
 minutes: 24
 diagram: "episodic-memory"
@@ -33,7 +33,7 @@ study_sections:
 
 **Assess sudden amnesia immediately.** Check airway, vital signs, glucose and last known well. Examine language, attention, visual fields, eye movements, strength, coordination and gait when safe. If there is a focal deficit or acute ischemia remains plausible, activate the stroke pathway now. Reduced awareness, fever, severe headache, head injury, intoxication or seizure features need their own urgent evaluation. A reassuring name for this episode will have to wait. [@1,2,3,4]
 
-At 08:10 the man in Bed 36 helped his wife finish a crossword. At 08:25 he asked why they were going to the hospital. At that point they were still in their kitchen. He had seen her call for help. He knew who she was and where they lived. He could read the clock and repeat the explanation. Two minutes later he wanted to know why they were going to the hospital.
+At 08:10 a man helped his wife finish a crossword. At 08:25 he asked why they were going to the hospital. At that point they were still in their kitchen. He had seen her call for help. He knew who she was and where they lived. He could read the clock and repeat the explanation. Two minutes later he wanted to know why they were going to the hospital.
 
 She stopped counting at seventeen. He believes he has asked once. Both histories make sense.
 
@@ -85,7 +85,7 @@ Scoville and Milner’s 1957 report linked severe recent memory impairment to bi
 
 The clinical dissociation was nevertheless extraordinary. Profound difficulty forming new memories could coexist with retained skills and the ability to participate in an examination. The inference about which structures were necessary required additional cases. Ask a generation of trainees where memory lives and a surprisingly large fraction will put an entire lifetime in a structure small enough to be displayed on one coronal section.
 
-The more defensible point for Bed 36 is that the ability to answer a question in the present and remember the encounter in the future can come apart. It is why the man who discussed the plan quite intelligently ten minutes ago should still have someone with him.
+The more defensible point for our patient is that the ability to answer a question in the present and remember the encounter in the future can come apart. It is why the man who discussed the plan quite intelligently ten minutes ago should still have someone with him.
 
 </details>
 
@@ -120,6 +120,8 @@ A regional response to similarity also depends on attention, prior exposure and 
 
 ## Does learning require remembering the lesson? {#evidence}
 
+His wife could keep a tally of repeated questions. She could also keep a tally of errors on a task he practices. What would it mean if one count kept climbing while the other fell?
+
 Imagine tracing a pattern while looking at the hand in a mirror. The error produced by a familiar movement has changed. At first the line wanders outside the boundaries. With repeated attempts the hand gets better at using the altered visual feedback. The next day you can ask two questions. Have you ever done this? How accurately can you do it now?
 
 Gabrieli and colleagues examined mirror tracing in patients with amnesia and in people with Alzheimer’s disease, comparing skill acquisition and retention over 24-hour intervals with recall and recognition of the experience. Both patient groups could improve and retain the skill despite poor memory for participating. H.M. also retained the skill across a much longer interval. The two measurements keep the inference honest. A denial of prior experience alone tells you nothing about a change in performance. [@8]
@@ -153,7 +155,7 @@ There are two questions in the scan request. Is something dangerous happening th
 
 Diffusion-weighted imaging, DWI, is sensitive to the motion of water at a microscopic scale. A bright focus on DWI needs to be interpreted with the apparent diffusion coefficient, ADC, and the other sequences. A reduction on the ADC map supports restricted diffusion. That describes signal behavior. The biological explanation requires the location, the surrounding findings and the clinical history. [@11,12,13]
 
-In Bed 36 an urgent evaluation was performed while symptoms were active. The initial MRI did not show a definite acute lesion. His wife asks why anyone would suggest that another scan might look different. Ask her question of the next graph. Which patients were in the denominator?
+In his case an urgent evaluation was performed while symptoms were active. The initial MRI did not show a definite acute lesion. His wife asks why anyone would suggest that another scan might look different. Ask her question of the next graph. Which patients were in the denominator?
 
 {{f5}}
 

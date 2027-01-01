@@ -192,6 +192,8 @@ atonia.**
 
 ---
 
+**The Long Answer** · [Which changes in alertness are new today?](../the-long-answer/lewy-bodies.md)
+
 ## 📚 Discover — evidence brief
 
 **Two diseases, one protein, and a rule invented for tidiness.** DLB and Parkinson's disease dementia

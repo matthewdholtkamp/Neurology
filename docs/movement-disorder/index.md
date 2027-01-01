@@ -101,6 +101,7 @@ recognized early, and two of them are caused by the hospital.
       alone cannot determine a safe patch dose. [Conversion cautions](https://www.parkinsons.org.uk/professionals/resources/pdmedcalc-nil-mouth-medication-dose-calculator)
 
 !!! orderset "Parkinson disease in hospital — the NPO patient"
+    - **Already late?** Check the last dose actually given against the home schedule. Contact the pharmacist and Parkinson team now for a patient-specific recovery plan. Avoid an automatic double dose. Fever, severe rigidity or reduced consciousness after interruption needs [emergency assessment](#inpatient-emergencies-act-now). [Hospital safety guidance](https://www.parkinson.org/library/fact-sheets/hospital-safety)
     - **Time-critical** — confirm formulation, swallow safety and exact last and next home dose times. Give within 30 minutes of schedule. If NPO, call pharmacy and neurology **before the next dose** to arrange a route. Missed doses risk rigidity, aspiration and hyperpyrexia.
     - **NPO is not "nothing."** Immediate-release carbidopa-levodopa can be crushed and given by
       NG tube; **controlled-release/extended-release forms must not be crushed** — convert to the
@@ -176,6 +177,8 @@ For established early PD with motor symptoms that warrant medication, **immediat
 - Dopamine agonists are an option for selected younger patients, but avoid them in patients at high risk from hallucinations, daytime sleepiness, cognitive impairment, or impulse-control disorders. Sudden sleep attacks and orthostasis matter at the wheel and on duty.
 - In hospital, administer the patient’s established doses at their **actual home times**. NPO requires an urgent enteral/alternative plan, not an accidental drug holiday.
 
+**The Long Answer** · [What do the basal ganglia actually select?](../the-long-answer/basal-ganglia.md)
+
 ## Parkinson disease motor fluctuations — choosing the adjunct
 
 All three are **once-daily add-ons to carbidopa-levodopa** that reduce OFF time. None is an
@@ -213,6 +216,8 @@ It is the only agent that reduces both dyskinesia and OFF time.
       refer to neurology rather than combining multiple adjuncts empirically.
 
 ---
+
+**The Long Answer** · [Why can he tap quickly but struggle with buttons?](../the-long-answer/bradykinesia.md)
 
 ## Neurogenic orthostatic hypotension (nOH)
 
@@ -342,6 +347,8 @@ and cost.
       sedating/QT-prolonging co-meds.
 
 ---
+
+**The Long Answer** · [How would you describe three seconds of unwanted movement?](../the-long-answer/unwanted-movements.md)
 
 ## Atypical parkinsonism — MSA, PSP, CBS: the discriminator table
 

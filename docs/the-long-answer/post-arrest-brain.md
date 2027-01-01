@@ -3,7 +3,7 @@ title: "The injured brain after cardiac arrest"
 description: "“It’s been 72 hours. What can I tell the family?” Three clocks and a cortical signal small enough to disappear into the noise."
 template: "physiology.html"
 number: "14"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "The injured brain after cardiac arrest"
 minutes: 23
 diagram: "post-arrest-brain"
@@ -30,7 +30,7 @@ study_sections:
 
 **Meet the family now. Defer a definitive neurologic forecast.** Verify the arrest timeline, temperature course, drug exposure, organ function and current exam. Keep treating reversible problems. Use serial assessment and independent modalities before counseling about a poor neurologic outcome. Persistent coma by itself is insufficient. [@1,2]
 
-The patient in Bed 14 regained circulation Monday at noon. He was cooled, reached normothermia at 12 a.m. Wednesday (00:00) and received his last continuous sedative until Wednesday at 6 a.m. It’s Thursday at noon. His kidneys are failing. His daughter has been told someone will have an answer at 72 hours.
+The man in the cardiac ICU regained circulation Monday at noon. He was cooled, reached normothermia at 12 a.m. Wednesday (00:00) and received his last continuous sedative until Wednesday at 6 a.m. It’s Thursday at noon. His kidneys are failing. His daughter has been told someone will have an answer at 72 hours.
 
 [Postarrest care](../neurocritical-care/post-cardiac-arrest.md#what-to-do-in-order) · [Jump to the callback](#callback)
 
@@ -130,6 +130,8 @@ The paper also gives us a good reason to read the Methods before copying a volta
 
 ## Where do the late awakeners go? {#evidence}
 
+Before giving his daughter a percentage, put a date after the word *outcome*. A paper that stops at ICU discharge has nothing to say about what that same person did at home six months later. [@12]
+
 Paul and colleagues studied 326 temperature-managed patients in a Paris registry. Midazolam and fentanyl were stopped at the end of rewarming. They defined late awakening as more than 48 hours after sedation stopped. Start with everyone, then change the denominator. [@3]
 
 {{study}}
@@ -151,7 +153,7 @@ Kappa describes agreement beyond chance. It is neither a survival probability no
 
 A useful challenge to the Paris experience came from a Korean registry in a setting without withdrawal of life-sustaining therapy. The investigators started with 1,145 patients after out-of-hospital arrest and temperature management. Of the 477 who met the study definition of awakening, 116 did so late. The clock started at the end of rewarming and the boundary was 72 hours. Awakening meant a total Glasgow Coma Scale score of at least nine or a motor score of six. A total of nine can be assembled without following a command. [@13]
 
-Those choices matter to the story of Bed 14. Use Wednesday at midnight as time zero, and suppose he follows his first command Friday at 9 a.m. That is 57 hours from rewarming and 51 hours from stopping sedation. He could qualify as late by the Paris time rule and early by the Korean one. We have managed to change his category without changing a single neuron. Even this comparison assumes he didn't meet the Korean total score criterion sooner. [@3,13]
+Those choices matter to the story of his arrest. Use Wednesday at midnight as time zero, and suppose he follows his first command Friday at 9 a.m. That is 57 hours from rewarming and 51 hours from stopping sedation. He could qualify as late by the Paris time rule and early by the Korean one. We have managed to change his category without changing a single neuron. Even this comparison assumes he didn't meet the Korean total score criterion sooner. [@3,13]
 
 {{korea}}
 
@@ -204,7 +206,7 @@ Hirsch and colleagues tested a specific quantitative approach. First count the t
 <details class="dig" markdown="1">
 <summary>Why does 96% specificity still leave room for a serious mistake?</summary>
 
-The study enrolled 97 patients. Seventy-five had MRI, and the analysis of scans completed by day seven involved 51. A threshold of more than 10% of brain tissue with an apparent diffusion coefficient below 650 × 10⁻⁶ mm²/s gave an estimated specificity of 0.96. The confidence interval extended down to 0.77. The treating team was blinded to the study imaging result, an important protection against a prediction determining its own outcome. [@11]
+The investigators enrolled 100 people and analyzed outcomes in 97. Of 75 MRI scans, 12 were technically inadequate for measurement. Only 51 patients had usable scans by day seven, including 41 scanned during the planned window of days two through four. A threshold of more than 10% of brain tissue with an apparent diffusion coefficient below 650 × 10⁻⁶ mm²/s gave an estimated specificity of 0.96. The confidence interval extended down to 0.77. The treating team was blinded to the study imaging result, an important protection against a prediction determining its own outcome. [@11]
 
 Specificity starts with the people who escaped the study's poor outcome, defined as a Glasgow Outcome Scale score of two or less at six months. It asks how often they fell on the reassuring side of the imaging rule. It says nothing directly about how many people above the threshold will eventually manage their own medications. The processing method, sample size, missing scans and narrow endpoint all matter. This research threshold is not a bedside instruction for withdrawing support. [@2,11]
 

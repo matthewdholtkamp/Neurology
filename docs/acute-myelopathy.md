@@ -91,6 +91,8 @@ cases labeled "transverse myelitis," and an early MRI can be normal in infarctio
    3 weeks, or enhancement that persists, points away from demyelinating myelitis,
    toward sarcoidosis in particular.
 
+**The Long Answer** · [How can a cord injury abolish reflexes?](the-long-answer/spinal-shock.md)
+
 ## Workup
 
 **Imaging:** urgent MRI of the affected region, with contrast as indicated (whole spine if metastatic compression suspected);

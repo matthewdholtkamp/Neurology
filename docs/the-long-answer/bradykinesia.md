@@ -3,7 +3,7 @@ title: "Why Parkinson’s disease causes bradykinesia"
 description: "“She can tap fast when I ask. Why does she take ten minutes to button a shirt?” Watch the space between her fingers and check the time of her last dose."
 template: "physiology.html"
 number: "27"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Why Parkinson’s disease causes bradykinesia"
 minutes: 22
 diagram: "bradykinesia"
@@ -30,7 +30,7 @@ study_sections:
 
 **Check the change from baseline and the last dose actually received.** New abrupt or focal slowing needs acute neurologic assessment. In known Parkinson disease, look for infection, medication interruptions, dopamine blockers and impaired swallowing. Fever, severe rigidity or altered consciousness after interruption is an emergency. [@6,7,9]
 
-Bed 27 was admitted overnight with pneumonia. At home she dresses herself when given enough time. Today she cannot finish the top button of her shirt. Asked to tap thumb and index finger together she gets off to a very respectable start. Her daughter says to watch the rest.
+A woman with Parkinson disease was admitted overnight with pneumonia. At home she dresses herself when given enough time. Today she cannot finish the top button of her shirt. Asked to tap thumb and index finger together she gets off to a very respectable start. Her daughter says to watch the rest.
 
 The daughter has been doing longitudinal movement research for six years. We can spare her ten seconds.
 
@@ -101,6 +101,8 @@ In a separate practice experiment, 11 medicated patients learned to complete an 
 </details>
 
 ## A peculiar way of hiding a movement disorder {#evidence}
+
+Ask two residents to watch the same ten finger taps. Have one count them and the other watch how far apart the fingers get. If one calls the medication a success and the other is unimpressed, keep both reports. [@14,15]
 
 Mazzoni and colleagues asked participants to reach within a required speed range. The experiment continued until each person had produced twenty movements in the range. Look only at successful movements and the patients were as accurate as controls across the conditions. The neurologic examination appears to have been cured by the inclusion criteria. [@3]
 

@@ -3,7 +3,7 @@ title: "Tremor and pathological oscillations"
 description: "“It stops when he holds his arms out. Why does it come back?” Keep watching after the arm reaches horizontal. The quiet interval is part of the exam."
 template: "physiology.html"
 number: "28"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Tremor and pathological oscillations"
 minutes: 22
 diagram: "tremor-oscillations"
@@ -30,7 +30,7 @@ study_sections:
 
 **Watch the hand at rest, through the transition and during sustained posture.** Confirm the onset and check for new drugs, withdrawal, metabolic illness and associated neurologic signs. Sudden onset with focal deficits, severe ataxia or altered awareness requires emergency evaluation. Save a leisurely frequency analysis for the stable patient. [@1,3]
 
-The man in Room 28 has had a shaking right hand for eight months. It shakes on his thigh. He puts both arms out and it stops. The resident checks “no postural tremor” and reaches for the keyboard.
+A man in the movement disorders clinic has had a shaking right hand for eight months. It shakes on his thigh. He puts both arms out and it stops. The resident checks “no postural tremor” and reaches for the keyboard.
 
 By the time the cursor gets to the next box the tremor is back.
 
@@ -56,6 +56,8 @@ For a simplified, lightly damped wrist, natural frequency is approximately **f =
 
 {{model}}
 
+{{loading}}
+
 ### Where the square root came from
 
 Set the neutral wrist angle to zero. Displace the wrist by a small angle θ. A linear spring supplies a restoring torque of −kθ. The minus sign points back toward center. Rotational inertia times angular acceleration equals net torque. For the moment let the spring have the joint to itself. That gives us **I × angular acceleration = −kθ**. [@3,4,9]
@@ -66,7 +68,7 @@ Put damping back in. A resisting torque proportional to speed takes energy out o
 
 {{gain}}
 
-For the man in Room 28 this has an annoying consequence. Extending his arms changes the muscle activity required to hold them there, the joint mechanics and the sensory feedback, all at once. The bedside maneuver is an excellent way to describe his tremor. It is an exceptionally messy way to isolate the contribution of one brain nucleus. [@1,3,5]
+For this patient this has an annoying consequence. Extending his arms changes the muscle activity required to hold them there, the joint mechanics and the sensory feedback, all at once. The bedside maneuver is an excellent way to describe his tremor. It is an exceptionally messy way to isolate the contribution of one brain nucleus. [@1,3,5]
 
 <details class="dig" markdown="1">
 <summary>Why should the position of the weight matter as much as its size?</summary>
@@ -92,6 +94,8 @@ If the entire frequency change came from stiffness at fixed inertia, k would cha
 Notice which way the amplitude went. Healthy subjects had a stronger oscillation immediately after the movement that died down as they held still. Our patient has a conspicuous tremor at rest, loses it during the maneuver and develops a visible oscillation again later. The healthy experiment explains why the time since movement belongs in the description. It falls well short of explaining his entire sequence. [@2,10]
 
 ## Which signal moved when the weight changed? {#lab}
+
+If the peak in the movement trace shifts when we load the wrist, look for the same shift in the muscle recording. We can change the mechanics of a hand in a few seconds. It would be quite a leap to announce that we had located the oscillator.
 
 Surface EMG samples electrical activity in the muscles. An accelerometer attached to the hand records acceleration. If the movement peak shifts with a load, look at the electrical spectrum too. A mechanical oscillation can recruit muscle activity through stretch feedback. Finding a matching electrical peak does not by itself appoint the brain as pacemaker. [@3,4]
 
@@ -131,7 +135,7 @@ One patient had severe resting tremor in the legs and could interrupt it by repo
 
 Power in an alpha and low beta band increased transiently just **after** tremor onset. During maintenance, beta power remained suppressed and activity around the tremor frequency increased in subthalamic and cortical recordings. Different signals tracked different parts of the episode. A change after the first shake could reflect amplification or feedback. Calling it the original command would move it backward in time. [@12]
 
-Repeated recordings are particularly persuasive about the sequence in that patient. They still leave us with one pair of legs. We should be fairly modest about assigning a specific trigger to the right hand in Room 28. [@5,12]
+Repeated recordings are particularly persuasive about the sequence in that patient. They still leave us with one pair of legs. We should be fairly modest about assigning a specific trigger to his right hand. [@5,12]
 
 </details>
 
@@ -210,7 +214,7 @@ The protocol included tapping at 1, 3 and 5 Hz, loading, rest, posture, action a
 
 Record the support under his right arm, the moment you started timing, the duration you watched and whether the pause recurred. Compare the returning oscillation with the one in his lap. Then ask what actually brings him in. Does the fork spill food on the way to his mouth? Does writing pull the wrist into a particular posture? Does the tremor stop him doing anything, or has the family noticed that the hand is getting slow? [@1,7,8]
 
-That last question earns a separate examination. Stabilize the rest of the limb enough to see deliberate thumb and finger contacts. Compare their opening width over the series. Look again for rigidity when the oscillation quiets. If the only abnormality is a rhythmic movement, record that uncertainty and follow the evolution. In Room 28 we are about to get two additional findings. [@1,8]
+That last question earns a separate examination. Stabilize the rest of the limb enough to see deliberate thumb and finger contacts. Compare their opening width over the series. Look again for rigidity when the oscillation quiets. If the only abnormality is a rhythmic movement, record that uncertainty and follow the evolution. In clinic we are about to get two additional findings. [@1,8]
 
 One last control is almost embarrassingly simple. Go back to the initial supported position. Does the same movement reappear while his attention is on the conversation? If the resting tremor has disappeared for the rest of the visit, you have lost the comparison that made the first transition so useful. Describe which attempts reproduced the sequence and how long the arm was supported between them. His family may have seen the same transition a hundred times over breakfast. Asking them to describe one of those breakfasts is often more useful than asking whether the tremor is “constant.” [@1,2,3]
 

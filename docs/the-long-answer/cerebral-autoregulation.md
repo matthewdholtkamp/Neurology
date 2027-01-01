@@ -2,7 +2,7 @@
 title: Cerebral autoregulation
 description: "An overnight call about cerebral perfusion, from the arterial line to the original autoregulation experiments and the stroke unit."
 template: autoregulation.html
-updated: "30 December 2026"
+updated: "1 January 2027"
 aliases: [autoregulation, cerebral blood flow, The Long Answer cerebral autoregulation]
 study_sections:
   - {"id": "call", "label": "The overnight call", "short": "ICU call", "group": "At the bedside"}
@@ -114,6 +114,8 @@ Blood has to leave the skull. Cerebral veins can behave as collapsible tubes. Wh
 This is one reason to be careful with calculated resistance. Divide pressure by flow and you get a number. You have yet to establish which combination of muscle tone, outflow pressure and vessel geometry produced it.
 
 </details>
+
+**Back to the bed.** Trace the path in order. The transducer tells us the pressure at a chosen height. Subtraction estimates the pressure available to drive flow. Dividing that pressure difference by resistance gives a flow estimate. A change of reference height can change the first two numbers on the chart without moving a drop of extra blood through his brain.
 
 ## Can flow hold steady as pressure falls? {#wall}
 

@@ -132,6 +132,8 @@
 2. Get urgent brain imaging. CT can miss PRES. MRI including FLAIR, diffusion and susceptibility sequences helps identify vasogenic edema, infarction and bleeding.
 3. Admit for monitoring. Escalate to ICU for declining consciousness, status or severe hypertension. Manage hypertensive emergency with monitored, controlled lowering per protocol. Review the suspected trigger with the treating team immediately. The word “reversible” is a hope, not a discharge criterion. [PRES review](https://pubmed.ncbi.nlm.nih.gov/34696929/).
 
+**The Long Answer** · [Can a CSF leak coexist with a normal opening pressure?](../the-long-answer/intracranial-hypotension.md)
+
 ## History & exam essentials
 
 **History — cover the core elements:** **onset & tempo**, **character**, **location**, **severity**,

@@ -3,7 +3,7 @@ title: "How do we know the brain is dead?"
 description: "“He just moved his arm. Are you sure?” Where a movement can start and when a determination must stop."
 template: "physiology.html"
 number: "15"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "How do we know the brain is dead?"
 minutes: 23
 diagram: "neurologic-death"
@@ -32,7 +32,7 @@ study_sections:
 
 This chapter concerns **adults under the US 2023 consensus guideline with its published clarification**. Use the current hospital checklist, applicable law and qualified personnel for every formal evaluation. The discussion here cannot establish death. [@1,2,6]
 
-Bed 15 has a catastrophic hemispheric hemorrhage with herniation. The team has explained why an evaluation might be appropriate. No determination has been made. During routine repositioning his right elbow flexes. His son sees it. The nurse sees it. The examiner is in another room.
+A man in the neuro ICU has a catastrophic hemispheric hemorrhage with herniation. The team has explained why an evaluation might be appropriate. No determination has been made. During routine repositioning his right elbow flexes. His son sees it. The nurse sees it. The examiner is in another room.
 
 [Adult determination checklist](../neurocritical-care/brain-death.md#rapid-approach) · [Jump to the callback](#callback)
 
@@ -49,6 +49,8 @@ Do not try to reproduce a dramatic movement by disconnecting a ventilator or man
 <a class="continueCase" href="#return">See what the examiner could establish →</a>
 
 ## How can a cord move an arm? {#mechanism}
+
+Start with what his son saw. “I saw his elbow bend, too” would be a fine answer from the nurse. The next question is where the instruction came from. How much of the nervous system would a spinal reflex need, and what findings would make that explanation inadequate?
 
 Follow a sensory volley into a spinal segment. Primary afferents contact interneurons. Interneurons can excite one group of motor neurons and inhibit its antagonist. Connections across segments can recruit several joints. Motor axons still reach the neuromuscular junction, where muscle action potentials can release calcium and produce force. None of those local synapses requires a fresh instruction from the frontal lobe. [@3,4,8]
 
@@ -130,7 +132,7 @@ Later investigators started with people who met criteria and asked how many show
 
 {{study}}
 
-The estimates differ. The cohorts, ascertainment and circumstances need not match. Neither group started with undiagnosed people who moved an arm. We cannot invert these fractions to estimate the chance that the man in Bed 15 is dead. [@4,5]
+The estimates differ. The cohorts, ascertainment and circumstances need not match. Neither group started with undiagnosed people who moved an arm. We cannot invert these fractions to estimate the chance that this man is dead. [@4,5]
 
 <details class="dig evidence" markdown="1">
 <summary>Do all 74 movements represent the same phenomenon?</summary>
@@ -160,7 +162,7 @@ We would need to know how often a similar observation occurs with brain function
 
 ## What must be true before an exam counts? {#limit}
 
-First establish the known mechanism, permanence and compatible imaging of a catastrophic injury. Allow the required observation period. Verify temperature and hemodynamic prerequisites, exclude drug effects and paralysis, and address major metabolic confounders. For prior core temperature **≤35.5°C**, wait at least **24 hours after rewarming to ≥36°C** before evaluation. Apply any additional required intervals. Hypothermia also delays drug clearance. [@1,2]
+First establish the known mechanism, permanence and compatible imaging of a catastrophic injury. Allow the required observation period. Maintain core temperature **≥36°C** and meet the blood pressure requirements below. Then exclude drug effects and paralysis, and address major metabolic confounders. For prior core temperature **≤35.5°C**, wait at least **24 hours after rewarming to ≥36°C** before evaluation. Apply any additional required intervals. Hypothermia also delays drug clearance. [@1,2]
 
 In adults maintain **SBP ≥100 and MAP ≥75 mm Hg**, adjusted for the patient’s usual pressure when appropriate. The corrected checklist requires pentobarbital **below 5 µg/mL** if given. Check other CNS depressant levels when available and exclude an effect on the exam. Allow at least five half-lives for those agents, longer with kidney or liver dysfunction, obesity or prior hypothermia. Suspected overdose needs toxicology input. A stopwatch cannot exclude intoxication. Ancillary testing cannot bypass hypothermia or high sedative levels. [@1,2]
 

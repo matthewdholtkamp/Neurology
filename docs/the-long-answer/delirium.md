@@ -3,7 +3,7 @@ title: "The physiology of delirium"
 description: "“He was completely normal yesterday. Can we give him something?” He has already gone quiet. The first question is whether anyone can wake him."
 template: "physiology.html"
 number: "37"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "The physiology of delirium"
 minutes: 23
 diagram: "delirium"
@@ -32,7 +32,7 @@ study_sections:
 
 **Go to the bedside now.** Assess arousal, airway, ventilation, oxygenation, circulation, temperature and glucose. Get help immediately for reduced consciousness or unstable physiology. Check the last known well and look for a focal deficit, seizure, trauma, infection, toxicity and withdrawal. Activate the stroke pathway for a sudden focal change. Review what was actually administered before prescribing anything else. [@1,10,17,18]
 
-At 18:00 the man in Bed 37 was explaining the intricacies of his sprinkler system. At 22:00 he pulled off his oxygen and tried to go to work. At 02:00 the nurse calls about the order for agitation. Halfway through the conversation she says, “Never mind. He’s finally settled.”
+At 18:00 a man on the ward was explaining the intricacies of his sprinkler system. At 22:00 he pulled off his oxygen and tried to go to work. At 02:00 the nurse calls about the order for agitation. Halfway through the conversation she says, “Never mind. He’s finally settled.”
 
 Ask her to wake him. He opens his eyes briefly to a loud voice and falls back asleep without answering. **The agitation order can wait. He needs emergency assessment.** The bedside team calls for immediate help and supports his breathing while you come in.
 
@@ -113,6 +113,8 @@ I would start with the medication administration record, including as-needed dru
 
 ## What does the screening result buy us? {#measurement}
 
+“Much better at 8 a.m.” is a perfectly respectable observation. It gets into trouble when someone uses it to delete the nurse’s description of 2 a.m. Put the time and the task beside both observations.
+
 Shenkin and colleagues compared the 4AT and CAM against reference assessments in older acute medical patients. Participants were allocated to an index test. This is a subtle distinction. It would be wrong to say that the 4AT found a specific individual whom CAM missed unless that individual had actually received both procedures. [@3]
 
 Of 843 randomized participants, 785 were included in the analysis. The reference assessment identified delirium in 95 of them. Look at the two views and identify the denominator before multiplying anything. The first group of bars concerns people with delirium according to the reference. The second concerns those without it.
@@ -184,7 +186,7 @@ Now suppose a ward starts at 5%. If the same relative effect applied, its estima
 
 </details>
 
-The patient in Bed 37 has already developed symptoms. Maintain those supports and treat the active causes. The prevention graph tells us very little about what time tomorrow he will recover. The outcome on that graph was whether an episode began.
+He has already developed symptoms. Maintain those supports and treat the active causes. The prevention graph tells us very little about what time tomorrow he will recover. The outcome on that graph was whether an episode began.
 
 ## Did quieting him shorten the illness? {#limit}
 

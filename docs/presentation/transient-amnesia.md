@@ -53,6 +53,8 @@ Discharge after confirmed recovery, a reassuring repeat exam, exclusion of dange
 !!! military "Military medicine — transient impairment"
     Document witnessed onset, full recovery and residual uncertainty for EPTS/LOD. Restrict driving and safety-sensitive work while impairment or an unexplained episode remains under assessment. Record the profile and review [deployment](../military/deployment-medications.md), [retention and MEB/IDES](../military/deployability.md) and [flight status](../military/special-duty-reserve.md) individually.
 
+**The Long Answer** · [Why does the same question keep coming back?](../the-long-answer/episodic-memory.md)
+
 ## Discover
 
 The delayed diffusion window is useful for confirming a typical episode. Acute imaging answers a different, more urgent question about competing causes. In a series of patients with transient epileptic amnesia, attacks often lasted 15–30 minutes and occurred on waking. Duration alone cannot classify a spell.

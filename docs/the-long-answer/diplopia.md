@@ -3,7 +3,7 @@ title: "Eye movements, diplopia and gaze palsies"
 description: "“He sees two of everything. Which nerve is it?” One eye is late. Follow the signal that was supposed to get it there on time."
 template: "physiology.html"
 number: "32"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Eye movements, diplopia and gaze palsies"
 minutes: 24
 diagram: "diplopia"
@@ -32,7 +32,7 @@ study_sections:
 
 **Sudden binocular diplopia with a new balance problem needs emergency posterior circulation stroke evaluation.** Activate the [stroke pathway](../stroke/index.md#acute-stroke-checklist-what-i-want-done-in-order) now. Get the last known well, glucose, immediate neurologic assessment and urgent imaging. Keep him from walking unassisted. A new third nerve palsy also requires urgent vascular imaging for aneurysm, even with equal pupils. Ask for help with both questions if both are plausible. [@1,2,3,10]
 
-At 06:40 the man in Bed 32 looked up from the paper to check the clock. There were two. At 06:35 his nurse had watched him read the time without difficulty. Now he needs help sitting up. Covering either eye restores the hospital to its customary allotment of one clock per room.
+At 06:40 a man looked up from the paper to check the clock. There were two. At 06:35 his nurse had watched him read the time without difficulty. Now he needs help sitting up. Covering either eye restores the hospital to its customary allotment of one clock per room.
 
 He has diabetes. The chart already contains the phrase “probably a diabetic sixth.” He has not yet been asked to look sideways.
 
@@ -61,11 +61,13 @@ An isolated left sixth nerve palsy would make left gaze difficult for an entirel
 
 Take away the right eye and leave the left eye looking at a single high-contrast target. Ask how many copies remain. Reverse the arrangement. A second image persisting through one eye alone points toward a problem in the image formed or processed through that eye. Ask about a shadow or ghost image and check acuity, refraction clues and ocular structures. A pinhole may improve an optical cause. [@3]
 
-There is a particularly easy way to get this wrong. Cover the eye with a monocular disturbance and the symptom disappears. You have just reproduced half the binocular history. The missing half is what happens when you cover the better eye. He may now have two copies again. In Bed 32 each eye alone produces one image. That puts alignment high on the list. If the symptom has already cleared, the history of the actual event and accompanying deficits still drives urgency.
+There is a particularly easy way to get this wrong. Cover the eye with a monocular disturbance and the symptom disappears. You have just reproduced half the binocular history. The missing half is what happens when you cover the better eye. He may now have two copies again. In his case each eye alone produces one image. That puts alignment high on the list. If the symptom has already cleared, the history of the actual event and accompanying deficits still drives urgency.
 
 </details>
 
 ## Who tells the other eye to go along? {#mechanism}
+
+There are two instructions hiding in “look at the clock.” Get the eyes there. Leave them there. A recording that ends the instant the eyes arrive misses the entire second assignment.
 
 Start with his **left lateral rectus**. Its motor axons leave the left abducens nucleus in the pons and travel in the left sixth nerve. When it contracts, the left pupil moves toward the left ear. We can get one eye to the clock with fairly ordinary peripheral neuroanatomy. Getting the other eye to agree with it is the interesting part. [@3,4]
 
@@ -148,7 +150,7 @@ An actual eye does not turn a right angle halfway through a normal saccade. The 
 
 The abducens nucleus lies dorsally in the caudal pons near the floor of the fourth ventricle. Fibers of the facial nerve curve around it. The MLF runs close to the midline. There is relatively little unused real estate between a horizontal gaze problem and a much more interesting examination of the face. [@3,4,9]
 
-Look for the fourth ventricle in each image. This is a different patient with a much more extensive disturbance of horizontal gaze than the one in Bed 32.
+Look for the fourth ventricle in each image. This is a different patient with a much more extensive disturbance of horizontal gaze than the one we just examined.
 
 {{f6}}
 

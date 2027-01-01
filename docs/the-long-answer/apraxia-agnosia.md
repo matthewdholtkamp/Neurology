@@ -3,7 +3,7 @@ title: "Apraxia, agnosia and cortical disconnection"
 description: "“He knows what a toothbrush is. Why can’t he use it?” A strong hand, a completely recognizable object and an unsuccessful attempt to put the two together."
 template: "physiology.html"
 number: "35"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Apraxia, agnosia and cortical disconnection"
 minutes: 25
 diagram: "apraxia-agnosia"
@@ -33,7 +33,7 @@ study_sections:
 
 **Sudden loss of a familiar skill is a focal neurologic change until evaluated.** Stop the unsafe activity. Establish last known well, check glucose, examine for associated deficits and activate the acute stroke pathway now. Describe the lost function to the stroke team. Preserved grip strength does very little to answer this call. [@1,2]
 
-At 07:20 the man in Bed 35 was dressing independently. At 07:30 his wife handed him his toothbrush. He identified it, told her where the toothpaste was and proceeded to rub the handle across the outside of his cheek. She took it away. Both arms stayed up when the nurse tested them. He politely inquired whether anyone else would like to check his grip.
+At 07:20 a man was dressing independently. At 07:30 his wife handed him his toothbrush. He identified it, told her where the toothpaste was and proceeded to rub the handle across the outside of his cheek. She took it away. Both arms stayed up when the nurse tested them. He politely inquired whether anyone else would like to check his grip.
 
 He normally repairs watches. The family would very much like the next person to look at what he does with his hands.
 
@@ -108,7 +108,7 @@ The two disorders frequently share a lesion neighborhood. Pantomime on verbal co
 
 Mauri and colleagues found that patients with more substantial language impairment on their language assessment did worse on meaningful gestures than patients with milder language impairment. That pattern did not extend in the same way to meaningless gestures. A single general label for gesture imitation would discard this comparison. The association alone cannot tell us that language failure caused an individual motor error. [@7]
 
-Ask Bed 35 to choose the object that goes with a particular task from several alternatives. Then show the intended action without naming it and observe what changes. If he understands the goal across channels but persistently turns the real tool the wrong way, an explanation confined to the spoken request is becoming less attractive.
+Ask him to choose the object that goes with a particular task from several alternatives. Then show the intended action without naming it and observe what changes. If he understands the goal across channels but persistently turns the real tool the wrong way, an explanation confined to the spoken request is becoming less attractive.
 
 </details>
 
@@ -176,6 +176,8 @@ Ask him to match or demonstrate when speech is limited. A patient who cannot ret
 Face recognition provides a particularly unforgiving version of this problem. Can she match two photographs of the same unfamiliar face? Does a familiar face seem familiar? Can she provide biographical information or a name? Does hearing the voice restore recognition? A failure at the final name is compatible with recognition of the person. Difficulties with face perception and access to person knowledge can separate. [@13]
 
 ## Can a hand know a width the patient cannot report? {#action}
+
+Ask him to show you with his fingers how wide the toothbrush handle is. Now watch the gap between those same fingers as he reaches for it. In both tasks we can measure the answer with a ruler. The brain has been asked two different questions.
 
 The patient known in the literature as DF had severe visual form agnosia. In one kind of task she was asked to indicate an object’s width by separating thumb and finger. In another she reached out to pick it up. The opening of the hand during an actual reach varied with the width of the object despite poor explicit estimates. A wonderful demonstration, and the beginning of an argument that required more than two arrows on a diagram of the visual system. [@11,12]
 

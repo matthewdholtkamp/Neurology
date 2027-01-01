@@ -3,7 +3,7 @@ title: "The cerebellum and motor learning"
 description: "“She hits my finger. Why can’t she sit up?” A stroke scale, a handful of clay and the difference between correcting a reach and learning from one."
 template: "physiology.html"
 number: "29"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "The cerebellum and motor learning"
 minutes: 23
 diagram: "cerebellar-learning"
@@ -30,7 +30,7 @@ study_sections:
 
 **Activate the stroke pathway now. Keep her supported.** Sudden inability to sit upright can be profoundly disabling with a perfectly respectable finger-to-nose exam. Establish last known well, check glucose, arrange emergency brain and vascular imaging per protocol and assess reperfusion eligibility with the stroke team. **A normal early noncontrast head CT cannot rule out a cerebellar infarct.** Do not make her walk to demonstrate the point. [@1,2,3,12]
 
-At 8:10 the woman in Bed 29 was carrying a tray across the cafeteria. At 8:15 she was holding on to the counter with both hands, vomiting and tipping to the right. In bed she reaches every target the resident offers. When the head of the bed comes up she folds sideways.
+At 8:10 a woman was carrying a tray across the cafeteria. At 8:15 she was holding on to the counter with both hands, vomiting and tipping to the right. In bed she reaches every target the resident offers. When the head of the bed comes up she folds sideways.
 
 The stroke scale comes to zero. The cafeteria has some additional data.
 
@@ -122,6 +122,8 @@ An association between discharge features and learning still leaves room for oth
 </details>
 
 ## The best part of the experiment was the clay {#clay}
+
+**Which attempt are we trying to explain?** A correction on the way to the target helps finish this reach. Starting the next reach in a different direction tells us something survived the first one. Look at the beginning of trial two. [@16]
 
 Martin and colleagues had people throw balls of clay at a target through wedge prisms. A ball that has left the hand cannot be steered with a last-second wrist correction. Success on later throws must come from something that changes between attempts. Healthy participants initially missed in the direction of the optical displacement and adapted with repetition. [@7]
 

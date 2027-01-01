@@ -180,10 +180,12 @@
   // A search for POTS must not match “spots”, or PRES “prescribe”.
   const abbreviations = new Set(("pots pres nph inph iih sih rcvs gca tga icp csf lp " +
     "tbi eeg iic rls rbd gpd lpd lrda nihss sah tia ich mg als ms gbs et").split(" "));
+  let requiresChoice = false;
   function runSearch() {
     clearTimeout(timer);
     const term = normalize(field.value).replace(/\b([lg]pd)s\b/g, "$1");
     const words = term.split(" ");
+    requiresChoice = false;
     const exactWords = words.filter(w => abbreviations.has(w));
     const allowed = phrase => !exactWords.length ||
       exactWords.every(w => (" " + phrase + " ").includes(" " + w + " ") ||
@@ -204,6 +206,12 @@
           phrase.includes(term) ? 50 : words.every(w => phrase.includes(w)) ? 25 : 0;
         score = Math.max(rank, score);
       }
+      if (row.intent) {
+        // Promote exact clinical language only. Never infer urgency from a substring.
+        if (score !== 100) continue;
+        score += 200;
+        requiresChoice ||= !!row.choose;
+      }
       if (score) scores.push({row, score:score + (row.aliases ? 8 : row.topic ? 3 : 0)});
     }
     scores.sort((a,b) => b.score - a.score);
@@ -216,15 +224,32 @@
       seen.add(row.href);
       addResult(row);
     }
-    for (const match of scores) add(match.row);
-    if (term.length >= 3 && seen.size < 40) {
+    const directed = scores.some(match => match.row.intent);
+    if (directed) {
+      for (const match of scores) if (match.row.intent) add(match.row);
+      requiresChoice ||= seen.size > 1;
+    } else {
+      for (const match of scores) {
+        if (!exactHub || match.row.href.startsWith(exactHub)) add(match.row);
+      }
+    }
+    if (!directed && term.length >= 3 && seen.size < 40) {
+      const candidates = [];
       for (const row of full) {
         if (shortcuts.length && exactHub && !row.href.startsWith(exactHub)) continue;
-        if (allowed(row.body) && words.every(w => row.body.includes(w))) add(row);
+        if (!allowed(row.body) || !words.every(w => row.body.includes(w))) continue;
+        const rank = (row.href.startsWith("the-long-answer/") ? 4 : 0)
+          + (/^#?(references|sources|source notes)/i.test(row.label) ? 8 : 0)
+          + (normalize(row.label).includes(term) ? 0 : row.body.includes(term) ? 1 : 2);
+        candidates.push({row,rank});
+      }
+      if (!scores.length) requiresChoice = true;
+      for (const match of candidates.sort((a,b) => a.rank - b.rank)) {
+        add(match.row);
         if (seen.size >= 40) break;
       }
     }
-    matches.textContent = seen.size ? "Matches" : pending ? "Searching…" :
+    matches.textContent = seen.size ? (directed && seen.size > 1 ? "Choose the situation" : "Matches") : pending ? "Searching…" :
       failed ? "Search unavailable" : "No matches";
     if (failed || (!seen.size && !pending)) {
       const message = document.createElement("p");
@@ -265,7 +290,7 @@
       const first = hits.querySelector("a");
       if (!first || pending === 2) return;
       // An ambiguous drug lookup needs an explicit choice of clinical context.
-      if (event.key === "Enter" && !pending && !failed &&
+      if (event.key === "Enter" && !pending && !failed && !requiresChoice &&
           !["keppra","levetiracetam","propranolol"].includes(normalize(field.value))) first.click();
       else first.focus();
     }

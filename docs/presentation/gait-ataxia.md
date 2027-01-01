@@ -28,6 +28,8 @@
 | Hard to start, feet seem glued down, cognitive or urinary change | Consider frontal disease and [normal pressure hydrocephalus](#nph). |
 | High stepping, circumduction, scissoring or pain with weight bearing | Check dorsiflexion, proximal strength, pyramidal signs and joints. Localize before ordering a scan. |
 
+**The Long Answer** · [How can she hit the target and still fall over?](../the-long-answer/cerebellar-learning.md)
+
 ## Workup by tempo
 
 !!! orderset "Step 3 — Decide how fast to investigate"

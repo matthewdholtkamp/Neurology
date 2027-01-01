@@ -296,6 +296,8 @@ Subclass **a** = limb/axial predominant; **b** = oropharyngeal/respiratory predo
 
 ---
 
+**The Long Answer** · [Why does strength fade across repeated efforts?](../the-long-answer/neuromuscular-junction.md)
+
 ## Chronic treatment
 
 ### Symptomatic

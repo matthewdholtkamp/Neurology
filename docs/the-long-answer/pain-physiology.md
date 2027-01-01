@@ -3,19 +3,21 @@ title: "The physiology of pain"
 description: "“His foot has a pulse. Why does his leg hurt this much?” The pulse answers a question about a large vessel. The muscle has a smaller problem."
 template: "physiology.html"
 number: "22"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "The physiology of pain"
-minutes: 22
+minutes: 24
 diagram: "pain-physiology"
 alt: "Muscle and vein share a confined space. Swelling compresses the thin-walled vein while a larger artery can remain patent."
 caption: "Perfusion inside a compartment"
 aliases: ["Perfusion inside a compartment"]
-guides: {"Compartment syndrome standard (PDF)": "https://www.boa.ac.uk/static/d0432d40-5d99-4b64-9952f6eb1b60c166/BOASTCompartmentSyndromeSeptember-2025.pdf"}
+guides: {"Neuropathic symptoms": "presentation/peripheral-neuropathy/", "Compartment syndrome standard (PDF)": "https://www.boa.ac.uk/static/d0432d40-5d99-4b64-9952f6eb1b60c166/BOASTCompartmentSyndromeSeptember-2025.pdf"}
 study_sections:
   - {"id": "call", "label": "The pulse", "short": "Start", "group": "At the bedside"}
   - {"id": "signal", "label": "Stretch pain", "short": "Exam"}
   - {"id": "mechanism", "label": "Perfusion", "short": "Pressure", "group": "Physiology"}
-  - {"id": "signalpath", "label": "Pain pathways", "short": "Signals"}
+  - {"id": "signalpath", "label": "From muscle to cord", "short": "First pain"}
+  - {"id": "gain", "label": "Spinal amplification", "short": "Windup"}
+  - {"id": "brain", "label": "Ascent and feedback", "short": "Brain"}
   - {"id": "evidence", "label": "Thresholds", "short": "Study"}
   - {"id": "limit", "label": "Expectation", "short": "Context"}
   - {"id": "return", "label": "Reassessment", "short": "Recheck", "group": "At the bedside"}
@@ -30,9 +32,11 @@ study_sections:
 
 **Call orthopedic surgery immediately for suspected acute compartment syndrome.** Go to the bedside, document the time and examine both legs. Have the trauma team release circumferential dressings down to skin. Support the leg at heart level, maintain systemic perfusion and recheck immediately. [@2,11] A convincing clinical diagnosis needs emergency decompression. Waiting for a missing pulse, a pressure kit or this chapter can cost muscle. [@1,2]
 
-Bed 22 fractured his tibia this morning. An hour ago he was asking when he could eat. Now the same analgesic barely touches the deep pain in his anterior leg. The nurse has checked the dorsalis pedis twice. Beautiful pulse.
+The man on the trauma ward fractured his tibia this morning. An hour ago he was asking when he could eat. Now the same analgesic barely touches the deep pain in his anterior leg. The nurse has checked the dorsalis pedis twice. Beautiful pulse.
 
 The artery passes through the neighborhood. It has very little to say about the tenants.
+
+The surgeon is already on the way. We have three questions for rounds. How does a muscle with a perfectly good artery tell the spinal cord it is in trouble? Can the cord turn up the volume on its own? If we turn the pain down, what have we actually fixed?
 
 [Compartment syndrome standard (PDF)](https://www.boa.ac.uk/static/d0432d40-5d99-4b64-9952f6eb1b60c166/BOASTCompartmentSyndromeSeptember-2025.pdf) · [Jump to the callback](#callback)
 
@@ -77,38 +81,38 @@ Take particular care with the symbol ΔP in that paper. The investigators subtra
 
 </details>
 
-### One subtraction with three ways to be wrong
+<details class="dig" markdown="1">
+<summary>How can the pressure margin fall without any further swelling?</summary>
 
-First, take the diastolic pressure from the wrong time. A patient had a diastolic pressure of 80 during transport and 60 after arrival. The compartment pressure now is 40. Pair the old cuff reading with the current leg reading and the apparent difference is 40 mm Hg. Pair the two current readings and the difference is 20. No swelling was required to produce a very different result. The two measurements should travel together through the chart with the time attached. [@2,4,14]
-
-Second, borrow the wrong arterial quantity. A hypothetical monitor shows a systolic pressure of 120, a diastolic pressure of 60 and a MAP of 80. Against the same tissue pressure of 40 you can produce a difference of 80, 20 or 40 without touching the patient. Ask the person giving you the number to name both terms. This is one occasion when a little familiarity with [cerebral perfusion pressure](cerebral-autoregulation.md) can get you into trouble. [@2,16]
-
-Third, assume that there is one pressure in a leg. The fascia divides the leg into several spaces. The anterior compartment contains the muscles that dorsiflex the foot and the deep fibular nerve. A sensory change between the first two toes can therefore make anatomical sense beside anterior pain. The lateral and posterior compartments have different occupants. A sensor in one space has a limited correspondence with events next door. Even within a single space, the number can depend on the distance from the fracture. [@1,11,12]
+Pair a compartment pressure of 40 with an earlier diastolic pressure of 80 and the difference is 40 mm Hg. Use the current diastolic pressure of 60 and it is 20. The tissue measurement never moved. Write down both numbers, the time and the site. Substituting mean arterial pressure because you were just reading about [cerebral perfusion](cerebral-autoregulation.md) will give you a third answer. [@2,4,14,16]
 
 {{where}}
 
-<details class="dig" markdown="1">
-<summary>How far apart did the investigators have to go to get different answers?</summary>
-
-Heckman and colleagues sampled four compartments in 25 people with closed tibial fractures. They measured at the fracture and at intervals of five centimeters on either side. The peak was usually at the fracture and always within five centimeters of it in this sample. In three of the five patients with critical readings, a measurement within five centimeters of the peak was below the study threshold. [@12]
-
-This is a particularly simple explanation for apparently conflicting observations. Two people with perfectly functioning equipment can return different numbers if they have interrogated different bits of the leg. Ask which compartment and where in relation to the fracture, along with who measured it and under what conditions. The surgeon determines the appropriate sites if the diagnosis requires measurements. A convincing clinical diagnosis already requires emergency treatment. [@1,2,12]
+There is also the small matter of which muscle you sampled. Heckman and colleagues recorded several sites after tibial fractures. Pressure varied with distance from the fracture, even in one compartment. A reassuring number from the wrong place cannot account for a new sensory deficit. Why the first web space? The deep fibular nerve travels with the anterior muscles. Pay particular attention to the skin between the great and second toes. [@1,11,12]
 
 </details>
-
-### When a familiar pressure makes a very different tissue
-
-Think of a short segment of an ideal tube. If the pressure difference along it stays fixed, doubling its resistance halves the flow. In the leg neither quantity has agreed to stay fixed. Venous back pressure can rise at the same time that the geometry of the smallest vessels changes. A rise in compartment pressure tells us something about the conditions surrounding the vessels. It cannot tell us the resistance of every branch. [@11,16]
-
-Now imagine two neighboring routes between the same inlet and outlet. Let each carry one unit of flow. Increase the resistance in just one route fourfold with the pressure difference unchanged. It will carry a quarter of a unit while its neighbor still carries one. The total is down from two to 1.25, but one piece of tissue has lost three quarters of its original flow. This is an invented parallel circuit. The clinical point is that even knowing total limb flow would leave us with a question about its distribution. The finger on the dorsalis pedis has far less information than that. [@1,11,16]
 
 ## How ischemic muscle gets your attention {#signalpath}
 
 Metabolites accumulate in poorly perfused tissue. Local acidity and inflammatory mediators can activate or sensitize free nerve endings. A sensitized ending responds more vigorously to the next mechanical disturbance. Stretching an already distressed muscle is a reasonably efficient way of finding this out. Repeating it for everyone on rounds offers diminishing educational returns. [@1,7]
 
-Thinly myelinated Aδ and unmyelinated C afferents carry activity into the dorsal horn. There, projection neurons receive a mixture of excitation and inhibition. Ascending pathways reach thalamic and cortical networks involved in localization, salience and unpleasantness. Descending influences can alter transmission before the signal ever gets that far. The IASP calls neural encoding of a noxious stimulus nociception. Pain is the person’s experience. Neither can be read directly off a cuff. [@6,7]
+### The conversion from chemistry to electricity
 
-Melzack and Wall’s gate gave the spinal cord a vote in 1965. In the simplest account, large sensory afferents recruit local inhibition and change what a projection neuron passes upstream. Rubbing a bumped shin makes intuitive sense. The awkward follow-up question is why rubbing skin after shingles can be excruciating. [That requires a different circuit state.](neuropathic-pain.md) [@7,8]
+A sensory nerve ending sits among the muscle fibers. At this end of the wire, the voltage can move a little or a lot. Open channels that let positive charge in and the inside becomes less negative. Sustain a large enough change at the region that starts impulses and voltage-gated sodium channels open. Now an action potential can travel all the way to the cord. Making the stimulus stronger generally changes how often fibers fire and how many join in. You do not get a taller action potential for a worse fracture. [@17,22]
+
+A useful way to separate these jobs is to borrow a chili pepper. Caterina and colleagues took genetic material from sensory neurons, put it into cells and looked for cells that acquired a response to capsaicin. One channel could give the recipient cell sensitivity to capsaicin and noxious heat. We now call it TRPV1. The experiment identified a way to convert a physical or chemical event into current. A dish of cells with a convincing response to hot sauce has still told us remarkably little about the experience of eating it. [@17,18]
+
+A second set of channels determines whether that local voltage change gets out of the neighborhood. Naᵥ1.7 helps amplify small, slowly developing depolarizations in sensory neurons. Other sodium channels also participate in generating and conducting the spike. An inflamed ending may reach firing threshold with a stretch it would previously have ignored. That change in responsiveness at the injured end is **peripheral sensitization**. It makes the nurse’s observation about moving the ankle useful. It gives us no way to name a single culprit channel from the pain. [@17,22]
+
+### Why you have time to say something before the second pain arrives
+
+Think back to the last time you stepped barefoot on something with a corner. There was a quick, fairly precise stab, followed by a longer burning ache. Fast, thinly myelinated fibers called Aδ fibers and slower, unmyelinated C fibers can help separate those sensations in time. They differ in what activates them as well as in speed. Deep muscle pain need not produce two events you can neatly separate. [@7,17,20]
+
+Here is the part we can calculate. **Travel time = distance ÷ speed.** Give two fictional fibers a meter to travel. At 10 meters per second the faster impulse arrives in one tenth of a second. At one meter per second the slower one takes a full second. Both left the same foot at the same time. The arithmetic stops at the spinal cord. It leaves out time spent activating a receptor, crossing synapses and deciding what just happened. [@17,20]
+
+{{arrival}}
+
+The man on the ward was comfortable an hour ago. No plausible difference in conduction speed explains that interval. Something is changing in the muscle, in how the nervous system handles its input, or in both. A fast way to waste the next hour would be to argue about which adjective best describes the pain. Ask what changed when the foot moved.
 
 ### One metabolite at a time was a disappointing explanation
 
@@ -118,7 +122,7 @@ Pollak and colleagues asked human volunteers to describe what they felt when exp
 
 {{mixture}}
 
-Trace the muscle input to the dorsal horn. Local inhibition changes how strongly a projection neuron responds. Many ascending fibers cross in the cord and continue in the opposite anterolateral system. The volunteers could tell us when aching began. They could hardly be expected to identify which synapse had changed. [Now substitute a shirt seam for the muscle input](neuropathic-pain.md#brush-gain). [@6,7,8,15]
+The volunteer can tell us that the mixture hurt. To follow the next part of the journey we have to change instruments. Instead of asking a person for an adjective, we will record the discharge of one spinal neuron. Notice what we lose when we do that. [@6,15,20]
 
 <details class="dig" markdown="1">
 <summary>Did the volunteers actually lose muscle strength?</summary>
@@ -129,56 +133,69 @@ What transfers to this patient is a plausible explanation for a changing deep ac
 
 </details>
 
+## What if the next signal is identical and hurts more? {#gain}
+
+The cell body of the first sensory neuron sits in the dorsal root ganglion. A branch enters the back of the cord, where the central terminal releases transmitters including glutamate. The first synapse offers an opportunity to change the message. A second neuron receives the incoming excitation, local inhibition and instructions from the brain. Its output depends on all three, and on what happened a moment ago. [@17,21,22]
+
+### A short tour of the dorsal horn
+
+Read a cross section from the surface inward. The thin layers are numbered with Roman numerals. Many small fibers end in the superficial layers I and II. Layer II contains local neurons that can change what gets through. Some projection neurons in layer I send information out of the cord. Deeper in layer V, individual cells can receive converging input from different tissues and respond across a range of stimulus intensities. One cell can be interested in both a brush and a pinch. The pattern and rate of its firing matter. [@17]
+
+Melzack and Wall gave the cord a vote in 1965. In a simple version of their gate model, input from large touch fibers recruits local inhibition and reduces transmission along a pain pathway. This helps explain the otherwise peculiar human habit of rubbing a bumped elbow. A great many circuits have been discovered since that gate was installed. The model becomes more interesting when it fails. In [the next patient](neuropathic-pain.md#brush-gain), the brush itself hurts. [@8,17]
+
+### The experiment that gave the cord a memory
+
+Mendell and Wall stimulated a peripheral nerve repeatedly in a spinal cat preparation. Start with [the recording in Mendell’s account](https://pmc.ncbi.nlm.nih.gov/articles/PMC8915729/). One dot means one action potential. Each vertical column is another stimulus. The question is whether the last few columns look like the first few. [@19,20]
+
+With the faster fibers recruited, the recording shows a brief burst and a pause. At a strength that also recruited C fibers, the same train acquired a late response. The late discharge lasted progressively longer as stimulation continued. You could make the output change by changing the history of the input. No one had to make each succeeding electrical pulse stronger. That evolving discharge is **windup**. The electrode recorded a spinal response. No cat was asked to supply an integer between zero and ten. [@19,20]
+
+{{windup}}
+
+Why does repetition matter? Some of the voltage change after a volley of impulses lasts long enough to overlap the next volley. Glutamate can now do more through NMDA receptors. At resting voltages a magnesium ion obstructs the pore. Depolarization helps dislodge it. With glutamate and its co-agonist bound, more current can pass, increasing the response to subsequent inputs. Peptides that produce slower changes in excitability can help this process along. [@17,20]
+
+<details class="dig evidence" markdown="1">
+<summary>Is windup just a short name for central sensitization?</summary>
+
+[Read the experimental comparison](https://pmc.ncbi.nlm.nih.gov/articles/PMC8915729/) and ask which stimulus the investigators changed. [@20]
+
+<div class="paired"><div><b>Windup</b>Repeat the same input and count the extra late spikes.</div><div><b>Spread of sensitivity</b>Condition one site and test a different input that was ineffective before.</div></div>
+
+Stop the train. Does the response settle toward baseline, or does a previously ineffective input from somewhere else now provoke a response? Windup describes a buildup during repeated activation of a particular input. **Central sensitization** refers to increased responsiveness of neurons in the central nervous system. It can persist beyond a conditioning stimulus and change responses to other inputs. A larger sensitive area is a different observation from a longer discharge on the fifth pulse. [@20]
+
+In the experimental work Mendell reviews, a conditioning injury could change how a spinal circuit responded to input outside the injured area. The extended response to a series of volleys and the expansion of a receptive field have some cellular mechanisms in common. They answer different experimental questions. At the bedside we have neither controlled the incoming volley nor recorded the dorsal horn. Worsening pain in an increasingly tight leg cannot be attributed to windup on the strength of a rising pain score. [@1,2,20]
+
+</details>
+
+## How does the brain get a vote before the next impulse arrives? {#brain}
+
+Pick a projection neuron in the lumbar dorsal horn. Follow its axon across the front of the central gray matter and up the opposite anterolateral cord. One destination is the thalamus. This part of the journey gives the **spinothalamic tract** its name. Other ascending projections reach the brainstem. By the time the patient can point to the leg, describe the ache and ask you to leave the ankle alone, different networks have contributed to location, intensity, attention and the urge to escape. [@17,22]
+
+{{routeback}}
+
+Now run the experiment backward. Change the brain’s response to the situation. Could that change the signal before the next message leaves the spinal cord? Around the cerebral aqueduct in the midbrain is the **periaqueductal gray**, or PAG. One route from there descends to the **rostral ventromedial medulla**, or RVM. Cells in this medullary region project back to the dorsal horn. The descending system can suppress transmission. It can also facilitate it. Calling it the brain’s built-in painkiller leaves out a rather important setting. [@21]
+
+In experimental preparations, some medullary neurons increase firing just before a withdrawal reflex. Others pause. The labels ON and OFF refer to these responses. Investigators can change the reflex by altering activity in the circuit. A withdrawal reflex gives an investigator a measurable event with a time stamp. A person describing the dread of the next ankle movement is giving us something richer. We should be careful about treating these as equivalent readouts. [@6,21]
+
+### Where did the analgesia work?
+
+Move down the circuit one site at a time. Reduce inflammatory signaling locally and the nerve ending may become harder to excite. Block voltage-gated sodium channels along a peripheral nerve and impulses may never reach the spinal terminal. Activate opioid receptors at that terminal and less transmitter may be released. Opioids can also change how readily the next neuron fires and how the brainstem modulates the input. Several different interventions can produce the same answer to “Is that any better?” [@17,21,22]
+
+None of those observations tells us how much blood is getting into his anterior compartment. Give analgesia, then record what changes in the exam. The pain report is one observation. The condition of the muscle is another. This is why the person who can explain the pharmacology still has to walk back into the room. [@1,2]
+
 ## How many fractures would a single number operate on? {#evidence}
 
-Lor and colleagues chose 13 consecutive closed tibial shaft fractures without clinical suspicion of compartment syndrome. They measured all four compartments at the start of surgery and after reaming. Then they applied two familiar pressure criteria to the measurements. [@4]
+The pressure catheter buys us a measurement of a different part of the problem. It is especially tempting when pain is hard to interpret. Lor and colleagues applied two pressure criteria to 13 closed tibial fractures without clinical suspicion of compartment syndrome. Look at how many would have crossed a threshold. [@4]
 
 {{study}}
 
-<details class="dig evidence" markdown="1">
-<summary>Which blood pressure went into their calculation?</summary>
-
-[Check the timing in the Methods.](https://pubmed.ncbi.nlm.nih.gov/28664769/) [@4]
-
-<div class="paired"><div><b>Arterial side</b>The investigators used diastolic pressure before induction of anesthesia.</div><div><b>Compartment side</b>They recorded pressures in the operating room, including after reaming.</div></div>
-
-Those observations need not be simultaneous. No patient needed reoperation for missed syndrome. This small selected series warns against automatic decisions from a spot reading. It cannot measure the safety of waiting in Bed 22. [@4]
-
-</details>
-
-In a retrospective analysis of 850 tibial shaft fracture patients, McQueen and colleagues estimated 94% sensitivity and 98% specificity for continuous monitoring. A spot reading cannot borrow those numbers. When the exam is unreliable or the picture equivocal, involve the surgeon in deciding which compartments to monitor and how to interpret the trajectory. [@2,5]
-
-### Put a known pressure on the other end of the device
-
-Large and colleagues arranged a question an injured patient cannot answer for us. What happens when several clinicians measure a compartment whose pressure the investigators already know? They used four cadaveric specimens and had 38 physicians perform measurements with a commercial device. The investigators observed how the device was assembled and used. This is the orthopedic equivalent of having someone stand over your shoulder while you level the arterial line. [@13]
-
-{{device}}
-
-Read the bars twice. First ask which group did best. Then look at the best group. With the technique judged correct, 40% of readings were still more than 5 mm Hg from the known pressure. That does not give every reading in a living patient an error of exactly five. It tells us why a change of a few millimeters across a threshold deserves a look at the actual measurement, particularly when the rest of the examination points firmly the other way. [@13]
-
 <details class="dig" markdown="1">
-<summary>How much can a small error in each measurement change the subtraction?</summary>
+<summary>How much of the apparent certainty belongs to the catheter?</summary>
 
-Take a contemporaneous pressure pair of 70 and 40 mm Hg. The difference is 30. Imagine that the cuff overreads by four and the compartment device underreads by four. Now the chart says 74 minus 36, or 38. Reverse both errors and you have 66 minus 44, or 22. If both devices overread by four, you get the original difference back. Errors in a subtraction can add, cancel or partially offset one another. [@2,13]
+Lor’s group used diastolic pressure before induction of anesthesia and local measurements during surgery. A paired difference is only as good as the pairing. Whitney and colleagues also found apparently concerning single measurements in patients without clinical evidence of the syndrome. A group selected for low suspicion can show how often a test raises a false alarm. It has little to tell us about the danger of missing a real case. [@4,14]
 
-These are invented errors. There is no validated correction to add to a bedside reading. Ask whether the measurements were simultaneous, anatomically relevant and technically sound. Confirm the observations with the responsible surgeon when the picture is equivocal. The examples explain the danger of treating a number near a boundary as a biological switch. They give us no safe waiting period in a patient with deteriorating signs. [@1,2,3]
+Large and colleagues gave physicians a different problem. They knew the reference pressure in a cadaver preparation and could observe how the device was assembled and used. Measurement error persisted even among operators judged to have used the device correctly. Recheck the setup when a number appears implausible. Keep the team evaluating the limb while you do it. [@13]
 
-</details>
-
-### The fracture study in which nobody developed the syndrome
-
-Whitney and colleagues examined patients with tibial shaft fractures whose physical examinations did not suggest compartment syndrome. They measured pressures at a single time after induction of anesthesia. With a differential criterion of 30 mm Hg calculated against preoperative diastolic pressure, they reported 16 apparent positives. Tightening the criterion to 20 left 11. No clinical syndrome was identified over follow-up in that series. [@14]
-
-That is useful evidence against applying an isolated measurement indiscriminately in a low-suspicion group. To estimate how many genuine cases the tighter criterion would miss, we would need some genuine cases. The experiment has deliberately selected a population in which that part of the question is very difficult to answer. It also compares a preoperative arterial pressure with a compartment pressure after induction, which should sound familiar by now. [@4,14]
-
-<details class="dig" markdown="1">
-<summary>What did the continuous monitoring study count as the truth?</summary>
-
-McQueen and colleagues had an unusual problem. In a patient taken to surgery, they could inspect the contents of the compartment. The definition incorporated findings such as muscle extrusion on release, color change or necrosis. In a patient who avoided surgery, the investigators had to look for subsequent evidence of a missed syndrome. The two routes to a final classification sample different kinds of evidence. [@5]
-
-There is also an important clinical detail buried in the results. Five patients went to fasciotomy despite a normal differential pressure reading and had operative findings consistent with compartment syndrome. The surgeon had other information. Treating the monitor as a necessary permission slip for surgery would have changed what happened to those patients and possibly what the investigators could verify. [@5]
-
-A systematic review found value in considering clinical findings and pressures together. The relative weight given to a pressure trace depends on whether the patient can be examined, where the sensor is and how the injury is evolving. A device in the wrong compartment may provide a very accurate account of a much less interesting part of the leg. [@2,3,12]
+Continuous monitoring also answers a different question from a single reading. McQueen and colleagues could examine the muscle at surgery in operated patients. For people who never went to surgery, the investigators had to look for later consequences. A different reference standard in the two groups complicates any attempt to transfer the study’s reported accuracy to a spot measurement. Use the trend with the examination and senior surgical judgment. [@2,3,5]
 
 </details>
 
@@ -251,7 +268,18 @@ Check both raw values. Diastolic pressure may have fallen. Also verify the site 
 
 </details>
 
+<details markdown="1">
+<summary>Months after healing, light contact from his sock still hurts. What would you map?</summary>
+
+First establish what has changed and look for a new local problem. Compare both legs. Draw the area where a brush hurts and the area where a pin feels less sharp. If the maps overlap, the next chapter’s patient has a useful observation about [the seam of his shirt](neuropathic-pain.md). Use the [peripheral nerve exam](../presentation/peripheral-neuropathy.md#what-to-do-in-order) to localize the deficit.
+
+</details>
+
 ## Glossary {#glossary}
+
+**Afferent.** A fiber bringing information toward the central nervous system.
+
+**Projection neuron.** A cell that sends its output to another region.
 
 **Compliance.** Change in volume per change in pressure.
 

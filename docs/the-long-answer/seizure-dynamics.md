@@ -2,7 +2,7 @@
 title: "Why seizures start and why they stop"
 description: "“First seizure. He’s awake now. Can I send him home?” His wife has seen the first fifteen seconds of this seizure before."
 template: "physiology.html"
-updated: "30 December 2026"
+updated: "1 January 2027"
 number: "07"
 headline: "Why seizures stop"
 minutes: 21
@@ -61,6 +61,8 @@ He follows commands and now gives his name and location. Glucose is normal. Ther
 The same small behavior can occur alone on a Tuesday and precede a bilateral convulsion on a Friday. What happened to the neurons next door?
 
 ## How does a seizure recruit a neighbor? {#network}
+
+If the next EEG wave gets twice as tall, did every neuron fire twice as fast? We can actually ask a few of the neurons. In human recordings, nearby cells could change their firing in different directions during the same seizure. [@6]
 
 [Chapter 6](action-potentials.md#gates) gave us a mechanism for making a single spike. The problem here is getting a group of cells to recruit another group. Excitatory input can activate principal cells and nearby inhibitory interneurons simultaneously. An incoming burst may therefore produce substantial electrical activity while the recipient cells fire very little. [@6,7,8]
 

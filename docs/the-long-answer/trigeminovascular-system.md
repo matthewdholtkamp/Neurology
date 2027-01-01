@@ -3,7 +3,7 @@ title: "Migraine and the trigeminovascular system"
 description: "“If it’s a migraine, why does her hair hurt?” Trace the pain from a meningeal afferent to a perfectly innocent ponytail."
 template: "physiology.html"
 number: "24"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "Migraine and the trigeminovascular system"
 minutes: 22
 diagram: "trigeminovascular-system"
@@ -30,7 +30,7 @@ study_sections:
 
 **Establish that this is her usual attack.** Ask how quickly it peaked, what is different, whether symptoms persist between attacks and whether there are new neurologic or systemic signs. A thunderclap, new focal deficit, fever with meningismus or acute vision loss requires emergency evaluation. A familiar migraine diagnosis offers no immunity. [@1,2]
 
-In Room 24 a woman with years of stereotyped episodes describes unilateral throbbing, nausea, light sensitivity and the immediate wish to be somewhere without a television. Two hours in she takes out her ponytail. By the time she gets home even the pillow hurts. By breakfast she can brush her hair again.
+In headache clinic, a woman with years of stereotyped episodes describes unilateral throbbing, nausea, light sensitivity and the immediate wish to be somewhere without a television. Two hours in she takes out her ponytail. By the time she gets home even the pillow hurts. By breakfast she can brush her hair again.
 
 The follicles have done nothing to deserve this.
 
@@ -49,6 +49,8 @@ Burstein and colleagues compared skin pain thresholds during and between attacks
 <a class="continueCase" href="#return">Revisit what happened before she took her medicine →</a>
 
 ## Why a membrane inside the skull can implicate the scalp {#mechanism}
+
+We owe her at least two explanations. How can a signal from a structure inside the skull be felt on the face? And how did the overhead light get a vote? Follow the pain signal first. We will pick up the light signal farther along. [@18]
 
 Start with a sensory ending in the dura near a vessel. Many such afferents travel through the ophthalmic division of the trigeminal nerve. Their cell bodies sit in the trigeminal ganglion. Central processes descend to the caudal trigeminal nucleus and upper cervical dorsal horn, often considered together as the trigeminocervical complex. Second-order neurons relay information toward the thalamus. [@3,4]
 
@@ -163,7 +165,7 @@ Lassen and colleagues brought 12 patients with migraine without aura into a blin
 
 <div class="paired"><div><b>Challenge in reverse</b>In a 126-participant randomized study the selected intravenous BIBN 4096 BS arm had a two-hour headache response of 66% versus 27% with placebo.</div><div><b>A different endpoint</b>Pain freedom at two hours was a separate secondary endpoint. The 126 participants were distributed across several doses and placebo.</div></div>
 
-Blocking this receptor helped some attacks. A response rate cannot tell us which tissue supplied the decisive peptide in Room 24. This historical trial is no prescription for a current drug. [@9]
+Blocking this receptor helped some attacks. A response rate cannot tell us which tissue supplied the decisive peptide in this attack. This historical trial is no prescription for a current drug. [@9]
 
 </details>
 

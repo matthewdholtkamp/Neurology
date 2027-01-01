@@ -3,14 +3,14 @@ title: "The corticospinal tract and the upper motor neuron"
 description: "“His entire right side is weak. Where’s the lesion?” Follow one thumb from the motor strip through the pyramids. Bring the face along only as far as it goes."
 template: "physiology.html"
 number: "16"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "The corticospinal tract and the upper motor neuron"
 minutes: 23
 diagram: "corticospinal-tract"
 alt: "Two descending limb pathways converge and cross in the lower medulla before continuing down opposite sides of the cord."
 caption: "The pyramidal crossing"
 aliases: ["The pyramidal crossing"]
-guides: {"Acute stroke checklist": "stroke/#acute-stroke-checklist-what-i-want-done-in-order"}
+guides: {"Localization exam": "presentation/neuro-exam/", "Acute stroke checklist": "stroke/#acute-stroke-checklist-what-i-want-done-in-order"}
 study_sections:
   - {"id": "call", "label": "Sudden right hemiparesis", "short": "Start", "group": "At the bedside"}
   - {"id": "signal", "label": "Distribution", "short": "Distribution"}
@@ -110,6 +110,8 @@ A correlation can also arise from shared inputs. The shape and timing help disti
 Go back to the shop. Holding a board firmly against the bench is one problem. Holding it still with three fingers while advancing a little brass screw with the index finger is another. The second task needs the nervous system to increase drive to some motor pools while keeping the neighbors appropriately quiet. Even the healthy hand has shared mechanical and neural connections. Try lifting your ring finger with all the other fingertips resting on the desk if you have any lingering illusions about complete independence. [@6,13,16]
 
 ## What survived cutting the pyramids? {#evidence}
+
+If your outcome is “ate lunch,” you could miss what happened to the cabinetmaker’s index finger. Watch how an animal gets hold of a single piece of food, then watch how it gets the food to its mouth. Score the two jobs separately. [@14]
 
 In 1968 Lawrence and Kuypers followed monkeys after bilateral pyramidal lesions. The surviving ability to use the limb made the *quality* of hand movement especially revealing. Broad movements could recover while fractionated finger control remained impaired. Later work made their films available with anatomical commentary. Look at how a small item is retrieved, rather than simply scoring whether it eventually leaves the table. [@5,6]
 

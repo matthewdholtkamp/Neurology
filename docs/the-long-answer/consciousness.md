@@ -3,7 +3,7 @@ title: "What actually makes you conscious?"
 description: "“His EEG looks better. Why won’t he wake up?” A reactive tracing, a silent hand and a way to ask the question again."
 template: "physiology.html"
 number: "11"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "What actually makes you conscious?"
 minutes: 22
 diagram: "consciousness"
@@ -30,7 +30,7 @@ study_sections:
 
 **Go back to the bedside now.** Verify ventilation, oxygenation, circulation and glucose. Check pupils, gaze and symmetry against the last reliable exam. An abrupt decline or new focal finding needs immediate emergency assessment, including the stroke pathway when indicated. Have the EEG team review the interval for seizures while you look for drugs, metabolic problems and structural injury. [@1,2]
 
-In Bed 11 a man recovering from traumatic brain injury lies with his eyes closed. His sedative infusion stopped at 5 a.m. At seven, nursing calls about a preliminary EEG read. The background has become continuous and changes with stimulation. He still hasn’t squeezed anybody’s hand.
+In the trauma ICU, a man recovering from traumatic brain injury lies with his eyes closed. His sedative infusion stopped at 5 a.m. At seven, nursing calls about a preliminary EEG read. The background has become continuous and changes with stimulation. He still hasn’t squeezed anybody’s hand.
 
 The infusion has a stop time. The brain never got a copy of the order.
 
@@ -81,7 +81,7 @@ Draw every brainstem infarct that produced coma on transparent paper and stack t
 
 Fischer and colleagues compared 12 coma-producing lesions with 24 control brainstem lesions. A small region in the rostral dorsolateral pontine tegmentum stood out. Then they asked a different question. In healthy people, which cortical regions showed resting activity that fluctuated with activity at that site? Two candidates were the ventral anterior insula and the pregenual anterior cingulate. A third analysis examined connectivity in patients with disorders of consciousness. [@13]
 
-Notice the change of subjects. The patients with lesions supplied the coordinates. Healthy subjects supplied a map of functional relationships. A correlation between two slow signals in a healthy person does not tell you the direction of traffic, whether there is a direct axon between those sites, or what is left of the connection in Bed 11. Even a very good lesion map will have a hard time separating a little nucleus from a tract running through it. [@5,13]
+Notice the change of subjects. The patients with lesions supplied the coordinates. Healthy subjects supplied a map of functional relationships. A correlation between two slow signals in a healthy person does not tell you the direction of traffic, whether there is a direct axon between those sites, or what is left of the connection in this patient. Even a very good lesion map will have a hard time separating a little nucleus from a tract running through it. [@5,13]
 
 </details>
 
@@ -149,6 +149,8 @@ There is a price for designing such a persuasive positive result. To pass, you h
 
 ## Who is awake enough to be missed? {#limit}
 
+Suppose tomorrow’s examiner gets him to follow a command. Did he recover overnight, or did we finally ask in a way he could answer? To separate those explanations, start by comparing two ways of examining a patient over the same stretch of time. [@14]
+
 Bodien and colleagues provide a useful control. Among 241 participants without observable command responses, 60 had a task signal on functional MRI or EEG. But even among 112 who **could** respond visibly, only 43 had a detectable task signal. Across the sample the median time since injury was 7.9 months. Comparing that 25% with the acute study’s 15% as if we had measured recovery over time would quietly replace the people, the timing and some of the equipment. [@6,10]
 
 Eyes can open without reproducible evidence of awareness. Conversely, weakness can conceal awareness. Record the actual behavior, its reproducibility and the conditions of testing. In an acutely ill patient document the components of a structured exam such as FOUR. With persistent uncertainty, repeat standardized assessments as the patient stabilizes and consider expert multimodal evaluation. The Coma Recovery Scale–Revised is particularly useful in serial subacute assessments. [@1]
@@ -187,7 +189,7 @@ The advantage of a structured examination is partly that someone has to go looki
 <details class="dig" markdown="1">
 <summary>If the best of six exams wins, can the first ever win the argument?</summary>
 
-Wannez and colleagues examined 123 adults with chronic disorders of consciousness at least six times over ten days. Relative to the highest diagnosis obtained across six examinations, the first assessment disagreed 36% of the time. The study asks an important, fairly narrow question. If we base our description on one visit, how much of the behavior we could elicit over a series might we miss? [@15]
+Wannez and colleagues assessed 123 adults with chronic disorders of consciousness at least six times over three to nine days. The first assessment differed from the highest level of consciousness seen across the first six exams in 44 people (36%). The study asks an important, fairly narrow question. If we base our description on one visit, how much of the behavior we could elicit over a series might we miss? [@15]
 
 The first test is part of its own reference. If a convincing response appears only on day one, that day can set the ceiling. If it appears only later, day one comes off looking deficient. This arrangement is particularly good at discovering intermittent capacities. It is poorly suited to estimating how often an apparently higher response was scored in error. Repeating a dubious maneuver until it happens to work introduces the very problem the eight imaginary glances illustrated.
 

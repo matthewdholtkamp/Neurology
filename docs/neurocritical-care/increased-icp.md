@@ -371,6 +371,8 @@ rescue at a number. **Wean HTS gradually** — let sodium fall no faster than ~*
 
     [Current PA/MN details, benefit routing and packet](../military/tricare.md) · [Live Formulary Search](https://www.express-scripts.com/frontend/open-enrollment/tricare/fst). Check the exact product, beneficiary and venue on the prescribing date.
 
+**The Long Answer** · [Why can a patient herniate with an ICP of 18?](../the-long-answer/intracranial-pressure.md)
+
 ## Decompressive craniectomy — the evidence, honestly stated
 
 Decompression reliably lowers ICP and saves lives across conditions; whether it improves
@@ -440,6 +442,8 @@ hours for:
   with mass effect or hydrocephalus.
 - **Supratentorial ICH** with coma, shift, falling GCS, or hydrocephalus (for EVD); **any
   cerebellar ICH **≥15 mL**, or smaller with deterioration/compression/hydrocephalus**.
+
+**The Long Answer** · [Where does the water go after a hypertonic bolus?](../the-long-answer/cerebral-edema.md)
 
 ## Disposition
 

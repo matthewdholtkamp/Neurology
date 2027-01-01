@@ -3,14 +3,14 @@ title: "The pupils and the machinery behind them"
 description: "“One pupil is bigger. Which one is abnormal?” Turn the lights down and watch which eye falls behind."
 template: "physiology.html"
 number: "12"
-updated: "30 December 2026"
+updated: "1 January 2027"
 headline: "The pupils and the machinery behind them"
 minutes: 22
 diagram: "pupils"
 alt: "The right pupil widens in darkness while the left pupil lags behind it."
 caption: "The first seconds in darkness"
 aliases: ["The first seconds in darkness"]
-guides: {"Suspected dissection": "stroke/cervical-artery-dissection/#the-prescriptive-flow-what-i-want-done-in-order"}
+guides: {"Pupil assessment": "presentation/neuro-ophthalmology/", "Suspected dissection": "stroke/cervical-artery-dissection/#the-prescriptive-flow-what-i-want-done-in-order"}
 study_sections:
   - {"id": "call", "label": "An uneven pair", "short": "Start", "group": "At the bedside"}
   - {"id": "signal", "label": "Pupils in the dark", "short": "Light and dark"}
@@ -47,6 +47,8 @@ The right pupil had an assignment. It did it. The left pupil barely dilated. Cou
 <a class="continueCase" href="#return">See what happens while imaging is arranged →</a>
 
 ## How the neck gets into the pupil {#mechanism}
+
+Imagine you can move the flashlight but see only the left pupil. Does its behavior depend on **which eye gets the light**? Now leave the light where it is and look at both pupils. Does the failure stay with **one pupil**? The first maneuver changes the input. The second compares the two outputs.
 
 Light in one eye drives retinal input through the optic nerve to pretectal circuitry with bilateral projections. Parasympathetic output runs from the Edinger–Westphal region with the third nerve to the ciliary ganglion. Short ciliary nerves reach the iris sphincter. One light can therefore constrict two pupils. Follow the **illuminated eye** to test input and the **responding eye** to test output. [@3,6]
 

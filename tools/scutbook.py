@@ -60,7 +60,7 @@ destinations = {}
 def on_pre_build(config):
     catalog.clear()
     destinations.clear()
-    for group in ("calls", "tools", "symptoms", "tests", "lookups", "military"):
+    for group in ("calls", "tools", "symptoms", "tests", "lookups", "military", "visits", "intents"):
         catalog.extend(LINKS[group])
 
 

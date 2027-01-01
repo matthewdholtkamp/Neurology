@@ -280,6 +280,8 @@ respiratory pattern deteriorates first. **Central herniation:** early confusion 
 pinpoint pupils → apneusis → ataxic breathing. **Tonsillar herniation:** bradycardia
 and respiratory arrest can occur with relatively preserved pupils.
 
+**The Long Answer** · [What could a silent hand be hiding?](../the-long-answer/consciousness.md)
+
 ## Management
 
 !!! orderset "Step 1 — First minutes: stabilize and reverse (every patient, immediately)"

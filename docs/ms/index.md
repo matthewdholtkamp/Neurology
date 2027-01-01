@@ -189,6 +189,8 @@ same as "well controlled," and why the field is chasing agents that touch smould
 
 ---
 
+**The Long Answer** · [Why did a hot shower bring back an old deficit?](../the-long-answer/action-potentials.md)
+
 ## Disease-modifying therapy
 
 The central modern question is **strategy**, not just drug: start high-efficacy immediately, or

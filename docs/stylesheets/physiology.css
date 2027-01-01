@@ -58,3 +58,8 @@
  .plate:has(.variant svg){break-inside:auto}
  .plate .variant svg{max-width:17rem;margin-block:5px}
 }
+
+.plate .explanation {display:block;width:100%;max-width:530px;margin:12px auto;height:auto}
+.plate .explanation text {font-size:13px;font-weight:550;fill:var(--ink)}
+.plate .explanation .livebar {transition:width .12s}
+@media(prefers-reduced-motion:reduce){.plate .explanation .livebar{transition:none}}

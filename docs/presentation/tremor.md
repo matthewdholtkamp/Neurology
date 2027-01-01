@@ -35,6 +35,8 @@
     - **Propranolol immediate release** — start **20 mg PO twice daily**. If still impaired and pulse and BP permit, reassess after a week and increase to **40 mg PO twice daily**. Reassess before further escalation. Stop titration for dizziness, bradycardia, hypotension or exercise intolerance. Avoid in asthma, sinus bradycardia, greater than first-degree heart block, cardiogenic shock or decompensated heart failure. Check rate-slowing drugs and hypoglycemia risk. Taper chronic therapy.
     - **Primidone** (off-label for ET) — start **25 mg PO at bedtime** if formulation allows. If tolerated and needed, increase after one week to **50 mg nightly**, then by **50 mg/week** to benefit or **250 mg/day** before specialist review. First doses can cause marked nausea, sedation or ataxia. Avoid in porphyria or primidone/phenobarbital hypersensitivity. Check sedatives, anticoagulants and hormonal contraception for interactions. Taper established therapy.
 
+**The Long Answer** · [Why does the tremor return after a pause?](../the-long-answer/tremor-oscillations.md)
+
 ## Disposition and follow-up
 
 Review tolerability during titration and repeat the same baseline task (writing or drinking) in **2–4 weeks**. If side effects outweigh the benefit, back down and review the alternative. Persistent disabling tremor after reasonable trials, predominant head or voice symptoms, diagnostic doubt or new neurologic signs warrant specialist review. Discuss targeted botulinum toxin or procedural options such as deep brain stimulation or focused ultrasound with a movement team.

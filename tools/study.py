@@ -47,12 +47,23 @@ def ref(i, sources=refs):
     year, author, title, body, url, *library = sources[i - 1]
     alternate = ""
     if library:
-        label = "Full text at PMC" if "pmc.ncbi.nlm.nih.gov" in library[0] else "PubMed record"
-        if library[0].startswith(("https://doi.org/", "https://www.ahajournals.org/")) or "/PMC6633368/" in library[0]:
+        link = library[0]
+        host = urlsplit(link).hostname
+        if host in ("doi.org", "www.ahajournals.org") or "/PMC6633368/" in link:
             label = "Published correction"
-        elif library[0].endswith(".pdf"):
+        elif body.startswith("Accepted manuscript"):
+            label = "Accepted manuscript"
+        elif body.startswith("Preprint"):
+            label = "Preprint"
+        elif host == "pmc.ncbi.nlm.nih.gov":
+            label = "Full text at PMC"
+        elif host == "pubmed.ncbi.nlm.nih.gov":
+            label = "PubMed record"
+        elif host == "braintrauma.org":
             label = "Guideline PDF"
-        alternate = " " + ext(library[0], label)
+        else:
+            label = "Full text PDF" if urlsplit(link).path.lower().endswith(".pdf") else "Full text"
+        alternate = " " + ext(link, label)
     return (f'<div class="ref" id="r{i}"><span class="refn">{i:02}</span><div>'
             f'<b>{esc(author)} · {esc(year)}</b><h4>{ext(url, esc(title))}</h4>'
             f'<p>{esc(body)}{alternate}</p></div></div>')
@@ -75,8 +86,9 @@ def figure(kind, title, content, caption, refids):
 
 
 def plot(key, label):
-    return (f'<div class="plot" id="{key}"><svg role="img" aria-label="{esc(label)}" '
-            'xmlns="http://www.w3.org/2000/svg"></svg></div>')
+    fallback = (SOURCES / f"default-{key}.svg").read_text(encoding="utf-8").strip()
+    fallback = re.sub(r'aria-label="[^"]*"', lambda _: f'aria-label="{esc(label)}"', fallback, count=1)
+    return f'<div class="plot" id="{key}">{fallback}</div>'
 
 
 def table(headers, rows, details='Show data'):
@@ -284,6 +296,10 @@ def on_page_content(html, page, config, files):
     elif template == "intracranial-pressure.html":
         sources = bibliography("pressure.tsv")
         blocks = study_blocks("pressure-figures.html", sources)
+        def pressure_svg(m):
+            return (SOURCES / f"default-{m[1]}.svg").read_text(encoding="utf-8").strip()
+        blocks = {k: re.sub(r'<svg id="([a-z]+-chart)"[^>]*></svg>', pressure_svg, v)
+                  for k, v in blocks.items()}
     elif template == "physiology.html":
         stem = Path(page.file.src_path).stem
         sources = bibliography(stem + ".tsv")
@@ -389,6 +405,11 @@ def render_atlas(root):
             preview = ""
             if category and category.get("src", "").startswith("../../assets/"):
                 preview = '<img loading="lazy" alt="" src="' + esc(category["src"][3:]) + '">'
+            else:
+                tile = f"assets/atlas/{path.parent.name}-{figure['id']}.jpg"
+                if (root / tile).is_file():
+                    preview = f'<img loading="lazy" decoding="async" alt="" src="../{esc(tile)}">'
+
             cards.append(
                 f'<li data-kind="{mode}" data-terms="{esc(query)}"><a href="{link}">'
                 f'<span class="order">{number}.{i:02}</span><span>{esc(heading)}'
